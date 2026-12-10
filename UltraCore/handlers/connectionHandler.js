@@ -183,19 +183,19 @@ async function connectionHandler(socket, connectionUpdate, reconnect) {
 
       const startupThemeEmoji = ({ emerald: '💚', ocean: '💠', violet: '💜', crimson: '❤️', amber: '🧡' })[String(settings.menuTheme || 'emerald').toLowerCase()] || '💚';
       const categoryLines = [
-        `│ 👥 Community      · ${settings.prefix || '.'}groups`,
-        `│ 🛡️ Admin          · ${settings.prefix || '.'}owner`,
-        `│ ⚙️ Settings       · ${settings.prefix || '.'}configuration`,
-        `│ 🧠 Cognitive      · ${settings.prefix || '.'}intelligence`,
-        `│ 🌐 Internet       · ${settings.prefix || '.'}downloads`,
-        `│ 🖥️ System         · ${settings.prefix || '.'}general`,
-        `│ 🛠️ Toolkit        · ${settings.prefix || '.'}utilities`,
-        `│ 🔐 Vault          · ${settings.prefix || '.'}privacycommands`,
-        `│ 💻 Developer      · ${settings.prefix || '.'}developer`,
-        `│ 🖼️ Media          · ${settings.prefix || '.'}editor`,
-        `│ 🎮 Games          · ${settings.prefix || '.'}playgames`,
-        `│ 🔄 Automation     · ${settings.prefix || '.'}reactions`,
-        `│ 🔞 Adult          · ${settings.prefix || '.'}adult`
+        `│ 👥 Community`,
+        `│ 🛡️ Admin`,
+        `│ ⚙️ Settings`,
+        `│ 🧠 Cognitive`,
+        `│ 🌐 Internet`,
+        `│ 🖥️ System`,
+        `│ 🛠️ Toolkit`,
+        `│ 🔐 Vault`,
+        `│ 💻 Developer`,
+        `│ 🖼️ Media`,
+        `│ 🎮 Games`,
+        `│ 🔄 Automation`,
+        `│ 🔞 Adult`
       ].join('\n');
       let postUpdateIntro = [];
       const postUpdateNoticeFile = path.resolve(process.cwd(), '.ultratech_update_notice.json');
@@ -214,6 +214,7 @@ async function connectionHandler(socket, connectionUpdate, reconnect) {
         }
       } catch {}
       const firstMessage = [
+        ...postUpdateIntro,
         `╭━━━〔 ${startupThemeEmoji} *ULTRATECH-MD* 〕━━━╮`,
         `│ ${getGreeting()}${isNewUser ? ' — welcome aboard!' : ', welcome back!'}`,
         `│ *Connection established.*`,
@@ -235,7 +236,7 @@ async function connectionHandler(socket, connectionUpdate, reconnect) {
         ...(isNewUser ? ['', `│❒ *New User Alert:* Added to the sudo list.`] : []),
         ``,
         `_Type ${settings.prefix || '.'}menu to open the full menu._`,
-        `> ULTRATECH-MD · v1.3.6`
+        `> ULTRATECH-MD · v1.4.0`
       ].join('\n');
 
       const effectivePrefix = settings.prefix || '.';
