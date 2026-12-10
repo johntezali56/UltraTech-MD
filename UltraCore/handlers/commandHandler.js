@@ -3,7 +3,6 @@ import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname } from 'path';
 import { developerGuard } from '../libraries/developerAccess.js';
-import { sendInteractive } from '../libraries/sendInteractive.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -269,18 +268,6 @@ function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
   const protectedRun = async (context) => {
     if (isDeveloperOnly) {
       return developerGuard(context, () => run(context));
-    }
-    if (isAdultCommand) {
-      const { client, m } = context || {};
-      if (client && m) {
-        await sendInteractive(client, m,
-          '╭─❏ 「 18+ CONTENT WARNING 」\\n' +
-          '│ This command may return adult or sexually\\n' +
-          '│ explicit material. Adults only (18+).\\n' +
-          '│ Do not use if you are under 18.\\n' +
-          '╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
-        );
-      }
     }
     return run(context);
   };
