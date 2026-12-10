@@ -16,10 +16,27 @@ const execAsync = promisify(exec);
 const fmt = (msg) => `╭─❏ 「 UPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 const repoSetting = String(runtimeEnv.GITHUB_REPO || 'johntezali56/UltraTech-MD').replace(/^https?:\/\/github\.com\//, '').replace(/\.git$/, '');
 const REPO = ['johntezali56/ultra-md'].includes(repoSetting.toLowerCase()) ? 'johntezali56/UltraTech-MD' : repoSetting;
-const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip']);
+const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip', '.ultratech_language_initialized']);
 const COMMIT_TRACK_FILE = '.ultratech_commit';
 const UPDATE_NOTICE_FILE = path.join(process.cwd(), '.ultratech_update_notice.json');
 async function sendUpdateButtons(client, chat, text, prefix = '.') { const buttons = new ButtonV2(client); buttons.setBody(text).setFooter('Choose when to install').addButton('⚡ Update now', `${prefix}updatenow`).addButton('Later / Cancel', `${prefix}updatelater`); return buttons.send(chat, { userJid: client.user?.id || '' }); }
+let idleRestartInterval = null;
+const IDLE_RESTART_MS = 30 * 60 * 1000;
+function scheduleIdleRestart(client, chat) {
+    if (idleRestartInterval) clearInterval(idleRestartInterval);
+    globalThis.ultratechRestartPending = true;
+    globalThis.ultratechLastActivityAt = Date.now();
+    idleRestartInterval = setInterval(async () => {
+        const lastActivity = Number(globalThis.ultratechLastActivityAt || Date.now());
+        if (Date.now() - lastActivity < IDLE_RESTART_MS || !globalThis.ultratechRestartPending) return;
+        clearInterval(idleRestartInterval);
+        idleRestartInterval = null;
+        globalThis.ultratechRestartPending = false;
+        try { await client.sendMessage(chat, { text: fmt('The bot has been idle for 30 minutes. Restarting now to finish the update...') }); } catch {}
+        doRestart();
+    }, 15000);
+    idleRestartInterval.unref?.();
+}
 async function sendPostUpdateRestartButtons(client, chat, root, info, prefix = '.') {
     const imagePath = path.join(root, 'UltraCore', 'ultramd.jpg');
     let image = null;
@@ -238,6 +255,8 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null, progres
                 if (!rel) return true;
                 const normalizedRel = rel.split(path.sep).join('/');
                 if (normalizedRel === 'env/.env' || normalizedRel.startsWith('env/user-settings/')) return false;
+                // Keep the selected language on disk; migrate the accidental Arabic default once below.
+                if (normalizedRel === 'database/language.json') return false;
                 const top = rel.split(path.sep)[0];
                 if (SKIP.has(top)) return false;
                 if (rel.endsWith('.session')) return false;
@@ -245,6 +264,20 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null, progres
                 return true;
             }
         });
+
+        // One-time language migration: the repository previously shipped Arabic as its default.
+        // Preserve an explicitly selected language, but change the accidental default to English.
+        const languageFile = path.join(root, 'database', 'language.json');
+        const languageMarker = path.join(root, '.ultratech_language_initialized');
+        if (!fs.existsSync(languageMarker)) {
+            let savedLanguage = '';
+            try { savedLanguage = JSON.parse(fs.readFileSync(languageFile, 'utf8')).lang || ''; } catch {}
+            if (!savedLanguage || savedLanguage === 'ar') {
+                fs.mkdirSync(path.dirname(languageFile), { recursive: true });
+                fs.writeFileSync(languageFile, JSON.stringify({ lang: 'en' }, null, 2) + '\n', 'utf8');
+            }
+            try { fs.writeFileSync(languageMarker, new Date().toISOString(), 'utf8'); } catch {}
+        }
 
         // Explicitly restore required branded images after the recursive update copy.
         // This protects menu/startup artwork on hosts where recursive copy filtering
@@ -286,14 +319,16 @@ export default {
             const sub = (args?.[0] || (invoked === 'updatenow' ? 'now' : invoked === 'updatelater' ? 'later' : invoked)).toLowerCase();
             const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : ['now', 'updatenow'].includes(sub) ? 'now' : ['later', 'updatelater'].includes(sub) ? 'later' : sub === 'restartnow' ? 'restartnow' : sub === 'restartlater' ? 'restartlater' : 'update';
             if (mode === 'restartnow') {
-                try { fs.rmSync(UPDATE_NOTICE_FILE, { force: true }); } catch {}
+                if (idleRestartInterval) clearInterval(idleRestartInterval);
+                idleRestartInterval = null;
+                globalThis.ultratechRestartPending = false;
                 await sendInteractive(client, m, fmt('Restarting UltraTech-MD now...'));
                 doRestart();
                 return;
             }
             if (mode === 'restartlater') {
-                try { fs.rmSync(UPDATE_NOTICE_FILE, { force: true }); } catch {}
-                return sendInteractive(client, m, fmt('Restart postponed. The updated files are installed; the bot will use them after its next restart.'));
+                scheduleIdleRestart(client, m.chat);
+                return sendInteractive(client, m, fmt('Restart postponed. I will automatically restart after 30 minutes without incoming activity, so the update can finish safely.'));
             }
             client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
             if (mode === 'later') return sendInteractive(client, m, fmt('Update cancelled. No files were changed.'));
