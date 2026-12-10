@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 import { botname, config } from '../../configuration/settings.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
-import { getGreeting, getInspirationalMessage, getLanguage } from '../../libraries/language.js';
+import { getGreeting, getInspirationalMessage, translateOutgoingContent } from '../../libraries/language.js';
 
 const getTimeGreeting = () => {
     try { return getGreeting(); } catch {
@@ -27,7 +27,6 @@ export default {
     client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
 
     const bName = botname || 'UltraTech-MD';
-    const isArabic = getLanguage() === 'ar';
     const greeting = getGreeting(config.timezone);
 
     try {
@@ -66,16 +65,21 @@ export default {
       const tag = stillLid ? null : (String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, '') || null);
       const who = stillLid ? name : ('@' + tag);
       const inspiration = getInspirationalMessage(config.timezone);
-      const caption = isArabic
-        ? `╭─❏ 「 أنا متصل 」\n│ ${greeting}، ${who}!\n│ أنا أعمل الآن.\n│ ✨ ${inspiration}\n│ مدة التشغيل: ${uptimeStr}.\n│ اكتب *${prefix}menu* إذا احتجت إلى المساعدة.\n╰───────────────`
-        : `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${inspiration}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
+      const baseCaption = `╭─❏ 「 I'M ALIVE 」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${inspiration}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need help.\n╰───────────────`;
+      const translatedCaption = await translateOutgoingContent({ text: baseCaption });
+      const caption = translatedCaption?.text || baseCaption;
       const mentionList = stillLid ? [] : [displayJid];
 
       try {
+        // Keep the optional picture, then animate the status text by editing one message.
         if (pict && Buffer.isBuffer(pict)) {
-          await client.sendMessage(m.chat, { image: pict, caption: caption, mentions: mentionList });
-        } else {
-          await client.sendMessage(m.chat, { text: caption, mentions: mentionList });
+          await client.sendMessage(m.chat, { image: pict, caption, mentions: mentionList });
+        }
+        const iconFrames = ['🤖  ·····', '· 🤖 ····', '·· 🤖 ···', '··· 🤖 ··', '···· 🤖 ·', '····· 🤖'];
+        const animated = await client.sendMessage(m.chat, { text: iconFrames[0] + '\n' + caption, mentions: mentionList });
+        for (const frame of iconFrames.slice(1)) {
+          await new Promise(resolve => setTimeout(resolve, 1000));
+          await client.sendMessage(m.chat, { text: frame + '\n' + caption, edit: animated.key, mentions: mentionList });
         }
       } catch {
         await client.sendMessage(m.chat, { text: caption, mentions: mentionList }).catch(() => {});
