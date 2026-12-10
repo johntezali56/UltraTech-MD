@@ -1253,11 +1253,14 @@ export default async (client, m, chatUpdate, store) => {
             }
         }
 
-        autoai({ client, m, settings, botNumber, body, isDev, isSudo, Owner,
-            prefix: usedPrefix, fq: fakeQuoted, pushname }).catch(e => console.log('❌ [AUTOAI]:', e.message));
-
         const techaiEnabled = settings?.techai === true || settings?.techai === 'true' ||
             (settings?.techai == null && (settings?.ultratechagent === true || settings?.ultratechagent === 'true'));
+        const techaiPrivateDeveloper = techaiEnabled && isDev && !m.isGroup &&
+            (String(m.chat || '').endsWith('@s.whatsapp.net') || String(m.chat || '').endsWith('@lid'));
+        if (!techaiPrivateDeveloper) {
+            autoai({ client, m, settings, botNumber, body, isDev, isSudo, Owner,
+                prefix: usedPrefix, fq: fakeQuoted, pushname }).catch(e => console.log('❌ [AUTOAI]:', e.message));
+        }
         if (techaiEnabled) {
             techaiFeature({ client, m, body, isDev, settings, fq: fakeQuoted, prefix: usedPrefix }).catch(e => console.log('❌ [TECHAI]:', e.message));
         }
