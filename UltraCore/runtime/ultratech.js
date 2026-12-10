@@ -870,16 +870,16 @@ export default async (client, m, chatUpdate, store) => {
             return;
         }
 
+        // Private mode is owner-only everywhere. This check intentionally runs
+        // before maintenance-command exceptions so non-owners cannot update/restart
+        // the bot while it is configured as private.
+        if (cmd && !Owner && mode === 'private') {
+            await m.reply('🔒 Private mode is enabled. Only the bot owner can use commands.');
+            return;
+        }
+
         const isPublicMaintenanceCommand = commandName === 'update' || commandName === 'restart';
         if (cmd && !Owner && !isPublicMaintenanceCommand) {
-            if (mode === 'private') {
-                // Private mode: owner/bot number in DMs; group admins in groups.
-                if (!m.isGroup) return;
-                if (!isAdmin) {
-                    await m.reply('⚠️ You’re not the owner or a group admin. This command is admins only.');
-                    return;
-                }
-            }
             if (mode === 'group' && !m.isGroup) return;
             if (mode === 'inbox' && m.isGroup) return;
         }
