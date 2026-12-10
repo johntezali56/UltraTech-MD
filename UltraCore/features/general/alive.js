@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 import { botname } from '../../configuration/settings.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
-import { getGreeting } from '../../libraries/language.js';
+import { getGreeting, getInspirationalMessage } from '../../libraries/language.js';
 
 const getTimeGreeting = () => {
     try { return getGreeting(); } catch {
@@ -64,7 +64,7 @@ export default {
       const name = m.pushName || m.name || 'there';
       const tag = stillLid ? null : (String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, '') || null);
       const who = stillLid ? name : ('@' + tag);
-      const caption = `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
+      const caption = `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${getInspirationalMessage()}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
       const mentionList = stillLid ? [] : [displayJid];
 
       try {
