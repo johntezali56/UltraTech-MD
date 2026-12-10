@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 import { botname, config } from '../../configuration/settings.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
-import { getGreeting, getInspirationalMessage } from '../../libraries/language.js';
+import { getGreeting, getInspirationalMessage, getLanguage } from '../../libraries/language.js';
 
 const getTimeGreeting = () => {
     try { return getGreeting(); } catch {
@@ -27,6 +27,7 @@ export default {
     client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
 
     const bName = botname || 'UltraTech-MD';
+    const isArabic = getLanguage() === 'ar';
     const greeting = getGreeting(config.timezone);
 
     try {
@@ -64,7 +65,10 @@ export default {
       const name = m.pushName || m.name || 'there';
       const tag = stillLid ? null : (String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, '') || null);
       const who = stillLid ? name : ('@' + tag);
-      const caption = `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${getInspirationalMessage(config.timezone)}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
+      const inspiration = getInspirationalMessage(config.timezone);
+      const caption = isArabic
+        ? `╭─❏ 「 أنا متصل 」\n│ ${greeting}، ${who}!\n│ أنا أعمل الآن.\n│ ✨ ${inspiration}\n│ مدة التشغيل: ${uptimeStr}.\n│ اكتب *${prefix}menu* إذا احتجت إلى المساعدة.\n╰───────────────`
+        : `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${inspiration}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
       const mentionList = stillLid ? [] : [displayJid];
 
       try {
