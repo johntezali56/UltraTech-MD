@@ -20,6 +20,7 @@ const getTimeGreeting = () => {
 };
 
 const escapeForScript = (value) => JSON.stringify(String(value ?? '')).replace(/</g, '\\u003c');
+const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 
 function createAliveApp({ bot, caption, uptimeSeconds }) {
   return `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><style>
@@ -42,7 +43,7 @@ h1{font-size:21px;margin:12px 0 2px;text-align:center}.sub{font-size:12px;color:
 </main><script>
 (function(){
 const c=document.getElementById('scene'),ctx=c.getContext('2d'),state=document.getElementById('state');
-const caption=__CAPTION_PLACEHOLDER__,botName=__BOT_PLACEHOLDER__,startUptime=__UPTIME_PLACEHOLDER__;
+const caption=__CAPTION_PLACEHOLDER__,startUptime=__UPTIME_PLACEHOLDER__;
 document.getElementById('caption').textContent=caption;
 let t=0,boost=0,waveUntil=0,jump=0,last=performance.now();
 const stars=Array.from({length:32},(_,i)=>({x:(i*47+13)%328,y:(i*29+9)%100,r:(i%3)+.6}));
@@ -82,7 +83,7 @@ document.getElementById('boost').onclick=()=>{boost=45;state.textContent='BOOSTE
 document.getElementById('reset').onclick=()=>{t=0;jump=0;boost=0;state.textContent='ACTIVE';document.getElementById('hint').textContent='Animation reset. Tap the robot to interact.'};
 requestAnimationFrame(draw);
 })();
-</script></body></html>`.replace('__BOT_PLACEHOLDER__', escapeForScript(bot)).replace('__CAPTION_PLACEHOLDER__', escapeForScript(caption)).replace('__UPTIME_PLACEHOLDER__', String(Math.max(0, Number(uptimeSeconds) || 0)));
+</script></body></html>`.replace('__BOT_PLACEHOLDER__', escapeHtml(bot)).replace('__CAPTION_PLACEHOLDER__', escapeForScript(caption)).replace('__UPTIME_PLACEHOLDER__', String(Math.max(0, Number(uptimeSeconds) || 0)));
 }
 
 export default {
