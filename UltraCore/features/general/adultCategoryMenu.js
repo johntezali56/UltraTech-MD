@@ -1,7 +1,8 @@
+import fs from 'fs';
 import { getGreeting } from '../../libraries/language.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getAdultMenuCommands, formatCommandList } from '../../libraries/menuCommands.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -50,9 +51,7 @@ export default {
         const userTag = m.sender.split('@')[0].split(':')[0];
         const nowTime = new Intl.DateTimeFormat('en-US', { timeZone: process.env.BOT_TIMEZONE || process.env.TZ || 'Africa/Nairobi', hour: '2-digit', minute: '2-digit' }).format(new Date());
 
-        const { categories } = await getCommandCategories();
-        const registeredCommands = categories.find(category => category.key === 'Adult')?.commands || [];
-        const commands = [...new Set([...registeredCommands, ["ass","boobs","hentai","xvideos","googleimg","bingimg","pinsearch","pornpics","imagefap","erome","sexcom","redgifs","pornhub","redtube","youporn","xhamster"].filter(command => registeredCommands.includes(command) || true)])].sort((a, b) => a.localeCompare(b));
+        const commands = await getAdultMenuCommands();
 
         const cmdLines = commands.length > 0
             ? await formatCommandList(commands)
