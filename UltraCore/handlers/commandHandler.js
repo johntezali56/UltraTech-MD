@@ -3,6 +3,7 @@ import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { dirname } from 'path';
 import { developerGuard } from '../libraries/developerAccess.js';
+import { sendInteractive } from '../libraries/sendInteractive.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -246,10 +247,29 @@ function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
     'runjs', 'run-js', 'run-py', 'run-c', 'run-c++',
     'carbon', 'cw', 'cloneweb'
   ]);
-  const protectedRun = DEVELOPER_ONLY_COMMANDS.has(String(name).toLowerCase()) ||
-    DEVELOPER_ONLY_COMMANDS.has(String(sourceName).toLowerCase())
-      ? (context) => developerGuard(context, () => run(context))
-      : run;
+  const isDeveloperOnly = DEVELOPER_ONLY_COMMANDS.has(String(name).toLowerCase()) ||
+    DEVELOPER_ONLY_COMMANDS.has(String(sourceName).toLowerCase());
+  const isAdultCommand = String(category).toLowerCase() === 'adult' ||
+    String(metadata.__legacyCategory || '').trim().toLowerCase() === 'adult menu';
+
+  const protectedRun = async (context) => {
+    if (isDeveloperOnly) {
+      return developerGuard(context, () => run(context));
+    }
+    if (isAdultCommand) {
+      const { client, m } = context || {};
+      if (client && m) {
+        await sendInteractive(client, m,
+          '╭─❏ 「 18+ CONTENT WARNING 」\\n' +
+          '│ This command may return adult or sexually\\n' +
+          '│ explicit material. Adults only (18+).\\n' +
+          '│ Do not use if you are under 18.\\n' +
+          '╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
+        );
+      }
+    }
+    return run(context);
+  };
   commands[name] = protectedRun;
   totalCommands++;
 
