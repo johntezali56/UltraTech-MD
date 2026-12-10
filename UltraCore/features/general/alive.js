@@ -7,7 +7,7 @@ const __dirname = dirname(__filename);
 import { botname, config } from '../../configuration/settings.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
 import { sendHtmlView } from '../../libraries/WABuilder.js';
-import { getGreeting, getInspirationalMessage, translateOutgoingContent } from '../../libraries/language.js';
+import { getGreeting } from '../../libraries/language.js';
 
 const getTimeGreeting = () => {
   try { return getGreeting(); } catch {
@@ -22,7 +22,7 @@ const getTimeGreeting = () => {
 const escapeForScript = (value) => JSON.stringify(String(value ?? '')).replace(/</g, '\\u003c');
 const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 
-function createAliveApp({ bot, caption, uptimeSeconds }) {
+function createAliveApp({ bot, uptimeSeconds }) {
   return `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;min-height:100%;background:transparent;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#eef7ff}
 body{padding:12px}.card{max-width:360px;margin:auto;padding:16px;border-radius:20px;background:linear-gradient(145deg,#101b31,#172d45 55%,#17475a);box-shadow:0 8px 24px #0005;overflow:hidden}
@@ -31,7 +31,7 @@ h1{font-size:21px;margin:12px 0 2px;text-align:center}.sub{font-size:12px;color:
 #scene{display:block;width:100%;height:auto;border-radius:14px;background:linear-gradient(#102b43,#0b1a2b);touch-action:manipulation}
 .stats{display:flex;justify-content:space-between;gap:8px;margin:12px 0}.stat{flex:1;background:#ffffff10;padding:9px;border-radius:11px;text-align:center}.label{font-size:10px;color:#9eb5c9;letter-spacing:1px}.value{font-size:15px;font-weight:700;margin-top:3px}
 .actions{display:flex;gap:8px}.actions button{flex:1;border:1px solid #ffffff20;border-radius:12px;padding:10px 6px;background:#ffffff12;color:#fff;font-weight:700;font-size:12px}.actions button:active{transform:scale(.96);background:#2e7890}
-.note{font-size:11px;text-align:center;color:#a9bfd0;margin:10px 0 0}.message{white-space:pre-wrap;font-size:12px;line-height:1.55;color:#d6e7f5;border-top:1px solid #ffffff20;margin-top:12px;padding-top:11px}
+.note{font-size:11px;text-align:center;color:#a9bfd0;margin:10px 0 0}
 </style></head><body><main class="card">
 <div class="head"><div class="brand">__BOT_PLACEHOLDER__</div><div class="live">● ONLINE</div></div>
 <h1>🤖 I'M ALIVE</h1><p class="sub">Your bot is up and running</p>
@@ -83,7 +83,7 @@ document.getElementById('boost').onclick=()=>{boost=45;state.textContent='BOOSTE
 document.getElementById('reset').onclick=()=>{t=0;jump=0;boost=0;state.textContent='ACTIVE';document.getElementById('hint').textContent='Animation reset. Tap the robot to interact.'};
 requestAnimationFrame(draw);
 })();
-</script></body></html>`.replace('__BOT_PLACEHOLDER__', escapeHtml(bot)).replace('__CAPTION_PLACEHOLDER__', escapeForScript(caption)).replace('__UPTIME_PLACEHOLDER__', String(Math.max(0, Number(uptimeSeconds) || 0)));
+</script></body></html>`.replace('__BOT_PLACEHOLDER__', escapeHtml(bot)).replace('__UPTIME_PLACEHOLDER__', String(Math.max(0, Number(uptimeSeconds) || 0)));
 }
 
 export default {
@@ -96,26 +96,9 @@ export default {
 
     try {
       const uptimeSeconds = process.uptime();
-      const days = Math.floor(uptimeSeconds / 86400);
-      const hours = Math.floor((uptimeSeconds % 86400) / 3600);
-      const mins = Math.floor((uptimeSeconds % 3600) / 60);
-      const secs = Math.floor(uptimeSeconds % 60);
-      const uptimeStr = `${days}d ${hours}h ${mins}m ${secs}s`;
-      const name = m.pushName || m.name || 'there';
-      const greeting = getTimeGreeting();
-      const inspiration = getInspirationalMessage(config.timezone);
-      const baseCaption = `╭─❏ 「 I'M ALIVE 」\n│ ${greeting}, ${name}!\n│ I'm up and running.\n│ ✨ ${inspiration}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need help.\n╰───────────────`;
-      const translated = await translateOutgoingContent({ text: baseCaption });
-      const caption = translated?.text || baseCaption;
-
-      // Preserve the optional image attachment, then open the interactive status app.
-      if (pict && Buffer.isBuffer(pict)) {
-        await client.sendMessage(m.chat, { image: pict, caption });
-      }
 
       const html = createAliveApp({
         bot: botname || 'UltraTech-MD',
-        caption,
         uptimeSeconds
       });
       const sock = client.sock || client;
