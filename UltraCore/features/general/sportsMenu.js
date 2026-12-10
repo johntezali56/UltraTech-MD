@@ -28,7 +28,7 @@ export default {
     let menuText = await formatMenuHeader('SPORTS MENU', effectivePrefix);
 
     const { categories } = await getCommandCategories();
-    const commandFiles = categories.find(category => category.key === 'Sports Menu')?.commands || [];
+    const commandFiles = categories.find(category => category.key === 'Sports')?.commands || [];
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
     menuText += `│ \n│ Leagues: epl, laliga, seriea,\n│ bundesliga, ligue1, ucl, kpl, nba\n│ Example: .livescore kpl\n${await formatMenuFooter()}\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
