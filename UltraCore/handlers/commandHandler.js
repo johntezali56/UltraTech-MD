@@ -224,7 +224,7 @@ const LEGACY_ALIASES = Object.freeze({
 const CATEGORY_DIRECTORY_KEYS = Object.freeze({
   Community: 'Community', Admin: 'Admin', Settings: 'Settings', Cognitive: 'Cognitive',
   Internet: 'Internet', System: 'System', Toolkit: 'Toolkit', Vault: 'Vault',
-  Developer: 'Developer', Media: 'Media', Games: 'Games', Automation: 'Automation', Adult: 'Adult'
+  Developer: 'Developer', Media: 'Media', Games: 'Games', Sports: 'Sports', Automation: 'Automation', Adult: 'Adult'
 });
 
 
@@ -242,11 +242,17 @@ function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
   // Keep the first implementation if two plugin files export the same command,
   // but still expose it in the Adult category when an adult plugin declares it.
   if (commands[name]) {
-    if (isAdultCommand) {
-      const bucket = commandCategories.Adult || (commandCategories.Adult = []);
+    // Fallback feature modules may provide a newer category wrapper for an
+    // already-registered command. Keep the original handler/count, but include
+    // the command in that category's menu as well.
+    if (isAdultCommand || metadata.__addCategoryOnDuplicate === true) {
+      const targetCategory = isAdultCommand ? 'Adult' : category;
+      const bucket = commandCategories[targetCategory] || (commandCategories[targetCategory] = []);
       if (!bucket.includes(name)) bucket.push(name);
-      const legacyBucket = commandCategories['Adult Menu'] || (commandCategories['Adult Menu'] = []);
-      if (!legacyBucket.includes(name)) legacyBucket.push(name);
+      if (isAdultCommand) {
+        const legacyBucket = commandCategories['Adult Menu'] || (commandCategories['Adult Menu'] = []);
+        if (!legacyBucket.includes(name)) legacyBucket.push(name);
+      }
     }
     return;
   }
@@ -396,6 +402,38 @@ export const commandsReady = (async () => {
         }
       } catch (error) {
         console.log(`Failed to load fallback adult plugin ${entry}:`, error.message);
+      }
+    }
+  }
+
+  // Newer game and sports modules may exist under features/ while an
+  // older commands/ tree is still the primary loader source. Load those
+  // modules additively: existing handlers keep precedence, while genuinely
+  // new commands increase the unique command total and category menus update.
+  if (targetPath !== path.join(__dirname, '..', 'features')) {
+    for (const [directory, category] of [['games', 'Games'], ['sports', 'Sports']]) {
+      const fallbackPath = path.join(__dirname, '..', 'features', directory);
+      if (!fs.existsSync(fallbackPath)) continue;
+      const entries = fs.readdirSync(fallbackPath)
+        .filter(entry => entry.endsWith('.js'))
+        .sort((a, b) => a.localeCompare(b));
+      for (const entry of entries) {
+        const target = path.join(fallbackPath, entry);
+        try {
+          const result = await import(pathToFileURL(target).href);
+          const exported = result.default || result;
+          const registerFallback = item => {
+            if (item?.name && typeof item.run === 'function') {
+              registerCommand(item.name, item.run, { ...item, __addCategoryOnDuplicate: true }, category);
+            }
+          };
+          if (Array.isArray(exported)) exported.forEach(registerFallback);
+          else if (typeof exported === 'function') {
+            registerCommand(path.basename(entry, '.js'), exported, { __addCategoryOnDuplicate: true }, category);
+          } else registerFallback(exported);
+        } catch (error) {
+          console.log(`Failed to load fallback ${category.toLowerCase()} plugin ${entry}:`, error.message);
+        }
       }
     }
   }
