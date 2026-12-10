@@ -10,7 +10,7 @@ import axios from 'axios';
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
-import { ButtonV2 } from '@whiskeysockets/baileys';
+import { ButtonV2, prepareWAMessageMedia } from '@whiskeysockets/baileys';
 
 const execAsync = promisify(exec);
 const fmt = (msg) => `╭─❏ 「 UPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
@@ -25,7 +25,10 @@ async function sendUpdateButtons(client, chat, text, prefix = '.') {
     try { if (fs.existsSync(imagePath)) image = fs.readFileSync(imagePath); } catch {}
     const buttons = new ButtonV2(client);
     buttons.setBody(text).setFooter('Choose when to install');
-    if (image) buttons.setThumbnail(image);
+    if (image) {
+        const preparedImage = await prepareWAMessageMedia({ image }, { upload: client.waUploadToServer });
+        buttons.setMedia({ headerType: 4, imageMessage: preparedImage.imageMessage });
+    }
     buttons.addButton('⚡ 𝐔𝐏𝐃𝐀𝐓𝐄 𝐍𝐎𝐖', `${prefix}updatenow`)
         .addButton('𝐋𝐀𝐓𝐄𝐑 / 𝐂𝐀𝐍𝐂𝐄𝐋', `${prefix}updatelater`);
     return buttons.send(chat, { userJid: client.user?.id || '' });
