@@ -6,7 +6,7 @@ import { sendInteractive } from '../../libraries/sendInteractive.js';
 import { config } from '../../configuration/settings.js';
 import { DateTime } from 'luxon';
 import { fileURLToPath } from 'url';
-import { getMenuFont, transformMenuText, getMenuStyle, MENU_CATEGORY_ORDER, MENU_CATEGORY_DETAILS } from '../../libraries/menuCommands.js';
+import { getMenuFont, transformMenuText, getMenuStyle, formatMenuTitle, MENU_CATEGORY_ORDER, MENU_CATEGORY_DETAILS } from '../../libraries/menuCommands.js';
 
 const getTimeGreeting = () => {
   try { return getGreeting(); } catch {
@@ -76,7 +76,7 @@ export default {
     }).join('\n');
 
     const menuText =
-      `${style.header} ✦ *${transformMenuText('ULTRATECH-MD', font.key)}* 〕━━━╮\n` +
+      `*${await formatMenuTitle(transformMenuText('ULTRATECH-MD', font.key))}*\n` +
       `│ ${greeting}, @${userTag}\n` +
       `│ 👤 *User:* @${userTag}\n` +
       `│ 📳 *Mode:* ${mode || 'private'}\n` +
@@ -85,7 +85,7 @@ export default {
       `│ ⏱️ *Uptime:* ${getOnlineDuration()}\n` +
       `│ 🕒 *Time:* ${getBotTime()}\n` +
       `${style.footer}\n\n` +
-      `${style.header} *${transformMenuText('MAIN CATEGORIES', font.key)}* 〕━━━╮\n` +
+      `*${await formatMenuTitle(transformMenuText('MAIN CATEGORIES', font.key))}*\n` +
       `${categories}\n` +
       `${style.footer}\n\n` +
       `_UltraTech-MD · v1.4.0_`;
