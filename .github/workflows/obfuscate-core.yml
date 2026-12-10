@@ -1,0 +1,101 @@
+name: Obfuscate core runtime
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/obfuscate-core.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ultratech-core-obfuscation
+  cancel-in-progress: false
+
+jobs:
+  obfuscate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Obfuscate selected runtime files
+        shell: bash
+        run: |
+          set -euo pipefail
+          files=(
+            "UltraCore/engine.js"
+            "UltraCore/handlers/commandHandler.js"
+            "UltraCore/handlers/connectionHandler.js"
+            "UltraCore/handlers/eventHandler.js"
+            "UltraCore/handlers/smsg.js"
+            "UltraCore/runtime/ultratech.js"
+            "UltraCore/runtime-features/ultratechai.js"
+            "UltraCore/runtime-features/toxicai.js"
+          )
+          for file in "${files[@]}"; do
+            tmp="${file}.obfuscated.tmp"
+            npx --yes --package=javascript-obfuscator@5.9.0 javascript-obfuscator "$file" \
+              --output "$tmp" \
+              --target node \
+              --compact true \
+              --control-flow-flattening false \
+              --dead-code-injection false \
+              --string-array true \
+              --string-array-encoding base64 \
+              --string-array-threshold 0.35 \
+              --rename-globals false \
+              --identifier-names-generator hexadecimal \
+              --self-defending false \
+              --simplify true
+            mv "$tmp" "$file"
+          done
+
+      - name: Validate JavaScript syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in \
+            UltraCore/engine.js \
+            UltraCore/handlers/commandHandler.js \
+            UltraCore/handlers/connectionHandler.js \
+            UltraCore/handlers/eventHandler.js \
+            UltraCore/handlers/smsg.js \
+            UltraCore/runtime/ultratech.js \
+            UltraCore/runtime-features/ultratechai.js \
+            UltraCore/runtime-features/toxicai.js
+          do
+            node --check "$file"
+          done
+
+      - name: Commit obfuscated runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add \
+            UltraCore/engine.js \
+            UltraCore/handlers/commandHandler.js \
+            UltraCore/handlers/connectionHandler.js \
+            UltraCore/handlers/eventHandler.js \
+            UltraCore/handlers/smsg.js \
+            UltraCore/runtime/ultratech.js \
+            UltraCore/runtime-features/ultratechai.js \
+            UltraCore/runtime-features/toxicai.js
+          if git diff --cached --quiet; then
+            echo "No obfuscation changes to commit."
+            exit 0
+          fi
+          git commit -m "Obfuscate selected UltraTech core runtime files"
+          git push origin HEAD:main
