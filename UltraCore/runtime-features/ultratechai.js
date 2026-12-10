@@ -993,11 +993,7 @@ export default async (context) => {
         await client.sendMessage(m.chat, { text: boxWrap(finalReply, 'TECHAI') }, { quoted: m });
         try { await client.sendPresenceUpdate('paused', m.chat); } catch {}
         if (imageUploadedUrl) {
-            await client.sendMessage(m.chat, {
-                text: `╭─❏ 「 IMAGE UPLOADED」
-│
-│ 🔗 ${imageUploadedUrl}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
-            });
+            await client.sendMessage(m.chat, { text: `Image uploaded: ${imageUploadedUrl}` });
         }
         try { await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }); } catch {}
 
