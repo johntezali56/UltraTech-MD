@@ -59,7 +59,7 @@ Groq-powered commands require `GROQ_KEY_1` (or `GROQ_API_KEY`). The private `.ul
 
 Set `SESSION` to the complete supported session bundle if you already have one. Otherwise, leave it blank only if you intend to pair using the bot's supported pairing flow. Do not paste session data, API keys, or passwords into GitHub issues or commit them to the repository.
 
-Use `env/.env.example` as the variable reference. At minimum, configure the WhatsApp owner number (`NUMBER`) and the session/pairing settings required by your deployment. Environment variables configured in the host dashboard should be used instead of uploading a private `.env` file.
+Use `env/.env.example` as the variable reference. The menu-font selector accepts either its name or its list number (for example, `.menutheme 3` selects **Bold Italic**); `.menutheme list` shows the numbered list and `.menutheme reset` restores Bold Serif. This setting does not change `.menustyle`. At minimum, configure the WhatsApp owner number (`NUMBER`) and the session/pairing settings required by your deployment. Environment variables configured in the host dashboard should be used instead of uploading a private `.env` file.
 
 ## Hosting installation guides
 
@@ -132,6 +132,63 @@ Adjust the exposed port to match your configured `PORT`, and mount any other run
 5. Add the required environment variables from `env/.env.example`.
 6. Enable persistent storage for `Session/` and other runtime data.
 7. Ensure the host allows long-running processes, outbound WhatsApp connectivity, required native dependencies, and a single active instance per WhatsApp account.
+
+
+## Pairing website
+
+Open the pairing page exposed by your running bot host at **`https://YOUR-BOT-HOST/pair`** (replace the host with your deployed bot's domain and use the port/path configured by your host). The bot's pairing route is served by the application; it is not a separate public domain in this repository. Complete pairing, then keep the generated session private. Never paste session credentials into chat or commit them.
+
+## Source and forks
+
+- **UltraTech-MD:** https://github.com/johntezali56/UltraTech-MD
+- **Baileys fork used by this bot:** https://github.com/xhclintohn/Baileys/tree/test
+
+## Deployment platforms
+
+All deployments need Node.js **22.5+**, npm, a continuously running Node process, outbound WhatsApp connectivity, and persistent storage for `Session/` and runtime databases. Add values from `env/.env.example` as private environment variables. Do not run multiple replicas against one WhatsApp session.
+
+| Host | Icon | Install / build | Start | Important requirement |
+|---|---|---|---|---|
+| **KataBump** | 🟦 | `npm install` | `npm start` | Node.js 22.5+, persistent project/session storage, outbound connections |
+| **Railway** | 🚂 | `npm install` | `npm start` | Attach a persistent volume for `Session/`; use one replica |
+| **Render** | 🟣 | `npm install` | `npm start` | Paid persistent disk recommended; free instances may sleep |
+| **Heroku** | 🟪 | Buildpacks / `npm install` | `npm start` (Procfile) | Dyno filesystem is ephemeral; configure durable external storage before pairing |
+| **Ubuntu VPS** | 🐧 | `npm install` | `npm start` (PM2/systemd recommended) | Node.js 22.5+, persistent disk, FFmpeg for applicable media tools |
+| **Docker** | 🐳 | `docker build -t ultratech-md .` | `docker run` with persistent volume | Mount `/app/Session` and expose the configured `PORT` |
+
+### Termux installation (Android)
+
+1. Install **Termux** from F-Droid or the official Termux GitHub releases (avoid outdated Play Store builds).
+2. Open Termux and update packages:
+   ```bash
+   pkg update && pkg upgrade -y
+   pkg install nodejs-lts git python make clang ffmpeg -y
+   ```
+3. Clone the repository and enter it:
+   ```bash
+   git clone https://github.com/johntezali56/UltraTech-MD.git
+   cd UltraTech-MD
+   ```
+4. Install Node dependencies:
+   ```bash
+   npm install
+   ```
+5. Create your private config from the template and edit it:
+   ```bash
+   cp env/.env.example env/.env
+   nano env/.env
+   ```
+6. Start the bot:
+   ```bash
+   npm start
+   ```
+
+Keep Termux open and prevent Android battery optimization from stopping it. Termux is suitable for testing/personal use; Android background restrictions and device sleep can interrupt a 24/7 bot.
+
+## Contact and support
+
+- **Project / issue tracker:** https://github.com/johntezali56/UltraTech-MD/issues
+- **Maintainer profile:** https://github.com/johntezali56
 
 ## Configuration and privacy
 
