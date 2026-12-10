@@ -2,7 +2,7 @@ import { sendInteractive } from '../../libraries/sendInteractive.js';
 import { cypherxDownload, cleanFilename } from '../../libraries/cypherxDownloader.js';
 
 const platforms = [
-  'instagram', 'facebook', 'tiktok', 'twitter', 'pinterest', 'reddit',
+  'instagram', 'facebook', 'tiktok', 'twitter', 'pinterest', 'reddit', 'audiomack', 'mega',
   'soundcloud', 'spotify', 'bandcamp', 'vimeo', 'dailymotion', 'bilibili',
   'rumble', 'okru', 'rutube', 'patreon', 'twitch', 'kick', 'snapchat',
   'streamable', 'loom', 'weverse', 'tumblr', 'imgur', 'archiveorg',
