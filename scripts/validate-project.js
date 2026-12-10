@@ -8,7 +8,7 @@ const warnings = [];
 const check = (condition, message) => condition ? null : errors.push(message);
 
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
-check(pkg.version === '1.3.6', `Expected package version 1.3.6, found ${pkg.version}`);
+check(pkg.version === '1.4.2', `Expected package version 1.4.2, found ${pkg.version}`);
 check(String(pkg.engines?.node || '').includes('22.5'), 'Node engine must require 22.5+ for the built-in SQLite auth store.');
 for (const file of ['index.js', 'bootstrap.js', 'UltraCore/engine.js']) {
   check(fs.existsSync(path.join(root, file)), `Missing startup file: ${file}`);
