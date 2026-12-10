@@ -248,14 +248,14 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null, progres
 
 export default {
     name: 'update',
-    aliases: ['botupdate', 'selfupdate', 'checkupdate', 'upd'],
+    aliases: ['botupdate', 'selfupdate', 'checkupdate', 'upd', 'updatenow', 'updatelater'],
     description: 'Update UltraTech-MD and Baileys — checks versions, commits, and changed files (.update check / .update force / .update baileys)',
     run: async (context) => {
         await publicUpdateGuard(context, async () => {
             const { client, m, args, prefix = '.' } = context;
             const root = process.cwd();
             const opts = { cwd: root, timeout: 300000, maxBuffer: 1024 * 1024 * 20 };
-            const sub = (args?.[0] || '').toLowerCase();
+            const sub = (args?.[0] || (context.command === 'updatenow' ? 'now' : context.command === 'updatelater' ? 'later' : '')).toLowerCase();
             const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : ['now', 'updatenow'].includes(sub) ? 'now' : ['later', 'updatelater'].includes(sub) ? 'later' : 'update';
             client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
             if (mode === 'later') return sendInteractive(client, m, fmt('Update cancelled. No files were changed.'));
