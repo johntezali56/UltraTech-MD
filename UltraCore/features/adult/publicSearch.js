@@ -81,7 +81,7 @@ async function runVideoSearch(context, site) {
 const commands = [
   { name: 'googleimg', aliases: ['gimg'], description: 'Search and send Google Images results', run: c => runImage(c, 'google', 'GOOGLE IMAGES') },
   { name: 'bingimg', aliases: ['bimg'], description: 'Search and send Bing Images results', run: c => runImage(c, 'bing', 'BING IMAGES') },
-  { name: 'pinterest', aliases: ['pinsearch'], description: 'Search Pinterest images', run: c => runImage(c, 'pinterest', 'PINTEREST') },
+  { name: 'pinsearch', aliases: ['pinterestsearch'], description: 'Search Pinterest images', run: c => runImage(c, 'pinterest', 'PINTEREST') },
   { name: 'pornpics', description: 'Search PornPics image results (18+)', run: c => runAdultImages(c, 'pornpics') },
   { name: 'imagefap', description: 'Search ImageFap image results (18+)', run: c => runAdultImages(c, 'imagefap') },
   { name: 'erome', description: 'Search Erome image results (18+)', run: c => runAdultImages(c, 'erome') },
