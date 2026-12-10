@@ -37,7 +37,7 @@ async function runAdultImages(context, site) {
   if (!query) return sendInteractive(client, m, frame(site.toUpperCase(), ['Enter a search phrase.', `Example: .${site} search term`]));
   await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
   try {
-    const result = await searchAdultImageSite(site, query, 4);
+    const result = await searchAdultImageSite(site, query, 5);
     if (result.mode === 'links') {
       const lines = result.items.map((item, i) => `${i + 1}. ${item.title}\n${item.url}`);
       await sendInteractive(client, m, frame(result.label, ['Image results were blocked by the image provider.', ...lines]));
