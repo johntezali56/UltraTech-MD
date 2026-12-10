@@ -210,23 +210,6 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
         throw new Error('Downloaded release is incomplete: package.json or index.js is missing. Nothing was applied.');
     }
 
-    const rollbackDir = path.join('/tmp', `.ultratech_rollback_${path.basename(root)}`);
-    fs.rmSync(rollbackDir, { recursive: true, force: true });
-    fs.cpSync(root, rollbackDir, {
-        recursive: true, force: true,
-        filter: (src) => {
-            const rel = path.relative(root, src);
-            if (!rel) return true;
-            const normalizedRel = rel.split(path.sep).join('/');
-            const top = rel.split(path.sep)[0];
-            if (top === '.git' || top === 'node_modules' || top === '.ultratech_update' || top === '.ultratech_update.zip' || top === '.ultratech_commit') return false;
-            if (normalizedRel === 'env/.env' || normalizedRel.startsWith('env/user-settings/')) return false;
-            if (top === 'Session' || top === 'session' || top === 'auth') return false;
-            if (rel.endsWith('.session') || (top === 'database' && rel.endsWith('.db'))) return false;
-            return true;
-        }
-    });
-
     try {
         fs.cpSync(srcDir, root, {
             recursive: true, force: true,
@@ -245,14 +228,6 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
         if (dependenciesChanged(oldPkg, newPkg)) {
             await installDependenciesPreservingBaileys(root, opts);
         }
-    } catch (applyError) {
-        try {
-            fs.cpSync(rollbackDir, root, { recursive: true, force: true });
-            try { await installDependenciesPreservingBaileys(root, opts); } catch {}
-        } catch (rollbackError) {
-            throw new Error('Update failed and automatic rollback also failed: ' + String(rollbackError.message || rollbackError).split('\n')[0]);
-        }
-        throw new Error('Update failed; previous source snapshot restored: ' + String(applyError.message || applyError).split('\n')[0]);
     } finally {
         fs.rmSync(zipPath, { force: true });
         fs.rmSync(exRoot, { recursive: true, force: true });
