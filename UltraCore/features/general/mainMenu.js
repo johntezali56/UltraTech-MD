@@ -72,7 +72,7 @@ export default {
     const userTag = m.sender.split('@')[0].split(':')[0];
     const categories = MENU_CATEGORY_ORDER.map(key => {
       const item = MENU_CATEGORY_DETAILS[key];
-      return `│ ${item.emoji} ${style.bullet} *${transformMenuText(item.label, font.key)}*  ·  ${prefix}${item.command}`;
+      return `│ ${item.emoji} ${style.bullet} *${transformMenuText(item.label, font.key)}*`;
     }).join('\n');
 
     const menuText =
@@ -88,11 +88,11 @@ export default {
       `${style.header} *${transformMenuText('MAIN CATEGORIES', font.key)}* 〕━━━╮\n` +
       `${categories}\n` +
       `${style.footer}\n\n` +
-      `_UltraTech-MD · v1.3.6_`;
+      `_UltraTech-MD · v1.4.0_`;
 
     try {
       const button = new ButtonV2(client);
-      button.setBody(menuText).setFooter('> ULTRATECH-MD · v1.3.6');
+      button.setBody(menuText).setFooter('> ULTRATECH-MD · v1.4.0');
       if (image) button.setThumbnail(image);
       button.addButton('👥 Community', `${prefix}groups`)
         .addButton('🛡️ Admin', `${prefix}owner`)
