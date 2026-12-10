@@ -8,6 +8,21 @@ import { DateTime } from 'luxon';
 import { fileURLToPath } from 'url';
 import { getMenuFont, transformMenuText, getMenuStyle, formatMenuTitle, MENU_CATEGORY_ORDER, MENU_CATEGORY_DETAILS } from '../../libraries/menuCommands.js';
 
+const getBotVersion = () => {
+  const moduleDir = path.dirname(fileURLToPath(import.meta.url));
+  for (const candidate of [
+    path.resolve(process.cwd(), 'package.json'),
+    path.resolve(moduleDir, '../../..', 'package.json')
+  ]) {
+    try {
+      const version = JSON.parse(fs.readFileSync(candidate, 'utf8')).version;
+      if (version) return String(version);
+    } catch {}
+  }
+  return 'unknown';
+};
+const BOT_VERSION = getBotVersion();
+
 const getTimeGreeting = () => {
   try { return getGreeting(); } catch {
     const hour = new Date().getHours();
@@ -88,11 +103,11 @@ export default {
       `*${await formatMenuTitle(transformMenuText('MAIN CATEGORIES', font.key))}*\n` +
       `${categories}\n` +
       `${style.footer}\n\n` +
-      `_UltraTech-MD · v1.4.0_`;
+      `_UltraTech-MD · v${BOT_VERSION}_`;
 
     try {
       const button = new ButtonV2(client);
-      button.setBody(menuText).setFooter('> ULTRATECH-MD · v1.4.0');
+      button.setBody(menuText).setFooter(`> ULTRATECH-MD · v${BOT_VERSION}`);
       if (image) button.setThumbnail(image);
       button.addButton('👥 Community', `${prefix}groups`)
         .addButton('🛡️ Admin', `${prefix}owner`)
