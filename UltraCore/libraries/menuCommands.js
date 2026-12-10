@@ -117,7 +117,7 @@ export async function formatCommandList(commands, options = {}) {
   const { prefix = '' } = options;
   const lines = (commands || []).map(command => {
     const name = transformMenuText(command, font.key);
-    return style.id === 11 ? `✦ ⛓ ▣ ${prefix}${name}` : `│ ✦ ${style.bullet} ${prefix}${name}`;
+    return `│ ${style.bullet} ${prefix}${name}`;
   });
   return lines.join('\n');
 }
