@@ -22,20 +22,44 @@ export const MENU_CATEGORY_DETAILS = {
   Adult: { label: 'Adult', emoji: '🔞', command: 'adult' }
 };
 
-const MENU_THEMES = {
-  emerald: { name: 'Emerald', emoji: '💚', top: '╭━━━〔', bottom: '╰━━━━━━━━━━━━━━━━━━━━╯', divider: '━━━━━━━━━━━━━━━━━━━━' },
-  ocean: { name: 'Ocean', emoji: '💠', top: '╭━━━〔', bottom: '╰━━━━━━━━━━━━━━━━━━━━╯', divider: '━━━━━━━━━━━━━━━━━━━━' },
-  violet: { name: 'Violet', emoji: '💜', top: '╭━━━〔', bottom: '╰━━━━━━━━━━━━━━━━━━━━╯', divider: '━━━━━━━━━━━━━━━━━━━━' },
-  crimson: { name: 'Crimson', emoji: '❤️', top: '╭━━━〔', bottom: '╰━━━━━━━━━━━━━━━━━━━━╯', divider: '━━━━━━━━━━━━━━━━━━━━' },
-  amber: { name: 'Amber', emoji: '🧡', top: '╭━━━〔', bottom: '╰━━━━━━━━━━━━━━━━━━━━╯', divider: '━━━━━━━━━━━━━━━━━━━━' }
+const DEFAULT_MENU_FONT = 'boldserif';
+const MENU_FONTS = {
+  boldserif: { name: 'Bold Serif', upper: 0x1D400, lower: 0x1D41A },
+  italicserif: { name: 'Italic Serif', upper: 0x1D434, lower: 0x1D44E, exceptions: { h: 'ℎ' } },
+  bolditalic: { name: 'Bold Italic', upper: 0x1D468, lower: 0x1D482 },
+  gothicbold: { name: 'Gothic Bold', upper: 0x1D56C, lower: 0x1D586 },
+  negativecircle: { name: 'Negative Circle', negative: true },
+  fullwidth: { name: 'Fullwidth', upper: 0xFF21, lower: 0xFF41 },
+  subscript: { name: 'Subscript', map: { a:'ₐ',e:'ₑ',h:'ₕ',i:'ᵢ',j:'ⱼ',k:'ₖ',l:'ₗ',m:'ₘ',n:'ₙ',o:'ₒ',p:'ₚ',r:'ᵣ',s:'ₛ',t:'ₜ',u:'ᵤ',v:'ᵥ',x:'ₓ',c:'꜀',A:'ₐ',E:'ₑ',H:'ₕ',I:'ᵢ',J:'ⱼ',K:'ₖ',L:'ₗ',M:'ₘ',N:'ₙ',O:'ₒ',P:'ₚ',R:'ᵣ',S:'ₛ',T:'ₜ',U:'ᵤ',V:'ᵥ',X:'ₓ' } },
+  gothicframe: { name: 'Gothic Frame', upper: 0x1D504, lower: 0x1D51E, frame: 'gothic', exceptions: { C:'ℭ',H:'ℌ',I:'ℑ',R:'ℜ',Z:'ℨ',e:'ℯ',i:'ⅈ',j:'ⅉ' } },
+  starframe: { name: 'Star Frame', frame: 'star' },
+  minimal: { name: 'Minimal', lowerOnly: true }
 };
-
-export async function getMenuTheme() {
-  const settings = await getSettings();
-  const key = String(settings.menuTheme || 'emerald').toLowerCase();
-  return { key: MENU_THEMES[key] ? key : 'emerald', ...MENU_THEMES[MENU_THEMES[key] ? key : 'emerald'] };
+const NEGATIVE_CIRCLE = Object.fromEntries([...`ABCDEFGHIJKLMNOPQRSTUVWXYZ`].map((letter, i) => [letter, String.fromCodePoint(0x1F170 + i)]));
+export function transformMenuText(value, fontKey) {
+  const key = MENU_FONTS[fontKey] ? fontKey : DEFAULT_MENU_FONT;
+  const font = MENU_FONTS[key], text = String(value ?? '');
+  if (key === 'minimal') return text.toLowerCase();
+  if (font.frame === 'star') return `✦ ${text} ✦`;
+  const converted = [...text].map(char => {
+    if (font.negative) return NEGATIVE_CIRCLE[char.toUpperCase()] || char;
+    if (font.map?.[char]) return font.map[char];
+    if (font.exceptions?.[char]) return font.exceptions[char];
+    const code = char.charCodeAt(0);
+    if (code >= 65 && code <= 90 && font.upper) return String.fromCodePoint(font.upper + code - 65);
+    if (code >= 97 && code <= 122 && font.lower) return String.fromCodePoint(font.lower + code - 97);
+    if (key === 'fullwidth' && char === '-') return '－';
+    return char;
+  }).join('');
+  return font.frame === 'gothic' ? `《${converted}》` : converted;
 }
-
+export async function getMenuFont() {
+  const settings = await getSettings();
+  const key = String(settings.menuTheme || DEFAULT_MENU_FONT).toLowerCase();
+  return { key: MENU_FONTS[key] ? key : DEFAULT_MENU_FONT, name: MENU_FONTS[MENU_FONTS[key] ? key : DEFAULT_MENU_FONT].name };
+}
+export async function formatMenuLabel(value) { const font = await getMenuFont(); return transformMenuText(value, font.key); }
+export async function getMenuTheme() { const font = await getMenuFont(); return { key: font.key, name: font.name, emoji: '✦' }; }
 export async function getCommandCategories() {
   await commandsReady;
   const categories = MENU_CATEGORY_ORDER
@@ -85,11 +109,11 @@ export async function getMenuStyle() {
 
 export async function formatCommandList(commands, options = {}) {
   const style = await getMenuStyle();
-  const theme = await getMenuTheme();
-  const { prefix = '', fancy = false } = options;
+  const font = await getMenuFont();
+  const { prefix = '' } = options;
   const lines = (commands || []).map(command => {
-    const name = fancy ? command : command;
-    return style.id === 11 ? `${theme.emoji} ⛓ ▣ ${prefix}${name}` : `│ ${theme.emoji} ${style.bullet} ${prefix}${name}`;
+    const name = transformMenuText(command, font.key);
+    return style.id === 11 ? `✦ ⛓ ▣ ${prefix}${name}` : `│ ✦ ${style.bullet} ${prefix}${name}`;
   });
   return lines.join('\n');
 }
