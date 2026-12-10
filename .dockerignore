@@ -1,0 +1,26 @@
+# Git metadata and local dependencies
+.git
+.github
+node_modules
+npm-debug.log*
+
+# Never include private configuration or credentials
+.env
+.env.*
+env/.env
+env/user-settings/*.local.*
+UltraCore/techai.local.js
+
+# WhatsApp sessions and local runtime state
+Session
+Session-backup-before-sqlite
+session
+*.db
+store.json
+.bot.lock
+.supervisor.lock
+
+# Local logs and temporary files
+*.log
+tmp
+temp
