@@ -9,7 +9,8 @@ const IMAGE_ENDPOINTS = Object.freeze({
 const VIDEO_SITES = Object.freeze({
   redtube: { label: 'REDTUBE', host: 'redtube.com' },
   youporn: { label: 'YOUPORN', host: 'youporn.com' },
-  xhamster: { label: 'XHAMSTER', host: 'xhamster.com' }
+  xhamster: { label: 'XHAMSTER', host: 'xhamster.com' },
+  redgifs: { label: 'REDGIFS', host: 'redgifs.com' }
 });
 
 const ADULT_IMAGE_SITES = Object.freeze({
@@ -17,7 +18,6 @@ const ADULT_IMAGE_SITES = Object.freeze({
   imagefap: { label: 'IMAGEFAP', host: 'imagefap.com' },
   erome: { label: 'EROME', host: 'erome.com' },
   sexcom: { label: 'SEX.COM', host: 'sex.com' },
-  redgifs: { label: 'REDDGIFS', host: 'redgifs.com' },
   pornhub: { label: 'PORNHUB', host: 'pornhub.com' }
 });
 
