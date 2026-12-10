@@ -127,7 +127,7 @@ function decodeXmlText(value) {
     return String(value || '')
         .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
         .replace(/&quot;/g, '"').replace(/&apos;/g, "'")
-        .replace(/&#(\\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+        .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
         .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 
@@ -140,11 +140,11 @@ function extractFileText(buffer, fileName) {
             const entry = zip.getEntry('word/document.xml');
             if (!entry) return '[DOCX file received, but its document text could not be extracted.]';
             const xml = entry.getData().toString('utf8')
-                .replace(/<w:tab[^>]*\\/>/g, '\\t')
-                .replace(/<w:br[^>]*\\/>/g, '\\n')
-                .replace(/<\\/w:p>/g, '\\n')
+                .replace(/<w:tab[^>]*\/>/g, '\t')
+                .replace(/<w:br[^>]*\/>/g, '\n')
+                .replace(/<\/w:p>/g, '\n')
                 .replace(/<[^>]+>/g, ' ');
-            return decodeXmlText(xml).replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n').trim().slice(0, 24000);
+            return decodeXmlText(xml).replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim().slice(0, 24000);
         } catch {
             return '[DOCX file received, but it could not be unpacked.]';
         }
@@ -153,11 +153,11 @@ function extractFileText(buffer, fileName) {
         return '[PDF file received. This build can identify the PDF but does not yet extract PDF page text. Ask the user for a text export or a screenshot of the relevant page.]';
     }
     const text = buffer.toString('utf8');
-    const nulls = (text.match(/\\u0000/g) || []).length;
+    const nulls = (text.match(/\u0000/g) || []).length;
     if (nulls / Math.max(1, text.length) > 0.005) {
         return '[Binary attachment received. Its bytes are not readable as plain text.]';
     }
-    return text.replace(/\\r\\n/g, '\\n').slice(0, 24000);
+    return text.replace(/\r\n/g, '\n').slice(0, 24000);
 }
 
 async function searchWeb(query) {
@@ -182,7 +182,7 @@ async function searchWeb(query) {
             if (title && url) results.push({ title, url, snippet });
         });
         if (!results.length) return 'No search results were returned. Try a more specific query.';
-        return results.map((r, i) => `${i + 1}. ${r.title}\\n${r.snippet || 'No summary available.'}\\n${r.url}`).join('\\n\\n');
+        return results.map((r, i) => `${i + 1}. ${r.title}\n${r.snippet || 'No summary available.'}\n${r.url}`).join('\n\n');
     } catch (error) {
         return 'Web search failed: ' + (error?.message || 'network error');
     }
@@ -190,7 +190,7 @@ async function searchWeb(query) {
 
 function buildSystemPrompt(lastRepo) {
     const repoCtx = lastRepo
-        ? `\\nCurrent working repository: "${lastRepo}". Resolve references such as "that repo" or "the same project" to this repository unless the user says otherwise.`
+        ? `\nCurrent working repository: "${lastRepo}". Resolve references such as "that repo" or "the same project" to this repository unless the user says otherwise.`
         : '';
     return `You are TechAI, a capable personal AI developer assistant working only for the authorized UltraTech-MD developer.
 
@@ -345,7 +345,7 @@ export default async (context) => {
             if (fileBuffer?.length) {
                 const fileName = activeDocument.fileName || activeDocument.filename || 'uploaded-file';
                 const extracted = extractFileText(fileBuffer, fileName);
-                documentContext = `Uploaded file: ${fileName}\\nExtracted content:\\n${extracted}`;
+                documentContext = `Uploaded file: ${fileName}\nExtracted content:\n${extracted}`;
             } else {
                 documentContext = 'The user attached a file, but the file bytes could not be downloaded.';
             }
