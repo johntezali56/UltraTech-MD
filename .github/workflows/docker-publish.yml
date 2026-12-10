@@ -1,4 +1,5 @@
 name: Publish UltraTech-MD Docker Image
+# Re-run publishing after Docker dependency URL fix
 
 on:
   push:
