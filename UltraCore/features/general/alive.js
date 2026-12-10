@@ -39,12 +39,10 @@ h1{font-size:21px;margin:12px 0 2px;text-align:center}.sub{font-size:12px;color:
 <div class="stats"><div class="stat"><div class="label">STATUS</div><div class="value" id="state">ACTIVE</div></div><div class="stat"><div class="label">UPTIME</div><div class="value" id="uptime">0d 0h 0m 0s</div></div></div>
 <div class="actions"><button id="wave">👋 WAVE</button><button id="boost">⚡ BOOST</button><button id="reset">↻ RESET</button></div>
 <p class="note" id="hint">Tap the robot or use the controls to interact.</p>
-<div class="message" id="caption"></div>
 </main><script>
 (function(){
 const c=document.getElementById('scene'),ctx=c.getContext('2d'),state=document.getElementById('state');
-const caption=__CAPTION_PLACEHOLDER__,startUptime=__UPTIME_PLACEHOLDER__;
-document.getElementById('caption').textContent=caption;
+const startUptime=__UPTIME_PLACEHOLDER__;
 let t=0,boost=0,waveUntil=0,jump=0,last=performance.now();
 const stars=Array.from({length:32},(_,i)=>({x:(i*47+13)%328,y:(i*29+9)%100,r:(i%3)+.6}));
 function format(sec){sec=Math.floor(sec);return Math.floor(sec/86400)+'d '+Math.floor(sec%86400/3600)+'h '+Math.floor(sec%3600/60)+'m '+sec%60+'s'}
