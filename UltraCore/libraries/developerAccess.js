@@ -30,7 +30,7 @@ export async function developerGuard(context, next) {
   const { m } = context;
   if (!(await isAuthorizedDeveloper(m, context?.client))) {
     console.warn('[SECURITY] Unauthorized developer command attempt:', String(context?.commandName || context?.command || 'developer command'));
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\\n│ This is a private UltraTech-MD developer command.\\n╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ This is a private UltraTech-MD developer command.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
   return next();
@@ -44,7 +44,7 @@ let publicRestartAt = 0;
 export async function publicUpdateGuard(context, next) {
   const { m, Owner } = context;
   if (!Owner) {
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\\n│ Update controls are reserved for the bot owner.\\n╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ Update controls are reserved for the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
   if (publicUpdateInProgress) {
@@ -62,7 +62,7 @@ export async function publicUpdateGuard(context, next) {
 export async function publicRestartGuard(context, next) {
   const { m, args = [], Owner } = context;
   if (!Owner) {
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\\n│ Restart controls are reserved for the bot owner.\\n╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ Restart controls are reserved for the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
   if (String(args?.[0] || '').toLowerCase() !== 'confirm') {
