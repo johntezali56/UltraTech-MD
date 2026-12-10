@@ -93,7 +93,7 @@ const state=document.getElementById('state'),hint=document.getElementById('hint'
 const startUptime=__UPTIME__,snapshot=__SNAPSHOT__;
 const compliments=['You make this chat a little brighter. ✨','Keep going. You are doing better than you think. 💙','A little progress is still progress.','You have excellent timing — I just woke up!','Stay curious. Stay awesome.'];
 let t=0,boost=0,jump=0,tilt=0,waveUntil=0,blink=0,blinkAt=90+Math.random()*100;
-let mood='friendly',powered=true,boot=0,easter=0,last=performance.now(),lastTap=0;
+let mood='friendly',autoMood=true,autoMoodIndex=0,nextMoodAt=performance.now()+14000,powered=true,boot=0,easter=0,last=performance.now(),lastTap=0;
 const stars=Array.from({length:42},(_,i)=>({x:(i*71+17)%340,y:(i*37+11)%190,r:.5+(i%3)*.45}));
 function format(sec){sec=Math.floor(sec);return Math.floor(sec/86400)+'d '+Math.floor(sec%86400/3600)+'h '+Math.floor(sec%3600/60)+'m '+sec%60+'s'}
 function setMood(next){if(next==='auto'){autoMood=true;autoMoodIndex=0;mood='friendly';nextMoodAt=performance.now()+14000;hint.textContent='Auto personality is on. I’ll change expressions from time to time.'}else{autoMood=false;mood=next;hint.textContent='Mood set to '+mood+'. Still here for you.'}document.querySelectorAll('[data-mood]').forEach(b=>b.classList.toggle('active',b.dataset.mood===(autoMood?'auto':mood)))}
