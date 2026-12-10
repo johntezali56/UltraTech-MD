@@ -6,7 +6,7 @@ import { sendInteractive } from '../../libraries/sendInteractive.js';
 import { config } from '../../configuration/settings.js';
 import { DateTime } from 'luxon';
 import { fileURLToPath } from 'url';
-import { getMenuTheme, getMenuStyle, MENU_CATEGORY_ORDER, MENU_CATEGORY_DETAILS } from '../../libraries/menuCommands.js';
+import { getMenuFont, transformMenuText, getMenuStyle, MENU_CATEGORY_ORDER, MENU_CATEGORY_DETAILS } from '../../libraries/menuCommands.js';
 
 const getTimeGreeting = () => {
   try { return getGreeting(); } catch {
@@ -56,10 +56,10 @@ export default {
   run: async (context) => {
     const { client, m, mode, pict, totalCommands } = context;
     const prefix = context.prefix || '.';
-    const theme = await getMenuTheme();
+    const font = await getMenuFont();
     const style = await getMenuStyle();
     const image = loadMenuImage(pict);
-    await client.sendMessage(m.chat, { react: { text: theme.emoji, key: m.key } }).catch(() => {});
+    await client.sendMessage(m.chat, { react: { text: '🤖', key: m.key } }).catch(() => {});
 
     const bodyText = m.body || '';
     const cleanText = bodyText.trimStart().slice(prefix.length).trimStart();
@@ -72,11 +72,11 @@ export default {
     const userTag = m.sender.split('@')[0].split(':')[0];
     const categories = MENU_CATEGORY_ORDER.map(key => {
       const item = MENU_CATEGORY_DETAILS[key];
-      return `│ ${item.emoji} ${style.bullet} *${item.label}*  ·  ${prefix}${item.command}`;
+      return `│ ${item.emoji} ${style.bullet} *${transformMenuText(item.label, font.key)}*  ·  ${prefix}${item.command}`;
     }).join('\n');
 
     const menuText =
-      `${style.header} ${theme.emoji} *ULTRATECH-MD* 〕━━━╮\n` +
+      `${style.header} ${theme.emoji} *${transformMenuText('ULTRATECH-MD', font.key)}* 〕━━━╮\n` +
       `│ ${greeting}, @${userTag}\n` +
       `│ 👤 *User:* @${userTag}\n` +
       `│ 📳 *Mode:* ${mode || 'private'}\n` +
@@ -85,7 +85,7 @@ export default {
       `│ ⏱️ *Uptime:* ${getOnlineDuration()}\n` +
       `│ 🕒 *Time:* ${getBotTime()}\n` +
       `${style.footer}\n\n` +
-      `${style.header} *MAIN CATEGORIES* 〕━━━╮\n` +
+      `${style.header} *${transformMenuText('MAIN CATEGORIES', font.key)}* 〕━━━╮\n` +
       `${categories}\n` +
       `${style.footer}\n\n` +
       `_UltraTech-MD · v1.3.6_`;
