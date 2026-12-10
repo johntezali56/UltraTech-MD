@@ -34,7 +34,7 @@ async function runImage(context, provider, title) {
 async function runAdultImages(context, site) {
   const { client, m, text = '' } = context;
   const rawQuery = String(text).trim().slice(0, 140);
-  const countMatch = rawQuery.match(/(?:^|\\s)(\\d{1,2})$/);
+  const countMatch = rawQuery.match(/(?:^|\s)(\d{1,2})$/);
   const limit = countMatch ? Math.min(10, Math.max(1, Number(countMatch[1]))) : 1;
   const query = countMatch ? rawQuery.slice(0, countMatch.index).trim() : rawQuery;
   if (!query) return sendInteractive(client, m, frame(site.toUpperCase(), ['Enter a search phrase.', `Example: .${site} search term 10`]));
