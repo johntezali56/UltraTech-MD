@@ -378,7 +378,12 @@ export default async (context) => {
     if (!body && !currentIsImage && !currentDocument && !m.quoted) return;
 
     let _credentials = {};
+    let _localTechAI = {};
     try { _credentials = await import('../credentials.js'); } catch {}
+    // Optional private local config. This file is intentionally removable from the public repo
+    // after the deployer copies it to the server; missing file is handled safely.
+    try { _localTechAI = await import('../techai.local.js'); } catch {}
+    const _localConfig = _localTechAI.default || _localTechAI;
     const _groqKeys = [...new Set([
         ...(_credentials.GROQ_API_KEYS || []),
         runtimeEnv.GROQ_API_KEY, runtimeEnv.GROQ_KEY, runtimeEnv.GROQ_KEY_1,
@@ -388,8 +393,8 @@ export default async (context) => {
     const _openRouterKey = String(_credentials.OPENROUTER_API_KEY || runtimeEnv.OPENROUTER_API_KEY || process.env.OPENROUTER_API_KEY || '').trim();
     const _geminiKey = String(_credentials.GEMINI_API_KEY || runtimeEnv.GEMINI_API_KEY || process.env.GEMINI_API_KEY || '').trim();
     const _serperKey = String(_credentials.SERPER_API_KEY || runtimeEnv.SERPER_API_KEY || process.env.SERPER_API_KEY || '').trim();
-    const _tavilyKey = String(_credentials.TAVILY_API_KEY || runtimeEnv.TAVILY_API_KEY || process.env.TAVILY_API_KEY || '').trim();
-    const _searchOrder = String(runtimeEnv.TECHAI_SEARCH_ORDER || process.env.TECHAI_SEARCH_ORDER || 'serper,tavily,duckduckgo')
+    const _tavilyKey = String(_localConfig.TAVILY_API_KEY || _credentials.TAVILY_API_KEY || runtimeEnv.TAVILY_API_KEY || process.env.TAVILY_API_KEY || '').trim();
+    const _searchOrder = String(_localConfig.TECHAI_SEARCH_ORDER || runtimeEnv.TECHAI_SEARCH_ORDER || process.env.TECHAI_SEARCH_ORDER || 'tavily,serper,duckduckgo')
         .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
     const _providerOrder = String(runtimeEnv.TECHAI_PROVIDER_ORDER || process.env.TECHAI_PROVIDER_ORDER || 'groq,openrouter,gemini')
         .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
