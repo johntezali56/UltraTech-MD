@@ -6,7 +6,7 @@ const pendingSearches = new Map();
 const activeChats = new Set();
 const SEARCH_TTL_MS = 10 * 60 * 1000;
 const MAX_VIDEO_BYTES = 60 * 1024 * 1024;
-const BLOCKED_TITLE_TERMS = /\\b(teen|schoolgirl|schoolboy|school\\s+girl|school\\s+boy|underage|minor|child|children|kid|loli|shota|barely\\s+legal)\\b/i;
+const BLOCKED_TITLE_TERMS = /\b(teen|schoolgirl|schoolboy|school\s+girl|school\s+boy|underage|minor|child|children|kid|loli|shota|barely\s+legal)\b/i;
 
 function chatKey(m) {
   return String(m.chat) + ':' + String(m.sender || m.participant || m.key?.participant || m.chat);
@@ -14,11 +14,20 @@ function chatKey(m) {
 
 function safeResults(items) {
   return items
-    .filter(item => item && typeof item.url === 'string' && /^https:\/\/(?:www\\.)?xvideos\\.com\//i.test(item.url))
+    .filter(item => {
+      if (!item || typeof item.url !== 'string') return false;
+      try {
+        const url = new URL(item.url);
+        return url.protocol === 'https:' &&
+          ['xvideos.com', 'www.xvideos.com'].includes(url.hostname.toLowerCase());
+      } catch {
+        return false;
+      }
+    })
     .filter(item => !BLOCKED_TITLE_TERMS.test(String(item.title || '')))
     .slice(0, 5)
     .map(item => ({
-      title: String(item.title || 'Untitled video').replace(/\\s+/g, ' ').slice(0, 140),
+      title: String(item.title || 'Untitled video').replace(/\s+/g, ' ').slice(0, 140),
       url: item.url,
       duration: String(item.duration || ''),
       thumbnailUrl: item.thumbnailUrl || '',
@@ -43,7 +52,7 @@ function formatResults(items, prefix) {
     '',
     'Results expire after 10 minutes.',
     'UltraTech-MD'
-  ].join('\\n');
+  ].join('\n');
 }
 
 export default {
@@ -53,12 +62,12 @@ export default {
   category: 'Adult',
   run: async ({ client, m, text, prefix }) => {
     const input = String(text || '').trim();
-    const commandPrefix = typeof prefix === 'string' ? prefix : '';
+    const commandPrefix = typeof prefix === 'string' ? prefix : (typeof m.prefix === 'string' ? m.prefix : '');
     const key = chatKey(m);
 
     if (!input) {
       return sendInteractive(client, m,
-        'Example: ' + commandPrefix + 'xvideos search terms\\nThen select a result with ' + commandPrefix + 'xvideos 1 (up to 5).');
+        'Example: ' + commandPrefix + 'xvideos search terms\nThen select a result with ' + commandPrefix + 'xvideos 1 (up to 5).');
     }
 
     if (/^[1-5]$/.test(input)) {
@@ -84,9 +93,9 @@ export default {
         if (buffer.length > MAX_VIDEO_BYTES) throw new Error('Video exceeds the 60 MB WhatsApp upload limit.');
 
         const title = String(result?.title || selected.title).slice(0, 100);
-        const caption = '╭─❏ 「 XVIDEOS 」\\n│ ' + title +
-          '\\n│ Quality: ' + String(result?.quality || '480p') +
-          '\\n╰───────────────\\nUltraTech-MD';
+        const caption = '╭─❏ 「 XVIDEOS 」\n│ ' + title +
+          '\n│ Quality: ' + String(result?.quality || '480p') +
+          '\n╰───────────────\nUltraTech-MD';
 
         await client.sendMessage(m.chat, {
           video: buffer,
