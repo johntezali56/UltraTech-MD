@@ -89,7 +89,19 @@ async function sendHtmlView(sock, jid, html, { quoted } = {}) {
     },
   };
 
-  const msg = generateWAMessageFromContent(jid, content, {});
+  if (!sock || typeof sock.relayMessage !== "function") {
+    throw new TypeError("sendHtmlView requires an active Baileys socket with relayMessage()");
+  }
+
+  // Supply the logged-in JID just like the bot's other interactive-message
+  // builders. Some Baileys builds need it to construct a valid outgoing key.
+  const msg = generateWAMessageFromContent(jid, content, {
+    userJid: sock.user?.id || "",
+  });
+  if (!msg?.key?.id || !msg?.message) {
+    throw new Error("Baileys could not build the HTML mini-app message");
+  }
+
   return sock.relayMessage(jid, msg.message, { messageId: msg.key.id });
 }
 
