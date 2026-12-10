@@ -17,6 +17,10 @@ const repoSetting = String(runtimeEnv.GITHUB_REPO || 'johntezali56/UltraTech-MD'
 const REPO = ['johntezali56/ultra-md'].includes(repoSetting.toLowerCase()) ? 'johntezali56/UltraTech-MD' : repoSetting;
 const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip']);
 const COMMIT_TRACK_FILE = '.ultratech_commit';
+const UPDATE_NOTICE_FILE = path.join(process.cwd(), '.ultratech_update_notice.json');
+function updateButtons(text) { return { text, title: 'UltraTech-MD Update', footer: 'Choose when to install', interactiveButtons: [{ name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '⚡ Update now', id: '.update now' }) }, { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: 'Later / Cancel', id: '.update later' }) }] }; }
+async function editProgress(client, chat, key, stage, percent) { const n = Math.max(0, Math.min(10, Math.round(percent / 10))); const bar = '█'.repeat(n) + '░'.repeat(10-n); const text = fmt('LIVE UPDATE [' + percent + '%]\n│ ' + bar + '\n│ ' + stage + '\n│ Please wait...'); return key?.id ? client.sendMessage(chat, { text, edit: key }) : client.sendMessage(chat, { text }); }
+function savePostUpdateNotice(info) { try { fs.writeFileSync(UPDATE_NOTICE_FILE, JSON.stringify(info)); } catch {} }
 
 const doRestart = () => {
     setTimeout(() => {
@@ -179,10 +183,10 @@ async function performHerokuUpdate(client, m, apiKey, appName) {
     return sendInteractive(client, m, fmt('Rebuild triggered for ' + appName + '.\n│ Bot restarts after build completes.'));
 }
 
-async function performZipUpdate(client, m, opts, root, remoteSha = null) {
+async function performZipUpdate(client, m, opts, root, remoteSha = null, progress = null) {
     let AdmZip;
     try { AdmZip = (await import('adm-zip')).default; } catch { throw new Error('adm-zip missing. Run npm install.'); }
-    await sendInteractive(client, m, fmt('Downloading latest files from GitHub...'));
+    await progress?.('Downloading from GitHub', 20);
 
     let oldPkg = '';
     try { oldPkg = fs.readFileSync(path.join(root, 'package.json'), 'utf8'); } catch {}
@@ -194,8 +198,10 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
         headers: { 'User-Agent': 'UltraTech-MD' }
     });
     fs.writeFileSync(zipPath, Buffer.from(res.data));
+    await progress?.('Download complete — extracting files', 45);
     fs.rmSync(exRoot, { recursive: true, force: true });
     new AdmZip(zipPath).extractAllTo(exRoot, true);
+    await progress?.('Checking update package', 60);
     const repoName = REPO.split('/').pop();
     let srcDir = path.join(exRoot, repoName + '-main');
     if (!fs.existsSync(srcDir)) {
@@ -211,6 +217,7 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
     }
 
     try {
+        await progress?.('Installing updated files', 75);
         fs.cpSync(srcDir, root, {
             recursive: true, force: true,
             filter: (src) => {
@@ -226,6 +233,7 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
             }
         });
         if (dependenciesChanged(oldPkg, newPkg)) {
+            await progress?.('Installing dependencies', 88);
             await installDependenciesPreservingBaileys(root, opts);
         }
     } finally {
@@ -247,8 +255,9 @@ export default {
             const root = process.cwd();
             const opts = { cwd: root, timeout: 300000, maxBuffer: 1024 * 1024 * 20 };
             const sub = (args?.[0] || '').toLowerCase();
-            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : 'update';
+            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : sub === 'now' ? 'now' : sub === 'later' ? 'later' : 'update';
             client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+            if (mode === 'later') return sendInteractive(client, m, fmt('Update cancelled. No files were changed.'));
             try {
                 const bInfo = baileysInfo(root);
                 const botLocal = readVersion(path.join(root, 'package.json'));
@@ -282,6 +291,7 @@ export default {
                     ? `\n│ Latest commit: ${remoteCommit.message}`
                     : '';
 
+                if (mode === 'update' && botOutdated) { const changes = (remoteCommit?.message ? ['• ' + remoteCommit.message] : []).concat((remoteCommit?.files || []).slice(0, 6).map(x => '• Changed: ' + x)); const preview = changes.length ? changes.join('\n│ ') : '• Bug fixes and improvements'; const prompt = fmt('A new update is available.\n│ Current: ' + (botLocal || 'unknown') + ' → Latest: ' + (botLatest || 'main') + '\n│\n│ WHAT\'S NEW\n│ ' + preview + '\n│\n│ Update now or later?'); return client.sendMessage(m.chat, updateButtons(prompt)); }
                 const statusLines = [
                     'UltraTech-MD: ' + (botLocal || 'unknown') + ' → ' + (botLatest || 'unknown') + commitTag + (botOutdated ? ' ⬆️' : ' ✅'),
                     'Baileys: ' + (bailsLocal || 'not installed') + ' → ' + (bailsLatest || 'unknown') + (bailsOutdated ? ' ⬆️' : ' ✅')
@@ -313,7 +323,9 @@ export default {
                     return sendInteractive(client, m, fmt(statusLines.join('\n│ ') + '\n│ Bot is already up to date — no bot files were changed.'));
                 }
 
-                await sendInteractive(client, m, fmt(statusLines.join('\n│ ') + commitMsgLine + filesSummary + '\n│ Updating' + (mode !== 'update' ? ` (${mode})` : '') + '...'));
+                const progressMsg = await client.sendMessage(m.chat, { text: fmt('Preparing update...') });
+                const progress = (stage, percent) => editProgress(client, m.chat, progressMsg?.key, stage, percent);
+                await progress('Starting update', 5);
 
                 const isHeroku = !!(runtimeEnv.DYNO || runtimeEnv.HEROKU);
                 if (isHeroku) {
@@ -328,7 +340,7 @@ export default {
 
                 const notes = [];
                 if (botOutdated || mode === 'force') {
-                    const r = await performZipUpdate(client, m, opts, root, remoteCommit?.sha || null);
+                    const r = await performZipUpdate(client, m, opts, root, remoteCommit?.sha || null, progress);
                     notes.push('UltraTech-MD files updated from GitHub (' + r.depNote + ')');
                 }
 
@@ -340,7 +352,8 @@ export default {
                 }
 
                 client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
-                await sendInteractive(client, m, fmt(notes.join('\n│ ') + '\n│ UPDATE SUCCESSFUL!\n│ Restarting...'));
+                await progress('Update successful — restarting UltraTech-MD', 100);
+                savePostUpdateNotice({ version: readVersion(path.join(root, 'package.json')), changes: notes, commit: remoteCommit?.message || 'Latest repository changes', at: new Date().toISOString() });
                 doRestart();
             } catch (e) {
                 client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
