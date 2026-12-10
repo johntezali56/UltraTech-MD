@@ -282,7 +282,7 @@ let _translateModulePromise;
 function _protectTranslationTokens(value) {
     const tokens = [];
     const protectedText = value.replace(
-        /\`[\s\S]*?\`|https?:\/\/[^\s]+|www\.[^\s]+|@[\w.-]+|\*?\.?[a-z][\w-]*(?:\s*\|\s*\.?[a-z][\w-]*)?/gi,
+        /`[\s\S]*?`|https?:\/\/[^\s]+|www\.[^\s]+|@[\w.-]+|(?:\*?\.|!|\/)[a-z][\w-]*/gi,
         match => {
             const token = `ZXQTRANSLATE${tokens.length}QXZ`;
             tokens.push(match);
