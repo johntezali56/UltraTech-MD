@@ -76,7 +76,7 @@ export default {
     }).join('\n');
 
     const menuText =
-      `${style.header} ${theme.emoji} *${transformMenuText('ULTRATECH-MD', font.key)}* 〕━━━╮\n` +
+      `${style.header} ✦ *${transformMenuText('ULTRATECH-MD', font.key)}* 〕━━━╮\n` +
       `│ ${greeting}, @${userTag}\n` +
       `│ 👤 *User:* @${userTag}\n` +
       `│ 📳 *Mode:* ${mode || 'private'}\n` +
