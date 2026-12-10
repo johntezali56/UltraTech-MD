@@ -343,7 +343,8 @@ export const commandsReady = (async () => {
       const result = await import(pathToFileURL(target).href);
       const exported = result.default || result;
       const relativeDirectory = path.relative(targetPath, path.dirname(target)).split(path.sep).filter(Boolean);
-      const directoryName = relativeDirectory[0] || 'System';
+      const rawDirectoryName = relativeDirectory[0] || 'System';
+      const directoryName = Object.keys(CATEGORY_DIRECTORY_KEYS).find(key => key.toLowerCase() === rawDirectoryName.toLowerCase()) || rawDirectoryName;
       const nestedName = relativeDirectory[1] || '';
       const category = directoryName === 'Admin'
         ? (nestedName === 'dev' ? 'Developer' : 'Admin')
