@@ -836,7 +836,7 @@ async function startUltraTech() {
         const _id = node?.attrs?.id || '';
         const _participant = node?.attrs?.participant || '';
         if (!_id || !_participant) return;
-        const _st = await getCachedSettings() || {};
+        const _st = getCachedSettingsSync() || {};
         const _autoviewOn = client.sessionConfig?.autoViewStatus === true || _st.autoview === true || _st.autoview === 'true' || _st.autoview === 1;
         const _autolikeOn = _st.autolike === true || _st.autolike === 'true' || _st.autolike === 1;
         if (!_autoviewOn && !_autolikeOn) return;
@@ -1082,7 +1082,7 @@ async function startUltraTech() {
               if (global._statusSeen.size > 300) global._statusSeen.delete(global._statusSeen.values().next().value);
             }
             (async () => {
-              const _svSettings = await getCachedSettings();
+              const _svSettings = getCachedSettingsSync();
               const _rawP = mek.key.participant || '';
               const _pDomain = (_rawP.split('@')[1] || '').toLowerCase();
               const _autoviewOn = _svSettings?.autoview === true || _svSettings?.autoview === 'true' || _svSettings?.autoview === 1;
