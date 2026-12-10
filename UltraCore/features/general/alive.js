@@ -32,7 +32,7 @@ h1{font-size:21px;margin:12px 0 2px;text-align:center}.sub{font-size:12px;color:
 .actions{display:flex;gap:8px}.actions button{flex:1;border:1px solid #ffffff20;border-radius:12px;padding:10px 6px;background:#ffffff12;color:#fff;font-weight:700;font-size:12px}.actions button:active{transform:scale(.96);background:#2e7890}
 .note{font-size:11px;text-align:center;color:#a9bfd0;margin:10px 0 0}.message{white-space:pre-wrap;font-size:12px;line-height:1.55;color:#d6e7f5;border-top:1px solid #ffffff20;margin-top:12px;padding-top:11px}
 </style></head><body><main class="card">
-<div class="head"><div class="brand">${BOT}</div><div class="live">● ONLINE</div></div>
+<div class="head"><div class="brand">__BOT_PLACEHOLDER__</div><div class="live">● ONLINE</div></div>
 <h1>🤖 I'M ALIVE</h1><p class="sub">Your bot is up and running</p>
 <canvas id="scene" width="328" height="164" aria-label="Interactive animated robot"></canvas>
 <div class="stats"><div class="stat"><div class="label">STATUS</div><div class="value" id="state">ACTIVE</div></div><div class="stat"><div class="label">UPTIME</div><div class="value" id="uptime">0d 0h 0m 0s</div></div></div>
@@ -42,7 +42,7 @@ h1{font-size:21px;margin:12px 0 2px;text-align:center}.sub{font-size:12px;color:
 </main><script>
 (function(){
 const c=document.getElementById('scene'),ctx=c.getContext('2d'),state=document.getElementById('state');
-const caption=${CAPTION},botName=${BOT},startUptime=${UPTIME};
+const caption=__CAPTION_PLACEHOLDER__,botName=__BOT_PLACEHOLDER__,startUptime=__UPTIME_PLACEHOLDER__;
 document.getElementById('caption').textContent=caption;
 let t=0,boost=0,waveUntil=0,jump=0,last=performance.now();
 const stars=Array.from({length:32},(_,i)=>({x:(i*47+13)%328,y:(i*29+9)%100,r:(i%3)+.6}));
@@ -82,7 +82,7 @@ document.getElementById('boost').onclick=()=>{boost=45;state.textContent='BOOSTE
 document.getElementById('reset').onclick=()=>{t=0;jump=0;boost=0;state.textContent='ACTIVE';document.getElementById('hint').textContent='Animation reset. Tap the robot to interact.'};
 requestAnimationFrame(draw);
 })();
-</script></body></html>`.replace('${BOT}', ${escapeForScript(bot)}).replace('${CAPTION}', ${escapeForScript(caption)}).replace('${UPTIME}', String(Math.max(0, Number(uptimeSeconds) || 0)));
+</script></body></html>`.replace('__BOT_PLACEHOLDER__', escapeForScript(bot)).replace('__CAPTION_PLACEHOLDER__', escapeForScript(caption)).replace('__UPTIME_PLACEHOLDER__', String(Math.max(0, Number(uptimeSeconds) || 0)));
 }
 
 export default {
