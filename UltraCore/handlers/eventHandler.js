@@ -139,9 +139,9 @@ const Events = async (client, event, pict) => {
             const customCaption = buildWelcomeCaption(customWelcome, userName, participantJid, metadata.subject, desc);
             const caption = customCaption ||
 `╭─❏ 「 WELCOME」
-│ 😈 *Yo, @${userName}, welcome to the chaos!*
+│ 🌟 *${getGreeting(config.timezone)}, @${userName}! Welcome aboard!*
 │ 
-│ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
+│ 🤖 *Bot*: 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃
 │ 🦁 *Group*: ${metadata.subject}
 │ 📜 *Desc*: ${desc}
 │ 
@@ -187,12 +187,12 @@ const Events = async (client, event, pict) => {
             const customCaption = buildGoodbyeCaption(customGoodbye, userName, participantJid, metadata.subject);
             const caption = customCaption ||
 `╭─❏ 「 GOODBYE」
-│ 😎 *Later, @${userName}! Couldn't handle the heat?*
+│ 👋 *Take care, @${userName}! Until next time.*
 │ 
 │ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
 │ 🦁 *Group*: ${metadata.subject}
 │ 
-│ 😜 *Don't cry, we'll survive without ya!*
+│ ✨ ${getInspirationalMessage(config.timezone)}
 ╰───────────────
 > 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
             try {
