@@ -1,0 +1,37 @@
+name: ESM-safe obfuscation
+on:
+  push:
+    branches: [esm-safe-obfuscation]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  obfuscate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated minifier and ESM parser
+        run: npm install --prefix "$RUNNER_TEMP/ultratech-obfuscator" --no-save terser@5.39.0 es-module-lexer@1.6.0
+      - name: Minify while preserving module interfaces
+        env:
+          OBFUSCATOR_NODE_MODULES: ${{ runner.temp }}/ultratech-obfuscator/node_modules
+        run: node scripts/obfuscate-esm.mjs
+      - name: Recheck all transformed files
+        run: |
+          for file in UltraCore/engine.js UltraCore/handlers/commandHandler.js UltraCore/handlers/connectionHandler.js UltraCore/handlers/eventHandler.js UltraCore/handlers/smsg.js UltraCore/runtime/ultratech.js UltraCore/runtime-features/ultratechai.js UltraCore/runtime-features/toxicai.js UltraCore/features/ai/ultratechai.js; do
+            node --check "$file"
+          done
+      - name: Commit transformed files
+        run: |
+          if git diff --quiet; then
+            echo 'No changes to commit.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add UltraCore/engine.js UltraCore/handlers/commandHandler.js UltraCore/handlers/connectionHandler.js UltraCore/handlers/eventHandler.js UltraCore/handlers/smsg.js UltraCore/runtime/ultratech.js UltraCore/runtime-features/ultratechai.js UltraCore/runtime-features/toxicai.js UltraCore/features/ai/ultratechai.js
+          git commit -m 'Apply ESM-safe code obfuscation'
+          git push
