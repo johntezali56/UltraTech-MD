@@ -31,7 +31,9 @@ files.sort();
 function moduleShape(source) {
   const [imports, exports] = parse(source);
   return {
-    imports: imports.map(item => item.n ?? (item.d >= 0 ? '<dynamic>' : '<import-meta>')).sort(),
+    staticImports: imports.filter(item => item.d === -1).map(item => item.n).sort(),
+    dynamicImportCount: imports.filter(item => item.d >= 0).length,
+    importMetaCount: imports.filter(item => item.d === -2).length,
     exports: exports.map(item => item.n).sort(),
   };
 }
