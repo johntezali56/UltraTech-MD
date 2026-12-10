@@ -29,6 +29,7 @@ function moduleShape(source) {
   };
 }
 
+// Validate every target before writing any transformed file.
 const pending = [];
 for (const file of files) {
   const source = fs.readFileSync(file, 'utf8');
