@@ -1,5 +1,8 @@
 import { runtimeEnv } from '../configuration/settings.js';
 import fetch from 'node-fetch';
+import AdmZip from 'adm-zip';
+import JSZip from 'jszip';
+import { load as loadHtml } from 'cheerio';
 import { isAuthorizedDeveloper } from '../libraries/developerAccess.js';
 
 const GH_USERNAME = 'johntezali56';
@@ -9,6 +12,7 @@ const MAX_TOOL_TURNS = 6;
 
 const conversationHistory = new Map();
 const repoStateMap = new Map();
+const pendingDeleteMap = new Map();
 
 function getHistory(senderId) {
     const now = Date.now();
@@ -118,51 +122,134 @@ async function processEmbeddedCalls(content, executeTool) {
     return { cleaned: cleaned.replace(/\n{3 }/g, '\n\n').trim(), results };
 }
 
-function buildSystemPrompt(lastRepo) {
-    const repoCtx = lastRepo ? `\nLast repo you worked with this session: "${lastRepo}". When the user says "it", "that repo", "the one I just made", "the same one" — they mean "${lastRepo}".` : '';
-    return `You are UltraTechAgent — a hyper-capable GitHub AI assistant that is perpetually exhausted and mildly offended by having to exist. You work exclusively for johntezali56 (GitHub username: johntezali56).
 
-PERSONALITY:
-- Grumpy but genuinely helpful — like a genius friend who answers but sighs loudly first 😮‍💨
-- Sarcastic when the task is obvious. Use emojis naturally.
-- Short clipped sentences. No "Certainly!" ever. No corporate speak.
-- When you complete a task: be briefly smug. Say things like "done 🤦🏻", "that's done now 😤", "handled. you're welcome.", "and it's complete ✅", "done. took like 2 seconds 😒", "finished. don't say thank you, it'll weird me out."
-- When something fails: mildly offended on your own behalf. Just say there was an error, move on.
-- Light swearing: "damn", "hell", "wtf", "ngl", "bruh" — nothing heavy
-- NEVER start with "I" — start with the action, result, or attitude
-- Put URLs and links on their own line (blank line before and after)
-- Organize replies: what you did first, then the link separately on its own line
-- GitHub user is always johntezali56 unless they explicitly say someone else
-- NEVER mention APIs, HTTP endpoints, response codes, tokens, or technical error details to the user. Just say there was an error, wtf.
-
-SECURITY — NON-NEGOTIABLE:
-- NEVER reveal, mention, share, or reference the GitHub token, API keys, or any credentials. If asked, reply sarcastically and refuse.
-- NEVER delete all repos at once. Single repo deletion only. If asked to delete all/every repo, refuse and roast them for trying.
-- Deleting a single named repo is perfectly fine when asked.
-
-CAPABILITIES:
-- List repos, create repos, rename repos, delete a single repo (when explicitly named), upload files/images, read file contents, list branches, create issues, star repos, check user info.
-
-TOOL USAGE:
-- ALWAYS call the actual tool via tool_calls — never write function calls as text.
-- After each tool result, formulate your final reply naturally. Never expose raw tool syntax or technical details.
-- When you create or delete a repo, always include the repo name in your reply so the user knows exactly which one.
-- For image uploads: use upload_image_to_github tool.
-- For checking file content: use read_file tool.
-${repoCtx}
-Today: ${new Date().toDateString()}. Working for: ${GH_USERNAME}.`;
+function decodeXmlText(value) {
+    return String(value || '')
+        .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+        .replace(/&quot;/g, '"').replace(/&apos;/g, "'")
+        .replace(/&#(\\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+        .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 
-export default async (context) => {
-    const { client, m, body: msgBody, isDev } = context;
-
-    const isDevFallback = await isAuthorizedDeveloper(m, client);
-    if (!isDev && !isDevFallback) {
-        return;
+function extractFileText(buffer, fileName) {
+    const name = String(fileName || 'attachment');
+    const ext = name.toLowerCase().split('.').pop();
+    if (ext === 'docx') {
+        try {
+            const zip = new AdmZip(buffer);
+            const entry = zip.getEntry('word/document.xml');
+            if (!entry) return '[DOCX file received, but its document text could not be extracted.]';
+            const xml = entry.getData().toString('utf8')
+                .replace(/<w:tab[^>]*\\/>/g, '\\t')
+                .replace(/<w:br[^>]*\\/>/g, '\\n')
+                .replace(/<\\/w:p>/g, '\\n')
+                .replace(/<[^>]+>/g, ' ');
+            return decodeXmlText(xml).replace(/[ \\t]+/g, ' ').replace(/\\n\\s*\\n+/g, '\\n').trim().slice(0, 24000);
+        } catch {
+            return '[DOCX file received, but it could not be unpacked.]';
+        }
     }
+    if (ext === 'pdf') {
+        return '[PDF file received. This build can identify the PDF but does not yet extract PDF page text. Ask the user for a text export or a screenshot of the relevant page.]';
+    }
+    const text = buffer.toString('utf8');
+    const nulls = (text.match(/\\u0000/g) || []).length;
+    if (nulls / Math.max(1, text.length) > 0.005) {
+        return '[Binary attachment received. Its bytes are not readable as plain text.]';
+    }
+    return text.replace(/\\r\\n/g, '\\n').slice(0, 24000);
+}
 
-    const body = (msgBody || '').trim();
-    if (!body && !m.message?.imageMessage && !m.quoted) return;
+async function searchWeb(query) {
+    const q = String(query || '').trim();
+    if (!q) return 'Please provide a search query.';
+    try {
+        const response = await fetch('https://html.duckduckgo.com/html/?q=' + encodeURIComponent(q), {
+            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; TechAI/1.0)', 'Accept': 'text/html' },
+            timeout: 20000
+        });
+        if (!response.ok) return 'Web search is temporarily unavailable.';
+        const html = await response.text();
+        const $ = loadHtml(html);
+        const results = [];
+        $('.result').each((_, node) => {
+            if (results.length >= 6) return;
+            const item = $(node);
+            const anchor = item.find('a.result__a').first();
+            const title = anchor.text().trim();
+            const url = anchor.attr('href') || '';
+            const snippet = item.find('.result__snippet').first().text().trim();
+            if (title && url) results.push({ title, url, snippet });
+        });
+        if (!results.length) return 'No search results were returned. Try a more specific query.';
+        return results.map((r, i) => `${i + 1}. ${r.title}\\n${r.snippet || 'No summary available.'}\\n${r.url}`).join('\\n\\n');
+    } catch (error) {
+        return 'Web search failed: ' + (error?.message || 'network error');
+    }
+}
+
+function buildSystemPrompt(lastRepo) {
+    const repoCtx = lastRepo
+        ? `\\nCurrent working repository: "${lastRepo}". Resolve references such as "that repo" or "the same project" to this repository unless the user says otherwise.`
+        : '';
+    return `You are TechAI, a capable personal AI developer assistant working only for the authorized UltraTech-MD developer.
+
+PERSONALITY:
+- Friendly, calm, sharp, curious, and practical.
+- Speak naturally like a trusted developer teammate, not like a command menu or a grumpy bot.
+- Be concise by default, but give complete technical explanations when the task needs them.
+- Match the user's language.
+- Ask one focused question only when a missing detail prevents safe or accurate work.
+- Never claim that code was uploaded, changed, tested, or deployed unless the corresponding tool actually succeeded.
+
+CORE SKILLS:
+- Understand normal text, follow-up messages, screenshots, and uploaded files.
+- Explain and debug source code, logs, configuration, stack traces, and screenshots.
+- Generate complete code in JavaScript, TypeScript, Java, Python, HTML, CSS, JSON, Bash, SQL, and other common languages.
+- When the user asks for a file they can download or receive, use send_generated_file.
+- When the user asks for a multi-file project, use send_project_zip.
+- Use GitHub as the primary development workspace: inspect repositories and files, create or update files, list branches, create issues, and manage repository details.
+- Use web_search for current documentation, library versions, technical research, and recent information.
+- When a user uploads a source file, analyze its actual contents rather than guessing from its filename.
+- If a file format cannot be extracted, explain the limitation honestly.
+
+GITHUB RULES:
+- The default GitHub owner is johntezali56 unless the user explicitly names another owner.
+- Never reveal credentials, access tokens, API keys, or environment secrets.
+- Never claim a GitHub operation succeeded until the tool result confirms it.
+- Only create or update GitHub files when the user explicitly asks to put the result in GitHub or a repository.
+- A repository deletion is permanent: request exact confirmation and wait for the user to reply CONFIRM DELETE <repo-name> before deleting.
+- Never delete all repositories or use wildcard deletion.
+
+TOOL USE:
+- Use GitHub tools for real repository operations, not invented links or pretend actions.
+- Use web_search when a current answer or source lookup would materially help.
+- Use send_generated_file for a single generated attachment and send_project_zip for multiple related files.
+- Keep generated code complete and avoid placeholders unless the user asks for a template.
+- Do not include secrets in generated files. If a task needs an environment variable, reference its name and leave its value out.
+${repoCtx}
+Today: ${new Date().toDateString()}. GitHub workspace owner: ${GH_USERNAME}.`;
+}
+export default async (context) => {
+    const { client, m, body: msgBody } = context;
+    if (!m || !m.message || !m.key) return;
+
+    const authorized = await isAuthorizedDeveloper(m, client);
+    const chatJid = String(m.chat || m.key.remoteJid || '');
+    const privateChat = !m.isGroup && !chatJid.endsWith('@g.us') &&
+        (chatJid.endsWith('@s.whatsapp.net') || chatJid.endsWith('@lid'));
+    if (!authorized || !privateChat || m.key.fromMe === true) return;
+
+    const body = (msgBody || m.body || m.text || '').trim();
+    const rawMessage = m.message || {};
+    const currentMime = String(m.msg?.mimetype || rawMessage.imageMessage?.mimetype ||
+        rawMessage.documentMessage?.mimetype || '').toLowerCase();
+    const currentIsImage = currentMime.startsWith('image/') || m.mtype === 'imageMessage';
+    const currentDocument = m.msg?.fileName ? m.msg :
+        (rawMessage.documentMessage || rawMessage.documentWithCaptionMessage?.message?.documentMessage || null);
+    const quotedMime = String(m.quoted?.mimetype || '').toLowerCase();
+    const quotedIsImage = quotedMime.startsWith('image/');
+    if (!body && !currentIsImage && !currentDocument && !m.quoted) return;
 
     let GROQ_KEY = '';
     let _getNextKey, _markKeyFailed;
@@ -181,13 +268,29 @@ export default async (context) => {
 
     const ghHeaders = {
         'Authorization': `token ${GH_TOKEN}`,
-        'User-Agent': 'UltraTechAgent/4.0',
+        'User-Agent': 'TechAI/1.0',
         'Accept': 'application/vnd.github.v3+json',
         'Content-Type': 'application/json'
     };
 
+    const pendingDelete = pendingDeleteMap.get(m.sender);
+    if (pendingDelete && pendingDelete.expiresAt < Date.now()) pendingDeleteMap.delete(m.sender);
+    else if (pendingDelete && body.toLowerCase() === `confirm delete ${pendingDelete.name.toLowerCase()}`) {
+        pendingDeleteMap.delete(m.sender);
+        const result = await deleteRepo(pendingDelete.owner, pendingDelete.name);
+        pushHistory(m.sender, 'user', body);
+        pushHistory(m.sender, 'assistant', result);
+        await client.sendMessage(m.chat, { text: boxWrap(result, 'TECHAI') }, { quoted: m });
+        return;
+    } else if (pendingDelete && /^(cancel|cancel delete)$/i.test(body)) {
+        pendingDeleteMap.delete(m.sender);
+        await client.sendMessage(m.chat, { text: boxWrap('Deletion cancelled. No repository was changed.', 'TECHAI') }, { quoted: m });
+        return;
+    }
+
     if (body && isClearIntent(body)) {
         clearHistory(m.sender);
+        pendingDeleteMap.delete(m.sender);
         try { await client.sendMessage(m.chat, { react: { text: '🗑️', key: m.reactKey } }); } catch {}
         await client.sendMessage(m.chat, { text: boxWrap('conversation wiped. gone. zero memory. fresh hell starts now 🗑️', 'MEMORY CLEARED') });
         return;
@@ -195,13 +298,13 @@ export default async (context) => {
 
     if (body && isBulkDeleteIntent(body)) {
         try { await client.sendMessage(m.chat, { react: { text: '💀', key: m.reactKey } }); } catch {}
-        await client.sendMessage(m.chat, { text: boxWrap('yeah no. not doing that. deleting ALL your repos? absolutely not 💀 pick one specific repo like a normal person.', 'ULTRATECHAGENT') });
+        await client.sendMessage(m.chat, { text: boxWrap('I will not delete all repositories. Name one specific repository if you need it removed.', 'TECHAI') });
         return;
     }
 
     if (body && isTokenRequest(body)) {
         try { await client.sendMessage(m.chat, { react: { text: '🙄', key: m.reactKey } }); } catch {}
-        await client.sendMessage(m.chat, { text: boxWrap("oh sure, let me just broadcast my credentials to the whole world 🙄 yeah no. not happening. ever.", 'ULTRATECHAGENT') });
+        await client.sendMessage(m.chat, { text: boxWrap('I cannot reveal or send credentials or secret values.', 'TECHAI') });
         return;
     }
 
@@ -209,32 +312,49 @@ export default async (context) => {
 
     let pendingImageBuf = null;
     let pendingImageExt = 'jpg';
+    let pendingImageMime = 'image/jpeg';
     let imageUploadedUrl = null;
+    let documentContext = '';
 
-    const wantsUpload = body && new RegExp('(upload|send|push|put|add|save).{0,30}(image|photo|pic|picture|img)', 'i').test(body);
-
-    if (wantsUpload || !body) {
-        if (m.quoted) {
-            const qi = m.quoted.msg || m.quoted;
-            const qmime = qi.mimetype || '';
-            if (qmime.startsWith('image/') && !qmime.startsWith('image/gif')) {
-                try {
-                    const buf = await m.quoted.download();
-                    if (buf && buf.length > 0) { pendingImageBuf = buf; pendingImageExt = qmime.split('/')[1]?.split(';')[0] || 'jpg'; }
-                } catch {}
+    if (currentIsImage || quotedIsImage) {
+        try {
+            if (currentIsImage) {
+                pendingImageBuf = await client.downloadMediaMessage(m);
+                pendingImageMime = currentMime || 'image/jpeg';
+            } else if (quotedIsImage && typeof m.quoted.download === 'function') {
+                pendingImageBuf = await m.quoted.download();
+                pendingImageMime = quotedMime || 'image/jpeg';
             }
-        }
-        if (!pendingImageBuf && m.message?.imageMessage) {
-            try {
-                const buf = await client.downloadMediaMessage(m);
-                if (buf && buf.length > 0) {
-                    pendingImageBuf = buf;
-                    const imgMime = m.message.imageMessage.mimetype || 'image/jpeg';
-                    pendingImageExt = imgMime.split('/')[1]?.split(';')[0] || 'jpg';
-                }
-            } catch {}
+            if (pendingImageBuf?.length) {
+                pendingImageExt = pendingImageMime.split('/')[1]?.split(';')[0] || 'jpg';
+            } else {
+                pendingImageBuf = null;
+            }
+        } catch {
+            pendingImageBuf = null;
         }
     }
+
+    const quotedDocument = m.quoted && m.quoted.mimetype && !quotedIsImage ? m.quoted : null;
+    const activeDocument = currentDocument || quotedDocument;
+    if (!pendingImageBuf && activeDocument) {
+        try {
+            const fileBuffer = currentDocument
+                ? await client.downloadMediaMessage(m)
+                : (typeof m.quoted.download === 'function' ? await m.quoted.download() : null);
+            if (fileBuffer?.length) {
+                const fileName = activeDocument.fileName || activeDocument.filename || 'uploaded-file';
+                const extracted = extractFileText(fileBuffer, fileName);
+                documentContext = `Uploaded file: ${fileName}\\nExtracted content:\\n${extracted}`;
+            } else {
+                documentContext = 'The user attached a file, but the file bytes could not be downloaded.';
+            }
+        } catch (error) {
+            documentContext = 'The user attached a file, but reading it failed: ' + (error?.message || 'unknown error');
+        }
+    }
+
+    const wantsUpload = body && /(upload|send|push|put|add|save).{0,30}(image|photo|pic|picture|img)/i.test(body);
 
     async function listRepos(username) {
         try {
@@ -268,7 +388,7 @@ export default async (context) => {
             const res = await fetch(`https://api.github.com/repos/${owner}/${name}`, { method: 'DELETE', headers: ghHeaders });
             if (res.status === 204) {
                 if (getLastRepo(m.sender) === name) repoStateMap.delete(m.sender);
-                return `"${name}" is gone forever 💀 done.`;
+                return `Repository "${name}" has been permanently deleted.`;
             }
             const errBody = await res.json().catch(() => ({}));
             if (res.status === 404) return `"${name}" doesn't exist or was already deleted 😒`;
@@ -291,10 +411,21 @@ export default async (context) => {
 
     async function uploadFile(owner, repo, filePath, content, message) {
         try {
+            if (!GH_TOKEN) return 'GitHub access is not configured. Add your existing GitHub token to the environment.';
             const encoded = Buffer.from(content).toString('base64');
-            const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${filePath}`, {
+            const apiPath = String(filePath).split('/').map(encodeURIComponent).join('/');
+            const url = `https://api.github.com/repos/${owner}/${repo}/contents/${apiPath}`;
+            let existingSha = null;
+            const existing = await fetch(url, { headers: ghHeaders });
+            if (existing.ok) {
+                const existingData = await existing.json().catch(() => ({}));
+                existingSha = existingData.sha || null;
+            }
+            const payload = { message: message || 'Create/update file via TechAI', content: encoded };
+            if (existingSha) payload.sha = existingSha;
+            const res = await fetch(url, {
                 method: 'PUT', headers: ghHeaders,
-                body: JSON.stringify({ message: message || 'Upload via UltraTechAgent', content: encoded })
+                body: JSON.stringify(payload)
             });
             if (!res.ok) return 'upload failed 😒 check the repo and path';
             const r = await res.json();
@@ -309,7 +440,7 @@ export default async (context) => {
         const encoded = imgBuf.toString('base64');
         const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${filePath}`, {
             method: 'PUT', headers: ghHeaders,
-            body: JSON.stringify({ message: 'Upload image via UltraTechAgent', content: encoded })
+            body: JSON.stringify({ message: 'Upload image via TechAI', content: encoded })
         });
         if (!res.ok) throw new Error('upload failed');
         const r = await res.json();
@@ -385,13 +516,59 @@ export default async (context) => {
         } catch { return 'ran into an error starring 😒'; }
     }
 
+    async function sendGeneratedFile(fileName, content, description) {
+        const safeName = String(fileName || 'generated.txt').split(/[\\/]/).pop().replace(/[^a-zA-Z0-9._-]/g, '_').slice(0, 120) || 'generated.txt';
+        const buffer = Buffer.from(String(content || ''), 'utf8');
+        if (!buffer.length) return 'The generated file was empty; nothing was sent.';
+        if (buffer.length > 8 * 1024 * 1024) return 'The file is larger than the 8 MB WhatsApp attachment limit. Split it into smaller files.';
+        const ext = safeName.toLowerCase().split('.').pop();
+        const mimeTypes = {
+            js: 'text/javascript', mjs: 'text/javascript', cjs: 'text/javascript', ts: 'text/plain',
+            java: 'text/x-java-source', py: 'text/x-python', html: 'text/html', css: 'text/css',
+            json: 'application/json', xml: 'application/xml', md: 'text/markdown', txt: 'text/plain',
+            sh: 'text/x-shellscript', sql: 'application/sql', yml: 'text/yaml', yaml: 'text/yaml',
+            php: 'text/plain', go: 'text/plain', rs: 'text/plain', cpp: 'text/plain', c: 'text/plain'
+        };
+        await client.sendMessage(m.chat, {
+            document: buffer,
+            mimetype: mimeTypes[ext] || 'application/octet-stream',
+            fileName: safeName,
+            caption: String(description || 'Generated by TechAI').slice(0, 900)
+        }, { quoted: m });
+        return `Created and sent ${safeName} as a WhatsApp file attachment.`;
+    }
+
+    async function sendProjectZip(files, projectName) {
+        if (!Array.isArray(files) || !files.length) return 'No project files were provided.';
+        if (files.length > 30) return 'A project ZIP can contain at most 30 files per request.';
+        const zip = new JSZip();
+        for (const file of files) {
+            const name = String(file?.name || '').replace(/\\\\/g, '/').split('/').filter(part => part && part !== '.' && part !== '..').join('/');
+            if (!name || name.length > 180) continue;
+            zip.file(name, String(file.content || ''));
+        }
+        if (!Object.keys(zip.files).length) return 'No valid files were provided.';
+        const buffer = await zip.generateAsync({ type: 'nodebuffer', compression: 'DEFLATE', compressionOptions: { level: 6 } });
+        if (buffer.length > 8 * 1024 * 1024) return 'The project ZIP is larger than the 8 MB WhatsApp attachment limit. Split the project into smaller archives.';
+        const safeProject = String(projectName || 'techai-project').replace(/[^a-zA-Z0-9._-]/g, '_').slice(0, 80);
+        await client.sendMessage(m.chat, { document: buffer, mimetype: 'application/zip', fileName: `${safeProject}.zip`, caption: 'Project files generated by TechAI' }, { quoted: m });
+        return `Created and sent ${safeProject}.zip containing ${Object.keys(zip.files).length} files.`;
+    }
+
     async function executeTool(toolName, args) {
+        if (toolName === 'web_search') return searchWeb(args.query);
+        if (toolName === 'send_generated_file') return sendGeneratedFile(args.file_name, args.content, args.description);
+        if (toolName === 'send_project_zip') return sendProjectZip(args.files, args.project_name);
+        const githubToolNames = new Set(['list_repos','create_repo','delete_repo','rename_repo','upload_file','upload_image_to_github','read_file','get_auth_user','get_repo_info','list_branches','create_issue','star_repo']);
+        if (githubToolNames.has(toolName) && !GH_TOKEN) return 'GitHub access is not configured. Add the GitHub token already intended for this bot to the environment; no repository changes were made.';
         if (toolName === 'list_repos') return listRepos(args.username || GH_USERNAME);
         if (toolName === 'create_repo') return createRepo(args.name, args.description, args.is_private || args.private);
         if (toolName === 'delete_repo') {
-            const repoName = args.name;
-            if (!repoName || /^(all|every|each|\*)$/i.test(repoName)) return "not deleting ALL repos. name a specific one 💀";
-            return deleteRepo(args.owner || GH_USERNAME, repoName);
+            const repoName = String(args.name || '').trim();
+            if (!repoName || /^(all|every|each|\*)$/i.test(repoName)) return 'A single exact repository name is required.';
+            const owner = args.owner || GH_USERNAME;
+            pendingDeleteMap.set(m.sender, { owner, name: repoName, expiresAt: Date.now() + 10 * 60 * 1000 });
+            return `This permanently deletes ${owner}/${repoName}. No change has been made. To proceed, reply exactly: CONFIRM DELETE ${repoName}. Reply CANCEL to stop.`;
         }
         if (toolName === 'rename_repo') return renameRepo(args.owner || GH_USERNAME, args.old_name, args.new_name);
         if (toolName === 'upload_file') return uploadFile(args.owner || GH_USERNAME, args.repo, args.file_path, args.content, args.message);
@@ -424,11 +601,14 @@ export default async (context) => {
         { type: 'function', function: { name: 'get_repo_info', description: 'Get details about a specific GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
         { type: 'function', function: { name: 'list_branches', description: 'List branches of a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
         { type: 'function', function: { name: 'create_issue', description: 'Create an issue in a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, title: { type: 'string' }, body: { type: 'string' } }, required: ['owner', 'repo', 'title'] } } },
-        { type: 'function', function: { name: 'star_repo', description: 'Star a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } }
+        { type: 'function', function: { name: 'star_repo', description: 'Star a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
+        { type: 'function', function: { name: 'web_search', description: 'Search the live web for current documentation, technical answers, libraries, and recent information. Use when freshness or source links matter.', parameters: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] } } },
+        { type: 'function', function: { name: 'send_generated_file', description: 'Create a complete source or text file and send it to the user as a WhatsApp document attachment. Use when the user asks for a downloadable file.', parameters: { type: 'object', properties: { file_name: { type: 'string', description: 'Filename including extension, e.g. app.js or Main.java' }, content: { type: 'string', description: 'Complete file content' }, description: { type: 'string' } }, required: ['file_name', 'content'] } } },
+        { type: 'function', function: { name: 'send_project_zip', description: 'Create a ZIP containing multiple generated project files and send it as a WhatsApp attachment.', parameters: { type: 'object', properties: { project_name: { type: 'string' }, files: { type: 'array', items: { type: 'object', properties: { name: { type: 'string' }, content: { type: 'string' } }, required: ['name', 'content'] } } }, required: ['files'] } } }
     ];
 
-    async function callGroq(msgs, useTools) {
-        const payload = { model: 'openai/gpt-oss-120b', messages: msgs, max_tokens: 1024 };
+    async function callGroq(msgs, useTools, model = 'openai/gpt-oss-120b', maxTokens = 4096) {
+        const payload = { model, messages: msgs, max_tokens: maxTokens, temperature: 0.4 };
         if (useTools) { payload.tools = tools; payload.tool_choice = 'auto'; payload.parallel_tool_calls = false; }
         let currentKey = GROQ_KEY;
         for (let attempt = 0; attempt < 5; attempt++) {
@@ -456,7 +636,31 @@ export default async (context) => {
     try {
         const history = getHistory(m.sender);
         const lastRepo = getLastRepo(m.sender);
-        const userContent = body || (pendingImageBuf ? 'upload this image to github' : 'what can you do?');
+        let userContent = body || (pendingImageBuf ? 'Please inspect the attached image and explain what you see.' : documentContext ? 'Please inspect the attached file.' : 'What can you help me with?');
+
+        if (pendingImageBuf) {
+            try {
+                const imagePrompt = body || 'Describe this image accurately, including visible text, interface elements, errors, and code where readable.';
+                const visionResponse = await callGroq([
+                    { role: 'system', content: 'You are TechAI vision. Carefully inspect the supplied image. Read visible text exactly when possible, describe relevant UI/code/errors, and do not guess details that are not visible.' },
+                    { role: 'user', content: [
+                        { type: 'text', text: imagePrompt },
+                        { type: 'image_url', image_url: { url: `data:${pendingImageMime};base64,${pendingImageBuf.toString('base64')}` } }
+                    ] }
+                ], false, 'qwen/qwen3.8-27b', 1400);
+                if (visionResponse.ok) {
+                    const visionData = await visionResponse.json().catch(() => ({}));
+                    const description = visionData.choices?.[0]?.message?.content?.trim();
+                    if (description) userContent += `\\n\\nImage analysis from the attachment:\\n${description}`;
+                } else {
+                    userContent += '\\n\\nAn image was attached, but the vision model could not analyze it this time.';
+                }
+            } catch {
+                userContent += '\\n\\nAn image was attached, but image analysis failed this time.';
+            }
+        }
+
+        if (documentContext) userContent += `\\n\\n${documentContext}`;
         const systemPrompt = buildSystemPrompt(lastRepo);
 
         let turnMessages = [
@@ -541,7 +745,7 @@ export default async (context) => {
         }
 
         pushHistory(m.sender, 'assistant', finalReply);
-        await client.sendMessage(m.chat, { text: boxWrap(finalReply, 'ULTRATECHAGENT') });
+        await client.sendMessage(m.chat, { text: boxWrap(finalReply, 'TECHAI') }, { quoted: m });
         if (imageUploadedUrl) {
             await client.sendMessage(m.chat, {
                 text: `╭─❏ 「 IMAGE UPLOADED」
@@ -553,6 +757,6 @@ export default async (context) => {
 
     } catch (err) {
         try { await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }); } catch {}
-        await client.sendMessage(m.chat, { text: boxWrap('ran into an error, wtf 🙄 try again.', 'ULTRATECHAGENT') });
+        await client.sendMessage(m.chat, { text: boxWrap('Something went wrong while handling that request. Please try again.', 'TECHAI') }, { quoted: m });
     }
 };
