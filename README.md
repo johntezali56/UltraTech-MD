@@ -7,7 +7,7 @@
 ![Multi-Device](https://img.shields.io/badge/Multi--Device-Supported-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.2.34-blue?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.4.2-blue?style=flat-square)
 
 **A fast WhatsApp multi-device bot for group control, automation, AI chat, media editing and fun commands.**
 
@@ -104,7 +104,11 @@ SESSION=YOUR_SESSION_ID
 
 ## Features
 
-**NEW in 1.4.1**
+**NEW in 1.4.2**
+
+- Improved 18+ image-search parsing with Google/Bing retries and Brave page-link fallback.
+- Added video-search fallbacks for supported adult sites and hardened XVIDEOS extraction fallback.
+- Added alternate provider categories for random NSFW image commands.
 
 - `.save` saves group statuses and channel posts — reply to one with `.save`, or use `.save <number>` / `.save list`
 - `.dgs` deletes any group status by replying to it, even ones the bot never saw
