@@ -39,27 +39,27 @@ export async function developerGuard(context, next) {
 
 export default developerGuard;
 
-let publicUpdateAt = 0;
+let publicUpdateInProgress = false;
 let publicRestartAt = 0;
 
 export async function publicUpdateGuard(context, next) {
-  const { m, args = [], Owner } = context;
-  const mode = String(args?.[0] || '').toLowerCase();
+  const { m, Owner } = context;
   if (!Owner) {
     try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ Update controls are reserved for the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
-  if ((mode === 'force' || mode === 'baileys') && !Owner) {
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ Force updates and Baileys changes are owner-only.\n│ Use .update for the standard bot update.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+  if (publicUpdateInProgress) {
+    try { await m?.reply?.('An update check or installation is already running. Please wait for it to finish.'); } catch {}
     return;
   }
-  const now = Date.now();
-  if (now - publicUpdateAt < 90_000) {
-    try { await m?.reply?.('An update check or installation was started recently. Please wait before trying again.'); } catch {}
-    return;
+  // Lock only while a check/installation is actually executing. A completed
+  // preview must not block the Update now button that follows it.
+  publicUpdateInProgress = true;
+  try {
+    return await next();
+  } finally {
+    publicUpdateInProgress = false;
   }
-  publicUpdateAt = now;
-  return next();
 }
 
 export async function publicRestartGuard(context, next) {
