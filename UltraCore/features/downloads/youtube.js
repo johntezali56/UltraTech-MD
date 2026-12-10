@@ -127,6 +127,12 @@ export default {
           return sendInteractive(client, m, 'No pending YouTube result. Run ' + commandPrefix + 'youtube followed by a song or video title first.');
         }
         pending.delete(key);
+        const activeReply = replyListeners.get(key);
+        if (activeReply) {
+          client.ev?.off?.('messages.upsert', activeReply.handler);
+          clearTimeout(activeReply.timer);
+          replyListeners.delete(key);
+        }
         await deliverSelected(selected, choice);
         return;
       }
