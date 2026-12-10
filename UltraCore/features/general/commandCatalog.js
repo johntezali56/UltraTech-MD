@@ -2,7 +2,7 @@ import { DateTime } from 'luxon';
 import { getSettings } from '../../libraries/fastSettings.js';
 import { getDeviceMode } from '../../libraries/deviceMode.js';
 import { ButtonV2 } from '@whiskeysockets/baileys';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuLabel } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'fullmenu',
@@ -48,7 +48,7 @@ export default {
 
     for (const category of categories) {
       if (!category.commands.length) continue;
-      menuText += `╭─❏ 「 ${category.name}」\n`;
+      menuText += `╭─❏ 「 ${await formatMenuLabel(category.name)}」\n`;
       menuText += (await formatCommandList(category.commands)) + '\n';
       menuText += `╰───────────────\n\n`;
     }
