@@ -9,6 +9,7 @@ import crypto from 'crypto';
 import axios from 'axios';
 import fs from 'fs';
 import path from 'path';
+import os from 'os';
 
 const execAsync = promisify(exec);
 const fmt = (msg) => `╭─❏ 「 UPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
@@ -153,7 +154,7 @@ function dependenciesChanged(oldPackageText, newPackageText) {
 
 async function installDependenciesPreservingBaileys(root, opts) {
     const baileysDir = path.join(root, 'node_modules', '@whiskeysockets', 'baileys');
-    const backupDir = path.join(path.dirname(root), `.ultratech_baileys_backup_${path.basename(root)}`);
+    const backupDir = path.join(os.tmpdir(), `.ultratech_baileys_backup_${path.basename(root)}`);
     const hadBaileys = fs.existsSync(baileysDir);
     fs.rmSync(backupDir, { recursive: true, force: true });
     if (hadBaileys) fs.cpSync(baileysDir, backupDir, { recursive: true, force: true });
@@ -209,7 +210,7 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
         throw new Error('Downloaded release is incomplete: package.json or index.js is missing. Nothing was applied.');
     }
 
-    const rollbackDir = path.join(path.dirname(root), `.ultratech_rollback_${path.basename(root)}`);
+    const rollbackDir = path.join(os.tmpdir(), `.ultratech_rollback_${path.basename(root)}`);
     fs.rmSync(rollbackDir, { recursive: true, force: true });
     fs.cpSync(root, rollbackDir, {
         recursive: true, force: true,
