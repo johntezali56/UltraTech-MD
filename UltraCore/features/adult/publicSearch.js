@@ -33,11 +33,14 @@ async function runImage(context, provider, title) {
 
 async function runAdultImages(context, site) {
   const { client, m, text = '' } = context;
-  const query = String(text).trim().slice(0, 120);
-  if (!query) return sendInteractive(client, m, frame(site.toUpperCase(), ['Enter a search phrase.', `Example: .${site} search term`]));
+  const rawQuery = String(text).trim().slice(0, 140);
+  const countMatch = rawQuery.match(/(?:^|\\s)(\\d{1,2})$/);
+  const limit = countMatch ? Math.min(10, Math.max(1, Number(countMatch[1]))) : 1;
+  const query = countMatch ? rawQuery.slice(0, countMatch.index).trim() : rawQuery;
+  if (!query) return sendInteractive(client, m, frame(site.toUpperCase(), ['Enter a search phrase.', `Example: .${site} search term 10`]));
   await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
   try {
-    const result = await searchAdultImageSite(site, query, 5);
+    const result = await searchAdultImageSite(site, query, limit);
     if (result.mode === 'links') {
       const lines = result.items.map((item, i) => `${i + 1}. ${item.title}\n${item.url}`);
       await sendInteractive(client, m, frame(result.label, ['Image results were blocked by the image provider.', ...lines]));
