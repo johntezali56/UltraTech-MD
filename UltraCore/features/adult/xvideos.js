@@ -5,7 +5,7 @@ import { cypherxPlatformDownload, cleanFilename } from '../../libraries/ultratec
 const pendingSearches = new Map();
 const activeChats = new Set();
 const SEARCH_TTL_MS = 10 * 60 * 1000;
-const MAX_VIDEO_BYTES = 60 * 1024 * 1024;
+const MAX_VIDEO_BYTES = 50 * 1024 * 1024;
 const BLOCKED_TITLE_TERMS = /\b(teen|schoolgirl|schoolboy|school\s+girl|school\s+boy|underage|minor|child|children|kid|loli|shota|barely\s+legal)\b/i;
 
 function chatKey(m) {
@@ -90,7 +90,7 @@ export default {
 
       try {
         const { buffer, result } = await cypherxPlatformDownload('xvideos', selected.url, 'video');
-        if (buffer.length > MAX_VIDEO_BYTES) throw new Error('Video exceeds the 60 MB WhatsApp upload limit.');
+        if (buffer.length > MAX_VIDEO_BYTES) throw new Error('Video exceeds the 50 MB WhatsApp upload limit.');
 
         const title = String(result?.title || selected.title).slice(0, 100);
         const caption = '╭─❏ 「 XVIDEOS 」\n│ ' + title +
