@@ -195,18 +195,30 @@ KataBump uses a control panel upload workflow rather than a one-click GitHub dep
 
 ---
 
-### 6. Other Node.js hosts (including Brevohost)
+### 6. Brevohost
 
-If your provider gives you a Node.js panel with GitHub deployment or file upload:
+Brevohost deployment should use the provider's Node.js application panel. The exact Brevohost panel URL still needs confirmation before a direct deploy button can be added.
+
+1. Fork [UltraTech-MD](https://github.com/johntezali56/UltraTech-MD/fork).
+2. In Brevohost, create a **Node.js** application and select **Node.js 22.5 or newer**.
+3. If the panel supports GitHub deployment, connect your fork. Otherwise, download your fork using **Code → Download ZIP**, upload the ZIP to the file manager, and extract it.
+4. Make sure `package.json` and `index.js` are in the application root.
+5. If Brevohost provides an **Environment Variables** screen, add the values from [`env/.env.example`](env/.env.example) there. Set `NUMBER`; add `SESSION` only if you already have a supported session bundle.
+6. If the panel only supports an environment file, create `env/.env` from `env/.env.example` and edit it. This project reads the file from that exact path.
+7. Set the startup command to `npm start` (or the entry file to `index.js`), install dependencies if the panel does not do it automatically, then start the application and check its logs.
+
+---
+
+### 7. Other Node.js hosts
+
+For any other provider with a Node.js panel:
 
 1. Select **Node.js 22.5 or newer**.
-2. For GitHub deployment, connect your fork and set the start command to `npm start`.
-3. For ZIP upload, upload the project ZIP and extract it so `package.json` and `index.js` are in the application root.
-4. If the panel has an **Environment Variables** screen, add the values from [`env/.env.example`](env/.env.example) there before starting.
-5. If the panel only supports an environment file, create `env/.env` from `env/.env.example` and edit it.
-6. Set the startup file to `index.js`, start the service, and check its logs.
-
-Provider-specific buttons and screenshots should only be added once the provider's official deployment URL and workflow have been confirmed.
+2. Connect your fork or upload and extract the project ZIP.
+3. Keep `package.json` and `index.js` in the application root.
+4. Add the values from [`env/.env.example`](env/.env.example) in the provider's **Environment Variables** screen, if available.
+5. If the provider only supports an environment file, create `env/.env` from `env/.env.example`.
+6. Use `npm start` as the start command and check the logs after starting.
 
 ---
 
