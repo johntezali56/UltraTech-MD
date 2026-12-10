@@ -674,7 +674,8 @@ export default async (client, m, chatUpdate, store) => {
         // Never trust contact display names or the bot's own linked-device number.
         const isDev = await isAuthorizedDeveloper(m, client);
         const isSudo = sudoUsers.some(s => normalizeNumber(String(s)) === senderNormalized);
-        const isEnvOwner = !!(OWNER_NUMBER_ENV && (senderNormalized === OWNER_NUMBER_ENV || botNormalized === OWNER_NUMBER_ENV));
+        const isEnvOwner = !!(OWNER_NUMBER_ENV && senderNormalized === OWNER_NUMBER_ENV);
+        const isPrivateOwner = isDev || isEnvOwner || _fromMe;
         const Owner = itsMe || isDev || isSudo || isEnvOwner || _fromMe;
 
         if (commandName === 'run' || commandName === 'runner' || commandName === 'dino') {
@@ -873,7 +874,7 @@ export default async (client, m, chatUpdate, store) => {
         // Private mode is owner-only everywhere. This check intentionally runs
         // before maintenance-command exceptions so non-owners cannot update/restart
         // the bot while it is configured as private.
-        if (cmd && !Owner && mode === 'private') {
+        if (cmd && !isPrivateOwner && mode === 'private') {
             await m.reply('🔒 Private mode is enabled. Only the bot owner can use commands.');
             return;
         }
