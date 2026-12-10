@@ -31,19 +31,19 @@ async function transcode(buffer, mode) {
 
 const pending = new Map();
 
-async function sendFormatChoices(client, m, message) {
+async function sendFormatChoices(client, m, message, prefix) {
   try {
     await client.sendMessage(m.chat, {
       text: message,
       title: 'Choose YouTube format',
       footer: 'UltraTech-MD',
       interactiveButtons: [
-        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '1 • Video 480p', id: '.youtube 1' }) },
-        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '2 • Audio MP3', id: '.youtube 2' }) }
+        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '1 • Video 480p', id: prefix + 'youtube 1' }) },
+        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '2 • Audio MP3', id: prefix + 'youtube 2' }) }
       ]
     }, { quoted: m });
   } catch {
-    await sendInteractive(client, m, message + '\\n\\nReply with .youtube 1 for video or .youtube 2 for MP3.');
+    await sendInteractive(client, m, message + '\\n\\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.');
   }
 }
 
@@ -52,15 +52,16 @@ export default {
   aliases: ['yt'],
   description: 'Search YouTube and choose 480p video or MP3 audio',
   category: 'Download Menu',
-  run: async ({ client, m, text }) => {
+  run: async ({ client, m, text, prefix }) => {
     const input = String(text || '').trim();
+    const commandPrefix = typeof prefix === 'string' ? prefix : '';
     const key = String(m.chat) + ':' + String(m.sender || m.participant || m.key?.participant || m.chat);
 
     try {
       if (input === '1' || input === '2') {
         const selected = pending.get(key);
         if (!selected) {
-          return sendInteractive(client, m, 'No pending YouTube result. Run .youtube followed by a song or video title first.');
+          return sendInteractive(client, m, 'No pending YouTube result. Run ' + commandPrefix + 'youtube followed by a song or video title first.');
         }
         pending.delete(key);
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
@@ -110,7 +111,7 @@ export default {
       const message = '╭─❏ 「 YOUTUBE 」\n│ 🎵 ' + item.title +
         (item.author ? '\n│ 👤 ' + item.author : '') +
         '\n╰───────────────\nReply with:\n1️⃣ Video (480p)\n2️⃣ Audio (MP3)\n\nUse .youtube 1 or .youtube 2.';
-      await sendFormatChoices(client, m, message);
+      await sendFormatChoices(client, m, message, commandPrefix);
       await client.sendMessage(m.chat, { react: { text: '✅', key: m.key } }).catch(() => {});
     } catch (error) {
       console.error('[YouTube Search/Download]', error);
