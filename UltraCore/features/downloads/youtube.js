@@ -58,15 +58,9 @@ export default {
     const key = String(m.chat) + ':' + String(m.sender || m.participant || m.key?.participant || m.chat);
 
     try {
-      if (input === '1' || input === '2') {
-        const selected = pending.get(key);
-        if (!selected) {
-          return sendInteractive(client, m, 'No pending YouTube result. Run ' + commandPrefix + 'youtube followed by a song or video title first.');
-        }
-        pending.delete(key);
+      const deliverSelected = async (selected, choice) => {
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
-
-        const audio = input === '2';
+        const audio = choice === '2';
         const { buffer: sourceBuffer, result } = await cypherxDownload(selected.url, audio ? 'audio' : 'video');
         const buffer = await transcode(sourceBuffer, audio ? 'audio' : 'video');
         const title = String(result.title || selected.title || 'YouTube media').slice(0, 100);
@@ -90,6 +84,31 @@ export default {
           }, { quoted: m });
         }
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.key } }).catch(() => {});
+      };
+
+      // Accept plain replies, interactive-button IDs, and inline forms such as:
+      // +youtube 2 Wakadinali Mjanja wa Mjini
+      const choiceMatch = input.match(/^(?:[+.!/#]?youtube\\s+)?([12])(?:\\s*[•.)-].*)?$/i);
+      const inlineMatch = input.match(/^([12])\\s+(.+)$/s);
+      const choice = choiceMatch?.[1] || inlineMatch?.[1];
+      const inlineQuery = inlineMatch?.[2]?.trim();
+
+      if (choice && !inlineQuery) {
+        const selected = pending.get(key);
+        if (!selected) {
+          return sendInteractive(client, m, 'No pending YouTube result. Run ' + commandPrefix + 'youtube followed by a song or video title first.');
+        }
+        pending.delete(key);
+        await deliverSelected(selected, choice);
+        return;
+      }
+
+      if (inlineQuery) {
+        let selected;
+        const results = await cypherxSearch('youtube', inlineQuery, 5);
+        if (!results.length) throw new Error('No YouTube results were returned for that search.');
+        selected = results[0];
+        await deliverSelected(selected, choice);
         return;
       }
 
