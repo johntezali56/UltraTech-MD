@@ -11,3 +11,6 @@ store.json
 # Private environment and user settings
 env/.env
 env/user-settings/*.local.*
+
+# Private TechAI credentials (copy to server; never commit real keys)
+UltraCore/techai.local.js
