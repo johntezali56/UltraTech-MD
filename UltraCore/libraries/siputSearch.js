@@ -33,6 +33,18 @@ function normalizeUrl(value) {
   return isHttpUrl(url) ? url : '';
 }
 
+function isFromDomain(value, host) {
+  const url = normalizeUrl(value);
+  if (!url || !host) return false;
+  try {
+    const hostname = new URL(url).hostname.toLowerCase();
+    const expected = String(host).toLowerCase();
+    return hostname === expected || hostname.endsWith('.' + expected);
+  } catch {
+    return false;
+  }
+}
+
 function isLikelyImageUrl(url) {
   if (!isHttpUrl(url)) return false;
   return /\.(?:jpe?g|png|gif|webp|avif|bmp)(?:[?#]|$)/i.test(url) ||
@@ -94,21 +106,25 @@ function sourcePageFrom(item) {
 }
 
 function normalizeImages(payload, query, limit = 5, options = {}) {
+  const siteHost = options.siteHost || '';
   const found = [];
   const seen = new Set();
   for (const item of collectObjects(payload)) {
     const image = imageFrom(item);
+    const page = sourcePageFrom(item);
     if (!image || seen.has(image)) continue;
+    if (siteHost && !(page ? isFromDomain(page, siteHost) : isFromDomain(image, siteHost))) continue;
     seen.add(image);
     found.push({
       image,
       title: cleanText(item.title || item.name || item.alt || item.description || item.caption || query, 100),
-      page: sourcePageFrom(item)
+      page
     });
     if (found.length >= limit) break;
   }
 
-  // Accept image URLs returned by the provider even when source-page metadata is absent.
+  // Generic URL scanning cannot verify the source of a site-specific image search.
+  if (!siteHost) {
   {
     const scanStrings = (value, depth = 0) => {
       if (!value || depth > 9 || found.length >= limit) return;
@@ -132,6 +148,7 @@ function normalizeImages(payload, query, limit = 5, options = {}) {
       }
     };
     scanStrings(payload);
+  }
   }
   return found;
 }
@@ -178,21 +195,26 @@ export async function searchSiputImages(provider, query, limit = 5) {
   return items;
 }
 
-export async function searchSiputWeb(query, limit = 5) {
+export async function searchSiputWeb(query, limit = 5, options = {}) {
   const payload = await siputRequest('/api/s/brave', query);
-  const items = normalizeWeb(payload, limit);
+  const candidates = normalizeWeb(payload, options.siteHost ? Math.max(limit * 5, 25) : limit);
+  const items = options.siteHost
+    ? candidates.filter(item => isFromDomain(item.url, options.siteHost)).slice(0, limit)
+    : candidates;
   if (!items.length) throw new Error('Web search returned no usable links');
   return items;
 }
 
-export async function searchAdultImageSite(site, query, limit = 4) {
+export async function searchAdultImageSite(site, query, limit = 5) {
   const config = ADULT_IMAGE_SITES[site];
   if (!config) throw new Error('Unknown image site');
   const searchQuery = `site:${config.host} ${query}`;
   const errors = [];
   for (const provider of ['google', 'bing']) {
     try {
-      const payload = await siputRequest(IMAGE_ENDPOINTS[provider], searchQuery);\n      const items = normalizeImages(payload, searchQuery, limit);\n      if (!items.length) throw new Error('No verified images from ' + config.host);
+      const payload = await siputRequest(IMAGE_ENDPOINTS[provider], searchQuery);
+      const items = normalizeImages(payload, searchQuery, limit, { siteHost: config.host });
+      if (!items.length) throw new Error('No verified images from ' + config.host);
       if (items.length) return { ...config, items, provider, mode: 'images' };
     } catch (error) {
       errors.push(error);
@@ -201,7 +223,7 @@ export async function searchAdultImageSite(site, query, limit = 4) {
 
   // If an image engine blocks the site or changes its response, return searchable page links.
   try {
-    const items = await searchSiputWeb(searchQuery, limit);
+    const items = await searchSiputWeb(searchQuery, limit, { siteHost: config.host });
     if (items.length) return { ...config, items, provider: 'Brave', mode: 'links' };
   } catch (error) {
     errors.push(error);
@@ -212,6 +234,6 @@ export async function searchAdultImageSite(site, query, limit = 4) {
 export async function searchAdultVideoSite(site, query, limit = 5) {
   const config = VIDEO_SITES[site];
   if (!config) throw new Error('Unknown video site');
-  const items = await searchSiputWeb(`site:${config.host} ${query}`, limit);
+  const items = await searchSiputWeb(`site:${config.host} ${query}`, limit, { siteHost: config.host });
   return { ...config, items };
 }
