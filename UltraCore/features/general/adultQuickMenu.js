@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getAdultMenuCommands, formatCommandList } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'nsfwmenu',
@@ -30,9 +30,7 @@ export default {
     let menuText = `╭─❏ 「 +18 MENU」
 │ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
 
-    const { categories } = await getCommandCategories();
-    const registeredCommands = categories.find(category => category.key === 'Adult')?.commands || [];
-    const commandFiles = [...new Set([...registeredCommands, ...["ass","boobs","hentai","xvideos","googleimg","bingimg","pinsearch","pornpics","imagefap","erome","sexcom","redgifs","pornhub","redtube","youporn","xhamster"]])].sort((a, b) => a.localeCompare(b));
+    const commandFiles = await getAdultMenuCommands();
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
     menuText += `╰───────────────\n`;
