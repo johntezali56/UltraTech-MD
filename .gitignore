@@ -1,0 +1,13 @@
+node_modules/
+.env
+Session/
+Session-backup-before-sqlite/
+session/
+*.db
+store.json
+.bot.lock
+.supervisor.lock
+
+# Private environment and user settings
+env/.env
+env/user-settings/*.local.*
