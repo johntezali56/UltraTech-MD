@@ -270,3 +270,64 @@ export function getInspirationalMessage(timeZone) {
     _recentInspirations.set(period, [...recent, selected.index].slice(-3));
     return selected.message;
 }
+
+
+// Translate bot-authored outgoing text centrally so command modules do not each
+// need their own language implementation. Failed translations safely fall back
+// to the original message; user input, media, buttons, and binary payloads are
+// never modified here.
+const _outgoingTranslationCache = new Map();
+let _translateModulePromise;
+
+function _protectTranslationTokens(value) {
+    const tokens = [];
+    const protectedText = value.replace(
+        /\`[\s\S]*?\`|https?:\/\/[^\s]+|www\.[^\s]+|@[\w.-]+|\*?\.?[a-z][\w-]*(?:\s*\|\s*\.?[a-z][\w-]*)?/gi,
+        match => {
+            const token = `ZXQTRANSLATE${tokens.length}QXZ`;
+            tokens.push(match);
+            return token;
+        }
+    );
+    return { protectedText, tokens };
+}
+
+async function _translateText(value, target) {
+    if (typeof value !== 'string' || !value.trim() || target === 'en') return value;
+    if (value.length > 4500 || /^\s*(?:eyJ[a-zA-Z0-9_-]{30,}|-----BEGIN)/.test(value)) return value;
+    const key = target + ':' + value;
+    if (_outgoingTranslationCache.has(key)) return _outgoingTranslationCache.get(key);
+    try {
+        if (!_translateModulePromise) _translateModulePromise = import('@vitalets/google-translate-api');
+        const mod = await _translateModulePromise;
+        const translator = mod.translate || mod.default?.translate || mod.default;
+        if (typeof translator !== 'function') return value;
+        const { protectedText, tokens } = _protectTranslationTokens(value);
+        const result = await translator(protectedText, { to: target });
+        let translated = result?.text || value;
+        tokens.forEach((token, index) => {
+            translated = translated.replaceAll(`ZXQTRANSLATE${index}QXZ`, token);
+        });
+        if (_outgoingTranslationCache.size > 1200) {
+            _outgoingTranslationCache.delete(_outgoingTranslationCache.keys().next().value);
+        }
+        _outgoingTranslationCache.set(key, translated);
+        return translated;
+    } catch {
+        return value;
+    }
+}
+
+export async function translateOutgoingContent(content) {
+    const target = _currentLang;
+    if (!content || typeof content !== 'object' || target === 'en') return content;
+    if (content.react || content.delete || content.sticker || content.audio || content.video ||
+        content.image && !content.caption || content.document || content.contact || content.contacts ||
+        content.location || content.liveLocation || content.poll || content.buttons || content.templateButtons) {
+        if (!content.caption) return content;
+    }
+    const translated = { ...content };
+    if (typeof content.text === 'string') translated.text = await _translateText(content.text, target);
+    if (typeof content.caption === 'string') translated.caption = await _translateText(content.caption, target);
+    return translated;
+}
