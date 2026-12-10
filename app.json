@@ -56,11 +56,6 @@
       "required": false,
       "value": "UltraTech-MD"
     },
-    "PORT": {
-      "description": "HTTP health and pairing page port.",
-      "required": false,
-      "value": "20343"
-    },
     "GROK_KEY": {
       "description": "Optional Grok/xAI API key.",
       "required": false
@@ -72,6 +67,16 @@
     "REPLICATE_API_TOKEN": {
       "description": "Optional Replicate API token for AI music generation (.aisong). Keep this secret.",
       "required": false
+    },
+    "DEVICE": {
+      "description": "WhatsApp device label.",
+      "required": false,
+      "value": "default"
+    },
+    "TZ": {
+      "description": "Timezone used by the bot, e.g. Africa/Nairobi.",
+      "required": false,
+      "value": "Africa/Nairobi"
     }
   },
   "addons": [
