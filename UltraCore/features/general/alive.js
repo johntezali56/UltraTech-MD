@@ -35,10 +35,19 @@ function getRuntimeSnapshot(client) {
     Number.isFinite(socket?.ping) ? Math.round(socket.ping) : null;
 
   let version = 'Unknown';
-  try {
-    const packageJson = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'package.json'), 'utf8'));
-    version = packageJson.version || version;
-  } catch {}
+  const packageCandidates = [
+    path.resolve(__dirname, '../../..', 'package.json'),
+    path.resolve(process.cwd(), 'package.json')
+  ];
+  for (const packagePath of packageCandidates) {
+    try {
+      const packageJson = JSON.parse(fs.readFileSync(packagePath, 'utf8'));
+      if (packageJson.version) {
+        version = packageJson.version;
+        break;
+      }
+    } catch {}
+  }
 
   return {
     rssMb: Math.round(memory.rss / 1024 / 1024),

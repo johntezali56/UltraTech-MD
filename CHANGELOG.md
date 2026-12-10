@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.3 — Branded updates and complete command registration
+
+- Added the UltraTech-MD branded thumbnail to update notifications while retaining the existing rounded update actions.
+- Registered unique commands from additional feature folders without overriding existing command handlers; the menu count remains based on unique registered commands.
+- Preserved the interactive HTML mini-app delivery path for .alive and aligned its displayed version with the bot's own package metadata.
+- Bumped the project version and README badge to 1.4.3.
+
 ## 1.4.2 — Search reliability and 18+ command fixes
 
 - Hardened image-result URL parsing for Google, Bing, and Pinterest search responses.
