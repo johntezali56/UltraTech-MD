@@ -209,6 +209,37 @@ const INSPIRATION_BY_TIME = {
     ]
 };
 
+const ARABIC_INSPIRATION_BY_TIME = {
+    morning: [
+        'كل يوم جديد فرصة لتصبح الشخص الذي تطمح إليه.',
+        'ابدأ من حيث أنت؛ فالخطوات الصغيرة تقودك إلى الأمام.',
+        'لا تحتاج إلى خطة مثالية، بل إلى خطوة شجاعة.',
+        'اجعل هدفك يقود يومك، لا هموم الأمس.',
+        'مستقبلك تصنعه اختياراتك اليوم.'
+    ],
+    afternoon: [
+        'واصل التقدم؛ فالنجاح لا يحتاج دائماً إلى ضجيج.',
+        'ركز على الخطوة التالية، لا على الطريق كله.',
+        'الاستمرار يوصلك إلى أماكن لا يصل إليها الحماس وحده.',
+        'يمكنك أن تتوقف قليلاً، ثم تبدأ من جديد.',
+        'اجعل بقية يومك ذات قيمة بطريقتك.'
+    ],
+    evening: [
+        'افخر بالجهد الذي لم يره أحد.',
+        'كل درس تعلمته اليوم قد يصبح قوة لك غداً.',
+        'لقد تجاوزت يوماً آخر؛ امنح نفسك بعض التقدير.',
+        'النمو ليس دائماً صاخباً؛ أحياناً يكون اختياراً أفضل.',
+        'دع الامتنان يكون أكبر من الأمور التي لم تسر كما أردت.'
+    ],
+    night: [
+        'الراحة جزء من الرحلة، وليست مكافأة عليك استحقاقها.',
+        'الغد صفحة جديدة؛ لا تحتاج إلى كتابتها الليلة.',
+        'اترك ما لا تستطيع تغييره، واحمِ سلامك الداخلي.',
+        'حتى أطول ليلة تنتهي بصباح جديد.',
+        'لقد فعلت ما يكفي اليوم؛ تنفس وارتح وابدأ من جديد.'
+    ]
+};
+
 const _recentInspirations = new Map();
 
 function getTimePeriod(timeZone) {
@@ -230,7 +261,8 @@ function getTimePeriod(timeZone) {
 
 export function getInspirationalMessage(timeZone) {
     const period = getTimePeriod(timeZone);
-    const messages = INSPIRATION_BY_TIME[period];
+    const messageSet = _currentLang === 'ar' ? ARABIC_INSPIRATION_BY_TIME : INSPIRATION_BY_TIME;
+    const messages = messageSet[period];
     const recent = _recentInspirations.get(period) || [];
     const available = messages.map((message, index) => ({ message, index }))
         .filter(item => !recent.includes(item.index));
