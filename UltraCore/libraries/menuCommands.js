@@ -99,7 +99,7 @@ export const MENU_STYLES = [
   { id: 6, name: 'Arrow', bullet: '➤', header: '╭──', headerEnd: '──╮', footer: '╰──────────' },
   { id: 7, name: 'Square', bullet: '▪', header: '┌──', headerEnd: '──┐', footer: '└──────────' },
   { id: 8, name: 'Circle', bullet: '●', header: '╭──', headerEnd: '──╮', footer: '╰──────────' },
-  { id: 9, name: 'Star', bullet: '★', header: '✧「', headerEnd: '」✧', footer: '✧────────✧' },
+  { id: 9, name: 'Star', bullet: '★', header: '★「', headerEnd: '」★', footer: '★────────★' },
   { id: 10, name: 'Wave', bullet: '»', header: '〜「', headerEnd: '」〜', footer: '〜────────〜' },
   { id: 11, name: 'Chain', bullet: '⛓', header: '╭•─⛓', headerEnd: '⛓─•╮', footer: '╰•─⛓━━━━━━━━━━⛓─•╯' },
   { id: 12, name: 'Emerald Frame', bullet: '◆', header: '╭━━━〔', headerEnd: '〕━━━╮', footer: '╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯' }
