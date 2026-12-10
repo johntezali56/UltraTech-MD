@@ -24,7 +24,7 @@ export default async (client, m) => {
         const body = String(m.body || m.text || '').trim();
         const prefix = String(settings?.prefix || '.');
         const commandText = body.startsWith(prefix) ? body.slice(prefix.length).trim() : body;
-        const [commandName, commandArg] = commandText.toLowerCase().split(/\\s+/, 2);
+        const [commandName, commandArg] = commandText.toLowerCase().split(' ').filter(Boolean).slice(0, 2);
         // Do not react to the command that disables autoreact itself.
         if (commandName === 'autoreact' && ['off', 'disable', 'disabled', 'deactivate', 'deactivated', 'false', '0', 'no', 'stop'].includes(commandArg)) return;
         const mode = normalizeMode(settings?.autoreact);
