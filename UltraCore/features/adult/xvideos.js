@@ -60,7 +60,7 @@ export default async (context) => {
         const html = videoRes.data;
         const getPlayerValue = (method) => {
             const escapedMethod = method.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-            const pattern = new RegExp(`html5player\\.${escapedMethod}\\(\\s*(['"`])([\\s\\S]*?)\\1\\s*\\)`);
+            const pattern = new RegExp("html5player\\\\." + escapedMethod + "\\\\(\\\\s*(['\"\\\\x60])([\\\\s\\\\S]*?)\\\\1\\\\s*\\\\)");
             const value = pattern.exec(html)?.[2];
             return value ? value.replace(/\\\//g, '/').replace(/&amp;/g, '&') : null;
         };
