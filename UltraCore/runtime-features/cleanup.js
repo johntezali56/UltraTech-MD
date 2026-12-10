@@ -61,7 +61,7 @@ async function removeContents(dirPath, { maxAgeMs = 0, recursive = true } = {}) 
 async function cleanTemporaryFiles({ boot = false } = {}) {
     let removedFiles = 0;
     let freedBytes = 0;
-    const maxAgeMs = boot ? BOOT_STALE_AGE_MS : PERIODIC_STALE_AGE_MS;
+    const maxAgeMs = boot ? 0 : PERIODIC_STALE_AGE_MS;
 
     for (const name of TMP_DIRS) {
         const dir = path.join(ROOT, name);
