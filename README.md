@@ -97,17 +97,17 @@ See the complete variable list in [`env/.env.example`](env/.env.example). Hostin
 
 </div>
 
-1. Tap **Deploy to Heroku** and sign in to your Heroku account.
-2. Choose an app name and region.
-3. On the configuration screen, fill in the environment fields before deployment:
+1. 🔗 Tap **Deploy to Heroku** and sign in to your Heroku account.
+2. 🛠️ Choose an app name and region.
+3. ⚙️ On the configuration screen, fill in the environment fields before deployment:
    - `NUMBER` — your WhatsApp number with country code, digits only.
    - `NAME` — owner display name.
    - `MODE` — use `private` or `public`.
    - `PREFIX` — command prefix, normally `.`.
    - `BOT_NAME` — the name shown by the bot.
    - `SESSION` — optional; leave blank if you will pair after deployment.
-4. Add any optional API keys you want to use, then click **Deploy**.
-5. When the build finishes, open the app logs and follow the pairing instructions.
+4. 🔐 Add any optional API keys you want to use, then click **Deploy**.
+5. 🚀 When the build finishes, open the app logs and follow the pairing instructions.
 
 The Heroku deployment manifest is `app.json`. Heroku uses it to show the configuration fields before creating the app. If you change a value later, edit it under the app's **Settings → Config Vars** and restart the app.
 
@@ -121,12 +121,12 @@ The Heroku deployment manifest is `app.json`. Heroku uses it to show the configu
 
 </div>
 
-1. Tap **Deploy to Render**.
-2. Sign in and connect your GitHub account if asked.
-3. Render reads the repository's `render.yaml` Blueprint configuration.
-4. Before creating the service, enter the required `NUMBER` value and optional `SESSION`.
-5. Add any other values you need under the service's **Environment** settings, using [`env/.env.example`](env/.env.example) as the reference.
-6. Create the service and wait for the build to finish. Check **Logs** if startup fails.
+1. 🔗 Tap **Deploy to Render**.
+2. 🛠️ Sign in and connect your GitHub account if asked.
+3. ⚙️ Render reads the repository's `render.yaml` Blueprint configuration.
+4. 🔐 Before creating the service, enter the required `NUMBER` value and optional `SESSION`.
+5. 🚀 Add any other values you need under the service's **Environment** settings, using [`env/.env.example`](env/.env.example) as the reference.
+6. 📋 Create the service and wait for the build to finish. Check **Logs** if startup fails.
 
 **Important:** use an always-on Render instance for a continuously connected WhatsApp bot. Free web services can spin down after inactivity. The local filesystem can also be reset on redeploy; use a supported session value or persistent storage if you rely on locally stored authentication files.
 
@@ -140,12 +140,12 @@ The Heroku deployment manifest is `app.json`. Heroku uses it to show the configu
 
 </div>
 
-1. Tap **Deploy on Railway**, then choose **New Project → GitHub Repo**.
-2. Connect GitHub and select your fork of `UltraTech-MD`.
-3. Choose **Add Variables** before deploying.
-4. Add `NUMBER` (required) and `SESSION` (optional). Add owner settings and optional API keys from [`env/.env.example`](env/.env.example) as needed.
-5. Click **Deploy**.
-6. Open the service's **Deployments** and **Logs** to confirm that it starts.
+1. 🔗 Tap **Deploy on Railway**, then choose **New Project → GitHub Repo**.
+2. 🛠️ Connect GitHub and select your fork of `UltraTech-MD`.
+3. ⚙️ Choose **Add Variables** before deploying.
+4. 🔐 Add `NUMBER` (required) and `SESSION` (optional). Add owner settings and optional API keys from [`env/.env.example`](env/.env.example) as needed.
+5. 🚀 Click **Deploy**.
+6. 📋 Open the service's **Deployments** and **Logs** to confirm that it starts.
 
 The repository includes `railway.json` with the Node.js 22 build setup, FFmpeg dependency, start command, and session volume configuration. You can edit variables later from the service's **Variables** tab.
 
@@ -159,13 +159,13 @@ The repository includes `railway.json` with the Node.js 22 build setup, FFmpeg d
 
 </div>
 
-1. Tap **Import to Replit** and sign in.
-2. Import the GitHub repository into a new Repl.
-3. Open **Secrets** (the lock icon) in the Replit tools.
-4. Add `NUMBER`, and add `SESSION` if you already have one. Add other owner settings and API keys as required.
-5. Make sure the Repl uses Node.js 22.5 or newer.
-6. Run the project using `npm start`.
-7. Check the Console for the startup and pairing instructions.
+1. 🔗 Tap **Import to Replit** and sign in.
+2. 🛠️ Import the GitHub repository into a new Repl.
+3. ⚙️ Open **Secrets** (the lock icon) in the Replit tools.
+4. 🔐 Add `NUMBER`, and add `SESSION` if you already have one. Add other owner settings and API keys as required.
+5. 🚀 Make sure the Repl uses Node.js 22.5 or newer.
+6. 📋 Run the project using `npm start`.
+7. ▶️ Check the Console for the startup and pairing instructions.
 
 Use Replit Secrets for private values. Do not paste session data or API keys into source files. For uninterrupted operation, choose a Replit deployment option that supports a continuously running process.
 
@@ -181,15 +181,15 @@ Use Replit Secrets for private values. Do not paste session data or API keys int
 
 KataBump uses a control panel upload workflow rather than a one-click GitHub deployment.
 
-1. **Fork the repository:** [Fork UltraTech-MD](https://github.com/johntezali56/UltraTech-MD/fork).
-2. Open your fork and choose **Code → Download ZIP**.
-3. Sign in to the [KataBump dashboard](https://dashboard.katabump.com/) and create a **Node.js** server.
-4. Open the server's [control panel](https://control.katabump.com/) and select **Node.js 22.5 or newer** in the **Startup** tab.
-5. Open **Files**, upload the ZIP you downloaded, then use **Unarchive/Extract**. Make sure `package.json` and `index.js` are directly in the server's main folder, not buried inside an extra folder.
-6. In the extracted project, open the `env` folder. Copy `env/.env.example` and create a new file beside it named **`.env`**. The resulting path must be `env/.env`.
-7. Edit `env/.env` and fill in `NUMBER`, `NAME`, and any other settings you need. Add `SESSION` only if you already have a supported session bundle; otherwise leave it blank.
-8. In **Startup**, set the JavaScript entry file to `index.js`. Save the settings.
-9. Start the server and watch the Console. The panel should install dependencies from `package.json`; if it does not, run `npm install` in the panel terminal, then start again.
+1. 🔗 **Fork the repository:** [Fork UltraTech-MD](https://github.com/johntezali56/UltraTech-MD/fork).
+2. 🛠️ Open your fork and choose **Code → Download ZIP**.
+3. ⚙️ Sign in to the [KataBump dashboard](https://dashboard.katabump.com/) and create a **Node.js** server.
+4. 🔐 Open the server's [control panel](https://control.katabump.com/) and select **Node.js 22.5 or newer** in the **Startup** tab.
+5. 🚀 Open **Files**, upload the ZIP you downloaded, then use **Unarchive/Extract**. Make sure `package.json` and `index.js` are directly in the server's main folder, not buried inside an extra folder.
+6. 📋 In the extracted project, open the `env` folder. Copy `env/.env.example` and create a new file beside it named **`.env`**. The resulting path must be `env/.env`.
+7. ▶️ Edit `env/.env` and fill in `NUMBER`, `NAME`, and any other settings you need. Add `SESSION` only if you already have a supported session bundle; otherwise leave it blank.
+8. 📂 In **Startup**, set the JavaScript entry file to `index.js`. Save the settings.
+9. 🧪 Start the server and watch the Console. The panel should install dependencies from `package.json`; if it does not, run `npm install` in the panel terminal, then start again.
 
 **Important:** this project reads its uploaded environment file from `env/.env`. Do not create the file only at the repository root. KataBump's [ZIP upload guide](https://docs.katabump.com/launch-your-bot/upload-via-web/) and [Node.js guide](https://docs.katabump.com/guides/nodejs/) show the panel workflow.
 
@@ -199,13 +199,13 @@ KataBump uses a control panel upload workflow rather than a one-click GitHub dep
 
 Brevohost deployment should use the provider's Node.js application panel. The exact Brevohost panel URL still needs confirmation before a direct deploy button can be added.
 
-1. Fork [UltraTech-MD](https://github.com/johntezali56/UltraTech-MD/fork).
-2. In Brevohost, create a **Node.js** application and select **Node.js 22.5 or newer**.
-3. If the panel supports GitHub deployment, connect your fork. Otherwise, download your fork using **Code → Download ZIP**, upload the ZIP to the file manager, and extract it.
-4. Make sure `package.json` and `index.js` are in the application root.
-5. If Brevohost provides an **Environment Variables** screen, add the values from [`env/.env.example`](env/.env.example) there. Set `NUMBER`; add `SESSION` only if you already have a supported session bundle.
-6. If the panel only supports an environment file, create `env/.env` from `env/.env.example` and edit it. This project reads the file from that exact path.
-7. Set the startup command to `npm start` (or the entry file to `index.js`), install dependencies if the panel does not do it automatically, then start the application and check its logs.
+1. 🔗 Fork [UltraTech-MD](https://github.com/johntezali56/UltraTech-MD/fork).
+2. 🛠️ In Brevohost, create a **Node.js** application and select **Node.js 22.5 or newer**.
+3. ⚙️ If the panel supports GitHub deployment, connect your fork. Otherwise, download your fork using **Code → Download ZIP**, upload the ZIP to the file manager, and extract it.
+4. 🔐 Make sure `package.json` and `index.js` are in the application root.
+5. 🚀 If Brevohost provides an **Environment Variables** screen, add the values from [`env/.env.example`](env/.env.example) there. Set `NUMBER`; add `SESSION` only if you already have a supported session bundle.
+6. 📋 If the panel only supports an environment file, create `env/.env` from `env/.env.example` and edit it. This project reads the file from that exact path.
+7. ▶️ Set the startup command to `npm start` (or the entry file to `index.js`), install dependencies if the panel does not do it automatically, then start the application and check its logs.
 
 ---
 
@@ -213,21 +213,21 @@ Brevohost deployment should use the provider's Node.js application panel. The ex
 
 For any other provider with a Node.js panel:
 
-1. Select **Node.js 22.5 or newer**.
-2. Connect your fork or upload and extract the project ZIP.
-3. Keep `package.json` and `index.js` in the application root.
-4. Add the values from [`env/.env.example`](env/.env.example) in the provider's **Environment Variables** screen, if available.
-5. If the provider only supports an environment file, create `env/.env` from `env/.env.example`.
-6. Use `npm start` as the start command and check the logs after starting.
+1. 🔗 Select **Node.js 22.5 or newer**.
+2. 🛠️ Connect your fork or upload and extract the project ZIP.
+3. ⚙️ Keep `package.json` and `index.js` in the application root.
+4. 🔐 Add the values from [`env/.env.example`](env/.env.example) in the provider's **Environment Variables** screen, if available.
+5. 🚀 If the provider only supports an environment file, create `env/.env` from `env/.env.example`.
+6. 📋 Use `npm start` as the start command and check the logs after starting.
 
 ---
 
 ### Pair WhatsApp after deployment
 
-1. Open WhatsApp on your phone.
-2. Go to **Settings → Linked Devices → Link a Device**.
-3. Use the bot's pairing instructions or the [UltraTech Pairing Hub](http://51.68.234.157:20084/) if your deployment directs you there.
-4. If the platform requires a session value, add the generated supported session to its `SESSION` environment variable and restart the service.
+1. 🔗 Open WhatsApp on your phone.
+2. 🛠️ Go to **Settings → Linked Devices → Link a Device**.
+3. ⚙️ Use the bot's pairing instructions or the [UltraTech Pairing Hub](http://51.68.234.157:20084/) if your deployment directs you there.
+4. 🔐 If the platform requires a session value, add the generated supported session to its `SESSION` environment variable and restart the service.
 
 ---
 
