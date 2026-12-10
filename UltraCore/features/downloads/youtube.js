@@ -1,5 +1,33 @@
 import { sendInteractive } from '../../libraries/sendInteractive.js';
 import { cypherxSearch, cypherxDownload, cleanFilename } from '../../libraries/cypherxDownloader.js';
+import { mkdtemp, writeFile, readFile, rm, stat } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { spawn } from 'node:child_process';
+
+async function transcode(buffer, mode) {
+  const dir = await mkdtemp(join(tmpdir(), 'ultratech-yt-'));
+  const input = join(dir, 'source.media');
+  const output = join(dir, mode === 'audio' ? 'audio.mp3' : 'video.mp4');
+  try {
+    await writeFile(input, buffer);
+    await new Promise((resolve, reject) => {
+      const args = mode === 'audio'
+        ? ['-y', '-i', input, '-vn', '-codec:a', 'libmp3lame', '-b:a', '192k', output]
+        : ['-y', '-i', input, '-vf', 'scale=-2:min(480\\,ih)', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', output];
+      const process = spawn('ffmpeg', args, { stdio: 'ignore' });
+      process.once('error', reject);
+      process.once('close', code => code === 0 ? resolve() : reject(new Error('FFmpeg conversion failed (exit ' + code + ').')));
+    });
+    const info = await stat(output);
+    if (!info.size || info.size > 60 * 1024 * 1024) {
+      throw new Error('Converted file is empty or exceeds the 60 MB WhatsApp limit.');
+    }
+    return await readFile(output);
+  } finally {
+    await rm(dir, { recursive: true, force: true }).catch(() => {});
+  }
+}
 
 const pending = new Map();
 
@@ -38,7 +66,7 @@ export default {
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
 
         const audio = input === '2';
-        const { buffer, contentType, result } = await cypherxDownload(selected.url, audio ? 'audio' : 'video');
+        const { buffer: sourceBuffer, result } = await cypherxDownload(selected.url, audio ? 'audio' : 'video');\n        const buffer = await transcode(sourceBuffer, audio ? 'audio' : 'video');
         const title = String(result.title || selected.title || 'YouTube media').slice(0, 100);
         const author = result.author || selected.author || '';
         const caption = '*' + title + '*' + (author ? '\nBy: ' + author : '') +
@@ -54,7 +82,7 @@ export default {
         } else {
           await client.sendMessage(m.chat, {
             video: buffer,
-            mimetype: contentType.startsWith('video/') ? contentType : 'video/mp4',
+            mimetype: 'video/mp4',
             fileName: cleanFilename(title, '.mp4'),
             caption
           }, { quoted: m });
