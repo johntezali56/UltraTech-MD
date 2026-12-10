@@ -53,7 +53,8 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
 ---
 ### ULTRATECH MD NEW MENU
-`` https://github.com/johntezali56/UltraTech-MD/blob/main/Ultratechmenu.jpg``
+<img src="https://github.com/johntezali56/UltraTech-MD/blob/main/Ultratechmenu.jpg" width="100%" />
+
 
  ---
 
