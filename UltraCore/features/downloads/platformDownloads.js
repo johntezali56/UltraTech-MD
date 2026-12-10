@@ -24,10 +24,11 @@ const plugins = platforms.map(platform => ({
   aliases: commandNames[platform] ? [platform + 'dl'] : [],
   description: 'Download media from ' + platform,
   category: 'Download Menu',
-  run: async ({ client, m, text }) => {
+  run: async ({ client, m, text, prefix }) => {
     const source = String(text || '').trim();
+    const commandPrefix = typeof prefix === 'string' ? prefix : '';
     if (!source) {
-      return sendInteractive(client, m, 'Usage: .' + (commandNames[platform] || platform + 'dl') + ' https://...\nSend a public media URL from ' + platform + '.');
+      return sendInteractive(client, m, 'Usage: ' + commandPrefix + (commandNames[platform] || platform + 'dl') + ' https://...\nSend a public media URL from ' + platform + '.');
     }
 
     let url;
