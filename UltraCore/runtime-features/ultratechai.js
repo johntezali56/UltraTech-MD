@@ -904,19 +904,39 @@ export default async (context) => {
                     provider: provider.name,
                     model: provider.model,
                     status: response.status,
-                    code: errorBody?.error?.code || 'unknown',
-                    message: errorBody?.error?.message || 'Provider rejected the request'
+                    code: errorBody?.error?.code || errorBody?.error?.status || 'unknown',
+                    message: String(errorBody?.error?.message || errorBody?.message || 'Provider rejected the request').slice(0, 300)
                 };
                 providerFailures.push(failure);
                 console.error(`[TECHAI] ${provider.name} request failed:`, failure);
             } catch (error) {
-                console.error(`[TECHAI] ${provider.name} request threw:`, error?.message || error);
+                const failure = {
+                    provider: provider.name,
+                    model: provider.model,
+                    status: 0,
+                    code: error?.code || error?.name || 'NETWORK_ERROR',
+                    message: String(error?.message || error || 'Network request failed').slice(0, 300)
+                };
+                providerFailures.push(failure);
+                console.error(`[TECHAI] ${provider.name} request threw:`, failure);
             }
         }
-        if (lastResponse && providerFailures.length) {
+        if (lastResponse) {
             lastResponse._techaiFailures = providerFailures;
+            return lastResponse;
         }
-        return lastResponse;
+        return {
+            ok: false,
+            status: 503,
+            _techaiProvider: 'configured AI providers',
+            _techaiFailures: providerFailures.length ? providerFailures : [{
+                provider: 'TechAI',
+                status: 503,
+                code: 'NO_PROVIDER_AVAILABLE',
+                message: 'No usable AI provider was found in TECHAI_PROVIDER_ORDER.'
+            }],
+            json: async () => ({ error: { code: 'ALL_PROVIDERS_UNAVAILABLE', message: 'All configured AI providers are unavailable.' } })
+        };
     }
 
     try {
@@ -1018,14 +1038,37 @@ export default async (context) => {
                               code: _fbErr?.error?.code || 'unknown',
                               message: _fbErr?.error?.message || 'No API error message returned'
                           });
-                          const failures = _fb._techaiFailures || [{
+                          const initialFailures = res._techaiFailures || [{
+                              provider: failedProvider,
+                              status: res.status,
+                              code: _errCode || 'unknown',
+                              message: _errMsg || 'request rejected'
+                          }];
+                          const fallbackFailures = _fb._techaiFailures || [{
                               provider: fallbackProvider,
                               status: _fb.status,
-                              message: _fbErr?.error?.message || _fbErr?.error?.code || 'request rejected'
+                              code: _fbErr?.error?.code || 'unknown',
+                              message: _fbErr?.error?.message || 'request rejected'
                           }];
-                          finalReply = 'All configured AI providers failed. ' + failures.map(item =>
-                              `${item.provider} (${item.status || 'network error'}): ${item.message || item.code || 'request rejected'}`
-                          ).join(' | ') + '. Check provider keys, model IDs, and API access.';
+                          const failures = [...initialFailures, ...fallbackFailures].filter((item, index, all) =>
+                              all.findIndex(other => other.provider === item.provider &&
+                                  other.status === item.status && other.message === item.message) === index
+                          );
+                          const explainFailure = (item) => {
+                              const status = Number(item.status || 0);
+                              const raw = String(item.message || item.code || 'request rejected').slice(0, 220);
+                              const rateLimited = status === 429 || /rate.?limit|too many requests|quota|resource_exhausted|requests per minute|tokens per minute/i.test(`${item.code || ''} ${raw}`);
+                              if (rateLimited) return 'rate limit/quota reached; try another provider or wait for the provider quota to reset';
+                              if (status === 401 || status === 403) return 'API key or provider access was rejected; check the key and project permissions';
+                              if (status === 402 || /payment required|billing|credits required|insufficient credits/i.test(raw)) return 'provider billing/credits are required or exhausted';
+                              if (status === 404) return 'model or API endpoint was not found; check the configured model ID';
+                              if (status >= 500) return 'provider service is temporarily unavailable';
+                              if (!status) return 'network/connection error';
+                              return raw;
+                          };
+                          finalReply = 'TechAI could not get a response from its AI providers. ' + failures.map(item =>
+                              `${item.provider}: ${explainFailure(item)} (HTTP ${item.status || 'N/A'}; ${String(item.message || item.code || 'no details').slice(0, 160)})`
+                          ).join(' | ') + '. Check your provider keys, quota/billing, model IDs, and server connection.';
                           break;
                       }
                   }
