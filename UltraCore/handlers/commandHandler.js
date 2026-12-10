@@ -363,6 +363,38 @@ export const commandsReady = (async () => {
     }
   }
 
+  // Older deployments may have a partially populated commands/ tree while the
+  // newer adult plugins are already present under features/adult. Load only
+  // missing adult commands from that directory so the +18 menu and handlers
+  // stay in sync without changing the normal command precedence.
+  const fallbackAdultPath = path.join(__dirname, '..', 'features', 'adult');
+  if (targetPath !== path.join(__dirname, '..', 'features') && fs.existsSync(fallbackAdultPath)) {
+    const fallbackFiles = [];
+    collectFiles(fallbackAdultPath);
+    const adultFiles = orderedFiles.splice(orderedFiles.length - 0, 0); // keep the primary file order untouched
+    const entries = fs.readdirSync(fallbackAdultPath)
+      .filter(entry => entry.endsWith('.js'))
+      .sort((a, b) => a.localeCompare(b));
+    for (const entry of entries) {
+      const target = path.join(fallbackAdultPath, entry);
+      try {
+        const result = await import(pathToFileURL(target).href);
+        const exported = result.default || result;
+        if (Array.isArray(exported)) {
+          for (const item of exported) {
+            if (item?.name && typeof item.run === 'function') registerCommand(item.name, item.run, item, 'Adult');
+          }
+        } else if (typeof exported === 'function') {
+          registerCommand(path.basename(entry, '.js'), exported, {}, 'Adult');
+        } else if (exported?.name && typeof exported.run === 'function') {
+          registerCommand(exported.name, exported.run, exported, 'Adult');
+        }
+      } catch (error) {
+        console.log(`Failed to load fallback adult plugin ${entry}:`, error.message);
+      }
+    }
+  }
+
   // A real command always wins over an alias with the same spelling.
   for (const name of Object.keys(commands)) delete aliases[name];
   for (const category of Object.values(commandCategories)) category.sort((a, b) => a.localeCompare(b));
