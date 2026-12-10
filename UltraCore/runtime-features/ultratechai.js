@@ -358,7 +358,10 @@ export default async (context) => {
 
     async function listRepos(username) {
         try {
-            const res = await fetch(`https://api.github.com/users/${username}/repos?per_page=100&sort=updated`, { headers: ghHeaders });
+            const endpoint = username === GH_USERNAME
+                ? 'https://api.github.com/user/repos?per_page=100&sort=updated&visibility=all&affiliation=owner,collaborator,organization'
+                : `https://api.github.com/users/${username}/repos?per_page=100&sort=updated`;
+            const res = await fetch(endpoint, { headers: ghHeaders });
             if (!res.ok) return 'something went wrong fetching repos 😒';
             const repos = await res.json();
             if (!repos.length) return `${username} has zero repos. bleak.`;
@@ -409,12 +412,13 @@ export default async (context) => {
         } catch { return 'ran into an error renaming 😒'; }
     }
 
-    async function uploadFile(owner, repo, filePath, content, message) {
+    async function uploadFile(owner, repo, filePath, content, message, branchName) {
         try {
             if (!GH_TOKEN) return 'GitHub access is not configured. Add your existing GitHub token to the environment.';
             const encoded = Buffer.from(content).toString('base64');
             const apiPath = String(filePath).split('/').map(encodeURIComponent).join('/');
-            const url = `https://api.github.com/repos/${owner}/${repo}/contents/${apiPath}`;
+            const baseUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${apiPath}`;
+            const url = branchName ? `${baseUrl}?ref=${encodeURIComponent(branchName)}` : baseUrl;
             let existingSha = null;
             const existing = await fetch(url, { headers: ghHeaders });
             if (existing.ok) {
@@ -422,6 +426,7 @@ export default async (context) => {
                 existingSha = existingData.sha || null;
             }
             const payload = { message: message || 'Create/update file via TechAI', content: encoded };
+            if (branchName) payload.branch = branchName;
             if (existingSha) payload.sha = existingSha;
             const res = await fetch(url, {
                 method: 'PUT', headers: ghHeaders,
@@ -448,9 +453,12 @@ export default async (context) => {
         return r.content?.download_url || `https://raw.githubusercontent.com/${owner}/${repo}/main/${filePath}`;
     }
 
-    async function readFile(owner, repo, filePath) {
+    async function readFile(owner, repo, filePath, branchName) {
         try {
-            const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/${filePath}`, { headers: ghHeaders });
+            const apiPath = String(filePath).split('/').map(encodeURIComponent).join('/');
+            const baseUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${apiPath}`;
+            const url = branchName ? `${baseUrl}?ref=${encodeURIComponent(branchName)}` : baseUrl;
+            const res = await fetch(url, { headers: ghHeaders });
             if (!res.ok) return `couldn't find that file 😒`;
             const data = await res.json();
             if (Array.isArray(data)) return `Contents of ${filePath}:\n` + data.map(f => `- ${f.name} (${f.type})`).join('\n');
@@ -488,6 +496,40 @@ export default async (context) => {
             setLastRepo(m.sender, repo);
             return branches.map(b => `- ${b.name}`).join('\n') || 'no branches found';
         } catch { return 'ran into an error 😒'; }
+    }
+
+    async function createBranch(owner, repo, branchName, baseBranch) {
+        try {
+            const base = String(baseBranch || 'main');
+            const refPath = base.split('/').map(encodeURIComponent).join('/');
+            const baseRes = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/ref/heads/${refPath}`, { headers: ghHeaders });
+            if (!baseRes.ok) return `Could not find base branch "${base}" in ${owner}/${repo}.`;
+            const baseData = await baseRes.json();
+            const created = await fetch(`https://api.github.com/repos/${owner}/${repo}/git/refs`, {
+                method: 'POST', headers: ghHeaders,
+                body: JSON.stringify({ ref: `refs/heads/${branchName}`, sha: baseData.object?.sha })
+            });
+            if (!created.ok) {
+                const err = await created.json().catch(() => ({}));
+                return `Branch creation failed: ${err.message || 'GitHub rejected the request'}`;
+            }
+            setLastRepo(m.sender, repo);
+            return `Created branch "${branchName}" in ${owner}/${repo} from "${base}".`;
+        } catch (error) { return `Branch creation failed: ${error?.message || 'unknown error'}`; }
+    }
+
+    async function searchCode(owner, repo, query) {
+        try {
+            const q = encodeURIComponent(`${String(query || '').trim()} repo:${owner}/${repo}`);
+            const res = await fetch(`https://api.github.com/search/code?q=${q}&per_page=10`, { headers: ghHeaders });
+            if (!res.ok) {
+                const err = await res.json().catch(() => ({}));
+                return `Code search failed: ${err.message || 'check repository access and query'}`;
+            }
+            const data = await res.json();
+            setLastRepo(m.sender, repo);
+            return (data.items || []).map(item => `- ${item.path}\\n${item.html_url}`).join('\\n\\n') || 'No matching files were found.';
+        } catch (error) { return `Code search failed: ${error?.message || 'unknown error'}`; }
     }
 
     async function createIssue(owner, repo, title, bodyText) {
@@ -559,7 +601,7 @@ export default async (context) => {
         if (toolName === 'web_search') return searchWeb(args.query);
         if (toolName === 'send_generated_file') return sendGeneratedFile(args.file_name, args.content, args.description);
         if (toolName === 'send_project_zip') return sendProjectZip(args.files, args.project_name);
-        const githubToolNames = new Set(['list_repos','create_repo','delete_repo','rename_repo','upload_file','upload_image_to_github','read_file','get_auth_user','get_repo_info','list_branches','create_issue','star_repo']);
+        const githubToolNames = new Set(['list_repos','create_repo','delete_repo','rename_repo','upload_file','upload_image_to_github','read_file','get_auth_user','get_repo_info','list_branches','create_branch','search_code','create_issue','star_repo']);
         if (githubToolNames.has(toolName) && !GH_TOKEN) return 'GitHub access is not configured. Add the GitHub token already intended for this bot to the environment; no repository changes were made.';
         if (toolName === 'list_repos') return listRepos(args.username || GH_USERNAME);
         if (toolName === 'create_repo') return createRepo(args.name, args.description, args.is_private || args.private);
@@ -571,7 +613,9 @@ export default async (context) => {
             return `This permanently deletes ${owner}/${repoName}. No change has been made. To proceed, reply exactly: CONFIRM DELETE ${repoName}. Reply CANCEL to stop.`;
         }
         if (toolName === 'rename_repo') return renameRepo(args.owner || GH_USERNAME, args.old_name, args.new_name);
-        if (toolName === 'upload_file') return uploadFile(args.owner || GH_USERNAME, args.repo, args.file_path, args.content, args.message);
+        if (toolName === 'upload_file') return uploadFile(args.owner || GH_USERNAME, args.repo, args.file_path, args.content, args.message, args.branch);
+        if (toolName === 'create_branch') return createBranch(args.owner || GH_USERNAME, args.repo, args.branch_name, args.base_branch);
+        if (toolName === 'search_code') return searchCode(args.owner || GH_USERNAME, args.repo, args.query);
         if (toolName === 'upload_image_to_github') {
             if (!pendingImageBuf) return 'no image found. quote or send an image first.';
             try {
@@ -580,7 +624,7 @@ export default async (context) => {
                 return `image uploaded 📎 link: ${url}`;
             } catch { return 'image upload ran into an error 😒'; }
         }
-        if (toolName === 'read_file') return readFile(args.owner || GH_USERNAME, args.repo, args.file_path || args.path);
+        if (toolName === 'read_file') return readFile(args.owner || GH_USERNAME, args.repo, args.file_path || args.path, args.branch);
         if (toolName === 'get_auth_user') return getAuthUser();
         if (toolName === 'get_repo_info') return getRepoInfo(args.owner || GH_USERNAME, args.repo);
         if (toolName === 'list_branches') return listBranches(args.owner || GH_USERNAME, args.repo);
@@ -594,14 +638,16 @@ export default async (context) => {
         { type: 'function', function: { name: 'create_repo', description: 'Create a new GitHub repository', parameters: { type: 'object', properties: { name: { type: 'string' }, description: { type: 'string' }, is_private: { type: 'boolean' } }, required: ['name'] } } },
         { type: 'function', function: { name: 'delete_repo', description: 'Permanently delete a single named GitHub repository. NEVER call this with "all" or without a specific repo name.', parameters: { type: 'object', properties: { owner: { type: 'string', description: 'Owner, default johntezali56' }, name: { type: 'string', description: 'Exact repo name to delete. Must be a specific name, never "all" or wildcard.' } }, required: ['owner', 'name'] } } },
         { type: 'function', function: { name: 'rename_repo', description: 'Rename a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, old_name: { type: 'string' }, new_name: { type: 'string' } }, required: ['owner', 'old_name', 'new_name'] } } },
-        { type: 'function', function: { name: 'upload_file', description: 'Upload or create a text file in a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, file_path: { type: 'string' }, content: { type: 'string' }, message: { type: 'string' } }, required: ['owner', 'repo', 'file_path', 'content'] } } },
+        { type: 'function', function: { name: 'upload_file', description: 'Create or update a text/source file in a GitHub repository. Use only when the user explicitly asks to save or push the file to GitHub. An optional branch may be supplied.', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, file_path: { type: 'string' }, content: { type: 'string' }, message: { type: 'string' }, branch: { type: 'string' } }, required: ['owner', 'repo', 'file_path', 'content'] } } },
         { type: 'function', function: { name: 'upload_image_to_github', description: 'Upload the image sent/quoted by the user to a GitHub repository and return the link', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string', description: 'Which repo to upload to, default UltraTech-MD' } }, required: ['repo'] } } },
-        { type: 'function', function: { name: 'read_file', description: 'Read/check the content of a specific file in a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, file_path: { type: 'string', description: 'Path to file like src/index.js or README.md' } }, required: ['owner', 'repo', 'file_path'] } } },
+        { type: 'function', function: { name: 'read_file', description: 'Read/check the content of a specific file in a GitHub repository, optionally from a named branch.', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, file_path: { type: 'string', description: 'Path to file like src/index.js or README.md' }, branch: { type: 'string' } }, required: ['owner', 'repo', 'file_path'] } } },
         { type: 'function', function: { name: 'get_auth_user', description: 'Get info about the authenticated GitHub user — name, repo count, followers etc. Do NOT call this to find repo names.', parameters: { type: 'object', properties: {} } } },
         { type: 'function', function: { name: 'get_repo_info', description: 'Get details about a specific GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
         { type: 'function', function: { name: 'list_branches', description: 'List branches of a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
         { type: 'function', function: { name: 'create_issue', description: 'Create an issue in a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, title: { type: 'string' }, body: { type: 'string' } }, required: ['owner', 'repo', 'title'] } } },
         { type: 'function', function: { name: 'star_repo', description: 'Star a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
+        { type: 'function', function: { name: 'create_branch', description: 'Create a branch in a GitHub repository from an existing base branch.', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, branch_name: { type: 'string' }, base_branch: { type: 'string' } }, required: ['repo', 'branch_name'] } } },
+        { type: 'function', function: { name: 'search_code', description: 'Search source code within a GitHub repository and return matching file paths and links.', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, query: { type: 'string' } }, required: ['repo', 'query'] } } },
         { type: 'function', function: { name: 'web_search', description: 'Search the live web for current documentation, technical answers, libraries, and recent information. Use when freshness or source links matter.', parameters: { type: 'object', properties: { query: { type: 'string' } }, required: ['query'] } } },
         { type: 'function', function: { name: 'send_generated_file', description: 'Create a complete source or text file and send it to the user as a WhatsApp document attachment. Use when the user asks for a downloadable file.', parameters: { type: 'object', properties: { file_name: { type: 'string', description: 'Filename including extension, e.g. app.js or Main.java' }, content: { type: 'string', description: 'Complete file content' }, description: { type: 'string' } }, required: ['file_name', 'content'] } } },
         { type: 'function', function: { name: 'send_project_zip', description: 'Create a ZIP containing multiple generated project files and send it as a WhatsApp attachment.', parameters: { type: 'object', properties: { project_name: { type: 'string' }, files: { type: 'array', items: { type: 'object', properties: { name: { type: 'string' }, content: { type: 'string' } }, required: ['name', 'content'] } } }, required: ['files'] } } }
