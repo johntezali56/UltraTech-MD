@@ -43,7 +43,7 @@ async function sendFormatChoices(client, m, message, prefix) {
       ]
     }, { quoted: m });
   } catch {
-    await sendInteractive(client, m, message + '\\n\\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.');
+    await sendInteractive(client, m, message + '\n\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.');
   }
 }
 
@@ -94,7 +94,7 @@ export default {
       }
 
       if (!input) {
-        return sendInteractive(client, m, 'Example: .youtube Wakadinali Last Chance\nThen reply .youtube 1 for video or .youtube 2 for MP3 audio.');
+        return sendInteractive(client, m, 'Example: ' + commandPrefix + 'youtube Wakadinali Last Chance\nThen reply ' + commandPrefix + 'youtube 1 for video or ' + commandPrefix + 'youtube 2 for MP3 audio.');
       }
 
       await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
@@ -110,7 +110,7 @@ export default {
       pending.set(key, item);
       const message = '╭─❏ 「 YOUTUBE 」\n│ 🎵 ' + item.title +
         (item.author ? '\n│ 👤 ' + item.author : '') +
-        '\n╰───────────────\nReply with:\n1️⃣ Video (480p)\n2️⃣ Audio (MP3)\n\nUse .youtube 1 or .youtube 2.';
+        '\n╰───────────────\nReply with:\n1️⃣ Video (480p)\n2️⃣ Audio (MP3)\n\nUse ' + commandPrefix + 'youtube 1 or ' + commandPrefix + 'youtube 2.';
       await sendFormatChoices(client, m, message, commandPrefix);
       await client.sendMessage(m.chat, { react: { text: '✅', key: m.key } }).catch(() => {});
     } catch (error) {
