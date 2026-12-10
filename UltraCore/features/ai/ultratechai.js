@@ -26,8 +26,8 @@ export default {
                 await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
                 return client.sendMessage(m.chat, {
                     text: fmt('TECHAI', newState
-                        ? ['Status: ✅ ON', 'GitHub AI agent active. Just text me GitHub tasks.']
-                        : ['Status: ❌ OFF', 'GitHub AI disabled.'])
+                        ? ['Status: ✅ ON', 'TechAI is active. Send me text, screenshots, or files in this private chat.']
+                        : ['Status: ❌ OFF', 'TechAI is disabled. No automatic replies will be sent.'])
                 });
             }
 
@@ -38,7 +38,7 @@ export default {
 │ Status: ${isOn ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}techai on\n│ ${prefix}techai off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
 
         } catch {
-            client.sendMessage(m.chat, { text: fmt('ULTRATECHAGENT', 'something broke. try again.') });
+            client.sendMessage(m.chat, { text: fmt('TECHAI', 'Something went wrong. Please try again.') });
         }
     })
 };
