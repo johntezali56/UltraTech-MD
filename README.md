@@ -4,7 +4,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-22%2B-brightgreen?logo=node.js)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-Multi--Device-25D366?logo=whatsapp&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.3.6-blue)
+![Version](https://img.shields.io/badge/Version-1.4.0-blue)
 
 **A self-hosted WhatsApp multi-device bot for group management, automation, media tools and chat utilities.**
 
