@@ -46,7 +46,11 @@ export function transformMenuText(value, fontKey) {
     if (font.map?.[char]) return font.map[char];
     if (font.exceptions?.[char]) return font.exceptions[char];
     const code = char.charCodeAt(0);
-    if (code >= 65 && code <= 90 && font.upper) return String.fromCodePoint(font.upper + code - 65);
+    if (code >= 65 && code <= 90 && font.upper) {
+      const index = code - 65;
+      const reserved = font.frame === 'gothic' ? ['C', 'H', 'I', 'R', 'Z'].filter(letter => letter.charCodeAt(0) < code).length : 0;
+      return String.fromCodePoint(font.upper + index - reserved);
+    }
     if (code >= 97 && code <= 122 && font.lower) return String.fromCodePoint(font.lower + code - 97);
     if (key === 'fullwidth' && char === '-') return '－';
     return char;
