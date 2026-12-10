@@ -17,19 +17,22 @@ const COOLDOWN_MS = 60 * 60 * 1000;
 const UA = 'Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36';
 const activeChats = new Set();
 
-const makeReply = (title, lines) => `╭─❏ 「 ${title} 」\\n${lines.map(line => `│ ${line}`).join('\\n')}\\n╰───────────────\\n${BRAND}`;
+const makeReply = (title, lines) =>
+    '╭─❏ 「 ' + title + ' 」\n' +
+    lines.map(line => '│ ' + line).join('\n') +
+    '\n╰───────────────\n' + BRAND;
 
 function parseDuration(value) {
     const raw = String(value || '').trim().toLowerCase();
     if (!raw) return null;
-    const iso = raw.match(/^pt(?:(\\d+(?:\\.\\d+)?)h)?(?:(\\d+(?:\\.\\d+)?)m)?(?:(\\d+(?:\\.\\d+)?)s)?$/i);
+    const iso = raw.match(/^pt(?:(\d+(?:\.\d+)?)h)?(?:(\d+(?:\.\d+)?)m)?(?:(\d+(?:\.\d+)?)s)?$/i);
     if (iso) return Number(iso[1] || 0) * 3600 + Number(iso[2] || 0) * 60 + Number(iso[3] || 0);
-    if (/^\\d+(?:\\.\\d+)?$/.test(raw)) return Number(raw);
-    const clock = raw.match(/^(?:(\\d+):)?(\\d{1,2}):(\\d{2})$/);
+    if (/^\d+(?:\.\d+)?$/.test(raw)) return Number(raw);
+    const clock = raw.match(/^(?:(\d+):)?(\d{1,2}):(\d{2})$/);
     if (clock) return Number(clock[1] || 0) * 3600 + Number(clock[2]) * 60 + Number(clock[3]);
     let total = 0;
     let found = false;
-    for (const match of raw.matchAll(/(\\d+(?:\\.\\d+)?)\\s*(h|hr|hrs|hour|hours|min|mins|minute|minutes|sec|secs|second|seconds)/g)) {
+    for (const match of raw.matchAll(/(\d+(?:\.\d+)?)\s*(h|hr|hrs|hour|hours|min|mins|minute|minutes|sec|secs|second|seconds)/g)) {
         found = true;
         const unit = match[2];
         const amount = Number(match[1]);
@@ -39,21 +42,24 @@ function parseDuration(value) {
 }
 
 function playerValue(html, method) {
-    const escaped = method.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&');
-    const match = new RegExp('html5player\\\\.' + escaped + '\\\\(\\\\s*([\\'"`])([\\\\s\\\\S]*?)\\\\1\\\\s*\\\\)').exec(html);
-    return match?.[2]?.replace(/\\\\\\//g, '/').replace(/&amp;/g, '&') || null;
+    const marker = 'html5player.' + method + '(';
+    const start = html.indexOf(marker);
+    if (start < 0) return null;
+    const rest = html.slice(start + marker.length).trimStart();
+    const quote = rest[0];
+    if (quote !== "'" && quote !== '"' && quote.charCodeAt(0) !== 96) return null;
+    const end = rest.indexOf(quote, 1);
+    if (end < 0) return null;
+    return rest.slice(1, end).replace(/\\\//g, '/').replace(/&amp;/g, '&') || null;
 }
 
 function pageDuration(html, $) {
-    const direct = playerValue(html, 'setVideoDuration');
-    const directSeconds = parseDuration(direct);
+    const directSeconds = parseDuration(playerValue(html, 'setVideoDuration'));
     if (directSeconds !== null) return directSeconds;
-
     const meta = $('meta[itemprop="duration"]').attr('content') ||
         $('meta[property="video:duration"]').attr('content');
     const metaSeconds = parseDuration(meta);
     if (metaSeconds !== null) return metaSeconds;
-
     for (const script of $('script[type="application/ld+json"]').toArray()) {
         try {
             const data = JSON.parse($(script).contents().text());
@@ -76,7 +82,7 @@ function pageDuration(html, $) {
 }
 
 async function downloadVideo(url, referer) {
-    const filePath = join(tmpdir(), `ultratech-xvideos-${randomUUID()}.mp4`);
+    const filePath = join(tmpdir(), 'ultratech-xvideos-' + randomUUID() + '.mp4');
     let totalBytes = 0;
     try {
         const response = await axios.get(url, {
@@ -111,7 +117,7 @@ async function downloadVideo(url, referer) {
 export default async (context) => {
     const { client, m, text = '' } = context;
     const rawQuery = String(text).trim();
-    const countMatch = rawQuery.match(/(?:^|\\s)(\\d{1,2})$/);
+    const countMatch = rawQuery.match(/(?:^|\s)(\d{1,2})$/);
     const requestedCount = countMatch ? Math.min(3, Math.max(1, Number(countMatch[1]))) : 1;
     const query = (countMatch ? rawQuery.slice(0, countMatch.index).trim() : rawQuery).slice(0, 150);
     const chatKey = m.chat || m.sender || 'global';
@@ -125,12 +131,11 @@ export default async (context) => {
 
     try {
         const settings = await getSettings();
-        const cooldowns = settings.xvideosCooldowns && typeof settings.xvideosCooldowns === 'object'
-            ? settings.xvideosCooldowns : {};
+        const cooldowns = settings.xvideosCooldowns && typeof settings.xvideosCooldowns === 'object' ? settings.xvideosCooldowns : {};
         const expiresAt = Number(cooldowns[chatKey] || 0);
         if (expiresAt > Date.now()) {
             const minutes = Math.ceil((expiresAt - Date.now()) / 60000);
-            return sendInteractive(client, m, makeReply('XVIDEOS COOLDOWN', [`Please wait about ${minutes} minute(s) before requesting more videos in this chat.`]));
+            return sendInteractive(client, m, makeReply('XVIDEOS COOLDOWN', ['Please wait about ' + minutes + ' minute(s) before requesting more videos in this chat.']));
         }
     } catch (error) {
         console.warn('[XVIDEOS] cooldown lookup failed:', error.message);
@@ -184,20 +189,24 @@ export default async (context) => {
 
                 const highUrl = playerValue(html, 'setVideoUrlHigh');
                 const lowUrl = playerValue(html, 'setVideoUrlLow');
-                const thumb = playerValue(html, 'setThumbUrl169') || playerValue(html, 'setThumbUrl');
                 const title = playerValue(html, 'setVideoTitle') || candidate.title || 'XVideos';
                 const mp4Url = highUrl || lowUrl;
-                if (!mp4Url || !/^https?:\\/\\//i.test(mp4Url)) {
+                if (!mp4Url || !/^https?:\/\//i.test(mp4Url)) {
                     failures.push('A result did not expose a direct MP4 source');
                     continue;
                 }
 
                 filePath = await downloadVideo(mp4Url, candidate.url);
+                const safeName = title.replace(/[^a-zA-Z0-9._-]/g, '_').slice(0, 60) || 'xvideos';
                 await client.sendMessage(m.chat, {
                     video: { url: filePath },
                     mimetype: 'video/mp4',
-                    fileName: `${title.replace(/[^a-zA-Z0-9._-]/g, '_').slice(0, 60) || 'xvideos'}.mp4`,
-                    caption: makeReply('XVIDEOS', [`Video ${sent + 1}/${requestedCount}`, title.slice(0, 100), 'Limit: 50 MB · Duration: under 15 minutes'])
+                    fileName: safeName + '.mp4',
+                    caption: makeReply('XVIDEOS', [
+                        'Video ' + (sent + 1) + '/' + requestedCount,
+                        title.slice(0, 100),
+                        'Limit: 50 MB · Duration: under 15 minutes'
+                    ])
                 });
                 sent++;
             } catch (error) {
@@ -207,18 +216,17 @@ export default async (context) => {
             }
         }
 
-        if (!sent) {
-            const detail = failures[0] || 'No results under 15 minutes with a downloadable MP4 were found.';
-            throw new Error(detail);
-        }
+        if (!sent) throw new Error(failures[0] || 'No results under 15 minutes with a downloadable MP4 were found.');
 
         const latest = await getSettings();
-        const latestCooldowns = latest.xvideosCooldowns && typeof latest.xvideosCooldowns === 'object'
-            ? latest.xvideosCooldowns : {};
+        const latestCooldowns = latest.xvideosCooldowns && typeof latest.xvideosCooldowns === 'object' ? latest.xvideosCooldowns : {};
         await updateSetting('xvideosCooldowns', { ...latestCooldowns, [chatKey]: Date.now() + COOLDOWN_MS });
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
         if (sent < requestedCount) {
-            await sendInteractive(client, m, makeReply('XVIDEOS', [`Sent ${sent} video(s). Some results were skipped because they were over 15 minutes, unavailable, or exceeded 50 MB.`, 'This chat can request more videos after the 1-hour cooldown.']));
+            await sendInteractive(client, m, makeReply('XVIDEOS', [
+                'Sent ' + sent + ' video(s). Some results were skipped because they were over 15 minutes, unavailable, or exceeded 50 MB.',
+                'This chat can request more videos after the 1-hour cooldown.'
+            ]));
         }
     } catch (error) {
         await client.sendMessage(m.chat, { react: { text: sent ? '✅' : '❌', key: m.reactKey } }).catch(() => {});
