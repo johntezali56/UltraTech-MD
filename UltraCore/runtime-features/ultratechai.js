@@ -241,6 +241,8 @@ export default async (context) => {
     if (!authorized || !privateChat || m.key.fromMe === true) return;
 
     const body = (msgBody || m.body || m.text || '').trim();
+    const commandPrefix = String(context.prefix || '.');
+    if (body && body.startsWith(commandPrefix)) return;
     const rawMessage = m.message || {};
     const currentMime = String(m.msg?.mimetype || rawMessage.imageMessage?.mimetype ||
         rawMessage.documentMessage?.mimetype || '').toLowerCase();
@@ -353,8 +355,6 @@ export default async (context) => {
             documentContext = 'The user attached a file, but reading it failed: ' + (error?.message || 'unknown error');
         }
     }
-
-    const wantsUpload = body && /(upload|send|push|put|add|save).{0,30}(image|photo|pic|picture|img)/i.test(body);
 
     async function listRepos(username) {
         try {
