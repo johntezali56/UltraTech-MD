@@ -1,5 +1,5 @@
 import { sendInteractive } from '../../libraries/sendInteractive.js';
-import { cypherxDownload, cleanFilename } from '../../libraries/cypherxDownloader.js';
+import { cypherxDownload, cleanFilename } from '../../libraries/ultratechdownlod.js';
 
 const platforms = [
   'instagram', 'facebook', 'tiktok', 'twitter', 'pinterest', 'reddit', 'audiomack', 'mega',
@@ -10,15 +10,24 @@ const platforms = [
   'pornhub', 'xvideos', 'xhamster', 'redtube', 'youporn', 'spankbang'
 ];
 
+const commandNames = {
+  instagram: 'igdl',
+  facebook: 'fbdl',
+  tiktok: 'ttdl',
+  twitter: 'twitterdl',
+  pinterest: 'pinterestdl',
+  reddit: 'redditdl'
+};
+
 const plugins = platforms.map(platform => ({
-  name: platform + 'dl',
-  aliases: [],
+  name: commandNames[platform] || platform + 'dl',
+  aliases: commandNames[platform] ? [platform + 'dl'] : [],
   description: 'Download media from ' + platform,
   category: 'Download Menu',
   run: async ({ client, m, text }) => {
     const source = String(text || '').trim();
     if (!source) {
-      return sendInteractive(client, m, 'Usage: .' + platform + 'dl https://...\nSend a public media URL from ' + platform + '.');
+      return sendInteractive(client, m, 'Usage: .' + (commandNames[platform] || platform + 'dl') + ' https://...\nSend a public media URL from ' + platform + '.');
     }
 
     let url;
