@@ -1,4 +1,4 @@
-import { getCachedSettings } from '../libraries/settingsCache.js';
+import { getCachedSettingsSync } from '../libraries/settingsCache.js';
 
 const EMOJIS = ['❤️', '🔥', '😂', '😮', '😢', '🙏', '👍', '🎉', '😍', '🤔', '😎', '💯', '✨', '🌟', '👏', '🥰', '😅', '😭', '🤩', '🫡', '😁', '🥳', '😱', '🤗', '👀', '💪', '🙌', '😴', '🤣', '😘', '😉', '🥺', '😆', '🤝', '👌', '🫶', '😌', '🤯', '🥲', '😜'];
 
@@ -20,7 +20,7 @@ export default async (client, m) => {
         if (!m?.key?.id || m.key?.fromMe) return;
         const remoteJid = m.key?.remoteJid || m.chat || '';
         if (remoteJid.includes('@broadcast') || remoteJid.includes('@newsletter')) return;
-        const settings = await getCachedSettings();
+        const settings = getCachedSettingsSync();
         const body = String(m.body || m.text || '').trim();
         const prefix = String(settings?.prefix || '.');
         const commandText = body.startsWith(prefix) ? body.slice(prefix.length).trim() : body;
