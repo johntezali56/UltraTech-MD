@@ -26,7 +26,7 @@ export default {
     const current = THEMES.some(([id]) => id === stored) ? stored : DEFAULT_THEME;
     const rawRequested = String(args?.[0] || '').trim().toLowerCase();
     // Numeric selection follows the numbered list shown by `.menutheme list`.
-    const numericIndex = /^\\d+$/.test(rawRequested) ? Number(rawRequested) - 1 : -1;
+    const numericIndex = /^\d+$/.test(rawRequested) ? Number(rawRequested) - 1 : -1;
     const requested = numericIndex >= 0 && numericIndex < THEMES.length ? THEMES[numericIndex][0] : rawRequested;
     if (!requested || requested === 'list') {
       const lines = THEMES.map(([id, name, sample], index) => `${index + 1}. *${name}* — ${sample}${id === current ? '  ← active' : ''}`).join('\n');
