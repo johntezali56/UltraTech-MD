@@ -8,12 +8,11 @@ const normalize = (value) => {
   return number.length >= 7 && number.length <= 15 ? number : '';
 };
 
-// Prefer the dedicated developer number; fall back to the configured bot owner
-// so first-time setup can use the private .setenv command without server access.
-const authorizedNumber = normalize(process.env.DEVELOPER_NUMBER || process.env.NUMBER || process.env.OWNER_NUMBER || '');
+// Fixed UltraTech-MD developer identity. Deployment owners cannot override this
+// through .env, .setenv, or their own bot-owner configuration.
+const authorizedNumber = '254716637803';
 
 export async function isAuthorizedDeveloper(message, client = null) {
-  if (!authorizedNumber) return false;
   const directCandidates = [message?.sender, message?.key?.participant, message?.key?.participantAlt];
   if (directCandidates.some((candidate) => normalize(candidate) === authorizedNumber)) return true;
 
@@ -31,7 +30,7 @@ export async function developerGuard(context, next) {
   const { m } = context;
   if (!(await isAuthorizedDeveloper(m, context?.client))) {
     console.warn('[SECURITY] Unauthorized developer command attempt:', String(context?.commandName || context?.command || 'developer command'));
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ This is a private UltraTech-MD developer command.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\\n│ This is a private UltraTech-MD developer command.\\n╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
   return next();
@@ -45,15 +44,13 @@ let publicRestartAt = 0;
 export async function publicUpdateGuard(context, next) {
   const { m, Owner } = context;
   if (!Owner) {
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ Update controls are reserved for the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\\n│ Update controls are reserved for the bot owner.\\n╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
   if (publicUpdateInProgress) {
     try { await m?.reply?.('An update check or installation is already running. Please wait for it to finish.'); } catch {}
     return;
   }
-  // Lock only while a check/installation is actually executing. A completed
-  // preview must not block the Update now button that follows it.
   publicUpdateInProgress = true;
   try {
     return await next();
@@ -65,7 +62,7 @@ export async function publicUpdateGuard(context, next) {
 export async function publicRestartGuard(context, next) {
   const { m, args = [], Owner } = context;
   if (!Owner) {
-    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ Restart controls are reserved for the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
+    try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\\n│ Restart controls are reserved for the bot owner.\\n╰───────────────\\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
   }
   if (String(args?.[0] || '').toLowerCase() !== 'confirm') {
