@@ -513,6 +513,39 @@ function resolveStatusPosterJid(key = {}) {
   return user + '@' + server;
 }
 
+const statusLikesInFlight = new Set();
+const statusLikesSent = new Set();
+
+async function sendStatusLike(client, statusKey, posterJid, settings = {}) {
+  const id = statusKey?.id;
+  if (!id || !posterJid || !settings || !(settings.autolike === true || settings.autolike === 'true' || settings.autolike === 1)) return false;
+  const dedupeKey = `${id}:${posterJid}`;
+  if (statusLikesSent.has(dedupeKey) || statusLikesInFlight.has(dedupeKey)) return false;
+  statusLikesInFlight.add(dedupeKey);
+  try {
+    // Let WhatsApp finish delivering the status before sending its reaction.
+    await new Promise(resolve => setTimeout(resolve, 900));
+    let emoji = settings.autolikeemoji;
+    if (!emoji || emoji === 'random') {
+      const choices = ['❤️', '🔥', '😍', '👏', '🥰', '💯', '✨', '🎉', '💚', '🤍', '🫶', '😎'];
+      emoji = choices[Math.floor(Math.random() * choices.length)];
+    }
+    const botJid = client.decodeJid(client.user?.id || '');
+    const key = { remoteJid: 'status@broadcast', id, participant: posterJid };
+    await client.sendMessage('status@broadcast', { react: { text: emoji, key } }, {
+      statusJidList: [posterJid, botJid].filter(Boolean)
+    });
+    statusLikesSent.add(dedupeKey);
+    if (statusLikesSent.size > 500) statusLikesSent.delete(statusLikesSent.values().next().value);
+    return true;
+  } catch (error) {
+    console.warn('[AUTOLIKE] Could not react to status:', error?.message || error);
+    return false;
+  } finally {
+    statusLikesInFlight.delete(dedupeKey);
+  }
+}
+
 let cleanupInterval = null;
 let autobioInterval = null;
 let storeWriteInterval = null;
@@ -803,29 +836,15 @@ async function startUltraTech() {
         const _id = node?.attrs?.id || '';
         const _participant = node?.attrs?.participant || '';
         if (!_id || !_participant) return;
-        const _st = getCachedSettingsSync() || {};
+        const _st = await getCachedSettings() || {};
         const _autoviewOn = client.sessionConfig?.autoViewStatus === true || _st.autoview === true || _st.autoview === 'true' || _st.autoview === 1;
         const _autolikeOn = _st.autolike === true || _st.autolike === 'true' || _st.autolike === 1;
         if (!_autoviewOn && !_autolikeOn) return;
-        const _likeStatus = (_jid) => {
-          try {
-            const _botJid = client.decodeJid(client.user.id);
-            let _emoji = _st?.autolikeemoji;
-            if (!_emoji || _emoji === 'random') {
-              const _E = ['❤️','🩶','🔥','🤍','♦️','🎉','💚','💯','✨','☢️','😍','🎊'];
-              _emoji = _E[Math.floor(Math.random() * _E.length)];
-            }
-            const _reactKey = { remoteJid: 'status@broadcast', id: _id, participant: _jid };
-            client.sendMessage('status@broadcast',
-              { react: { text: _emoji, key: _reactKey } },
-              { statusJidList: [_jid, _botJid].filter(Boolean) }
-            ).catch(() => {});
-          } catch (e) {}
-        };
+        const _likeStatus = async (_jid) => sendStatusLike(client, { remoteJid: 'status@broadcast', id: _id }, _jid, _st);
         const _viewAndLike = (_jid) => {
           const _key = { remoteJid: 'status@broadcast', id: _id, participant: _jid };
           if (_autoviewOn) client.readMessages([_key]).catch(() => {});
-          if (_autolikeOn) _likeStatus(_jid);
+          if (_autolikeOn) _likeStatus(_jid).catch(() => {});
         };
         let _posterJid = _participant;
         let _needsResolve = false;
@@ -1063,7 +1082,7 @@ async function startUltraTech() {
               if (global._statusSeen.size > 300) global._statusSeen.delete(global._statusSeen.values().next().value);
             }
             (async () => {
-              const _svSettings = getCachedSettingsSync();
+              const _svSettings = await getCachedSettings();
               const _rawP = mek.key.participant || '';
               const _pDomain = (_rawP.split('@')[1] || '').toLowerCase();
               const _autoviewOn = _svSettings?.autoview === true || _svSettings?.autoview === 'true' || _svSettings?.autoview === 1;
@@ -1084,34 +1103,20 @@ async function startUltraTech() {
               if (_autoviewOn) {
                 client.readMessages([_resolvedKey]).catch(() => {});
               }
-              const _likeStatus = (_jid) => {
-                try {
-                  const _botJid = client.decodeJid(client.user.id);
-                  let _emoji = _svSettings?.autolikeemoji;
-                  if (!_emoji || _emoji === 'random') {
-                    const _E = ['❤️','🩶','🔥','🤍','♦️','🎉','💚','💯','✨','☢️','😍','🎊'];
-                    _emoji = _E[Math.floor(Math.random() * _E.length)];
-                  }
-                  const _reactKey = { ...mek.key, participant: _jid };
-                  client.sendMessage('status@broadcast',
-                    { react: { text: _emoji, key: _reactKey } },
-                    { statusJidList: [_jid, _botJid].filter(Boolean) }
-                  ).catch(() => {});
-                } catch (e) {}
-              };
+              const _likeStatus = async (_jid) => sendStatusLike(client, mek.key, _jid, _svSettings);
               if (_needsResolve) {
                 resolveLidForStatus(client, _rawP).then(_r => {
                   if (_r && _r !== _rawP) {
                     if (_autoviewOn) client.readMessages([{ ...mek.key, participant: _r }]).catch(() => {});
-                    if (_autolikeOn) _likeStatus(_r);
+                    if (_autolikeOn) _likeStatus(_r).catch(() => {});
                   } else if (_autolikeOn) {
-                    _likeStatus(_posterJid || _rawP);
+                    _likeStatus(_posterJid || _rawP).catch(() => {});
                   }
                 }).catch(() => {
-                  if (_autolikeOn) _likeStatus(_posterJid || _rawP);
+                  if (_autolikeOn) _likeStatus(_posterJid || _rawP).catch(() => {});
                 });
               } else if (_autolikeOn) {
-                _likeStatus(_posterJid || _rawP);
+                _likeStatus(_posterJid || _rawP).catch(() => {});
               }
             })();
             continue;
