@@ -59,7 +59,7 @@ async function runAdultImages(context, site) {
 }
 
 function resultTitle(site) {
-  return ({ pornpics: 'PORNPICS', imagefap: 'IMAGEFAP', erome: 'EROME', sexcom: 'SEX.COM', redgifs: 'REDGIFS', pornhub: 'PORNHUB' })[site] || site.toUpperCase();
+  return ({ pornpics: 'PORNPICS', imagefap: 'IMAGEFAP', erome: 'EROME', sexcom: 'SEX.COM', pornhub: 'PORNHUB' })[site] || site.toUpperCase();
 }
 
 async function runVideoSearch(context, site) {
@@ -86,7 +86,7 @@ const commands = [
   { name: 'imagefap', description: 'Search ImageFap image results (18+)', run: c => runAdultImages(c, 'imagefap') },
   { name: 'erome', description: 'Search Erome image results (18+)', run: c => runAdultImages(c, 'erome') },
   { name: 'sexcom', description: 'Search Sex.com image results (18+)', run: c => runAdultImages(c, 'sexcom') },
-  { name: 'redgifs', description: 'Search RedGIFs image results (18+)', run: c => runAdultImages(c, 'redgifs') },
+  { name: 'redgifs', description: 'Search RedGIFs video pages (returns links)', run: c => runVideoSearch(c, 'redgifs') },
   { name: 'pornhub', description: 'Search Pornhub image results (18+)', run: c => runAdultImages(c, 'pornhub') },
   { name: 'redtube', description: 'Search RedTube video pages (returns links)', run: c => runVideoSearch(c, 'redtube') },
   { name: 'youporn', description: 'Search YouPorn video pages (returns links)', run: c => runVideoSearch(c, 'youporn') },
