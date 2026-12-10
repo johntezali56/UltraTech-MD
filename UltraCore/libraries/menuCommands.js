@@ -100,7 +100,7 @@ export async function getCommandCategories() {
   for (const key of legacyKeys) {
     categories.push({
       key,
-      name: key.replace(/\\s+Menu$/i, '').toUpperCase(),
+      name: key.replace(/\s+Menu$/i, '').toUpperCase(),
       emoji: '•',
       menuCommand: '',
       commands: [...new Set(commandCategories[key] || [])].sort((a, b) => a.localeCompare(b))
