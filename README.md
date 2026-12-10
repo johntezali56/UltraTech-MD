@@ -1,243 +1,239 @@
 <div align="center">
 
-# UltraTech-MD — WhatsApp Bot
+# Toxic MD — WhatsApp Bot
 
-![Node.js](https://img.shields.io/badge/Node.js-22%2B-brightgreen?logo=node.js)
-![WhatsApp](https://img.shields.io/badge/WhatsApp-Multi--Device-25D366?logo=whatsapp&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.4.0-blue)
+![Node.js](https://img.shields.io/badge/Node.js-20+-brightgreen?style=flat-square&logo=node.js)
+![Platform](https://img.shields.io/badge/Platform-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
+![Multi-Device](https://img.shields.io/badge/Multi--Device-Supported-blue?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.2.34-blue?style=flat-square)
 
-**A self-hosted WhatsApp multi-device bot for group management, automation, media tools and chat utilities.**
+**A fast WhatsApp multi-device bot for group control, automation, AI chat, media editing and fun commands.**
 
-<img src="./UltraCore/ultramd.jpg" width="100%" />
+<img src="https://raw.githubusercontent.com/xhclintohn/Music-Clips-Collection/main/images/toxicx.png" width="100%" />
+
+[![Changelog](https://img.shields.io/badge/Changelog-View%20all%20versions-blue?style=for-the-badge)](CHANGELOG.md)
 
 </div>
 
 ---
 
-## Requirements
+Toxic-MD is a WhatsApp bot you run yourself. It manages groups, automates the boring stuff, protects your chats, and comes with a big set of utility and fun commands. It is built on [Toxic Baileys](https://github.com/xhclintohn/Baileys) — a fork of the Baileys WhatsApp Web API — so it stays connected without constant QR scanning.
 
-- Node.js **22.5 or newer** and npm.
-- A WhatsApp account to link to the bot.
-- A host that permits long-running Node.js processes and outbound connections.
-- Persistent storage for the `Session/` directory and other runtime data.
-- FFmpeg and the native build tools required by optional media features.
+Every version and what changed in it lives in the [CHANGELOG](CHANGELOG.md).
 
-## Quick start
+<details>
+<summary>Read this README in your language</summary>
 
-1. Download this repository using **Code → Download ZIP**, or clone it:
-   ```bash
-   git clone https://github.com/johntezali56/UltraTech-MD.git
-   cd UltraTech-MD
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Copy the example configuration and edit it:
-   ```bash
-   cp env/.env.example env/.env
-   ```
-4. Set your owner number and other required values in `env/.env`, or configure them in your hosting provider's environment-variable panel.
-5. Set `DEVELOPER_NUMBER` in your private host variables to the authorized developer WhatsApp number (digits only). If it is blank, the configured bot owner number is used for first-time setup. Every command in the Developer Menu, including `.dev`, `.shell`, `.ultratechai`, and `.setenv`, is private to that authorized number.
-6. Start the bot:
-   ```bash
-   npm start
-   ```
+This README is in English by default. Full translations live in the [`Langs/`](Langs) folder:
 
-The package start command runs **`index.js`**. Keep `index.js` as the deployment entry point; it loads the project bootstrap process. The bot creates its runtime `Session/` directory as needed.
-
-## AI features
-
-Groq-powered commands require `GROQ_KEY_1` (or `GROQ_API_KEY`). The private `.ultratechai` GitHub assistant also needs `GITHUB_TOKEN` for repository actions. AI song generation uses a separate Replicate token in `REPLICATE_API_TOKEN`. You can update approved API-key values from a private chat with `.setenv KEY value` and inspect configured key names with `.setenv status`; values are never echoed and the command attempts to delete the message containing the secret. Prefer your hosting provider's private environment panel when available, because platform variables override `env/.env`. Never send secrets in a group or commit them to GitHub.
-
-## Public maintenance commands
-
-- `.update` checks for and applies the latest bot release. Updates are rate-limited and preserve the private environment, WhatsApp session and database files.
-- `.restart` asks for `.restart confirm` before restarting the shared bot.
-
-## WhatsApp session
-
-Set `SESSION` to the complete supported session bundle if you already have one. Otherwise, leave it blank only if you intend to pair using the bot's supported pairing flow. Do not paste session data, API keys, or passwords into GitHub issues or commit them to the repository.
-
-Use `env/.env.example` as the variable reference. The menu-font selector accepts either its name or its list number (for example, `.menutheme 3` selects **Bold Italic**); `.menutheme list` shows the numbered list and `.menutheme reset` restores Bold Serif. This setting does not change `.menustyle`. At minimum, configure the WhatsApp owner number (`NUMBER`) and the session/pairing settings required by your deployment. Environment variables configured in the host dashboard should be used instead of uploading a private `.env` file.
-
-## Hosting installation guides
-
-All hosts must support Node.js 22+, long-running processes, outbound WhatsApp connectivity, and persistent storage for authentication/runtime data. Use **`npm install`** as the build/install command and **`npm start`** as the start command unless the provider's instructions require an equivalent command.
-
-### KataBump
-
-1. Create a Node.js server in your KataBump panel.
-2. Choose Node.js 22 or newer.
-3. Upload this repository ZIP and extract it so `package.json`, `index.js`, and `UltraCore/` are at the server's project root.
-4. Add the required values from `env/.env.example` in the panel's environment-variable settings. If the panel requires a file, create `env/.env` privately; never upload a real `.env` to GitHub.
-5. Set the startup command to `npm start` (or `node index.js`).
-6. Enable persistent storage for `Session/` and other runtime data, then start the server and inspect its logs.
-
-Check the host's current policy and technical limits before deployment. Confirm it permits WhatsApp Web/Baileys connections and persistent storage; successful Node.js hosting alone does not guarantee compatibility.
-
-### Railway
-
-1. Create a Railway project and deploy from your GitHub repository.
-2. Set the service start command to `npm start` if it is not detected automatically.
-3. Add the required variables from `env/.env.example` in the Railway **Variables** panel.
-4. Attach persistent storage for the bot's `Session/` directory and other required runtime data.
-5. Deploy once, then check the deployment logs. Do not run multiple replicas against the same WhatsApp session.
-
-### Render
-
-1. Create a **Web Service** from your GitHub repository.
-2. Use Node.js 22+, `npm install` as the build command, and `npm start` as the start command.
-3. Add the required environment variables in the Render dashboard.
-4. Configure persistent storage for `Session/` and any other runtime files before pairing.
-5. Confirm the service remains running continuously. Free services may sleep and ephemeral filesystems are not suitable for persistent WhatsApp authentication.
-
-### Heroku
-
-1. Create a Heroku app and connect the repository, or deploy it using the Heroku CLI.
-2. The included `Procfile` starts the app with `npm start`.
-3. Add the required settings under **Settings → Config Vars**.
-4. Deploy and inspect the build/runtime logs.
-
-Heroku dyno filesystems are ephemeral. Do not rely on local session files surviving restarts. Use durable external storage for every required session/runtime path before using this host for a persistent deployment.
-
-### VPS / Ubuntu
-
-1. Install Node.js 22+ and the system packages needed by your selected features (including FFmpeg where required).
-2. Clone or upload the repository, then enter the project directory.
-3. Run `npm install`.
-4. Create `env/.env` from `env/.env.example` and fill in your private configuration.
-5. Run `npm start`. For unattended production use, run it under a process manager such as PM2 or systemd.
-6. Back up the session and database data securely. Run only one instance per WhatsApp session.
-
-### Docker
-
-Build and run the included Dockerfile:
-```bash
-docker build -t ultratech-md .
-docker run -d --name ultratech-md \
-  --env-file env/.env \
-  -v ultratech-session:/app/Session \
-  -p 20084:20084 \
-  ultratech-md
-```
-Adjust the exposed port to match your configured `PORT`, and mount any other runtime-data directories that need persistence.
-
-### Other Node.js hosting providers
-
-1. Create a Node.js service using Node.js 22 or newer.
-2. Upload/extract the repository or connect the GitHub repository.
-3. Set the install command to `npm install`.
-4. Set the start command to `npm start` (equivalent to `node index.js`).
-5. Add the required environment variables from `env/.env.example`.
-6. Enable persistent storage for `Session/` and other runtime data.
-7. Ensure the host allows long-running processes, outbound WhatsApp connectivity, required native dependencies, and a single active instance per WhatsApp account.
-
-
-## Pairing website
-
-Open the pairing page exposed by your running bot host at **`https://YOUR-BOT-HOST/pair`** (replace the host with your deployed bot's domain and use the port/path configured by your host). The bot's pairing route is served by the application; it is not a separate public domain in this repository. Complete pairing, then keep the generated session private. Never paste session credentials into chat or commit them.
-
-## Source and forks
-
-- **UltraTech-MD:** https://github.com/johntezali56/UltraTech-MD
-- **Baileys fork used by this bot:** https://github.com/xhclintohn/Baileys/tree/test
-
-## Deployment platforms
-
-All deployments need Node.js **22.5+**, npm, a continuously running Node process, outbound WhatsApp connectivity, and persistent storage for `Session/` and runtime databases. Add values from `env/.env.example` as private environment variables. Do not run multiple replicas against one WhatsApp session.
-
-| Host | Icon | Install / build | Start | Important requirement |
-|---|---|---|---|---|
-| **KataBump** | 🟦 | `npm install` | `npm start` | Node.js 22.5+, persistent project/session storage, outbound connections |
-| **Railway** | 🚂 | `npm install` | `npm start` | Attach a persistent volume for `Session/`; use one replica |
-| **Render** | 🟣 | `npm install` | `npm start` | Paid persistent disk recommended; free instances may sleep |
-| **Heroku** | 🟪 | Buildpacks / `npm install` | `npm start` (Procfile) | Dyno filesystem is ephemeral; configure durable external storage before pairing |
-| **Ubuntu VPS** | 🐧 | `npm install` | `npm start` (PM2/systemd recommended) | Node.js 22.5+, persistent disk, FFmpeg for applicable media tools |
-| **Docker** | 🐳 | `docker build -t ultratech-md .` | `docker run` with persistent volume | Mount `/app/Session` and expose the configured `PORT` |
-
-### Termux installation (Android)
-
-1. Install **Termux** from F-Droid or the official Termux GitHub releases (avoid outdated Play Store builds).
-2. Open Termux and update packages:
-   ```bash
-   pkg update && pkg upgrade -y
-   pkg install nodejs-lts git python make clang ffmpeg -y
-   ```
-3. Clone the repository and enter it:
-   ```bash
-   git clone https://github.com/johntezali56/UltraTech-MD.git
-   cd UltraTech-MD
-   ```
-4. Install Node dependencies:
-   ```bash
-   npm install
-   ```
-5. Create your private config from the template and edit it:
-   ```bash
-   cp env/.env.example env/.env
-   nano env/.env
-   ```
-6. Start the bot:
-   ```bash
-   npm start
-   ```
-
-Keep Termux open and prevent Android battery optimization from stopping it. Termux is suitable for testing/personal use; Android background restrictions and device sleep can interrupt a 24/7 bot.
-
-## Contact and support
-
-- **Project / issue tracker:** https://github.com/johntezali56/UltraTech-MD/issues
-- **Maintainer profile:** https://github.com/johntezali56
-
-## Configuration and privacy
-
-- `env/.env.example` is the safe configuration template.
-- `env/.env` is local/private and must never be committed.
-- `Session/` contains private WhatsApp authentication data; never share it.
-- Keep API keys, database credentials, and session bundles out of public repositories and screenshots.
-- Use a secondary WhatsApp number where possible and follow WhatsApp's terms and applicable laws.
-
-## Project structure
-
-- `index.js` — stable application entry point.
-- `bootstrap.js` — startup supervisor loaded by `index.js`.
-- `package.json` — dependencies and npm scripts.
-- `env/` — environment configuration templates and hosting settings.
-- `UltraCore/` — engine, commands, language resources and runtime features.
-- `UltraCore/runtime/` — main message dispatcher and command runtime.
-- `UltraCore/runtime-features/` — automation and AI event features.
-- `Session/` — generated private runtime authentication data; not included in source control.
-
-## Features
-
-- WhatsApp multi-device connection and pairing.
-- Group administration and moderation tools.
-- Automation and configurable bot modes.
-- Media utilities, downloads, stickers and QR tools.
-- Language and command menu support.
-- Optional AI-related commands/features, depending on configured providers and keys.
-
-## Troubleshooting
-
-| Issue | What to check |
+| Language | Link |
 |---|---|
-| Bot does not start | Confirm Node.js 22+, run `npm install`, and inspect the host logs. |
-| Bot repeatedly restarts | Check startup logs, environment variables, memory limits and host process policy. |
-| Session is not retained | Confirm `Session/` is on persistent storage and only one instance uses it. |
-| Media feature fails | Confirm FFmpeg and required native dependencies are available. |
-| Pairing page is unavailable | Confirm the configured `PORT` is exposed by the host. |
+| Swahili | [Read the Swahili (Kiswahili) README](Langs/sw.md) |
+| Spanish | [Read the Spanish (Español) README](Langs/es.md) |
+| French | [Read the French (Français) README](Langs/fr.md) |
+| German | [Read the German (Deutsch) README](Langs/de.md) |
+| Portuguese | [Read the Portuguese (Português) README](Langs/pt.md) |
+| Arabic | [Read the Arabic (العربية) README](Langs/ar.md) |
+| Hindi | [Read the Hindi (हिन्दी) README](Langs/hi.md) |
+| Chinese | [Read the Chinese (中文) README](Langs/zh.md) |
+| Japanese | [Read the Japanese (日本語) README](Langs/ja.md) |
+| Korean | [Read the Korean (한국어) README](Langs/ko.md) |
+| Russian | [Read the Russian (Русский) README](Langs/ru.md) |
+| Turkish | [Read the Turkish (Türkçe) README](Langs/tr.md) |
+| Indonesian | [Read the Indonesian (Bahasa Indonesia) README](Langs/id.md) |
+| Hausa | [Read the Hausa README](Langs/ha.md) |
+| Yoruba | [Read the Yoruba (Yorùbá) README](Langs/yo.md) |
+| Amharic | [Read the Amharic (አማርኛ) README](Langs/am.md) |
 
-## Disclaimer
+Change the bot's reply language anytime with: `.language <code>` (owner only)
 
-UltraTech-MD is an independently maintained, self-hosted project. It uses unofficial WhatsApp connectivity software. Use it responsibly and understand that automation or unofficial clients may carry account and service risks. The project maintainers are not responsible for misuse or account restrictions.
+</details>
 
 ---
 
-**UltraTech-MD v1.4.0**
+## Why Toxic-MD?
 
-## Release download
+| Feature | Details |
+|---|---|
+| Multi-device support | No constant QR scanning required |
+| Fast and stable | Optimized for continuous uptime |
+| Easy deployment | Works on any hosting platform |
+| Beginner friendly | Simple setup, clear documentation |
+| Highly customizable | Flexible prefix, modes, settings and languages |
+| AI-powered | Auto AI chat with Groq/Llama |
+| Group protection | Anti-link, anti-badword, anti-group-status, anti-delete, view-once recovery and more |
+| Multi-language | 17 languages supported |
+| Auto reports | Daily group stats posted to group status |
 
-**UltraTech-MD v1.4.0 — ZIP source package:** [Download the latest ZIP](https://github.com/johntezali56/UltraTech-MD/archive/refs/heads/main.zip)
+---
 
-[View the repository](https://github.com/johntezali56/UltraTech-MD) · [View issues](https://github.com/johntezali56/UltraTech-MD/issues)
+## Deploy the bot
+
+**Step 1 — Fork the repository**
+
+[![Fork Repo](https://img.shields.io/badge/FORK%20REPOSITORY-brightgreen?style=for-the-badge&logo=github)](https://github.com/xhclintohn/Toxic-MD/fork)
+
+**Step 2 — Pair your WhatsApp**
+
+[![Pair WhatsApp](https://img.shields.io/badge/PAIR%20WHATSAPP-blue?style=for-the-badge&logo=whatsapp&logoColor=white)](https://fork.nyxtechs.net)
+
+**Step 3 — Deploy the bot**
+
+[![Deploy Bot](https://img.shields.io/badge/DEPLOY%20BOT-orange?style=for-the-badge&logo=rocket)](https://fork.nyxtechs.net)
+
+### Quick start
+
+1. Visit **https://nyxtechs.net/pairing**
+2. Open WhatsApp on your phone
+3. Go to **Settings → Linked Devices**
+4. Tap **Pair Device** and scan or enter the pairing code
+
+Then set your session ID:
+
+```env
+SESSION=YOUR_SESSION_ID
+```
+
+---
+
+## Features
+
+**NEW in 1.2.34**
+
+- `.save` saves group statuses and channel posts — reply to one with `.save`, or use `.save <number>` / `.save list`
+- `.dgs` deletes any group status by replying to it, even ones the bot never saw
+- `.remove <country code>` removes all members with that code in batches of 50
+- `.antighost` finds and removes members who haven't spoken in days, with auto-reports and optional auto-kick
+- `.chedit` / `.chdel` edit and delete channel posts (owner only)
+- The bot tells you in Message Yourself when a newer version is out, at most once a day
+- Long `.fetch` results now come as text instead of files
+
+**Automation**
+
+- Auto read messages, auto view status, auto like status
+- Custom auto replies, auto AI chat (Groq/Llama), auto bio
+- Auto report (daily group stats)
+
+**Group protection and moderation**
+
+- Anti-link — blocks WhatsApp and external links
+- Anti-bad word — deletes/warns/kicks for a bad-word list, extensible per group
+- Anti-group status — deletes/warns/kicks non-admins who post a group status
+- Anti-bot — detects and removes known bot accounts
+- Anti-delete — retrieves deleted messages
+- View-once media recovery
+- Anti-status mention, anti-foreign, anti-demote and anti-promote
+- Welcome and goodbye messages (customizable images/text)
+- Auto warn and auto kick system
+
+**Useful tools**
+
+- Sticker maker (image / video / GIF), QR code generator
+- Media downloader (YouTube, TikTok, IG, FB, etc.) with automatic proxy fallback
+- Profile and group info commands, CDN upload
+- Language switcher (17 languages)
+
+**Fun commands**
+
+- Random memes, quotes and facts, mini games
+- Sports: live scores, fixtures, results and league tables (EPL, La Liga, KPL, NBA and more)
+- AI-style chat commands, media editing (brat, trigger, wanted, wasted, etc.)
+
+**System controls**
+
+- Public / private mode toggle, bot ping and status check
+- Restart bot command, menu and help commands
+- Time-based greetings, multi-platform update support
+- Compact SQLite sessions — one small database file instead of thousands of JSON files
+
+---
+
+## For developers
+
+Toxic-MD runs on [Toxic Baileys](https://github.com/xhclintohn/Baileys). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [Toxic Pairing](https://github.com/xdxhclinton3/Toxic-Pairing-XD) site.
+
+<details>
+<summary>Connection example (pairing code)</summary>
+
+```js
+import makeWASocket, {
+  useMultiFileAuthState,
+  Browsers,
+  makeCacheableSignalKeyStore,
+  DisconnectReason,
+} from '@whiskeysockets/baileys';
+import pino from 'pino';
+
+const { state, saveCreds } = await useMultiFileAuthState('session');
+
+const sock = makeWASocket({
+  auth: {
+    creds: state.creds,
+    keys: makeCacheableSignalKeyStore(state.keys, pino({ level: 'silent' })),
+  },
+  logger: pino({ level: 'silent' }),
+  browser: Browsers.android('Chrome'),
+  syncFullHistory: false,
+  markOnlineOnConnect: false,
+});
+
+sock.ev.on('creds.update', saveCreds);
+
+sock.ev.on('connection.update', async ({ connection, lastDisconnect, qr }) => {
+  if (qr && !state.creds.registered) {
+    const code = await sock.requestPairingCode('2547XXXXXXXX');
+    console.log('Pairing code:', code);
+  }
+  if (connection === 'open') console.log('Connected');
+  if (connection === 'close') {
+    const loggedOut = lastDisconnect?.error?.output?.statusCode === DisconnectReason.loggedOut;
+    if (!loggedOut) console.log('Disconnected — reconnecting...');
+  }
+});
+```
+
+</details>
+
+---
+
+## Safety notice
+
+> Using unofficial WhatsApp APIs may violate WhatsApp's Terms of Service. Toxic-MD is a self-hosted project. Use it responsibly.
+
+Best practices:
+
+- Use a secondary WhatsApp number, not your primary one
+- Enable two-step verification on your account
+- Avoid spamming commands or over-automating activity
+- Use private mode to reduce visibility and risk
+
+---
+
+## Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| Session expired | Re-pair your WhatsApp via the pairing link |
+| Bot not responding | Check your server/hosting logs for errors |
+| Ban warning received | Reduce automation frequency and switch to private mode |
+
+---
+
+## Disclaimer
+
+> All features provided by Toxic-MD are strictly for **educational purposes only**.
+> The developer is not responsible for any misuse, account bans, or violations of WhatsApp's policies that may result from using this bot.
+
+---
+
+<div align="center">
+
+**Toxic-MD**
+
+Simple • Powerful • Multi-Device WhatsApp Bot
+
+*Built by xh_clinton*
+
+</div>
