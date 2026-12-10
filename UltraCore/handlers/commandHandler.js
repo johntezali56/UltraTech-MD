@@ -369,9 +369,6 @@ export const commandsReady = (async () => {
   // stay in sync without changing the normal command precedence.
   const fallbackAdultPath = path.join(__dirname, '..', 'features', 'adult');
   if (targetPath !== path.join(__dirname, '..', 'features') && fs.existsSync(fallbackAdultPath)) {
-    const fallbackFiles = [];
-    collectFiles(fallbackAdultPath);
-    const adultFiles = orderedFiles.splice(orderedFiles.length - 0, 0); // keep the primary file order untouched
     const entries = fs.readdirSync(fallbackAdultPath)
       .filter(entry => entry.endsWith('.js'))
       .sort((a, b) => a.localeCompare(b));
