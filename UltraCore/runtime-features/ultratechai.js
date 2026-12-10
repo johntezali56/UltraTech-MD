@@ -412,16 +412,15 @@ export default async (context) => {
         runtimeEnv.GROQ_KEY_2, runtimeEnv.GROQ_KEY_3,
         ...(String(runtimeEnv.GROQ_KEYS || '').split(','))
     ].map(key => String(key || '').trim()).filter(Boolean))];
-    const _openRouterKey = String(_credentials.OPENROUTER_API_KEY || runtimeEnv.OPENROUTER_API_KEY || process.env.OPENROUTER_API_KEY || '').trim();
     const _geminiKey = String(_credentials.GEMINI_API_KEY || runtimeEnv.GEMINI_API_KEY || process.env.GEMINI_API_KEY || '').trim();
     const _serperKey = String(_credentials.SERPER_API_KEY || runtimeEnv.SERPER_API_KEY || process.env.SERPER_API_KEY || '').trim();
     const _tavilyKey = String(_localConfig.TAVILY_API_KEY || _credentials.TAVILY_API_KEY || runtimeEnv.TAVILY_API_KEY || process.env.TAVILY_API_KEY || '').trim();
     const _searchOrder = String(_localConfig.TECHAI_SEARCH_ORDER || runtimeEnv.TECHAI_SEARCH_ORDER || process.env.TECHAI_SEARCH_ORDER || 'tavily,serper,duckduckgo')
         .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
-    const _providerOrder = String(runtimeEnv.TECHAI_PROVIDER_ORDER || process.env.TECHAI_PROVIDER_ORDER || 'groq,gemini,openrouter')
+    const _providerOrder = String(runtimeEnv.TECHAI_PROVIDER_ORDER || process.env.TECHAI_PROVIDER_ORDER || 'groq,gemini')
         .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
-    if (!_groqKeys.length && !_openRouterKey && !_geminiKey) {
-        await client.sendMessage(m.chat, { text: boxWrap('No AI provider key is configured. Add GROQ_API_KEY, OPENROUTER_API_KEY, or GEMINI_API_KEY to env/.env, then restart the bot.', 'TECHAI') }, { quoted: m });
+    if (!_groqKeys.length && !_geminiKey) {
+        await client.sendMessage(m.chat, { text: boxWrap('No AI provider key is configured. Add GROQ_API_KEY or GEMINI_API_KEY to env/.env, then restart the bot.', 'TECHAI') }, { quoted: m });
         return;
     }
 
@@ -880,14 +879,6 @@ export default async (context) => {
                         ? (runtimeEnv.GROQ_VISION_MODEL || 'meta-llama/llama-4-scout-17b-16e-instruct')
                         : (runtimeEnv.GROQ_MODEL || requestedModel)
                 });
-            } else if (name === 'openrouter' && _openRouterKey) {
-                providers.push({
-                    name: 'OpenRouter', key: _openRouterKey,
-                    url: 'https://openrouter.ai/api/v1/chat/completions',
-                    model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.OPENROUTER_VISION_MODEL || 'google/gemini-2.5-flash')
-                        : (runtimeEnv.OPENROUTER_MODEL || 'openai/gpt-oss-120b')
-                });
             } else if (name === 'gemini' && _geminiKey) {
                 providers.push({
                     name: 'Gemini', key: _geminiKey,
@@ -912,11 +903,6 @@ export default async (context) => {
                 'Authorization': `Bearer ${provider.key}`,
                 'Content-Type': 'application/json'
             };
-            if (provider.name === 'OpenRouter') {
-                headers['HTTP-Referer'] = 'https://github.com/johntezali56/UltraTech-MD';
-                headers['X-Title'] = 'UltraTech-MD TechAI';
-            }
-
             // Retry transient Gemini/provider outages, but never waste retries on billing failures.
             const maxAttempts = provider.name === 'Gemini' ? 3 : 1;
             for (let attempt = 1; attempt <= maxAttempts; attempt++) {
@@ -942,8 +928,6 @@ export default async (context) => {
                     providerFailures.push(failure);
                     console.error(`[TECHAI] ${provider.name} request failed:`, failure);
 
-                    // 402 means OpenRouter has no usable credits; skip it and continue immediately.
-                    if (provider.name === 'OpenRouter' && response.status === 402) break;
                     // Retry Gemini only for temporary server errors and rate limits.
                     if (provider.name !== 'Gemini' || ![429, 500, 502, 503, 504].includes(response.status) || attempt === maxAttempts) break;
                     await new Promise(resolve => setTimeout(resolve, 700 * attempt));
