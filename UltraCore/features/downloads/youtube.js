@@ -88,8 +88,8 @@ export default {
 
       // Accept plain replies, interactive-button IDs, and inline forms such as:
       // +youtube 2 Wakadinali Mjanja wa Mjini
-      const choiceMatch = input.match(/^(?:[+.!/#]?youtube\\s+)?([12])(?:\\s*[•.)-].*)?$/i);
-      const inlineMatch = input.match(/^([12])\\s+(.+)$/s);
+      const choiceMatch = input.match(/^(?:[+.!/#]?youtube\s+)?([12])(?:\s*[•.)-].*)?$/i);
+      const inlineMatch = input.match(/^([12])\s+(.+)$/s);
       const choice = choiceMatch?.[1] || inlineMatch?.[1];
       const inlineQuery = inlineMatch?.[2]?.trim();
 
