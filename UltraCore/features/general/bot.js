@@ -10,7 +10,7 @@ import { ButtonV2 } from '@whiskeysockets/baileys';
 
 export default {
     name: 'start',
-    aliases: ['alive', 'online', 'bot', 'status', 'active', 'check'],
+    aliases: ['alive', 'online', 'bot', 'active', 'check'],
     description: 'Check if bot is alive',
     run: async (context) => {
         const { client, m, mode, pict, botname, text, prefix } = context;
