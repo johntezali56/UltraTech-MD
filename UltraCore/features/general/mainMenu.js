@@ -10,9 +10,11 @@ import { getMenuFont, transformMenuText, getMenuStyle, formatMenuTitle, MENU_CAT
 
 const getBotVersion = () => {
   const moduleDir = path.dirname(fileURLToPath(import.meta.url));
+  // Resolve the version from this bot installation first. process.cwd() can
+  // point at a parent/launcher directory containing an older package.json.
   for (const candidate of [
-    path.resolve(process.cwd(), 'package.json'),
-    path.resolve(moduleDir, '../../..', 'package.json')
+    path.resolve(moduleDir, '../../..', 'package.json'),
+    path.resolve(process.cwd(), 'package.json')
   ]) {
     try {
       const version = JSON.parse(fs.readFileSync(candidate, 'utf8')).version;
