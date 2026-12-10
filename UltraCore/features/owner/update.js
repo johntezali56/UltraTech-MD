@@ -19,7 +19,7 @@ const REPO = ['johntezali56/ultra-md'].includes(repoSetting.toLowerCase()) ? 'jo
 const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip']);
 const COMMIT_TRACK_FILE = '.ultratech_commit';
 const UPDATE_NOTICE_FILE = path.join(process.cwd(), '.ultratech_update_notice.json');
-async function sendUpdateButtons(client, chat, text) { const buttons = new ButtonV2(client); buttons.setBody(text); buttons.setFooter('Choose when to install').addButton('⚡ Update now', '.update now').addButton('Later / Cancel', '.update later'); return buttons.send(chat, { userJid: client.user?.id || '' }); }
+async function sendUpdateButtons(client, chat, text, prefix = '.') { const buttons = new ButtonV2(client); buttons.setBody(text).setFooter('Choose when to install').addButton('⚡ Update now', `${prefix}updatenow`).addButton('Later / Cancel', `${prefix}updatelater`); return buttons.send(chat, { userJid: client.user?.id || '' }); }
 async function editProgress(client, chat, key, stage, percent) { const n = Math.max(0, Math.min(10, Math.round(percent / 10))); const bar = '█'.repeat(n) + '░'.repeat(10-n); const text = fmt('LIVE UPDATE [' + percent + '%]\n│ ' + bar + '\n│ ' + stage + '\n│ Please wait...'); return key?.id ? client.sendMessage(chat, { text, edit: key }) : client.sendMessage(chat, { text }); }
 function savePostUpdateNotice(info) { try { fs.writeFileSync(UPDATE_NOTICE_FILE, JSON.stringify(info)); } catch {} }
 
@@ -252,11 +252,11 @@ export default {
     description: 'Update UltraTech-MD and Baileys — checks versions, commits, and changed files (.update check / .update force / .update baileys)',
     run: async (context) => {
         await publicUpdateGuard(context, async () => {
-            const { client, m, args } = context;
+            const { client, m, args, prefix = '.' } = context;
             const root = process.cwd();
             const opts = { cwd: root, timeout: 300000, maxBuffer: 1024 * 1024 * 20 };
             const sub = (args?.[0] || '').toLowerCase();
-            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : sub === 'now' ? 'now' : sub === 'later' ? 'later' : 'update';
+            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : ['now', 'updatenow'].includes(sub) ? 'now' : ['later', 'updatelater'].includes(sub) ? 'later' : 'update';
             client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
             if (mode === 'later') return sendInteractive(client, m, fmt('Update cancelled. No files were changed.'));
             try {
@@ -292,7 +292,7 @@ export default {
                     ? `\n│ Latest commit: ${remoteCommit.message}`
                     : '';
 
-                if (mode === 'update' && botOutdated) { const changes = (remoteCommit?.message ? ['• ' + remoteCommit.message] : []).concat((remoteCommit?.files || []).slice(0, 6).map(x => '• Changed: ' + x)); const preview = changes.length ? changes.join('\n│ ') : '• Bug fixes and improvements'; const prompt = fmt('A new update is available.\n│ Current: ' + (botLocal || 'unknown') + ' → Latest: ' + (botLatest || 'main') + '\n│\n│ WHAT\'S NEW\n│ ' + preview + '\n│\n│ Update now or later?'); return sendUpdateButtons(client, m.chat, prompt); }
+                if (mode === 'update' && botOutdated) { const changes = (remoteCommit?.message ? ['• ' + remoteCommit.message] : []).concat((remoteCommit?.files || []).slice(0, 6).map(x => '• Changed: ' + x)); const preview = changes.length ? changes.join('\n│ ') : '• Bug fixes and improvements'; const prompt = fmt('A new update is available.\n│ Current: ' + (botLocal || 'unknown') + ' → Latest: ' + (botLatest || 'main') + '\n│\n│ WHAT\'S NEW\n│ ' + preview + '\n│\n│ Update now or later?'); return sendUpdateButtons(client, m.chat, prompt, prefix); }
                 const statusLines = [
                     'UltraTech-MD: ' + (botLocal || 'unknown') + ' → ' + (botLatest || 'unknown') + commitTag + (botOutdated ? ' ⬆️' : ' ✅'),
                     'Baileys: ' + (bailsLocal || 'not installed') + ' → ' + (bailsLatest || 'unknown') + (bailsOutdated ? ' ⬆️' : ' ✅')
