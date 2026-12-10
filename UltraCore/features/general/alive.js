@@ -62,7 +62,7 @@ function getRuntimeSnapshot(client) {
 
 function createAliveApp({ bot, uptimeSeconds, greeting, snapshot }) {
   const data = JSON.stringify(snapshot).replace(/</g, '\\u003c');
-  return \`<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><meta name="theme-color" content="#070b13"><style>
+  return `<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><meta name="theme-color" content="#070b13"><style>
 :root{color-scheme:dark;--cyan:#61e7ff;--blue:#398bff;--purple:#a77bff;--muted:#8292a8;--panel:#0c1320}
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;background:transparent;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#edf6ff}
 body{padding:10px}.card{max-width:370px;margin:auto;padding:15px;border:1px solid #26364c;border-radius:22px;background:radial-gradient(ellipse at 50% 24%,#14283b 0,#0a111d 48%,#070b13 100%);box-shadow:0 12px 35px #0009;overflow:hidden;position:relative}
@@ -172,7 +172,7 @@ document.getElementById('ping').textContent=snapshot.pingMs===null?'N/A':'~'+sna
 document.getElementById('version').textContent='v'+snapshot.version;
 requestAnimationFrame(draw);
 })();
-</script></body></html>\`
+</script></body></html>`
 .replace('__BOT__', escapeHtml(bot))
 .replace('__GREETING__', escapeHtml(greeting))
 .replace('__UPTIME__', String(Math.max(0, Number(uptimeSeconds) || 0)))
@@ -227,7 +227,7 @@ export default {
     } catch (error) {
       console.error('[ALIVE] Interactive status failed:', error);
       await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
-      const fallback = \`╭─❏ 「 I'M ALIVE 」\\n│ \${botname || 'UltraTech-MD'} is up and running.\\n│ Type *\${prefix}menu* if you need help.\\n╰───────────────\`;
+      const fallback = `╭─❏ 「 I'M ALIVE 」\n│ ${botname || 'UltraTech-MD'} is up and running.\n│ Type *${prefix}menu* if you need help.\n╰───────────────`;
       await sendInteractive(client, m, fallback).catch(() => {});
     }
   }
