@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'privacymenu',
@@ -27,14 +27,13 @@ export default {
         .join('');
     };
 
-    let menuText = `╭─❏ 「 PRIVACY MENU」
-│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+    let menuText = await formatMenuHeader('PRIVACY MENU', effectivePrefix);
 
     const { categories } = await getCommandCategories();
     const commandFiles = categories.find(category => category.key === 'Vault')?.commands || [];
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
-    menuText += `╰───────────────`;
+    menuText += await formatMenuFooter();
 
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
     await client.sendMessage(m.chat, {
