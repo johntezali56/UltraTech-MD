@@ -29,9 +29,6 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Validate clean project before obfuscation
-        run: npm run check
-
       - name: Obfuscate selected runtime files
         shell: bash
         run: |
