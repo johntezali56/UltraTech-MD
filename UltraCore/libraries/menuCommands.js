@@ -1,9 +1,9 @@
 import { getSettings } from '../database/config.js';
-import { commandCategories, commandsReady } from '../handlers/commandHandler.js';
+import { commandCategories, commands, commandsReady } from '../handlers/commandHandler.js';
 
 export const MENU_CATEGORY_ORDER = [
   'Community', 'Admin', 'Settings', 'Cognitive', 'Internet', 'System', 'Toolkit',
-  'Vault', 'Developer', 'Media', 'Games', 'Automation', 'Adult'
+  'Vault', 'Developer', 'Media', 'Games', 'Sports', 'Automation', 'Adult'
 ];
 
 export const MENU_CATEGORY_DETAILS = {
@@ -18,6 +18,7 @@ export const MENU_CATEGORY_DETAILS = {
   Developer: { label: 'Developer', emoji: '💻', command: 'developer' },
   Media: { label: 'Media', emoji: '🖼️', command: 'editor' },
   Games: { label: 'Games', emoji: '🎮', command: 'playgames' },
+  Sports: { label: 'Sports', emoji: '⚽', command: 'sports' },
   Automation: { label: 'Automation', emoji: '🔄', command: 'reactions' },
   Adult: { label: 'Adult', emoji: '🔞', command: 'adult' }
 };
@@ -66,28 +67,47 @@ export async function formatMenuLabel(value) { const font = await getMenuFont();
 export async function getMenuTheme() { const font = await getMenuFont(); return { key: font.key, name: font.name, emoji: '✦' }; }
 export async function getCommandCategories() {
   await commandsReady;
+
+  // Legacy plugin wrappers retain their original menu category names.
+  // Merge those buckets into the modern category so commands are counted once
+  // and category menus never silently omit newly added plugins.
+  const legacyCategoryAliases = {
+    'Games Menu': 'Games',
+    'Sports Menu': 'Sports',
+    'Adult Menu': 'Adult'
+  };
+  const merged = Object.fromEntries(MENU_CATEGORY_ORDER.map(key => [key, [...(commandCategories[key] || [])]]));
+  for (const [legacyKey, targetKey] of Object.entries(legacyCategoryAliases)) {
+    if (!merged[targetKey]) continue;
+    merged[targetKey].push(...(commandCategories[legacyKey] || []));
+  }
+
   const categories = MENU_CATEGORY_ORDER
     .map(key => ({
       key,
       name: MENU_CATEGORY_DETAILS[key].label,
       emoji: MENU_CATEGORY_DETAILS[key].emoji,
       menuCommand: MENU_CATEGORY_DETAILS[key].command,
-      commands: [...new Set(commandCategories[key] || [])].sort((a, b) => a.localeCompare(b))
+      commands: [...new Set(merged[key] || [])].sort((a, b) => a.localeCompare(b))
     }))
     .filter(category => category.commands.length);
 
-  // Keep the original category keys available to existing category-menu plugins.
-  const legacyKeys = Object.keys(commandCategories).filter(key => !MENU_CATEGORY_ORDER.includes(key));
+  // Preserve unrelated legacy categories for older plugins.
+  const consumedLegacyKeys = new Set(Object.keys(legacyCategoryAliases));
+  const legacyKeys = Object.keys(commandCategories).filter(key =>
+    !MENU_CATEGORY_ORDER.includes(key) && !consumedLegacyKeys.has(key)
+  );
   for (const key of legacyKeys) {
     categories.push({
       key,
-      name: key.replace(/\s+Menu$/i, '').toUpperCase(),
+      name: key.replace(/\\s+Menu$/i, '').toUpperCase(),
       emoji: '•',
       menuCommand: '',
       commands: [...new Set(commandCategories[key] || [])].sort((a, b) => a.localeCompare(b))
     });
   }
-  return { categories, total: MENU_CATEGORY_ORDER.reduce((sum, key) => sum + (commandCategories[key]?.length || 0), 0) };
+
+  return { categories, total: Object.keys(commands).length };
 }
 
 export const MENU_STYLES = [
