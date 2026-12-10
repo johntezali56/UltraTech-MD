@@ -74,31 +74,148 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
 ---
 
-## Deploy the bot
+## Deploy UltraTech-MD
 
-**Step 1 — Fork the repository**
+Choose one hosting provider below. Each provider has its own deployment process. Use **Node.js 22.5 or newer** and keep your WhatsApp session and API keys private.
 
-[![Fork Repo](https://img.shields.io/badge/FORK%20REPOSITORY-brightgreen?style=for-the-badge&logo=github)](https://github.com/johntezali56/UltraTech-MD/fork)
+### Before deploying
 
-**Step 2 — Pair your WhatsApp**
+- **Required:** set `NUMBER` to your WhatsApp number with country code, digits only (no `+`).
+- **Optional:** set `SESSION` if you already have a supported session bundle. Leave it blank if you plan to pair after deployment.
+- **Owner and bot settings:** `NAME`, `MODE`, `PRESENCE`, `PREFIX`, `BOT_NAME`, `DEVICE`, and `TZ`.
+- **Optional integrations:** AI and service keys such as `GROQ_API_KEY`, `GEMINI_API_KEY`, `GROK_KEY`, and `REPLICATE_API_TOKEN`.
 
-[![Pair WhatsApp on ULTRATECH PAIRING HUB](https://img.shields.io/badge/PAIR%20WHATSAPP-blue?style=for-the-badge&logo=whatsapp&logoColor=white)](http://51.68.234.157:20084/)
+See the complete variable list in [`env/.env.example`](env/.env.example). Hosting dashboards pass environment variables to the bot through `process.env`; the bot's environment loader supports these platform-provided values. Never publish your real `SESSION`, phone number, or API keys in a public commit.
 
-**Step 3 — Deploy the bot**
+---
 
-[![Deploy Bot](https://img.shields.io/badge/DEPLOY%20BOT-orange?style=for-the-badge&logo=rocket)](https://github.com/johntezali56/UltraTech-MD/fork)
+### 1. Heroku
 
-### Quick start
-1. Get yourself ready 
-2. Open WhatsApp on your phone
-3. Go to **Settings → Linked Devices**
-4. Tap **Pair Device** and scan or enter the pairing code
+<div align="left">
 
-Then set your session ID:
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://www.heroku.com/deploy?template=https://github.com/johntezali56/UltraTech-MD)
 
-```env in .env file
-SESSION=YOUR_SESSION_ID
-```
+</div>
+
+1. Tap **Deploy to Heroku** and sign in to your Heroku account.
+2. Choose an app name and region.
+3. On the configuration screen, fill in the environment fields before deployment:
+   - `NUMBER` — your WhatsApp number with country code, digits only.
+   - `NAME` — owner display name.
+   - `MODE` — use `private` or `public`.
+   - `PREFIX` — command prefix, normally `.`.
+   - `BOT_NAME` — the name shown by the bot.
+   - `SESSION` — optional; leave blank if you will pair after deployment.
+4. Add any optional API keys you want to use, then click **Deploy**.
+5. When the build finishes, open the app logs and follow the pairing instructions.
+
+The Heroku deployment manifest is `app.json`. Heroku uses it to show the configuration fields before creating the app. If you change a value later, edit it under the app's **Settings → Config Vars** and restart the app.
+
+---
+
+### 2. Render
+
+<div align="left">
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/johntezali56/UltraTech-MD)
+
+</div>
+
+1. Tap **Deploy to Render**.
+2. Sign in and connect your GitHub account if asked.
+3. Render reads the repository's `render.yaml` Blueprint configuration.
+4. Before creating the service, enter the required `NUMBER` value and optional `SESSION`.
+5. Add any other values you need under the service's **Environment** settings, using [`env/.env.example`](env/.env.example) as the reference.
+6. Create the service and wait for the build to finish. Check **Logs** if startup fails.
+
+**Important:** use an always-on Render instance for a continuously connected WhatsApp bot. Free web services can spin down after inactivity. The local filesystem can also be reset on redeploy; use a supported session value or persistent storage if you rely on locally stored authentication files.
+
+---
+
+### 3. Railway
+
+<div align="left">
+
+[![Deploy on Railway](https://img.shields.io/badge/Deploy%20on-Railway-6B4FBB?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/new)
+
+</div>
+
+1. Tap **Deploy on Railway**, then choose **New Project → GitHub Repo**.
+2. Connect GitHub and select your fork of `UltraTech-MD`.
+3. Choose **Add Variables** before deploying.
+4. Add `NUMBER` (required) and `SESSION` (optional). Add owner settings and optional API keys from [`env/.env.example`](env/.env.example) as needed.
+5. Click **Deploy**.
+6. Open the service's **Deployments** and **Logs** to confirm that it starts.
+
+The repository includes `railway.json` with the Node.js 22 build setup, FFmpeg dependency, start command, and session volume configuration. You can edit variables later from the service's **Variables** tab.
+
+---
+
+### 4. Replit
+
+<div align="left">
+
+[![Import to Replit](https://img.shields.io/badge/Import%20to-Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)](https://replit.com/github/johntezali56/UltraTech-MD)
+
+</div>
+
+1. Tap **Import to Replit** and sign in.
+2. Import the GitHub repository into a new Repl.
+3. Open **Secrets** (the lock icon) in the Replit tools.
+4. Add `NUMBER`, and add `SESSION` if you already have one. Add other owner settings and API keys as required.
+5. Make sure the Repl uses Node.js 22.5 or newer.
+6. Run the project using `npm start`.
+7. Check the Console for the startup and pairing instructions.
+
+Use Replit Secrets for private values. Do not paste session data or API keys into source files. For uninterrupted operation, choose a Replit deployment option that supports a continuously running process.
+
+---
+
+### 5. KataBump
+
+<div align="left">
+
+[![Open KataBump](https://img.shields.io/badge/Host%20on-KataBump-5865F2?style=for-the-badge)](https://dashboard.katabump.com/)
+
+</div>
+
+KataBump uses a control panel upload workflow rather than a one-click GitHub deployment.
+
+1. **Fork the repository:** [Fork UltraTech-MD](https://github.com/johntezali56/UltraTech-MD/fork).
+2. Open your fork and choose **Code → Download ZIP**.
+3. Sign in to the [KataBump dashboard](https://dashboard.katabump.com/) and create a **Node.js** server.
+4. Open the server's [control panel](https://control.katabump.com/) and select **Node.js 22.5 or newer** in the **Startup** tab.
+5. Open **Files**, upload the ZIP you downloaded, then use **Unarchive/Extract**. Make sure `package.json` and `index.js` are directly in the server's main folder, not buried inside an extra folder.
+6. In the extracted project, open the `env` folder. Copy `env/.env.example` and create a new file beside it named **`.env`**. The resulting path must be `env/.env`.
+7. Edit `env/.env` and fill in `NUMBER`, `NAME`, and any other settings you need. Add `SESSION` only if you already have a supported session bundle; otherwise leave it blank.
+8. In **Startup**, set the JavaScript entry file to `index.js`. Save the settings.
+9. Start the server and watch the Console. The panel should install dependencies from `package.json`; if it does not, run `npm install` in the panel terminal, then start again.
+
+**Important:** this project reads its uploaded environment file from `env/.env`. Do not create the file only at the repository root. KataBump's [ZIP upload guide](https://docs.katabump.com/launch-your-bot/upload-via-web/) and [Node.js guide](https://docs.katabump.com/guides/nodejs/) show the panel workflow.
+
+---
+
+### 6. Other Node.js hosts (including Brevohost)
+
+If your provider gives you a Node.js panel with GitHub deployment or file upload:
+
+1. Select **Node.js 22.5 or newer**.
+2. For GitHub deployment, connect your fork and set the start command to `npm start`.
+3. For ZIP upload, upload the project ZIP and extract it so `package.json` and `index.js` are in the application root.
+4. If the panel has an **Environment Variables** screen, add the values from [`env/.env.example`](env/.env.example) there before starting.
+5. If the panel only supports an environment file, create `env/.env` from `env/.env.example` and edit it.
+6. Set the startup file to `index.js`, start the service, and check its logs.
+
+Provider-specific buttons and screenshots should only be added once the provider's official deployment URL and workflow have been confirmed.
+
+---
+
+### Pair WhatsApp after deployment
+
+1. Open WhatsApp on your phone.
+2. Go to **Settings → Linked Devices → Link a Device**.
+3. Use the bot's pairing instructions or the [UltraTech Pairing Hub](http://51.68.234.157:20084/) if your deployment directs you there.
+4. If the platform requires a session value, add the generated supported session to its `SESSION` environment variable and restart the service.
 
 ---
 
