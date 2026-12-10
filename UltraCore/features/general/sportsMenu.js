@@ -1,5 +1,5 @@
 import { getSettings } from '../../database/config.js';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'sportsmenu',
@@ -25,13 +25,13 @@ export default {
         .join('');
     };
 
-    let menuText = `╭─❏ 「 SPORTS MENU」\n│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+    let menuText = await formatMenuHeader('SPORTS MENU', effectivePrefix);
 
     const { categories } = await getCommandCategories();
     const commandFiles = categories.find(category => category.key === 'Sports Menu')?.commands || [];
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
-    menuText += `│ \n│ Leagues: epl, laliga, seriea,\n│ bundesliga, ligue1, ucl, kpl, nba\n│ Example: .livescore kpl\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    menuText += `│ \n│ Leagues: epl, laliga, seriea,\n│ bundesliga, ligue1, ucl, kpl, nba\n│ Example: .livescore kpl\n${await formatMenuFooter()}\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
     await client.sendMessage(m.chat, { text: menuText });
     await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
