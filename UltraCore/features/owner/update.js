@@ -291,10 +291,16 @@ export default {
                 try { remoteCommit = await fetchRemoteCommitInfo(REPO, 'main'); } catch {}
                 try { changedFiles = await detectChangedRepoFiles(root, REPO, 'main'); } catch {}
 
+                // Repair deployments that have the latest code but are missing required artwork.
+                const REQUIRED_BRAND_ASSETS = ['UltraCore/ultramd.jpg', 'UltraCore/ultratech.jpg'];
+                const missingBrandAssets = REQUIRED_BRAND_ASSETS.filter(asset =>
+                    !fs.existsSync(path.join(root, ...asset.split('/')))
+                );
                 const versionOutdated = !botLocal || (botLatest ? cmpVer(botLatest, botLocal) > 0 : false);
                 const commitOutdated = !!(remoteCommit?.sha && localCommit && remoteCommit.sha !== localCommit);
                 const filesOutdated = Array.isArray(changedFiles) && changedFiles.length > 0;
-                const botOutdated = versionOutdated || commitOutdated || filesOutdated;
+                const assetsOutdated = missingBrandAssets.length > 0;
+                const botOutdated = versionOutdated || commitOutdated || filesOutdated || assetsOutdated;
                 const bailsOutdated = !bailsLocal || (bailsLatest ? cmpVer(bailsLatest, bailsLocal) > 0 : false);
 
                 const commitTag = remoteCommit?.shortSha
@@ -302,7 +308,7 @@ export default {
                     : '';
                 const filesSummary = filesOutdated
                     ? `\n│ Changed files (${changedFiles.length}): ${changedFiles.slice(0, 5).join(', ')}${changedFiles.length > 5 ? ` +${changedFiles.length - 5} more` : ''}`
-                    : '';
+                    : assetsOutdated ? `\n│ Missing artwork: ${missingBrandAssets.join(', ')}` : '';
                 const commitMsgLine = (commitOutdated || filesOutdated) && remoteCommit?.message
                     ? `\n│ Latest commit: ${remoteCommit.message}`
                     : '';
