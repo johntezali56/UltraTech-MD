@@ -9,6 +9,7 @@ import { commands, totalCommands } from './commandHandler.js';
 import { getDeviceMode } from '../libraries/deviceMode.js';
 import { ButtonV2 } from '@whiskeysockets/baileys';
 import { isUltraTechHosting } from '../libraries/hostPlatform.js';
+import { getGreeting as getLocalizedGreeting, getInspirationalMessage } from '../libraries/language.js';
 import fs from 'fs';
 import path from 'path';
 import packageInfo from '../../package.json' with { type: 'json' };
@@ -217,6 +218,7 @@ async function connectionHandler(socket, connectionUpdate, reconnect) {
         ...postUpdateIntro,
         `╭━━━〔 ${startupThemeEmoji} *ULTRATECH-MD* 〕━━━╮`,
         `│ ${getGreeting()}${isNewUser ? ' — welcome aboard!' : ', welcome back!'}`,
+        `│ ✨ ${getInspirationalMessage(config.timezone)}`,
         `│ *Connection established.*`,
         `│ ✨ *Bot:* ${botName}`,
         `│ 🏷️ *Version:* ${packageInfo.version}`,
