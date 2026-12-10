@@ -197,6 +197,22 @@ async function connectionHandler(socket, connectionUpdate, reconnect) {
         `│ 🔄 Automation     · ${settings.prefix || '.'}reactions`,
         `│ 🔞 Adult          · ${settings.prefix || '.'}adult`
       ].join('\n');
+      let postUpdateIntro = [];
+      const postUpdateNoticeFile = path.resolve(process.cwd(), '.ultratech_update_notice.json');
+      try {
+        if (fs.existsSync(postUpdateNoticeFile)) {
+          const notice = JSON.parse(fs.readFileSync(postUpdateNoticeFile, 'utf8'));
+          postUpdateIntro = [
+            '╭━━━〔 ⚡ *ULTRATECH-MD UPDATED* 〕━━━╮',
+            '│ Version: ' + (notice.version || packageInfo.version),
+            '│ What changed:',
+            ...((Array.isArray(notice.changes) ? notice.changes : []).slice(0, 5).map(x => '│ • ' + x)),
+            '│ ' + (notice.commit || 'Latest repository changes'),
+            '╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯',
+            ''
+          ];
+        }
+      } catch {}
       const firstMessage = [
         `╭━━━〔 ${startupThemeEmoji} *ULTRATECH-MD* 〕━━━╮`,
         `│ ${getGreeting()}${isNewUser ? ' — welcome aboard!' : ', welcome back!'}`,
@@ -232,6 +248,7 @@ async function connectionHandler(socket, connectionUpdate, reconnect) {
         await socket.sendMessage(botJid, startupImage
           ? { image: startupImage, caption: firstMessage }
           : { text: firstMessage });
+        if (postUpdateIntro.length) { try { fs.unlinkSync(postUpdateNoticeFile); } catch {} }
 
         // Apply the UltraTech blue chat theme to the deployer's WhatsApp chat
         // immediately after the first successful connection welcome message.
