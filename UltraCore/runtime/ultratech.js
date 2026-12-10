@@ -26,7 +26,7 @@ import antistatusmention from '../runtime-features/antistatusmention.js';
 import autoai from '../runtime-features/autoai.js';
 import antiviewonce from '../runtime-features/antiviewonce.js';
 import autoreact from '../runtime-features/autoreact.js';
-import ultratechaiFeature from '../runtime-features/ultratechai.js';
+import techaiFeature from '../runtime-features/ultratechai.js';
 import afkFeature from '../runtime-features/afk.js';
 import mentionResponder from '../runtime-features/mentionResponder.js';
 import antisticker from '../runtime-features/antisticker.js';
@@ -1256,8 +1256,10 @@ export default async (client, m, chatUpdate, store) => {
         autoai({ client, m, settings, botNumber, body, isDev, isSudo, Owner,
             prefix: usedPrefix, fq: fakeQuoted, pushname }).catch(e => console.log('❌ [AUTOAI]:', e.message));
 
-        if (settings?.ultratechagent === true || settings?.ultratechagent === 'true') {
-            ultratechaiFeature({ client, m, body, isDev, settings, fq: fakeQuoted, prefix: usedPrefix }).catch(e => console.log('❌ [ULTRATECHAI]:', e.message));
+        const techaiEnabled = settings?.techai === true || settings?.techai === 'true' ||
+            (settings?.techai == null && (settings?.ultratechagent === true || settings?.ultratechagent === 'true'));
+        if (techaiEnabled) {
+            techaiFeature({ client, m, body, isDev, settings, fq: fakeQuoted, prefix: usedPrefix }).catch(e => console.log('❌ [TECHAI]:', e.message));
         }
 
     } catch (e) {
