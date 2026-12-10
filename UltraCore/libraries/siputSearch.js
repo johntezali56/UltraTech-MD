@@ -205,9 +205,56 @@ export async function searchSiputWeb(query, limit = 5, options = {}) {
   return items;
 }
 
+async function searchPornPics(query, limit = 5) {
+  const url = new URL('/', 'https://www.pornpics.com');
+  url.searchParams.set('q', query);
+  const response = await fetch(url, {
+    headers: {
+      accept: 'text/html,application/xhtml+xml',
+      'user-agent': 'Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/120.0.0.0 Mobile Safari/537.36'
+    },
+    signal: AbortSignal.timeout(25000)
+  });
+  if (!response.ok) throw new Error('PornPics returned HTTP ' + response.status);
+
+  const html = await response.text();
+  if (!html || /<title>\s*404 Not Found\s*<\/title>/i.test(html)) {
+    throw new Error('PornPics returned an invalid search page');
+  }
+
+  const matches = html.match(/https?:\/\/cdni\.pornpics\.com\/[^"'\s<>]+/gi) || [];
+  const found = [];
+  const seen = new Set();
+
+  for (const raw of matches) {
+    const image = normalizeUrl(raw);
+    if (!image || !isFromDomain(image, 'pornpics.com')) continue;
+
+    let pathname = '';
+    try {
+      pathname = new URL(image).pathname;
+    } catch {
+      continue;
+    }
+    if (!/\.(?:jpe?g|png|webp)$/i.test(pathname) || seen.has(image)) continue;
+
+    seen.add(image);
+    found.push({ image, title: query, page: url.href });
+    if (found.length >= limit) break;
+  }
+
+  if (!found.length) throw new Error('PornPics search returned no direct image URLs');
+  return found;
+}
+
 export async function searchAdultImageSite(site, query, limit = 5) {
   const config = ADULT_IMAGE_SITES[site];
   if (!config) throw new Error('Unknown image site');
+  if (site === 'pornpics') {
+    const items = await searchPornPics(query, limit);
+    return { ...config, items, provider: 'PornPics', mode: 'images' };
+  }
+
   const searchQuery = `site:${config.host} ${query}`;
   const errors = [];
   for (const provider of ['google', 'bing']) {
