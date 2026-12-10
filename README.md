@@ -19,7 +19,7 @@
 
 ---
 
-Toxic-MD is a WhatsApp bot you run yourself. It manages groups, automates the boring stuff, protects your chats, and comes with a big set of utility and fun commands. It is built on [Toxic Baileys](https://github.com/xhclintohn/Baileys) — a fork of the Baileys WhatsApp Web API — so it stays connected without constant QR scanning.
+Toxic-MD is a WhatsApp bot you run yourself. It manages groups, automates the boring stuff, protects your chats, and comes with a big set of utility and fun commands. It is built on [UltraTech Baileys](https://github.com/johntezali56/Baileys) — a fork of the Baileys WhatsApp Web API — so it stays connected without constant QR scanning.
 
 Every version and what changed in it lives in the [CHANGELOG](CHANGELOG.md).
 
@@ -151,7 +151,7 @@ SESSION=YOUR_SESSION_ID
 
 ## For developers
 
-Toxic-MD runs on [Toxic Baileys](https://github.com/xhclintohn/Baileys). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [Toxic Pairing](http://51.68.234.157:20084/) site.
+Toxic-MD runs on [UltraTech Baileys](https://github.com/johntezali56/Baileys)). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [Toxic Pairing](http://51.68.234.157:20084/) site.
 
 <details>
 <summary>Connection example (pairing code)</summary>
