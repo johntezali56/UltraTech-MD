@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'nsfwmenu',
@@ -27,14 +27,13 @@ export default {
         .join('');
     };
 
-    let menuText = `╭─❏ 「 +18 MENU」
-│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+    let menuText = await formatMenuHeader('+18 MENU', effectivePrefix);
 
     const { categories } = await getCommandCategories();
     const commandFiles = categories.find(category => category.key === 'Adult')?.commands || [];
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
-    menuText += `╰───────────────\n`;
+    menuText += await formatMenuFooter();
     menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
