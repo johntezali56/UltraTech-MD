@@ -23,16 +23,42 @@ const getTimeGreeting = () => {
 
 const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 
-function getRuntimeSnapshot(client) {
+async function measureSocketPing(client) {
+  const socket = client?.sock || client;
+  const ws = socket?.ws || socket?.ev?.ws;
+  if (!ws || typeof ws.ping !== 'function' || typeof ws.once !== 'function') return null;
+  // ws uses readyState 1 for OPEN. Avoid sending control frames on a closed socket.
+  if (typeof ws.readyState === 'number' && ws.readyState !== 1) return null;
+
+  return new Promise((resolve) => {
+    const started = Date.now();
+    let settled = false;
+    const finish = (value) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      ws.off?.('pong', onPong);
+      resolve(value);
+    };
+    const onPong = () => finish(Math.max(0, Date.now() - started));
+    const timer = setTimeout(() => finish(null), 2500);
+
+    try {
+      ws.once('pong', onPong);
+      ws.ping();
+    } catch {
+      finish(null);
+    }
+  });
+}
+
+async function getRuntimeSnapshot(client) {
   const memory = process.memoryUsage();
   const uptime = Math.max(1, process.uptime());
   const cpu = process.cpuUsage();
   const cpuCount = Math.max(1, os.cpus().length);
   const cpuPercent = Math.min(100, ((cpu.user + cpu.system) / 1e6 / uptime / cpuCount) * 100);
-  const socket = client?.sock || client;
-  const ws = socket?.ws || socket?.ev?.ws;
-  const ping = Number.isFinite(ws?.ping) ? Math.round(ws.ping) :
-    Number.isFinite(socket?.ping) ? Math.round(socket.ping) : null;
+  const ping = await measureSocketPing(client);
 
   let version = 'Unknown';
   const packageCandidates = [
@@ -164,11 +190,11 @@ document.getElementById('boost').onclick=()=>{if(!powered)return;boost=55;jump=1
 document.getElementById('reset').onclick=()=>{t=0;jump=0;boost=0;tilt=0;state.textContent=powered?'READY':'DISPLAY OFF';hint.textContent='Animations reset. Your little friend is ready.';if(powered)boot=1};
 document.getElementById('power').onclick=powerToggle;
 document.getElementById('compliment').onclick=compliment;
-document.getElementById('refresh').onclick=()=>{hint.textContent='Display refreshed. Run .alive again to fetch fresh server metrics.';t=0;jump=8;boot=1;state.textContent=powered?'REFRESHED':'DISPLAY OFF'};
+document.getElementById('refresh').onclick=()=>{hint.textContent='Display refreshed. Run .alive again to measure a fresh server ping.';t=0;jump=8;boot=1;state.textContent=powered?'REFRESHED':'DISPLAY OFF'};
 document.querySelectorAll('[data-mood]').forEach(b=>b.onclick=()=>setMood(b.dataset.mood));
 document.getElementById('cpu').textContent=snapshot.cpuPercent+'% · '+snapshot.cores+' cores';
 document.getElementById('ram').textContent=snapshot.rssMb+' MB RSS · '+snapshot.heapMb+' MB heap';
-document.getElementById('ping').textContent=snapshot.pingMs===null?'N/A':'~'+snapshot.pingMs+' ms';
+document.getElementById('ping').textContent=snapshot.pingMs===null?'Unavailable':'~'+snapshot.pingMs+' ms';
 document.getElementById('version').textContent='v'+snapshot.version;
 requestAnimationFrame(draw);
 })();
@@ -193,7 +219,7 @@ export default {
 
     try {
       const uptimeSeconds = process.uptime();
-      const snapshot = getRuntimeSnapshot(client);
+      const snapshot = await getRuntimeSnapshot(client);
       const html = createAliveApp({
         bot: botname || 'UltraTech-MD',
         uptimeSeconds,
