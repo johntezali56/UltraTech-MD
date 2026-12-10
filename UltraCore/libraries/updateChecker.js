@@ -5,7 +5,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const ROOT_DIR = path.resolve(__dirname, '..');
+const ROOT_DIR = path.resolve(__dirname, '../..');
 const REPO = (config.githubRepo || 'johntezali56/UltraTech-MD')
     .replace(/^https?:\/\/github\.com\//, '')
     .replace(/\.git$/, '');
