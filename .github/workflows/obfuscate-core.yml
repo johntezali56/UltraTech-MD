@@ -29,6 +29,9 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Install obfuscator
+        run: npm install --no-save --ignore-scripts javascript-obfuscator@5.9.0
+
       - name: Obfuscate selected runtime files
         shell: bash
         run: |
@@ -42,41 +45,63 @@ jobs:
             "UltraCore/runtime/ultratech.js"
             "UltraCore/runtime-features/ultratechai.js"
             "UltraCore/runtime-features/toxicai.js"
+            "UltraCore/features/ai/ultratechai.js"
           )
+
           for file in "${files[@]}"; do
-            tmp="${file}.obfuscated.tmp"
-            npx --yes --package=javascript-obfuscator@5.9.0 javascript-obfuscator "$file" \
-              --output "$tmp" \
+            test -f "$file" || { echo "Missing expected runtime file: $file"; exit 1; }
+            tmpdir="$(mktemp -d)"
+            node_modules/.bin/javascript-obfuscator "$file" \
+              --output "$tmpdir" \
               --target node \
               --compact true \
+              --simplify true \
+              --identifier-names-generator hexadecimal \
+              --rename-globals false \
+              --rename-properties false \
+              --string-array true \
+              --string-array-encoding rc4 \
+              --string-array-threshold 0.75 \
+              --string-array-rotate true \
+              --string-array-shuffle true \
+              --string-array-index-shift true \
+              --string-array-wrappers-count 2 \
+              --string-array-wrappers-type function \
+              --string-array-wrappers-chained-calls true \
+              --split-strings true \
+              --split-strings-chunk-length 8 \
+              --numbers-to-expressions true \
               --control-flow-flattening false \
               --dead-code-injection false \
-              --string-array true \
-              --string-array-encoding base64 \
-              --string-array-threshold 0.35 \
-              --rename-globals false \
-              --identifier-names-generator hexadecimal \
               --self-defending false \
-              --simplify true
-            mv "$tmp" "$file"
+              --debug-protection false
+            generated="$tmpdir/$(basename "$file")"
+            test -s "$generated" || { echo "Obfuscator did not create output for $file"; exit 1; }
+            mv "$generated" "$file"
+            rm -rf "$tmpdir"
           done
 
       - name: Validate JavaScript syntax
         shell: bash
         run: |
           set -euo pipefail
-          for file in \
-            UltraCore/engine.js \
-            UltraCore/handlers/commandHandler.js \
-            UltraCore/handlers/connectionHandler.js \
-            UltraCore/handlers/eventHandler.js \
-            UltraCore/handlers/smsg.js \
-            UltraCore/runtime/ultratech.js \
-            UltraCore/runtime-features/ultratechai.js \
-            UltraCore/runtime-features/toxicai.js
-          do
+          files=(
+            "UltraCore/engine.js"
+            "UltraCore/handlers/commandHandler.js"
+            "UltraCore/handlers/connectionHandler.js"
+            "UltraCore/handlers/eventHandler.js"
+            "UltraCore/handlers/smsg.js"
+            "UltraCore/runtime/ultratech.js"
+            "UltraCore/runtime-features/ultratechai.js"
+            "UltraCore/runtime-features/toxicai.js"
+            "UltraCore/features/ai/ultratechai.js"
+          )
+          for file in "${files[@]}"; do
             node --check "$file"
           done
+
+      - name: Run project integrity checks
+        run: npm run check
 
       - name: Commit obfuscated runtime
         shell: bash
@@ -92,10 +117,11 @@ jobs:
             UltraCore/handlers/smsg.js \
             UltraCore/runtime/ultratech.js \
             UltraCore/runtime-features/ultratechai.js \
-            UltraCore/runtime-features/toxicai.js
+            UltraCore/runtime-features/toxicai.js \
+            UltraCore/features/ai/ultratechai.js
           if git diff --cached --quiet; then
             echo "No obfuscation changes to commit."
             exit 0
           fi
-          git commit -m "Obfuscate selected UltraTech core runtime files"
+          git commit -m "Deep-obfuscate selected UltraTech runtime modules"
           git push origin HEAD:main
