@@ -78,44 +78,77 @@ function imageFrom(item) {
   return '';
 }
 
-function normalizeImages(payload, query, limit = 5) {
+function sourcePageFrom(item) {
+  const candidates = [
+    item?.pageUrl, item?.page_url, item?.sourceUrl, item?.source_url,
+    item?.originUrl, item?.origin_url, item?.landingPage, item?.landing_page,
+    item?.link, item?.source, item?.webpage, item?.contextUrl, item?.context_url
+  ];
+  for (const candidate of candidates) {
+    const url = normalizeUrl(typeof candidate === 'object' ? candidate.url || candidate.href : candidate);
+    if (url && !isLikelyImageUrl(url)) return url;
+  }
+  return '';
+}
+
+function matchesAdultImageSource(item, site, query) {
+  const config = ADULT_IMAGE_SITES[site];
+  if (!config) return false;
+  const page = sourcePageFrom(item);
+  if (!page) return false;
+  try {
+    const host = new URL(page).hostname.toLowerCase();
+    return host === config.host || host.endsWith('.' + config.host);
+  } catch {
+    return false;
+  }
+}
+
+function normalizeImages(payload, query, limit = 5, options = {}) {
   const found = [];
   const seen = new Set();
   for (const item of collectObjects(payload)) {
     const image = imageFrom(item);
     if (!image || seen.has(image)) continue;
+    // Adult site searches must be tied to a result page on the requested site.
+    // This prevents unrelated ads/products (for example SSD listings) from
+    // being sent as adult images when an image API returns mixed results.
+    if (options.adultSite && !matchesAdultImageSource(item, options.adultSite, query)) continue;
     seen.add(image);
     found.push({
       image,
       title: cleanText(item.title || item.name || item.alt || item.description || item.caption || query, 100),
-      page: normalizeUrl(item.pageUrl || item.page_url || item.link || item.sourceUrl || item.source_url)
+      page: sourcePageFrom(item)
     });
     if (found.length >= limit) break;
   }
 
-  // Some API revisions return direct image URLs as strings inside data/results arrays.
-  const scanStrings = (value, depth = 0) => {
-    if (!value || depth > 9 || found.length >= limit) return;
-    if (typeof value === 'string') {
-      const url = normalizeUrl(value);
-      if (url && isLikelyImageUrl(url) && !seen.has(url)) {
-        seen.add(url);
-        found.push({ image: url, title: query, page: '' });
+  // Do not accept bare image URLs for adult searches: they have no verifiable
+  // source page, so an unrelated thumbnail could otherwise slip into results.
+  if (!options.adultSite) {
+    const scanStrings = (value, depth = 0) => {
+      if (!value || depth > 9 || found.length >= limit) return;
+      if (typeof value === 'string') {
+        const url = normalizeUrl(value);
+        if (url && isLikelyImageUrl(url) && !seen.has(url)) {
+          seen.add(url);
+          found.push({ image: url, title: query, page: '' });
+        }
+        return;
       }
-      return;
-    }
-    if (Array.isArray(value)) {
-      for (const item of value) scanStrings(item, depth + 1);
-      return;
-    }
-    if (typeof value === 'object') {
-      for (const [key, child] of Object.entries(value)) {
-        if (/images?|photos?|thumbnails?|media|urls?/i.test(key)) scanStrings(child, depth + 1);
-        else if (child && typeof child === 'object') scanStrings(child, depth + 1);
+      if (Array.isArray(value)) {
+        for (const item of value) scanStrings(item, depth + 1);
+        return;
       }
-    }
-  };
-  scanStrings(payload);
+      if (typeof value === 'object') {
+        for (const [key, child] of Object.entries(value)) {
+          if (/images?|photos?|thumbnails?|media|urls?/i.test(key)) scanStrings(child, depth + 1);
+          else if (child && typeof child === 'object') scanStrings(child, depth + 1);
+        }
+      }
+    };
+    scanStrings(payload);
+  }
   return found;
 }
 
@@ -156,7 +189,7 @@ export async function searchSiputImages(provider, query, limit = 5) {
   const path = IMAGE_ENDPOINTS[provider];
   if (!path) throw new Error('Unknown image provider');
   const payload = await siputRequest(path, query, provider === 'pinterest' ? { type: 'image' } : {});
-  const items = normalizeImages(payload, query, limit);
+  const items = normalizeImages(payload, query, limit, { adultSite: null });
   if (!items.length) throw new Error('Provider returned no direct image URLs');
   return items;
 }
@@ -175,7 +208,7 @@ export async function searchAdultImageSite(site, query, limit = 4) {
   const errors = [];
   for (const provider of ['google', 'bing']) {
     try {
-      const items = await searchSiputImages(provider, searchQuery, limit);
+      const payload = await siputRequest(IMAGE_ENDPOINTS[provider], searchQuery);\n      const items = normalizeImages(payload, searchQuery, limit, { adultSite: site });\n      if (!items.length) throw new Error('No verified images from ' + config.host);
       if (items.length) return { ...config, items, provider, mode: 'images' };
     } catch (error) {
       errors.push(error);
