@@ -64,7 +64,7 @@ export function cleanFilename(value, ext) {
 
 export async function cypherxPlatformDownload(platform, source, type = 'video') {
   const sourceUrl = new URL(source);
-  if (sourceUrl.protocol !== 'https:' || !/(^|\\.)xvideos\\.com$/i.test(sourceUrl.hostname)) {
+  if (sourceUrl.protocol !== 'https:' || !['xvideos.com', 'www.xvideos.com'].includes(sourceUrl.hostname.toLowerCase())) {
     throw new Error('Only valid HTTPS XVideos links are accepted.');
   }
 
