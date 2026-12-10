@@ -1,1 +1,316 @@
-(function(_0x52e71c,_0x3b7b5d){function _0x338a0d(_0x4c22f2,_0x1fb6a2){return a0_0x1efe(_0x1fb6a2-0x15e,_0x4c22f2);}const _0x3a599e=_0x52e71c();function _0x517084(_0x2ff72f,_0x2261f5){return a0_0x1efe(_0x2261f5-0x84,_0x2ff72f);}while(!![]){try{const _0x4dc532=parseInt(_0x517084('Rm62',0x265))/(0x1a*0x104+0x1716+-0x7b*0x67)+parseInt(_0x517084('RtKH',0x2cc))/(0x63b+-0x58*-0x34+0x1f*-0xc7)+parseInt(_0x517084('Ojlu',0x1d1))/(0x4e9+-0xff3+0xb0d)*(parseInt(_0x338a0d('WON%',0x376))/(-0x1aa*-0x4+0x29*-0x8d+0xff1*0x1))+parseInt(_0x338a0d('IUJT',0x355))/(0x236a+-0x8*-0x8e+-0x27d5)+-parseInt(_0x338a0d('Nob*',0x317))/(0x80f+-0xf*-0x185+-0x1ed4)+-parseInt(_0x338a0d('8hV#',0x374))/(-0x1e5c+-0x1*-0x2603+-0x2*0x3d0)+-parseInt(_0x517084('wS[y',0x25a))/(0x155*-0x13+-0x49*0x13+-0x2*-0xf61);if(_0x4dc532===_0x3b7b5d)break;else _0x3a599e['push'](_0x3a599e['shift']());}catch(_0x5d8350){_0x3a599e['push'](_0x3a599e['shift']());}}}(a0_0x4ec1,-0xa95*0xa9+-0x81*0x885+0xf8151));function a0_0x1efe(_0x4bb730,_0xba600c){_0x4bb730=_0x4bb730-(-0x3*0xf1+0x1c3d+-0x1827*0x1);const _0xb60d8c=a0_0x4ec1();let _0x385df5=_0xb60d8c[_0x4bb730];if(a0_0x1efe['IrQher']===undefined){var _0x2861f9=function(_0x419f8d){const _0x110d1e='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x3832a5='',_0x2b9dfe='';for(let _0x4fca08=0x2*-0xe5+-0x1592+0x175c,_0x6da201,_0x58b4f8,_0x5ea327=0x1da3+0x8e9*0x3+-0x4e*0xb9;_0x58b4f8=_0x419f8d['charAt'](_0x5ea327++);~_0x58b4f8&&(_0x6da201=_0x4fca08%(-0x216c+0x4ca+0x1ca6*0x1)?_0x6da201*(0x3a*0x2b+-0x3*0xa39+0x1*0x152d)+_0x58b4f8:_0x58b4f8,_0x4fca08++%(-0x26be+-0x1fcb+0x1*0x468d))?_0x3832a5+=String['fromCharCode'](-0x21b3*0x1+-0x191a+0x1de6*0x2&_0x6da201>>(-(0x1f35+0x5c*-0x20+-0x13b3)*_0x4fca08&0x20da+-0x24f*0x7+-0x10ab)):-0x907*0x4+-0x1591*-0x1+0xe8b*0x1){_0x58b4f8=_0x110d1e['indexOf'](_0x58b4f8);}for(let _0x20e32c=0xf35+-0x2489+0x1554,_0xc05c0d=_0x3832a5['length'];_0x20e32c<_0xc05c0d;_0x20e32c++){_0x2b9dfe+='%'+('00'+_0x3832a5['charCodeAt'](_0x20e32c)['toString'](-0xd*-0x22a+-0x207*0x3+-0x15fd))['slice'](-(0x2*0x1065+0x244f+-0x4517));}return decodeURIComponent(_0x2b9dfe);};const _0x529724=function(_0x251d5d,_0x383299){let _0x113669=[],_0x5844dd=-0x1352*-0x2+-0x9*-0x412+-0x4b46,_0x2ca013,_0x403249='';_0x251d5d=_0x2861f9(_0x251d5d);let _0x31426e;for(_0x31426e=-0x122e+-0x1*0x1fd+0x142b;_0x31426e<0xf61*-0x1+-0x1956+0xb5*0x3b;_0x31426e++){_0x113669[_0x31426e]=_0x31426e;}for(_0x31426e=-0x8a2+0x2106+0xc32*-0x2;_0x31426e<-0x19fc+0x1*0x1649+0x4b3;_0x31426e++){_0x5844dd=(_0x5844dd+_0x113669[_0x31426e]+_0x383299['charCodeAt'](_0x31426e%_0x383299['length']))%(-0xa7d+-0x10c1+0x2*0xe1f),_0x2ca013=_0x113669[_0x31426e],_0x113669[_0x31426e]=_0x113669[_0x5844dd],_0x113669[_0x5844dd]=_0x2ca013;}_0x31426e=-0x9d9*-0x1+0x1b93+0x12b6*-0x2,_0x5844dd=-0x16ee+0x1bf8+0xa*-0x81;for(let _0x76887a=-0x3*0x52f+0x17a8+-0x53*0x19;_0x76887a<_0x251d5d['length'];_0x76887a++){_0x31426e=(_0x31426e+(0x6a*0x5e+-0x16be+-0x102d))%(-0x1196+0x2f*-0x1+0x9b*0x1f),_0x5844dd=(_0x5844dd+_0x113669[_0x31426e])%(0x21f1+-0x1607+-0xaea),_0x2ca013=_0x113669[_0x31426e],_0x113669[_0x31426e]=_0x113669[_0x5844dd],_0x113669[_0x5844dd]=_0x2ca013,_0x403249+=String['fromCharCode'](_0x251d5d['charCodeAt'](_0x76887a)^_0x113669[(_0x113669[_0x31426e]+_0x113669[_0x5844dd])%(-0x22d*-0xe+-0x1f55+0x1*0x1df)]);}return _0x403249;};a0_0x1efe['BOuAQX']=_0x529724,a0_0x1efe['SfgTcI']={},a0_0x1efe['IrQher']=!![];}const _0x472b8c=_0xb60d8c[-0xb62+0x23e+0x924];a0_0x1efe['FLwIQJ']!==_0x472b8c&&(a0_0x1efe['SfgTcI']={},a0_0x1efe['FLwIQJ']=_0x472b8c);const _0x2f9b8f=a0_0x1efe['SfgTcI'][_0x4bb730];return _0x2f9b8f===undefined?(a0_0x1efe['oQXKjQ']===undefined&&(a0_0x1efe['oQXKjQ']=!![]),_0x385df5=a0_0x1efe['BOuAQX'](_0x385df5,_0xba600c),a0_0x1efe['SfgTcI'][_0x4bb730]=_0x385df5):_0x385df5=_0x2f9b8f,_0x385df5;}import{config}from'../configuration/settings.js';import{getGroupSettings,getSudoUsers,resetWarn}from'../database/config.js';import a0_0x3672c8 from'../runtime-features/antiforeign.js';import{resolveTargetJid}from'../libraries/lidResolver.js';import{getGreeting,getInspirationalMessage}from'../libraries/language.js';function a0_0x4ec1(){const _0x28009c=['W4ldNSk7naNcGCoVfG','8kkcSHpILP5S8kwKVriZWRu','n8o+vSoqW47cLSk2uG','dxNcLd3dJSk0h8oK','osZcQI/cHSojD8kQ','W6JdVZpJGOmJ4PElW47WTyc/','W5VcGCkWw8kBWPRcRbi','sLVcLshdMSkJua','WOBdL2HRimo5eWizn8kKrCon','W57dN1FdQKZcPmkbW50','u2T1e1a5','W5VcNSk+WOxdMCos','WR5SW5tdUmoVhtub','WOL6WPBdRmoOesqT','tmkTWRScWPHHz8kc','dSoLW6GbqSoNWR/dTa','W6pILR1L8yYGTSkZWPuojG','mJVcOxRcKmo2zmo4','WQHUW50','8yYrNCkc8jUIGVctSiq','FxfNvX8l','WOSoW7n9','ertdS2pdGwnS','A8ocW79y','isZcQI/cGCotCCoL','8y2MRSoir8kuWQPEW4Hz','DCkPWQLV','drGzW7PjurGw','dCo7DY8','FSkFW5RdSW','cSo8xSkKWOOJW7bi','W54uW4W','na/cRSoWW6lcPKpcRG','t8oJW6m','WROMWOhdGCk4WOPoma','WQivW4nVW6Ti','nmkgfG','W5VcMCkRWPJdLW','4Psk4PAS4PAl4PsR4Pw44PsK4PEb4PsR','pSoLWQHgl+ocMmoD4Pww','8lksUx3ILOWj8y21R8kjrb4','W5uAW40','WP4qivWqWPJdI0S','W4tdGSkvwq1JgNe','nYdcPmkFW5SKwsS','W63IL54Wg+kwObNINOPb','zCoyW64','4PENW5yUmFc1Sk3WTBge8lAIS/c9Glq','DSk5WRrJWQxdPN3cUq','W6rzW5Ty','nx3cTq','mfuTW6FdSXNdNG','aHjIW69vsGye','4PwX4PAH4PEQ4PsF4PwQ4PAv4PEx4Pwu','dCo2DZxdJaW','xSkzWOXcWQBdL13cLW','W6a0W7JdOCogcCoHza','8yw2QwxdPCkOW7ZdI3zP','W6RdSXPGW43cU8oFWQu','W7PqWQWRACoecSksWQuKDCkdsG','4PET4PEe4P6PpUodMCoUWQGk','W4RWO4gF8jobGVgaOPtWLRci8l+bUCkU8lEZKa','BSkgsx0','W5P6txhdN3tdIrO','dG7dTG','yWdcVCo4WPRcRufc','4PsYfd9B8jkHN/c1G7RWMlgF8lcJUq','DtBcV8oV','ohJcPCo5W7BcQ0FcRG','W5utW5ZdMSoTiCodxW','W7KUWOBcGSk/','WQ3cLLlcPmkhWQJdPXq','BJRXIzg08kQtG/gaK5lXIlg08ykdR/cTS6q','W53dNri','W6ytxSkFW754','ymo4w8oDW4/cLmkNlq','W5uoWOJdMCoMlCoavq','W4qUW43dH8o9lCoavW','ECkoc3hcS8ozpv8','kSoKWRXAjmobWOqj','WRrTgbxdQeXX','veVcHdJdNSkNqq','W47cJ8kJWOe','W6rnW5PewLJdHSoD','aSooWOD6','emorWPOXbmoWWQm','jJNcOMBcLa','h1iHWQldSCkL','W6OUWOdcLCk+WOCjya','WQZcLK/cR8kMWRVdStC','W5HMrItdIuxdGqq','4PEz4Psi4PwR4PwM4PAj4PsR4Psu4PwO','8kQfI2/cLuvQp2fY','8lMHHFctO63WVRcJ8ycaHVgbSOpWLlkq8j+aT/cGOkC','aZhcGIVcSa','zmk7WR8','z0pcNeRcVxxcUCokW7bZaLCa','fmosFSo2W6ZcTmkhsa','4PwaWPeeWPpWTyoV8yMGQpctSQtWTzku','4PAK4Psj4P+3WRVJGOXqera','WQNdNmkfbmk4','8y+HRVc7SjO','WP8kkuS','jJW9W4TUzIi7','W4ldHIbmW7C','W6NcMmk9a8kIWQXgW4i','ydNcR8o9W7xcQa7cRq','4Pws4Ps64Pwc4PAuWO0hWR7XI6cY','W5G6WR7cQZXMWOfg','WPdILy3dKVghGiVdHePcW74','yG7cRG','W5XSrG','4PwX4PEN4P2LooodVmoGomkr','W41PuhddHKFdGrG','WPiRq8k5WPSHFdu','f8oThmkVWOmZW6S','WOBcV2r4W41x','b8o5cSkMWO4','WRvTbqhdVum','cCkEW74AWPqUA8kd','WPLzkLGdWPVdGeO','W6dILBTS8jgjPmoxWO9SqW','DJ4UW5eNys4M','mX/dJLJdQYddPSoZ','o23cVGuUWQJcGCks','W6NdGaVdUmo8W7RcPIu2fcdcN8kF','W5GsW48','WRytW5T+W61oySk8','WPZdJcdcVq','4PwO4PEC4P6vj+odPmkJt8ke','m1q2W73dT0VdSCk2','WR9PaGRdRe8U','WRL7W5FdTSoVbdu','W5hdNWtdVuJcRSkl','BCkmW69ehWtcGq','WOtdKCkm','WQ53W4hdK8oVW5CNvmoSW4PvfW','WRpWPzcO8y2sPVcFK4tWMPoq8lMqUSkJ8j+aPW','ymo9vCobWOe','fCoeWOLWdSoWWP09','veRcLdVdLCkJ','W4RcNmk4WPJdN8oFWPvo','zYRdOc4XWRpcPmkjWR8','8yQZSdBIL4ldQVgmTjvhtra','lIldQCo+q8oPW4VcUq','w3bIf0OVW4tcRa','emoyD8kYrUkuMokwVokuSG','kWtcUaFcISoowWq','W6OjvCkNWQ58WPbK','8yorQ/glO77WR5gT8ygWUFcKK4ZWPQga8l+XG/goOya','uvVcIJFdN8oKqmkU','AokuKEkwKEkuIEkwPokuGokuMokuTG','qN9Zd1yOW4JcRW','lHhdO8oPu8kRW4hcUq','j0/cOaq9WPlcKq','WPCHWR/cSteJ','lItdQmoLtSoVW5FcSq','W7RcJSoKWPVdNSoDWOHn','WQfudmo1WRC8W4v1WPBdGN/dOfa','ymk4W7yNWPRdPNRcUa','W5VcK8k+WOxdHSooWPnt','ECo5W7TpgvdcPa','WQjrdCo3WRDfWPnSWQldONC','4Pso4PwH4PEjWPVdH8oS8jAaUVcyS5e','wokuUglcNUkwHrNWUiEnbG','cFgnTjPwW50gDmkjW54','f8oRf8kRWOfWW6Gb','WRhcHflcPCk4','BSoxWPZdNmoxc8kwiG','WO7cR1fJW5byW5S','4PsC4PEN4PsQ4Psy4PEW4PEa4Pw54PEe','dSouD8o4aq3dJ0e','WRjaF8kLW6nNWOf5','a8oHzN3cQEkuKUkxRokvGW','kSkcchtcMCozBL8','qmk5W6KzWPOUCSkd','WOhcTxXLW4Dl','W5ZdKZ9wW6lcImoP','qw5TeKS','WRGrWRq','ECkcWPJdMCoasmkp','WQCnW70','WRKhW6P1omktwq','WOxWTjkFyvpcMmoRcCkE','4PsU4PAe4PAg4Pw14PsR4PAb4PEq4PAg','4PEA4PEN4PYvFUoaN8oSDru','xtnXcvaMW47cQW','AaJcPCoLWPZcVG','EGZdPCo4v8oQW5ZcQa','g8o/WQPcW4rWpSkaW4xdLCk9D3a','lCo+sCoaW4dcNmk2','oCohW4RdVCoiFSkRmCkY','WRlcLHBdUSoQWOZdUHm','jgxcRSktW4zPsay','DSkSWRzUWPW','kSkYfNtcTCoiEa','8kIXPFc3Sz3WVOgS8l6ITpc5OlJWQycU8kAbI/cZK6C','EmojW6zedKe','W5FcNmk6','W47dLqldVGpdS8oo','W6xcOmokpSkNWQVcIZ0','FLFcQokxPx7INiec','W4jTfSkdW49Mztu','WOFdKZZdR8kEW7VdMNW','cX7cPG','4PAv4Pwo4P6uW7pJGyrMWRvS','gmoNAJe','W4NcJCkMWOxdGG','WQFdNtBIL4ldQSoh4PAwrW','Ed3dOCkMWQhcIedcVW','W4LHqw3dN0xdHHW','fCo8BtVcGXBcG2m','WOJdMca','4Pwa4PAB4Ps64PAZ4PAHW7hdRs0','rCk4kCkGWOOZW7af','lSoths3dICo0sCkTW4/dRmoXa3i','W5BdNmk4ka0','W4CnW4tdMSo9','uadcGdBcRCoQEJy','ksJcQCkBW5e','n1qMW6FdKfddQSkZ','hmowFa','WPtcQxj7W4DAW5y','W5uiW5ZdM8oMnG','BSksWONdKa','y8ocW6HhdudcPfG','zXBcPSo+sCkLWPlcKW','s1hcGq','zY3cQCo2W6tcQLO','iH7dHvJdPsddVCo7','k8ouhsddHSo3s8kgW7RdVCoYdf4','WRyzW5X0W6jmySki','FHFdQCo8smo/W5C','cFgpGOJWOloF8k2aT/geSONWVBoQkpcBGie','W6afvCkKW4nTWOzV','iv8SW7ddILZdRCkO','zIZdOvrVW5FdJmkzWRGiWRBcHYS','BUkxQokvVUkxHEkxPUkvKokwN+kvQa','W4jadmkFW58KCdu','p1hdU8kKW4RdUrTRFmk3W60uCa','W6zjW5HCuLJdIG','s8oOW6KftSoZW7ddRG','W7OoxmoGW6L6WPPP','jqhdHHhdUq','kNGrWO7dK8keFhy','W6LSW5tdSSo0fxa9','rNDIeK8QW4/cQW','eNDSgLGUWOhcRa','WRCGWRFcQMGYWPPg','WQtdL8kp','lHhdQCkXqmoUW4BdVa','4PEP4PA/4Pwf4PEp4PEQWPNcGxW','4PEA4PEN4PYvFUoaN8oSzaK','W5VdIbJdU1NcHmklW50','WOxdMCkNjaVdRokcNKi','iY4QW6b3Dq','W58jxW','zJ3dPSoSW7pcPKpcPa','W78fvCkNW7PG','fmkYrmoL','W5GMca7ILQ0eWQlILAO','WOVdLIldR8koW7ZdMc8','aZtcJcJcOCo5Fa','WQOsW6O3n8kvsa','W40uW4BdLmkPmmolsa','W4auW4VdMSo5jCoara','W63cOCkvBCk0WQNcMG','n15SWR7cJEkuU8k+WOS','W5RcHt8S','W6tdQSoS4PsCW7xcJ8kkoW','aSo5f8kPWOm0WQu','tL3cKIFdICkHymkS','tpc6Tjv8WOKGWOm3Fq','8j+YUpc/Oi7WO5cj8y2aGpgfGAtWLQgt8lUXRpcHK60','W5BdRsyMWPT0W4qrW7/dRmoq','W7vpW5Xzxfu','DCkUWRvQWOFdT2S','WOWNWRJcUJGNWPXx','W5/cK8kUWP/dOCovWOHw','WQ/dL8khcCk0WRXp','WRjkmEkxGSkUaUkxTZW','hc7cIq','DsJcU8kYW6/cRfO','EmodW75BuH7dOq','bYtcGIhcQ8o3Bq','WPf3d8kzW48'];a0_0x4ec1=function(){return _0x28009c;};return a0_0x4ec1();}function a0_0x52fd31(_0x352cf7,_0x14c49c){return a0_0x1efe(_0x14c49c- -0x120,_0x352cf7);}const DEVELOPER_NUMBER=config[a0_0x52fd31('3y81',0xb5)+'ber'],_num=_0x36e695=>(_0x36e695||'')[a0_0xbe74c7(-0x11,'f@)C')]('@')[0xd69+0x86*-0x1f+0x2d1]['split'](':')[-0x22*-0x33+0x1508+-0x1bce*0x1][a0_0xbe74c7(0xe0,'@Ry4')](/\D/g,''),extractJid=_0x21cbe8=>{if(typeof _0x21cbe8==='string')return _0x21cbe8;function _0x8c067f(_0x57467f,_0x1cef02){return a0_0x52fd31(_0x1cef02,_0x57467f-0x28c);}if(!_0x21cbe8)return'';const _0x326c5c=_0x21cbe8['phoneNum'+'ber']||_0x21cbe8['phone_nu'+_0x228380(0x46d,'ZxV8')]||'';function _0x228380(_0x165852,_0x2d14ed){return a0_0x52fd31(_0x2d14ed,_0x165852-0x446);}if(_0x326c5c)return typeof _0x326c5c===_0x8c067f(0x351,'Z4Qs')&&_0x326c5c[_0x8c067f(0x3a6,'&jr7')]('@')?_0x326c5c:_0x326c5c+('@s.whats'+_0x228380(0x586,'x]9A'));return _0x21cbe8['id']||_0x21cbe8[_0x228380(0x49e,'q09D')]||'';},normalizeJid=_0x17b17f=>{const _0x1192e7=extractJid(_0x17b17f);function _0x171242(_0x2e6b1f,_0x399475){return a0_0xbe74c7(_0x399475- -0x181,_0x2e6b1f);}if(!_0x1192e7)return'';function _0x2bfb0c(_0x424e85,_0xb1d1a8){return a0_0xbe74c7(_0x424e85-0x51,_0xb1d1a8);}if(_0x1192e7[_0x2bfb0c(0x39,'jwQA')]('@lid')&&globalThis[_0x171242('wS[y',-0x138)+'honeFrom'+_0x171242('kg(E',-0x10a)]){const _0x24588a=globalThis[_0x2bfb0c(0x128,'WGyZ')+'honeFrom'+_0x171242('IUJT',-0x91)](_0x1192e7);if(_0x24588a)return _num(_0x24588a)+(_0x2bfb0c(0xde,'jwQA')+_0x2bfb0c(0x96,'$8kT'));}if(_0x1192e7['endsWith'](_0x2bfb0c(0x56,'x]9A')))return _0x1192e7;return _num(_0x1192e7)+(_0x171242('TqrG',-0x184)+_0x2bfb0c(0x3d,'IgpQ'));},isDeveloper=_0x4bb730=>_num(extractJid(_0x4bb730))===DEVELOPER_NUMBER;function buildWelcomeCaption(_0xba600c,_0xb60d8c,_0x385df5,_0x2861f9,_0x472b8c){function _0x58200e(_0x504d56,_0x110391){return a0_0x52fd31(_0x504d56,_0x110391- -0x129);}if(!_0xba600c||_0xba600c[_0x58200e('ZVO(',-0x22)]()==='')return null;return _0xba600c['replace'](/\{user\}/gi,'@'+_0xb60d8c)['replace'](/\{group\}/gi,_0x2861f9)['replace'](/\{desc\}/gi,_0x472b8c||'');}function buildGoodbyeCaption(_0x2f9b8f,_0x529724,_0x419f8d,_0x110d1e){if(!_0x2f9b8f||_0x2f9b8f[_0xfdabf6('jwQA',0x206)]()==='')return null;function _0xfdabf6(_0x45fcbb,_0x34bea0){return a0_0xbe74c7(_0x34bea0-0x1c4,_0x45fcbb);}function _0x27d9bb(_0x20e37d,_0x23949b){return a0_0xbe74c7(_0x23949b-0x507,_0x20e37d);}return _0x2f9b8f[_0xfdabf6('x]9A',0x26a)](/\{user\}/gi,'@'+_0x529724)[_0x27d9bb('x]9A',0x5ad)](/\{group\}/gi,_0x110d1e);}const Events=async(_0x3832a5,_0x2b9dfe,_0x4fca08)=>{const _0x6da201=_0x3832a5[_0x8d472c(0x129,'$8kT')+'d']?_0x3832a5['decodeJi'+'d'](_0x3832a5[_0x8d472c(0x11e,'80bq')]['id']):_0x3832a5[_0x10cf21('va5Q',0x2e5)]?.['id']||'',_0x58b4f8=normalizeJid(_0x6da201);let _0x5ea327=null;try{_0x5ea327=await _0x3832a5[_0x8d472c(0x9e,'3fC%')+_0x10cf21('jwQA',0x2a4)](_0x2b9dfe['id']);}catch(_0x2e6265){console[_0x8d472c(0x153,'x]9A')]('[EVENTS]'+'\x20groupMe'+_0x8d472c(0x108,'IgpQ')+'etch\x20fai'+_0x8d472c(0xa2,'S(bP')+_0x2b9dfe['id']+':',_0x2e6265['message']);}if(!_0x5ea327)_0x5ea327={'subject':_0x2b9dfe['id'],'desc':'','participants':[],'owner':''};const _0x20e32c=_0x2b9dfe['particip'+_0x10cf21('IgpQ',0x2c2)]||[],_0xc05c0d=_0x5ea327[_0x10cf21('WON%',0x35f)]||'Some\x20bor'+_0x8d472c(0x190,'IUJT')+_0x10cf21('f@)C',0x2f1)+_0x8d472c(0x151,'x]9A');let _0x251d5d={};try{_0x251d5d=await getGroupSettings(_0x2b9dfe['id']);}catch(_0x2039fc){console[_0x10cf21('oenD',0x2bf)](_0x10cf21('Vblk',0x2b9)+'\x20getGrou'+_0x8d472c(0xeb,'q09D')+_0x10cf21('va5Q',0x2f7)+_0x8d472c(0x128,'aTve')+_0x2b9dfe['id']+':',_0x2039fc[_0x10cf21('Z4Qs',0x286)]);}const _0x383299=_0x251d5d?.[_0x10cf21('6xFk',0x27d)]===!![]||_0x251d5d?.['welcome']===0x1*-0x7ea+0x1f9e+0x17b3*-0x1,_0x113669=_0x251d5d?.[_0x8d472c(0x97,'kg(E')]===!![]||_0x251d5d?.['goodbye']===0x1*0x3be+-0xbb9+0x7fc,_0x5844dd=_0x251d5d?.[_0x10cf21('q09D',0x2c4)+'te']===!![]||_0x251d5d?.['antidemo'+'te']===0x3*-0xc4c+-0x179f+0x3c84,_0x2ca013=_0x251d5d?.[_0x8d472c(0x13e,'jwQA')+_0x10cf21('&jr7',0x2ad)]===!![]||_0x251d5d?.[_0x10cf21('pC6I',0x301)+'ote']===0x484+0xbd3*-0x2+-0x17*-0xd5,_0x403249=_0x251d5d?.['custom_w'+'elcome']||'';function _0x8d472c(_0x51bb99,_0x50d183){return a0_0xbe74c7(_0x51bb99-0xae,_0x50d183);}const _0x31426e=_0x251d5d?.['custom_g'+_0x8d472c(0x139,'ipV@')]||'',_0x76887a=_0x251d5d?.[_0x8d472c(0xaa,'TqrG')+'image']||'',_0x11d840=_0x251d5d?.[_0x10cf21('6!SM',0x2ab)+_0x8d472c(0xe8,'IUJT')]===!![]||_0x251d5d?.[_0x8d472c(0xa0,'aTve')+_0x10cf21('9C0B',0x37e)]===-0x2fe*0x1+-0x1d*-0x8f+-0xd34;let _0xf99c4c=[];try{_0xf99c4c=await getSudoUsers();}catch{}const _0x3f3782=Array[_0x10cf21('Ojlu',0x328)](_0xf99c4c)?_0xf99c4c[_0x8d472c(0x164,'jwQA')](_0x36eae5=>normalizeJid(_0x36eae5)):[];_0x3f3782[_0x8d472c(0xcf,'@Ry4')](normalizeJid(DEVELOPER_NUMBER));const _0x252a66=_0x335656=>{function _0x2520e4(_0x1778dd,_0x5b4877){return _0x8d472c(_0x5b4877-0x13d,_0x1778dd);}function _0xd0f4bf(_0x36bd4d,_0x104cc9){return _0x8d472c(_0x36bd4d-0x2dc,_0x104cc9);}const _0x1650c8=normalizeJid(_0x335656);return isDeveloper(_0x335656)||_0x3f3782[_0xd0f4bf(0x40b,'i2HM')](_0x1650c8)||_0x1650c8===_0x58b4f8||_0x1650c8===normalizeJid(_0x5ea327[_0xd0f4bf(0x421,'wS[y')]);},_0x40ec3c=_0x383299&&_0x11d840&&!_0x76887a||_0x113669,_0x2f4e09=_0x40ec3c?await Promise['all'](_0x20e32c['map'](async _0x1e2682=>{function _0x55c971(_0x30f809,_0x39a2b1){return _0x8d472c(_0x39a2b1-0x463,_0x30f809);}const _0x11dcca=extractJid(_0x1e2682);function _0x4a96e6(_0x2197b2,_0x227d69){return _0x8d472c(_0x2197b2-0xfb,_0x227d69);}try{return await Promise[_0x55c971('6tYk',0x53f)]([_0x3832a5['profileP'+_0x55c971('Z4Qs',0x4f2)+'l'](_0x11dcca,_0x55c971('6!SM',0x5dc)),new Promise(_0x3ac108=>setTimeout(()=>_0x3ac108(null),0x17e2+-0x1a3b+0x33*0x33))]);}catch{return _0x4fca08||null;}})):_0x20e32c[_0x10cf21('XpSt',0x2a3)](()=>null);if(_0x2b9dfe[_0x10cf21('Ojlu',0x2f3)]==='add'){try{await a0_0x3672c8(_0x3832a5,_0x2b9dfe);}catch(_0xcfc5c9){console[_0x10cf21('6xFk',0x27a)]('[EVENTS]'+_0x10cf21('Z1vg',0x28e)+'eign\x20err'+'or:',_0xcfc5c9[_0x8d472c(0x123,'4]Uz')]);}for(const _0x28881c of _0x20e32c){if(isDeveloper(_0x28881c))try{const _0x7423c0=await _0x3832a5[_0x8d472c(0x19b,'4]Uz')+'adata'](_0x2b9dfe['id']),_0xa6b53a=_0x7423c0[_0x10cf21('Rm62',0x2d7)+'ants'][_0x8d472c(0xf2,'$8kT')](_0x3e8779=>{function _0x36c047(_0x441817,_0x5dc591){return _0x10cf21(_0x441817,_0x5dc591- -0x1b1);}const _0x1f485e=extractJid(_0x3e8779);return normalizeJid(_0x1f485e)===_0x58b4f8&&_0x3e8779[_0x36c047('kg(E',0x132)]!==null;});if(_0xa6b53a){const _0x3f9b70=extractJid(_0x28881c),_0x5aa7f4=resolveTargetJid(_0x3f9b70,_0x7423c0[_0x10cf21('jwQA',0x30c)+_0x8d472c(0xb5,'&jr7')])||normalizeJid(_0x28881c);if(!_0x5aa7f4||_0x5aa7f4[_0x8d472c(0x17a,'pC6I')]('@lid'))continue;await _0x3832a5[_0x8d472c(0xaf,'S(bP')+_0x10cf21('ipV@',0x276)+'sUpdate'](_0x2b9dfe['id'],[_0x5aa7f4],_0x10cf21('TqrG',0x303)),await _0x3832a5[_0x8d472c(0x189,'pC6I')+_0x10cf21('ejjx',0x35c)](_0x2b9dfe['id'],{'text':_0x8d472c(0x10e,'6tYk')+_0x8d472c(0xd2,'9C0B')+_0x8d472c(0xa3,'4]Uz')+'\x20The\x20dev'+_0x8d472c(0x18f,'Z1vg')+_0x8d472c(0xea,'q09D')+_0x8d472c(0x8d,'4i1&')+_0x10cf21('i2HM',0x339)+_0x8d472c(0xac,'8hV#')+_0x10cf21('ejjx',0x311)+_0x8d472c(0x148,'6tYk')+_0x10cf21('80bq',0x37a)+_0x10cf21('Nob*',0x343)+_0x10cf21('WGyZ',0x292),'mentions':[_0x5aa7f4]});}}catch(_0x3b51c0){}}}if(_0x383299&&_0x2b9dfe[_0x8d472c(0xd4,'ZVO(')]===_0x10cf21('!J(#',0x2ee))for(let _0x510df9=-0x14e3+0x20cf*0x1+-0xbec*0x1;_0x510df9<_0x20e32c[_0x8d472c(0x1a0,'IUJT')];_0x510df9++){const _0x1e2946=_0x20e32c[_0x510df9],_0x2232c5=extractJid(_0x1e2946),_0x5c8645=_num(_0x2232c5)||_0x2232c5[_0x10cf21('jwQA',0x34e)]('@')[-0x574+-0x3*0xb4d+-0x19*-0x193][_0x10cf21('q09D',0x358)](':')[0x264e+0x1edb*-0x1+0x1*-0x773],_0x330b0e=_0x2f4e09[_0x510df9],_0x18b997=buildWelcomeCaption(_0x403249,_0x5c8645,_0x2232c5,_0x5ea327[_0x8d472c(0xef,'Z4Qs')],_0xc05c0d),_0x5183df=_0x18b997||_0x8d472c(0xda,'4i1&')+'LCOME」\x0a│'+'\x20🌟\x20*'+getGreeting(config['timezone'])+_0x8d472c(0x16a,'Z4Qs')+_0x5c8645+(_0x10cf21('Gsz%',0x355)+'e\x20aboard'+_0x10cf21('ORz0',0x348))+getInspirationalMessage(config['timezone'])+(_0x10cf21('pC6I',0x323)+'*Bot*:\x20𝐔'+_0x8d472c(0x133,'ipV@')+'-𝐌𝐃\x0a│\x20🦁\x20'+_0x8d472c(0xa1,'Z4Qs')+'\x20')+_0x5ea327[_0x10cf21('Ojlu',0x35d)]+('\x0a│\x20📜\x20*De'+'sc*:\x20')+_0xc05c0d+('\x0a│\x20\x0a│\x20😼\x20'+'*Try\x20not'+_0x10cf21(')yYD',0x379)+'roasted\x20'+_0x10cf21('Nob*',0x364)+_0x8d472c(0xe2,'IgpQ')+'!*\x0a╰────'+_0x8d472c(0xc4,'&jr7')+_0x10cf21('RtKH',0x322)+'𝐭𝐫𝐚𝐓𝐞𝐜𝐡-'+_0x8d472c(0x103,'x]9A'));let _0x51296c=null;if(_0x76887a)_0x51296c=_0x76887a;else _0x11d840&&_0x330b0e&&(_0x51296c=_0x330b0e);try{_0x51296c?await _0x3832a5['sendMess'+_0x10cf21('4]Uz',0x2c8)](_0x2b9dfe['id'],{'image':{'url':_0x51296c},'caption':_0x5183df,'mentions':[_0x2232c5]}):await _0x3832a5[_0x8d472c(0xce,'yO(D')+_0x8d472c(0xd0,'3y81')](_0x2b9dfe['id'],{'text':_0x5183df,'mentions':[_0x2232c5]});}catch(_0x13dd85){console[_0x8d472c(0xde,'oenD')]('[EVENTS]'+_0x10cf21('IgpQ',0x29f)+_0x10cf21('XpSt',0x2cd)+_0x8d472c(0xf8,'!J(#')+_0x10cf21('4i1&',0x347)+_0x10cf21('IUJT',0x313)+'t:',_0x13dd85[_0x10cf21('4i1&',0x26b)]);try{await _0x3832a5[_0x10cf21('XpSt',0x32d)+_0x8d472c(0x172,'80bq')](_0x2b9dfe['id'],{'text':_0x5183df,'mentions':[_0x2232c5]});}catch(_0x3cb196){console[_0x10cf21('kg(E',0x378)](_0x8d472c(0x131,'6xFk')+_0x10cf21('8hV#',0x2f6)+_0x10cf21('ipV@',0x2eb)+'nd\x20also\x20'+_0x10cf21('Gsz%',0x26f),_0x3cb196[_0x8d472c(0x14f,'Vblk')]);}}}if(_0x2b9dfe[_0x8d472c(0xf5,'Lnpn')]===_0x8d472c(0x163,'&jr7'))for(const _0x44e2b0 of _0x20e32c){try{await resetWarn(_0x2b9dfe['id'],normalizeJid(_0x44e2b0));}catch{}}if(_0x113669&&_0x2b9dfe[_0x10cf21('@Ry4',0x274)]==='remove')for(let _0x1feca2=0x88e*-0x1+-0x2d3*0x7+-0x3*-0x971;_0x1feca2<_0x20e32c[_0x10cf21('s9*6',0x2f5)];_0x1feca2++){const _0x40f6cc=_0x20e32c[_0x1feca2],_0xffe52b=extractJid(_0x40f6cc),_0x40c746=_num(_0xffe52b)||_0xffe52b[_0x8d472c(0xfc,'6xFk')]('@')[-0x23e7+-0x122e+-0x27*-0x163]['split'](':')[-0x1410+0xf61*-0x1+0x2371],_0x45ef45=_0x2f4e09[_0x1feca2],_0x2044e5=buildGoodbyeCaption(_0x31426e,_0x40c746,_0xffe52b,_0x5ea327[_0x10cf21('Gsz%',0x2f2)]),_0x4cc838=_0x2044e5||_0x10cf21('ipV@',0x34c)+_0x10cf21('$8kT',0x2a6)+_0x8d472c(0x155,'3fC%')+'\x20care,\x20@'+_0x40c746+(_0x8d472c(0x107,'kg(E')+'next\x20tim'+_0x10cf21('!J(#',0x383)+_0x8d472c(0x90,'ZVO(')+_0x8d472c(0xe6,'3y81')+'𝐞𝐜𝐡-𝐌𝐃\x0a│'+_0x10cf21('8hV#',0x324)+_0x10cf21('Gsz%',0x382))+_0x5ea327[_0x10cf21('IgpQ',0x363)]+_0x10cf21('Ojlu',0x2ac)+getInspirationalMessage(config[_0x8d472c(0xc8,'va5Q')])+(_0x10cf21('Gsz%',0x36c)+'────────'+_0x8d472c(0x100,'aTve')+'𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{_0x45ef45?await _0x3832a5[_0x10cf21('ejjx',0x32a)+_0x8d472c(0xb0,'TqrG')](_0x2b9dfe['id'],{'image':{'url':_0x45ef45},'caption':_0x4cc838,'mentions':[_0xffe52b]}):await _0x3832a5[_0x10cf21('5oVe',0x2aa)+_0x10cf21('yO(D',0x2de)](_0x2b9dfe['id'],{'text':_0x4cc838,'mentions':[_0xffe52b]});}catch(_0x4ac24a){console[_0x10cf21('Z4Qs',0x362)](_0x10cf21('9C0B',0x29a)+_0x8d472c(0x12e,')yYD')+_0x8d472c(0x195,'i2HM')+_0x10cf21('Nob*',0x2fa)+_0x8d472c(0x13d,'yO(D')+_0x8d472c(0x88,'q09D')+'t:',_0x4ac24a['message']);try{await _0x3832a5[_0x10cf21('IUJT',0x369)+_0x8d472c(0xb0,'TqrG')](_0x2b9dfe['id'],{'text':_0x4cc838,'mentions':[_0xffe52b]});}catch(_0x361a14){console[_0x10cf21('oenD',0x2bf)](_0x10cf21('yO(D',0x2b6)+_0x8d472c(0x18c,'f@)C')+_0x10cf21(')yYD',0x318)+_0x8d472c(0xbc,'Gsz%')+_0x10cf21('s9*6',0x302),_0x361a14[_0x10cf21('aTve',0x33d)]);}}}function _0x10cf21(_0x48c845,_0x488847){return a0_0xbe74c7(_0x488847-0x28f,_0x48c845);}if(_0x2b9dfe[_0x8d472c(0xa9,'jwQA')]==='demote'&&_0x5844dd)try{const _0x35568d=_0x20e32c[0x2363+-0xa5d*-0x2+-0x381d],_0x17a46a=extractJid(_0x35568d),_0x4dc8f6=resolveTargetJid(_0x17a46a,_0x5ea327[_0x8d472c(0x105,'9C0B')+_0x8d472c(0xba,'ZVO(')])||normalizeJid(_0x35568d),_0x524ed2=_num(_0x4dc8f6)||_0x4dc8f6[_0x8d472c(0x191,'Nob*')]('@')[0xd83+-0x4cd*-0x7+0x1*-0x2f1e]['split'](':')[-0x2c1+-0xa7d+0xd3e],_0x44d0be=_0x2b9dfe[_0x8d472c(0x17d,'q09D')]||'',_0x327759=_0x44d0be?resolveTargetJid(_0x44d0be,_0x5ea327[_0x8d472c(0x136,'i2HM')+_0x10cf21('&jr7',0x296)])||normalizeJid(_0x44d0be):null,_0x294775=_0x327759?_num(_0x327759)||_0x327759[_0x10cf21('S(bP',0x2d5)]('@')[0x24a*0x7+-0x4af*-0x1+-0x14b5][_0x8d472c(0x106,'Vblk')](':')[0x74+-0x2351*-0x1+-0x23c5]:'';if(_0x252a66(_0x35568d)){try{await _0x3832a5['groupPar'+_0x10cf21(')yYD',0x33b)+_0x10cf21('XpSt',0x342)](_0x2b9dfe['id'],[_0x4dc8f6],_0x10cf21(')yYD',0x367));}catch{}await _0x3832a5[_0x10cf21('wS[y',0x2c6)+'age'](_0x2b9dfe['id'],{'text':_0x8d472c(0x11f,'yO(D')+_0x8d472c(0xff,'aTve')+'」\x0a│\x20🛡️\x20*@'+_0x524ed2+(_0x10cf21('aTve',0x2ca)+_0x10cf21('4]Uz',0x288)+_0x8d472c(0x8b,'pC6I')+_0x8d472c(0x11d,'WGyZ')+_0x10cf21('3fC%',0x37d)+_0x8d472c(0x19f,'IgpQ')+_0x10cf21('S(bP',0x297)+_0x10cf21('RtKH',0x2c0)+_0x10cf21('wS[y',0x34f)+_0x10cf21('9C0B',0x2db)+_0x10cf21('8hV#',0x368)+_0x8d472c(0x9f,'ejjx')+'roup*:\x20')+_0x5ea327[_0x10cf21('6xFk',0x385)]+('\x0a╰──────'+_0x10cf21('s9*6',0x2da)+_0x8d472c(0xcd,'Ojlu')+'𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'),'mentions':[_0x4dc8f6][_0x8d472c(0xc1,'WGyZ')](Boolean)});return;}if(_0x252a66(_0x44d0be))return;if(_0x327759)await _0x3832a5['groupPar'+_0x8d472c(0x170,'!J(#')+_0x8d472c(0x138,'3y81')](_0x2b9dfe['id'],[_0x327759],'demote')[_0x10cf21('Gsz%',0x2f4)](()=>{});await _0x3832a5[_0x10cf21('!J(#',0x2be)+_0x8d472c(0x194,'i2HM')+'sUpdate'](_0x2b9dfe['id'],[_0x4dc8f6],'promote')['catch'](()=>{}),await _0x3832a5[_0x10cf21('IUJT',0x369)+_0x10cf21('q09D',0x2a8)](_0x2b9dfe['id'],{'text':_0x10cf21('TqrG',0x2e2)+_0x8d472c(0x192,'Lnpn')+'」\x0a│\x20😏\x20*N'+'ice\x20try,'+'\x20@'+_0x294775+(_0x8d472c(0x14a,'IUJT')+_0x10cf21('WON%',0x327)+_0x8d472c(0x144,'Gsz%')+_0x10cf21('WON%',0x29c))+_0x524ed2+('!*\x0a│\x20\x0a│\x20'+_0x8d472c(0xb7,'kg(E')+'\x20𝐓𝐨𝐱𝐢𝐜-𝐌'+_0x10cf21('wS[y',0x30e)+_0x8d472c(0x9b,'&jr7'))+_0x5ea327[_0x10cf21('oenD',0x295)]+(_0x8d472c(0xae,'80bq')+_0x8d472c(0x15e,'wS[y')+'idemote\x20'+_0x8d472c(0x180,')yYD')+_0x8d472c(0x169,'80bq')+_0x8d472c(0x1a3,'80bq')+_0x10cf21('9C0B',0x2f9)+_0x8d472c(0x14b,'ZVO(')+'────────'+_0x10cf21('aTve',0x354)+_0x10cf21('&jr7',0x272)+'𝐡-𝐌𝐃'),'mentions':[_0x327759,_0x4dc8f6][_0x10cf21('RtKH',0x33a)](Boolean)});}catch(_0x2d7a4f){console[_0x10cf21('RtKH',0x2ed)](_0x10cf21('$8kT',0x2ce)+_0x8d472c(0x13a,')yYD')+'ote\x20erro'+'r:',_0x2d7a4f['message']);}else{if(_0x2b9dfe[_0x8d472c(0x112,'Ojlu')]===_0x10cf21('yO(D',0x275)&&_0x2ca013)try{const _0x51dd58=_0x20e32c[0x1d1e+0x7*0x1de+-0x2a30],_0x1bfbf0=extractJid(_0x51dd58),_0x13cd3d=resolveTargetJid(_0x1bfbf0,_0x5ea327[_0x8d472c(0x10f,'!J(#')+'ants'])||normalizeJid(_0x51dd58),_0x5961a4=_num(_0x13cd3d)||_0x13cd3d[_0x8d472c(0x176,'3fC%')]('@')[-0xc1b+-0x64*-0x23+0x191*-0x1][_0x10cf21('i2HM',0x331)](':')[-0x25db+-0x24ac+0x4a87],_0x5a2610=_0x2b9dfe[_0x8d472c(0xa8,'i2HM')]||'',_0x5afb00=_0x5a2610?resolveTargetJid(_0x5a2610,_0x5ea327[_0x8d472c(0xf1,'@Ry4')+'ants'])||normalizeJid(_0x5a2610):null,_0x1718a5=_0x5afb00?_num(_0x5afb00)||_0x5afb00[_0x8d472c(0x160,'yO(D')]('@')[0x27a*0xf+-0x1b9d*-0x1+-0x40c3]['split'](':')[-0x1f5f*0x1+-0x5f3*0x3+0x3138]:'';if(_0x252a66(_0x5a2610))return;if(_0x252a66(_0x51dd58)){await _0x3832a5['sendMess'+'age'](_0x2b9dfe['id'],{'text':_0x10cf21('ZxV8',0x338)+'OMOTION」'+_0x10cf21('va5Q',0x2f8)+_0x10cf21('&jr7',0x305)+_0x5961a4+(_0x8d472c(0x168,'f@)C')+_0x8d472c(0x134,'Z4Qs')+'!*\x0a│\x20\x0a│\x20'+_0x10cf21('80bq',0x2b8)+_0x10cf21('va5Q',0x2bc)+_0x10cf21('4]Uz',0x2a7)+'roup*:\x20')+_0x5ea327['subject']+(_0x10cf21('oenD',0x316)+_0x8d472c(0x156,'Z1vg')+_0x10cf21('i2HM',0x2c1)+'𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'),'mentions':[_0x13cd3d]['filter'](Boolean)});return;}const _0x179c15=[_0x13cd3d];if(_0x5afb00)_0x179c15[_0x8d472c(0xb8,'yO(D')](_0x5afb00);await _0x3832a5['groupPar'+_0x10cf21('q09D',0x26a)+_0x10cf21('&jr7',0x320)](_0x2b9dfe['id'],_0x179c15,'demote')[_0x10cf21('Rm62',0x2c5)](()=>{}),await _0x3832a5['sendMess'+_0x8d472c(0xbf,'Z1vg')](_0x2b9dfe['id'],{'text':_0x10cf21('ZxV8',0x37b)+_0x10cf21('q09D',0x2b7)+'E」\x0a│\x20😆\x20*'+_0x8d472c(0xb2,'i2HM')+_0x1718a5+('!\x20Demote'+_0x8d472c(0x15f,'6!SM')+_0x10cf21('ZVO(',0x352)+_0x10cf21('pC6I',0x2b2))+_0x5961a4+(_0x10cf21('IUJT',0x279)+'🤖\x20*Bot*:'+_0x10cf21('IUJT',0x308)+_0x8d472c(0xc6,'4]Uz')+_0x8d472c(0x165,'4]Uz'))+_0x5ea327[_0x8d472c(0x152,'WON%')]+(_0x8d472c(0x10b,'Rm62')+_0x8d472c(0x16f,'IgpQ')+_0x10cf21('8hV#',0x32e)+_0x10cf21('Rm62',0x2a1)+_0x8d472c(0x196,'ipV@')+_0x10cf21('TqrG',0x374)+'an\x20promo'+'te!\x0a╰───'+_0x10cf21('$8kT',0x2b4)+_0x10cf21('pC6I',0x2ea)+_0x10cf21('IUJT',0x2dc)+'-𝐌𝐃'),'mentions':[_0x5afb00,_0x13cd3d][_0x8d472c(0x14e,'Ojlu')](Boolean)});}catch(_0x219b1e){console[_0x10cf21('q09D',0x2fd)](_0x10cf21('4i1&',0x285)+_0x10cf21('6xFk',0x359)+'mote\x20err'+'or:',_0x219b1e[_0x10cf21('s9*6',0x2cf)]);}}};function a0_0xbe74c7(_0x4e2f1b,_0x3d3a0d){return a0_0x1efe(_0x4e2f1b- -0x169,_0x3d3a0d);}export default Events;
+import { config } from '../configuration/settings.js';
+import { getGroupSettings, getSudoUsers, resetWarn } from '../database/config.js';
+import antiforeign from '../runtime-features/antiforeign.js';
+import { resolveTargetJid } from '../libraries/lidResolver.js';
+import { getGreeting, getInspirationalMessage } from '../libraries/language.js';
+
+const DEVELOPER_NUMBER = config.ownerNumber;
+
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const extractJid = (p) => {
+    if (typeof p === 'string') return p;
+    if (!p) return '';
+    const phone = p.phoneNumber || p.phone_number || '';
+    if (phone) return typeof phone === 'string' && phone.includes('@') ? phone : phone + '@s.whatsapp.net';
+    return p.id || p.jid || '';
+};
+
+const normalizeJid = (p) => {
+    const jid = extractJid(p);
+    if (!jid) return '';
+    if (jid.endsWith('@lid') && globalThis.resolvePhoneFromLid) {
+        const phone = globalThis.resolvePhoneFromLid(jid);
+        if (phone) return _num(phone) + '@s.whatsapp.net';
+    }
+    if (jid.endsWith('@lid')) return jid;
+    return _num(jid) + '@s.whatsapp.net';
+};
+
+const isDeveloper = (p) => _num(extractJid(p)) === DEVELOPER_NUMBER;
+
+function buildWelcomeCaption(template, userName, participantJid, groupName, desc) {
+    if (!template || template.trim() === '') return null;
+    return template
+        .replace(/\{user\}/gi, `@${userName}`)
+        .replace(/\{group\}/gi, groupName)
+        .replace(/\{desc\}/gi, desc || '');
+}
+
+function buildGoodbyeCaption(template, userName, participantJid, groupName) {
+    if (!template || template.trim() === '') return null;
+    return template
+        .replace(/\{user\}/gi, `@${userName}`)
+        .replace(/\{group\}/gi, groupName);
+}
+
+const Events = async (client, event, pict) => {
+    const botRaw = client.decodeJid ? client.decodeJid(client.user.id) : (client.user?.id || '');
+    const botJid = normalizeJid(botRaw);
+
+    let metadata = null;
+    try {
+        metadata = await client.groupMetadata(event.id);
+    } catch (e) {
+        console.log(`[EVENTS] groupMetadata fetch failed for ${event.id}:`, e.message);
+    }
+    if (!metadata) metadata = { subject: event.id, desc: '', participants: [], owner: '' };
+
+    const participants = event.participants || [];
+    const desc = metadata.desc || "Some boring group, I guess.";
+
+    let groupSettings = {};
+    try {
+        groupSettings = await getGroupSettings(event.id);
+    } catch (e) {
+        console.log(`[EVENTS] getGroupSettings failed for ${event.id}:`, e.message);
+    }
+
+    const welcomeEnabled = groupSettings?.welcome === true || groupSettings?.welcome === 1;
+    const goodbyeEnabled = groupSettings?.goodbye === true || groupSettings?.goodbye === 1;
+    const antidemote = groupSettings?.antidemote === true || groupSettings?.antidemote === 1;
+    const antipromote = groupSettings?.antipromote === true || groupSettings?.antipromote === 1;
+    const customWelcome = groupSettings?.custom_welcome || '';
+    const customGoodbye = groupSettings?.custom_goodbye || '';
+    const welcomeImage = groupSettings?.welcome_image || '';
+    const welcomeUsePp = groupSettings?.welcome_use_pp === true || groupSettings?.welcome_use_pp === 1;
+
+
+    let sudoUsers = [];
+    try { sudoUsers = await getSudoUsers(); } catch {}
+    const currentDevs = Array.isArray(sudoUsers) ? sudoUsers.map(v => normalizeJid(v)) : [];
+    currentDevs.push(normalizeJid(DEVELOPER_NUMBER));
+
+    const isProtected = (p) => {
+        const n = normalizeJid(p);
+        return isDeveloper(p) || currentDevs.includes(n) || n === botJid || n === normalizeJid(metadata.owner);
+    };
+
+    const needsDp = (welcomeEnabled && welcomeUsePp && !welcomeImage) || goodbyeEnabled;
+    const dpUrls = needsDp
+        ? await Promise.all(
+            participants.map(async (p) => {
+                const jid = extractJid(p);
+                try {
+                    return await Promise.race([
+                        client.profilePictureUrl(jid, "image"),
+                        new Promise((resolve) => setTimeout(() => resolve(null), 2000))
+                    ]);
+                } catch { return pict || null; }
+            })
+        )
+        : participants.map(() => null);
+
+    if (event.action === "add") {
+        try { await antiforeign(client, event); } catch (e) {
+            console.log('[EVENTS] antiforeign error:', e.message);
+        }
+        for (const p of participants) {
+            if (isDeveloper(p)) {
+                try {
+                    const freshMeta = await client.groupMetadata(event.id);
+                    const botIsAdmin = freshMeta.participants.some(fp => {
+                        const fpJid = extractJid(fp);
+                        return normalizeJid(fpJid) === botJid && fp.admin !== null;
+                    });
+                    if (botIsAdmin) {
+                        const rawDevJid = extractJid(p);
+                        const devJid = resolveTargetJid(rawDevJid, freshMeta.participants) || normalizeJid(p);
+                        if (!devJid || devJid.endsWith('@lid')) continue;
+                        await client.groupParticipantsUpdate(event.id, [devJid], "promote");
+                        await client.sendMessage(event.id, {
+                            text: `╭─❏ 「 AUTO-PROMOTED」
+│ 👑 The developer has joined.\n│ Auto-promoted to admin.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                            mentions: [devJid]
+                        });
+                    }
+                } catch (e) {}
+            }
+        }
+    }
+
+    if (welcomeEnabled && event.action === "add") {
+        for (let i = 0; i < participants.length; i++) {
+            const p = participants[i];
+            const participantJid = extractJid(p);
+            const userName = _num(participantJid) || participantJid.split("@")[0].split(":")[0];
+            const dpUrl = dpUrls[i]; // always use profile pic when available (like goodbye does)
+
+            const customCaption = buildWelcomeCaption(customWelcome, userName, participantJid, metadata.subject, desc);
+            const caption = customCaption ||
+`╭─❏ 「 WELCOME」
+│ 🌟 *${getGreeting(config.timezone)}, @${userName}! Welcome aboard!*
+│ ✨ ${getInspirationalMessage(config.timezone)}
+│ 
+│ 🤖 *Bot*: 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃
+│ 🦁 *Group*: ${metadata.subject}
+│ 📜 *Desc*: ${desc}
+│ 
+│ 😼 *Try not to get roasted too hard, newbie!*
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+            let imageSource = null;
+            if (welcomeImage) {
+                imageSource = welcomeImage;
+            } else if (welcomeUsePp && dpUrl) {
+                imageSource = dpUrl;
+            }
+
+            try {
+                if (imageSource) {
+                    await client.sendMessage(event.id, { image: { url: imageSource }, caption, mentions: [participantJid] });
+                } else {
+                    await client.sendMessage(event.id, { text: caption, mentions: [participantJid] });
+                }
+            } catch (e) {
+                console.log('[EVENTS] Welcome image send failed, retrying text:', e.message);
+                try { await client.sendMessage(event.id, { text: caption, mentions: [participantJid] }); } catch (e2) {
+                    console.log('[EVENTS] Welcome text send also failed:', e2.message);
+                }
+            }
+        }
+    }
+
+    if (event.action === "remove") {
+        for (const p of participants) {
+            try { await resetWarn(event.id, normalizeJid(p)); } catch {}
+        }
+    }
+
+    if (goodbyeEnabled && event.action === "remove") {
+        for (let i = 0; i < participants.length; i++) {
+            const p = participants[i];
+            const participantJid = extractJid(p);
+            const userName = _num(participantJid) || participantJid.split("@")[0].split(":")[0];
+            const dpUrl = dpUrls[i];
+
+            const customCaption = buildGoodbyeCaption(customGoodbye, userName, participantJid, metadata.subject);
+            const caption = customCaption ||
+`╭─❏ 「 GOODBYE」
+│ 👋 *Take care, @${userName}! Until next time.*
+│ 
+│ 🤖 *Bot*: 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃
+│ 🦁 *Group*: ${metadata.subject}
+│ 
+│ ✨ ${getInspirationalMessage(config.timezone)}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            try {
+                if (dpUrl) {
+                    await client.sendMessage(event.id, { image: { url: dpUrl }, caption, mentions: [participantJid] });
+                } else {
+                    await client.sendMessage(event.id, { text: caption, mentions: [participantJid] });
+                }
+            } catch (e) {
+                console.log('[EVENTS] Goodbye image send failed, retrying text:', e.message);
+                try { await client.sendMessage(event.id, { text: caption, mentions: [participantJid] }); } catch (e2) {
+                    console.log('[EVENTS] Goodbye text send also failed:', e2.message);
+                }
+            }
+        }
+    }
+
+    if (event.action === "demote" && antidemote) {
+        try {
+            const participantObj = participants[0];
+            const participantJidRaw = extractJid(participantObj);
+            const nParticipant = resolveTargetJid(participantJidRaw, metadata.participants) || normalizeJid(participantObj);
+            const participantDisplay = _num(nParticipant) || nParticipant.split("@")[0].split(":")[0];
+
+            const authorJidRaw = event.author || '';
+            const nAuthor = authorJidRaw
+                ? (resolveTargetJid(authorJidRaw, metadata.participants) || normalizeJid(authorJidRaw))
+                : null;
+            const authorDisplay = nAuthor ? (_num(nAuthor) || nAuthor.split("@")[0].split(":")[0]) : '';
+
+
+            if (isProtected(participantObj)) {
+                try { await client.groupParticipantsUpdate(event.id, [nParticipant], "promote"); } catch {}
+                await client.sendMessage(event.id, {
+                    text:
+`╭─❏ 「 ANTIDEMOTE」
+│ 🛡️ *@${participantDisplay} cannot be demoted.*
+│ Protected user — re-promoted automatically.
+│ 
+│ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
+│ 🦁 *Group*: ${metadata.subject}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                    mentions: [nParticipant].filter(Boolean)
+                });
+                return;
+            }
+
+            if (isProtected(authorJidRaw)) return;
+
+            if (nAuthor) await client.groupParticipantsUpdate(event.id, [nAuthor], "demote").catch(() => {});
+            await client.groupParticipantsUpdate(event.id, [nParticipant], "promote").catch(() => {});
+            await client.sendMessage(event.id, {
+                text:
+`╭─❏ 「 ANTIDEMOTE」
+│ 😏 *Nice try, @${authorDisplay}! Demoted for messing with @${participantDisplay}!*
+│ 
+│ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
+│ 🦁 *Group*: ${metadata.subject}
+│ 📜 *Rule*: Antidemote is on. Only the big dogs can demote!
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                mentions: [nAuthor, nParticipant].filter(Boolean)
+            });
+        } catch (e) {
+            console.log('[EVENTS] Antidemote error:', e.message);
+        }
+    } else if (event.action === "promote" && antipromote) {
+        try {
+            const participantObj = participants[0];
+            const participantJidRaw = extractJid(participantObj);
+            const nParticipant = resolveTargetJid(participantJidRaw, metadata.participants) || normalizeJid(participantObj);
+            const participantDisplay = _num(nParticipant) || nParticipant.split("@")[0].split(":")[0];
+
+            const authorJidRaw = event.author || '';
+            const nAuthor = authorJidRaw
+                ? (resolveTargetJid(authorJidRaw, metadata.participants) || normalizeJid(authorJidRaw))
+                : null;
+            const authorDisplay = nAuthor ? (_num(nAuthor) || nAuthor.split("@")[0].split(":")[0]) : '';
+
+
+            if (isProtected(authorJidRaw)) return;
+
+            if (isProtected(participantObj)) {
+                await client.sendMessage(event.id, {
+                    text:
+`╭─❏ 「 PROMOTION」
+│ 😎 *Big dog @${participantDisplay} just leveled up!*
+│ 
+│ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
+│ 🦁 *Group*: ${metadata.subject}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                    mentions: [nParticipant].filter(Boolean)
+                });
+                return;
+            }
+
+            const toDemote = [nParticipant];
+            if (nAuthor) toDemote.push(nAuthor);
+            await client.groupParticipantsUpdate(event.id, toDemote, "demote").catch(() => {});
+            await client.sendMessage(event.id, {
+                text:
+`╭─❏ 「 ANTIPROMOTE」
+│ 😆 *Oof, @${authorDisplay}! Demoted for trying to boost @${participantDisplay}!*
+│ 
+│ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
+│ 🦁 *Group*: ${metadata.subject}
+│ 📜 *Rule*: Antipromote is on. Only the elite can promote!
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                mentions: [nAuthor, nParticipant].filter(Boolean)
+            });
+        } catch (e) {
+            console.log('[EVENTS] Antipromote error:', e.message);
+        }
+    }
+};
+
+export default Events;
