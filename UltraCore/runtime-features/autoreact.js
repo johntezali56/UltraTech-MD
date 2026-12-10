@@ -23,10 +23,10 @@ export default async (client, m) => {
         const settings = await getCachedSettings();
         const body = String(m.body || m.text || '').trim();
         const prefix = String(settings?.prefix || '.');
-        const disableCommand = new RegExp('^' + prefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\        const settings = await getCachedSettings();
-        const mode = normalizeMode(settings?.autoreact);') + '\\\\s*autoreact\\\\s+(?:off|disable|disabled|deactivate|deactivated|false|0|no|stop)\\\\b', 'i');
-        // The command that turns autoreact off must not receive one final automatic reaction.
-        if (disableCommand.test(body)) return;
+        const commandText = body.startsWith(prefix) ? body.slice(prefix.length).trim() : body;
+        const [commandName, commandArg] = commandText.toLowerCase().split(/\\s+/, 2);
+        // Do not react to the command that disables autoreact itself.
+        if (commandName === 'autoreact' && ['off', 'disable', 'disabled', 'deactivate', 'deactivated', 'false', '0', 'no', 'stop'].includes(commandArg)) return;
         const mode = normalizeMode(settings?.autoreact);
         if (mode === 'off') return;
         const isGroup = m.isGroup === true || String(m.chat || '').endsWith('@g.us');
