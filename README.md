@@ -234,10 +234,10 @@ UltraTech-MD is an independently maintained, self-hosted project. It uses unoffi
 
 ---
 
-**UltraTech-MD v1.3.9**
+**UltraTech-MD v1.4.0**
 
 ## Release download
 
-**UltraTech-MD v1.3.9 — ZIP source package:** [Download the latest ZIP](https://github.com/johntezali56/UltraTech-MD/archive/refs/heads/main.zip)
+**UltraTech-MD v1.4.0 — ZIP source package:** [Download the latest ZIP](https://github.com/johntezali56/UltraTech-MD/archive/refs/heads/main.zip)
 
 [View the repository](https://github.com/johntezali56/UltraTech-MD) · [View issues](https://github.com/johntezali56/UltraTech-MD/issues)
