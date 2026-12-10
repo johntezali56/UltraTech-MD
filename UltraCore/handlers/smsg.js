@@ -147,6 +147,8 @@ function smsg(conn, m, store, resolvedChatJid = null) {
     }
     
     m.fromMe = m.key.fromMe;
+    // Any incoming user message counts as activity for the deferred update restart timer.
+    if (!m.fromMe) globalThis.ultratechLastActivityAt = Date.now();
     m.isGroup = m.chat?.endsWith("@g.us");
     
     // Learn mapping whenever both LID + PN appear on the same key
