@@ -208,7 +208,7 @@ async function searchNews(query) {
             const published = item.find('pubDate').first().text().trim();
             const source = item.find('source').first().text().trim();
             const sourceUrl = item.find('source').first().attr('url') || '';
-            const description = item.find('description').first().text().replace(/<[^>]*>/g, ' ').replace(/\\s+/g, ' ').trim();
+            const description = item.find('description').first().text().replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
             if (title && url) items.push({ title, url, published, source, sourceUrl, description });
         });
         if (!items.length) return 'No recent news articles were found for that topic in the last 48 hours. Do not invent headlines; tell the user that no verified recent results were found.';
@@ -219,7 +219,7 @@ async function searchNews(query) {
             item.description ? `Article snippet: ${item.description}` : '',
             `Article: ${item.url}`,
             item.sourceUrl ? `Publisher page: ${item.sourceUrl}` : ''
-        ].filter(Boolean).join('\\n')).join('\\n\\n');
+        ].filter(Boolean).join('\n')).join('\n\n');
     } catch (error) {
         return 'Recent news search failed: ' + (error?.message || 'network error');
     }
