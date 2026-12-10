@@ -296,16 +296,22 @@ export default async (context) => {
     const quotedIsImage = quotedMime.startsWith('image/');
     if (!body && !currentIsImage && !currentDocument && !m.quoted) return;
 
-    let GROQ_KEY = '';
-    let _getNextKey, _markKeyFailed;
-    try {
-        const _k = await import('../credentials.js');
-        _getNextKey = _k.getNextGroqKey;
-        _markKeyFailed = _k.markKeyFailed;
-        GROQ_KEY = (typeof _getNextKey === 'function' ? _getNextKey() : null) || _k.GROQ_API_KEY || '';
-    } catch (e) { ; }
-    if (!GROQ_KEY) GROQ_KEY = runtimeEnv.GROQ_KEY_1 || runtimeEnv.GROQ_API_KEY || '';
-    if (!GROQ_KEY) { ; return; }
+    let _credentials = {};
+    try { _credentials = await import('../credentials.js'); } catch {}
+    const _groqKeys = [...new Set([
+        ...(_credentials.GROQ_API_KEYS || []),
+        runtimeEnv.GROQ_API_KEY, runtimeEnv.GROQ_KEY, runtimeEnv.GROQ_KEY_1,
+        runtimeEnv.GROQ_KEY_2, runtimeEnv.GROQ_KEY_3,
+        ...(String(runtimeEnv.GROQ_KEYS || '').split(','))
+    ].map(key => String(key || '').trim()).filter(Boolean))];
+    const _openRouterKey = String(_credentials.OPENROUTER_API_KEY || runtimeEnv.OPENROUTER_API_KEY || process.env.OPENROUTER_API_KEY || '').trim();
+    const _geminiKey = String(_credentials.GEMINI_API_KEY || runtimeEnv.GEMINI_API_KEY || process.env.GEMINI_API_KEY || '').trim();
+    const _providerOrder = String(runtimeEnv.TECHAI_PROVIDER_ORDER || process.env.TECHAI_PROVIDER_ORDER || 'groq,openrouter,gemini')
+        .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
+    if (!_groqKeys.length && !_openRouterKey && !_geminiKey) {
+        await client.sendMessage(m.chat, { text: boxWrap('No AI provider key is configured. Add GROQ_API_KEY, OPENROUTER_API_KEY, or GEMINI_API_KEY to env/.env, then restart the bot.', 'TECHAI') }, { quoted: m });
+        return;
+    }
 
     let GH_TOKEN = '';
     try { const _k = await import('../credentials.js'); GH_TOKEN = _k.GITHUB_TOKEN || ''; } catch {}
@@ -700,30 +706,68 @@ export default async (context) => {
         { type: 'function', function: { name: 'send_project_zip', description: 'Create a ZIP containing multiple generated project files and send it as a WhatsApp attachment.', parameters: { type: 'object', properties: { project_name: { type: 'string' }, files: { type: 'array', items: { type: 'object', properties: { name: { type: 'string' }, content: { type: 'string' } }, required: ['name', 'content'] } } }, required: ['files'] } } }
     ];
 
-    async function callGroq(msgs, useTools, model = 'openai/gpt-oss-120b', maxTokens = 4096) {
-        const payload = { model, messages: msgs, max_tokens: maxTokens, temperature: 0.4 };
-        if (useTools) { payload.tools = tools; payload.tool_choice = 'auto'; payload.parallel_tool_calls = false; }
-        let currentKey = GROQ_KEY;
-        for (let attempt = 0; attempt < 5; attempt++) {
-            const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-                method: 'POST',
-                headers: { 'Authorization': `Bearer ${currentKey}`, 'Content-Type': 'application/json' },
-                body: JSON.stringify(payload)
-            });
-            if (res.status === 429 || res.status === 401 || res.status === 403) {
-                if (_markKeyFailed) _markKeyFailed(currentKey);
-                const nextKey = _getNextKey ? _getNextKey() : null;
-                if (!nextKey || nextKey === currentKey) return res;
-                currentKey = nextKey;
-                continue;
+    async function callAI(msgs, useTools, requestedModel = 'openai/gpt-oss-120b', maxTokens = 4096) {
+        const providers = [];
+        for (const name of _providerOrder) {
+            if (name === 'groq') {
+                for (const key of _groqKeys) providers.push({
+                    name: 'Groq', key, url: 'https://api.groq.com/openai/v1/chat/completions',
+                    model: requestedModel === 'qwen/qwen3.8-27b'
+                        ? (runtimeEnv.GROQ_VISION_MODEL || 'qwen/qwen3.8-27b')
+                        : (runtimeEnv.GROQ_MODEL || requestedModel)
+                });
+            } else if (name === 'openrouter' && _openRouterKey) {
+                providers.push({
+                    name: 'OpenRouter', key: _openRouterKey,
+                    url: 'https://openrouter.ai/api/v1/chat/completions',
+                    model: requestedModel === 'qwen/qwen3.8-27b'
+                        ? (runtimeEnv.OPENROUTER_VISION_MODEL || runtimeEnv.OPENROUTER_MODEL || 'google/gemini-2.5-flash')
+                        : (runtimeEnv.OPENROUTER_MODEL || 'openai/gpt-oss-120b')
+                });
+            } else if (name === 'gemini' && _geminiKey) {
+                providers.push({
+                    name: 'Gemini', key: _geminiKey,
+                    url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
+                    model: requestedModel === 'qwen/qwen3.8-27b'
+                        ? (runtimeEnv.GEMINI_VISION_MODEL || runtimeEnv.GEMINI_MODEL || 'gemini-2.5-flash')
+                        : (runtimeEnv.GEMINI_MODEL || 'gemini-2.5-flash')
+                });
             }
-            return res;
         }
-        return fetch('https://api.groq.com/openai/v1/chat/completions', {
-            method: 'POST',
-            headers: { 'Authorization': `Bearer ${currentKey}`, 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-        });
+
+        let lastResponse = null;
+        for (const provider of providers) {
+            const payload = { model: provider.model, messages: msgs, max_tokens: maxTokens, temperature: 0.4 };
+            if (useTools) {
+                payload.tools = tools;
+                payload.tool_choice = 'auto';
+                payload.parallel_tool_calls = false;
+            }
+            try {
+                const headers = {
+                    'Authorization': `Bearer ${provider.key}`,
+                    'Content-Type': 'application/json'
+                };
+                if (provider.name === 'OpenRouter') {
+                    headers['HTTP-Referer'] = 'https://github.com/johntezali56/UltraTech-MD';
+                    headers['X-Title'] = 'UltraTech-MD TechAI';
+                }
+                const response = await fetch(provider.url, {
+                    method: 'POST', headers, body: JSON.stringify(payload)
+                });
+                if (response.ok) return response;
+                lastResponse = response;
+                const errorBody = await response.clone().json().catch(() => ({}));
+                console.error(`[TECHAI] ${provider.name} request failed:`, {
+                    status: response.status,
+                    code: errorBody?.error?.code || 'unknown',
+                    message: errorBody?.error?.message || 'Provider rejected the request'
+                });
+            } catch (error) {
+                console.error(`[TECHAI] ${provider.name} request threw:`, error?.message || error);
+            }
+        }
+        return lastResponse;
     }
 
     try {
@@ -734,7 +778,7 @@ export default async (context) => {
         if (pendingImageBuf) {
             try {
                 const imagePrompt = body || 'Describe this image accurately, including visible text, interface elements, errors, and code where readable.';
-                const visionResponse = await callGroq([
+                const visionResponse = await callAI([
                     { role: 'system', content: 'You are TechAI vision. Carefully inspect the supplied image. Read visible text exactly when possible, describe relevant UI/code/errors, and do not guess details that are not visible.' },
                     { role: 'user', content: [
                         { type: 'text', text: imagePrompt },
@@ -767,8 +811,12 @@ export default async (context) => {
         let toolsRan = [];
 
         for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
-            let res = await callGroq(turnMessages, true);
+            let res = await callAI(turnMessages, true);
 
+            if (!res) {
+                finalReply = 'All configured AI providers are currently unreachable. Check the provider keys and server connection, then try again.';
+                break;
+            }
             if (!res.ok) {
                   const err = await res.json().catch(() => ({}));
                   const _errCode = err?.error?.code || '';
@@ -793,7 +841,7 @@ export default async (context) => {
                       message: _errMsg || 'No API error message returned'
                   });
                   if (turn === 0) {
-                      const _fb = await callGroq([...turnMessages], false).catch((error) => {
+                      const _fb = await callAI([...turnMessages], false).catch((error) => {
                           console.error('[TECHAI] Groq fallback request threw:', error?.message || error);
                           return null;
                       });
