@@ -55,25 +55,8 @@ setInterval(() => {
     }
 }, 30 * 60 * 1000);
 
-function boxWrap(text, title) {
-    const raw = String(text || '').replace(/\n{3 }/g, '\n\n').trim();
-    const lines = raw.split('\n');
-    const processed = [];
-    for (const line of lines) {
-        const t = line.trim();
-        if (!t) { processed.push('├'); continue; }
-        if (/https?:\/\/\S+/.test(t)) {
-            processed.push('├');
-            processed.push(`│ ${t}`);
-            processed.push('├');
-        } else {
-            processed.push(`│ ${line}`);
-        }
-    }
-    const body = processed.join('\n');
-    return `╭─❏ 「 ${title}」
-│
-${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+function boxWrap(text) {
+    return String(text || '').trim();
 }
 
 function isClearIntent(text) {
@@ -299,6 +282,7 @@ PERSONALITY:
 - Friendly, calm, sharp, curious, and practical.
 - Speak naturally like a trusted developer teammate, not like a command menu or a grumpy bot.
 - Be concise by default, but give complete technical explanations when the task needs them.
+- Write like a normal WhatsApp chat message: plain, natural paragraphs; no decorative boxes, banners, ASCII borders, web-page layouts, or unnecessary headings. Use WhatsApp-style *bold* sparingly and code fences only when showing code.
 - Match the user's language.
 - Ask one focused question only when a missing detail prevents safe or accurate work.
 - Never claim that code was uploaded, changed, tested, or deployed unless the corresponding tool actually succeeded.
@@ -350,9 +334,22 @@ export default async (context) => {
     const commandPrefix = String(context.prefix || '.');
     if (body && body.startsWith(commandPrefix)) return;
     const rawMessage = m.message || {};
-    const currentMime = String(m.msg?.mimetype || rawMessage.imageMessage?.mimetype ||
+    const findImageNode = (node, depth = 0) => {
+        if (!node || typeof node !== 'object' || depth > 8) return null;
+        if (node.imageMessage) return node.imageMessage;
+        const wrappers = ['ephemeralMessage', 'viewOnceMessage', 'viewOnceMessageV2',
+            'viewOnceMessageV2Extension', 'documentWithCaptionMessage', 'editedMessage'];
+        for (const key of wrappers) {
+            const nested = node[key]?.message || node[key];
+            const found = findImageNode(nested, depth + 1);
+            if (found) return found;
+        }
+        return null;
+    };
+    const currentImageNode = findImageNode(rawMessage);
+    const currentMime = String(m.msg?.mimetype || currentImageNode?.mimetype ||
         rawMessage.documentMessage?.mimetype || '').toLowerCase();
-    const currentIsImage = currentMime.startsWith('image/') || m.mtype === 'imageMessage';
+    const currentIsImage = currentMime.startsWith('image/') || m.mtype === 'imageMessage' || !!currentImageNode;
     const currentDocument = m.msg?.fileName ? m.msg :
         (rawMessage.documentMessage || rawMessage.documentWithCaptionMessage?.message?.documentMessage || null);
     const quotedMime = String(m.quoted?.mimetype || '').toLowerCase();
@@ -450,8 +447,14 @@ export default async (context) => {
             } else {
                 pendingImageBuf = null;
             }
-        } catch {
+        } catch (error) {
+            console.error('[TECHAI] Image download failed:', error?.message || error);
             pendingImageBuf = null;
+        }
+        if (!pendingImageBuf) {
+            try { await client.sendPresenceUpdate('paused', m.chat); } catch {}
+            await client.sendMessage(m.chat, { text: 'I received the image, but WhatsApp media download failed. Please send it again as a photo or document.' }, { quoted: m });
+            return;
         }
     }
 
@@ -822,7 +825,11 @@ export default async (context) => {
                 const response = await fetch(provider.url, {
                     method: 'POST', headers, body: JSON.stringify(payload)
                 });
-                if (response.ok) return response;
+                if (response.ok) {
+                    response._techaiProvider = provider.name;
+                    return response;
+                }
+                response._techaiProvider = provider.name;
                 lastResponse = response;
                 const errorBody = await response.clone().json().catch(() => ({}));
                 console.error(`[TECHAI] ${provider.name} request failed:`, {
@@ -857,10 +864,21 @@ export default async (context) => {
                     const description = visionData.choices?.[0]?.message?.content?.trim();
                     if (description) userContent += `\\n\\nImage analysis from the attachment:\\n${description}`;
                 } else {
-                    userContent += '\\n\\nAn image was attached, but the vision model could not analyze it this time.';
+                    const visionError = await visionResponse.json().catch(() => ({}));
+                    const providerName = visionResponse._techaiProvider || 'configured vision provider';
+                    const detail = visionError?.error?.message || visionError?.error?.code || `HTTP ${visionResponse.status}`;
+                    console.error('[TECHAI] Image analysis failed:', { provider: providerName, status: visionResponse.status, detail });
+                    try { await client.sendPresenceUpdate('paused', m.chat); } catch {}
+                    await client.sendMessage(m.chat, {
+                        text: `I couldn't analyse that image. ${providerName} returned ${visionResponse.status}: ${detail}. Check the vision model setting and provider access, then try again.`
+                    }, { quoted: m });
+                    return;
                 }
-            } catch {
-                userContent += '\\n\\nAn image was attached, but image analysis failed this time.';
+            } catch (error) {
+                console.error('[TECHAI] Image analysis threw:', error?.message || error);
+                try { await client.sendPresenceUpdate('paused', m.chat); } catch {}
+                await client.sendMessage(m.chat, { text: 'I received the image, but image analysis failed. Please try sending it again.' }, { quoted: m });
+                return;
             }
         }
 
@@ -902,7 +920,8 @@ export default async (context) => {
                           } catch {}
                       }
                   }
-                  console.error('[TECHAI] Groq tool request failed:', {
+                  const failedProvider = res._techaiProvider || 'configured AI provider';
+                  console.error(`[TECHAI] ${failedProvider} tool request failed:`, {
                       status: res.status,
                       code: _errCode || 'unknown',
                       message: _errMsg || 'No API error message returned'
@@ -918,16 +937,17 @@ export default async (context) => {
                           if (_fbContent) { finalReply = stripEmbeddedFuncTags(_fbContent); break; }
                       } else if (_fb) {
                           const _fbErr = await _fb.json().catch(() => ({}));
-                          console.error('[TECHAI] Groq fallback failed:', {
+                          const fallbackProvider = _fb._techaiProvider || 'configured AI provider';
+                          console.error(`[TECHAI] ${fallbackProvider} fallback failed:`, {
                               status: _fb.status,
                               code: _fbErr?.error?.code || 'unknown',
                               message: _fbErr?.error?.message || 'No API error message returned'
                           });
-                          finalReply = `Groq API error (${_fb.status}): ${_fbErr?.error?.message || _fbErr?.error?.code || 'request rejected'}`;
+                          finalReply = `${fallbackProvider} API error (${_fb.status}): ${_fbErr?.error?.message || _fbErr?.error?.code || 'request rejected'}`;
                           break;
                       }
                   }
-                  finalReply = `Groq API error (${res.status}): ${_errMsg || _errCode || 'request rejected'}`;
+                  finalReply = `${failedProvider} API error (${res.status}): ${_errMsg || _errCode || 'request rejected'}`;
                   break;
               }
 
