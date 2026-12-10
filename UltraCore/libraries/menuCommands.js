@@ -109,6 +109,19 @@ export async function getCommandCategories() {
 
   return { categories, total: Object.keys(commands).length };
 }
+ 
+const ADULT_MENU_EXTRA_COMMANDS = [
+  'ass', 'boobs', 'hentai', 'xvideos', 'googleimg', 'bingimg', 'pinsearch',
+  'pornpics', 'imagefap', 'erome', 'sexcom', 'redgifs', 'pornhub',
+  'redtube', 'youporn', 'xhamster'
+];
+
+export async function getAdultMenuCommands() {
+  const { categories } = await getCommandCategories();
+  const registered = categories.find(category => category.key === 'Adult')?.commands || [];
+  return [...new Set([...registered, ...ADULT_MENU_EXTRA_COMMANDS])]
+    .sort((a, b) => a.localeCompare(b));
+}
 
 export const MENU_STYLES = [
   { id: 1, name: 'Ultra Clean', bullet: '◆', header: '┌─「', headerEnd: '」', footer: '└────────────' },
