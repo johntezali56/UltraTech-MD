@@ -1,7 +1,7 @@
 import { prepareWAMessageMedia } from '@whiskeysockets/baileys';
 import sharp from 'sharp';
 import { DateTime } from 'luxon';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuLabel } from '../../libraries/menuCommands.js';
 
 const HOSTING_URL = 'https://hosting.nyxtechs.net';
 
@@ -43,7 +43,7 @@ export default {
             `╰───────────────\n\n`;
 
         for (const cat of categories) {
-            menuText += `╭─❏ 「 ${cat.name}」\n`;
+            menuText += `╭─❏ 「 ${await formatMenuLabel(cat.name)}」\n`;
             menuText += await formatCommandList(cat.commands);
             menuText += `\n╰───────────────\n\n`;
         }
