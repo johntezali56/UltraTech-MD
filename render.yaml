@@ -7,11 +7,21 @@ services:
     startCommand: npm start
     healthCheckPath: /health
     envVars:
+      - key: NUMBER
+        sync: false
       - key: SESSION
         sync: false
+      - key: NAME
+        value: Ali
+      - key: MODE
+        value: private
+      - key: PRESENCE
+        value: online
+      - key: PREFIX
+        value: "."
+      - key: BOT_NAME
+        value: UltraTech-MD
       - key: DEVICE
         value: default
       - key: NODE_ENV
         value: production
-      - key: PORT
-        value: "20084"
