@@ -1006,13 +1006,19 @@ async function startUltraTech() {
                 `_Tap a button below to switch menus_`;
               const imgPath = path.join(__dirname, 'ultramd.jpg');
               const thumb = fs.existsSync(imgPath) ? fs.readFileSync(imgPath) : undefined;
+              const localizedBody = (await translateOutgoingContent({ text: styledBody })).text;
+              const [allMenusLabel, groupMenuLabel, settingsLabel] = await Promise.all(
+                ['📜 All Menus', '👥 Group Menu', '⚙️ Settings'].map(async label =>
+                  (await translateOutgoingContent({ text: label })).text
+                )
+              );
               const { ButtonV2 } = await import('@whiskeysockets/baileys');
               const btn = new ButtonV2(client);
-              btn.setBody(styledBody).setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+              btn.setBody(localizedBody).setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
               if (thumb) btn.setThumbnail(thumb);
-              btn.addButton('📜 All Menus', `${pfx}menu`)
-                 .addButton('👥 Group Menu', `${pfx}groupmenu`)
-                 .addButton('⚙️ Settings', `${pfx}settingsmenu`);
+              btn.addButton(allMenusLabel, `${pfx}menu`)
+                 .addButton(groupMenuLabel, `${pfx}groupmenu`)
+                 .addButton(settingsLabel, `${pfx}settingsmenu`);
               return await btn.send(jid, { userJid: client.user.id, mentions: content?.mentions || [] });
             }
           }
