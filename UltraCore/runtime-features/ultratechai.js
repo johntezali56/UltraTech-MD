@@ -22,6 +22,7 @@ const MAX_TOOL_TURNS = 6;
 const conversationHistory = new Map();
 const repoStateMap = new Map();
 const pendingDeleteMap = new Map();
+const processedMessageIds = new Map();
 
 function getHistory(senderId) {
     const now = Date.now();
@@ -332,6 +333,27 @@ Today: ${new Date().toDateString()}. GitHub workspace owner: ${GH_USERNAME}.`;
 export default async (context) => {
     const { client, m, body: msgBody } = context;
     if (!m || !m.message || !m.key) return;
+
+    // Ignore our own outbound WhatsApp messages even if the message wrapper omits one flag.
+    const normalizeJid = value => String(value || '').split(':')[0].trim().toLowerCase();
+    const botJids = [
+        client?.user?.id, client?.user?.lid, client?.user?.jid,
+        client?.user?.phoneNumber
+    ].map(normalizeJid).filter(Boolean);
+    const senderJid = normalizeJid(m.sender || m.key.participant || '');
+    if (m.key.fromMe === true || m.fromMe === true || m.isBot === true ||
+        (senderJid && botJids.includes(senderJid))) return;
+
+    // Baileys may deliver the same event more than once; process each message ID only once.
+    const incomingMessageId = String(m.key.id || '');
+    if (incomingMessageId) {
+        if (processedMessageIds.has(incomingMessageId)) return;
+        processedMessageIds.set(incomingMessageId, Date.now());
+        if (processedMessageIds.size > 2000) {
+            const oldest = processedMessageIds.keys().next().value;
+            processedMessageIds.delete(oldest);
+        }
+    }
 
     const authorized = await isAuthorizedDeveloper(m, client);
     const chatJid = String(m.chat || m.key.remoteJid || '');
@@ -855,7 +877,7 @@ export default async (context) => {
                 for (const key of _groqKeys) providers.push({
                     name: 'Groq', key, url: 'https://api.groq.com/openai/v1/chat/completions',
                     model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.GROQ_VISION_MODEL || 'qwen/qwen3.8-27b')
+                        ? (runtimeEnv.GROQ_VISION_MODEL || 'meta-llama/llama-4-scout-17b-16e-instruct')
                         : (runtimeEnv.GROQ_MODEL || requestedModel)
                 });
             } else if (name === 'openrouter' && _openRouterKey) {
@@ -863,7 +885,7 @@ export default async (context) => {
                     name: 'OpenRouter', key: _openRouterKey,
                     url: 'https://openrouter.ai/api/v1/chat/completions',
                     model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.OPENROUTER_VISION_MODEL || runtimeEnv.OPENROUTER_MODEL || 'google/gemini-3.8-flash')
+                        ? (runtimeEnv.OPENROUTER_VISION_MODEL || 'google/gemini-2.5-flash')
                         : (runtimeEnv.OPENROUTER_MODEL || 'openai/gpt-oss-120b')
                 });
             } else if (name === 'gemini' && _geminiKey) {
@@ -871,8 +893,8 @@ export default async (context) => {
                     name: 'Gemini', key: _geminiKey,
                     url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
                     model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.GEMINI_VISION_MODEL || runtimeEnv.GEMINI_MODEL || 'gemini-3.8-flash')
-                        : (runtimeEnv.GEMINI_MODEL || 'gemini-3.8-flash')
+                        ? (runtimeEnv.GEMINI_VISION_MODEL || 'gemini-2.5-flash')
+                        : (runtimeEnv.GEMINI_MODEL || 'gemini-2.5-flash')
                 });
             }
         }
