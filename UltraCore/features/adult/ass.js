@@ -1,30 +1,19 @@
-import fetch from 'node-fetch';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { fetchRandomNsfwImage } from '../../libraries/nsfwImage.js';
 
 export default async (context) => {
     const { client, m } = context;
-
     try {
-        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-
-        const res = await fetch('https://nekobot.xyz/api/image?type=ass');
-        if (!res.ok) throw new Error(`API returned ${res.status}`);
-        const data = await res.json();
-
-        if (!data.success || !data.message) throw new Error('No image URL returned');
-
-        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
-
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+        const result = await fetchRandomNsfwImage(['ass', 'hass']);
         await client.sendMessage(m.chat, {
-            image: { url: data.message },
-            caption: `╭─❏ 「 NSFW」
-│ Type: ass\n│ Here you go, you degenerate.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            image: { url: result.image },
+            caption: `╭─❏ 「 NSFW 」\n│ Type: ${result.type}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
         });
-
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
     } catch (error) {
-        console.error('NSFW error:', error);
-        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
-        await sendInteractive(client, m, `╭─❏ 「 ERROR」
-│ Failed to fetch NSFW content.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        console.error('[ASS] image provider failed:', error);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(client, m, `╭─❏ 「 ASS ERROR 」\n│ Could not fetch an image right now.\n│ ${String(error.message || error).slice(0, 120)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
     }
 };
