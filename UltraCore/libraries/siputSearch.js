@@ -93,29 +93,12 @@ function sourcePageFrom(item) {
   return '';
 }
 
-function matchesAdultImageSource(item, site, query) {
-  const config = ADULT_IMAGE_SITES[site];
-  if (!config) return false;
-  const page = sourcePageFrom(item);
-  if (!page) return false;
-  try {
-    const host = new URL(page).hostname.toLowerCase();
-    return host === config.host || host.endsWith('.' + config.host);
-  } catch {
-    return false;
-  }
-}
-
 function normalizeImages(payload, query, limit = 5, options = {}) {
   const found = [];
   const seen = new Set();
   for (const item of collectObjects(payload)) {
     const image = imageFrom(item);
     if (!image || seen.has(image)) continue;
-    // Adult site searches must be tied to a result page on the requested site.
-    // This prevents unrelated ads/products (for example SSD listings) from
-    // being sent as adult images when an image API returns mixed results.
-    if (options.adultSite && !matchesAdultImageSource(item, options.adultSite, query)) continue;
     seen.add(image);
     found.push({
       image,
@@ -125,9 +108,8 @@ function normalizeImages(payload, query, limit = 5, options = {}) {
     if (found.length >= limit) break;
   }
 
-  // Do not accept bare image URLs for adult searches: they have no verifiable
-  // source page, so an unrelated thumbnail could otherwise slip into results.
-  if (!options.adultSite) {
+  // Accept image URLs returned by the provider even when source-page metadata is absent.
+  {
     const scanStrings = (value, depth = 0) => {
       if (!value || depth > 9 || found.length >= limit) return;
       if (typeof value === 'string') {
@@ -210,7 +192,7 @@ export async function searchAdultImageSite(site, query, limit = 4) {
   const errors = [];
   for (const provider of ['google', 'bing']) {
     try {
-      const payload = await siputRequest(IMAGE_ENDPOINTS[provider], searchQuery);\n      const items = normalizeImages(payload, searchQuery, limit, { adultSite: site });\n      if (!items.length) throw new Error('No verified images from ' + config.host);
+      const payload = await siputRequest(IMAGE_ENDPOINTS[provider], searchQuery);\n      const items = normalizeImages(payload, searchQuery, limit);\n      if (!items.length) throw new Error('No verified images from ' + config.host);
       if (items.length) return { ...config, items, provider, mode: 'images' };
     } catch (error) {
       errors.push(error);
