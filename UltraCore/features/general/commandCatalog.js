@@ -44,7 +44,7 @@ export default {
         .join('');
     };
 
-    let menuText = `╭─❏ 「 Fᴜʟʟ Mᴇɴᴜ」\n│ Greetings, @${m.sender.split('@')[0].split(':')[0]}\n│ \n│ Bot: ${botname}\n│ Total Commands: ${totalCommands}\n│ Time: ${getCurrentTimeInNairobi()}\n│ Prefix: ${effectivePrefix || 'None'}\n│ Mode: ${mode}\n│ Library: Baileys\n╰───────────────\n\n`;
+    let menuText = `╭─❏ 「 ${await formatMenuLabel('FULL MENU')}」\n│ Greetings, @${m.sender.split('@')[0].split(':')[0]}\n│ \n│ Bot: ${botname}\n│ Total Commands: ${totalCommands}\n│ Time: ${getCurrentTimeInNairobi()}\n│ Prefix: ${effectivePrefix || 'None'}\n│ Mode: ${mode}\n│ Library: Baileys\n╰───────────────\n\n`;
 
     for (const category of categories) {
       if (!category.commands.length) continue;
@@ -53,7 +53,7 @@ export default {
       menuText += `╰───────────────\n\n`;
     }
 
-    menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    menuText += `> ${await formatMenuLabel('UltraTech-MD')}`;
 
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
     await client.sendMessage(m.chat, {
@@ -70,7 +70,7 @@ export default {
 
     try {
       const btnV2 = new ButtonV2(client);
-      btnV2.setBody(`╭─❏ 「 Quick Nav」\n│ Tap a category to jump to it\n╰───────────────`)
+      btnV2.setBody(`╭─❏ 「 ${await formatMenuLabel('QUICK NAV')}」\n│ Tap a category to jump to it\n╰───────────────`)
           .setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')
           .addButton('📜 General', `${effectivePrefix}general`)
           .addButton('🛠️ Configuration', `${effectivePrefix}configuration`)
