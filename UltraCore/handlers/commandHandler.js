@@ -1,1 +1,413 @@
-(function(_0x929157,_0xa4003e){function _0x3454d1(_0x4dc9ca,_0x27767d){return a0_0x4253(_0x4dc9ca- -0x130,_0x27767d);}function _0x2c6e86(_0x4127f1,_0x29d3a8){return a0_0x4253(_0x29d3a8-0x2d9,_0x4127f1);}const _0x208fc3=_0x929157();while(!![]){try{const _0x452db1=parseInt(_0x2c6e86('3rGN',0x6a1))/(-0x1874+-0x1c19*0x1+0x348e)*(parseInt(_0x2c6e86('y[bw',0x5d0))/(-0x2*-0x10b4+0xe7+0x3*-0xb6f))+-parseInt(_0x2c6e86('HH$!',0x4a5))/(-0x3a*0xf+-0x19f*-0x3+-0x7c*0x3)*(-parseInt(_0x3454d1(0x88,'Of7K'))/(0xd76+-0x1eca+-0x8ac*-0x2))+parseInt(_0x3454d1(0xfb,'y[bw'))/(-0x5*-0x4bd+0xe0e+0xb*-0x36e)*(-parseInt(_0x2c6e86('y9ZI',0x6c6))/(0x1*0x8c1+0x1bbe+-0x2479))+-parseInt(_0x2c6e86('oPJs',0x4e8))/(-0x12f1*0x2+0x13*0x7+-0x12b2*-0x2)*(parseInt(_0x2c6e86('HH$!',0x5e7))/(0xad2+-0x5*-0x3a5+-0x1d03))+-parseInt(_0x3454d1(0x24b,'OQk7'))/(-0x1fe7*0x1+-0xb*-0x242+-0x1*-0x71a)*(-parseInt(_0x2c6e86('A9KO',0x4ef))/(0x2eb+-0x4*0x377+0xafb))+-parseInt(_0x3454d1(0x15b,'t$nB'))/(0x83a*0x4+-0x9*0x42d+0x4b8)*(-parseInt(_0x2c6e86('P0*t',0x5e5))/(0x1af2+0x1776+-0x1*0x325c))+-parseInt(_0x2c6e86('BhEf',0x64a))/(-0x139f+0x82+-0x16*-0xdf);if(_0x452db1===_0xa4003e)break;else _0x208fc3['push'](_0x208fc3['shift']());}catch(_0xa95379){_0x208fc3['push'](_0x208fc3['shift']());}}}(a0_0x4517,0x33*-0x841+0x2aa10+0xe267));import a0_0x2911e0 from'fs';import a0_0x2118ab from'path';import{fileURLToPath,pathToFileURL}from'url';import{dirname}from'path';import{developerGuard}from'../libraries/developerAccess.js';function a0_0x4517(){const _0x1e9517=['hqNcGW','qqtdNmkVwxlcLhG','deFdH3Wd','W7PBW5NdTmoMFMBcRG','gGpcKXldMW/cOK8','DJVcTmolq8oR','q8oNWRNcLa','qCopqgi','tqyUi8kJWR13DW','WOhcKY1ZW6BcRq','hhuDkSonW4pdLq','aeZdINGhWRGvDq','W5fPqSon','WPNcJJTVW63cPmkpW7G','CchcVCkn','WPdcN1FcQq','W73dS8ksyNpdNCkMWQa','W60sWO0XWPquWPT0','W7hdO8oDm0Xlgq','m8ohW4NcLIiO','WOOhtq','WOFcLSoVW5XzWOJdNW','zSk+WP/cTJHbcay9WP8','oCktBmkSDd4Eoq','WO7cKCoPW5zqWPNdLu8','hCoLW6tcSq','amkkDCogr8k7WOi','W7ldO8oa','fXJcNapcNa','WQhcVSkzzvP+capcP3S','Ew80l8khaW','oCoglmoAWPO','W6FdOSoap08','xCkjW57dTxFdOCkk','v8ovqNm','WOZcIfxcPSk2','WO83WOVdHCkHWPK9','g8kvqIldPq','iq/cT8kl','W5r8vSox','WRZcGmo2rSoxgG','WR3cL8oNu8oD','omoJW4FdRW','ndHtCa','W7WDFCkmW4C','jmotW5pcKcuPrue','uNVdRJKcW74Z','CCk3u8olrCk4WQBcMq','W5D4xa','WO0Ghf5t','WPvoW60','kHdcTSkE','W6tcGCo/WPC','WOjpW5VcLmkSW6zMbW','W4BcUx/cLd02','cq/cMb3dJGu','iYVdJCo5iSkvw8kI','aMuflSowW5BdGcq','v3ZdQd4fW7WK','wNtdGCoXsMvvWO0','dCk/W5NdVXKyE1G','W6ZcICo/WPtdGZJdJq','WRhcM8oWsa','me8fp8oyW4FdHsu','zHvq','ktLiyedcI8k9tq','guBdON4rWQGvwG','ys3cOW','iSofW4NcKG','ettdQConsfO','aeZdG2ib','tSoosMK','W5jPtSowWP4','W7JdR8kx','WO8kr3y','aSkxFSoa','rNfs','W7idA8kx','aKFdIq','ralcVq','uWCZjCkVWQPQDG','nSoRW4FdOX8','c0ZdJ2utWR8coq','ucdcTCk7','W61pW4ZdUq','vX0P','wr7cHsBcNhjPuq','sSoLWRq','W5JcRM3cJZWXvW','fI3dHmkMnSkovSk/','WOVcN8oXW5rtWO7dLq','x8koW57dSxBdQSkq','tGZdGSkNs3tcN2e','k8oglmoxWP4dWO7dKq','CtZcOCott8o3AG','oCkfvG','W7NdRSkqAgJdNCkWWRK','W5yrWRlcUSoOWPxdSW','W6HxgSkUFmoUWPxcKG','WPelv2O','W7mlWOi1WPmFWOr0','W43cUgi','a8kgEG','jdjnzedcGSkQqa','wHmRla','ytJcVCknW6K','rCoTWRhcJmoDWOxcT8kN','W77cGSo3WOddHt7dHqO','afddNMmjWQSoDq','WOuDWRqwW4/cRCo3rW','FHvEWP9qW7tdLW','W4VdVSkmz3FcMmkpWQW','kSosWOFcMt41se4','vCkeW4ZdUwpdPCkghG','W5uhWOu3WPq','Bmo4ECktWQv+oSol','WOuDWRSwW5BcVa','W6JcM8o4WPRdLJBdHWe','sCkoW5VdRhZdQSkwea','W6Xkc8k4y8o/','uqRdGSkRrwi','cspdJG','W5JcOMpcGti7umkK','W6TCcSkQEmo4WO7cJW','tHmRla','amo/W7tcUaqhamkd','sXpcRsu','xmkcW47dQhZdQCkvqq','E2SQp8kgua','sZhcSq','dqridG','FCoVDCkeWO1+jG','WOmbw20HfIZdNW','WOxcM8oRW5rzWOa','mSojW5xcKG','WPqlwx43','ErvfWOy','nSosW4BcIWi5seK','tSo6WR/cJ8oiWPe','DI3cPW','Bmo4ECktWOD+jmo9','m8onnW','lYDEEKdcHq','WPSBwNy4hsi','qmoSWRxcLq','W48gWQJcPa','iSofW5FcJW','vMpdVYiDW74VWPe','g8oKW64','ymoevwi0FW89','W7ldPCoBjvLtfa4','AYFcPmkqW6JcS8ohWO0','W6WvWOGQWOevWOq','dIRdR8oAwq','W6LtW4RdSCoTzge','WPSDrxG9','tbxcRsJcJ3PYFa','vKKjb8kUySkiua','W6NdVSoczq','WPBcHJnK','W43cQh/cGZa6','W6Trhmk4ASoQWO7cLq','xCovv24SFbO','eCkWW5tdSW','p8oimmoFWPSn','WO3cKL/cTCk8W5FcK8oU','qWNdGmkJw2RcMxO','Dh4RoSoxr8kQ','jwtcTmo4FmoCvwW','athdHmo9oa','WQJcL8oJtmoFcZRcVW','WPKxWR0CW5u','xrpcGmoGDCoyr0W','WPhcLbPOW7FcOmkcW68','qCogthuHxXeC','athdLmo7oSkAqmk9','dhefnSoEW4ldIZu','W5izWQy','W60sWPi9WPqCWPm','wJJcRSkOew1aW5O','uxRdRJmlW78NWP0','trddGSk4','bG9fd8ooWPdcM8ol','gxKn','BMiNpSkbtmkY','vSoeugiS','qmkMq8kw','dGvsemoCWP3cIG','ySojfx7cT2flW7q7WRBdHG','FmoXD8kuWOHIjCol','WPODWRCnW5dcP8o0qW','nHFcOa','vaxcRsBcNhK','dWlcHrRdJq4','WPvvW4FcMW','sYpcOG','g29aadldGt1o','W6uFASkj','WRBcM8oGv8opeYBcRa','WONcIvVcRmk8W4JcGmoY','W6/cM8oIWPBdKsVdIrS','mSogm8oC','b3vnhq/dNt5i','DJpcU8oAqSo2DMC','WPvsW5VcH8kLW6a/','WPxcMCo1W5nfWO7dIv8','lG3cSmkzW4SSWOFdQq','hCk3W5xdQXS','cIVdICo6','zxtdRZWq','dMazomoqW5i','ECo4BmkcWPf7','wrSZnCk4WRXKDW','jdjnCu3cG8k/sq','kmoikSoyWP4zWONdJa','taxcRa','WPBcKCoSW4LyWOddJfm','WOrtW5e','gSoYW6S','aSkGW5FdTr4kBvW','W5WrWRxcR8o8WPZdTq','asBdQCoetfj8','sWhdICkIwg/cLM0','mbFcVCksW5q','bX/cTrRdMG/dTW8','dh5veqldJcbc','W5NcOMdcGJSSa8kV','hKZdMNyfWQmgDa','WOtcKCoRW5HcWPNdLG','sGpcPJJcIN4','lmolW4pcNq','yXDqWOfuW7ldGmoB','ACo4ESkuWO94omol','W4Gpw309gW','W77cGSo3WOddMW','l8kiDa','vxZdTdq','gtFdS8ob','kmo1W63cTbG','g3Kc','WOZcLvBcOmkGW5NdK8kZ','DtpcQSoCtG','W6ddQ8oc','W6pdG8kIeSkvsGBcLw48CMS','WPbsW5G','aXFcP8kxW4OOWRddRW','FHTqWOjdW7ZdHG','kCojpmovWP0jWPBdKa','W5RcQwxcKJeS','W6eayCkrW4S','br1fda','q3tdUtSkW7aSWPe','gIFdTmooqLP9WOi','WR4wWQ0CW4VcPSo/vG','nmoABmkQDZnsnG','i3ZdP8oxW7VcImokWP/cTSkm','WPyQWOBdNq','W78hWPuZWOadWP9Y','W7nxg8kPBmo4WOq','saRdHCkIs3tcN2e','na5vfmoqWPdcMCok','WQpcNmoYW5fdW4VdT18','CSkFWPddH2e2CeCkkHC','W64lWOqPWPOEWPv0','WPNcGYTTW7e','WP4CWRWw','cSolua','hxuenCojW4pdHte','W5n2tmop','WP0CqwWKbdK','w3tdQq','u8kZrSoltCk4WQhcKG','W7pdPCoco11jbbq','talcRa','W4iBWRtcVCo8WPddS3K','wqpcVdRcN3j/FG','baDeaColWONcN8ol','iSouW4JcIIeJve8','W7JcH8oZWO7dJthdIWO','mCkcst7dTfnbW4S','WO8NhvziW6hdRLC','WORcNKdcTSk2W5dcHSoO','WOhcIcT1W7dcP8keW6G','dmoHhmkDhmktWOlcJCoOW7dcIW','smkBW5W','h35nfW7dLtza','wMldTCkVh3PoW5K','emoLW63cRuu','W6pdR8obnvK','iSkozmkP','CJ3cRmowsmo/BG','W6ZdT8kmEgRdMW','AgqIoCk0sSkYFa','mmocp8opWPC','wSkhW4tdVNldP8kovq','WORcJmoZW41e','xCo/WQtcNSou','WOBdVv7cTsSvvCkw','v8keW4VdVx/dOCkMgG','W6TEW5FdOCoLCghcOq','imoLW4JdSrHynG','W50DWQ3cPa','w8k1vG','WO89WOVdLSkKWO4R','hNjeaW','WO7cKL/cQmkJW5NcGCoU','vSoetMGUDqG5','W6NdPCoAiKLfbqO','yc3cSmkaW7NcUmoqWQG','WPe3WOe','acZdO8ofwff8WPm','dJtdOCohrezX','jCkvuIZdTKXCW5q','BhWPi8karG','WQ7cM8o+rSoF','uHS0nmkVWQPQDG','WO0hrxa','m8oLW4BdOb5ipdO','uZ3cV8ort8oTAh8','WQ/cNCoJW5rw','WQ7cM8o4v8ocfctcVW','trCZj8kRWQHSya','oa3cHb/dNa','bGXe','W6inESkqW5q','W6LvW5hdSSoUDG','cY3dTmoAwvrTWPm','jsDtCuZcICk9tq','W7LsW5hdUSoSF2BcRG','WOVcGIP1W6ZcQ8kg','fN8ClSokW4tdGYO','irFcOmkmW4GKWQpdQq','AXnAWP1vW7y','WO8EsNGGesVdHq','W7TuW43dVmoUDMhcOW','g8o+W4hdOq4','W63cJ8o6WPxdKI3dGrK','Ct7cSCoEvCo8CG','tbCPiCkLWR1ICq','axvsba','W4XPq8onWO8','WR8iwgvzW6pdOfy','oSkFrsRdQezQW4S','W7pdQCocmG','sCkoW4tdVwFdRCktea','jeFdMNquWQmcBq','kWZcPCkrW5mS','W7RdPCogoa','tb/cVsdcJhr3EW','xxtdTZu','bxPr','hdBdQCofrefWWOu','n8odW4pcMIeSsvm','beFdNwuhWR4tDG','vhBdTJKkW7O','nSowW4JcIZGMx1K','W4GoWPq5WPWEWOuX','A8oZESkwWO1Wnq','l8ocp8olWPec','WP7cIcXKW6ZcOSkp','WPS8e15pW6hdQfC','jG9mcCox','xXyQkCkM','W4X8w8ogWPik','kmkFyCk3Dt8','h0ZdG34qWQGbAW','WQmxWRyvW5lcOCoU','W5WrWRu','mCoKW43dTYTylt8','wtZcRmoAvmo3zh0','dIVdHmoXj8kAuCk9','W44eWQxcQmo9WPFdThu','WPfbW5pcG8kYW6W/aW','WOSNf0jmW63dP0m','sGlcRcJcMxrZ','wahcRsJcN3i','WO3cLhJcRSkKW5NcL8oe','cSo5W6hcSXenf8kt','ocvl','WOyOhSkvW4nqWPRcOCowWOpdTSkP','vmkXuCohx8kYWQpcJW','CSo0DSkCWOr0','gCo4W67cSaup','bsVdS8oD','maFcPCkxW4WSWQJdRW','WQNcL8oNrmoodZVcOa','BCoPECkdWPzKm8od','W4RcO2hcKYO7rmkZ','dajcc8oyWPlcKG','A8oZECktWO5+oa','W7NdPmoCiL1aeGy','rqddMmkMx2NcNG','cwHe','WPxcLfm','WOreW5dcNSkLW64PaW','zgqLjSkwr8kJzW','gNqanq','WQNcKCo3tW','W4RdJxxcMCk0W6ZcQCoQ','W7Pramk5Dq','i8otW4NcNcuPsuq','tSoRWQa','hIVdSmom','mCkcst7dTe9aW4O','WPaDWQ0','pmkFtYu','W65DhCk+A8oZWPhcJW','EHnzWOzuW6hdL8ol','yZFcRmoyvSoP','l8kErq','kSoslG','vmkXuCohx8kYWRVcMq','mmoVW4JdObfynW','WPW8fKm','oCo6W4JdTHK','yr9tWPvs','cw5vgXFdKtzA','rSkMrmoAxmkK','t8oPWRpcN8oAWO3cQSkJ','WRNcK8o/t8opeYBcRa','jXRcUSklW5m6WPFdVW','W6pdPCoDiG','W7Pud8kPF8o1WPpcLG','t8kcW4xdUW','WPu5WP3dNSkHWPuJjG','WPyhxw0ZbIBdMq','W7JcH8oYWPZdJtVdHa','nCoakmoqWPypWPi','WPy8WOm','uwBdVYq','FCoXFCkwWPe','vSk6rmoAtSkNWQi','smoVWRu','W44HqmkXW6efWRyt','kx9mhq8','WRVcNSo/tmoAgI3cOW','iZTuEKtcI8kMwa','xSkpW4tdTx3dRW','wSkBW4pdUhZdS8kl','WOqDWQ0u','WPVcJmoQW4HeWOldMq','W6hcNmo7','qsdcPCkKdxC','bYpdRCom','W4X8w8oaWP4tWRZcMa','W5WDWRu','W6ldV8obE0XE','WPlcLmoYW5PEWOxdIq','rCocsa','csRdI8oN','zJRcSmkkW64','rHyR','W4ZcKSo0','WPSSWPZdLCkSWO4TjW','rbZcRJRcJNzPCq','vCkeW5ZdVxq','WPVcJv3cPCk2W5m','W7CpWOW/WPSuWOu','mSohW5pcMImTr1G','imoMW4ddQHC','W6pcL8o0WPxdJtZdGWO','qmoirG','l8oxmConWPSmWOtdGq','FN4VkCkirSk0ya','sIhcRW','WOVcN8oJW5e','W4ZcQhW','WO3dUtRdLbOUCSkqWPFcIq','yXrbWPTfW7y','fmkFFSoguq','n8otW4NdKJjRdq','W4VcOKdcIsK7uCkc','A8oTDmkEWOb2iSol','tbC1nCkM','wsLhdqtdLJr/','sWtcPYRcN350Fa','WRmCnMn5W4pdJhC','ce7dJq','mSoOW5/dRrHunG','W6HxgSkWDSo+WOq','WPqbs309aa','ktPFDG','sWVdMSkLwgpcNh0','r8k9umoEwG','WP7cGJ91W7dcT8keW6G','pmkuyCkOCW','WPBcGILTW6ZcQ8kk','dCoKtmoJtmkwWRFcQW','iSooW5lcJZ0Vr04','W7ldPSoanvDcbaS','l8ojW47cKq','WOJcIYTMW6ZcQ8ks','FHvuWP9v','mdTc','kmocmSoCWOeEWPtdHG','WOe0e1jDW6ddPeW','WPfuW5dcNW','q8ocu247','c30anmom','WPNcIsPTW6ZcQ8kkW7W','rCoTWRBcJG','hxufo8olW4/dKdK','WPtcNLRcTCk6W5pcI8oM','WPejtq','nSkkyCk3CW','WP0nwhG6htRdHa','WQ7cNCoMuCob','oCoVW4FdSbvEnW','WRVcQmkFCMBdLSkLWPS','fajnbCoxWP3cM8oE','yCoefxNdThnBW54qWQW','pqNcHqFdGqtdSWG','WPybsxyN','WOS2cevtW6ldOeK','W78bWPeSWPad','WPS3WPRdHmk4WP4RlG','cNDk','kCopW4ZcMJaSsG','WOnpW4BcLSkPW6qLba','W4LBW5pdSmoX','W6GgBq','cSknFSorrG','sGaMi8kJWR1HAG','W73cG8o3WOVdLJ7dGq','EZVcKmkwW6/cSmoB','nmkrvs7dQKjeW4e','W6GCEmkmW4aNWPW','WOCWcG','W6ldR8omouPceGm','FHnC','tmo6WQm','WOdcJ0FcPmkYW47cHSoV','oSkzDmkSydiEoq','gvVdJ38vWQegBq','WPfjW5/cH8kVW6G','oCoLW5/dRrK','c8k2W5RdOrK','emkrtYFdOuCjW5a','tmk3qmoA','WO7cMLJcRCkJW53cLCoI','smkfW4NdV3G','DJVcTSoBs8oSCMa','W5T8tCofWOGaW6pdJW','kWxcT8kxW5aNWQJdQq','W7OdWO8RWOyvWOq','W5LRsSobWOea','umoosxq','wSoTWQtcL8oxWOBcOa','barmemoqWPlcMW','dSkCB8opxmk0WOu','gSo/W6NcRq','mq3cOCkm','uf8suSojWQ7cJmodW6lcNW','WPzqW5VcH8kP','FM8YoCkxqSkYyq','hgmEp8oD','xYhcS8k+','W4XTrSohWPaaWQFcLq','n8kEBa','WQJcH8o9','sSoNWR3cL8ozWOZcOCk7','W4/cOg7cIsO','WP4JfW','e8k9W4RdTrSBAG','osnwjW','hqNcNrxdNrRdSbO','bCkaDmox','tb/cVsdcJ3j3','BbnBWOzuW6e','jd5iDvhcNmkQtq','qghdStKjW7y','imo4W4ddQq','otHoyftcJSkQ','wHCRi8kNWRvOyG','nSoLW53dTWHqlq','WOOBxxe','cGNcHXRdIW/dUrq','eYxdLSoXnmkwvG','WQ7cNCoFtmoAgJVcJa','EIhcTCkbW7dcTa','A2mOlG','xcFcSq','W55+sG','W6WlWOOZWOvd','c3nagGBdNtrD','lsjxyeJcNmk9sq','qhddQG','W6/cGSo6','zJ/cTmkbW6K','kmkszCkPEG','WPDvW5O','hxuipSoEW4RdIG','W5Lbamk+','FtFcQ8omr8o+za','BCoYDSkqWO9Ujmoh','ff3dJW','WO4mWRGmW53cOCo1','cGxcGHldMa','qsdcT8kIhNXo','fCkkD8ocqCkZWPJdMG','W6Lxa8kWEmo0WOxcLW','EmoTAa','vXWSmW','gSoLW6VcRW','WPGwWRuqW5FcRCoPvG','WOZcL8oRW5rzWOddNvK','vaxcVW','yIhcSG','xXWPl8k9WRzMzG','W49pW6TnWONdVmoCBbRcNL04','WOZcIbjUW7lcOmktW5G','da5t','v8ovsMW','aNrigG','W53cONJcKY4QsSkS','W7NdV8knBhhdL8k3WRK','xdhcRCkKdxDeW48','aG1hbCoAWORcJq','ys3cPCktW7ZcO8om','g1xdVSkFwu3cHKm','WOGWfvHiW6hdVfy','vGddNSkHrwJcKxG','WR7cMLNcPmkG','WP8xWQ4vW5BcPSo9','hqNcHqpdMG/dSHi','xSkhW43dQhy','W5OAWRJcUCo7WPFdSh0','nmkkzCkRCsuDjq','v8ovqNmTyWKX','pCkvCSkaDZqA','Eq5C','W78hWPu','xGxcQd3cNMr3EW','iXhcTG','wmkNuColtSk0','WO7cISoK','mCobn8olWPCoWPe','sGpcPJZcM3L6FW','W5GyWQ7cP8oSWOxdS3y','W5SnWOWZWOaEWP9L','mZjpze3cJCk7sG','qSkeW53dQgBdPSkaaW','wXhdMG','iCoKW4tdSqHu','bZBdJ8oHj8klw8k1','W7aAzq','DtRcVSkrW63cOCoqWP4','pCodoSoyWPSiWPldKq','bCkastNdSfa','lJjmD0ZcIa','WPtcIfpcSCkHW5xcK8oM','jcbAzK8','sg5phrddJtyn','WOhcKY0','xHvyWP5AW7RdHG','r8ontgK9','l8knzmkP','dNKznW','ttRcQmk9h2TsW5W','W6ldO8ocmq','eCk+WRNcT8oDWQpcPmkF','wqaOnCk4WQS','WOxcNCoZW55AWO8','hCodk8ovWOy','AmkEBCkmW4eOWP/dTCkMWRxdNW','dh5cgWxdNwuz','W5CDWRlcVCo9WOddO2C','W7unWPC3WPazWPH3','WPXuW5NcHSkZW6OO','a3Kcp8oAW4VdIty','ds/dOCoa','CMddRJ8jW7a1WP0','sZhcTCk7cG','eCkgF8ogwSkUWOhdNG'];a0_0x4517=function(){return _0x1e9517;};return a0_0x4517();}function a0_0x4253(_0x565591,_0x168570){_0x565591=_0x565591-(0x2*0xdff+0x1fb0+-0x3a19);const _0x4fc684=a0_0x4517();let _0x5da25d=_0x4fc684[_0x565591];if(a0_0x4253['AIpIuP']===undefined){var _0x26cb0f=function(_0x33ae6f){const _0x61f82e='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x4b4d4e='',_0x9bab63='';for(let _0x2c940f=0x16*-0x84+0x8b2+0x2a6,_0x8e39d3,_0x187760,_0xcd03ce=0x1dcb+0x22*-0x4c+-0x1*0x13b3;_0x187760=_0x33ae6f['charAt'](_0xcd03ce++);~_0x187760&&(_0x8e39d3=_0x2c940f%(0xc95*0x1+0x224f+-0x5*0x960)?_0x8e39d3*(0x1cf+0x1cb4+-0x1e43)+_0x187760:_0x187760,_0x2c940f++%(-0xbf5+-0x1e9c+-0xb*-0x3df))?_0x4b4d4e+=String['fromCharCode'](0x24d8+0xc6a*-0x2+0x193*-0x7&_0x8e39d3>>(-(0x64e+-0x115*0x6+0x5*0xa)*_0x2c940f&0x1e*0xb6+0x6ad+0xf7*-0x1d)):0x1*-0x1c3a+-0xd35+0x296f*0x1){_0x187760=_0x61f82e['indexOf'](_0x187760);}for(let _0x507415=0x346*0xb+-0x26f9+0x2f7,_0x3a8873=_0x4b4d4e['length'];_0x507415<_0x3a8873;_0x507415++){_0x9bab63+='%'+('00'+_0x4b4d4e['charCodeAt'](_0x507415)['toString'](-0xed3+-0x3*0x389+0xcbf*0x2))['slice'](-(0x2*0x391+-0x57*0x2f+0x5*0x1c5));}return decodeURIComponent(_0x9bab63);};const _0x45d07c=function(_0x47b67b,_0xb29b8f){let _0x5129be=[],_0xa490c3=0x304*-0xa+0x42c+-0xcfe*-0x2,_0x1d944b,_0x11d797='';_0x47b67b=_0x26cb0f(_0x47b67b);let _0xd658a7;for(_0xd658a7=-0xf6b*-0x1+0x1a6f+0x1*-0x29da;_0xd658a7<0x2d4*-0x8+0x19b*-0x9+0x2613;_0xd658a7++){_0x5129be[_0xd658a7]=_0xd658a7;}for(_0xd658a7=0x1091+0x240b+0x1c*-0x1e1;_0xd658a7<-0x392*-0x8+0x1fd*0xe+-0xe*0x3f5;_0xd658a7++){_0xa490c3=(_0xa490c3+_0x5129be[_0xd658a7]+_0xb29b8f['charCodeAt'](_0xd658a7%_0xb29b8f['length']))%(-0x23d5*-0x1+-0xe39+-0x4*0x527),_0x1d944b=_0x5129be[_0xd658a7],_0x5129be[_0xd658a7]=_0x5129be[_0xa490c3],_0x5129be[_0xa490c3]=_0x1d944b;}_0xd658a7=-0x3*-0x82c+0x1890+-0xc45*0x4,_0xa490c3=0x1*0x13c+-0x262a+-0x1*-0x24ee;for(let _0x28a964=0x33f+0x1aae*0x1+0x1ded*-0x1;_0x28a964<_0x47b67b['length'];_0x28a964++){_0xd658a7=(_0xd658a7+(-0x1b*0x12d+0x59d+-0x1a23*-0x1))%(0x132+0x2*0x1183+-0x2338),_0xa490c3=(_0xa490c3+_0x5129be[_0xd658a7])%(-0x1f85+0x243d+0x88*-0x7),_0x1d944b=_0x5129be[_0xd658a7],_0x5129be[_0xd658a7]=_0x5129be[_0xa490c3],_0x5129be[_0xa490c3]=_0x1d944b,_0x11d797+=String['fromCharCode'](_0x47b67b['charCodeAt'](_0x28a964)^_0x5129be[(_0x5129be[_0xd658a7]+_0x5129be[_0xa490c3])%(-0xf12+0x16f6+0x372*-0x2)]);}return _0x11d797;};a0_0x4253['smIauS']=_0x45d07c,a0_0x4253['oTndqO']={},a0_0x4253['AIpIuP']=!![];}const _0x4a3611=_0x4fc684[0x19fc+-0x1*-0x1b91+-0x1*0x358d];a0_0x4253['XuHfph']!==_0x4a3611&&(a0_0x4253['oTndqO']={},a0_0x4253['XuHfph']=_0x4a3611);const _0x5eff96=a0_0x4253['oTndqO'][_0x565591];return _0x5eff96===undefined?(a0_0x4253['ZJhcIh']===undefined&&(a0_0x4253['ZJhcIh']=!![]),_0x5da25d=a0_0x4253['smIauS'](_0x5da25d,_0x168570),a0_0x4253['oTndqO'][_0x565591]=_0x5da25d):_0x5da25d=_0x5eff96,_0x5da25d;}const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename),EXTRA_ALIASES={'fbdl':['fb','facebook',a0_0x233f12('BXDV',0x73b),'fbdownlo'+'ad',a0_0x233f12('y[bw',0x587)],'igdl':['ig',a0_0x4fadf2(0x193,'HCmg')+'m','insta',a0_0x4fadf2(0x1b8,'X&DN'),a0_0x233f12('@CMH',0x697)+'ad'],'tomp3':[a0_0x233f12('HvW%',0x773)+'o',a0_0x233f12('HvW%',0x521),a0_0x233f12('apq6',0x719)+a0_0x4fadf2(0x199,'XmsH'),a0_0x233f12('VWUO',0x561),a0_0x233f12('3rGN',0x5a4)],'tikdl':['tiktok',a0_0x233f12('dq7q',0x689),'tt',a0_0x233f12('6V7Q',0x733),a0_0x4fadf2(0xb2,'d0w9')+'d'],'tikaudio':[a0_0x233f12('76hg',0x6bf),a0_0x4fadf2(0x14d,'POD4')+'3','tikmusic'],'twtdl':[a0_0x233f12('76hg',0x510),'tw','xdl',a0_0x4fadf2(0x2f4,'y9ZI'),a0_0x233f12('oPJs',0x6c4),a0_0x4fadf2(0x29d,'3!]y'),'x'],'ytmp3':['ytaudio',a0_0x4fadf2(0x2a9,']148'),a0_0x233f12('HCmg',0x5ab)+'p3',a0_0x233f12('n99F',0x6ac),'yta'],'ytmp4':[a0_0x233f12('XfIW',0x6ce),a0_0x4fadf2(0xa4,'oPJs')+a0_0x4fadf2(0x9d,'fnXI'),a0_0x233f12('p2xR',0x6d6),a0_0x4fadf2(0xb4,'YRdA')],'yt':[a0_0x4fadf2(0x249,'n99F'),'ytdl',a0_0x4fadf2(0x1c7,'XfIW')],'yts':[a0_0x233f12('h@[v',0x63d),a0_0x233f12('1i!u',0x723),a0_0x233f12('E2(g',0x51a),a0_0x4fadf2(0x173,'X&DN'),a0_0x233f12('VWUO',0x79e)+a0_0x4fadf2(0xfe,'Of7K')],'play':[a0_0x233f12('n99F',0x665),a0_0x4fadf2(0xf7,'&SJM'),'pl',a0_0x4fadf2(0x2db,'2#Ya')],'video':[a0_0x4fadf2(0xc4,'XmsH'),a0_0x4fadf2(0x1b7,'&SJM')],'alldl':[a0_0x233f12('Of7K',0x778),a0_0x233f12('XfIW',0x70a)+a0_0x4fadf2(0x23b,'3!]y')],'igstory':[a0_0x233f12('[k4m',0x5d9)+'ry'],'spotify':[a0_0x233f12('X&DN',0x646)+'l',a0_0x4fadf2(0x236,']148'),a0_0x4fadf2(0x129,'BXDV'),a0_0x233f12('A9KO',0x5db)+a0_0x233f12('[k4m',0x768)],'soundcloud':[a0_0x233f12('POD4',0x605),'sc','soundclo'+'uddl'],'pinterest':[a0_0x4fadf2(0x1a4,'dq7q')+a0_0x233f12('BXDV',0x61f),a0_0x4fadf2(0x19c,'waaP'),a0_0x4fadf2(0x1aa,'qDK#')],'mediafire':['mf',a0_0x4fadf2(0x289,'X&DN'),a0_0x4fadf2(0x13c,'h@[v')],'gitclone':['gclone',a0_0x4fadf2(0xa7,'Y((r'),a0_0x233f12('n99F',0x62c)],'capcut':['cap',a0_0x4fadf2(0x2b0,'OQk7')],'threads':['threadsd'+'l',a0_0x4fadf2(0x1b9,'h@[v')],'bilibili':[a0_0x233f12('oPJs',0x728),a0_0x233f12('3!]y',0x731)+'tv',a0_0x4fadf2(0x1d5,'d0w9'),a0_0x4fadf2(0x107,'aFHk')],'snackvideo':[a0_0x4fadf2(0x229,'BXDV'),'snackvid',a0_0x4fadf2(0xe7,'6V7Q')],'apk':[a0_0x233f12('BXDV',0x62e),'apkdl','app'],'shazam':[a0_0x233f12('OQk7',0x556),a0_0x233f12('OQk7',0x792),a0_0x233f12('UTL5',0x559)+'ng','whatmusi'+'c',a0_0x233f12('Of7K',0x695)+'c',a0_0x4fadf2(0x130,'P0*t'),a0_0x233f12('76hg',0x579),'gmusic'],'blocklist':['listbloc'+'k','lb',a0_0x233f12('HCmg',0x661)+'ist',a0_0x4fadf2(0x1d9,'&SJM')+'d'],'sticker':['s',a0_0x4fadf2(0x283,'dq7q'),a0_0x233f12('6V7Q',0x6d3),'make',a0_0x4fadf2(0x271,'E2(g'),'stikpack'],'toimg':[a0_0x233f12('dq7q',0x788),a0_0x4fadf2(0x2b7,'ER7y')+'oimg',a0_0x233f12('GXA&',0x6b2)],'attp':['textstic'+a0_0x233f12('qDK#',0x687)],'promote':[a0_0x4fadf2(0x1fc,'qDK#')+'n',a0_0x4fadf2(0xa9,'p2xR'),a0_0x4fadf2(0xd4,'d0w9')+a0_0x4fadf2(0x2af,'SxZM')],'demote':[a0_0x233f12('6haR',0x5fd),'removead'+'min',a0_0x4fadf2(0x1a9,'3rGN'),a0_0x4fadf2(0x279,'qDK#')+'er'],'remove':['kick',a0_0x4fadf2(0x31c,'BhEf')+'mber',a0_0x233f12('[k4m',0x5e5)+'om',a0_0x233f12('y[bw',0x692),a0_0x4fadf2(0x243,'apq6'),'k'],'add':[a0_0x4fadf2(0x197,']148')+'r','adduser'],'link':[a0_0x4fadf2(0x1ef,'OQk7')+'nk',a0_0x4fadf2(0x1a0,'HH$!')+'k',a0_0x233f12('GXA&',0x5da),a0_0x4fadf2(0x1e1,'dq7q'),'linkgc',a0_0x233f12('PuYa',0x732)+'p'],'revoke':['resetlin'+'k',a0_0x233f12('@CMH',0x5f8)+'nk',a0_0x233f12('1i!u',0x65e),a0_0x233f12('E2(g',0x531)],'tagall':[a0_0x233f12('&SJM',0x6c3),a0_0x233f12('GXA&',0x50b),a0_0x4fadf2(0x208,'3rGN'),a0_0x4fadf2(0xcb,'BhEf')+'ll'],'tagadmins':['admins',a0_0x4fadf2(0xbd,'XmsH')+'ns',a0_0x4fadf2(0x203,'d0w9')+a0_0x233f12('XmsH',0x66a),a0_0x233f12('Y((r',0x71d)+'to'],'warn':['warns',a0_0x233f12('X&DN',0x777)],'close':['mute',a0_0x4fadf2(0x2ff,'ER7y')+'p'],'open':[a0_0x4fadf2(0x290,'3rGN'),a0_0x233f12('&K!W',0x5fb)+'oup',a0_0x4fadf2(0x280,'3!]y')+'p'],'fetch':[a0_0x233f12('CM&D',0x5e7),'web',a0_0x4fadf2(0x303,'Y((r'),a0_0x233f12(']148',0x56c),a0_0x233f12('XfIW',0x76d),a0_0x233f12('PuYa',0x59f)],'ping':['p',a0_0x233f12('apq6',0x64d),'latency',a0_0x233f12('BXDV',0x790),'pong','px'],'menu':[a0_0x233f12('HCmg',0x588),a0_0x4fadf2(0x18c,'y9ZI'),a0_0x233f12('@CMH',0x740),'m'],'start':[a0_0x4fadf2(0x239,'XfIW')],'help':['h','info',a0_0x233f12('d0w9',0x73d)],'eval':['ev','evl'],'shell':['sh','bash',a0_0x4fadf2(0x27a,'OQk7'),a0_0x233f12('apq6',0x765)],'restart':[a0_0x4fadf2(0x323,'BhEf'),'rs',a0_0x233f12('A9KO',0x5d8)],'resetwarn':[a0_0x4fadf2(0x298,'n99F'),'dewarn',a0_0x4fadf2(0xda,'PuYa')+'t',a0_0x233f12('E2(g',0x5aa)+'rn','rw',a0_0x233f12('aFHk',0x58c)+'n'],'stickerwm':['wm',a0_0x4fadf2(0x1d7,'A9KO')+'k','stickerm'+a0_0x4fadf2(0x292,'2#Ya'),a0_0x4fadf2(0x30f,'P0*t')+a0_0x4fadf2(0x1cd,'E2(g'),a0_0x233f12('t$nB',0x6a5)+'ame',a0_0x233f12('GXA&',0x573)],'tr':[a0_0x233f12('[k4m',0x68d)+'e','tl',a0_0x233f12('oPJs',0x63a),a0_0x4fadf2(0xf8,'3!]y')],'togif':[a0_0x233f12('BXDV',0x799)],'gpt':[a0_0x233f12('y[bw',0x627),a0_0x233f12('n99F',0x506),'ai'],'gemini':[a0_0x4fadf2(0x2e4,']148')+'i'],'groq':[a0_0x233f12('p2xR',0x55d)],'image':['img',a0_0x4fadf2(0x2c3,'VWUO'),'searchim'+a0_0x4fadf2(0x1bd,'fnXI'),a0_0x233f12('p2xR',0x63e)+'h'],'google':['gsearch',a0_0x233f12('&K!W',0x794)+'arch'],'wiki':[a0_0x233f12('P0*t',0x72a)+'a','wikisear'+'ch','wp'],'lyrics':['lyric',a0_0x233f12('6haR',0x6ca)+'cs',a0_0x4fadf2(0x288,'PuYa')],'movie':['film',a0_0x233f12('n99F',0x659),a0_0x233f12('76hg',0x713)+'o'],'github':['gh',a0_0x4fadf2(0x1ca,'CM&D'),'gitinfo'],'npm':[a0_0x4fadf2(0x320,'BXDV')+a0_0x4fadf2(0x150,'aFHk')],'wallpaper':[a0_0x233f12('d0w9',0x693)+a0_0x233f12('HCmg',0x70b),a0_0x233f12('&SJM',0x757)],'uptime':['up','ut','serverti'+'me','runtime',a0_0x4fadf2(0x273,'&K!W')+'e',a0_0x233f12('BhEf',0x6e7)],'profile':['me',a0_0x233f12('[k4m',0x786)+'e',a0_0x4fadf2(0x2d8,'POD4'),a0_0x233f12('HCmg',0x73a)],'settings':[a0_0x233f12('X&DN',0x51c),a0_0x4fadf2(0xc1,'GXA&')+'g',a0_0x233f12('waaP',0x77c)+'ngs','mysettin'+'gs',a0_0x233f12('1i!u',0x5c1),a0_0x233f12('2#Ya',0x5bc),a0_0x233f12('GXA&',0x625)],'ban':['blacklis'+'t',a0_0x4fadf2(0x22d,'76hg')],'unban':['whitelis'+'t','unbanuse'+'r'],'broadcast':['bc',a0_0x233f12('ER7y',0x6d8)],'block':[a0_0x4fadf2(0xca,'6haR')+'r',a0_0x4fadf2(0x211,'UTL5'),a0_0x233f12('E2(g',0x645)],'unblock':[a0_0x4fadf2(0x104,'X&DN')+a0_0x233f12('oPJs',0x75d),a0_0x233f12('IAVj',0x51b)],'joingc':[a0_0x4fadf2(0x1a2,'HH$!'),a0_0x4fadf2(0x110,'OQk7')+'p'],'leavegc':[a0_0x233f12('X&DN',0x59d),a0_0x4fadf2(0x319,'fnXI')+'up',a0_0x4fadf2(0x201,'fnXI')],'del':['delete','d'],'screenshot':['ss',a0_0x233f12('XmsH',0x6a3)],'retrieve':['vv','xd',a0_0x233f12('qDK#',0x6aa)],'checkid':['id','cekid',a0_0x4fadf2(0x2be,'d0w9')],'fullpp':['pp',a0_0x4fadf2(0x2ad,'XfIW'),'setprofi'+'le',a0_0x233f12('6haR',0x6d1)],'kill':[a0_0x4fadf2(0x191,'aFHk')],'botgc':[a0_0x233f12('fnXI',0x502),a0_0x233f12('VWUO',0x621)+'p',a0_0x233f12('ER7y',0x5b3)+'ps','totalgro'+'up','tg','lg'],'darkgpt':[a0_0x233f12('IAVj',0x6ab),a0_0x4fadf2(0x93,'A9KO')],'toghibli':['ghibli'],'clearchat':[a0_0x233f12('6haR',0x626),a0_0x4fadf2(0x19f,'y9ZI')],'pin':[a0_0x233f12('6V7Q',0x5f6),'unpin'],'oadmin':[a0_0x4fadf2(0x177,'ER7y')],'prefix':[a0_0x4fadf2(0x27d,'SxZM')+'x'],'getcmd':[a0_0x233f12('fnXI',0x771)],'telesticker':['ts'],'autoview':[a0_0x4fadf2(0x1ad,'UTL5')+a0_0x233f12('y[bw',0x619),a0_0x4fadf2(0x13d,'UTL5'),a0_0x233f12('&SJM',0x540)+'us',a0_0x233f12('E2(g',0x6ec)+'ew'],'anticall':[a0_0x4fadf2(0x15d,'&SJM'),'nocall',a0_0x233f12('POD4',0x61b)+'k'],'antidelete':[a0_0x4fadf2(0x244,'p2xR'),a0_0x233f12('BhEf',0x523),'savedel',a0_0x4fadf2(0x21d,'HCmg')+a0_0x4fadf2(0x27e,'BXDV')],'antiedit':[a0_0x4fadf2(0xce,'SxZM'),a0_0x233f12('VWUO',0x658),a0_0x233f12('ER7y',0x682)+'t','edittrac'+'k'],'antiviewonce':[a0_0x4fadf2(0x123,'&SJM'),'vo','antionce',a0_0x233f12('YRdA',0x5b1),a0_0x4fadf2(0x114,'76hg')+a0_0x233f12(']148',0x544)],'autoreact':['ar'],'autolike':[a0_0x233f12('VWUO',0x507),a0_0x233f12('p2xR',0x6f0)+'ke',a0_0x4fadf2(0x212,'A9KO')],'autoread':[a0_0x4fadf2(0x2dc,'A9KO'),a0_0x233f12('HvW%',0x527),'autoblue',a0_0x233f12('XmsH',0x6c7)],'autobio':[a0_0x4fadf2(0x2ca,'HCmg'),a0_0x233f12('t$nB',0x5e3),a0_0x233f12('VWUO',0x5c5)+'o'],'stealth':[a0_0x233f12('y9ZI',0x511),'invisibl'+'e','stealthm'+'ode',a0_0x233f12('oPJs',0x6bb)],'multiprefix':[a0_0x233f12('XmsH',0x753),a0_0x4fadf2(0x256,'n99F')+'f','allprefi'+'x',a0_0x4fadf2(0x27f,'CM&D')+'x'],'antitag':[a0_0x4fadf2(0x1d4,'BXDV'),a0_0x233f12('dq7q',0x56e),a0_0x4fadf2(0x181,']148')+'ct',a0_0x4fadf2(0xc0,'XfIW')],'antiforeign':[a0_0x233f12('1i!u',0x5df),a0_0x233f12('GXA&',0x748),a0_0x4fadf2(0x213,']148')+a0_0x233f12('t$nB',0x584),a0_0x4fadf2(0x313,'76hg')+a0_0x4fadf2(0x328,'HvW%')],'gcpresence':[a0_0x4fadf2(0x20f,'76hg'),'groupsta'+a0_0x4fadf2(0xcc,'@CMH'),a0_0x233f12('oPJs',0x6fe)+a0_0x4fadf2(0x12d,'HCmg'),a0_0x4fadf2(0x19e,'fnXI')],'chatbotpm':[a0_0x233f12('YRdA',0x530),a0_0x233f12('XmsH',0x709),a0_0x4fadf2(0x23e,'&K!W'),a0_0x4fadf2(0x2ab,'y9ZI')],'autoai':[a0_0x4fadf2(0x2c1,'HCmg'),a0_0x4fadf2(0x218,'&SJM'),a0_0x4fadf2(0x159,'dq7q'),a0_0x4fadf2(0xae,'waaP')+'d'],'presence':[a0_0x4fadf2(0x2b9,'XmsH'),a0_0x233f12('BhEf',0x6d4)+'atus',a0_0x4fadf2(0x237,'YRdA')+'s','setonlin'+'e'],'reaction':['setemoji',a0_0x233f12('XmsH',0x715)+'i',a0_0x233f12('6haR',0x5fa)+a0_0x4fadf2(0x9a,'X&DN'),'reactemo'+'ji'],'stats':[a0_0x233f12('E2(g',0x73c),a0_0x4fadf2(0x153,'y9ZI'),a0_0x233f12('3rGN',0x6b6),'statisti'+'cs',a0_0x4fadf2(0x12f,'Of7K')],'messageprivacy':[a0_0x233f12('d0w9',0x702)+'cy'],'addsudo':[a0_0x4fadf2(0xc3,'aFHk')],'delsudo':[a0_0x4fadf2(0x275,'XfIW')],'promoteall':[a0_0x4fadf2(0x32b,'ER7y')],'demoteall':[a0_0x4fadf2(0x317,'ER7y')],'xreact':['rch'],'listonline':[a0_0x233f12('Y((r',0x5c0)+'e',a0_0x4fadf2(0xd7,'UTL5')+a0_0x233f12('apq6',0x681),a0_0x233f12('y[bw',0x613)+'mbers'],'listactive':[a0_0x4fadf2(0x221,'3!]y')+'st','aet',a0_0x233f12('y[bw',0x5f4)+a0_0x4fadf2(0x21f,'fnXI'),'topactiv'+'e','active'],'liststicker':['sl',a0_0x233f12('X&DN',0x54e)+a0_0x4fadf2(0x2fc,'2#Ya'),a0_0x4fadf2(0x1dc,'YRdA'),'stickerl'+a0_0x233f12('p2xR',0x769),'stickerc'+a0_0x233f12('OQk7',0x52d)],'antilinkgc':[a0_0x233f12('1i!u',0x66b)+'c',a0_0x233f12('PuYa',0x6d5),'blocklin'+a0_0x4fadf2(0x204,'VWUO'),a0_0x4fadf2(0x169,'p2xR')+'nk'],'approve':['approvea'+'ll'],'warncount':['wc'],'setwarncount':[a0_0x4fadf2(0xd0,'XfIW'),a0_0x233f12('oPJs',0x6e2),a0_0x4fadf2(0x1b5,'h@[v')+'t'],'mode':[a0_0x4fadf2(0x1ec,'waaP'),a0_0x4fadf2(0x230,'fnXI')],'device':[a0_0x4fadf2(0x1c9,'t$nB')+'e',a0_0x233f12('SxZM',0x6b8)+'de',a0_0x233f12('waaP',0x61e),'devicese'+'t',a0_0x233f12('n99F',0x6f8)+a0_0x233f12('&SJM',0x631)],'upx':[a0_0x233f12('A9KO',0x660),a0_0x233f12('76hg',0x72b)+a0_0x4fadf2(0x315,'apq6')],'upload':[a0_0x4fadf2(0x207,'POD4'),a0_0x4fadf2(0x2ba,'[k4m'),a0_0x4fadf2(0xe0,'6haR'),a0_0x233f12('PuYa',0x55c)],'remini':['hd',a0_0x4fadf2(0x2da,'n99F'),a0_0x4fadf2(0x2bc,'1i!u')+'e',a0_0x233f12('y9ZI',0x555),a0_0x233f12('PuYa',0x72f),a0_0x233f12('76hg',0x52a)],'base64':[a0_0x233f12('SxZM',0x71e),a0_0x4fadf2(0x2e1,'BhEf'),'encode64',a0_0x4fadf2(0xfd,'d0w9'),a0_0x4fadf2(0x22b,'t$nB'),a0_0x233f12('IAVj',0x553)+'64',a0_0x233f12('UTL5',0x711),a0_0x4fadf2(0x12b,'XfIW')+'e'],'ngc':[a0_0x4fadf2(0x94,'VWUO'),a0_0x4fadf2(0x122,'A9KO')+a0_0x233f12('p2xR',0x54f),'creategc','newgroup',a0_0x4fadf2(0x125,'qDK#')+a0_0x4fadf2(0x30e,'HH$!')],'ginfo':[a0_0x4fadf2(0x182,'qDK#')+'o',a0_0x233f12('SxZM',0x751),'groupmet'+'a','gmetadat'+'a','gcmeta'],'wabot':[a0_0x4fadf2(0x294,'X&DN'),a0_0x233f12('waaP',0x795),a0_0x233f12('&K!W',0x772),'addwhats'+a0_0x233f12('XmsH',0x54a)],'disappearing':[a0_0x4fadf2(0x246,'n99F')+'r',a0_0x4fadf2(0x262,'SxZM'),a0_0x4fadf2(0x252,'XfIW'),a0_0x4fadf2(0x144,'y9ZI'),a0_0x4fadf2(0x147,'POD4'),a0_0x233f12('n99F',0x5bf)+'l',a0_0x4fadf2(0x2c2,'A9KO'),a0_0x233f12('VWUO',0x671)],'setwelcome':[a0_0x233f12('UTL5',0x595)+'sg','customwe'+'lcome',a0_0x233f12('d0w9',0x591)+a0_0x233f12('[k4m',0x760)],'setgoodbye':[a0_0x4fadf2(0x14a,'3rGN')+'sg',a0_0x4fadf2(0x158,'@CMH')+a0_0x233f12('IAVj',0x690),a0_0x4fadf2(0x109,'y9ZI')+a0_0x4fadf2(0xdc,'IAVj')],'blockgc':[a0_0x233f12('3rGN',0x76b),a0_0x233f12('aFHk',0x675)+'c',a0_0x233f12('y[bw',0x6f2)],'unblockgc':['ungc',a0_0x233f12('6haR',0x5dd),a0_0x4fadf2(0x15b,'Y((r')+a0_0x4fadf2(0x1ea,'[k4m')],'blockedgcs':[a0_0x233f12('POD4',0x53e)+a0_0x4fadf2(0x1ac,'dq7q'),'bannedgc'+'s','blockedg'+a0_0x233f12('y[bw',0x65b)],'trustlink':['addtrust'+a0_0x4fadf2(0x1c2,'BXDV'),a0_0x4fadf2(0xb3,'OQk7')+'k','whitelis'+a0_0x233f12('3rGN',0x643)],'untrustlink':['removetr'+'ustedlin'+'k','disallow'+'link','unwhitel'+a0_0x233f12('apq6',0x69d)],'trustlist':[a0_0x4fadf2(0x2a7,'CM&D')+'ted',a0_0x233f12('p2xR',0x58b)+a0_0x4fadf2(0x267,'ER7y'),a0_0x4fadf2(0x1c0,'POD4')+a0_0x4fadf2(0x1ce,'HvW%')],'crm':[a0_0x4fadf2(0x231,'aFHk'),a0_0x4fadf2(0x22f,'E2(g'),a0_0x233f12('OQk7',0x5ff)],'run':[a0_0x4fadf2(0xad,'&K!W'),a0_0x233f12('ER7y',0x651),a0_0x4fadf2(0x160,'UTL5'),a0_0x233f12('aFHk',0x533)],'vupdate':[a0_0x233f12('p2xR',0x5ef),a0_0x233f12('X&DN',0x612),a0_0x233f12('SxZM',0x6ad)+'te',a0_0x233f12('ER7y',0x54c)+'e'],'cloneweb':[a0_0x233f12('E2(g',0x707),a0_0x233f12('6haR',0x560),'getsourc'+'e'],'crm-snip':[a0_0x233f12('6haR',0x79d),a0_0x233f12('6V7Q',0x69e),'csnip'],'crm-cmd':['crmcmd',a0_0x4fadf2(0x1f9,'dq7q'),a0_0x4fadf2(0x164,'HCmg')],'addcmd':[a0_0x233f12('n99F',0x701),a0_0x233f12('HvW%',0x6b9),'createcm'+'d'],'delcmd':[a0_0x4fadf2(0x24a,'ER7y')+'nd','rmcmd',a0_0x233f12('XmsH',0x583)+'d'],'setmention':['sm',a0_0x233f12('BhEf',0x62f)],'gpp':[a0_0x4fadf2(0x1a5,'Of7K'),a0_0x233f12('HH$!',0x5b0)+'pp',a0_0x4fadf2(0x18e,'POD4')+'file',a0_0x233f12('qDK#',0x679)+'e',a0_0x233f12('UTL5',0x6c0)+'p',a0_0x233f12('VWUO',0x585),a0_0x4fadf2(0x9f,'A9KO'),a0_0x4fadf2(0x124,'HH$!')+'to','setgroup'+a0_0x4fadf2(0x106,'2#Ya'),a0_0x233f12('E2(g',0x669),a0_0x233f12('ER7y',0x5b9),a0_0x4fadf2(0x291,'HvW%'),a0_0x233f12('P0*t',0x6df)+a0_0x4fadf2(0x26c,'oPJs')],'xreport':[a0_0x4fadf2(0x187,'n99F'),a0_0x4fadf2(0xb7,'POD4')+'am',a0_0x233f12('6V7Q',0x797)+a0_0x233f12('HCmg',0x56a)],'updatebails':['ub',a0_0x4fadf2(0x180,'CM&D')+'ileys','reinstal'+'l',a0_0x4fadf2(0x2bb,'t$nB')],'gcname':['changena'+'me',a0_0x4fadf2(0x186,'6V7Q')+a0_0x4fadf2(0x1c8,'y9ZI'),a0_0x233f12('p2xR',0x6f5)+'e',a0_0x4fadf2(0x138,'Y((r')+'me','renamegc',a0_0x233f12('[k4m',0x55b)+'e',a0_0x4fadf2(0x2f3,'A9KO'),a0_0x4fadf2(0x15f,'ER7y')+'oup',a0_0x233f12('3!]y',0x65d)]};function a0_0x4fadf2(_0x1c4ce2,_0xa29780){return a0_0x4253(_0x1c4ce2- -0x103,_0xa29780);}export const COMMAND_RENAMES=Object[a0_0x233f12('t$nB',0x699)]({'fullmenu':a0_0x233f12('waaP',0x6d0)+'ist','groupmenu':a0_0x233f12('ER7y',0x70d),'ownermenu':'owner','settingsmenu':'configur'+'ation','aimenu':'intellig'+a0_0x4fadf2(0x2b6,'E2(g'),'downloadmenu':'download'+'s','generalmenu':a0_0x233f12('apq6',0x734),'utilsmenu':a0_0x233f12('y9ZI',0x5d7)+'s','privacymenu':'privacyc'+a0_0x4fadf2(0x1d6,'76hg'),'devmenu':a0_0x4fadf2(0xe2,'n99F')+'r','animemenu':a0_0x233f12('[k4m',0x71c),'gamesmenu':a0_0x4fadf2(0x31a,'&SJM')+'s','editingmenu':a0_0x233f12('&K!W',0x570),'sportsmenu':'sports','reactionsmenu':'reaction'+'s','nsfwmenu':'adult','logomenu':a0_0x233f12('VWUO',0x678),'effectsmenu':a0_0x4fadf2(0x276,'aFHk'),'herokumenu':'hosting','yt':a0_0x4fadf2(0x10f,'waaP'),'yts':a0_0x4fadf2(0x127,'1i!u')+a0_0x4fadf2(0x2ce,'X&DN'),'ytmp3':a0_0x4fadf2(0x210,'h@[v')+a0_0x4fadf2(0x2f9,'VWUO'),'ytmp4':a0_0x4fadf2(0x157,'XmsH')+'ideo','tikdl':a0_0x233f12(']148',0x68e),'igdl':a0_0x233f12('n99F',0x75b)+'m','fbdl':a0_0x233f12('fnXI',0x61a),'twtdl':'xdownloa'+'d','google':'websearc'+'h','wiki':a0_0x4fadf2(0x13e,'d0w9')+'a','movie':'movieinf'+'o','gpt':a0_0x233f12('VWUO',0x513),'image':a0_0x233f12('IAVj',0x756)+'rch','npm':'packagei'+'nfo','settings':a0_0x4fadf2(0xa3,'HCmg')+a0_0x4fadf2(0x13b,'y[bw'),'remove':a0_0x4fadf2(0x2ed,'POD4'),'link':'grouplin'+'k','tomp3':a0_0x233f12('qDK#',0x74b)});const LEGACY_ALIASES=Object[a0_0x4fadf2(0x2d7,'POD4')]({'youtube':['yt',a0_0x233f12('3!]y',0x599),a0_0x4fadf2(0xcd,'p2xR')],'youtubesearch':[a0_0x4fadf2(0x29a,'1i!u'),a0_0x233f12('d0w9',0x68b),a0_0x4fadf2(0x2e5,'&K!W'),'yttitle',a0_0x4fadf2(0x179,'3!]y')],'youtubeaudio':[a0_0x233f12('6V7Q',0x597),a0_0x233f12('BhEf',0x6cc),a0_0x233f12('PuYa',0x630),a0_0x233f12('CM&D',0x58a)+'p3',a0_0x4fadf2(0xab,'HCmg'),a0_0x4fadf2(0x260,'[k4m')],'youtubevideo':[a0_0x233f12('SxZM',0x736),a0_0x4fadf2(0x21b,'2#Ya'),a0_0x233f12('BXDV',0x6f9)+a0_0x4fadf2(0x116,'BhEf'),a0_0x4fadf2(0x28f,'OQk7'),'ytmp4dl'],'tiktok':['tikdl',a0_0x233f12('XmsH',0x567),'tt',a0_0x233f12(']148',0x668),a0_0x4fadf2(0xe5,'PuYa')+'d'],'instagram':[a0_0x4fadf2(0x1de,'PuYa'),'ig','insta',a0_0x233f12('PuYa',0x774),'igdownlo'+'ad'],'facebook':[a0_0x4fadf2(0x32d,'p2xR'),'fb',a0_0x233f12('3rGN',0x656),'fbdownlo'+'ad',a0_0x4fadf2(0xd8,'Of7K')],'xdownload':[a0_0x233f12('fnXI',0x5a0),a0_0x4fadf2(0xa5,'76hg'),'tw',a0_0x4fadf2(0x1d0,'ER7y'),'xvideo','tweet',a0_0x233f12('2#Ya',0x53d),'x'],'websearch':[a0_0x4fadf2(0x152,'Y((r'),a0_0x233f12('p2xR',0x5ee),'googlese'+'arch'],'wikipedia':[a0_0x4fadf2(0x149,'VWUO'),a0_0x233f12('qDK#',0x5e0)+'ch','wp'],'movieinfo':[a0_0x233f12('3rGN',0x68f),a0_0x4fadf2(0x13a,'CM&D'),a0_0x4fadf2(0xf3,'A9KO')],'imagesearch':['image',a0_0x4fadf2(0xbe,'CM&D'),a0_0x4fadf2(0x26c,'oPJs'),'searchim'+a0_0x4fadf2(0x253,'t$nB'),a0_0x4fadf2(0xf4,'dq7q')+'h'],'packageinfo':['npm',a0_0x4fadf2(0x17f,'HvW%')+'age'],'grouplink':[a0_0x4fadf2(0x2d9,'3rGN'),'inviteli'+'nk',a0_0x233f12('PuYa',0x4fd),a0_0x4fadf2(0x167,'@CMH'),a0_0x4fadf2(0x18a,'6haR'),a0_0x4fadf2(0x30b,'OQk7')+'p'],'telegramsticker':[a0_0x4fadf2(0x1fb,'X&DN')+a0_0x4fadf2(0x270,'aFHk'),'ts']}),CATEGORY_DIRECTORY_KEYS=Object[a0_0x233f12('waaP',0x791)]({'Community':a0_0x4fadf2(0x2e7,'HvW%')+'y','Admin':a0_0x233f12('UTL5',0x62a),'Settings':a0_0x233f12('aFHk',0x57c),'Cognitive':a0_0x4fadf2(0x14b,'Of7K')+'e','Internet':a0_0x4fadf2(0x17e,'Of7K'),'System':'System','Toolkit':a0_0x233f12('dq7q',0x706),'Vault':a0_0x233f12('SxZM',0x5ba),'Developer':a0_0x4fadf2(0x2de,'y[bw')+'r','Media':a0_0x233f12('HH$!',0x73f),'Games':a0_0x233f12('Y((r',0x67f),'Sports':a0_0x233f12('HH$!',0x700),'Automation':a0_0x4fadf2(0x2ac,'GXA&')+'on','Adult':'Adult'});export const commands={};export const aliases={};export const commandCategories={};export const commandDescriptions={};function a0_0x233f12(_0xe74515,_0x446279){return a0_0x4253(_0x446279-0x368,_0xe74515);}export let totalCommands=-0xa*0x3d2+-0x24fb+0x13*0x3f5;function registerCommand(_0xa54c29,_0x196fb0,_0x136e4d={},_0x5346bd=a0_0x4fadf2(0x15c,'3rGN')){if(!_0xa54c29||typeof _0x196fb0!=='function')return;function _0x124f14(_0x567b21,_0x35cc1b){return a0_0x4fadf2(_0x35cc1b-0x45e,_0x567b21);}const _0x22be3e=COMMAND_RENAMES[_0xa54c29]||_0xa54c29,_0x5ca8aa=String(_0x5346bd)[_0x56683d('d0w9',0x2d1)+_0x56683d('@CMH',0x3d2)]()===_0x124f14('1i!u',0x573)||String(_0x136e4d[_0x124f14('XmsH',0x74c)+'Category']||'')[_0x56683d('CM&D',0x1ea)]()[_0x56683d('[k4m',0x43d)+_0x124f14(']148',0x544)]()==='adult\x20me'+'nu';if(commands[_0x22be3e]){if(_0x5ca8aa||_0x136e4d['__addCat'+_0x56683d('E2(g',0x207)+_0x124f14('6haR',0x643)]===!![]){const _0x3761e5=_0x5ca8aa?_0x56683d('X&DN',0x3f0):_0x5346bd,_0x27c359=commandCategories[_0x3761e5]||(commandCategories[_0x3761e5]=[]);if(!_0x27c359[_0x124f14('y9ZI',0x5a1)](_0x22be3e))_0x27c359['push'](_0x22be3e);if(_0x5ca8aa){const _0x167738=commandCategories[_0x56683d('PuYa',0x25e)+'nu']||(commandCategories[_0x56683d('P0*t',0x46a)+'nu']=[]);if(!_0x167738[_0x56683d('YRdA',0x2e4)](_0x22be3e))_0x167738[_0x56683d('VWUO',0x398)](_0x22be3e);}}return;}const _0x116236=new Set(['dev',_0x124f14('BXDV',0x768),'develope'+'r',_0x56683d('n99F',0x462),_0x124f14('3!]y',0x6b8),'eval',_0x124f14('PuYa',0x701),_0x56683d('CM&D',0x235),'encrypt',_0x124f14('@CMH',0x54a),'run-js',_0x56683d('HCmg',0x317),'run-c',_0x56683d('A9KO',0x32f),'carbon','cw',_0x56683d('CM&D',0x3d7)]),_0x2bedf1=_0x116236['has'](String(_0x22be3e)[_0x56683d('1i!u',0x3bb)+_0x56683d('p2xR',0x26a)]())||_0x116236[_0x56683d('GXA&',0x267)](String(_0xa54c29)[_0x124f14('&K!W',0x642)+_0x56683d('UTL5',0x2e1)]()),_0x511981=async _0x3242d0=>{if(_0x2bedf1)return developerGuard(_0x3242d0,()=>_0x196fb0(_0x3242d0));return _0x196fb0(_0x3242d0);};commands[_0x22be3e]=_0x511981,totalCommands++;const _0x57a686=commandCategories[_0x5346bd]||(commandCategories[_0x5346bd]=[]);_0x57a686[_0x124f14(']148',0x52d)](_0x22be3e);const _0x5e9819=String(_0x136e4d['__legacy'+'Category']||'')['trim']();if(_0x5e9819&&_0x5e9819!==_0x5346bd){const _0x170198=commandCategories[_0x5e9819]||(commandCategories[_0x5e9819]=[]);_0x170198['push'](_0x22be3e);}function _0x56683d(_0x50651c,_0x32dadf){return a0_0x4fadf2(_0x32dadf-0x14c,_0x50651c);}commandDescriptions[_0x22be3e]=String(_0x136e4d[_0x124f14('waaP',0x601)+_0x124f14('ER7y',0x762)]||'')[_0x56683d('h@[v',0x259)]();const _0x53eb86=[..._0x22be3e!==_0xa54c29?[_0xa54c29]:[],..._0x136e4d[_0x124f14('Of7K',0x5bc)]||[],..._0x136e4d['alias']||[],...EXTRA_ALIASES[_0xa54c29]||[],...EXTRA_ALIASES[_0x22be3e]||[],...LEGACY_ALIASES[_0x22be3e]||[]];for(const _0x36ffb4 of _0x53eb86){const _0x4460b2=String(_0x36ffb4||'')[_0x124f14('3rGN',0x6a6)]()['toLowerC'+_0x124f14(']148',0x544)]();if(!_0x4460b2||_0x4460b2===_0x22be3e||commands[_0x4460b2]||aliases[_0x4460b2])continue;aliases[_0x4460b2]=_0x22be3e;}}export const commandsReady=((async()=>{function _0xf96308(_0x375e8c,_0x2b9863){return a0_0x233f12(_0x375e8c,_0x2b9863- -0x37);}const _0x49b881=[a0_0x2118ab[_0xf96308('E2(g',0x72a)](__dirname,'..',_0xf96308('fnXI',0x671)),a0_0x2118ab['join'](__dirname,'..',_0x3e4498(0x54,'1i!u')),a0_0x2118ab[_0xf96308('HCmg',0x59c)](__dirname,'..',_0x3e4498(0x2f,'PuYa')),a0_0x2118ab[_0x3e4498(0xd5,'UTL5')](__dirname,'..',_0xf96308('h@[v',0x707),_0xf96308('1i!u',0x62c))],_0x37d611=_0x49b881[_0x3e4498(0xb4,'YRdA')](_0xd3d4d3=>a0_0x2911e0['existsSy'+'nc'](_0xd3d4d3));if(!_0x37d611){console['log'](_0x3e4498(-0x2c,'76hg')+_0xf96308('&K!W',0x523)+_0x3e4498(0x182,'A9KO'));return;}const _0x379403=[];function _0x4001f6(_0x1f9119){function _0x5884cd(_0x26f401,_0x57ab7d){return _0x3e4498(_0x57ab7d-0x38,_0x26f401);}function _0x35d61c(_0x143852,_0x17a66f){return _0x3e4498(_0x17a66f-0x66c,_0x143852);}const _0x42be49=a0_0x2911e0[_0x35d61c('oPJs',0x610)+_0x5884cd('HH$!',0x41)](_0x1f9119)[_0x35d61c('@CMH',0x703)]((_0x3a4091,_0x1b072e)=>_0x3a4091[_0x35d61c('@CMH',0x5aa)+_0x35d61c('3rGN',0x67a)](_0x1b072e));for(const _0x5ab11b of _0x42be49){const _0x53b993=a0_0x2118ab[_0x5884cd('aFHk',0x1cc)](_0x1f9119,_0x5ab11b),_0x5ba370=a0_0x2911e0[_0x35d61c('A9KO',0x565)](_0x53b993);if(_0x5ba370[_0x5884cd('1i!u',-0xab)+'ory']())_0x4001f6(_0x53b993);else{if(_0x5ab11b[_0x5884cd('3rGN',0x18)]('.js'))_0x379403[_0x5884cd('y9ZI',-0x6b)](_0x53b993);}}}_0x4001f6(_0x37d611);const _0x178d18=a0_0x2118ab[_0xf96308('fnXI',0x6e9)](__dirname,'..','commands'+'-order.j'+_0xf96308('h@[v',0x576));let _0x57c3ed=new Map();function _0x3e4498(_0x1e9cb5,_0x1e26a9){return a0_0x233f12(_0x1e26a9,_0x1e9cb5- -0x608);}try{const _0x1f66d=JSON['parse'](a0_0x2911e0[_0xf96308('6haR',0x756)+_0xf96308('waaP',0x691)](_0x178d18,_0x3e4498(-0xd6,'y[bw')));_0x57c3ed=new Map(_0x1f66d[_0x3e4498(-0x32,'UTL5')]((_0x57eb6d,_0x4f4648)=>[_0x57eb6d,_0x4f4648]));}catch{}_0x379403[_0x3e4498(0x15,'HCmg')]((_0x287798,_0x96fff1)=>{const _0x1d97c7=a0_0x2118ab[_0x3386e3('BXDV',-0x14f)](_0x37d611,_0x287798)[_0x3386e3('t$nB',-0x153)](a0_0x2118ab[_0x306879(0x698,'GXA&')])[_0x3386e3('fnXI',0x1)]('/');function _0x3386e3(_0x58269d,_0xf3bbdf){return _0x3e4498(_0xf3bbdf- -0x117,_0x58269d);}const _0x22bee1=a0_0x2118ab[_0x3386e3('XmsH',-0xb2)](_0x37d611,_0x96fff1)[_0x306879(0x759,'oPJs')](a0_0x2118ab[_0x306879(0x771,'XfIW')])[_0x306879(0x638,'A9KO')]('/');function _0x306879(_0x2fc085,_0x4db164){return _0x3e4498(_0x2fc085-0x5de,_0x4db164);}const _0x349725=_0x57c3ed[_0x3386e3('t$nB',0x2b)](_0x1d97c7)?_0x57c3ed[_0x3386e3('BhEf',-0x113)](_0x1d97c7):Number[_0x3386e3('Of7K',-0x1fb)+_0x3386e3('qDK#',-0xcb)],_0x427ddd=_0x57c3ed['has'](_0x22bee1)?_0x57c3ed[_0x306879(0x6c5,'76hg')](_0x22bee1):Number['MAX_SAFE'+_0x3386e3('2#Ya',-0xf6)];return _0x349725-_0x427ddd||_0x1d97c7['localeCo'+'mpare'](_0x22bee1);});for(const _0x28d741 of _0x379403){const _0x53dce9=a0_0x2118ab['basename'](_0x28d741);try{const _0x55a841=await import(pathToFileURL(_0x28d741)['href']),_0x386461=_0x55a841['default']||_0x55a841,_0x1c320d=a0_0x2118ab[_0x3e4498(0xc7,'apq6')](_0x37d611,a0_0x2118ab[_0x3e4498(0x14c,'GXA&')](_0x28d741))['split'](a0_0x2118ab[_0x3e4498(0x42,'&K!W')])[_0x3e4498(0xa8,'dq7q')](Boolean),_0x3c7eee=_0x1c320d[0x3e6*0x1+0x29*-0x25+0x207]||'System',_0x36ad1a=Object[_0xf96308('t$nB',0x70a)](CATEGORY_DIRECTORY_KEYS)[_0xf96308('GXA&',0x52d)](_0x595f17=>_0x595f17[_0xf96308('POD4',0x683)+'ase']()===_0x3c7eee[_0xf96308('p2xR',0x739)+'ase']())||_0x3c7eee,_0x51e7f2=_0x1c320d[0x15c1*0x1+-0x3c0+-0x1200]||'',_0x120226=_0x36ad1a==='Admin'?_0x51e7f2===_0xf96308('oPJs',0x4cc)?_0x3e4498(-0xfb,'E2(g')+'r':_0x3e4498(-0x27,'aFHk'):CATEGORY_DIRECTORY_KEYS[_0x36ad1a]||_0x36ad1a;if(Array[_0xf96308('oPJs',0x64d)](_0x386461))for(const _0x3e2d12 of _0x386461){if(_0x3e2d12?.[_0x3e4498(-0x33,'GXA&')]&&typeof _0x3e2d12[_0x3e4498(0x40,'XfIW')]===_0xf96308('p2xR',0x61c))registerCommand(_0x3e2d12['name'],_0x3e2d12[_0xf96308('6V7Q',0x4d5)],_0x3e2d12,_0x120226);}else{if(typeof _0x386461===_0xf96308('&SJM',0x758))registerCommand(a0_0x2118ab[_0xf96308('HH$!',0x64e)](_0x53dce9,_0xf96308('UTL5',0x72f)),_0x386461,{},_0x120226);else _0x386461?.['name']&&typeof _0x386461[_0xf96308('&K!W',0x748)]===_0x3e4498(0x0,'A9KO')&&registerCommand(_0x386461['name'],_0x386461[_0x3e4498(0xbe,']148')],_0x386461,_0x120226);}}catch(_0xae14db){console[_0xf96308('d0w9',0x5ca)](_0xf96308('HH$!',0x65a)+'o\x20load\x20p'+'lugin\x20'+_0x53dce9+':',_0xae14db[_0x3e4498(0x173,'CM&D')]);}}const _0x4bea5c=a0_0x2118ab[_0xf96308('&SJM',0x717)](__dirname,'..','features');if(_0x37d611!==_0x4bea5c&&a0_0x2911e0['existsSy'+'nc'](_0x4bea5c)){const _0x34c7cc={'adult':'Adult','ai':'Cognitiv'+'e','anime':_0x3e4498(0x184,'76hg'),'developer':'Develope'+'r','downloads':'Internet','editing':_0xf96308('PuYa',0x580),'general':'System','games':_0x3e4498(0xde,'d0w9'),'group':_0xf96308('76hg',0x6c0)+'y','owner':_0xf96308('6V7Q',0x52f),'privacy':_0xf96308('GXA&',0x512),'reactions':_0x3e4498(-0x9b,'@CMH')+'on','search':_0xf96308('BhEf',0x53e),'settings':_0x3e4498(0x6f,'SxZM'),'sports':'Sports','tools':_0x3e4498(-0x22,'BhEf'),'Internet':_0xf96308('[k4m',0x59a)};for(const [_0x4db526,_0x501ea0]of Object['entries'](_0x34c7cc)){const _0x19c4bb=a0_0x2118ab['join'](_0x4bea5c,_0x4db526);if(!a0_0x2911e0[_0x3e4498(0x14,'@CMH')+'nc'](_0x19c4bb)||!a0_0x2911e0[_0x3e4498(-0xcc,'UTL5')](_0x19c4bb)[_0xf96308('SxZM',0x521)+'ory']())continue;const _0x42246d=a0_0x2911e0[_0x3e4498(-0x104,'6haR')+_0xf96308('2#Ya',0x649)](_0x19c4bb)[_0x3e4498(0x117,'Of7K')](_0xb87f03=>_0xb87f03[_0x3e4498(-0x6c,'YRdA')](_0xf96308('E2(g',0x54b)))['sort']((_0x428140,_0x4ff356)=>_0x428140[_0x3e4498(-0x66,'BXDV')+_0xf96308('3!]y',0x639)](_0x4ff356));for(const _0x5a1a3f of _0x42246d){const _0xd3a194=a0_0x2118ab[_0xf96308('HvW%',0x511)](_0x19c4bb,_0x5a1a3f);try{const _0x24559e=await import(pathToFileURL(_0xd3a194)[_0xf96308('@CMH',0x716)]),_0x3c74cb=_0x24559e['default']||_0x24559e,_0x3572bf=_0x14126d=>{function _0x90bb6c(_0x56c8f1,_0x5998d2){return _0xf96308(_0x5998d2,_0x56c8f1- -0xed);}function _0x40fd46(_0x5506d5,_0x49e4a0){return _0xf96308(_0x5506d5,_0x49e4a0-0x50);}_0x14126d?.[_0x40fd46('1i!u',0x530)]&&typeof _0x14126d[_0x40fd46('POD4',0x6c0)]==='function'&&registerCommand(_0x14126d[_0x40fd46('X&DN',0x55a)],_0x14126d[_0x40fd46('P0*t',0x77c)],{..._0x14126d,'__addCategoryOnDuplicate':!![]},_0x501ea0);};if(Array['isArray'](_0x3c74cb))_0x3c74cb[_0x3e4498(0xe5,'3!]y')](_0x3572bf);else{if(typeof _0x3c74cb==='function')registerCommand(a0_0x2118ab['basename'](_0x5a1a3f,_0xf96308('PuYa',0x605)),_0x3c74cb,{'__addCategoryOnDuplicate':!![]},_0x501ea0);else _0x3572bf(_0x3c74cb);}}catch(_0x1e0d94){console[_0x3e4498(0x152,'dq7q')]('Failed\x20t'+_0x3e4498(-0x92,'3!]y')+_0xf96308('BXDV',0x567)+_0xf96308('[k4m',0x735)+_0x4db526+'/'+_0x5a1a3f+':',_0x1e0d94[_0xf96308('Of7K',0x692)]);}}}}console['log'](_0x3e4498(-0xf3,'YRdA')+_0xf96308('qDK#',0x596)+_0xf96308('YRdA',0x701)+totalCommands+(_0xf96308('UTL5',0x6cd)+'commands'+'.'));for(const _0x551d1c of Object[_0xf96308('VWUO',0x746)](commands))delete aliases[_0x551d1c];for(const _0x52403e of Object[_0xf96308('YRdA',0x763)](commandCategories))_0x52403e[_0x3e4498(-0x108,'dq7q')]((_0x393109,_0x4ffea6)=>_0x393109[_0x3e4498(-0x3a,'HH$!')+_0xf96308('t$nB',0x72b)](_0x4ffea6));})());
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath, pathToFileURL } from 'url';
+import { dirname } from 'path';
+import { developerGuard } from '../libraries/developerAccess.js';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+const EXTRA_ALIASES = {
+  fbdl: ['fb', 'facebook', 'fbvideo', 'fbdownload', 'facedown'],
+  igdl: ['ig', 'instagram', 'insta', 'igvideo', 'igdownload'],
+  tomp3: ['vid2audio', 'audio', 'videotoaudio', '2audio', 'toaudio'],
+  tikdl: ['tiktok', 'tik', 'tt', 'ttdl', 'tiktokvid'],
+  tikaudio: ['tikmp3', 'tiktokmp3', 'tikmusic'],
+  twtdl: ['twitter', 'tw', 'xdl', 'xvideo', 'tweet', 'twdl', 'x'],
+  ytmp3: ['ytaudio', 'ytmusic', 'youtubemp3', 'ytm3', 'yta'],
+  ytmp4: ['ytvideo', 'youtubevideo', 'ytv', 'ytmp4dl'],
+  yt: ['youtube', 'ytdl', 'ytdown'],
+  yts: ['ytsearch', 'ytsrch', 'yttitle', 'search', 'youtubesearch'],
+  play: ['ply', 'playy', 'pl', 'music'],
+  video: ['vid', 'videodl'],
+  alldl: ['anylink', 'universaldl'],
+  igstory: ['instastory'],
+  spotify: ['spotifydl', 'spoti', 'spt', 'spotifysong'],
+  soundcloud: ['scdl', 'sc', 'soundclouddl'],
+  pinterest: ['pinterestimg', 'pindl', 'pint'],
+  mediafire: ['mf', 'mfiredl', 'medfire'],
+  gitclone: ['gclone', 'gitdown', 'clonegit'],
+  capcut: ['cap', 'capcutdl'],
+  threads: ['threadsdl', 'tdl'],
+  bilibili: ['bili', 'bilibilitv', 'bvideo', 'bvdl'],
+  snackvideo: ['snack', 'snackvid', 'sck'],
+  apk: ['apkdown', 'apkdl', 'app'],
+  shazam: ['identify', 'songid', 'detectsong', 'whatmusic', 'findmusic', 'fmusic', 'getmusic', 'gmusic'],
+  blocklist: ['listblock', 'lb', 'blockedlist', 'myblocked'],
+  sticker: ['s', 'stk', 'stkr', 'make', 'stik', 'stikpack'],
+  toimg: ['toimage', 'stickertoimg', 'stkimg'],
+  attp: ['textsticker'],
+  promote: ['makeadmin', 'addadmin', 'promoteuser'],
+  demote: ['unadmin', 'removeadmin', 'deadmin', 'demoteuser'],
+  remove: ['kick', 'removemember', 'removefrom', 'yeet', 'boot', 'k'],
+  add: ['addmember', 'adduser'],
+  link: ['invitelink', 'grouplink', 'gclink', 'invite', 'linkgc', 'linkgroup'],
+  revoke: ['resetlink', 'revokelink', 'newlink', 'reset'],
+  tagall: ['all', 'everyone', 'mention', 'mentionall'],
+  tagadmins: ['admins', 'calladmins', 'mentionadmins', 'tagadminto'],
+  warn: ['warns', 'warnlist'],
+  close: ['mute', 'mutegroup'],
+  open: ['unmute', 'unmutegroup', 'opengroup'],
+  fetch: ['get', 'web', 'curl', 'url', 'http', 'https'],
+  ping: ['p', 'speed', 'latency', 'response', 'pong', 'px'],
+  menu: ['commands', 'list', 'cmds', 'm'],
+  start: ['guru'],
+  help: ['h', 'info', 'usage'],
+  eval: ['ev', 'evl'],
+  shell: ['sh', 'bash', 'terminal', 'exec'],
+  restart: ['reboot', 'rs', 'redeploy'],
+  resetwarn: ['dwarn', 'dewarn', 'warnreset', 'removewarn', 'rw', 'clearwarn'],
+  stickerwm: ['wm', 'watermark', 'stickermark', 'stickerpack', 'stickername', 'packname'],
+  tr: ['translate', 'tl', 'trans', 'trt'],
+  togif: ['giftomp4'],
+  gpt: ['chatgpt', 'openai', 'ai'],
+  gemini: ['google-ai'],
+  groq: ['groqai'],
+  image: ['img', 'pic', 'searchimage', 'imgsearch'],
+  google: ['gsearch', 'googlesearch'],
+  wiki: ['wikipedia', 'wikisearch', 'wp'],
+  lyrics: ['lyric', 'songlyrics', 'lrc'],
+  movie: ['film', 'imdb', 'movieinfo'],
+  github: ['gh', 'git', 'gitinfo'],
+  npm: ['nodepackage'],
+  wallpaper: ['wallpaperimg', 'bgimage'],
+  uptime: ['up', 'ut', 'servertime', 'runtime', 'botuptime', 'howlong'],
+  profile: ['me', 'myprofile', 'getpp', 'whois'],
+  settings: ['config', 'botconfig', 'botsettings', 'mysettings', 'setting', 'setup', 'bset'],
+  ban: ['blacklist', 'banuser'],
+  unban: ['whitelist', 'unbanuser'],
+  broadcast: ['bc', 'announce'],
+  block: ['blockuser', 'blk', 'die'],
+  unblock: ['unblockuser', 'ublk'],
+  joingc: ['join', 'joingroup'],
+  leavegc: ['leave', 'leavegroup', 'left'],
+  del: ['delete', 'd'],
+  screenshot: ['ss', 'ssweb'],
+  retrieve: ['vv', 'xd', 'rvo'],
+  checkid: ['id', 'cekid', 'idch'],
+  fullpp: ['pp', 'setpp', 'setprofile', 'fpp'],
+  kill: ['kickall'],
+  botgc: ['groups', 'listgroup', 'listgroups', 'totalgroup', 'tg', 'lg'],
+  darkgpt: ['wormgpt', 'worm'],
+  toghibli: ['ghibli'],
+  clearchat: ['clear', 'wipe'],
+  pin: ['pinmsg', 'unpin'],
+  oadmin: ['admin'],
+  prefix: ['setprefix'],
+  getcmd: ['cmd'],
+  telesticker: ['ts'],
+  autoview: ['autoviewstatus', 'view', 'autostatus', 'statusview'],
+  anticall: ['callpriv', 'nocall', 'callblock'],
+  antidelete: ['antidel', 'nodel', 'savedel', 'recoverdelete'],
+  antiedit: ['antied', 'noedit', 'trackedit', 'edittrack'],
+  antiviewonce: ['viewonce', 'vo', 'antionce', 'avoice', 'viewonceprotect'],
+  autoreact: ['ar'],
+  autolike: ['autolik', 'statuslike', 'likeall'],
+  autoread: ['autotick', 'automark', 'autoblue', 'readall'],
+  autobio: ['bio', 'setbio', 'updatebio'],
+  stealth: ['ghost', 'invisible', 'stealthmode', 'hideme'],
+  multiprefix: ['multipfx', 'multipref', 'allprefix', 'anyprefix'],
+  antitag: ['notag', 'tagprot', 'tagprotect', 'blocktag'],
+  antiforeign: ['foreign', 'antifor', 'foreignblock', 'kickforeign'],
+  gcpresence: ['gcpres', 'groupstatus', 'grouppresence', 'gcp'],
+  chatbotpm: ['chatbot', 'aipm', 'pmbot', 'dmai'],
+  autoai: ['aireply', 'smartai', 'aimode', 'airespond'],
+  presence: ['setpres', 'onlinestatus', 'setstatus', 'setonline'],
+  reaction: ['setemoji', 'likeemoji', 'statusemoji', 'reactemoji'],
+  stats: ['stat', 'botstats', 'botstat', 'statistics', 'botinfo'],
+  messageprivacy: ['msgprivacy'],
+  addsudo: ['addowner'],
+  delsudo: ['delowner'],
+  promoteall: ['pall'],
+  demoteall: ['dall'],
+  xreact: ['rch'],
+  listonline: ['whoonline', 'onlinemembers', 'activemembers'],
+  listactive: ['activelist', 'aet', 'activeusers', 'topactive', 'active'],
+  liststicker: ['sl', 'totalsticker', 'stickert', 'stickerlist', 'stickercount'],
+  antilinkgc: ['antlinkgc', 'nolinkgc', 'blocklinkgc', 'antigclink'],
+  approve: ['approveall'],
+  warncount: ['wc'],
+  setwarncount: ['swc', 'setwarn', 'warnlimit'],
+  mode: ['botmode', 'setmode'],
+  device: ['setdevice', 'devicemode', 'platform', 'deviceset', 'setplatform'],
+  upx: ['ghupload', 'uploadmedia'],
+  upload: ['tourl', 'mediaurl', 'geturl', 'fileurl'],
+  remini: ['hd', 'tohd', 'aienhance', 'hdimage', 'enhance', 'upscale'],
+  base64: ['tobase64', 'b64', 'encode64', 'unbase64', 'debase64', 'frombase64', 'decode64', 'b64decode'],
+  ngc: ['newgc', 'groupcreate', 'creategc', 'newgroup', 'creategroup'],
+  ginfo: ['groupinfo', 'gcinfo', 'groupmeta', 'gmetadata', 'gcmeta'],
+  wabot: ['addaibot', 'addwabot', 'gcaibot', 'addwhatsappbot'],
+  disappearing: ['disappear', 'disap', 'dsp', 'gvanish', 'timer', 'ephemeral', 'vanish', 'gcvanish'],
+  setwelcome: ['welcomemsg', 'customwelcome', 'setwelcomemsg'],
+  setgoodbye: ['goodbyemsg', 'customgoodbye', 'setgoodbyemsg'],
+  blockgc: ['bangc', 'silencegc', 'mutegc'],
+  unblockgc: ['ungc', 'unbangc', 'unsilencegc'],
+  blockedgcs: ['listblockedgc', 'bannedgcs', 'blockedgroups'],
+  trustlink: ['addtrustedlink', 'allowlink', 'whitelistlink'],
+  untrustlink: ['removetrustedlink', 'disallowlink', 'unwhitelistlink'],
+  trustlist: ['listtrusted', 'trustedlinks', 'allowedlinks'],
+  crm: ['compile', 'tojs', 'getjson'],
+  run: ['resend', 'rerun', 'insp', 'inspect'],
+  vupdate: ['update', 'vup', 'selfupdate', 'gitupdate'],
+  cloneweb: ['clone', 'webclone', 'getsource'],
+  'crm-snip': ['crmsnip', 'snip', 'csnip'],
+  'crm-cmd': ['crmcmd', 'tocmd', 'ccmd'],
+  addcmd: ['newcmd', 'savecmd', 'createcmd'],
+  delcmd: ['delcommand', 'rmcmd', 'removecmd'],
+  setmention: ['sm', 'setm'],
+  gpp: ['setgpp', 'setgrouppp', 'setgcprofile', 'gcprofile', 'changegpp', 'grouppp', 'gcpp', 'groupphoto', 'setgroupphoto', 'gcpic', 'setgcpic', 'grouppic', 'setgrouppic'],
+  xreport: ['xrp', 'reportspam', 'interopspam'],
+  updatebails: ['ub', 'updatebaileys', 'reinstall', 'npmi'],
+  gcname: ['changename', 'changegcname', 'groupname', 'editgcname', 'renamegc', 'setgcname', 'gcnm', 'renamegroup', 'gname']
+};
+export const COMMAND_RENAMES = Object.freeze({
+  // Category menus: short, discoverable words that describe what users open.
+  fullmenu: 'commandlist',
+  groupmenu: 'groups',
+  ownermenu: 'owner',
+  settingsmenu: 'configuration',
+  aimenu: 'intelligence',
+  downloadmenu: 'downloads',
+  generalmenu: 'general',
+  utilsmenu: 'utilities',
+  privacymenu: 'privacycommands',
+  devmenu: 'developer',
+  animemenu: 'anime',
+  gamesmenu: 'playgames',
+  editingmenu: 'editor',
+  sportsmenu: 'sports',
+  reactionsmenu: 'reactions',
+  nsfwmenu: 'adult',
+  logomenu: 'logos',
+  effectsmenu: 'effects',
+  herokumenu: 'hosting',
+  // Common actions: use words people naturally type for the task.
+  yt: 'youtube',
+  yts: 'youtubesearch',
+  ytmp3: 'youtubeaudio',
+  ytmp4: 'youtubevideo',
+  tikdl: 'tiktok',
+  igdl: 'instagram',
+  fbdl: 'facebook',
+  twtdl: 'xdownload',
+  google: 'websearch',
+  wiki: 'wikipedia',
+  movie: 'movieinfo',
+  gpt: 'askai',
+  image: 'imagesearch',
+  npm: 'packageinfo',
+  settings: 'botsettings',
+  remove: 'kick',
+  link: 'grouplink',
+  tomp3: 'audio'
+});
+
+const LEGACY_ALIASES = Object.freeze({
+  youtube: ['yt', 'ytdl', 'ytdown'],
+  youtubesearch: ['yts', 'ytsearch', 'ytsrch', 'yttitle', 'search'],
+  youtubeaudio: ['ytmp3', 'ytaudio', 'ytmusic', 'youtubemp3', 'ytm3', 'yta'],
+  youtubevideo: ['ytmp4', 'ytvideo', 'youtubevideo', 'ytv', 'ytmp4dl'],
+  tiktok: ['tikdl', 'tik', 'tt', 'ttdl', 'tiktokvid'],
+  instagram: ['igdl', 'ig', 'insta', 'igvideo', 'igdownload'],
+  facebook: ['fbdl', 'fb', 'fbvideo', 'fbdownload', 'facedown'],
+  xdownload: ['twtdl', 'twitter', 'tw', 'xdl', 'xvideo', 'tweet', 'twdl', 'x'],
+  websearch: ['google', 'gsearch', 'googlesearch'],
+  wikipedia: ['wiki', 'wikisearch', 'wp'],
+  movieinfo: ['movie', 'film', 'imdb'],
+  imagesearch: ['image', 'img', 'pic', 'searchimage', 'imgsearch'],
+  packageinfo: ['npm', 'nodepackage'],
+  grouplink: ['link', 'invitelink', 'gclink', 'invite', 'linkgc', 'linkgroup'],
+  telegramsticker: ['telesticker', 'ts']
+});
+
+const CATEGORY_DIRECTORY_KEYS = Object.freeze({
+  Community: 'Community', Admin: 'Admin', Settings: 'Settings', Cognitive: 'Cognitive',
+  Internet: 'Internet', System: 'System', Toolkit: 'Toolkit', Vault: 'Vault',
+  Developer: 'Developer', Media: 'Media', Games: 'Games', Sports: 'Sports', Automation: 'Automation', Adult: 'Adult'
+});
+
+
+export const commands = {};
+export const aliases = {};
+export const commandCategories = {};
+export const commandDescriptions = {};
+export let totalCommands = 0;
+
+function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
+  if (!sourceName || typeof run !== 'function') return;
+  const name = COMMAND_RENAMES[sourceName] || sourceName;
+  const isAdultCommand = String(category).toLowerCase() === 'adult' ||
+    String(metadata.__legacyCategory || '').trim().toLowerCase() === 'adult menu';
+  // Keep the first implementation if two plugin files export the same command,
+  // but still expose it in the Adult category when an adult plugin declares it.
+  if (commands[name]) {
+    // Fallback feature modules may provide a newer category wrapper for an
+    // already-registered command. Keep the original handler/count, but include
+    // the command in that category's menu as well.
+    if (isAdultCommand || metadata.__addCategoryOnDuplicate === true) {
+      const targetCategory = isAdultCommand ? 'Adult' : category;
+      const bucket = commandCategories[targetCategory] || (commandCategories[targetCategory] = []);
+      if (!bucket.includes(name)) bucket.push(name);
+      if (isAdultCommand) {
+        const legacyBucket = commandCategories['Adult Menu'] || (commandCategories['Adult Menu'] = []);
+        if (!legacyBucket.includes(name)) legacyBucket.push(name);
+      }
+    }
+    return;
+  }
+  // Only explicitly selected UltraTech-MD developer commands are restricted.
+  // The wrapper sits at registration level, so aliases receive the same protection.
+  const DEVELOPER_ONLY_COMMANDS = new Set([
+    'dev', 'devmenu', 'developer', 'devpanel',
+    'shell', 'eval', 'getcmd', 'getfunc', 'encrypt',
+    'runjs', 'run-js', 'run-py', 'run-c', 'run-c++',
+    'carbon', 'cw', 'cloneweb'
+  ]);
+  const isDeveloperOnly = DEVELOPER_ONLY_COMMANDS.has(String(name).toLowerCase()) ||
+    DEVELOPER_ONLY_COMMANDS.has(String(sourceName).toLowerCase());
+  const protectedRun = async (context) => {
+    if (isDeveloperOnly) {
+      return developerGuard(context, () => run(context));
+    }
+    return run(context);
+  };
+  commands[name] = protectedRun;
+  totalCommands++;
+
+  const bucket = commandCategories[category] || (commandCategories[category] = []);
+  bucket.push(name);
+  const legacyCategory = String(metadata.__legacyCategory || '').trim();
+  if (legacyCategory && legacyCategory !== category) {
+    const legacyBucket = commandCategories[legacyCategory] || (commandCategories[legacyCategory] = []);
+    legacyBucket.push(name);
+  }
+  commandDescriptions[name] = String(metadata.description || '').trim();
+
+  const candidates = [
+    ...(name !== sourceName ? [sourceName] : []),
+    ...(metadata.aliases || []),
+    ...(metadata.alias || []),
+    ...(EXTRA_ALIASES[sourceName] || []),
+    ...(EXTRA_ALIASES[name] || []),
+    ...(LEGACY_ALIASES[name] || [])
+  ];
+  for (const candidate of candidates) {
+    const alias = String(candidate || '').trim().toLowerCase();
+    if (!alias || alias === name || commands[alias] || aliases[alias]) continue;
+    aliases[alias] = name;
+  }
+}
+
+export const commandsReady = (async () => {
+  const possiblePaths = [
+    path.join(__dirname, '..', 'commands'),
+    path.join(__dirname, '..', 'features'),
+    path.join(__dirname, '..', 'plugins'),
+    path.join(__dirname, '..', 'modules', 'plugins')
+  ];
+  const targetPath = possiblePaths.find(p => fs.existsSync(p));
+
+  if (!targetPath) {
+    console.log('Plugins folder not found');
+    return;
+  }
+
+  const orderedFiles = [];
+  function collectFiles(directory) {
+    const entries = fs.readdirSync(directory).sort((a, b) => a.localeCompare(b));
+    for (const entry of entries) {
+      const target = path.join(directory, entry);
+      const stat = fs.statSync(target);
+      if (stat.isDirectory()) collectFiles(target);
+      else if (entry.endsWith('.js')) orderedFiles.push(target);
+    }
+  }
+  collectFiles(targetPath);
+
+  const orderPath = path.join(__dirname, '..', 'commands-order.json');
+  let orderMap = new Map();
+  try {
+    const order = JSON.parse(fs.readFileSync(orderPath, 'utf8'));
+    orderMap = new Map(order.map((relativePath, index) => [relativePath, index]));
+  } catch {}
+  orderedFiles.sort((a, b) => {
+    const ar = path.relative(targetPath, a).split(path.sep).join('/');
+    const br = path.relative(targetPath, b).split(path.sep).join('/');
+    const ai = orderMap.has(ar) ? orderMap.get(ar) : Number.MAX_SAFE_INTEGER;
+    const bi = orderMap.has(br) ? orderMap.get(br) : Number.MAX_SAFE_INTEGER;
+    return ai - bi || ar.localeCompare(br);
+  });
+
+  for (const target of orderedFiles) {
+    const entry = path.basename(target);
+    try {
+      const result = await import(pathToFileURL(target).href);
+      const exported = result.default || result;
+      const relativeDirectory = path.relative(targetPath, path.dirname(target)).split(path.sep).filter(Boolean);
+      const rawDirectoryName = relativeDirectory[0] || 'System';
+      const directoryName = Object.keys(CATEGORY_DIRECTORY_KEYS).find(key => key.toLowerCase() === rawDirectoryName.toLowerCase()) || rawDirectoryName;
+      const nestedName = relativeDirectory[1] || '';
+      const category = directoryName === 'Admin'
+        ? (nestedName === 'dev' ? 'Developer' : 'Admin')
+        : (CATEGORY_DIRECTORY_KEYS[directoryName] || directoryName);
+      if (Array.isArray(exported)) {
+        for (const item of exported) {
+          if (item?.name && typeof item.run === 'function') registerCommand(item.name, item.run, item, category);
+        }
+      } else if (typeof exported === 'function') {
+        registerCommand(path.basename(entry, '.js'), exported, {}, category);
+      } else if (exported?.name && typeof exported.run === 'function') {
+        registerCommand(exported.name, exported.run, exported, category);
+      }
+    } catch (error) {
+      console.log(`Failed to load plugin ${entry}:`, error.message);
+    }
+  }
+
+  // Load feature-folder commands additively when commands/ is the primary tree.
+  // The existing commands/ implementation always wins on duplicate names; only
+  // genuinely new command names increment totalCommands.
+  const fallbackFeatureRoot = path.join(__dirname, '..', 'features');
+  if (targetPath !== fallbackFeatureRoot && fs.existsSync(fallbackFeatureRoot)) {
+    const featureCategories = {
+      adult: 'Adult', ai: 'Cognitive', anime: 'Media', developer: 'Developer',
+      downloads: 'Internet', editing: 'Media', general: 'System', games: 'Games',
+      group: 'Community', owner: 'Admin', privacy: 'Vault', reactions: 'Automation',
+      search: 'Internet', settings: 'Settings', sports: 'Sports', tools: 'Toolkit',
+      Internet: 'Internet'
+    };
+
+    for (const [directory, category] of Object.entries(featureCategories)) {
+      const fallbackPath = path.join(fallbackFeatureRoot, directory);
+      if (!fs.existsSync(fallbackPath) || !fs.statSync(fallbackPath).isDirectory()) continue;
+      const entries = fs.readdirSync(fallbackPath)
+        .filter(entry => entry.endsWith('.js'))
+        .sort((a, b) => a.localeCompare(b));
+
+      for (const entry of entries) {
+        const target = path.join(fallbackPath, entry);
+        try {
+          const result = await import(pathToFileURL(target).href);
+          const exported = result.default || result;
+          const registerFallback = item => {
+            if (item?.name && typeof item.run === 'function') {
+              registerCommand(item.name, item.run, { ...item, __addCategoryOnDuplicate: true }, category);
+            }
+          };
+          if (Array.isArray(exported)) exported.forEach(registerFallback);
+          else if (typeof exported === 'function') {
+            registerCommand(path.basename(entry, '.js'), exported, { __addCategoryOnDuplicate: true }, category);
+          } else registerFallback(exported);
+        } catch (error) {
+          console.log(`Failed to load fallback feature ${directory}/${entry}:`, error.message);
+        }
+      }
+    }
+  }
+
+  console.log(`[COMMANDS] Registered ${totalCommands} unique commands.`);
+
+  // A real command always wins over an alias with the same spelling.
+  for (const name of Object.keys(commands)) delete aliases[name];
+  for (const category of Object.values(commandCategories)) category.sort((a, b) => a.localeCompare(b));
+})();
