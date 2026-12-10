@@ -1,11 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { init, parse } from 'es-module-lexer';
 
 const modules = createRequire(path.join(process.env.OBFUSCATOR_NODE_MODULES, 'package.json'));
 const JavaScriptObfuscator = modules('javascript-obfuscator');
-await init;
+const lexer = modules('es-module-lexer');
+await lexer.init;
+const { parse } = lexer;
 
 const root = process.cwd();
 const targets = ['index.js', 'bootstrap.js', 'UltraCore'];
