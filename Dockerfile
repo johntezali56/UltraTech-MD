@@ -1,6 +1,7 @@
 FROM node:22-trixie-slim
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates \
     ffmpeg \
     imagemagick \
     git \
@@ -9,12 +10,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     g++ \
     pkg-config \
     libvips-dev \
+    && update-ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
 
 # Rewrite both common GitHub SSH URL forms to HTTPS.
-# --add is important: preserve both insteadOf rules for the same key.
+# --add preserves both insteadOf rules for the same key.
 RUN git config --global --add url."https://github.com/".insteadOf "ssh://git@github.com/" \
     && git config --global --add url."https://github.com/".insteadOf "git@github.com:"
 
