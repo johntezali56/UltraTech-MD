@@ -234,7 +234,7 @@ UltraTech-MD is an independently maintained, self-hosted project. It uses unoffi
 
 ---
 
-**UltraTech-MD v1.3.6**
+**UltraTech-MD v1.3.9**
 
 ## Release download
 
