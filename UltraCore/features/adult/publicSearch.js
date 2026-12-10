@@ -45,12 +45,15 @@ async function runAdultImages(context, site) {
       const lines = result.items.map((item, i) => `${i + 1}. ${item.title}\n${item.url}`);
       await sendInteractive(client, m, frame(result.label, ['Image results were blocked by the image provider.', ...lines]));
     } else {
+      const imageCount = result.items.length;
+      if (!imageCount) throw new Error('No images were found for that search');
+      await sendInteractive(client, m, frame(result.label, [`Downloading ${imageCount} image(s)...`]));
       let sent = 0;
       for (const [index, item] of result.items.entries()) {
         try {
           await client.sendMessage(m.chat, {
             image: { url: item.image },
-            caption: frame(result.label, [`${index + 1}/${result.items.length} · ${item.title || query}`, `Search source: ${result.provider}`])
+            caption: frame(result.label, [`${index + 1}/${imageCount}`])
           });
           sent++;
         } catch (error) {
