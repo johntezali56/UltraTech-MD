@@ -179,3 +179,65 @@ export function getGreeting() {
     if (hour >= 17 && hour < 21) return greetings.evening;
     return greetings.night;
 }
+
+
+const INSPIRATION_BY_TIME = {
+    morning: [
+        'A new day is a fresh chance to become who you want to be.',
+        'Start where you are. Small steps still move you forward.',
+        'You do not need a perfect plan; you need a brave first step.',
+        'Let today be guided by purpose, not by yesterday’s worries.',
+        'Your future is shaped by what you choose to do today.'
+    ],
+    afternoon: [
+        'Keep going. Progress is often quieter than you expect.',
+        'Focus on the next useful step, not the whole mountain.',
+        'Consistency can take you places motivation cannot.',
+        'You are allowed to pause, reset, and begin again.',
+        'Make the rest of today count in your own way.'
+    ],
+    evening: [
+        'Be proud of the effort nobody else saw.',
+        'Every lesson today can become strength tomorrow.',
+        'You have made it through another day; give yourself credit.',
+        'Growth is not always loud. Sometimes it is simply choosing better.',
+        'Let gratitude be bigger than what did not go to plan.'
+    ],
+    night: [
+        'Rest is part of the journey, not a reward you must earn.',
+        'Tomorrow is another page. You do not have to write it tonight.',
+        'Release what you cannot change and protect your peace.',
+        'Even the longest night gives way to a new morning.',
+        'You have done enough for today. Breathe, rest, and begin again.'
+    ]
+};
+
+const _recentInspirations = new Map();
+
+function getTimePeriod(timeZone) {
+    let hour = new Date().getHours();
+    try {
+        if (timeZone) {
+            const parts = new Intl.DateTimeFormat('en-US', {
+                timeZone, hour: 'numeric', hourCycle: 'h23'
+            }).formatToParts(new Date());
+            const hourPart = parts.find(part => part.type === 'hour');
+            if (hourPart) hour = Number(hourPart.value);
+        }
+    } catch {}
+    if (hour >= 5 && hour < 12) return 'morning';
+    if (hour >= 12 && hour < 17) return 'afternoon';
+    if (hour >= 17 && hour < 21) return 'evening';
+    return 'night';
+}
+
+export function getInspirationalMessage(timeZone) {
+    const period = getTimePeriod(timeZone);
+    const messages = INSPIRATION_BY_TIME[period];
+    const recent = _recentInspirations.get(period) || [];
+    const available = messages.map((message, index) => ({ message, index }))
+        .filter(item => !recent.includes(item.index));
+    const selected = available[Math.floor(Math.random() * available.length)] || { message: messages[0], index: 0 };
+    _recentInspirations.set(period, [...recent, selected.index].slice(-3));
+    return selected.message;
+}
