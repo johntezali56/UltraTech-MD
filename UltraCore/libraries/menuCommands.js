@@ -91,18 +91,18 @@ export async function getCommandCategories() {
 }
 
 export const MENU_STYLES = [
-  { id: 1, name: 'Ultra Clean', bullet: '◆', header: '┌─「', footer: '└────────────' },
-  { id: 2, name: 'Minimal', bullet: '›', header: '╭─', footer: '╰────────────' },
-  { id: 3, name: 'Classic', bullet: '•', header: '╭─「', footer: '╰────────────' },
-  { id: 4, name: 'Diamond', bullet: '◇', header: '┏━「', footer: '┗━━━━━━━━━━' },
-  { id: 5, name: 'Neon', bullet: '✦', header: '『', footer: '』' },
-  { id: 6, name: 'Arrow', bullet: '➤', header: '╭──', footer: '╰──────────' },
-  { id: 7, name: 'Square', bullet: '▪', header: '┌──', footer: '└──────────' },
-  { id: 8, name: 'Circle', bullet: '●', header: '╭──', footer: '╰──────────' },
-  { id: 9, name: 'Star', bullet: '★', header: '✧「', footer: '✧────────' },
-  { id: 10, name: 'Wave', bullet: '»', header: '〜「', footer: '〜────────' },
-  { id: 11, name: 'Chain', bullet: '⛓ ▣', header: '╭•─⛓', footer: '╰•─⛓━━━━━━━━━━⛓─•╯' },
-  { id: 12, name: 'Emerald Frame', bullet: '◆', header: '╭━━━〔', footer: '╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯' }
+  { id: 1, name: 'Ultra Clean', bullet: '◆', header: '┌─「', headerEnd: '」', footer: '└────────────' },
+  { id: 2, name: 'Minimal', bullet: '›', header: '╭─', headerEnd: '─╮', footer: '╰────────────' },
+  { id: 3, name: 'Classic', bullet: '•', header: '╭─「', headerEnd: '」', footer: '╰────────────' },
+  { id: 4, name: 'Diamond', bullet: '◇', header: '┏━「', headerEnd: '」', footer: '┗━━━━━━━━━━' },
+  { id: 5, name: 'Neon', bullet: '✦', header: '『', headerEnd: '』', footer: '』' },
+  { id: 6, name: 'Arrow', bullet: '➤', header: '╭──', headerEnd: '──╮', footer: '╰──────────' },
+  { id: 7, name: 'Square', bullet: '▪', header: '┌──', headerEnd: '──┐', footer: '└──────────' },
+  { id: 8, name: 'Circle', bullet: '●', header: '╭──', headerEnd: '──╮', footer: '╰──────────' },
+  { id: 9, name: 'Star', bullet: '★', header: '✧「', headerEnd: '」✧', footer: '✧────────✧' },
+  { id: 10, name: 'Wave', bullet: '»', header: '〜「', headerEnd: '」〜', footer: '〜────────〜' },
+  { id: 11, name: 'Chain', bullet: '⛓', header: '╭•─⛓', headerEnd: '⛓─•╮', footer: '╰•─⛓━━━━━━━━━━⛓─•╯' },
+  { id: 12, name: 'Emerald Frame', bullet: '◆', header: '╭━━━〔', headerEnd: '〕━━━╮', footer: '╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯' }
 ];
 
 export async function getMenuStyle() {
@@ -120,4 +120,18 @@ export async function formatCommandList(commands, options = {}) {
     return `│ ${style.bullet} ${prefix}${name}`;
   });
   return lines.join('\n');
+}
+
+
+// Shared wrapper so every category menu uses the active .menustyle consistently.
+export async function formatMenuTitle(title) {
+  const style = await getMenuStyle();
+  return `${style.header} ${String(title ?? '').trim()} ${style.headerEnd || ''}`.trimEnd();
+}
+export async function formatMenuHeader(title, prefix = '') {
+  return `${await formatMenuTitle(title)}\n│ Prefix: ${prefix || 'None'}\n│\n`;
+}
+export async function formatMenuFooter() {
+  const style = await getMenuStyle();
+  return style.footer;
 }
