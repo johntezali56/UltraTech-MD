@@ -5,6 +5,7 @@ import { dirname } from 'path';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 import { getSettings } from '../../database/config.js';
+import { getGreeting, getInspirationalMessage } from '../../libraries/language.js';
 import { getDeviceMode } from '../../libraries/deviceMode.js';
 import { ButtonV2 } from '@whiskeysockets/baileys';
 
@@ -76,7 +77,7 @@ export default {
         const who = stillLid ? (m.pushName || m.name || 'there') : ('@' + String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, ''));
         const mentionList = stillLid ? [] : [displayJid];
 
-        const bodyText = `╭─❏ 「 Sᴛᴀʀᴛ」\n│ Hey ${who}! ${botname} is active 24/7.\n│ Pick something useful below.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        const bodyText = `╭─❏ 「 Sᴛᴀʀᴛ」\n│ ${getGreeting()}, ${who}! ${botname} is active 24/7.\n│ ✨ ${getInspirationalMessage()}\n│ Pick something useful below.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
         if (device === 'ios') {
             await client.sendMessage(m.chat, { text: bodyText, mentions: mentionList });
