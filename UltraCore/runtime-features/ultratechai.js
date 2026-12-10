@@ -858,7 +858,7 @@ export default async (context) => {
                     name: 'OpenRouter', key: _openRouterKey,
                     url: 'https://openrouter.ai/api/v1/chat/completions',
                     model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.OPENROUTER_VISION_MODEL || runtimeEnv.OPENROUTER_MODEL || 'google/gemini-2.5-flash')
+                        ? (runtimeEnv.OPENROUTER_VISION_MODEL || runtimeEnv.OPENROUTER_MODEL || 'google/gemini-3.8-flash')
                         : (runtimeEnv.OPENROUTER_MODEL || 'openai/gpt-oss-120b')
                 });
             } else if (name === 'gemini' && _geminiKey) {
@@ -866,13 +866,14 @@ export default async (context) => {
                     name: 'Gemini', key: _geminiKey,
                     url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
                     model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.GEMINI_VISION_MODEL || runtimeEnv.GEMINI_MODEL || 'gemini-2.5-flash')
-                        : (runtimeEnv.GEMINI_MODEL || 'gemini-2.5-flash')
+                        ? (runtimeEnv.GEMINI_VISION_MODEL || runtimeEnv.GEMINI_MODEL || 'gemini-3.8-flash')
+                        : (runtimeEnv.GEMINI_MODEL || 'gemini-3.8-flash')
                 });
             }
         }
 
         let lastResponse = null;
+        const providerFailures = [];
         for (const provider of providers) {
             const payload = { model: provider.model, messages: msgs, max_tokens: maxTokens, temperature: 0.4 };
             if (useTools) {
@@ -899,14 +900,21 @@ export default async (context) => {
                 response._techaiProvider = provider.name;
                 lastResponse = response;
                 const errorBody = await response.clone().json().catch(() => ({}));
-                console.error(`[TECHAI] ${provider.name} request failed:`, {
+                const failure = {
+                    provider: provider.name,
+                    model: provider.model,
                     status: response.status,
                     code: errorBody?.error?.code || 'unknown',
                     message: errorBody?.error?.message || 'Provider rejected the request'
-                });
+                };
+                providerFailures.push(failure);
+                console.error(`[TECHAI] ${provider.name} request failed:`, failure);
             } catch (error) {
                 console.error(`[TECHAI] ${provider.name} request threw:`, error?.message || error);
             }
+        }
+        if (lastResponse && providerFailures.length) {
+            lastResponse._techaiFailures = providerFailures;
         }
         return lastResponse;
     }
@@ -1010,7 +1018,14 @@ export default async (context) => {
                               code: _fbErr?.error?.code || 'unknown',
                               message: _fbErr?.error?.message || 'No API error message returned'
                           });
-                          finalReply = `${fallbackProvider} API error (${_fb.status}): ${_fbErr?.error?.message || _fbErr?.error?.code || 'request rejected'}`;
+                          const failures = _fb._techaiFailures || [{
+                              provider: fallbackProvider,
+                              status: _fb.status,
+                              message: _fbErr?.error?.message || _fbErr?.error?.code || 'request rejected'
+                          }];
+                          finalReply = 'All configured AI providers failed. ' + failures.map(item =>
+                              `${item.provider} (${item.status || 'network error'}): ${item.message || item.code || 'request rejected'}`
+                          ).join(' | ') + '. Check provider keys, model IDs, and API access.';
                           break;
                       }
                   }
