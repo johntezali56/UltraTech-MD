@@ -237,8 +237,19 @@ export let totalCommands = 0;
 function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
   if (!sourceName || typeof run !== 'function') return;
   const name = COMMAND_RENAMES[sourceName] || sourceName;
-  // Keep the first implementation if two old plugin files export the same command.
-  if (commands[name]) return;
+  const isAdultCommand = String(category).toLowerCase() === 'adult' ||
+    String(metadata.__legacyCategory || '').trim().toLowerCase() === 'adult menu';
+  // Keep the first implementation if two plugin files export the same command,
+  // but still expose it in the Adult category when an adult plugin declares it.
+  if (commands[name]) {
+    if (isAdultCommand) {
+      const bucket = commandCategories.Adult || (commandCategories.Adult = []);
+      if (!bucket.includes(name)) bucket.push(name);
+      const legacyBucket = commandCategories['Adult Menu'] || (commandCategories['Adult Menu'] = []);
+      if (!legacyBucket.includes(name)) legacyBucket.push(name);
+    }
+    return;
+  }
   // Only explicitly selected UltraTech-MD developer commands are restricted.
   // The wrapper sits at registration level, so aliases receive the same protection.
   const DEVELOPER_ONLY_COMMANDS = new Set([
@@ -249,9 +260,6 @@ function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
   ]);
   const isDeveloperOnly = DEVELOPER_ONLY_COMMANDS.has(String(name).toLowerCase()) ||
     DEVELOPER_ONLY_COMMANDS.has(String(sourceName).toLowerCase());
-  const isAdultCommand = String(category).toLowerCase() === 'adult' ||
-    String(metadata.__legacyCategory || '').trim().toLowerCase() === 'adult menu';
-
   const protectedRun = async (context) => {
     if (isDeveloperOnly) {
       return developerGuard(context, () => run(context));
