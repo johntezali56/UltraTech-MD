@@ -10,6 +10,7 @@ import axios from 'axios';
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
+import { ButtonV2 } from '@whiskeysockets/baileys';
 
 const execAsync = promisify(exec);
 const fmt = (msg) => `╭─❏ 「 UPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
@@ -18,7 +19,7 @@ const REPO = ['johntezali56/ultra-md'].includes(repoSetting.toLowerCase()) ? 'jo
 const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip']);
 const COMMIT_TRACK_FILE = '.ultratech_commit';
 const UPDATE_NOTICE_FILE = path.join(process.cwd(), '.ultratech_update_notice.json');
-function updateButtons(text) { return { text, title: 'UltraTech-MD Update', footer: 'Choose when to install', interactiveButtons: [{ name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '⚡ Update now', id: '.update now' }) }, { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: 'Later / Cancel', id: '.update later' }) }] }; }
+async function sendUpdateButtons(client, chat, text) { const buttons = new ButtonV2(client); buttons.setBody(text); buttons.setFooter('Choose when to install').addButton('⚡ Update now', '.update now').addButton('Later / Cancel', '.update later'); return buttons.send(chat, { userJid: client.user?.id || '' }); }
 async function editProgress(client, chat, key, stage, percent) { const n = Math.max(0, Math.min(10, Math.round(percent / 10))); const bar = '█'.repeat(n) + '░'.repeat(10-n); const text = fmt('LIVE UPDATE [' + percent + '%]\n│ ' + bar + '\n│ ' + stage + '\n│ Please wait...'); return key?.id ? client.sendMessage(chat, { text, edit: key }) : client.sendMessage(chat, { text }); }
 function savePostUpdateNotice(info) { try { fs.writeFileSync(UPDATE_NOTICE_FILE, JSON.stringify(info)); } catch {} }
 
@@ -291,7 +292,7 @@ export default {
                     ? `\n│ Latest commit: ${remoteCommit.message}`
                     : '';
 
-                if (mode === 'update' && botOutdated) { const changes = (remoteCommit?.message ? ['• ' + remoteCommit.message] : []).concat((remoteCommit?.files || []).slice(0, 6).map(x => '• Changed: ' + x)); const preview = changes.length ? changes.join('\n│ ') : '• Bug fixes and improvements'; const prompt = fmt('A new update is available.\n│ Current: ' + (botLocal || 'unknown') + ' → Latest: ' + (botLatest || 'main') + '\n│\n│ WHAT\'S NEW\n│ ' + preview + '\n│\n│ Update now or later?'); return client.sendMessage(m.chat, updateButtons(prompt)); }
+                if (mode === 'update' && botOutdated) { const changes = (remoteCommit?.message ? ['• ' + remoteCommit.message] : []).concat((remoteCommit?.files || []).slice(0, 6).map(x => '• Changed: ' + x)); const preview = changes.length ? changes.join('\n│ ') : '• Bug fixes and improvements'; const prompt = fmt('A new update is available.\n│ Current: ' + (botLocal || 'unknown') + ' → Latest: ' + (botLatest || 'main') + '\n│\n│ WHAT\'S NEW\n│ ' + preview + '\n│\n│ Update now or later?'); return sendUpdateButtons(client, m.chat, prompt); }
                 const statusLines = [
                     'UltraTech-MD: ' + (botLocal || 'unknown') + ' → ' + (botLatest || 'unknown') + commitTag + (botOutdated ? ' ⬆️' : ' ✅'),
                     'Baileys: ' + (bailsLocal || 'not installed') + ' → ' + (bailsLatest || 'unknown') + (bailsOutdated ? ' ⬆️' : ' ✅')
