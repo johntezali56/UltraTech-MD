@@ -2,6 +2,7 @@ import { config } from '../configuration/settings.js';
 import { getGroupSettings, getSudoUsers, resetWarn } from '../database/config.js';
 import antiforeign from '../runtime-features/antiforeign.js';
 import { resolveTargetJid } from '../libraries/lidResolver.js';
+import { getGreeting, getInspirationalMessage } from '../libraries/language.js';
 
 const DEVELOPER_NUMBER = config.ownerNumber;
 
