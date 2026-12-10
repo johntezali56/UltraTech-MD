@@ -1,5 +1,6 @@
 import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
 import { getSettings, updateSetting } from '../../database/config.js';
+import { getCachedSettings } from '../../libraries/settingsCache.js';
 import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
 import { getDeviceMode } from '../../libraries/deviceMode.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
@@ -60,6 +61,7 @@ export default async (context) => {
                     return await sendInteractive(client, m, fmt('AUTOREACT', `Autoreact is already ${LABEL[mode]}.\n│ \n│ 📌 Usage: ${prefix}autoreact on | ${prefix}autoreact dm | ${prefix}autoreact gc | ${prefix}autoreact off`));
                 }
                 await updateSetting('autoreact', mode === 'off' ? false : mode);
+                await getCachedSettings(); // Refresh the hot cache so runtime autoreact can stay non-blocking.
                 await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
                 return await sendInteractive(client, m, fmt('AUTOREACT', `Autoreact ${LABEL[mode]}! ${DESC[mode]}\n│ \n│ 📌 Usage: ${prefix}autoreact on | ${prefix}autoreact dm | ${prefix}autoreact gc | ${prefix}autoreact off`));
             }
