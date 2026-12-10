@@ -22,7 +22,8 @@ export default {
   run: async (context) => ownerGuard(context, async () => {
     const { client, m, args, prefix = '.' } = context;
     const settings = await getSettings();
-    const current = String(settings.menuTheme || DEFAULT_THEME).toLowerCase();
+    const stored = String(settings.menuTheme || DEFAULT_THEME).toLowerCase();
+    const current = THEMES.some(([id]) => id === stored) ? stored : DEFAULT_THEME;
     const requested = String(args?.[0] || '').toLowerCase();
     if (!requested || requested === 'list') {
       const lines = THEMES.map(([id, name, sample], index) => `${index + 1}. *${name}* — ${sample}${id === current ? '  ← active' : ''}`).join('\n');
