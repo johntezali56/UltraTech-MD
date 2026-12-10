@@ -27,7 +27,7 @@ async function runImage(context, provider, title) {
     await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
   } catch (error) {
     await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
-    await sendInteractive(client, m, frame(title, [`Search failed: ${String(error.message || error).slice(0, 120)}`]));
+    await sendInteractive(client, m, frame(title, [`Search failed: ${String(error.message || error).slice(0, 150)}`]));
   }
 }
 
@@ -38,28 +38,29 @@ async function runAdultImages(context, site) {
   await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
   try {
     const result = await searchAdultImageSite(site, query, 4);
-    let sent = 0;
-    for (const [index, item] of result.items.entries()) {
-      try {
-        await client.sendMessage(m.chat, {
-          image: { url: item.image },
-          caption: frame(result.label, [`${index + 1}/${result.items.length} · ${item.title || query}`, `Search source: ${result.provider}`])
-        });
-        sent++;
-      } catch (error) {
-        console.warn(`[${site}] image skipped:`, error.message);
+    if (result.mode === 'links') {
+      const lines = result.items.map((item, i) => `${i + 1}. ${item.title}\n${item.url}`);
+      await sendInteractive(client, m, frame(result.label, ['Image results were blocked by the image provider.', ...lines]));
+    } else {
+      let sent = 0;
+      for (const [index, item] of result.items.entries()) {
+        try {
+          await client.sendMessage(m.chat, {
+            image: { url: item.image },
+            caption: frame(result.label, [`${index + 1}/${result.items.length} · ${item.title || query}`, `Search source: ${result.provider}`])
+          });
+          sent++;
+        } catch (error) {
+          console.warn(`[${site}] image skipped:`, error.message);
+        }
       }
+      if (!sent) throw new Error('Search results were found, but their image URLs could not be delivered');
     }
-    if (!sent) throw new Error('Search results were found, but their image URLs could not be delivered');
     await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
   } catch (error) {
     await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
-    await sendInteractive(client, m, frame(resultTitle(site), [`Search failed: ${String(error.message || error).slice(0, 120)}`]));
+    await sendInteractive(client, m, frame(site.toUpperCase(), [`Search failed: ${String(error.message || error).slice(0, 150)}`]));
   }
-}
-
-function resultTitle(site) {
-  return ({ pornpics: 'PORNPICS', imagefap: 'IMAGEFAP', erome: 'EROME', sexcom: 'SEX.COM', pornhub: 'PORNHUB' })[site] || site.toUpperCase();
 }
 
 async function runVideoSearch(context, site) {
@@ -74,7 +75,7 @@ async function runVideoSearch(context, site) {
     await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
   } catch (error) {
     await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
-    await sendInteractive(client, m, frame(site.toUpperCase(), [`Search failed: ${String(error.message || error).slice(0, 120)}`]));
+    await sendInteractive(client, m, frame(site.toUpperCase(), [`Search failed: ${String(error.message || error).slice(0, 150)}`]));
   }
 }
 
@@ -87,7 +88,7 @@ const commands = [
   { name: 'erome', description: 'Search Erome image results (18+)', run: c => runAdultImages(c, 'erome') },
   { name: 'sexcom', description: 'Search Sex.com image results (18+)', run: c => runAdultImages(c, 'sexcom') },
   { name: 'redgifs', description: 'Search RedGIFs video pages (returns links)', run: c => runVideoSearch(c, 'redgifs') },
-  { name: 'pornhub', description: 'Search Pornhub image results (18+)', run: c => runAdultImages(c, 'pornhub') },
+  { name: 'pornhub', description: 'Search Pornhub video pages (returns links)', run: c => runVideoSearch(c, 'pornhub') },
   { name: 'redtube', description: 'Search RedTube video pages (returns links)', run: c => runVideoSearch(c, 'redtube') },
   { name: 'youporn', description: 'Search YouPorn video pages (returns links)', run: c => runVideoSearch(c, 'youporn') },
   { name: 'xhamster', description: 'Search xHamster video pages (returns links)', run: c => runVideoSearch(c, 'xhamster') }
