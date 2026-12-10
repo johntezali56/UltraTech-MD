@@ -73,7 +73,7 @@ h1{font-size:19px;letter-spacing:2px;margin:13px 0 2px;text-align:center}.sub{fo
 <div class="head"><div class="brand">◈ __BOT__</div><button class="live" id="power"><span class="dot"></span><span id="onlineText">ONLINE</span></button></div>
 <h1>I'M ALIVE</h1><p class="sub">__GREETING__ · your friendly bot companion</p>
 <canvas id="scene" width="340" height="190" aria-label="Interactive animated UltraTech robot"></canvas>
-<div class="moods" id="moods"><button class="active" data-mood="friendly">☺ Friendly</button><button data-mood="focused">◉ Focused</button><button data-mood="excited">✦ Excited</button><button data-mood="sleepy">☾ Sleepy</button></div>
+<div class="moods" id="moods"><button class="active" data-mood="auto">✧ Auto</button><button data-mood="friendly">☺ Friendly</button><button data-mood="focused">◉ Focused</button><button data-mood="excited">✦ Excited</button><button data-mood="sleepy">☾ Sleepy</button></div>
 <div class="stats">
 <div class="stat"><div class="label">BOT STATUS</div><div class="value" id="state">READY</div></div>
 <div class="stat"><div class="label">UPTIME</div><div class="value" id="uptime">0d 0h 0m 0s</div></div>
@@ -96,12 +96,13 @@ let t=0,boost=0,jump=0,tilt=0,waveUntil=0,blink=0,blinkAt=90+Math.random()*100;
 let mood='friendly',powered=true,boot=0,easter=0,last=performance.now(),lastTap=0;
 const stars=Array.from({length:42},(_,i)=>({x:(i*71+17)%340,y:(i*37+11)%190,r:.5+(i%3)*.45}));
 function format(sec){sec=Math.floor(sec);return Math.floor(sec/86400)+'d '+Math.floor(sec%86400/3600)+'h '+Math.floor(sec%3600/60)+'m '+sec%60+'s'}
-function setMood(next){mood=next;document.querySelectorAll('[data-mood]').forEach(b=>b.classList.toggle('active',b.dataset.mood===mood));hint.textContent='Mood set to '+mood+'. Still here for you.'}
+function setMood(next){if(next==='auto'){autoMood=true;autoMoodIndex=0;mood='friendly';nextMoodAt=performance.now()+14000;hint.textContent='Auto personality is on. I’ll change expressions from time to time.'}else{autoMood=false;mood=next;hint.textContent='Mood set to '+mood+'. Still here for you.'}document.querySelectorAll('[data-mood]').forEach(b=>b.classList.toggle('active',b.dataset.mood===(autoMood?'auto':mood)))}
 function wave(){if(!powered)return;waveUntil=performance.now()+1200;tilt=-.18;state.textContent='WAVING';hint.textContent='Hey there! Good to see you. 👋'}
 function compliment(){hint.textContent=compliments[Math.floor(Math.random()*compliments.length)];jump=8}
 function powerToggle(){powered=!powered;card.classList.toggle('power-off',!powered);document.getElementById('onlineText').textContent=powered?'ONLINE':'BOT ONLINE · ROBOT OFF';state.textContent=powered?'READY':'DISPLAY OFF';hint.textContent=powered?'I’m back! Did you miss me?':'Robot display powered down. Your WhatsApp bot remains online.';if(powered)boot=1}
 function draw(now){
 const dt=Math.min((now-last)/16.67,2);last=now;t+=dt;
+if(autoMood&&powered&&now>=nextMoodAt){const cycle=['friendly','focused','excited','sleepy'];autoMoodIndex=(autoMoodIndex+1)%cycle.length;mood=cycle[autoMoodIndex];nextMoodAt=now+14000;document.querySelectorAll('[data-mood]').forEach(b=>b.classList.toggle('active',b.dataset.mood==='auto'))}
 ctx.clearRect(0,0,340,190);
 const bg=ctx.createLinearGradient(0,0,0,190);bg.addColorStop(0,'#0d1a2a');bg.addColorStop(1,'#070d17');ctx.fillStyle=bg;ctx.fillRect(0,0,340,190);
 stars.forEach((s,i)=>{ctx.globalAlpha=.18+.25*Math.sin(t*.025+i);ctx.fillStyle=i%4===0?'#b99aff':'#80eaff';ctx.beginPath();ctx.arc((s.x-t*(.12+i%3*.04)+340)%340,s.y,s.r,0,Math.PI*2);ctx.fill()});ctx.globalAlpha=1;
