@@ -1,5 +1,6 @@
 import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
 import { getSettings, updateSetting } from '../../database/config.js';
+import { getCachedSettings } from '../../libraries/settingsCache.js';
 import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
 import { getDeviceMode } from '../../libraries/deviceMode.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
@@ -29,6 +30,7 @@ export default async (context) => {
         }
 
         await updateSetting('autolike', newValue);
+        await getCachedSettings(); // Refresh status automation settings after the toggle.
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
         return await client.sendMessage(m.chat, {
           text: fmtMsg(`Autolike ${newValue ? 'ON' : 'OFF'}! ${newValue ? 'Bot will now like statuses!' : 'Bot will ignore statuses like they ignore you.'}`)
