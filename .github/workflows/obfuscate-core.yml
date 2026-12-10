@@ -29,8 +29,8 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install obfuscator
-        run: npm install --no-save --ignore-scripts javascript-obfuscator@5.9.0
+      - name: Validate clean project before obfuscation
+        run: npm run check
 
       - name: Obfuscate selected runtime files
         shell: bash
@@ -51,7 +51,7 @@ jobs:
           for file in "${files[@]}"; do
             test -f "$file" || { echo "Missing expected runtime file: $file"; exit 1; }
             tmpdir="$(mktemp -d)"
-            node_modules/.bin/javascript-obfuscator "$file" \
+            npx --yes --package=javascript-obfuscator@5.9.0 javascript-obfuscator "$file" \
               --output "$tmpdir" \
               --target node \
               --compact true \
@@ -99,9 +99,6 @@ jobs:
           for file in "${files[@]}"; do
             node --check "$file"
           done
-
-      - name: Run project integrity checks
-        run: npm run check
 
       - name: Commit obfuscated runtime
         shell: bash
