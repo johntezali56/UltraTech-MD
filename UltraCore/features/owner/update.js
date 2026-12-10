@@ -29,7 +29,7 @@ async function sendUpdateButtons(client, chat, text, prefix = '.') {
         const preparedImage = await prepareWAMessageMedia({ image }, { upload: client.waUploadToServer });
         buttons.setMedia({ headerType: 4, imageMessage: preparedImage.imageMessage });
     }
-    buttons.addButton('⚡ 𝐔𝐏𝐃𝐀𝐓𝐄 𝐍𝐎𝐖', `${prefix}updatenow`)
+    buttons.addButton('𝐔𝐏𝐃𝐀𝐓𝐄 𝐍𝐎𝐖', `${prefix}updatenow`)
         .addButton('𝐋𝐀𝐓𝐄𝐑 / 𝐂𝐀𝐍𝐂𝐄𝐋', `${prefix}updatelater`);
     return buttons.send(chat, { userJid: client.user?.id || '' });
 }
