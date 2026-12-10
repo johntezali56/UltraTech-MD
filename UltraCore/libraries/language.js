@@ -170,14 +170,11 @@ export function t(key, section = 'common') {
     return langData?.[section]?.[key] || TRANSLATIONS[DEFAULT_LANG]?.[section]?.[key] || key;
 }
 
-export function getGreeting() {
-    const hour = new Date().getHours();
+export function getGreeting(timeZone) {
+    const period = getTimePeriod(timeZone);
     const translations = TRANSLATIONS[_currentLang] || TRANSLATIONS[DEFAULT_LANG];
     const greetings = translations?.greetings || TRANSLATIONS[DEFAULT_LANG].greetings;
-    if (hour >= 5 && hour < 12) return greetings.morning;
-    if (hour >= 12 && hour < 17) return greetings.afternoon;
-    if (hour >= 17 && hour < 21) return greetings.evening;
-    return greetings.night;
+    return greetings[period] || greetings.night;
 }
 
 
