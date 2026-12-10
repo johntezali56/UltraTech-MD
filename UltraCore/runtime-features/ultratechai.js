@@ -396,7 +396,7 @@ export default async (context) => {
     const _tavilyKey = String(_localConfig.TAVILY_API_KEY || _credentials.TAVILY_API_KEY || runtimeEnv.TAVILY_API_KEY || process.env.TAVILY_API_KEY || '').trim();
     const _searchOrder = String(_localConfig.TECHAI_SEARCH_ORDER || runtimeEnv.TECHAI_SEARCH_ORDER || process.env.TECHAI_SEARCH_ORDER || 'tavily,serper,duckduckgo')
         .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
-    const _providerOrder = String(runtimeEnv.TECHAI_PROVIDER_ORDER || process.env.TECHAI_PROVIDER_ORDER || 'groq,openrouter,gemini')
+    const _providerOrder = String(runtimeEnv.TECHAI_PROVIDER_ORDER || process.env.TECHAI_PROVIDER_ORDER || 'groq,gemini,openrouter')
         .split(',').map(value => value.trim().toLowerCase()).filter(Boolean);
     if (!_groqKeys.length && !_openRouterKey && !_geminiKey) {
         await client.sendMessage(m.chat, { text: boxWrap('No AI provider key is configured. Add GROQ_API_KEY, OPENROUTER_API_KEY, or GEMINI_API_KEY to env/.env, then restart the bot.', 'TECHAI') }, { quoted: m });
@@ -886,44 +886,59 @@ export default async (context) => {
                 payload.tool_choice = 'auto';
                 payload.parallel_tool_calls = false;
             }
-            try {
-                const headers = {
-                    'Authorization': `Bearer ${provider.key}`,
-                    'Content-Type': 'application/json'
-                };
-                if (provider.name === 'OpenRouter') {
-                    headers['HTTP-Referer'] = 'https://github.com/johntezali56/UltraTech-MD';
-                    headers['X-Title'] = 'UltraTech-MD TechAI';
-                }
-                const response = await fetch(provider.url, {
-                    method: 'POST', headers, body: JSON.stringify(payload)
-                });
-                if (response.ok) {
+            const headers = {
+                'Authorization': `Bearer ${provider.key}`,
+                'Content-Type': 'application/json'
+            };
+            if (provider.name === 'OpenRouter') {
+                headers['HTTP-Referer'] = 'https://github.com/johntezali56/UltraTech-MD';
+                headers['X-Title'] = 'UltraTech-MD TechAI';
+            }
+
+            // Retry transient Gemini/provider outages, but never waste retries on billing failures.
+            const maxAttempts = provider.name === 'Gemini' ? 3 : 1;
+            for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+                try {
+                    const response = await fetch(provider.url, {
+                        method: 'POST', headers, body: JSON.stringify(payload)
+                    });
+                    if (response.ok) {
+                        response._techaiProvider = provider.name;
+                        return response;
+                    }
                     response._techaiProvider = provider.name;
-                    return response;
+                    lastResponse = response;
+                    const errorBody = await response.clone().json().catch(() => ({}));
+                    const failure = {
+                        provider: provider.name,
+                        model: provider.model,
+                        status: response.status,
+                        code: errorBody?.error?.code || errorBody?.error?.status || 'unknown',
+                        message: String(errorBody?.error?.message || errorBody?.message || 'Provider rejected the request').slice(0, 300),
+                        attempt
+                    };
+                    providerFailures.push(failure);
+                    console.error(`[TECHAI] ${provider.name} request failed:`, failure);
+
+                    // 402 means OpenRouter has no usable credits; skip it and continue immediately.
+                    if (provider.name === 'OpenRouter' && response.status === 402) break;
+                    // Retry Gemini only for temporary server errors and rate limits.
+                    if (provider.name !== 'Gemini' || ![429, 500, 502, 503, 504].includes(response.status) || attempt === maxAttempts) break;
+                    await new Promise(resolve => setTimeout(resolve, 700 * attempt));
+                } catch (error) {
+                    const failure = {
+                        provider: provider.name,
+                        model: provider.model,
+                        status: 0,
+                        code: error?.code || error?.name || 'NETWORK_ERROR',
+                        message: String(error?.message || error || 'Network request failed').slice(0, 300),
+                        attempt
+                    };
+                    providerFailures.push(failure);
+                    console.error(`[TECHAI] ${provider.name} request threw:`, failure);
+                    if (provider.name !== 'Gemini' || attempt === maxAttempts) break;
+                    await new Promise(resolve => setTimeout(resolve, 700 * attempt));
                 }
-                response._techaiProvider = provider.name;
-                lastResponse = response;
-                const errorBody = await response.clone().json().catch(() => ({}));
-                const failure = {
-                    provider: provider.name,
-                    model: provider.model,
-                    status: response.status,
-                    code: errorBody?.error?.code || errorBody?.error?.status || 'unknown',
-                    message: String(errorBody?.error?.message || errorBody?.message || 'Provider rejected the request').slice(0, 300)
-                };
-                providerFailures.push(failure);
-                console.error(`[TECHAI] ${provider.name} request failed:`, failure);
-            } catch (error) {
-                const failure = {
-                    provider: provider.name,
-                    model: provider.model,
-                    status: 0,
-                    code: error?.code || error?.name || 'NETWORK_ERROR',
-                    message: String(error?.message || error || 'Network request failed').slice(0, 300)
-                };
-                providerFailures.push(failure);
-                console.error(`[TECHAI] ${provider.name} request threw:`, failure);
             }
         }
         if (lastResponse) {
