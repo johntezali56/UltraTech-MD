@@ -114,6 +114,7 @@ import { getBannedUsers, banUser, mapLidToPhone, getPhoneFromLid } from './datab
 import { restoreFromGist, startBackupInterval } from './libraries/dbBackup.js';
 import { getCachedSettings, getCachedSettingsSync, invalidateSettings } from './libraries/settingsCache.js';
 import { botname, config } from './configuration/settings.js';
+import { translateOutgoingContent } from './libraries/language.js';
 import { DateTime } from 'luxon';
 import { commands, totalCommands, commandsReady } from './handlers/commandHandler.js';
 import groupEvents from './handlers/eventHandler.js';
@@ -983,6 +984,9 @@ async function startUltraTech() {
       client._stealthPatched = true;
       const _origSend = client.sendMessage.bind(client);
       client.sendMessage = async function (jid, content, options) {
+        try {
+          content = await translateOutgoingContent(content);
+        } catch {}
         try {
           const rawText = content?.text || content?.caption || '';
           if (typeof rawText === 'string' && /╭[─━][❏〔]\s*「?[^」\n]*menu/i.test(rawText) && !content?._adaptedMenu) {
