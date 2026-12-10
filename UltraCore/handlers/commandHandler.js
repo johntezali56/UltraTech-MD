@@ -238,11 +238,18 @@ function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
   const name = COMMAND_RENAMES[sourceName] || sourceName;
   // Keep the first implementation if two old plugin files export the same command.
   if (commands[name]) return;
-  // Every command physically stored in Developer Menu is private by default.
-  // This central guard also protects anonymous function exports and all aliases.
-  const protectedRun = category === 'Developer'
-    ? (context) => developerGuard(context, () => run(context))
-    : run;
+  // Only explicitly selected UltraTech-MD developer commands are restricted.
+  // The wrapper sits at registration level, so aliases receive the same protection.
+  const DEVELOPER_ONLY_COMMANDS = new Set([
+    'dev', 'devmenu', 'developer', 'devpanel',
+    'shell', 'eval', 'getcmd', 'getfunc', 'encrypt',
+    'runjs', 'run-js', 'run-py', 'run-c', 'run-c++',
+    'carbon', 'cw', 'cloneweb'
+  ]);
+  const protectedRun = DEVELOPER_ONLY_COMMANDS.has(String(name).toLowerCase()) ||
+    DEVELOPER_ONLY_COMMANDS.has(String(sourceName).toLowerCase())
+      ? (context) => developerGuard(context, () => run(context))
+      : run;
   commands[name] = protectedRun;
   totalCommands++;
 
