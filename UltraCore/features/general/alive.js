@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
-import { botname } from '../../configuration/settings.js';
+import { botname, config } from '../../configuration/settings.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
 import { getGreeting, getInspirationalMessage } from '../../libraries/language.js';
 
@@ -27,7 +27,7 @@ export default {
     client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
 
     const bName = botname || 'UltraTech-MD';
-    const greeting = getTimeGreeting();
+    const greeting = getGreeting(config.timezone);
 
     try {
       const uptime = process.uptime();
@@ -64,7 +64,7 @@ export default {
       const name = m.pushName || m.name || 'there';
       const tag = stillLid ? null : (String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, '') || null);
       const who = stillLid ? name : ('@' + tag);
-      const caption = `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${getInspirationalMessage()}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
+      const caption = `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ ✨ ${getInspirationalMessage(config.timezone)}\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
       const mentionList = stillLid ? [] : [displayJid];
 
       try {
