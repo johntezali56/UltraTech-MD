@@ -82,7 +82,9 @@ function sourcePageFrom(item) {
   const candidates = [
     item?.pageUrl, item?.page_url, item?.sourceUrl, item?.source_url,
     item?.originUrl, item?.origin_url, item?.landingPage, item?.landing_page,
-    item?.link, item?.source, item?.webpage, item?.contextUrl, item?.context_url
+    item?.hostPageUrl, item?.hostPageDisplayUrl, item?.host_page_url,
+    item?.link, item?.source, item?.webpage, item?.contextUrl, item?.context_url,
+    item?.url
   ];
   for (const candidate of candidates) {
     const url = normalizeUrl(typeof candidate === 'object' ? candidate.url || candidate.href : candidate);
