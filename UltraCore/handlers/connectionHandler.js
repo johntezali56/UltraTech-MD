@@ -22,11 +22,7 @@ let trialCheckInterval = null;
 let trialConfirmedPaid = false;
 
 function getGreeting() {
-  const hour = DateTime.now().setZone(config.timezone).hour;
-  if (hour >= 5 && hour < 12) return "Hey there! Ready to kick off the day?";
-  if (hour >= 12 && hour < 18) return "What's up? Time to make things happen!";
-  if (hour >= 18 && hour < 22) return "Evening vibes! Let's get to it!";
-  return "Late night? Let's see what's cooking!";
+  return getLocalizedGreeting(config.timezone);
 }
 
 function getCurrentTime() {
