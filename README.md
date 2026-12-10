@@ -11,7 +11,7 @@
 
 **A fast WhatsApp multi-device bot for group control, automation, AI chat, media editing and fun commands.**
 
-<img src="https://raw.githubusercontent.com/xhclintohn/Music-Clips-Collection/main/images/toxicx.png" width="100%" />
+<img src="https://github.com/johntezali56/UltraTech-MD/blob/main/UltraCore/ultramd.jpg" width="100%" />
 
 [![Changelog](https://img.shields.io/badge/Changelog-View%20all%20versions-blue?style=for-the-badge)](CHANGELOG.md)
 
@@ -53,7 +53,7 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
 ---
 
-## Why Toxic-MD?
+## Why ULTRA MD?
 
 | Feature | Details |
 |---|---|
@@ -73,26 +73,25 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
 **Step 1 — Fork the repository**
 
-[![Fork Repo](https://img.shields.io/badge/FORK%20REPOSITORY-brightgreen?style=for-the-badge&logo=github)](https://github.com/xhclintohn/Toxic-MD/fork)
+[![Fork Repo](https://img.shields.io/badge/FORK%20REPOSITORY-brightgreen?style=for-the-badge&logo=github)](https://github.com/johntezali56/UltraTech-MD/fork)
 
 **Step 2 — Pair your WhatsApp**
 
-[![Pair WhatsApp](https://img.shields.io/badge/PAIR%20WHATSAPP-blue?style=for-the-badge&logo=whatsapp&logoColor=white)](https://fork.nyxtechs.net)
+[![Pair WhatsApp](https://img.shields.io/badge/PAIR%20WHATSAPP-blue?style=for-the-badge&logo=whatsapp&logoColor=white)](http://51.68.234.157:20084/)
 
 **Step 3 — Deploy the bot**
 
-[![Deploy Bot](https://img.shields.io/badge/DEPLOY%20BOT-orange?style=for-the-badge&logo=rocket)](https://fork.nyxtechs.net)
+[![Deploy Bot](https://img.shields.io/badge/DEPLOY%20BOT-orange?style=for-the-badge&logo=rocket)](https://github.com/johntezali56/UltraTech-MD/fork)
 
 ### Quick start
-
-1. Visit **https://nyxtechs.net/pairing**
+1. Get yourself ready 
 2. Open WhatsApp on your phone
 3. Go to **Settings → Linked Devices**
 4. Tap **Pair Device** and scan or enter the pairing code
 
 Then set your session ID:
 
-```env
+```env in .env file
 SESSION=YOUR_SESSION_ID
 ```
 
@@ -100,7 +99,7 @@ SESSION=YOUR_SESSION_ID
 
 ## Features
 
-**NEW in 1.2.34**
+**NEW in 1.4.1**
 
 - `.save` saves group statuses and channel posts — reply to one with `.save`, or use `.save <number>` / `.save list`
 - `.dgs` deletes any group status by replying to it, even ones the bot never saw
@@ -152,7 +151,7 @@ SESSION=YOUR_SESSION_ID
 
 ## For developers
 
-Toxic-MD runs on [Toxic Baileys](https://github.com/xhclintohn/Baileys). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [Toxic Pairing](https://github.com/xdxhclinton3/Toxic-Pairing-XD) site.
+Toxic-MD runs on [Toxic Baileys](https://github.com/xhclintohn/Baileys). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [Toxic Pairing](http://51.68.234.157:20084/) site.
 
 <details>
 <summary>Connection example (pairing code)</summary>
