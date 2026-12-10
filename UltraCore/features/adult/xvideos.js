@@ -57,7 +57,7 @@ export default async (context) => {
             const pattern = new RegExp(`html5player\\.${escapedMethod}\\(\\s*(['"\\x60])([\\s\\S]*?)\\1\\s*\\)`);
             const value = pattern.exec(html)?.[2];
             return value
-                ? value.replace(/\\\\\//g, '/').replace(/&amp;/g, '&')
+                ? value.replace(/\\\//g, '/').replace(/&amp;/g, '&')
                 : null;
         };
 
@@ -67,7 +67,7 @@ export default async (context) => {
         const videoTitle = getPlayerValue('setVideoTitle') || 'Untitled';
         const mp4Url = highUrl || lowUrl;
 
-        if (!mp4Url || !/^https?:\\/\\//i.test(mp4Url)) {
+        if (!mp4Url || !/^https?:\/\//i.test(mp4Url)) {
             await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
             return sendInteractive(client, m, `╭─❏ 「 XVIDEOS 」
 │ The result was found, but its direct video
