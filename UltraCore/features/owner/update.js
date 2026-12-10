@@ -233,6 +233,21 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null, progres
                 return true;
             }
         });
+
+        // Explicitly restore required branded images after the recursive update copy.
+        // This protects menu/startup artwork on hosts where recursive copy filtering
+        // or an incomplete local checkout leaves these assets out of place.
+        for (const asset of ['UltraCore/ultramd.jpg', 'UltraCore/ultratech.jpg']) {
+            const sourceAsset = path.join(srcDir, ...asset.split('/'));
+            const targetAsset = path.join(root, ...asset.split('/'));
+            if (fs.existsSync(sourceAsset)) {
+                fs.mkdirSync(path.dirname(targetAsset), { recursive: true });
+                fs.copyFileSync(sourceAsset, targetAsset);
+            } else if (!fs.existsSync(targetAsset)) {
+                throw new Error('Update package is missing required image: ' + asset);
+            }
+        }
+
         if (dependenciesChanged(oldPkg, newPkg)) {
             await progress?.('Installing dependencies', 88);
             await installDependenciesPreservingBaileys(root, opts);
