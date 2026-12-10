@@ -106,6 +106,12 @@ SESSION=YOUR_SESSION_ID
 
 **NEW in 1.4.3**
 
+- Update notifications use the UltraTech-MD branded image with image-header buttons instead of a location-style placeholder.
+- Feature-folder commands are loaded additively; existing handlers keep priority and the menu count reflects unique registrations.
+- The .alive mini-app reports the version from the bot's own package metadata.
+
+**From 1.4.2**
+
 - Improved 18+ image-search parsing with Google/Bing retries and Brave page-link fallback.
 - Added video-search fallbacks for supported adult sites and hardened XVIDEOS extraction fallback.
 - Added alternate provider categories for random NSFW image commands.

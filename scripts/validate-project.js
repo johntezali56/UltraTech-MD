@@ -95,7 +95,7 @@ check(handler.includes("path.join(__dirname, '..', 'commands')"), 'Command loade
 check(handler.includes('function collectFiles(directory)'), 'Command loader does not recursively discover nested categories.');
 check(handler.includes('const featureCategories ='), 'Command loader does not additively register feature-folder commands.');
 const updateFeature = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'owner', 'update.js'), 'utf8');
-check(updateFeature.includes("path.join(process.cwd(), 'UltraCore', 'ultramd.jpg')") && updateFeature.includes('buttons.setThumbnail(image)'), 'Update buttons do not use the branded UltraTech thumbnail.');
+check(updateFeature.includes("path.join(process.cwd(), 'UltraCore', 'ultramd.jpg')") && updateFeature.includes('buttons.setMedia({ headerType: 4, imageMessage: preparedImage.imageMessage })'), 'Update buttons do not use the branded UltraTech thumbnail.');
 const aliveFeature = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'general', 'alive.js'), 'utf8');
 check(aliveFeature.includes('createAliveApp') && aliveFeature.includes('sendHtmlView(sock, m.chat, html'), '.alive does not send the interactive HTML mini-app.');
 const style = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'general', 'menustyle.js'), 'utf8');
