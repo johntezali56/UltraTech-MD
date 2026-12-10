@@ -19,7 +19,17 @@ const REPO = ['johntezali56/ultra-md'].includes(repoSetting.toLowerCase()) ? 'jo
 const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip', '.ultratech_language_initialized']);
 const COMMIT_TRACK_FILE = '.ultratech_commit';
 const UPDATE_NOTICE_FILE = path.join(process.cwd(), '.ultratech_update_notice.json');
-async function sendUpdateButtons(client, chat, text, prefix = '.') { const buttons = new ButtonV2(client); buttons.setBody(text).setFooter('Choose when to install').addButton('⚡ 𝐔𝐏𝐃𝐀𝐓𝐄 𝐍𝐎𝐖', `${prefix}updatenow`).addButton('𝐋𝐀𝐓𝐄𝐑 / 𝐂𝐀𝐍𝐂𝐄𝐋', `${prefix}updatelater`); return buttons.send(chat, { userJid: client.user?.id || '' }); }
+async function sendUpdateButtons(client, chat, text, prefix = '.') {
+    const imagePath = path.join(process.cwd(), 'UltraCore', 'ultramd.jpg');
+    let image = null;
+    try { if (fs.existsSync(imagePath)) image = fs.readFileSync(imagePath); } catch {}
+    const buttons = new ButtonV2(client);
+    buttons.setBody(text).setFooter('Choose when to install');
+    if (image) buttons.setThumbnail(image);
+    buttons.addButton('⚡ 𝐔𝐏𝐃𝐀𝐓𝐄 𝐍𝐎𝐖', `${prefix}updatenow`)
+        .addButton('𝐋𝐀𝐓𝐄𝐑 / 𝐂𝐀𝐍𝐂𝐄𝐋', `${prefix}updatelater`);
+    return buttons.send(chat, { userJid: client.user?.id || '' });
+}
 let idleRestartInterval = null;
 const IDLE_RESTART_MS = 30 * 60 * 1000;
 function scheduleIdleRestart(client, chat) {

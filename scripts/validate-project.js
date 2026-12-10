@@ -8,7 +8,7 @@ const warnings = [];
 const check = (condition, message) => condition ? null : errors.push(message);
 
 const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
-check(pkg.version === '1.4.2', `Expected package version 1.4.2, found ${pkg.version}`);
+check(pkg.version === '1.4.3', `Expected package version 1.4.3, found ${pkg.version}`);
 check(String(pkg.engines?.node || '').includes('22.5'), 'Node engine must require 22.5+ for the built-in SQLite auth store.');
 for (const file of ['index.js', 'bootstrap.js', 'UltraCore/engine.js']) {
   check(fs.existsSync(path.join(root, file)), `Missing startup file: ${file}`);
@@ -93,6 +93,11 @@ for (const image of ['ultramd.jpg', 'ultratech.jpg']) {
 const handler = fs.readFileSync(path.join(root, 'UltraCore', 'handlers', 'commandHandler.js'), 'utf8');
 check(handler.includes("path.join(__dirname, '..', 'commands')"), 'Command loader is not pointed at UltraCore/commands.');
 check(handler.includes('function collectFiles(directory)'), 'Command loader does not recursively discover nested categories.');
+check(handler.includes('const featureCategories ='), 'Command loader does not additively register feature-folder commands.');
+const updateFeature = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'owner', 'update.js'), 'utf8');
+check(updateFeature.includes("path.join(process.cwd(), 'UltraCore', 'ultramd.jpg')") && updateFeature.includes('buttons.setThumbnail(image)'), 'Update buttons do not use the branded UltraTech thumbnail.');
+const aliveFeature = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'general', 'alive.js'), 'utf8');
+check(aliveFeature.includes('createAliveApp') && aliveFeature.includes('sendHtmlView(sock, m.chat, html'), '.alive does not send the interactive HTML mini-app.');
 const style = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'general', 'menustyle.js'), 'utf8');
 check(!/aliases:\s*\[[^\]]*menutheme/i.test(style), '.menustyle must not alias .menutheme.');
 check(style.includes('menuStyle || 12'), 'Emerald Frame must be the default menu layout.');
