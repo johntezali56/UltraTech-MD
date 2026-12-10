@@ -25,7 +25,8 @@ function moduleShape(source) {
   const [imports, exports] = lexer.parse(source);
   return {
     imports: imports.map(item => item.n ?? (item.d >= 0 ? '<dynamic>' : '<import-meta>')).sort(),
-    exports: [...exports].sort(),
+    exports: exports.map(item => item.n).sort(),
+    exportedLocals: exports.map(item => item.ln).filter(Boolean),
   };
 }
 
@@ -38,15 +39,15 @@ for (const file of files) {
     module: true,
     ecma: 2022,
     compress: { passes: 2, keep_fnames: true, keep_classnames: true },
-    mangle: { keep_fnames: true, keep_classnames: true },
+    mangle: { keep_fnames: true, keep_classnames: true, reserved: before.exportedLocals },
     keep_fnames: true,
     keep_classnames: true,
     format: { comments: /^!/, beautify: false },
   });
   if (!result.code) throw new Error(`Terser produced empty output for ${file}`);
   const after = moduleShape(result.code);
-  if (JSON.stringify(before) !== JSON.stringify(after)) {
-    throw new Error(`ESM interface changed in ${file}: ${JSON.stringify({ before, after })}`);
+  if (JSON.stringify({ imports: before.imports, exports: before.exports }) !== JSON.stringify({ imports: after.imports, exports: after.exports })) {
+    throw new Error(`ESM interface changed in ${file}: ${JSON.stringify({ before: { imports: before.imports, exports: before.exports }, after: { imports: after.imports, exports: after.exports } })}`);
   }
   const check = spawnSync(process.execPath, ['--check', '--input-type=module'], { input: result.code, encoding: 'utf8' });
   if (check.status !== 0) throw new Error(`Syntax check failed for ${file}: ${check.stderr || check.stdout}`);
