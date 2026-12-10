@@ -140,6 +140,7 @@ const Events = async (client, event, pict) => {
             const caption = customCaption ||
 `╭─❏ 「 WELCOME」
 │ 🌟 *${getGreeting(config.timezone)}, @${userName}! Welcome aboard!*
+│ ✨ ${getInspirationalMessage(config.timezone)}
 │ 
 │ 🤖 *Bot*: 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃
 │ 🦁 *Group*: ${metadata.subject}
