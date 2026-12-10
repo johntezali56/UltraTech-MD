@@ -154,7 +154,7 @@ function dependenciesChanged(oldPackageText, newPackageText) {
 
 async function installDependenciesPreservingBaileys(root, opts) {
     const baileysDir = path.join(root, 'node_modules', '@whiskeysockets', 'baileys');
-    const backupDir = path.join(os.tmpdir(), `.ultratech_baileys_backup_${path.basename(root)}`);
+    const backupDir = path.join('/tmp', `.ultratech_baileys_backup_${path.basename(root)}`);
     const hadBaileys = fs.existsSync(baileysDir);
     fs.rmSync(backupDir, { recursive: true, force: true });
     if (hadBaileys) fs.cpSync(baileysDir, backupDir, { recursive: true, force: true });
@@ -210,7 +210,7 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null) {
         throw new Error('Downloaded release is incomplete: package.json or index.js is missing. Nothing was applied.');
     }
 
-    const rollbackDir = path.join(os.tmpdir(), `.ultratech_rollback_${path.basename(root)}`);
+    const rollbackDir = path.join('/tmp', `.ultratech_rollback_${path.basename(root)}`);
     fs.rmSync(rollbackDir, { recursive: true, force: true });
     fs.cpSync(root, rollbackDir, {
         recursive: true, force: true,
