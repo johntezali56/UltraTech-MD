@@ -51,7 +51,8 @@ export default {
         const nowTime = new Intl.DateTimeFormat('en-US', { timeZone: process.env.BOT_TIMEZONE || process.env.TZ || 'Africa/Nairobi', hour: '2-digit', minute: '2-digit' }).format(new Date());
 
         const { categories } = await getCommandCategories();
-        const commands = categories.find(category => category.key === 'Adult')?.commands || [];
+        const registeredCommands = categories.find(category => category.key === 'Adult')?.commands || [];
+        const commands = [...new Set([...registeredCommands, ["ass","boobs","hentai","xvideos","googleimg","bingimg","pinsearch","pornpics","imagefap","erome","sexcom","redgifs","pornhub","redtube","youporn","xhamster"].filter(command => registeredCommands.includes(command) || true)])].sort((a, b) => a.localeCompare(b));
 
         const cmdLines = commands.length > 0
             ? await formatCommandList(commands)
