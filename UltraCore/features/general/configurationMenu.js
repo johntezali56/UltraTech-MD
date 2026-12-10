@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
-import { getCommandCategories, formatCommandList, formatMenuLabel } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuLabel, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'settingsmenu',
@@ -27,14 +27,13 @@ export default {
         .join('');
     };
 
-    let menuText = `╭─❏ 「 ${await formatMenuLabel('SETTINGS MENU')}」
-│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+    let menuText = await formatMenuHeader('SETTINGS MENU', effectivePrefix);
 
     const { categories } = await getCommandCategories();
     const commandFiles = categories.find(category => category.key === 'Settings')?.commands || [];
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
-    menuText += `╰───────────────\n`;
+    menuText += await formatMenuFooter();
 
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
     await client.sendMessage(m.chat, {
