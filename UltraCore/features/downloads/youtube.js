@@ -1,5 +1,5 @@
 import { sendInteractive } from '../../libraries/sendInteractive.js';
-import { cypherxSearch, cypherxDownload, cleanFilename } from '../../libraries/cypherxDownloader.js';
+import { cypherxSearch, cypherxDownload, cleanFilename } from '../../libraries/ultratechdownlod.js';
 import { mkdtemp, writeFile, readFile, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
