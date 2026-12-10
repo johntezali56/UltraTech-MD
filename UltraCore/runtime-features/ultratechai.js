@@ -4,6 +4,15 @@ import AdmZip from 'adm-zip';
 import JSZip from 'jszip';
 import { load as loadHtml } from 'cheerio';
 import { isAuthorizedDeveloper } from '../libraries/developerAccess.js';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+
+async function downloadBaileysMediaBuffer(mediaMessage, mediaType) {
+    if (!mediaMessage) return null;
+    const stream = await downloadContentFromMessage(mediaMessage, mediaType);
+    const chunks = [];
+    for await (const chunk of stream) chunks.push(Buffer.from(chunk));
+    return Buffer.concat(chunks);
+}
 
 const GH_USERNAME = 'johntezali56';
 const HISTORY_TTL = 6 * 60 * 60 * 1000;
@@ -346,12 +355,24 @@ export default async (context) => {
         }
         return null;
     };
+    const findDocumentNode = (node, depth = 0) => {
+        if (!node || typeof node !== 'object' || depth > 8) return null;
+        if (node.documentMessage) return node.documentMessage;
+        const wrappers = ['deviceSentMessage', 'ephemeralMessage', 'viewOnceMessage',
+            'viewOnceMessageV2', 'viewOnceMessageV2Extension', 'documentWithCaptionMessage', 'editedMessage'];
+        for (const key of wrappers) {
+            const nested = node[key]?.message || node[key];
+            const found = findDocumentNode(nested, depth + 1);
+            if (found) return found;
+        }
+        return null;
+    };
     const currentImageNode = findImageNode(rawMessage);
+    const currentDocumentNode = findDocumentNode(rawMessage);
     const currentMime = String(m.msg?.mimetype || currentImageNode?.mimetype ||
-        rawMessage.documentMessage?.mimetype || '').toLowerCase();
+        currentDocumentNode?.mimetype || '').toLowerCase();
     const currentIsImage = currentMime.startsWith('image/') || m.mtype === 'imageMessage' || !!currentImageNode;
-    const currentDocument = m.msg?.fileName ? m.msg :
-        (rawMessage.documentMessage || rawMessage.documentWithCaptionMessage?.message?.documentMessage || null);
+    const currentDocument = (m.msg?.fileName || m.mtype === 'documentMessage') ? m.msg : currentDocumentNode;
     const quotedMime = String(m.quoted?.mimetype || '').toLowerCase();
     const quotedIsImage = quotedMime.startsWith('image/');
     if (!body && !currentIsImage && !currentDocument && !m.quoted) return;
@@ -436,13 +457,35 @@ export default async (context) => {
     if (currentIsImage || quotedIsImage) {
         try {
             if (currentIsImage) {
-                pendingImageBuf = await client.downloadMediaMessage(m);
+                const currentMediaNode = currentImageNode || m.msg ||
+                    rawMessage.imageMessage || rawMessage.documentMessage ||
+                    rawMessage.documentWithCaptionMessage?.message?.documentMessage;
+                const currentMediaType = (
+                    rawMessage.documentMessage ||
+                    rawMessage.documentWithCaptionMessage?.message?.documentMessage ||
+                    m.mtype === 'documentMessage' ||
+                    !!m.msg?.fileName
+                ) ? 'document' : 'image';
                 pendingImageMime = currentMime || 'image/jpeg';
+                try {
+                    pendingImageBuf = await downloadBaileysMediaBuffer(currentMediaNode, currentMediaType);
+                } catch (streamError) {
+                    if (typeof client.downloadMediaMessage === 'function') {
+                        pendingImageBuf = await client.downloadMediaMessage(m);
+                    } else {
+                        throw streamError;
+                    }
+                }
             } else if (quotedIsImage && typeof m.quoted.download === 'function') {
                 pendingImageBuf = await m.quoted.download();
                 pendingImageMime = quotedMime || 'image/jpeg';
+            } else if (quotedIsImage) {
+                const quotedMediaNode = m.quoted?.msg || m.quoted?.message?.imageMessage;
+                pendingImageBuf = await downloadBaileysMediaBuffer(quotedMediaNode, 'image');
+                pendingImageMime = quotedMime || 'image/jpeg';
             }
             if (pendingImageBuf?.length) {
+                pendingImageBuf = Buffer.from(pendingImageBuf);
                 pendingImageExt = pendingImageMime.split('/')[1]?.split(';')[0] || 'jpg';
             } else {
                 pendingImageBuf = null;
@@ -461,19 +504,43 @@ export default async (context) => {
     const quotedDocument = m.quoted && m.quoted.mimetype && !quotedIsImage ? m.quoted : null;
     const activeDocument = currentDocument || quotedDocument;
     if (!pendingImageBuf && activeDocument) {
+        const fileName = activeDocument.fileName || activeDocument.filename || 'uploaded-file';
+        const documentMime = String(activeDocument.mimetype || 'application/octet-stream').toLowerCase();
         try {
-            const fileBuffer = currentDocument
-                ? await client.downloadMediaMessage(m)
-                : (typeof m.quoted.download === 'function' ? await m.quoted.download() : null);
+            let fileBuffer = null;
+            if (currentDocument) {
+                try {
+                    fileBuffer = await downloadBaileysMediaBuffer(currentDocument, 'document');
+                } catch (streamError) {
+                    if (typeof client.downloadMediaMessage === 'function') {
+                        fileBuffer = await client.downloadMediaMessage(m);
+                    } else {
+                        throw streamError;
+                    }
+                }
+            } else if (quotedDocument) {
+                try {
+                    fileBuffer = await downloadBaileysMediaBuffer(quotedDocument, 'document');
+                } catch (streamError) {
+                    if (typeof m.quoted.download === 'function') fileBuffer = await m.quoted.download();
+                    else throw streamError;
+                }
+            }
             if (fileBuffer?.length) {
-                const fileName = activeDocument.fileName || activeDocument.filename || 'uploaded-file';
+                fileBuffer = Buffer.from(fileBuffer);
                 const extracted = extractFileText(fileBuffer, fileName);
-                documentContext = `Uploaded file: ${fileName}\nExtracted content:\n${extracted}`;
+                documentContext = `The user has attached a file for inspection. The file is already attached; do not ask them to upload it again.\nFile name: ${fileName}\nMIME type: ${documentMime}\nFile size: ${fileBuffer.length} bytes\nExtracted content:\n${extracted}`;
             } else {
-                documentContext = 'The user attached a file, but the file bytes could not be downloaded.';
+                console.error('[TECHAI] Document download returned no bytes:', { fileName, mime: documentMime });
+                try { await client.sendPresenceUpdate('paused', m.chat); } catch {}
+                await client.sendMessage(m.chat, { text: `I received "${fileName}", but WhatsApp did not provide the file data. Please try sending it again as a document.` }, { quoted: m });
+                return;
             }
         } catch (error) {
-            documentContext = 'The user attached a file, but reading it failed: ' + (error?.message || 'unknown error');
+            console.error('[TECHAI] Document download failed:', { fileName, mime: documentMime, error: error?.message || String(error) });
+            try { await client.sendPresenceUpdate('paused', m.chat); } catch {}
+            await client.sendMessage(m.chat, { text: `I received "${fileName}", but I couldn't read its contents: ${error?.message || 'media download failed'}. Please try sending it again as a document.` }, { quoted: m });
+            return;
         }
     }
 
