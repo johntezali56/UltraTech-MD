@@ -20,6 +20,18 @@ const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.jso
 const COMMIT_TRACK_FILE = '.ultratech_commit';
 const UPDATE_NOTICE_FILE = path.join(process.cwd(), '.ultratech_update_notice.json');
 async function sendUpdateButtons(client, chat, text, prefix = '.') { const buttons = new ButtonV2(client); buttons.setBody(text).setFooter('Choose when to install').addButton('⚡ Update now', `${prefix}updatenow`).addButton('Later / Cancel', `${prefix}updatelater`); return buttons.send(chat, { userJid: client.user?.id || '' }); }
+async function sendPostUpdateRestartButtons(client, chat, root, info, prefix = '.') {
+    const imagePath = path.join(root, 'UltraCore', 'ultramd.jpg');
+    let image = null;
+    try { if (fs.existsSync(imagePath)) image = fs.readFileSync(imagePath); } catch {}
+    const details = (Array.isArray(info.changes) ? info.changes : []).slice(0, 4);
+    const body = fmt('UPDATE SUCCESSFUL\n│ New version *' + (info.version || 'latest') + '* is installed and ready.\n│' + (details.length ? '\n│ ' + details.join('\n│ ') : '\n│ All update files have been installed.') + '\n│\n│ Choose when to restart the bot.');
+    const buttons = new ButtonV2(client);
+    buttons.setBody(body).setFooter('UltraTech-MD · Update complete');
+    if (image) buttons.setThumbnail(image);
+    buttons.addButton('Restart now', `${prefix}restartnow`).addButton('Restart later', `${prefix}restartlater`);
+    return buttons.send(chat, { userJid: client.user?.id || '' });
+}
 async function editProgress(client, chat, key, stage, percent) { const n = Math.max(0, Math.min(10, Math.round(percent / 10))); const bar = '█'.repeat(n) + '░'.repeat(10-n); const text = fmt('LIVE UPDATE [' + percent + '%]\n│ ' + bar + '\n│ ' + stage + '\n│ Please wait...'); return key?.id ? client.sendMessage(chat, { text, edit: key }) : client.sendMessage(chat, { text }); }
 function savePostUpdateNotice(info) { try { fs.writeFileSync(UPDATE_NOTICE_FILE, JSON.stringify(info)); } catch {} }
 
@@ -263,15 +275,26 @@ async function performZipUpdate(client, m, opts, root, remoteSha = null, progres
 
 export default {
     name: 'update',
-    aliases: ['botupdate', 'selfupdate', 'checkupdate', 'upd', 'updatenow', 'updatelater'],
+    aliases: ['botupdate', 'selfupdate', 'checkupdate', 'upd', 'updatenow', 'updatelater', 'restartnow', 'restartlater'],
     description: 'Update UltraTech-MD and Baileys — checks versions, commits, and changed files (.update check / .update force / .update baileys)',
     run: async (context) => {
         await publicUpdateGuard(context, async () => {
             const { client, m, args, prefix = '.' } = context;
             const root = process.cwd();
             const opts = { cwd: root, timeout: 300000, maxBuffer: 1024 * 1024 * 20 };
-            const sub = (args?.[0] || (context.command === 'updatenow' ? 'now' : context.command === 'updatelater' ? 'later' : '')).toLowerCase();
-            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : ['now', 'updatenow'].includes(sub) ? 'now' : ['later', 'updatelater'].includes(sub) ? 'later' : 'update';
+            const invoked = String(context.command || '').toLowerCase();
+            const sub = (args?.[0] || (invoked === 'updatenow' ? 'now' : invoked === 'updatelater' ? 'later' : invoked)).toLowerCase();
+            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : ['now', 'updatenow'].includes(sub) ? 'now' : ['later', 'updatelater'].includes(sub) ? 'later' : sub === 'restartnow' ? 'restartnow' : sub === 'restartlater' ? 'restartlater' : 'update';
+            if (mode === 'restartnow') {
+                try { fs.rmSync(UPDATE_NOTICE_FILE, { force: true }); } catch {}
+                await sendInteractive(client, m, fmt('Restarting UltraTech-MD now...'));
+                doRestart();
+                return;
+            }
+            if (mode === 'restartlater') {
+                try { fs.rmSync(UPDATE_NOTICE_FILE, { force: true }); } catch {}
+                return sendInteractive(client, m, fmt('Restart postponed. The updated files are installed; the bot will use them after its next restart.'));
+            }
             client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
             if (mode === 'later') return sendInteractive(client, m, fmt('Update cancelled. No files were changed.'));
             try {
@@ -373,10 +396,10 @@ export default {
                     notes.push('Baileys updated: ' + (bailsLocal || 'none') + ' → ' + (bailsAfter || 'unknown'));
                 }
 
-                client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
-                await progress('Update successful — restarting UltraTech-MD', 100);
-                savePostUpdateNotice({ version: readVersion(path.join(root, 'package.json')), changes: notes, commit: remoteCommit?.message || 'Latest repository changes', at: new Date().toISOString() });
-                doRestart();
+                await progress('Update successful — waiting for your restart choice', 100);
+                const postUpdateInfo = { version: readVersion(path.join(root, 'package.json')), changes: notes, commit: remoteCommit?.message || 'Latest repository changes', at: new Date().toISOString() };
+                savePostUpdateNotice(postUpdateInfo);
+                await sendPostUpdateRestartButtons(client, m.chat, root, postUpdateInfo, prefix);
             } catch (e) {
                 client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
                 return sendInteractive(client, m, fmt('Update failed: ' + String(e?.response?.data?.message || e?.message || e).split('\n')[0]));
