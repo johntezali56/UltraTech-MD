@@ -30,6 +30,34 @@ async function transcode(buffer, mode) {
 }
 
 const pending = new Map();
+const replyListeners = new Map();
+
+function getReplyText(message) {
+  const content = message?.message || {};
+  return String(
+    content.conversation ||
+    content.extendedTextMessage?.text ||
+    content.imageMessage?.caption ||
+    content.videoMessage?.caption ||
+    content.documentMessage?.caption ||
+    content.buttonsResponseMessage?.selectedButtonId ||
+    content.templateButtonReplyMessage?.selectedId ||
+    content.listResponseMessage?.singleSelectReply?.selectedRowId ||
+    ''
+  ).trim();
+}
+
+function getQuotedMessageId(message) {
+  const content = message?.message || {};
+  return content.extendedTextMessage?.contextInfo?.stanzaId ||
+    content.imageMessage?.contextInfo?.stanzaId ||
+    content.videoMessage?.contextInfo?.stanzaId ||
+    content.documentMessage?.contextInfo?.stanzaId ||
+    content.buttonsResponseMessage?.contextInfo?.stanzaId ||
+    content.templateButtonReplyMessage?.contextInfo?.stanzaId ||
+    content.listResponseMessage?.contextInfo?.stanzaId ||
+    null;
+}
 
 async function sendFormatChoices(client, m, message, prefix) {
   try {
@@ -130,7 +158,56 @@ export default {
       const message = '╭─❏ 「 YOUTUBE 」\n│ 🎵 ' + item.title +
         (item.author ? '\n│ 👤 ' + item.author : '') +
         '\n╰───────────────\nReply with:\n1️⃣ Video (480p)\n2️⃣ Audio (MP3)\n\nUse ' + commandPrefix + 'youtube 1 or ' + commandPrefix + 'youtube 2.';
-      await sendFormatChoices(client, m, message, commandPrefix);
+      const promptMessage = await sendFormatChoices(client, m, message, commandPrefix);
+      const promptId = promptMessage?.key?.id;
+      if (promptId && client.ev?.on) {
+        const previous = replyListeners.get(key);
+        if (previous) {
+          client.ev.off?.('messages.upsert', previous.handler);
+          clearTimeout(previous.timer);
+        }
+
+        const handler = async ({ messages = [] } = {}) => {
+          for (const incoming of messages) {
+            if (incoming.key?.fromMe) continue;
+            if (incoming.key?.remoteJid !== m.chat) continue;
+            if (getQuotedMessageId(incoming) !== promptId) continue;
+
+            const reply = getReplyText(incoming);
+            if (reply !== '1' && reply !== '2') continue;
+
+            client.ev.off?.('messages.upsert', handler);
+            const active = replyListeners.get(key);
+            if (active?.handler === handler) {
+              clearTimeout(active.timer);
+              replyListeners.delete(key);
+            }
+            pending.delete(key);
+
+            const replyMessage = {
+              chat: incoming.key.remoteJid,
+              sender: incoming.key.participant || incoming.key.remoteJid,
+              key: incoming.key,
+              message: incoming.message
+            };
+            try {
+              await deliverSelected(item, reply);
+            } catch (error) {
+              console.error('[YouTube Reply Download]', error);
+              await client.sendMessage(m.chat, { react: { text: '❌', key: incoming.key } }).catch(() => {});
+              await sendInteractive(client, replyMessage, 'YouTube failed: ' + String(error?.message || error).slice(0, 250));
+            }
+            return;
+          }
+        };
+
+        const timer = setTimeout(() => {
+          client.ev.off?.('messages.upsert', handler);
+          if (replyListeners.get(key)?.handler === handler) replyListeners.delete(key);
+        }, 10 * 60 * 1000);
+        replyListeners.set(key, { handler, timer });
+        client.ev.on('messages.upsert', handler);
+      }
       await client.sendMessage(m.chat, { react: { text: '✅', key: m.key } }).catch(() => {});
     } catch (error) {
       console.error('[YouTube Search/Download]', error);
