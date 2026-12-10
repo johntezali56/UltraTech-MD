@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.2 — Search reliability and 18+ command fixes
+
+- Hardened image-result URL parsing for Google, Bing, and Pinterest search responses.
+- Added Google/Bing retries and Brave page-link fallback for supported 18+ image searches.
+- Routed RedGIFs and other supported adult video searches through web results.
+- Added a web-search fallback when XVIDEOS blocks direct result extraction.
+- Added alternate provider categories for random Ass and Boobs image commands.
+- Updated the project package version and validation target to `1.4.2`.
+
+
 ## 1.4.0 — UltraTech-MD access and maintenance refresh
 
 - Applied the developer-number guard to every command loaded from Developer Menu, including aliases and newly added commands; added private `.setenv` / `.setenv status` for safely updating approved API-key variables without opening the server file manager.
