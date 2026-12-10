@@ -884,8 +884,8 @@ export default async (context) => {
                     name: 'Gemini', key: _geminiKey,
                     url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
                     model: requestedModel === 'qwen/qwen3.8-27b'
-                        ? (runtimeEnv.GEMINI_VISION_MODEL || 'gemini-2.5-flash')
-                        : (runtimeEnv.GEMINI_MODEL || 'gemini-2.5-flash')
+                        ? (runtimeEnv.GEMINI_VISION_MODEL || 'gemini-3.8-flash')
+                        : (runtimeEnv.GEMINI_MODEL || 'gemini-3.8-flash')
                 });
             }
         }
@@ -903,7 +903,7 @@ export default async (context) => {
                 'Authorization': `Bearer ${provider.key}`,
                 'Content-Type': 'application/json'
             };
-            // Retry transient Gemini/provider outages, but never waste retries on billing failures.
+            // Retry temporary Gemini outages and fall back to the current Gemini model if an older configured model returns 404.
             const maxAttempts = provider.name === 'Gemini' ? 3 : 1;
             for (let attempt = 1; attempt <= maxAttempts; attempt++) {
                 try {
@@ -928,6 +928,11 @@ export default async (context) => {
                     providerFailures.push(failure);
                     console.error(`[TECHAI] ${provider.name} request failed:`, failure);
 
+                    // Gemini 2.5 was retired; if an old/invalid configured model returns 404, retry with the current Gemini 3.8 Flash model.
+                    if (provider.name === 'Gemini' && response.status === 404 && provider.model !== 'gemini-3.8-flash' && attempt < maxAttempts) {
+                        provider.model = 'gemini-3.8-flash';
+                        continue;
+                    }
                     // Retry Gemini only for temporary server errors and rate limits.
                     if (provider.name !== 'Gemini' || ![429, 500, 502, 503, 504].includes(response.status) || attempt === maxAttempts) break;
                     await new Promise(resolve => setTimeout(resolve, 700 * attempt));
