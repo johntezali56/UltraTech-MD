@@ -21,6 +21,12 @@ export default async (client, m) => {
         const remoteJid = m.key?.remoteJid || m.chat || '';
         if (remoteJid.includes('@broadcast') || remoteJid.includes('@newsletter')) return;
         const settings = await getCachedSettings();
+        const body = String(m.body || m.text || '').trim();
+        const prefix = String(settings?.prefix || '.');
+        const disableCommand = new RegExp('^' + prefix.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\        const settings = await getCachedSettings();
+        const mode = normalizeMode(settings?.autoreact);') + '\\\\s*autoreact\\\\s+(?:off|disable|disabled|deactivate|deactivated|false|0|no|stop)\\\\b', 'i');
+        // The command that turns autoreact off must not receive one final automatic reaction.
+        if (disableCommand.test(body)) return;
         const mode = normalizeMode(settings?.autoreact);
         if (mode === 'off') return;
         const isGroup = m.isGroup === true || String(m.chat || '').endsWith('@g.us');
