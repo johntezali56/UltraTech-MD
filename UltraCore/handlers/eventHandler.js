@@ -189,7 +189,7 @@ const Events = async (client, event, pict) => {
 `╭─❏ 「 GOODBYE」
 │ 👋 *Take care, @${userName}! Until next time.*
 │ 
-│ 🤖 *Bot*: 𝐓𝐨𝐱𝐢𝐜-𝐌𝐃
+│ 🤖 *Bot*: 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃
 │ 🦁 *Group*: ${metadata.subject}
 │ 
 │ ✨ ${getInspirationalMessage(config.timezone)}
