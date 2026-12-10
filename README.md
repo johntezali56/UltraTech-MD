@@ -77,7 +77,7 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
 **Step 2 — Pair your WhatsApp**
 
-[![Pair WhatsApp](https://img.shields.io/badge/PAIR%20WHATSAPP-blue?style=for-the-badge&logo=whatsapp&logoColor=white)](http://51.68.234.157:20084/)
+[![Pair WhatsApp on ULTRATECH PAIRING HUB](https://img.shields.io/badge/PAIR%20WHATSAPP-blue?style=for-the-badge&logo=whatsapp&logoColor=white)](http://51.68.234.157:20084/)
 
 **Step 3 — Deploy the bot**
 
@@ -151,7 +151,7 @@ SESSION=YOUR_SESSION_ID
 
 ## For developers
 
-Toxic-MD runs on [UltraTech Baileys](https://github.com/johntezali56/Baileys)). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [Toxic Pairing](http://51.68.234.157:20084/) site.
+Toxic-MD runs on [UltraTech Baileys](https://github.com/johntezali56/Baileys)). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [ULTRATECH PAIRING HUB ](http://51.68.234.157:20084/) site.
 
 <details>
 <summary>Connection example (pairing code)</summary>
@@ -199,7 +199,7 @@ sock.ev.on('connection.update', async ({ connection, lastDisconnect, qr }) => {
 
 ## Safety notice
 
-> Using unofficial WhatsApp APIs may violate WhatsApp's Terms of Service. Toxic-MD is a self-hosted project. Use it responsibly.
+> Using unofficial WhatsApp APIs may violate WhatsApp's Terms of Service. UltraTech-MD is a self-hosted project. Use it responsibly.
 
 Best practices:
 
@@ -222,7 +222,7 @@ Best practices:
 
 ## Disclaimer
 
-> All features provided by Toxic-MD are strictly for **educational purposes only**.
+> All features provided by UltraTech-MD are strictly for **educational purposes only**.
 > The developer is not responsible for any misuse, account bans, or violations of WhatsApp's policies that may result from using this bot.
 
 ---
@@ -233,6 +233,6 @@ Best practices:
 
 Simple • Powerful • Multi-Device WhatsApp Bot
 
-*Built by xh_clinton*
+*Built by 👑 ali the king 👑*
 
 </div>
