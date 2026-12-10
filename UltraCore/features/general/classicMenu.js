@@ -31,7 +31,7 @@ export default {
         const time = DateTime.now().setZone(process.env.BOT_TIMEZONE || process.env.TZ || 'Africa/Nairobi').toLocaleString(DateTime.TIME_SIMPLE);
 
         let menuText = `${HOSTING_URL}\n\n` +
-            `╭─❏ 「 Fᴜʟʟ Mᴇɴᴜ」\n` +
+            `╭─❏ 「 ${await formatMenuLabel('FULL MENU')}」\n` +
             `│ ${greeting}, @${m.sender.split('@')[0].split(':')[0]}\n` +
             `│ \n` +
             `│ Bot: ${botname}\n` +
@@ -48,7 +48,7 @@ export default {
             menuText += `\n╰───────────────\n\n`;
         }
 
-        menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        menuText += `> ${await formatMenuLabel('UltraTech-MD')}`;
 
         try {
             if (!pict?.length) throw new Error('no menu image');
