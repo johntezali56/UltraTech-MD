@@ -66,7 +66,8 @@ export default {
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
 
         const audio = input === '2';
-        const { buffer: sourceBuffer, result } = await cypherxDownload(selected.url, audio ? 'audio' : 'video');\n        const buffer = await transcode(sourceBuffer, audio ? 'audio' : 'video');
+        const { buffer: sourceBuffer, result } = await cypherxDownload(selected.url, audio ? 'audio' : 'video');
+        const buffer = await transcode(sourceBuffer, audio ? 'audio' : 'video');
         const title = String(result.title || selected.title || 'YouTube media').slice(0, 100);
         const author = result.author || selected.author || '';
         const caption = '*' + title + '*' + (author ? '\nBy: ' + author : '') +
