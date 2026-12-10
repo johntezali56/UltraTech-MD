@@ -3,6 +3,22 @@ import { cypherxSearch, cypherxDownload, cleanFilename } from '../../libraries/c
 
 const pending = new Map();
 
+async function sendFormatChoices(client, m, message) {
+  try {
+    await client.sendMessage(m.chat, {
+      text: message,
+      title: 'Choose YouTube format',
+      footer: 'UltraTech-MD',
+      interactiveButtons: [
+        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '1 • Video 480p', id: '.youtube 1' }) },
+        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '2 • Audio MP3', id: '.youtube 2' }) }
+      ]
+    }, { quoted: m });
+  } catch {
+    await sendInteractive(client, m, message + '\\n\\nReply with .youtube 1 for video or .youtube 2 for MP3.');
+  }
+}
+
 export default {
   name: 'youtube',
   aliases: ['yt'],
@@ -65,7 +81,7 @@ export default {
       const message = '╭─❏ 「 YOUTUBE 」\n│ 🎵 ' + item.title +
         (item.author ? '\n│ 👤 ' + item.author : '') +
         '\n╰───────────────\nReply with:\n1️⃣ Video (480p)\n2️⃣ Audio (MP3)\n\nUse .youtube 1 or .youtube 2.';
-      await sendInteractive(client, m, message);
+      await sendFormatChoices(client, m, message);
       await client.sendMessage(m.chat, { react: { text: '✅', key: m.key } }).catch(() => {});
     } catch (error) {
       console.error('[YouTube Search/Download]', error);
