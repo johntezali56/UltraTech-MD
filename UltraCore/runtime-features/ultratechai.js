@@ -4,6 +4,15 @@ import AdmZip from 'adm-zip';
 import JSZip from 'jszip';
 import { load as loadHtml } from 'cheerio';
 import { isAuthorizedDeveloper } from '../libraries/developerAccess.js';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+
+async function downloadBaileysMediaBuffer(mediaMessage, mediaType) {
+    if (!mediaMessage) return null;
+    const stream = await downloadContentFromMessage(mediaMessage, mediaType);
+    const chunks = [];
+    for await (const chunk of stream) chunks.push(Buffer.from(chunk));
+    return Buffer.concat(chunks);
+}
 
 const GH_USERNAME = 'johntezali56';
 const HISTORY_TTL = 6 * 60 * 60 * 1000;
@@ -436,13 +445,35 @@ export default async (context) => {
     if (currentIsImage || quotedIsImage) {
         try {
             if (currentIsImage) {
-                pendingImageBuf = await client.downloadMediaMessage(m);
+                const currentMediaNode = currentImageNode || m.msg ||
+                    rawMessage.imageMessage || rawMessage.documentMessage ||
+                    rawMessage.documentWithCaptionMessage?.message?.documentMessage;
+                const currentMediaType = (
+                    rawMessage.documentMessage ||
+                    rawMessage.documentWithCaptionMessage?.message?.documentMessage ||
+                    m.mtype === 'documentMessage' ||
+                    !!m.msg?.fileName
+                ) ? 'document' : 'image';
                 pendingImageMime = currentMime || 'image/jpeg';
+                try {
+                    pendingImageBuf = await downloadBaileysMediaBuffer(currentMediaNode, currentMediaType);
+                } catch (streamError) {
+                    if (typeof client.downloadMediaMessage === 'function') {
+                        pendingImageBuf = await client.downloadMediaMessage(m);
+                    } else {
+                        throw streamError;
+                    }
+                }
             } else if (quotedIsImage && typeof m.quoted.download === 'function') {
                 pendingImageBuf = await m.quoted.download();
                 pendingImageMime = quotedMime || 'image/jpeg';
+            } else if (quotedIsImage) {
+                const quotedMediaNode = m.quoted?.msg || m.quoted?.message?.imageMessage;
+                pendingImageBuf = await downloadBaileysMediaBuffer(quotedMediaNode, 'image');
+                pendingImageMime = quotedMime || 'image/jpeg';
             }
             if (pendingImageBuf?.length) {
+                pendingImageBuf = Buffer.from(pendingImageBuf);
                 pendingImageExt = pendingImageMime.split('/')[1]?.split(';')[0] || 'jpg';
             } else {
                 pendingImageBuf = null;
