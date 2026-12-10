@@ -110,6 +110,10 @@ SESSION=YOUR_SESSION_ID
 - Feature-folder commands are loaded additively; existing handlers keep priority and the menu count reflects unique registrations.
 - The .alive mini-app reports the version from the bot's own package metadata.
 
+### Interactive .alive mini-app
+
+<img src="https://github.com/johntezali56/UltraTech-MD/blob/main/UltraCore/alive.jpg" width="100%" />
+
 **From 1.4.2**
 
 - Improved 18+ image-search parsing with Google/Bing retries and Brave page-link fallback.
