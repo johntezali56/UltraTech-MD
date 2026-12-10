@@ -30,7 +30,8 @@ export default {
     let menuText = await formatMenuHeader('+18 MENU', effectivePrefix);
 
     const { categories } = await getCommandCategories();
-    const commandFiles = categories.find(category => category.key === 'Adult')?.commands || [];
+    const registeredCommands = categories.find(category => category.key === 'Adult')?.commands || [];
+    const commandFiles = [...new Set([...registeredCommands, ...["ass","boobs","hentai","xvideos","googleimg","bingimg","pinsearch","pornpics","imagefap","erome","sexcom","redgifs","pornhub","redtube","youporn","xhamster"]])].sort((a, b) => a.localeCompare(b));
     menuText += (await formatCommandList(commandFiles)) + '\n';
 
     menuText += await formatMenuFooter();
