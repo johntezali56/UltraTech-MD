@@ -4,9 +4,9 @@ import { sendInteractive } from '../../libraries/sendInteractive.js';
 
 
 export default {
-    name: 'ultratechai',
-    aliases: ['devai', 'ultratechagent'],
-    description: 'Toggle UltraTechAgent GitHub AI (dev only)',
+    name: 'techai',
+    aliases: ['ultratechai', 'devai', 'ultratechagent'],
+    description: 'Toggle TechAI personal developer assistant (dev only)',
     run: async (context) => developerGuard(context, async () => {
         const { client, m, args, prefix } = context;
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
@@ -22,23 +22,23 @@ export default {
 
             if (value === 'on' || value === 'off') {
                 const newState = value === 'on';
-                await updateSetting('ultratechagent', newState);
+                await updateSetting('techai', newState);
                 await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
                 return client.sendMessage(m.chat, {
-                    text: fmt('ULTRATECHAGENT', newState
-                        ? ['Status: ✅ ON', 'GitHub AI agent active. Just text me GitHub tasks.']
-                        : ['Status: ❌ OFF', 'GitHub AI disabled.'])
+                    text: fmt('TECHAI', newState
+                        ? ['Status: ✅ ON', 'TechAI is active. Send me text, screenshots, or files in this private chat.']
+                        : ['Status: ❌ OFF', 'TechAI is disabled. No automatic replies will be sent.'])
                 });
             }
 
-            const isOn = settings.ultratechagent === true || settings.ultratechagent === 'true';
+            const isOn = settings.techai === true || settings.techai === 'true';
 
           await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
-          await sendInteractive(client, m, `╭─❏ 「 ULTRATECHAI」
-│ Status: ${isOn ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}ultratechai on\n│ ${prefix}ultratechai off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          await sendInteractive(client, m, `╭─❏ 「 TECHAI」
+│ Status: ${isOn ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}techai on\n│ ${prefix}techai off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
 
         } catch {
-            client.sendMessage(m.chat, { text: fmt('ULTRATECHAGENT', 'something broke. try again.') });
+            client.sendMessage(m.chat, { text: fmt('TECHAI', 'Something went wrong. Please try again.') });
         }
     })
 };
