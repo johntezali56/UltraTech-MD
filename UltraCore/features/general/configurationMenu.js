@@ -1,6 +1,6 @@
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
-import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+import { getCommandCategories, formatCommandList, formatMenuLabel } from '../../libraries/menuCommands.js';
 
 export default {
   name: 'settingsmenu',
@@ -27,7 +27,7 @@ export default {
         .join('');
     };
 
-    let menuText = `╭─❏ 「 SETTINGS MENU」
+    let menuText = `╭─❏ 「 ${await formatMenuLabel('SETTINGS MENU')}」
 │ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
 
     const { categories } = await getCommandCategories();
