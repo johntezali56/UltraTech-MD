@@ -740,15 +740,32 @@ export default async (context) => {
                           } catch {}
                       }
                   }
+                  console.error('[TECHAI] Groq tool request failed:', {
+                      status: res.status,
+                      code: _errCode || 'unknown',
+                      message: _errMsg || 'No API error message returned'
+                  });
                   if (turn === 0) {
-                      const _fb = await callGroq([...turnMessages], false).catch(() => null);
+                      const _fb = await callGroq([...turnMessages], false).catch((error) => {
+                          console.error('[TECHAI] Groq fallback request threw:', error?.message || error);
+                          return null;
+                      });
                       if (_fb?.ok) {
                           const _fbData = await _fb.json().catch(() => ({}));
                           const _fbContent = _fbData.choices?.[0]?.message?.content?.trim() || '';
                           if (_fbContent) { finalReply = stripEmbeddedFuncTags(_fbContent); break; }
+                      } else if (_fb) {
+                          const _fbErr = await _fb.json().catch(() => ({}));
+                          console.error('[TECHAI] Groq fallback failed:', {
+                              status: _fb.status,
+                              code: _fbErr?.error?.code || 'unknown',
+                              message: _fbErr?.error?.message || 'No API error message returned'
+                          });
+                          finalReply = `Groq API error (${_fb.status}): ${_fbErr?.error?.message || _fbErr?.error?.code || 'request rejected'}`;
+                          break;
                       }
                   }
-                  finalReply = 'something went wrong 😒 try again';
+                  finalReply = `Groq API error (${res.status}): ${_errMsg || _errCode || 'request rejected'}`;
                   break;
               }
 
