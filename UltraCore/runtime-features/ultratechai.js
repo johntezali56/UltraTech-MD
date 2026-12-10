@@ -528,7 +528,7 @@ export default async (context) => {
             }
             const data = await res.json();
             setLastRepo(m.sender, repo);
-            return (data.items || []).map(item => `- ${item.path}\\n${item.html_url}`).join('\\n\\n') || 'No matching files were found.';
+            return (data.items || []).map(item => `- ${item.path}\n${item.html_url}`).join('\n\n') || 'No matching files were found.';
         } catch (error) { return `Code search failed: ${error?.message || 'unknown error'}`; }
     }
 
