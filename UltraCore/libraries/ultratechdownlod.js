@@ -60,3 +60,61 @@ export function cleanFilename(value, ext) {
   const base = String(value || 'media').replace(/[\\/:*?"<>|\u0000-\u001f]/g, '').replace(/\s+/g, ' ').trim().slice(0, 80) || 'media';
   return base + ext;
 }
+
+
+export async function cypherxPlatformDownload(platform, source, type = 'video') {
+  const sourceUrl = new URL(source);
+  if (sourceUrl.protocol !== 'https:' || !/(^|\\.)xvideos\\.com$/i.test(sourceUrl.hostname)) {
+    throw new Error('Only valid HTTPS XVideos links are accepted.');
+  }
+
+  const endpoint = new URL('/download/' + encodeURIComponent(platform) + '/' + encodeURIComponent(type), BASE);
+  endpoint.searchParams.set('url', sourceUrl.toString());
+
+  const response = await fetch(endpoint, {
+    headers: { Accept: 'application/json' },
+    signal: AbortSignal.timeout(120000)
+  });
+  const data = await response.json().catch(() => null);
+  const result = data?.result;
+
+  if (!response.ok || data?.success !== true || !result?.download_url) {
+    throw new Error(data?.message || data?.error || 'XVideos download API failed (HTTP ' + response.status + ').');
+  }
+
+  const mediaUrl = new URL(result.download_url);
+  if (mediaUrl.protocol !== 'https:' || !ALLOWED_HOST(mediaUrl.hostname)) {
+    throw new Error('The API returned an untrusted media host.');
+  }
+
+  const mediaResponse = await fetch(mediaUrl, {
+    headers: { Accept: 'video/mp4,application/octet-stream;q=0.9,*/*;q=0.8' },
+    signal: AbortSignal.timeout(180000)
+  });
+  if (!mediaResponse.ok) throw new Error('Media host returned HTTP ' + mediaResponse.status + '.');
+
+  const contentType = (mediaResponse.headers.get('content-type') || '').split(';')[0].toLowerCase();
+  if (!contentType.includes('video') && !contentType.includes('octet-stream')) {
+    throw new Error('The download host did not return a video file.');
+  }
+
+  const maxBytes = 60 * 1024 * 1024;
+  const declaredSize = Number(mediaResponse.headers.get('content-length') || 0);
+  if (declaredSize > maxBytes) throw new Error('Video exceeds the 60 MB WhatsApp upload limit.');
+
+  const chunks = [];
+  let total = 0;
+  for await (const chunk of mediaResponse.body) {
+    const part = Buffer.from(chunk);
+    total += part.length;
+    if (total > maxBytes) throw new Error('Video exceeds the 60 MB WhatsApp upload limit.');
+    chunks.push(part);
+  }
+  if (!total) throw new Error('The downloaded video is empty.');
+
+  return {
+    buffer: Buffer.concat(chunks, total),
+    contentType,
+    result: { ...result, download_url: mediaUrl.toString() }
+  };
+}
