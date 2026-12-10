@@ -129,19 +129,20 @@ export default async (context) => {
         return sendInteractive(client, m, makeReply('XVIDEOS', ['A video request is already running in this chat. Please wait for it to finish.']));
     }
 
+    activeChats.add(chatKey);
     try {
         const settings = await getSettings();
         const cooldowns = settings.xvideosCooldowns && typeof settings.xvideosCooldowns === 'object' ? settings.xvideosCooldowns : {};
         const expiresAt = Number(cooldowns[chatKey] || 0);
         if (expiresAt > Date.now()) {
             const minutes = Math.ceil((expiresAt - Date.now()) / 60000);
+            activeChats.delete(chatKey);
             return sendInteractive(client, m, makeReply('XVIDEOS COOLDOWN', ['Please wait about ' + minutes + ' minute(s) before requesting more videos in this chat.']));
         }
     } catch (error) {
         console.warn('[XVIDEOS] cooldown lookup failed:', error.message);
     }
 
-    activeChats.add(chatKey);
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
     let sent = 0;
     const failures = [];
