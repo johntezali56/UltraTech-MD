@@ -61,7 +61,7 @@ function getQuotedMessageId(message) {
 
 async function sendFormatChoices(client, m, message, prefix) {
   try {
-    await client.sendMessage(m.chat, {
+    return await client.sendMessage(m.chat, {
       text: message,
       title: 'Choose YouTube format',
       footer: 'UltraTech-MD',
@@ -71,7 +71,7 @@ async function sendFormatChoices(client, m, message, prefix) {
       ]
     }, { quoted: m });
   } catch {
-    await sendInteractive(client, m, message + '\n\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.');
+    return await sendInteractive(client, m, message + '\n\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.');
   }
 }
 
