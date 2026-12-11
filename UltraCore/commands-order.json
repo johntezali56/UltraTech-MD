@@ -430,5 +430,10 @@
   "Toolkit/triggerupdate.js",
   "Toolkit/tthashtag.js",
   "Toolkit/wa-channel.js",
-  "Toolkit/web2zip.js"
+  "Toolkit/web2zip.js",
+  "Admin/bot/status.js",
+  "Adult/publicSearch.js",
+  "Internet/brave.js",
+  "Internet/download.js",
+  "Internet/platformDownloads.js"
 ]

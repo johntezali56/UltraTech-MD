@@ -1,1 +1,55 @@
-(function(_0x3bf338,_0x2e6b10){const _0x5a2754={_0x1b45be:0x5f,_0x479353:0x66,_0x36774a:0x62,_0x4f461c:0x5f,_0x33a764:0x63,_0x3470d0:0x5e,_0x49349:0x60},_0x13b474={_0x663efd:0x139},_0x3972eb=_0x3bf338();function _0x511326(_0x5bae8b,_0x4c3258){return _0x3db2(_0x4c3258- -_0x13b474._0x663efd,_0x5bae8b);}while(!![]){try{const _0x26a166=-parseInt(_0x511326(_0x5a2754._0x1b45be,_0x5a2754._0x479353))/0x1*(-parseInt(_0x511326(_0x5a2754._0x36774a,_0x5a2754._0x4f461c))/0x2)+parseInt(_0x511326(_0x5a2754._0x36774a,0x5d))/0x3+-parseInt(_0x511326(0x62,_0x5a2754._0x33a764))/0x4+parseInt(_0x511326(0x5e,_0x5a2754._0x3470d0))/0x5*(-parseInt(_0x511326(_0x5a2754._0x49349,0x60))/0x6)+parseInt(_0x511326(0x67,0x6a))/0x7*(parseInt(_0x511326(0x69,0x68))/0x8)+parseInt(_0x511326(0x5f,0x64))/0x9+-parseInt(_0x511326(0x60,0x65))/0xa;if(_0x26a166===_0x2e6b10)break;else _0x3972eb['push'](_0x3972eb['shift']());}catch(_0x1b14fe){_0x3972eb['push'](_0x3972eb['shift']());}}}(_0x5108,0xce0cb));import*as _0xbf3fee from'../../features/general/mainMenu.js';function _0x3db2(_0x4f064e,_0xdaee13){_0x4f064e=_0x4f064e-0x196;const _0x5108ea=_0x5108();let _0x3db276=_0x5108ea[_0x4f064e];if(_0x3db2['lubzbD']===undefined){var _0x5f0215=function(_0x5685be){const _0x3fcb7f='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x2117c7='',_0xbf3fee='';for(let _0x481392=0x0,_0x4ed626,_0x3bb800,_0x56b00d=0x0;_0x3bb800=_0x5685be['charAt'](_0x56b00d++);~_0x3bb800&&(_0x4ed626=_0x481392%0x4?_0x4ed626*0x40+_0x3bb800:_0x3bb800,_0x481392++%0x4)?_0x2117c7+=String['fromCharCode'](0xff&_0x4ed626>>(-0x2*_0x481392&0x6)):0x0){_0x3bb800=_0x3fcb7f['indexOf'](_0x3bb800);}for(let _0xe5aabc=0x0,_0x230f22=_0x2117c7['length'];_0xe5aabc<_0x230f22;_0xe5aabc++){_0xbf3fee+='%'+('00'+_0x2117c7['charCodeAt'](_0xe5aabc)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xbf3fee);};_0x3db2['bKhHAH']=_0x5f0215,_0x3db2['JvPWiN']={},_0x3db2['lubzbD']=!![];}const _0x2a5274=_0x5108ea[0x0];_0x3db2['tOQmtT']!==_0x2a5274&&(_0x3db2['JvPWiN']={},_0x3db2['tOQmtT']=_0x2a5274);const _0x46d76f=_0x3db2['JvPWiN'][_0x4f064e];return _0x46d76f===undefined?(_0x3db276=_0x3db2['bKhHAH'](_0x3db276),_0x3db2['JvPWiN'][_0x4f064e]=_0x3db276):_0x3db276=_0x46d76f,_0x3db276;}const sourcePlugin=_0xbf3fee[_0x412b35(0x14a,0x148)]??_0xbf3fee,legacyCategory=_0x412b35(0x150,0x152),wrappedPlugin=Array[_0x412b35(0x152,0x14e)](sourcePlugin)?sourcePlugin['map'](_0x481392=>_0x481392&&typeof _0x481392===_0x412b35(0x14b,0x149)?{..._0x481392,'__legacyCategory':legacyCategory}:_0x481392):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function _0x412b35(_0x3c9565,_0x4d8ef0){return _0x3db2(_0x3c9565- -0x50,_0x4d8ef0);}export default wrappedPlugin;function _0x5108(){const _0x3e3abc=['mwHHuNnnDq','r2vUzxjHBcbnzw51','mJrNwNPbsMy','AxnbCNjHEq','mJqYndiXmKHTrLzuAa','nde0mJaYmKDWBwT5sq','nujythHxzG','oduXoda2v0XMEujb','mJy4mJy3ohjWExfxyW','zgvMyxvSDa','B2jQzwn0','ndCYmdq4nhLztw1yuq','mtqYmZuZmdbUCu9KD1e','mtK1nJaXmJbNELPzAwy'];_0x5108=function(){return _0x3e3abc;};return _0x5108();}
+// Keep the menu command registered even if the optional rich menu renderer
+// cannot be imported after an update (for example, a Baileys ButtonV2 mismatch).
+const legacyCategory = 'General Menu';
+
+export default {
+  name: 'menu',
+  aliases: ['commands', 'list', 'cmds', 'm', 'cmd', 'commandlist', 'allcmds'],
+  description: 'Displays the ULTRATECH-MD command menu',
+  __legacyCategory: legacyCategory,
+  run: async (context) => {
+    const { client, m, prefix = '?' } = context;
+
+    try {
+      const sourceModule = await import('../../features/general/mainMenu.js');
+      const sourcePlugin = sourceModule.default ?? sourceModule;
+      if (Array.isArray(sourcePlugin)) {
+        const menu = sourcePlugin.find(item => item?.name === 'menu' && typeof item.run === 'function');
+        if (!menu) throw new Error('Main menu plugin export was not found.');
+        return await menu.run(context);
+      }
+      if (typeof sourcePlugin?.run !== 'function') {
+        throw new Error('Main menu plugin does not expose a run handler.');
+      }
+      return await sourcePlugin.run(context);
+    } catch (error) {
+      console.error('[MENU] Rich menu renderer failed; sending safe fallback:', error?.stack || error);
+
+      let categoryLines = [];
+      let total = Number(context.totalCommands || 0);
+      try {
+        const { getCommandCategories } = await import('../../libraries/menuCommands.js');
+        const result = await getCommandCategories();
+        total = result.total || total;
+        categoryLines = (result.categories || []).map(item =>
+          '│ ' + (item.emoji || '•') + ' *' + (item.name || item.label || item.key || 'Other') + '*'
+        );
+      } catch (fallbackError) {
+        console.error('[MENU] Category fallback failed:', fallbackError?.message || fallbackError);
+      }
+
+      const body = [
+        '*ULTRATECH-MD MENU*',
+        '│ Prefix: ' + prefix,
+        '│ Commands: ' + total,
+        '',
+        '*MAIN CATEGORIES*',
+        ...(categoryLines.length ? categoryLines : ['│ Menu categories are temporarily unavailable.']),
+        '',
+        '> ULTRATECH-MD'
+      ].join('\n');
+
+      return client.sendMessage(m.chat, { text: body, mentions: m.sender ? [m.sender] : [] }, { quoted: m });
+    }
+  }
+};
