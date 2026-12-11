@@ -41,15 +41,15 @@ export async function cypherxDownload(source, type = 'auto') {
   if (contentType.includes('text/html') || contentType.includes('application/json')) {
     throw new Error('Media host returned a webpage, not a media file.');
   }
-  const maxBytes = 50 * 1024 * 1024;
+  const maxBytes = 80 * 1024 * 1024;
   const size = Number(mediaResponse.headers.get('content-length') || 0);
-  if (size > maxBytes) throw new Error('File exceeds the 50 MB WhatsApp upload limit.');
+  if (size > maxBytes) throw new Error('File exceeds the 80 MB WhatsApp upload limit.');
   const chunks = [];
   let total = 0;
   for await (const chunk of mediaResponse.body) {
     const part = Buffer.from(chunk);
     total += part.length;
-    if (total > maxBytes) throw new Error('File exceeds the 50 MB WhatsApp upload limit.');
+    if (total > maxBytes) throw new Error('File exceeds the 80 MB WhatsApp upload limit.');
     chunks.push(part);
   }
   if (!total) throw new Error('The downloaded file is empty.');
@@ -98,16 +98,16 @@ export async function cypherxPlatformDownload(platform, source, type = 'video') 
     throw new Error('The download host did not return a video file.');
   }
 
-  const maxBytes = 50 * 1024 * 1024;
+  const maxBytes = 80 * 1024 * 1024;
   const declaredSize = Number(mediaResponse.headers.get('content-length') || 0);
-  if (declaredSize > maxBytes) throw new Error('Video exceeds the 50 MB WhatsApp upload limit.');
+  if (declaredSize > maxBytes) throw new Error('Video exceeds the 80 MB WhatsApp upload limit.');
 
   const chunks = [];
   let total = 0;
   for await (const chunk of mediaResponse.body) {
     const part = Buffer.from(chunk);
     total += part.length;
-    if (total > maxBytes) throw new Error('Video exceeds the 50 MB WhatsApp upload limit.');
+    if (total > maxBytes) throw new Error('Video exceeds the 80 MB WhatsApp upload limit.');
     chunks.push(part);
   }
   if (!total) throw new Error('The downloaded video is empty.');
