@@ -89,12 +89,12 @@ export default {
       await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
 
       try {
-        const { buffer, result } = await cypherxPlatformDownload('xvideos', selected.url, 'video');
+        const { buffer, result, resolution } = await cypherxPlatformDownload('xvideos', selected.url, 'video');
         if (buffer.length > MAX_VIDEO_BYTES) throw new Error('Video exceeds the 80 MB WhatsApp upload limit.');
 
         const title = String(result?.title || selected.title).slice(0, 100);
         const caption = '╭─❏ 「 XVIDEOS 」\n│ ' + title +
-          '\n│ Quality: ' + String(result?.quality || '480p') +
+          '\n│ Quality: ' + resolution.quality + ' (' + resolution.width + 'x' + resolution.height + ')'+
           '\n╰───────────────\nUltraTech-MD';
 
         await client.sendMessage(m.chat, {
