@@ -72,6 +72,10 @@
     "REPLICATE_API_TOKEN": {
       "description": "Optional Replicate API token for AI music generation (.aisong). Keep this secret.",
       "required": false
+    },
+    "NYX_API_KEY": {
+      "description": "Optional Nyx API key for the .wormgpt command. Keep this secret.",
+      "required": false
     }
   },
   "addons": [
