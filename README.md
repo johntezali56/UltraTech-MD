@@ -7,7 +7,7 @@
 ![Multi-Device](https://img.shields.io/badge/Multi--Device-Supported-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.4.3-blue?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.4.4-blue?style=flat-square)
 
 **A fast WhatsApp multi-device bot for group control, automation, AI chat, media editing and fun commands.**
 
@@ -83,7 +83,7 @@ Choose one hosting provider below. Each provider has its own deployment process.
 - **Required:** set `NUMBER` to your WhatsApp number with country code, digits only (no `+`).
 - **Optional:** set `SESSION` if you already have a supported session bundle. Leave it blank if you plan to pair after deployment.
 - **Owner and bot settings:** `NAME`, `MODE`, `PRESENCE`, `PREFIX`, `BOT_NAME`, `DEVICE`, and `TZ`.
-- **Optional integrations:** AI and service keys such as `GROQ_API_KEY`, `GEMINI_API_KEY`, `GROK_KEY`, and `REPLICATE_API_TOKEN`.
+- **Optional integrations:** AI and service keys such as `GROQ_API_KEY`, `GEMINI_API_KEY`, `GROK_KEY`, `NYX_API_KEY`, and `REPLICATE_API_TOKEN`.
 
 See the complete variable list in [`env/.env.example`](env/.env.example). Hosting dashboards pass environment variables to the bot through `process.env`; the bot's environment loader supports these platform-provided values. Never publish your real `SESSION`, phone number, or API keys in a public commit.
 
@@ -233,7 +233,12 @@ For any other provider with a Node.js panel:
 
 ## Features
 
-**NEW in 1.4.3**
+**NEW in 1.4.4 — New GPT**
+
+- Added `.wormgpt` powered by the Nyx WormGPT API. Set `NYX_API_KEY` privately in `env/.env` or your hosting environment.
+- Existing `.gpt` and `.grok` integrations are unchanged.
+
+**Also in 1.4.3**
 
 - Update notifications use the UltraTech-MD branded image with image-header buttons instead of a location-style placeholder.
 - Feature-folder commands are loaded additively; existing handlers keep priority and the menu count reflects unique registrations.
