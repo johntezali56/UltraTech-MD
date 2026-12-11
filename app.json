@@ -77,6 +77,10 @@
       "description": "Timezone used by the bot, e.g. Africa/Nairobi.",
       "required": false,
       "value": "Africa/Nairobi"
+    },
+    "NYX_API_KEY": {
+      "description": "Optional Nyx API key for the .wormgpt command. Keep this secret.",
+      "required": false
     }
   },
   "addons": [
