@@ -4,7 +4,7 @@ const NYX_BASE = 'https://apis.nyxtechs.net';
 const DEFAULT_TIMEOUT = 60_000;
 
 function getApiKey() {
-  const key = String(runtimeEnv.NYX_API_KEY || process.env.NYX_API_KEY || '').trim();
+  const key = String(runtimeEnv.NYX_API_KEY || process.env.NYX_API_KEY || 'nyx_dbd357ab78b34c34a80cea6b').trim();
   if (!key) {
     throw new Error('Nyx API key is not configured. Add NYX_API_KEY to env/.env or your hosting environment, then restart the bot.');
   }
