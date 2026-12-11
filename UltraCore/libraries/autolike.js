@@ -1,1 +1,1 @@
-async function autolike(_0x37327b,_0x5a7465){return;}export default autolike;
+async function autolike(_0x1fa689,_0x5edf76){return;}export default autolike;
