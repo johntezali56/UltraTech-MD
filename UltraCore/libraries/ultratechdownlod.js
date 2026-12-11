@@ -1,3 +1,9 @@
+import { spawn } from 'node:child_process';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import ffmpegInstaller from '@ffmpeg-installer/ffmpeg';
+
 const BASE = 'https://media.cypherx.site';
 const ALLOWED_HOST = (host) => host === 'cypherx.site' || host.endsWith('.cypherx.site');
 
@@ -62,6 +68,44 @@ export function cleanFilename(value, ext) {
 }
 
 
+async function inspectVideoResolution(buffer) {
+  const directory = await mkdtemp(path.join(os.tmpdir(), 'ultratech-xv-'));
+  const inputPath = path.join(directory, 'video.mp4');
+  try {
+    await writeFile(inputPath, buffer);
+    const stderr = await new Promise((resolve, reject) => {
+      const child = spawn(ffmpegInstaller.path, [
+        '-hide_banner', '-loglevel', 'info', '-i', inputPath,
+        '-map', '0:v:0', '-frames:v', '1', '-f', 'null', '-'
+      ], { stdio: ['ignore', 'ignore', 'pipe'] });
+      let output = '';
+      const timer = setTimeout(() => child.kill('SIGKILL'), 25000);
+      child.stderr.setEncoding('utf8');
+      child.stderr.on('data', chunk => {
+        output += chunk;
+        if (output.length > 256 * 1024) output = output.slice(-256 * 1024);
+      });
+      child.on('error', error => {
+        clearTimeout(timer);
+        reject(new Error('Could not inspect the downloaded video: ' + error.message));
+      });
+      child.on('close', code => {
+        clearTimeout(timer);
+        if (code !== 0) return reject(new Error('Downloaded MP4 could not be decoded or inspected.'));
+        resolve(output);
+      });
+    });
+    const videoLine = stderr.split(/\r?\n/).find(line => /Video:/i.test(line));
+    const dimensions = videoLine?.match(/\b(\d{2,5})x(\d{2,5})\b/);
+    if (!dimensions) throw new Error('Could not determine the downloaded video resolution.');
+    const width = Number(dimensions[1]);
+    const height = Number(dimensions[2]);
+    return { width, height, quality: Math.round(height) + 'p' };
+  } finally {
+    await rm(directory, { recursive: true, force: true }).catch(() => {});
+  }
+}
+
 export async function cypherxPlatformDownload(platform, source, type = 'video') {
   const sourceUrl = new URL(source);
   if (sourceUrl.protocol !== 'https:' || !['xvideos.com', 'www.xvideos.com'].includes(sourceUrl.hostname.toLowerCase())) {
@@ -112,9 +156,16 @@ export async function cypherxPlatformDownload(platform, source, type = 'video') 
   }
   if (!total) throw new Error('The downloaded video is empty.');
 
+  const buffer = Buffer.concat(chunks, total);
+  const resolution = await inspectVideoResolution(buffer);
+  if (resolution.height < 360) {
+    throw new Error('Only ' + resolution.quality + ' is available; minimum supported quality is 360p.');
+  }
+
   return {
-    buffer: Buffer.concat(chunks, total),
+    buffer,
     contentType,
+    resolution,
     result: { ...result, download_url: mediaUrl.toString() }
   };
 }
