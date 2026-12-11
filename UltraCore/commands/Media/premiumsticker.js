@@ -1,1 +1,330 @@
-(function(_0x23999,_0x248dfc){const _0x29b29b={_0x85a919:0x2cc,_0x566d0b:0x2c1,_0x45fd08:0x2c7,_0x18864c:0x2cd,_0x44e7fd:0x2d3,_0x43dd1e:0x2c8,_0x4072e3:0x2cc,_0x2d0c52:0x2d4,_0x5bd6ec:0x2ce,_0x2ab9e6:0x2d2,_0x503381:0x2d3,_0x4737f9:0x2d5};function _0xe58dd0(_0x52007c,_0x48b5ca){return _0x5818(_0x48b5ca-0x1b6,_0x52007c);}const _0x5f0636=_0x23999();while(!![]){try{const _0x577c41=-parseInt(_0xe58dd0(_0x29b29b._0x85a919,0x2ce))/0x1*(parseInt(_0xe58dd0(_0x29b29b._0x566d0b,0x2c8))/0x2)+parseInt(_0xe58dd0(_0x29b29b._0x45fd08,0x2c9))/0x3+parseInt(_0xe58dd0(_0x29b29b._0x18864c,0x2cb))/0x4+parseInt(_0xe58dd0(_0x29b29b._0x85a919,_0x29b29b._0x44e7fd))/0x5*(-parseInt(_0xe58dd0(_0x29b29b._0x43dd1e,_0x29b29b._0x4072e3))/0x6)+parseInt(_0xe58dd0(0x2da,_0x29b29b._0x2d0c52))/0x7+-parseInt(_0xe58dd0(0x2cf,0x2ca))/0x8*(parseInt(_0xe58dd0(_0x29b29b._0x5bd6ec,0x2cf))/0x9)+parseInt(_0xe58dd0(0x2d8,_0x29b29b._0x2ab9e6))/0xa*(parseInt(_0xe58dd0(_0x29b29b._0x503381,_0x29b29b._0x4737f9))/0xb);if(_0x577c41===_0x248dfc)break;else _0x5f0636['push'](_0x5f0636['shift']());}catch(_0x2db0ec){_0x5f0636['push'](_0x5f0636['shift']());}}}(_0x5029,0x54c40));function _0x5029(){const _0x2bfba8=['mJC3mJaZm0jZCfrurq','mKXtvgf1vG','otG2otqWzNj1uMz3','ofj1zLP4wG','mJm1mteXnMTHruffBq','mtjjyMXMzhu','B2jQzwn0','nJC4ntuZu3DJyvzY','nZuZodeZBK95uMPK','AxnbCNjHEq','zgvMyxvSDa','mJbAsNbTB2e','mte2mdK5nuDAAgvqCq','mta3mJaWmxfnzfblBa'];_0x5029=function(){return _0x2bfba8;};return _0x5029();}function _0x34ff41(_0x499f68,_0x33174f){return _0x5818(_0x499f68- -0x7f,_0x33174f);}function _0x5818(_0x208d43,_0x11bfee){_0x208d43=_0x208d43-0x112;const _0x5029da=_0x5029();let _0x581892=_0x5029da[_0x208d43];if(_0x5818['tvykke']===undefined){var _0x3466ab=function(_0x1a7a05){const _0x1effd5='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x55659e='',_0x32fb7b='';for(let _0x22c005=0x0,_0x1a3384,_0x118fea,_0x4646e5=0x0;_0x118fea=_0x1a7a05['charAt'](_0x4646e5++);~_0x118fea&&(_0x1a3384=_0x22c005%0x4?_0x1a3384*0x40+_0x118fea:_0x118fea,_0x22c005++%0x4)?_0x55659e+=String['fromCharCode'](0xff&_0x1a3384>>(-0x2*_0x22c005&0x6)):0x0){_0x118fea=_0x1effd5['indexOf'](_0x118fea);}for(let _0x580bed=0x0,_0xfcd505=_0x55659e['length'];_0x580bed<_0xfcd505;_0x580bed++){_0x32fb7b+='%'+('00'+_0x55659e['charCodeAt'](_0x580bed)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x32fb7b);};_0x5818['kVJfin']=_0x3466ab,_0x5818['Nmlfgd']={},_0x5818['tvykke']=!![];}const _0x4bb82f=_0x5029da[0x0];_0x5818['tQndGm']!==_0x4bb82f&&(_0x5818['Nmlfgd']={},_0x5818['tQndGm']=_0x4bb82f);const _0x398666=_0x5818['Nmlfgd'][_0x208d43];return _0x398666===undefined?(_0x581892=_0x5818['kVJfin'](_0x581892),_0x5818['Nmlfgd'][_0x208d43]=_0x581892):_0x581892=_0x398666,_0x581892;}import*as _0x32fb7b from'../../features/editing/premiumsticker.js';const sourcePlugin=_0x32fb7b[_0x34ff41(0x9c,0x99)]??_0x32fb7b,legacyCategory='Editing\x20Menu',wrappedPlugin=Array[_0x34ff41(0x9b,0xa1)](sourcePlugin)?sourcePlugin['map'](_0x22c005=>_0x22c005&&typeof _0x22c005===_0x34ff41(0x98,0x93)?{..._0x22c005,'__legacyCategory':legacyCategory}:_0x22c005):sourcePlugin&&typeof sourcePlugin===_0x34ff41(0x98,0x9b)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import sharp from 'sharp';
+import AdmZip from 'adm-zip';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+
+// Premium sticker conversion engine and WhatsApp command are kept together here.
+const MAX_FRAMES = 40;
+const FPS = 30;
+const MAX_WAS_BYTES = 450 * 1024;
+
+async function extractFrames(buffer, maxDim = 512) {
+  const meta = await sharp(buffer, { animated: true }).metadata();
+  const pages = Math.max(1, meta.pages || 1);
+  const delays = Array.isArray(meta.delay) && meta.delay.length ? meta.delay : [100];
+  const sourceWidth = meta.width || 512;
+  const sourceHeight = meta.pageHeight || meta.height || 512;
+
+  // Use one aspect-ratio-correct canvas size for both the PNGs and Lottie assets.
+  const scale = Math.min(1, maxDim / sourceWidth, maxDim / sourceHeight);
+  const width = Math.max(1, Math.round(sourceWidth * scale));
+  const height = Math.max(1, Math.round(sourceHeight * scale));
+
+  const frames = [];
+  const step = pages > MAX_FRAMES ? Math.ceil(pages / MAX_FRAMES) : 1;
+
+  for (let i = 0; i < pages; i += step) {
+    const png = await sharp(buffer, { page: i })
+      .resize({ width, height, fit: 'fill', withoutEnlargement: true })
+      .png({ compressionLevel: 9, palette: true, quality: 90 })
+      .toBuffer();
+
+    let delayMs = 0;
+    for (let j = i; j < Math.min(i + step, pages); j++) {
+      delayMs += delays[j] || delays[delays.length - 1] || 100;
+    }
+    frames.push({ png, delayMs: Math.max(delayMs, 40) });
+  }
+
+  const deduped = [];
+  for (const frame of frames) {
+    const last = deduped[deduped.length - 1];
+    if (last && last.png.equals(frame.png)) {
+      last.delayMs += frame.delayMs;
+    } else {
+      deduped.push(frame);
+    }
+  }
+
+  return { frames: deduped, width, height };
+}
+
+function buildLottie(frames, width, height) {
+  const assets = [];
+  const layers = [];
+  let cursor = 0;
+
+  frames.forEach((frame, idx) => {
+    const id = `img_${idx}`;
+    assets.push({
+      id,
+      w: width,
+      h: height,
+      u: '',
+      p: `data:image/png;base64,${frame.png.toString('base64')}`,
+      e: 1
+    });
+
+    const dur = Math.max(1, Math.round((frame.delayMs / 1000) * FPS));
+    layers.push({
+      ddd: 0,
+      ind: idx + 1,
+      ty: 2,
+      nm: `frame_${idx}`,
+      refId: id,
+      sr: 1,
+      ks: {
+        o: { a: 0, k: 100 },
+        r: { a: 0, k: 0 },
+        p: { a: 0, k: [width / 2, height / 2, 0] },
+        a: { a: 0, k: [width / 2, height / 2, 0] },
+        s: { a: 0, k: [100, 100, 100] }
+      },
+      ao: 0,
+      ip: cursor,
+      op: cursor + dur,
+      st: 0,
+      bm: 0
+    });
+    cursor += dur;
+  });
+
+  if (frames.length === 1) {
+    layers[0].op = FPS;
+    cursor = FPS;
+  }
+
+  return {
+    v: '5.12.1',
+    fr: FPS,
+    ip: 0,
+    op: cursor,
+    w: width,
+    h: height,
+    nm: 'sticker',
+    ddd: 0,
+    assets,
+    layers,
+    markers: [
+      { tm: 0, cm: '', dr: 0 },
+      { tm: cursor, cm: '', dr: 0 }
+    ],
+    props: {}
+  };
+}
+
+export function readStickerExif(buffer) {
+  if (!Buffer.isBuffer(buffer) || buffer.length < 12) return null;
+  if (buffer.toString('ascii', 0, 4) !== 'RIFF' || buffer.toString('ascii', 8, 12) !== 'WEBP') return null;
+
+  const text = buffer.toString('utf8');
+  const start = text.indexOf('{"sticker-pack-id"');
+  if (start === -1) return null;
+
+  let depth = 0;
+  let inStr = false;
+  let esc = false;
+
+  for (let i = start; i < text.length; i++) {
+    const ch = text[i];
+    if (inStr) {
+      if (esc) esc = false;
+      else if (ch === '\\') esc = true;
+      else if (ch === '"') inStr = false;
+      continue;
+    }
+
+    if (ch === '"') {
+      inStr = true;
+    } else if (ch === '{') {
+      depth++;
+    } else if (ch === '}') {
+      depth--;
+      if (depth === 0) {
+        try {
+          return JSON.parse(text.slice(start, i + 1));
+        } catch {
+          return null;
+        }
+      }
+    }
+  }
+
+  return null;
+}
+
+function slugPackId(value) {
+  const slug = String(value || '')
+    .replace(/[^A-Za-z0-9]+/g, '')
+    .slice(0, 32);
+  return slug || 'UltraTech-MD';
+}
+
+function buildOverriddenMetadata(sourceMeta) {
+  const meta = sourceMeta || {};
+  return {
+    'sticker-pack-id': slugPackId(meta['sticker-pack-name'] || 'UltraTech-MD'),
+    'accessibility-text': 'Premium sticker',
+    'emojis': Array.isArray(meta.emojis) ? meta.emojis : [],
+    'is-first-party-sticker': 0,
+    'premium': 1
+  };
+}
+
+export async function stickerToPremiumWas(buffer) {
+  if (!Buffer.isBuffer(buffer) || buffer.length === 0) {
+    throw new TypeError('Sticker input must be a non-empty Buffer.');
+  }
+
+  const sourceMeta = readStickerExif(buffer);
+  const metadata = buildOverriddenMetadata(sourceMeta);
+  let { frames, width, height } = await extractFrames(buffer);
+
+  if (!frames.length) {
+    throw new Error('No frames found in sticker.');
+  }
+
+  let was = buildWas(frames, width, height, metadata);
+
+  if (was.length > MAX_WAS_BYTES) {
+    ({ frames, width, height } = await extractFrames(buffer, 384));
+    was = buildWas(frames, width, height, metadata);
+  }
+
+  if (was.length > MAX_WAS_BYTES) {
+    ({ frames, width, height } = await extractFrames(buffer, 256));
+    was = buildWas(frames, width, height, metadata);
+  }
+
+  if (was.length > MAX_WAS_BYTES) {
+    throw new Error('Converted sticker is still larger than the 450 KB limit. Try a shorter or simpler animation.');
+  }
+
+  return {
+    was,
+    width,
+    height,
+    frameCount: frames.length,
+    metadata,
+    accessibilityText: metadata['accessibility-text'],
+    emojis: metadata.emojis
+  };
+}
+
+function buildWas(frames, width, height, metadata) {
+  const lottie = buildLottie(frames, width, height);
+  const lottieJson = Buffer.from(JSON.stringify(lottie), 'utf8');
+
+  const zip = new AdmZip();
+  zip.addFile('animation/animation.json', lottieJson);
+  zip.addFile('animation/animation_secondary.json', lottieJson);
+  zip.addFile(
+    'animation/animation.json.overridden_metadata',
+    Buffer.from(JSON.stringify(metadata || {}), 'utf8')
+  );
+
+  return zip.toBuffer();
+}
+
+const _fmt = (msg) => `╭─❏ 「 PREMIUM STICKER 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+function _unwrap(msg) {
+  let cur = msg;
+  for (let i = 0; i < 5 && cur && typeof cur === 'object'; i++) {
+    const inner = cur.ephemeralMessage?.message || cur.viewOnceMessage?.message || cur.viewOnceMessageV2?.message || cur.viewOnceMessageV2Extension?.message || cur.futureProofMessage?.message;
+    if (!inner) break;
+    cur = inner;
+  }
+  return cur;
+}
+
+async function _collect(stream) {
+  const chunks = [];
+  for await (const chunk of stream) chunks.push(chunk);
+  return Buffer.concat(chunks);
+}
+
+export default {
+  name: 'premiumsticker',
+  aliases: ['premsticker', 'premiumstk', 'premstk', 'topremium'],
+  description: 'Converts a sticker into a premium sticker.',
+  run: async (context) => {
+    const { client, m, prefix } = context;
+
+    try {
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+      const rootMsg = _unwrap(m.message || {});
+      const quoted = _unwrap(rootMsg?.extendedTextMessage?.contextInfo?.quotedMessage
+        || rootMsg?.imageMessage?.contextInfo?.quotedMessage
+        || rootMsg?.videoMessage?.contextInfo?.quotedMessage
+        || rootMsg?.stickerMessage?.contextInfo?.quotedMessage
+        || m.quoted?.message
+        || null);
+
+      let stickerMsg = rootMsg?.stickerMessage || quoted?.stickerMessage || null;
+      let fromQuoted = !!quoted?.stickerMessage && !rootMsg?.stickerMessage;
+
+      if (!stickerMsg && m.quoted?.mtype === 'stickerMessage') {
+        stickerMsg = m.quoted.msg || m.quoted.message?.stickerMessage || m.quoted;
+        fromQuoted = true;
+      }
+
+      if (!stickerMsg) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        return client.sendMessage(m.chat, {
+          text: _fmt(`Reply to a sticker with ${prefix}premiumsticker\n│ to convert it into a premium sticker.`)
+        });
+      }
+
+      if (stickerMsg.premium === 1 || stickerMsg.isLottie) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        return client.sendMessage(m.chat, {
+          text: _fmt('That sticker is already premium.')
+        });
+      }
+
+      let buffer = null;
+      try {
+        buffer = await _collect(await downloadContentFromMessage(stickerMsg, 'sticker'));
+      } catch {}
+      if ((!buffer || !buffer.length)) {
+        const fallback = fromQuoted ? m.quoted?.download : m.download;
+        if (typeof fallback === 'function') {
+          try {
+            const out = await fallback.call(fromQuoted ? m.quoted : m);
+            buffer = Buffer.isBuffer(out) ? out : await _collect(out);
+          } catch {}
+        }
+      }
+      if (!buffer || !buffer.length) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        return client.sendMessage(m.chat, { text: _fmt('Failed to download the sticker.') });
+      }
+
+      let converted;
+      try {
+        converted = await stickerToPremiumWas(buffer);
+      } catch (e) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        return client.sendMessage(m.chat, { text: _fmt('Failed to convert the sticker: ' + e.message) });
+      }
+
+      await client.sendMessage(m.chat, {
+        sticker: converted.was,
+        mimetype: 'application/was',
+        isLottie: true,
+        premium: 1,
+        isAnimated: true,
+        width: converted.width,
+        height: converted.height,
+        accessibilityLabel: converted.accessibilityText || 'Premium sticker'
+      });
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    } catch (error) {
+      console.error('PremiumSticker Error:', error);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+      await client.sendMessage(m.chat, { text: _fmt('Error: ' + error.message) });
+    }
+  }
+};
