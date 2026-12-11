@@ -91,8 +91,7 @@ export default {
     const categories = registeredCategories.map(item => {
       // Support both category shapes used by the live and reference menu helpers.
       const categoryName = item.name || item.label || item.key || 'Other';
-      const commandCount = Array.isArray(item.commands) ? item.commands.length : 0;
-      return `│ ${item.emoji || '📂'} ${style.bullet} *${transformMenuText(categoryName, font.key)}*${commandCount ? ` (${commandCount})` : ''}`;
+      return `│ ${item.emoji || '📂'} ${style.bullet} *${transformMenuText(categoryName, font.key)}*`;
     }).join('\n');
 
     const menuText =
