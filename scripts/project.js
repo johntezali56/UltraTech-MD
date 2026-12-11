@@ -44,7 +44,7 @@ for (const wrapper of wrapperFiles) {
   const source = fs.readFileSync(wrapper, 'utf8');
   const match = source.match(/from\s+["']([^"']+)["']/);
   if (!match) {
-    check(/export\\s+default\\s+(?:\\{|async\\b|function\\b)/.test(source), `Command module has no default export: ${path.relative(root, wrapper)}`);
+    check(/export\s+default\s+(?:\{|async\b|function\b)/.test(source), `Command module has no default export: ${path.relative(root, wrapper)}`);
     const directRelative = path.relative(commandRoot, wrapper).split(path.sep).join('/');
     check(order.includes(directRelative), `Command module missing from order manifest: ${directRelative}`);
     continue;
