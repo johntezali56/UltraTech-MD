@@ -1,6 +1,4 @@
 import { sendInteractive } from '../../libraries/sendInteractive.js';
-import { ButtonV2 } from '@whiskeysockets/baileys';
-import { getDeviceMode } from '../../libraries/deviceMode.js';
 import { cypherxSearch, cypherxDownload, cleanFilename } from '../../libraries/ultratechdownlod.js';
 import { mkdtemp, writeFile, readFile, rm, stat } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -62,27 +60,18 @@ function getQuotedMessageId(message) {
 }
 
 async function sendFormatChoices(client, m, message, prefix) {
-  const fallback = message + '\n\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.';
-  let device = 'unknown';
-  try { device = await getDeviceMode(); } catch {}
-
-  if (device === 'ios') {
-    return sendInteractive(client, m, fallback);
-  }
-
   try {
-    const buttons = new ButtonV2(client);
-    buttons.setBody(message).setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
-    buttons
-      .addButton('🎬 VIDEO 480P', prefix + 'youtube 1')
-      .addButton('🎵 AUDIO MP3', prefix + 'youtube 2');
-    return await buttons.send(m.chat, {
-      userJid: client.user?.id || '',
-      mentions: m.sender ? [m.sender] : []
-    });
-  } catch (error) {
-    console.warn('[YouTube] ButtonV2 unavailable; using text choices:', error?.message || error);
-    return sendInteractive(client, m, fallback);
+    return await client.sendMessage(m.chat, {
+      text: message,
+      title: 'Choose YouTube format',
+      footer: 'UltraTech-MD',
+      interactiveButtons: [
+        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '1 • Video 480p', id: prefix + 'youtube 1' }) },
+        { name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: '2 • Audio MP3', id: prefix + 'youtube 2' }) }
+      ]
+    }, { quoted: m });
+  } catch {
+    return await sendInteractive(client, m, message + '\n\nReply with ' + prefix + 'youtube 1 for video or ' + prefix + 'youtube 2 for MP3.');
   }
 }
 
