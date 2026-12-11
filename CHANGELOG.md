@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.4 — New GPT
+
+- Added the Nyx WormGPT provider for `.wormgpt` (also available through the existing `.darkgpt` aliases).
+- Added the optional `NYX_API_KEY` environment setting; configure it privately in `env/.env` or your hosting dashboard.
+- Existing `.gpt`, `.grok`, and other AI providers are unchanged.
+
 ## 1.4.3 — Branded updates and complete command registration
 
 - Added the UltraTech-MD branded thumbnail to update notifications while retaining the existing rounded update actions.
