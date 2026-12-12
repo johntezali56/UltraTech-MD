@@ -435,5 +435,8 @@
   "Adult/publicSearch.js",
   "Internet/brave.js",
   "Internet/download.js",
-  "Internet/platformDownloads.js"
+  "Internet/platformDownloads.js",
+  "Religion/bible.js",
+  "Religion/hymn.js",
+  "Religion/quran.js"
 ]
