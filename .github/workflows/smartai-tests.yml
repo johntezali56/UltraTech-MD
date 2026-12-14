@@ -1,0 +1,29 @@
+name: SmartAI tests
+
+on:
+  push:
+    branches:
+      - development/smartai-agnes-update-2026-12-14
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'UltraCore/libraries/smartAI.js'
+      - 'tests/smartAI.test.js'
+      - 'package.json'
+      - '.github/workflows/smartai-tests.yml'
+
+jobs:
+  smartai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install isolated test dependency
+        run: |
+          npm install --prefix .test-deps --no-save --ignore-scripts --no-audit --no-fund axios@1.21.0
+          ln -s .test-deps/node_modules node_modules
+      - name: Run SmartAI tests
+        run: npm run test:smartai

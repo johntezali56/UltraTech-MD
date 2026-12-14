@@ -7,7 +7,8 @@
   "scripts": {
     "start": "node index.js",
     "start:bot": "node UltraCore/engine.js",
-    "check": "node scripts/project.js"
+    "check": "node scripts/project.js",
+    "test:smartai": "node --test tests/smartAI.test.js"
   },
   "engines": {
     "node": ">=22.5.0"
