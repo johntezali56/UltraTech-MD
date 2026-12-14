@@ -4,12 +4,16 @@ on:
   push:
     branches:
       - development/smartai-agnes-update-2026-12-14
+      - development/techai-private-only-toggle-2026-12-14
   pull_request:
     branches:
       - main
     paths:
       - 'UltraCore/libraries/smartAI.js'
+      - 'UltraCore/libraries/techaiGate.js'
+      - 'UltraCore/runtime-features/ultratechai.js'
       - 'tests/smartAI.test.js'
+      - 'tests/techai-toggle.test.js'
       - 'package.json'
       - '.github/workflows/smartai-tests.yml'
 
@@ -25,5 +29,7 @@ jobs:
         run: |
           npm install --prefix .test-deps --no-save --ignore-scripts --no-audit --no-fund axios@1.21.0
           ln -s .test-deps/node_modules node_modules
-      - name: Run SmartAI tests
+      - name: Check TechAI runtime syntax
+        run: node --check UltraCore/runtime-features/ultratechai.js
+      - name: Run AI tests
         run: npm run test:smartai
