@@ -93,9 +93,9 @@ export async function generateAgnesVideo(prompt, options = {}) {
 
 export function detectImagePrompt(message) {
   if (typeof message !== 'string') return null;
-  const match = message.match(/(?:create|generate|make|draw)\s+(?:an?\s+)?(?:image|picture|photo|portrait|artwork|illustration)\s+(?:of\s+)?(.+)/i);
+  const match = message.match(/\b(?:create|generate|make|draw)\s+(.+?\b(?:image|picture|photo|portrait|artwork|illustration)\b(?:\s+of\b)?\s+.+)$/i);
   if (!match) return null;
-  return match[0].replace(/[.!?]+$/, '').trim();
+  return match[1].replace(/[.!?]+$/, '').trim();
 }
 
 export default { getAgnesApiKey, generateImage, generateAgnesVideo, detectImagePrompt };
