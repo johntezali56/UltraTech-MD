@@ -348,11 +348,23 @@ export default async (context) => {
     }
 
     const cleanJid = (jid) => String(jid || '').split(':')[0].split('@')[0].replace(/\D/g, '');
-    const botNumbers = [cleanJid(client.user?.id), cleanJid(client.user?.lid)].filter(Boolean);
-    const chatNumbers = [m.chat, m.key?.remoteJid, m.key?.remoteJidAlt]
-        .map(cleanJid).filter(Boolean);
-    const isPairedSelfChat = Boolean(m.key?.fromMe) &&
-        (botNumbers.some(number => chatNumbers.includes(number)) || chatId.endsWith('@lid'));
+    const botNumbers = [
+        cleanJid(client.user?.id),
+        cleanJid(client.user?.lid),
+        cleanJid(process.env.BOT_NUMBER)
+    ].filter(Boolean);
+    const chatNumbers = [
+        m.chat, m.key?.remoteJid, m.key?.remoteJidAlt,
+        m.sender, m.key?.participant, m.key?.participantAlt
+    ].map(cleanJid).filter(Boolean);
+
+    // Resolve the fixed developer identity before classifying a fromMe event.
+    // A LID by itself is not proof that an outgoing message is a self-chat.
+    const devAuthCheck = await isAuthorizedDeveloper(m, client).catch(() => false);
+    const isPairedSelfChat = Boolean(m.key?.fromMe) && (
+        botNumbers.some(number => chatNumbers.includes(number)) ||
+        (chatId.endsWith('@lid') && devAuthCheck)
+    );
 
     // Baileys can emit our own outgoing messages as append events. Only process
     // fromMe messages when the owner is deliberately chatting in the bot's own
@@ -371,10 +383,11 @@ export default async (context) => {
     // Verify the configured developer number from the actual Baileys sender/chat JIDs.
     // The developer may message the bot from a normal private DM as well as its
     // paired self-chat. Never use the caller-supplied isDev/Owner flags for access.
-    const isDevUser = await isAuthorizedDeveloper(m, client) || isPairedSelfChat;
+    // Only the fixed developer identity or a verified bot self-chat grants access.
+    // Do not trust caller-supplied isDev/Owner flags for privileged tool access.
+    const isDevUser = devAuthCheck || isPairedSelfChat;
     const isDeveloperDirectChat = !chatId.endsWith('@g.us') &&
-        !chatId.endsWith('@broadcast') && !m.key?.fromMe &&
-        await isAuthorizedDeveloper(m, client);
+        !chatId.endsWith('@broadcast') && !m.key?.fromMe && devAuthCheck;
     const isOwnerSession = isDevUser && (isPairedSelfChat || isDeveloperDirectChat);
     const canUseGithub = ENABLE_GITHUB_TOOLS && isOwnerSession;
 
