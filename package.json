@@ -1,6 +1,6 @@
 {
   "name": "ultratech-md",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "UltraTech-MD WhatsApp multi-device bot built on Node.js and Baileys.",
   "main": "index.js",
   "type": "module",
