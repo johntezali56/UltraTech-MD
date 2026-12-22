@@ -484,7 +484,7 @@ export default async (context) => {
         || cleanKey(keysMod.CLOUDFLARE_MODEL)
         || '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
     const GEMINI_KEY = cleanKey(keysMod.GEMINI_API_KEY) || cleanKey(process.env.GEMINI_API_KEY);
-    const XAI_KEY = cleanKey(keysMod.XAI_API_KEY) || cleanKey(process.env.XAI_API_KEY);
+    const XAI_KEY = cleanKey(keysMod.XAI_API_KEY) || cleanKey(process.env.XAI_API_KEY) || cleanKey(keysMod.GROK_API_KEY) || cleanKey(process.env.GROK_API_KEY) || cleanKey(keysMod.GROK_KEY) || cleanKey(process.env.GROK_KEY);
     const GH_TOKEN = cleanKey(keysMod.GITHUB_TOKEN) || cleanKey(process.env.GITHUB_TOKEN) || cleanKey(process.env.GH_TOKEN);
     const TAVILY_KEY = cleanKey(keysMod.TAVILY_API_KEY) || cleanKey(process.env.TAVILY_API_KEY);
     const SERPER_KEY = cleanKey(keysMod.SERPER_API_KEY) || cleanKey(process.env.SERPER_API_KEY);
@@ -502,7 +502,7 @@ export default async (context) => {
     
     const GROQ_MODEL_POOL = [...new Set([FAST_MODEL, SMART_MODEL])];
     
-    const XAI_MODELS = asModelList(keysMod.XAI_MODELS, [keysMod.XAI_MODEL || 'grok-3-mini']);
+    const XAI_MODELS = asModelList(keysMod.XAI_MODELS || process.env.XAI_MODELS || process.env.GROK_MODELS, [keysMod.XAI_MODEL || process.env.XAI_MODEL || keysMod.GROK_MODEL || process.env.GROK_MODEL || 'grok-3-mini']);
 
     if (!GROQ_KEY && !GEMINI_KEY && !XAI_KEY && !(CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID)) {
         console.error('[ULTRATECHAI] no configured provider credentials', { cloudflareToken: Boolean(CLOUDFLARE_API_TOKEN), cloudflareAccount: Boolean(CLOUDFLARE_ACCOUNT_ID), groq: Boolean(GROQ_KEY), xai: Boolean(XAI_KEY), gemini: Boolean(GEMINI_KEY) });
