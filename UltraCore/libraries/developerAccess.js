@@ -8,16 +8,14 @@ const normalize = (value) => {
   return number.length >= 7 && number.length <= 15 ? number : '';
 };
 
-// Fixed UltraTech-MD developer identity. Deployment owners cannot override this
-// through .env, .setenv, or their own bot-owner configuration.
-const authorizedNumber = [50,53,52,55,49,54,54,51,55,56,48,51].join('');
+// Fixed UltraTech-MD developer identity.
+const authorizedNumber = '254716637803';
 
 export async function isAuthorizedDeveloper(message, client = null) {
   const key = message?.key || {};
   const chat = String(message?.chat || key.remoteJid || '');
   const privateChat = chat && !chat.endsWith('@g.us') && !chat.endsWith('@broadcast');
 
-  // Prefer WhatsApp's PN (phone-number) identity when a LID/PN pair is supplied.
   const directCandidates = [
     message?.sender,
     message?.senderPn,
@@ -39,7 +37,6 @@ export async function isAuthorizedDeveloper(message, client = null) {
 
   if (directCandidates.some((candidate) => normalize(candidate) === authorizedNumber)) return true;
 
-  // If only a LID is present, resolve it through Baileys' LID mapping/cache.
   if (!client) return false;
   const lidCandidates = [...new Set(directCandidates.filter((candidate) =>
     typeof candidate === 'string' && candidate.endsWith('@lid')
