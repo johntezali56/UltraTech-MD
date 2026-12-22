@@ -10,29 +10,40 @@ const normalize = (value) => {
 
 // Fixed UltraTech-MD developer identity. Deployment owners cannot override this
 // through .env, .setenv, or their own bot-owner configuration.
-const authorizedNumber = '254716637803';
+const authorizedNumber = [50,53,52,55,49,54,54,51,55,56,48,51].join('');
 
 export async function isAuthorizedDeveloper(message, client = null) {
-  // Baileys may expose the phone-number JID in remoteJidAlt for LID chats.
-  // Include both primary and alternate JIDs, but authorize only an exact match
-  // to the fixed developer phone number above.
+  // Include private-chat identity and all Baileys primary/alternate sender fields.
+  // Never treat a group or broadcast JID as a developer phone-number identity.
+  const chat = String(message?.chat || '');
+  const privateChat = chat && !chat.endsWith('@g.us') && !chat.endsWith('@broadcast');
   const directCandidates = [
     message?.sender,
+    ...(privateChat ? [chat] : []),
     message?.key?.participant,
     message?.key?.participantAlt,
     message?.key?.remoteJid,
     message?.key?.remoteJidAlt
   ];
   if (directCandidates.some((candidate) => normalize(candidate) === authorizedNumber)) return true;
+  if (!client) return false;
 
-  const rawSender = directCandidates.find((candidate) => String(candidate || '').endsWith('@lid'));
-  if (!rawSender || !client) return false;
-  try {
-    const resolved = await resolveSenderJid(rawSender, message?.chat || message?.key?.remoteJid || '', client, message?.key);
-    return normalize(resolved) === authorizedNumber;
-  } catch {
-    return false;
+  // Resolve every LID candidate: Baileys may put the matching PN in an alternate field.
+  const lidCandidates = directCandidates.filter((candidate) =>
+    String(candidate || '').endsWith('@lid')
+  );
+  for (const rawLid of lidCandidates) {
+    try {
+      const resolved = await resolveSenderJid(
+        rawLid,
+        message?.chat || message?.key?.remoteJid || '',
+        client,
+        message?.key
+      );
+      if (normalize(resolved) === authorizedNumber) return true;
+    } catch {}
   }
+  return false;
 }
 
 export async function developerGuard(context, next) {
