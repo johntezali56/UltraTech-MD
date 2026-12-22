@@ -1,3 +1,5 @@
+import dotenv from 'dotenv';
+dotenv.config({ override: true });
 import { formatCurrentTimeContext } from '../utilities/timeContext.js';
 import fs from 'fs';
 import path from 'path';
@@ -457,17 +459,17 @@ export default async (context) => {
     const markKeyFailed = keysMod.markKeyFailed;
     let GROQ_KEY = cleanKey(typeof getNextGroqKey === 'function' ? getNextGroqKey() : '') || cleanKey(process.env.GROQ_KEY_1) || cleanKey(process.env.GROQ_API_KEY);
     // Accept the canonical names plus common Cloudflare deployment aliases.
-    const CLOUDFLARE_API_TOKEN = cleanKey(keysMod.CLOUDFLARE_API_TOKEN)
-        || cleanKey(process.env.CLOUDFLARE_API_TOKEN)
+    const CLOUDFLARE_API_TOKEN = cleanKey(process.env.CLOUDFLARE_API_TOKEN)
         || cleanKey(process.env.CLOUDFLARE_API_KEY)
-        || cleanKey(process.env.CF_API_TOKEN);
-    const CLOUDFLARE_ACCOUNT_ID = cleanKey(keysMod.CLOUDFLARE_ACCOUNT_ID)
-        || cleanKey(process.env.CLOUDFLARE_ACCOUNT_ID)
-        || cleanKey(process.env.CF_ACCOUNT_ID);
-    const CLOUDFLARE_MODEL = cleanKey(keysMod.CLOUDFLARE_MODEL)
-        || cleanKey(process.env.CLOUDFLARE_AI_MODEL)
+        || cleanKey(process.env.CF_API_TOKEN)
+        || cleanKey(keysMod.CLOUDFLARE_API_TOKEN);
+    const CLOUDFLARE_ACCOUNT_ID = cleanKey(process.env.CLOUDFLARE_ACCOUNT_ID)
+        || cleanKey(process.env.CF_ACCOUNT_ID)
+        || cleanKey(keysMod.CLOUDFLARE_ACCOUNT_ID);
+    const CLOUDFLARE_MODEL = cleanKey(process.env.CLOUDFLARE_AI_MODEL)
         || cleanKey(process.env.CLOUDFLARE_MODEL)
-        || '@cf/deepseek-ai/deepseek-v4.1-flash-1017';
+        || cleanKey(keysMod.CLOUDFLARE_MODEL)
+        || '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
     const GEMINI_KEY = cleanKey(keysMod.GEMINI_API_KEY) || cleanKey(process.env.GEMINI_API_KEY);
     const XAI_KEY = cleanKey(keysMod.XAI_API_KEY) || cleanKey(process.env.XAI_API_KEY);
     const GH_TOKEN = cleanKey(keysMod.GITHUB_TOKEN) || cleanKey(process.env.GITHUB_TOKEN) || cleanKey(process.env.GH_TOKEN);
@@ -954,21 +956,47 @@ export default async (context) => {
     const providerErrors = [];
     const recordProviderError = (message) => { if (message) { providerErrors.push(String(message)); lastProviderError = String(message); console.error('[ULTRATECHAI PROVIDER]', message); } };
     let usedModelName = '';
-        const GEMINI_MODELS = asModelList(keysMod.GEMINI_MODELS, ['gemini-2.5-flash', 'gemini-2.5-flash-lite']);
+        const GEMINI_MODELS = GEMINI_KEY.startsWith('AQ.')
+            ? ['gemini-4-hydrogen']
+            : asModelList(keysMod.GEMINI_MODELS, ['gemini-2.5-flash', 'gemini-2.5-flash-lite']);
 
     async function fetchGeminiWithFallback(payload) {
+        if (GEMINI_KEY.startsWith('AQ.')) {
+            const input = (payload.contents || []).map(({ role, parts = [] }) => ({
+                type: role === 'model' ? 'model_output' : 'user_input',
+                content: parts.map(part => {
+                    if (part.text) return { type: 'text', text: part.text };
+                    if (part.inlineData) {
+                        return {
+                            type: 'image',
+                            mime_type: part.inlineData.mimeType,
+                            data: part.inlineData.data
+                        };
+                    }
+                    return null;
+                }).filter(Boolean)
+            }));
+            const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'x-goog-api-key': GEMINI_KEY
+                },
+                body: JSON.stringify({
+                    model: 'gemini-4-hydrogen',
+                    system_instruction: payload.systemInstruction?.parts?.map(part => part.text || '').join('\n') || '',
+                    input
+                })
+            });
+            return { res, model: 'gemini-4-hydrogen' };
+        }
+
         let lastRes = null;
         for (const model of GEMINI_MODELS) {
-            const isVertexKey = GEMINI_KEY.startsWith('AQ.');
-            const url = isVertexKey
-                ? `https://aiplatform.googleapis.com/v1/publishers/google/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_KEY)}`
-                : `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-            const headers = isVertexKey
-                ? { 'Content-Type': 'application/json' }
-                : { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY };
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
             const res = await fetch(url, {
                 method: 'POST',
-                headers,
+                headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
                 body: JSON.stringify(payload)
             });
 
@@ -1107,7 +1135,13 @@ export default async (context) => {
                         continue;
                     }
 
-                    const textParts = parts.filter(p => p.text).map(p => p.text).join('').trim();
+                    const interactionTexts = Array.isArray(gData.outputs)
+                        ? gData.outputs.filter(output => output?.type === 'text').map(output => output.text || '').filter(Boolean)
+                        : [];
+                    const textParts = [
+                        ...parts.filter(p => p.text).map(p => p.text),
+                        ...interactionTexts
+                    ].join('').trim();
                     if (textParts) {
                         usedModelName = gUsed;
                         return textParts;
@@ -1237,7 +1271,6 @@ export default async (context) => {
                     if (needsTools) {
                         cfPayload.tools = tools;
                         cfPayload.tool_choice = 'auto';
-                        cfPayload.parallel_tool_calls = false;
                     }
                     const cfRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(CLOUDFLARE_ACCOUNT_ID)}/ai/v1/chat/completions`, {
                         method: 'POST',
