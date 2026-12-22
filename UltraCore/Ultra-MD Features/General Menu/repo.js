@@ -7,17 +7,27 @@ const CLONE_URL = 'https://github.com/johntezali56/UltraTech-MD.git';
 export default {
   name: 'repo',
   aliases: ['repository', 'source'],
-  description: 'Shows the official UltraTech-MD GitHub repository',
+  description: 'Shows the UltraTech-MD source repository and project links',
   run: async ({ client, m }) => {
     const imagePath = path.resolve(process.cwd(), 'UltraCore', 'ultramd.jpg');
     const caption = [
       '╭─❏ 「 ULTRATECH-MD REPOSITORY 」',
-      '│ Official source code and releases',
+      '│ Official GitHub repository for UltraTech-MD.',
+      '│ Explore the bot source code, command modules,',
+      '│ project updates, and published releases.',
       '│',
-      `│ View: ${REPO_URL}`,
-      `│ Star: ${REPO_URL}/stargazers`,
-      `│ Clone: ${CLONE_URL}`,
-      '╰───────────────',
+      '│ SOURCE CODE',
+      '│ ' + REPO_URL,
+      '│',
+      '│ RELEASES',
+      '│ ' + REPO_URL + '/releases',
+      '│',
+      '│ STAR THE PROJECT',
+      '│ ' + REPO_URL + '/stargazers',
+      '│',
+      '│ CLONE REPOSITORY',
+      '│ ' + CLONE_URL,
+      '╰────────────────────',
       '> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
     ].join('\n');
     if (fs.existsSync(imagePath)) {
