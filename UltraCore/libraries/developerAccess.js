@@ -13,32 +13,45 @@ const normalize = (value) => {
 const authorizedNumber = [50,53,52,55,49,54,54,51,55,56,48,51].join('');
 
 export async function isAuthorizedDeveloper(message, client = null) {
-  // Include private-chat identity and all Baileys primary/alternate sender fields.
-  // Never treat a group or broadcast JID as a developer phone-number identity.
-  const chat = String(message?.chat || '');
+  const key = message?.key || {};
+  const chat = String(message?.chat || key.remoteJid || '');
   const privateChat = chat && !chat.endsWith('@g.us') && !chat.endsWith('@broadcast');
+
+  // Prefer WhatsApp's PN (phone-number) identity when a LID/PN pair is supplied.
   const directCandidates = [
     message?.sender,
+    message?.senderPn,
+    message?.senderPN,
+    message?.participant,
+    message?.participantAlt,
+    message?.remoteJid,
+    message?.remoteJidAlt,
     ...(privateChat ? [chat] : []),
-    message?.key?.participant,
-    message?.key?.participantAlt,
-    message?.key?.remoteJid,
-    message?.key?.remoteJidAlt
+    key.participant,
+    key.participantAlt,
+    key.participantPn,
+    key.participantPN,
+    key.remoteJid,
+    key.remoteJidAlt,
+    key.remoteJidPn,
+    key.remoteJidPN
   ];
-  if (directCandidates.some((candidate) => normalize(candidate) === authorizedNumber)) return true;
-  if (!client) return false;
 
-  // Resolve every LID candidate: Baileys may put the matching PN in an alternate field.
-  const lidCandidates = directCandidates.filter((candidate) =>
-    String(candidate || '').endsWith('@lid')
-  );
+  if (directCandidates.some((candidate) => normalize(candidate) === authorizedNumber)) return true;
+
+  // If only a LID is present, resolve it through Baileys' LID mapping/cache.
+  if (!client) return false;
+  const lidCandidates = [...new Set(directCandidates.filter((candidate) =>
+    typeof candidate === 'string' && candidate.endsWith('@lid')
+  ))];
+
   for (const rawLid of lidCandidates) {
     try {
       const resolved = await resolveSenderJid(
         rawLid,
-        message?.chat || message?.key?.remoteJid || '',
+        privateChat ? '' : chat,
         client,
-        message?.key
+        key
       );
       if (normalize(resolved) === authorizedNumber) return true;
     } catch {}
@@ -48,7 +61,18 @@ export async function isAuthorizedDeveloper(message, client = null) {
 
 export async function developerGuard(context, next) {
   const { m } = context;
-  if (!(await isAuthorizedDeveloper(m, context?.client))) {
+  const client =
+    context?.client ||
+    context?.sock ||
+    context?.socket ||
+    context?.conn ||
+    context?.baileys ||
+    globalThis.client ||
+    globalThis.sock ||
+    globalThis.conn ||
+    null;
+
+  if (!(await isAuthorizedDeveloper(m, client))) {
     console.warn('[SECURITY] Unauthorized developer command attempt:', String(context?.commandName || context?.command || 'developer command'));
     try { await m?.reply?.('╭─❏ 「 ACCESS DENIED 」\n│ This is a private UltraTech-MD developer command.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'); } catch {}
     return;
