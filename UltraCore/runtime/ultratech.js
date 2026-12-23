@@ -535,7 +535,24 @@ export default async (client, m, chatUpdate, store) => {
         };
         let _fmBody = (m.text || m.body || _deepText(m.message) || '').trim();
         if (!_fmBody) _fmBody = _deepText(m.message?.deviceSentMessage?.message || m.message).trim();
-        if (!_fmBody || !_allPfx.some(p => _fmBody.startsWith(p))) return;
+        const _hasPrefix = Boolean(_fmBody) && _allPfx.some(p => _fmBody.startsWith(p));
+        if (!_hasPrefix) {
+            // Plain messages pass only in your own "message yourself" chat while TechAI is on.
+            const _num = (jid) => String(jid || '').split('@')[0].split(':')[0];
+            const _own = [client.user?.id, client.user?.lid].map(_num).filter(Boolean);
+            const _selfChat = [m.chat, m.key?.remoteJid, m.key?.remoteJidAlt]
+                .filter(jid => jid && !String(jid).endsWith('@g.us'))
+                .some(jid => _own.includes(_num(jid)));
+            // Never feed the bot's own replies back to it.
+            const _fromBot = global._toxicAIGeneratedMessageIds?.has(m.key?.id)
+                || global._toxicAIRecentTexts?.has(_fmBody.slice(0, 120))
+                || /╭─|𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃/.test(_fmBody);
+            if (!_fmBody || !_selfChat || _fromBot) return;
+            const _s = getCachedSettingsSync() || await getCachedSettings().catch(() => null);
+            const _on = _s?.techai === true || _s?.techai === 'true' ||
+                (_s?.techai == null && (_s?.ultratechagent === true || _s?.ultratechagent === 'true'));
+            if (!_on) return;
+        }
         m.text = _fmBody;
         m.body = _fmBody;
     }
@@ -1261,7 +1278,8 @@ export default async (client, m, chatUpdate, store) => {
             autoai({ client, m, settings, botNumber, body, isDev, isSudo, Owner,
                 prefix: usedPrefix, fq: fakeQuoted, pushname }).catch(e => console.log('❌ [AUTOAI]:', e.message));
         }
-        if (techaiEnabled) {
+        // A command has already been handled, so the AI should not answer it too.
+        if (techaiEnabled && !cmd) {
             techaiFeature({ client, m, body, isDev, settings, fq: fakeQuoted, prefix: usedPrefix }).catch(e => console.log('❌ [TECHAI]:', e.message));
         }
 
