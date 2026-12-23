@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.3 — Branded updates and complete command registration
+## 1.4.4 — Branded updates and complete command registration
 
 - Added the UltraTech-MD branded thumbnail to update notifications while retaining the existing rounded update actions.
 - Registered unique commands from additional feature folders without overriding existing command handlers; the menu count remains based on unique registered commands.
