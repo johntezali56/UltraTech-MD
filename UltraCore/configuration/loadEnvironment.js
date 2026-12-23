@@ -20,12 +20,12 @@ function readEnvironment(filePath) {
 const currentValues = readEnvironment(environmentFile);
 const legacyValues = readEnvironment(legacyEnvironmentFile);
 const exampleValues = readEnvironment(exampleEnvironmentFile);
-const isPlaceholder = (value) => !value || /^(?:x{3,}|your[_ -]|change[_ -]?me|paste[_ -]|placeholder)/i.test(String(value).trim());
+const isPlaceholder = (value) => !value || /^(?:x{3,}|PASTE_|paste[_ -]|put your|your[_ -]|change[_ -]?me|placeholder)/i.test(String(value).trim());
 
 // Platform-injected variables win. For upgrades from the old root .env layout,
 // retain legacy user values whenever the new file still contains template defaults.
 for (const key of new Set([...Object.keys(currentValues), ...Object.keys(legacyValues)])) {
-  if (process.env[key] !== undefined) continue;
+  if (process.env[key] !== undefined && !isPlaceholder(process.env[key])) continue;
   let value = currentValues[key];
   const legacyValue = legacyValues[key];
   const templateValue = exampleValues[key];
