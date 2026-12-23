@@ -1,6 +1,6 @@
 <div align="center">
 
-# Toxic MD — WhatsApp Bot
+# ULTRATECH MD — WhatsApp Bot
 
 ![Node.js](https://img.shields.io/badge/Node.js-20+-brightgreen?style=flat-square&logo=node.js)
 ![Platform](https://img.shields.io/badge/Platform-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
@@ -19,7 +19,7 @@
 
 ---
 
-Toxic-MD is a WhatsApp bot you run yourself. It manages groups, automates the boring stuff, protects your chats, and comes with a big set of utility and fun commands. It is built on [UltraTech Baileys](https://github.com/johntezali56/Baileys) — a fork of the Baileys WhatsApp Web API — so it stays connected without constant QR scanning.
+ULTRATECH-MD is a WhatsApp bot you run yourself. It manages groups, automates the boring stuff, protects your chats, and comes with a big set of utility and fun commands. It is built on [UltraTech Baileys](https://github.com/johntezali56/Baileys) — a fork of the Baileys WhatsApp Web API — so it stays connected without constant QR scanning.
 
 Every version and what changed in it lives in the [CHANGELOG](CHANGELOG.md).
 
@@ -58,7 +58,7 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
  ---
 
-## Why ULTRA MD?
+### Why ULTRA MD?
 
 | Feature | Details |
 |---|---|
@@ -74,7 +74,7 @@ Change the bot's reply language anytime with: `.language <code>` (owner only)
 
 ---
 
-## Deploy the bot
+### Deploy the bot
 
 **Step 1 — Fork the repository**
 
@@ -170,7 +170,7 @@ SESSION=YOUR_SESSION_ID
 
 ## For developers
 
-Toxic-MD runs on [UltraTech Baileys](https://github.com/johntezali56/Baileys)). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [ULTRATECH PAIRING HUB ](http://51.68.234.157:20084/) site.
+ULTRATECH-MD runs on [UltraTech Baileys](https://github.com/johntezali56/Baileys)). If you want to build your own bot on the same library, here is the connection setup it uses — the same style as the [ULTRATECH PAIRING HUB ](http://51.68.234.157:20084/) site.
 
 <details>
 <summary>Connection example (pairing code)</summary>
@@ -248,7 +248,7 @@ Best practices:
 
 <div align="center">
 
-**Toxic-MD**
+*****ULTRATECH-MD*****
 
 Simple • Powerful • Multi-Device WhatsApp Bot
 
