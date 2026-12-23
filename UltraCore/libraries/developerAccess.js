@@ -8,8 +8,14 @@ const normalize = (value) => {
   return number.length >= 7 && number.length <= 15 ? number : '';
 };
 
-// Fixed UltraTech-MD developer identity.
-const authorizedNumber = '254716637803';
+// Developer numbers come from DEVELOPER_NUMBER in env/.env (comma-separated for more than one).
+// The built-in number is used only when that setting is empty.
+const developerNumbers = () => {
+  const listed = String(process.env.DEVELOPER_NUMBER || '').split(',')
+    .map((value) => value.replace(/\D/g, ''))
+    .filter((value) => value.length >= 7 && value.length <= 15);
+  return new Set(listed.length ? listed : ['254716637803']);
+};
 
 export async function isAuthorizedDeveloper(message, client = null) {
   const key = message?.key || {};
@@ -35,7 +41,8 @@ export async function isAuthorizedDeveloper(message, client = null) {
     key.remoteJidPN
   ];
 
-  if (directCandidates.some((candidate) => normalize(candidate) === authorizedNumber)) return true;
+  const allowed = developerNumbers();
+  if (directCandidates.some((candidate) => allowed.has(normalize(candidate)))) return true;
 
   if (!client) return false;
   const lidCandidates = [...new Set(directCandidates.filter((candidate) =>
@@ -50,7 +57,7 @@ export async function isAuthorizedDeveloper(message, client = null) {
         client,
         key
       );
-      if (normalize(resolved) === authorizedNumber) return true;
+      if (allowed.has(normalize(resolved))) return true;
     } catch {}
   }
   return false;
