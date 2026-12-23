@@ -522,6 +522,8 @@ export default async (client, m, chatUpdate, store) => {
             if (typeof msg.extendedTextMessage?.text === 'string') return msg.extendedTextMessage.text;
             if (typeof msg.imageMessage?.caption === 'string') return msg.imageMessage.caption;
             if (typeof msg.videoMessage?.caption === 'string') return msg.videoMessage.caption;
+            if (typeof msg.documentMessage?.caption === 'string') return msg.documentMessage.caption;
+            if (msg.documentWithCaptionMessage?.message) return _deepText(msg.documentWithCaptionMessage.message);
             if (msg.deviceSentMessage?.message) return _deepText(msg.deviceSentMessage.message);
             if (msg.ephemeralMessage?.message) return _deepText(msg.ephemeralMessage.message);
             if (msg.viewOnceMessage?.message) return _deepText(msg.viewOnceMessage.message);
@@ -547,7 +549,14 @@ export default async (client, m, chatUpdate, store) => {
             const _fromBot = global._toxicAIGeneratedMessageIds?.has(m.key?.id)
                 || global._toxicAIRecentTexts?.has(_fmBody.slice(0, 120))
                 || /╭─|𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃/.test(_fmBody);
-            if (!_fmBody || !_selfChat || _fromBot) return;
+            // Photos and files may arrive with no caption.
+            let _inner = m.message;
+            for (let i = 0; i < 4; i++) {
+                _inner = _inner?.deviceSentMessage?.message || _inner?.ephemeralMessage?.message
+                    || _inner?.viewOnceMessage?.message || _inner?.documentWithCaptionMessage?.message || _inner;
+            }
+            const _hasFile = Boolean(_inner?.imageMessage || _inner?.documentMessage);
+            if ((!_fmBody && !_hasFile) || !_selfChat || _fromBot) return;
             const _s = getCachedSettingsSync() || await getCachedSettings().catch(() => null);
             const _on = _s?.techai === true || _s?.techai === 'true' ||
                 (_s?.techai == null && (_s?.ultratechagent === true || _s?.ultratechagent === 'true'));
