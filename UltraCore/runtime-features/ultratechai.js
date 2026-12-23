@@ -327,6 +327,17 @@ ${toolInstructions}${repoCtx}${catchUpCtx}
 ${formatCurrentTimeContext()}.`;
 }
 
+const FILE_LIMIT = 24000; // characters of an attached file the AI reads
+
+function previewFile(name, content) {
+    let text = content;
+    // Keep secrets in env files away from the AI providers.
+    if (/(^|[._-])env($|[._-])/i.test(name)) {
+        text = text.replace(/^(\s*(?:export\s+)?[\w.]*(?:KEY|TOKEN|SECRET|PASS|SESSION|DATABASE_URL)[\w.]*\s*=)[^\r\n]+/gim, '$1<hidden>');
+    }
+    return text.length > FILE_LIMIT ? `${text.slice(0, FILE_LIMIT)}\n...(file cut off here, the rest was not read)` : text;
+}
+
 export default async (context) => {
     const { client, m, body: msgBody, isDev, Owner, itsMe, settings } = context;
 
@@ -497,8 +508,16 @@ export default async (context) => {
         .map((p) => (p === 'xai' ? 'grok' : p))
         .filter(Boolean);
 
+    // Main account first, then CLOUDFLARE_ACCOUNT_ID_2 / CLOUDFLARE_API_TOKEN_2 and so on.
+    const cloudflareAccounts = [{ id: CLOUDFLARE_ACCOUNT_ID, token: CLOUDFLARE_API_TOKEN }];
+    for (let n = 2; n <= 5; n++) {
+        cloudflareAccounts.push({ id: cleanKey(process.env[`CLOUDFLARE_ACCOUNT_ID_${n}`]), token: cleanKey(process.env[`CLOUDFLARE_API_TOKEN_${n}`]) });
+    }
+    const usableAccounts = cloudflareAccounts.filter(a => a.id && a.token);
+    const VISION_CF_MODEL = cleanKey(process.env.CLOUDFLARE_VISION_MODEL) || '@cf/qwen/qwen3.8-27b';
+
     const cloudflareEnabled = String(process.env.ENABLE_CLOUDFLARE_AI || 'true').toLowerCase() !== 'false';
-    const hasCloudflare = cloudflareEnabled && Boolean(CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID);
+    const hasCloudflare = cloudflareEnabled && usableAccounts.length > 0;
 
     if (!hasCloudflare && !GROQ_KEY && !GEMINI_KEY && !XAI_KEY) {
         console.error('[ULTRATECHAI] no configured provider credentials', { cloudflareToken: Boolean(CLOUDFLARE_API_TOKEN), cloudflareAccount: Boolean(CLOUDFLARE_ACCOUNT_ID), cloudflareEnabled, groq: Boolean(GROQ_KEY), xai: Boolean(XAI_KEY), gemini: Boolean(GEMINI_KEY) });
@@ -566,7 +585,7 @@ export default async (context) => {
                 if (buf?.length) {
                     attachedFileName = qFileName || `quoted.${qExt || 'txt'}`;
                     fullAttachedFileContent = buf.toString('utf8');
-                    attachedFileText = fullAttachedFileContent.slice(0, 2500);
+                    attachedFileText = previewFile(attachedFileName, fullAttachedFileContent);
                 }
             } catch (e) { console.error('[ULTRATECHAI QUOTED DOC ERR]', e.message); }
         }
@@ -622,7 +641,7 @@ export default async (context) => {
                 if (buf?.length) {
                     attachedFileName = dName;
                     fullAttachedFileContent = buf.toString('utf8');
-                    attachedFileText = fullAttachedFileContent.slice(0, 2500);
+                    attachedFileText = previewFile(attachedFileName, fullAttachedFileContent);
                 }
             } catch (e) { console.error('[ULTRATECHAI DOC ERR]', e.message); }
         }
@@ -698,7 +717,8 @@ export default async (context) => {
                 document: buf,
                 fileName: safeName,
                 mimetype,
-                caption: caption || `📄 *${safeName}*`
+                // The footer marks this as the bot's own file, so it is not read back as a new message.
+                caption: `${caption || `📄 *${safeName}*`}\n\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
             });
             return `sent file "${safeName}" directly to chat ✅`;
         } catch (e) {
@@ -952,7 +972,8 @@ export default async (context) => {
     }
 
     const wantsGithubUpload = canUseGithub && (pendingImageBuf || attachedFileText) && /\b(upload|github|repo|push|save|folder)\b/i.test(body);
-    const needsTools = (isOwnerSession && isFileGenIntent(body)) || (hasSearch && isSearchIntent(body)) || (canUseGithub && (isGithubIntent(body) || wantsGithubUpload));
+    const wantsFileBack = isOwnerSession && attachedFileText && /\b(fix|edit|update|change|rewrite|correct|improve|add|remove|convert|send|give)\b/i.test(body);
+    const needsTools = wantsFileBack || (isOwnerSession && isFileGenIntent(body)) || (hasSearch && isSearchIntent(body)) || (canUseGithub && (isGithubIntent(body) || wantsGithubUpload));
 
     let lastProviderError = '';
     const providerErrors = [];
@@ -1309,21 +1330,42 @@ export default async (context) => {
             }
 
             if (provider === 'cloudflare' && hasCloudflare) {
-                console.info('[ULTRATECHAI] Cloudflare request starting', { model: CLOUDFLARE_MODEL, toolsEnabled: needsTools });
+                const seeImage = Boolean(pendingImageBuf) && !wantsGithubUpload;
+                const cfModel = seeImage ? VISION_CF_MODEL : CLOUDFLARE_MODEL;
+                const fileWork = Boolean(attachedFileText) || isFileGenIntent(body);
+                // A copy, so image parts and Cloudflare tool messages do not reach other providers.
+                const cfMessages = [...turnMessages];
+                if (seeImage) {
+                    cfMessages[cfMessages.length - 1] = {
+                        role: 'user',
+                        content: [
+                            { type: 'text', text: combinedUserPrompt },
+                            { type: 'image_url', image_url: { url: `data:${pendingImageMime};base64,${pendingImageBuf.toString('base64')}` } }
+                        ]
+                    };
+                }
+                console.info('[ULTRATECHAI] Cloudflare request starting', { model: cfModel, toolsEnabled: Boolean(needsTools) });
                 for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
                     try {
-                        const cfPayload = { model: CLOUDFLARE_MODEL, messages: turnMessages, max_tokens: 2048 };
+                        const cfPayload = { model: cfModel, messages: cfMessages, max_tokens: fileWork ? 8000 : 2048 };
                         if (needsTools) {
                             cfPayload.tools = tools;
                             cfPayload.tool_choice = 'auto';
                         }
-                        const cfRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(CLOUDFLARE_ACCOUNT_ID)}/ai/v1/chat/completions`, {
-                            method: 'POST',
-                            headers: { 'Authorization': `Bearer ${CLOUDFLARE_API_TOKEN}`, 'Content-Type': 'application/json' },
-                            body: JSON.stringify(cfPayload),
-                            signal: AbortSignal.timeout(30000)
-                        });
-                        const cfData = await cfRes.json().catch(() => ({}));
+                        let cfRes;
+                        let cfData;
+                        for (const [index, account] of usableAccounts.entries()) {
+                            cfRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(account.id)}/ai/v1/chat/completions`, {
+                                method: 'POST',
+                                headers: { 'Authorization': `Bearer ${account.token}`, 'Content-Type': 'application/json' },
+                                body: JSON.stringify(cfPayload),
+                                signal: AbortSignal.timeout(fileWork || seeImage ? 120000 : 30000)
+                            });
+                            cfData = await cfRes.json().catch(() => ({}));
+                            // Move to the next account only for bad credentials, limits or server errors.
+                            if (cfRes.ok || ![401, 403, 429, 500, 502, 503].includes(cfRes.status)) break;
+                            console.warn(`[ULTRATECHAI] Cloudflare account ${index + 1} failed with ${cfRes.status}`);
+                        }
                         if (!cfRes.ok) {
                             recordProviderError(`Cloudflare AI (${cfRes.status}): ${cfData?.error?.message || cfData?.errors?.[0]?.message || 'request failed'}`);
                             break;
@@ -1333,7 +1375,7 @@ export default async (context) => {
                             recordProviderError('Cloudflare AI returned an empty completion');
                             break;
                         }
-                        if (cfChoice.finish_reason === 'tool_calls' && cfChoice.message?.tool_calls?.length) {
+                        if (cfChoice.message?.tool_calls?.length) {
                             const cfToolCall = cfChoice.message.tool_calls[0];
                             let cfArgs = {};
                             try { cfArgs = JSON.parse(cfToolCall.function.arguments || '{}'); } catch {}
@@ -1344,13 +1386,13 @@ export default async (context) => {
                             } catch (cfToolError) {
                                 cfToolResult = `Tool execution failed: ${cfToolError?.message || 'unknown error'}`;
                             }
-                            turnMessages.push(cfChoice.message);
-                            turnMessages.push({ role: 'tool', tool_call_id: cfToolCall.id, content: String(cfToolResult) });
+                            cfMessages.push({ ...cfChoice.message, content: cfChoice.message.content || '', tool_calls: [cfToolCall] });
+                            cfMessages.push({ role: 'tool', tool_call_id: cfToolCall.id, content: String(cfToolResult) });
                             continue;
                         }
                         const cfRawContent = cfChoice.message?.content?.trim() || '';
                         if (cfRawContent) {
-                            usedModelName = CLOUDFLARE_MODEL.split('/').pop();
+                            usedModelName = cfModel.split('/').pop();
                             if (cfRawContent.includes('<function=')) {
                                 const cfEmbedded = await processEmbeddedCalls(cfRawContent, executeTool);
                                 if (cfEmbedded) {
