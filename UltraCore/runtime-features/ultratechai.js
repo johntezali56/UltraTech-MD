@@ -148,7 +148,7 @@ function clearHistory(chatKey) {
 }
 
 async function simulateHumanTyping(client, chatId, replyText) {
-    const duration = 3000;
+    const duration = 5000;
     try { await client.sendPresenceUpdate('composing', chatId); } catch {}
     await new Promise(r => setTimeout(r, duration));
     try { await client.sendPresenceUpdate('paused', chatId); } catch {}
