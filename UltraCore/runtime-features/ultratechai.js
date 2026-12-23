@@ -490,7 +490,7 @@ export default async (context) => {
         cleanKey(process.env.AI_PROVIDER_PRIORITY)
         || cleanKey(process.env.AI_PROVIDER)
         || (Array.isArray(keysMod.AI_PROVIDER_PRIORITY) ? keysMod.AI_PROVIDER_PRIORITY.join(',') : '')
-        || 'groq,gemini,xai,cloudflare'
+        || 'cloudflare,groq,gemini'
     )
         .split(',')
         .map((p) => p.trim().toLowerCase())
@@ -499,7 +499,7 @@ export default async (context) => {
     const cloudflareEnabled = String(process.env.ENABLE_CLOUDFLARE_AI || 'true').toLowerCase() !== 'false';
     const hasCloudflare = cloudflareEnabled && Boolean(CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID);
 
-    if (!GROQ_KEY && !GEMINI_KEY && !XAI_KEY && !hasCloudflare) {
+    if (!hasCloudflare && !GROQ_KEY && !GEMINI_KEY) {
         console.error('[ULTRATECHAI] no configured provider credentials', { cloudflareToken: Boolean(CLOUDFLARE_API_TOKEN), cloudflareAccount: Boolean(CLOUDFLARE_ACCOUNT_ID), cloudflareEnabled, groq: Boolean(GROQ_KEY), xai: Boolean(XAI_KEY), gemini: Boolean(GEMINI_KEY) });
         await sendUltraTechMessage(client, m.chat, { text: boxWrap('missing AI keys in env/.env — configure Groq, Gemini, xAI, or Cloudflare.', 'ULTRATECHAI') });
         return;
@@ -1327,7 +1327,7 @@ export default async (context) => {
                 }
             }
 
-            if ((provider === 'xai' || provider === 'gemini') && (XAI_KEY || GEMINI_KEY)) {
+            if (provider === 'gemini' && GEMINI_KEY) {
                 const fallbackExtReply = await callUncensoredAndFallbackProviders(turnMessages, toolsRan);
                 if (fallbackExtReply) {
                     finalReply = stripEmbeddedFuncTags(fallbackExtReply);
@@ -1397,7 +1397,7 @@ export default async (context) => {
         if (!finalReply) {
             finalReply = toolsRan.length
                 ? toolsRan.join('\n')
-                : `AI error 😒 (${providerErrors.length ? providerErrors.join(' | ') : (lastProviderError || 'configure valid Groq, Gemini, xAI, or Cloudflare credentials in env/.env')})`;
+                : `AI error 😒 (${providerErrors.length ? providerErrors.join(' | ') : (lastProviderError || 'configure valid Cloudflare, Groq, or Gemini credentials in env/.env')})`;
         }
 
         if (finalReply && toolsRan.length) {
