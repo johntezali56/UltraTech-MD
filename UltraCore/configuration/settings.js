@@ -14,7 +14,7 @@ export const config = Object.freeze({
   ownerName: String(process.env.NAME || process.env.OWNER_NAME || 'Ali').trim(),
   mode: validModes.has(modeInput) ? modeInput : 'private',
   presence: validPresence.has(presenceInput) ? presenceInput : 'online',
-  aiProviderPriority: String(process.env.AI_PROVIDER_PRIORITY || process.env.AI_PROVIDER || 'cloudflare,groq,gemini').trim(),
+  aiProviderPriority: String(process.env.AI_PROVIDER_PRIORITY || process.env.AI_PROVIDER || 'cloudflare,gemini,grok,groq').trim(),
   prefix: String(process.env.PREFIX || '.'),
   botName: String(process.env.BOT_NAME || process.env.BOTNAME || 'UltraTech-MD').trim(),
   port: Math.max(1, Math.min(65535, Number.parseInt(process.env.PORT || '20343', 10) || 20343)),
