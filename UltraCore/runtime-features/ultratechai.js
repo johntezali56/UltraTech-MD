@@ -1,5 +1,3 @@
-import dotenv from 'dotenv';
-dotenv.config({ override: true });
 import { formatCurrentTimeContext } from '../utilities/timeContext.js';
 import fs from 'fs';
 import path from 'path';
@@ -150,7 +148,6 @@ function clearHistory(chatKey) {
 }
 
 async function simulateHumanTyping(client, chatId, replyText) {
-    const len = String(replyText || '').length;
     const duration = 3000;
     try { await client.sendPresenceUpdate('composing', chatId); } catch {}
     await new Promise(r => setTimeout(r, duration));
@@ -337,7 +334,6 @@ export default async (context) => {
     if (settings && !isTechAIEnabled(settings)) { console.info('[ULTRATECHAI] skipped: TechAI disabled'); return; }
 
     const chatId = m.chat || m.key?.remoteJid || '';
-    const botNum = (client.user?.id || '').split(':')[0].split('@')[0].replace(/\D/g, '');
     const chatNum = chatId.split(':')[0].split('@')[0].replace(/\D/g, '');
     const senderNum = (m.sender || m.key?.participant || '').split(':')[0].split('@')[0].replace(/\D/g, '');
 
@@ -358,21 +354,14 @@ export default async (context) => {
         m.sender, m.key?.participant, m.key?.participantAlt
     ].map(cleanJid).filter(Boolean);
 
-    // Resolve the fixed developer identity before classifying a fromMe event.
-    // A LID by itself is not proof that an outgoing message is a self-chat.
     const devAuthCheck = await isAuthorizedDeveloper(m, client).catch(() => false);
     const isPairedSelfChat = Boolean(m.key?.fromMe) && (
         botNumbers.some(number => chatNumbers.includes(number)) ||
         (chatId.endsWith('@lid') && devAuthCheck)
     );
 
-    // Baileys can emit our own outgoing messages as append events. Only process
-    // fromMe messages when the owner is deliberately chatting in the bot's own
-    // self-chat; never let messages sent to a contact re-enter UltraTechAI.
     if (m.key?.fromMe && !isPairedSelfChat) { console.info('[ULTRATECHAI] skipped: outgoing non-self-chat message'); return; }
 
-    const rawSender = senderNum || chatNum;
-    // Deduplicate repeated Baileys upsert/append deliveries without throttling real user messages.
     const incomingMessageId = m.key?.id || m.id;
     if (incomingMessageId) {
         if (global._toxicAIGeneratedMessageIds?.has(incomingMessageId)) return;
@@ -380,19 +369,13 @@ export default async (context) => {
         if (processedMsgIds.has(incomingMessageId)) return;
         processedMsgIds.add(incomingMessageId);
     }
-    // Verify the configured developer number from the actual Baileys sender/chat JIDs.
-    // The developer may message the bot from a normal private DM as well as its
-    // paired self-chat. Never use the caller-supplied isDev/Owner flags for access.
-    // Only the fixed developer identity or a verified bot self-chat grants access.
-    // Do not trust caller-supplied isDev/Owner flags for privileged tool access.
+
     const isDevUser = devAuthCheck || isPairedSelfChat;
     const isDeveloperDirectChat = !chatId.endsWith('@g.us') &&
         !chatId.endsWith('@broadcast') && !m.key?.fromMe && devAuthCheck;
     const isOwnerSession = isDevUser && (isPairedSelfChat || isDeveloperDirectChat);
     const canUseGithub = ENABLE_GITHUB_TOOLS && isOwnerSession;
 
-    // UltraTechAI is private to the configured developer. Incoming developer DMs are
-    // allowed; outgoing messages to other chats are still rejected above.
     if (!isOwnerSession) { console.warn('[ULTRATECHAI] skipped: developer authorization failed', { fromMe: Boolean(m.key?.fromMe), isPairedSelfChat, isDeveloperDirectChat, hasSender: Boolean(senderNum), hasChat: Boolean(chatNum) }); return; }
     console.info('[ULTRATECHAI] accepted developer message', { selfChat: isPairedSelfChat, directChat: isDeveloperDirectChat });
     const chatKey = getChatKey(m);
@@ -411,19 +394,9 @@ export default async (context) => {
 
     const rawText = (msgBody || fullText).trim();
 
-    // Ignore UltraTechAI's own formatted replies even in the owner's self-chat.
-    // This prevents a generated answer from becoming a fresh user prompt.
     if (isPairedSelfChat && /╭─❏|𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃|_via\s+|UltraTechAI\s+(?:disabled|active)|GitHub AI disabled/i.test(rawText)) return;
-
-    // The .toxicai on/off command is handled by plugins/Settings/toxicai.js.
-    // Do not process the toggle message as ordinary conversation afterwards.
     if (/^[.!\/#]?toxicai\s+(on|off)$/i.test(fullText) || /^(on|off)$/i.test(rawText)) return;
-
-    // Automatic replies to other people's DMs are removed.
-    // A private chat must opt in individually; the owner's verified self-chat is always active.
     if (!isPairedSelfChat && !isDeveloperDirectChat && !isChatEnabled(chatId)) { console.info('[ULTRATECHAI] skipped: chat not opted in'); return; }
-
-    // Never process the bot's own outgoing messages as fresh prompts.
     if (m.key?.fromMe && !isPairedSelfChat) return;
     if (!isPairedSelfChat && !isDeveloperDirectChat && itsMe) return;
 
@@ -464,14 +437,17 @@ export default async (context) => {
 
     const cleanKey = (val) => {
         const value = String(val || '').trim().replace(/^["']|["']$/g, '');
-        if (!value || /^(?:PASTE_|put your|your[_ -]|change[_ -]?me|placeholder)/i.test(value)) return '';
+        if (!value || /^(?:x{3,}|PASTE_|paste[_ -]|put your|your[_ -]|change[_ -]?me|placeholder)/i.test(value)) return '';
         return value;
     };
 
     const getNextGroqKey = keysMod.getNextGroqKey;
     const markKeyFailed = keysMod.markKeyFailed;
-    let GROQ_KEY = cleanKey(typeof getNextGroqKey === 'function' ? getNextGroqKey() : '') || cleanKey(process.env.GROQ_KEY_1) || cleanKey(process.env.GROQ_API_KEY);
-    // Accept the canonical names plus common Cloudflare deployment aliases.
+    let GROQ_KEY = cleanKey(process.env.GROQ_API_KEY)
+        || cleanKey(process.env.GROQ_KEY_1)
+        || cleanKey(process.env.GROQ_KEY)
+        || cleanKey(typeof getNextGroqKey === 'function' ? getNextGroqKey() : '')
+        || cleanKey(keysMod.GROQ_API_KEY);
     const CLOUDFLARE_API_TOKEN = cleanKey(process.env.CLOUDFLARE_API_TOKEN)
         || cleanKey(process.env.CLOUDFLARE_API_KEY)
         || cleanKey(process.env.CF_API_TOKEN)
@@ -483,11 +459,18 @@ export default async (context) => {
         || cleanKey(process.env.CLOUDFLARE_MODEL)
         || cleanKey(keysMod.CLOUDFLARE_MODEL)
         || '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
-    const GEMINI_KEY = cleanKey(keysMod.GEMINI_API_KEY) || cleanKey(process.env.GEMINI_API_KEY);
-    const XAI_KEY = cleanKey(keysMod.XAI_API_KEY) || cleanKey(process.env.XAI_API_KEY) || cleanKey(keysMod.GROK_API_KEY) || cleanKey(process.env.GROK_API_KEY) || cleanKey(keysMod.GROK_KEY) || cleanKey(process.env.GROK_KEY);
-    const GH_TOKEN = cleanKey(keysMod.GITHUB_TOKEN) || cleanKey(process.env.GITHUB_TOKEN) || cleanKey(process.env.GH_TOKEN);
-    const TAVILY_KEY = cleanKey(keysMod.TAVILY_API_KEY) || cleanKey(process.env.TAVILY_API_KEY);
-    const SERPER_KEY = cleanKey(keysMod.SERPER_API_KEY) || cleanKey(process.env.SERPER_API_KEY);
+    const GEMINI_KEY = cleanKey(process.env.GEMINI_API_KEY) || cleanKey(keysMod.GEMINI_API_KEY);
+    const XAI_KEY = cleanKey(process.env.XAI_API_KEY)
+        || cleanKey(process.env.GROK_API_KEY)
+        || cleanKey(process.env.GROK_KEY)
+        || cleanKey(keysMod.XAI_API_KEY)
+        || cleanKey(keysMod.GROK_API_KEY)
+        || cleanKey(keysMod.GROK_KEY);
+    const GH_TOKEN = cleanKey(process.env.GITHUB_TOKEN)
+        || cleanKey(process.env.GH_TOKEN)
+        || cleanKey(keysMod.GITHUB_TOKEN);
+    const TAVILY_KEY = cleanKey(process.env.TAVILY_API_KEY) || cleanKey(keysMod.TAVILY_API_KEY);
+    const SERPER_KEY = cleanKey(process.env.SERPER_API_KEY) || cleanKey(keysMod.SERPER_API_KEY);
 
     const FAST_MODEL = keysMod.GROQ_MODELS?.fast || 'openai/gpt-oss-20b';
     const SMART_MODEL = keysMod.GROQ_MODELS?.tools || 'openai/gpt-oss-120b';
@@ -499,14 +482,26 @@ export default async (context) => {
         const values = Array.isArray(value) ? value : (typeof value === 'string' ? [value] : fallback);
         return [...new Set(values.map(v => String(v || '').trim()).filter(Boolean))];
     };
-    
+
     const GROQ_MODEL_POOL = [...new Set([FAST_MODEL, SMART_MODEL])];
-    
     const XAI_MODELS = asModelList(keysMod.XAI_MODELS || process.env.XAI_MODELS || process.env.GROK_MODELS, [keysMod.XAI_MODEL || process.env.XAI_MODEL || keysMod.GROK_MODEL || process.env.GROK_MODEL || 'grok-3-mini']);
 
-    if (!GROQ_KEY && !GEMINI_KEY && !XAI_KEY && !(CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID)) {
-        console.error('[ULTRATECHAI] no configured provider credentials', { cloudflareToken: Boolean(CLOUDFLARE_API_TOKEN), cloudflareAccount: Boolean(CLOUDFLARE_ACCOUNT_ID), groq: Boolean(GROQ_KEY), xai: Boolean(XAI_KEY), gemini: Boolean(GEMINI_KEY) });
-        await sendUltraTechMessage(client, m.chat, { text: boxWrap('missing AI keys in env/.env — configure Cloudflare, Groq, xAI, or Gemini.', 'ULTRATECHAI') });
+    const providerPriority = (
+        cleanKey(process.env.AI_PROVIDER_PRIORITY)
+        || cleanKey(process.env.AI_PROVIDER)
+        || (Array.isArray(keysMod.AI_PROVIDER_PRIORITY) ? keysMod.AI_PROVIDER_PRIORITY.join(',') : '')
+        || 'groq,gemini,xai,cloudflare'
+    )
+        .split(',')
+        .map((p) => p.trim().toLowerCase())
+        .filter(Boolean);
+
+    const cloudflareEnabled = String(process.env.ENABLE_CLOUDFLARE_AI || 'true').toLowerCase() !== 'false';
+    const hasCloudflare = cloudflareEnabled && Boolean(CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID);
+
+    if (!GROQ_KEY && !GEMINI_KEY && !XAI_KEY && !hasCloudflare) {
+        console.error('[ULTRATECHAI] no configured provider credentials', { cloudflareToken: Boolean(CLOUDFLARE_API_TOKEN), cloudflareAccount: Boolean(CLOUDFLARE_ACCOUNT_ID), cloudflareEnabled, groq: Boolean(GROQ_KEY), xai: Boolean(XAI_KEY), gemini: Boolean(GEMINI_KEY) });
+        await sendUltraTechMessage(client, m.chat, { text: boxWrap('missing AI keys in env/.env — configure Groq, Gemini, xAI, or Cloudflare.', 'ULTRATECHAI') });
         return;
     }
 
@@ -588,7 +583,7 @@ export default async (context) => {
         } catch (e) { console.error('[ULTRATECHAI IMG ERR]', e.message); }
     }
 
-    // Check direct or quoted voice note (in-memory Groq Whisper transcription — zero storage used)
+    // Check direct or quoted voice note
     const audioMsg = innerMsg?.audioMessage || (m.quoted ? (unwrapMsg(m.quoted.message) || m.quoted)?.audioMessage : null);
     if (audioMsg && GROQ_KEY) {
         try {
@@ -663,8 +658,6 @@ export default async (context) => {
                 }
             } catch {}
         }
-        // Keyless fallback so Annie can still browse public web results when
-        // Tavily/Serper credentials are not configured.
         try {
             const ddgRes = await fetch(`https://html.duckduckgo.com/html/?q=${encodeURIComponent(query)}`, {
                 headers: { 'User-Agent': 'Mozilla/5.0 (compatible; UltraTechAI/1.0)' },
@@ -871,7 +864,7 @@ export default async (context) => {
         return 'unknown action 😒';
     }
 
-    const hasSearch = true; // Tavily/Serper first, keyless DuckDuckGo fallback
+    const hasSearch = true;
 
     const tools = [];
     if (isOwnerSession) {
@@ -917,12 +910,7 @@ export default async (context) => {
             { type: 'function', function: { name: 'upload_file', description: 'Create or update a file in a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, file_path: { type: 'string' }, content: { type: 'string' }, message: { type: 'string' } }, required: ['owner', 'repo', 'file_path', 'content'] } } },
             { type: 'function', function: { name: 'upload_image_to_github', description: 'Upload the attached or quoted image to GitHub', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['repo'] } } },
             { type: 'function', function: { name: 'read_file', description: 'Read a file or list files inside a folder/directory in a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' }, file_path: { type: 'string' } }, required: ['owner', 'repo', 'file_path'] } } },
-            { type: 'function', function: { name: 'get_repo_info', description: 'Get details about a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } }
-        );
-    }
-
-    if (canUseGithub) {
-        tools.push(
+            { type: 'function', function: { name: 'get_repo_info', description: 'Get details about a GitHub repository', parameters: { type: 'object', properties: { owner: { type: 'string' }, repo: { type: 'string' } }, required: ['owner', 'repo'] } } },
             {
                 type: 'function',
                 function: {
@@ -969,9 +957,9 @@ export default async (context) => {
     const providerErrors = [];
     const recordProviderError = (message) => { if (message) { providerErrors.push(String(message)); lastProviderError = String(message); console.error('[ULTRATECHAI PROVIDER]', message); } };
     let usedModelName = '';
-        const GEMINI_MODELS = GEMINI_KEY.startsWith('AQ.')
-            ? ['gemini-4-hydrogen']
-            : asModelList(keysMod.GEMINI_MODELS, ['gemini-2.5-flash', 'gemini-2.5-flash-lite']);
+    const GEMINI_MODELS = GEMINI_KEY.startsWith('AQ.')
+        ? ['gemini-4-hydrogen']
+        : asModelList(keysMod.GEMINI_MODELS, ['gemini-2.5-flash', 'gemini-2.5-flash-lite']);
 
     async function fetchGeminiWithFallback(payload) {
         if (GEMINI_KEY.startsWith('AQ.')) {
@@ -1192,7 +1180,6 @@ export default async (context) => {
                 });
                 if (res.ok) return { res, modelName };
                 lastResult = { res, modelName };
-                // Preserve Groq tool_use_failed (HTTP 400) for the caller's recovery parser.
                 if (res.status === 400) return { res, modelName };
                 if (res.status === 401 || res.status === 403 || res.status === 429) {
                     if (markKeyFailed) markKeyFailed(currentKey);
@@ -1202,14 +1189,13 @@ export default async (context) => {
                         continue;
                     }
                 }
-                // A model can be retired or unavailable while another configured model works.
                 break;
             }
         }
         return lastResult || { res: { ok: false, status: 503, json: async () => ({ error: { message: 'No configured Groq model responded' } }) }, modelName: preferred };
     }
 
-        try {
+    try {
         const session = getSessionData(chatKey);
         const isCatchUp = Boolean(isOwnerSession && body && isCatchUpIntent(body));
         const systemPrompt = buildSystemPrompt(session.lastRepo, canUseGithub, isCatchUp, hasSearch, needsTools);
@@ -1273,144 +1259,145 @@ export default async (context) => {
         let finalReply = '';
         let toolsRan = [];
 
-        // Cloudflare Workers AI is the preferred provider when its account and token are configured.
-        // The OpenAI-compatible endpoint preserves the existing tool-call execution loop.
-        if (!CLOUDFLARE_API_TOKEN || !CLOUDFLARE_ACCOUNT_ID) console.warn('[ULTRATECHAI] Cloudflare skipped: missing token/account ID', { tokenConfigured: Boolean(CLOUDFLARE_API_TOKEN), accountConfigured: Boolean(CLOUDFLARE_ACCOUNT_ID) });
-        if (!finalReply && CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID) {
-            console.info('[ULTRATECHAI] Cloudflare request starting', { model: CLOUDFLARE_MODEL, toolsEnabled: needsTools });
-            for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
-                try {
-                    const cfPayload = { model: CLOUDFLARE_MODEL, messages: turnMessages, max_tokens: 2048 };
-                    if (needsTools) {
-                        cfPayload.tools = tools;
-                        cfPayload.tool_choice = 'auto';
-                    }
-                    const cfRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(CLOUDFLARE_ACCOUNT_ID)}/ai/v1/chat/completions`, {
-                        method: 'POST',
-                        headers: { 'Authorization': `Bearer ${CLOUDFLARE_API_TOKEN}`, 'Content-Type': 'application/json' },
-                        body: JSON.stringify(cfPayload),
-                        signal: AbortSignal.timeout(30000)
-                    });
-                    const cfData = await cfRes.json().catch(() => ({}));
-                    if (!cfRes.ok) {
-                        recordProviderError(`Cloudflare AI (${cfRes.status}): ${cfData?.error?.message || cfData?.errors?.[0]?.message || 'request failed'}`);
-                        break;
-                    }
-                    const cfChoice = cfData.choices?.[0];
-                    if (!cfChoice) {
-                        recordProviderError('Cloudflare AI returned an empty completion');
-                        break;
-                    }
-                    if (cfChoice.finish_reason === 'tool_calls' && cfChoice.message?.tool_calls?.length) {
-                        const cfToolCall = cfChoice.message.tool_calls[0];
-                        let cfArgs = {};
-                        try { cfArgs = JSON.parse(cfToolCall.function.arguments || '{}'); } catch {}
-                        let cfToolResult = '';
-                        try {
-                            cfToolResult = await executeTool(cfToolCall.function.name, cfArgs);
-                            toolsRan.push(cfToolResult);
-                        } catch (cfToolError) {
-                            cfToolResult = `Tool execution failed: ${cfToolError?.message || 'unknown error'}`;
-                        }
-                        turnMessages.push(cfChoice.message);
-                        turnMessages.push({ role: 'tool', tool_call_id: cfToolCall.id, content: String(cfToolResult) });
-                        continue;
-                    }
-                    const cfRawContent = cfChoice.message?.content?.trim() || '';
-                    if (cfRawContent) {
-                        usedModelName = CLOUDFLARE_MODEL.split('/').pop();
-                        if (cfRawContent.includes('<function=')) {
-                            const cfEmbedded = await processEmbeddedCalls(cfRawContent, executeTool);
-                            if (cfEmbedded) {
-                                toolsRan.push(...cfEmbedded.results);
-                                finalReply = stripEmbeddedFuncTags(cfEmbedded.cleaned);
-                            } else finalReply = stripEmbeddedFuncTags(cfRawContent);
-                        } else finalReply = cfRawContent;
-                    }
-                    break;
-                } catch (cfError) {
-                    recordProviderError(`Cloudflare AI error: ${cfError?.message || 'request failed'}`);
-                    break;
-                }
-            }
-        }
+        for (const provider of providerPriority) {
+            if (finalReply) break;
 
-        if (!finalReply && GROQ_KEY) {
-            for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
-                const { res, modelName } = await callGroq(turnMessages, needsTools);
+            if (provider === 'groq' && GROQ_KEY) {
+                for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
+                    const { res, modelName } = await callGroq(turnMessages, needsTools);
 
-                if (!res.ok) {
-                    const err = await res.json().catch(() => ({}));
-                    const errCode = err?.error?.code || '';
-                    if (errCode === 'tool_use_failed' && err?.error?.failed_generation) {
-                        const fm = err.error.failed_generation.match(/<function=([^=<>\s]+?)=?(\{[\s\S]*?\})<\/function>/);
-                        if (fm) {
-                            try {
-                                const args = JSON.parse(fm[2]);
-                                const toolResult = await executeTool(fm[1].trim(), args);
-                                toolsRan.push(toolResult);
-                                turnMessages.push({ role: 'assistant', content: `[executed ${fm[1]}]` });
-                                turnMessages.push({ role: 'user', content: `Tool result: ${toolResult}\nNow give your final reply.` });
-                                continue;
-                            } catch {}
-                        }
-                    }
-                    if (turn === 0) {
-                        const fbOut = await callGroq([...turnMessages], false, FAST_MODEL).catch(() => null);
-                        if (fbOut?.res?.ok) {
-                            const fbData = await fbOut.res.json().catch(() => ({}));
-                            const fbContent = fbData.choices?.[0]?.message?.content?.trim() || '';
-                            if (fbContent) {
-                                usedModelName = fbOut.modelName.split('/').pop();
-                                finalReply = stripEmbeddedFuncTags(fbContent);
-                                break;
+                    if (!res.ok) {
+                        const err = await res.json().catch(() => ({}));
+                        const errCode = err?.error?.code || '';
+                        if (errCode === 'tool_use_failed' && err?.error?.failed_generation) {
+                            const fm = err.error.failed_generation.match(/<function=([^=<>\s]+?)=?(\{[\s\S]*?\})<\/function>/);
+                            if (fm) {
+                                try {
+                                    const args = JSON.parse(fm[2]);
+                                    const toolResult = await executeTool(fm[1].trim(), args);
+                                    toolsRan.push(toolResult);
+                                    turnMessages.push({ role: 'assistant', content: `[executed ${fm[1]}]` });
+                                    turnMessages.push({ role: 'user', content: `Tool result: ${toolResult}\nNow give your final reply.` });
+                                    continue;
+                                } catch {}
                             }
                         }
+                        if (turn === 0) {
+                            const fbOut = await callGroq([...turnMessages], false, FAST_MODEL).catch(() => null);
+                            if (fbOut?.res?.ok) {
+                                const fbData = await fbOut.res.json().catch(() => ({}));
+                                const fbContent = fbData.choices?.[0]?.message?.content?.trim() || '';
+                                if (fbContent) {
+                                    usedModelName = fbOut.modelName.split('/').pop();
+                                    finalReply = stripEmbeddedFuncTags(fbContent);
+                                    break;
+                                }
+                            }
+                        }
+                        recordProviderError(`Groq (${res.status}): ${err?.error?.message || 'request failed'}`);
+                        break;
                     }
-                    recordProviderError(`Groq (${res.status}): ${err?.error?.message || 'request failed'}`);
-                    break;
-                }
 
-                const data = await res.json();
-                const choice = data.choices?.[0];
-                if (!choice) break;
+                    const data = await res.json();
+                    const choice = data.choices?.[0];
+                    if (!choice) break;
 
-                if (choice.finish_reason === 'tool_calls' && choice.message?.tool_calls?.length) {
-                    const toolCall = choice.message.tool_calls[0];
-                    const toolName = toolCall.function.name;
-                    let args = {};
-                    try { args = JSON.parse(toolCall.function.arguments || '{}'); } catch {}
-                    let toolResult = '';
-                    try { toolResult = await executeTool(toolName, args); toolsRan.push(toolResult); }
-                    catch { toolResult = 'ran into an error 😒'; }
-                    turnMessages.push(choice.message);
-                    turnMessages.push({ role: 'tool', tool_call_id: toolCall.id, content: toolResult });
-                } else {
-                    const rawContent = choice.message?.content?.trim() || '';
-                    usedModelName = modelName.split('/').pop();
-                    if (rawContent.includes('<function=')) {
-                        const embedded = await processEmbeddedCalls(rawContent, executeTool);
-                        if (embedded) { toolsRan.push(...embedded.results); finalReply = stripEmbeddedFuncTags(embedded.cleaned); }
-                        else finalReply = stripEmbeddedFuncTags(rawContent);
+                    if (choice.finish_reason === 'tool_calls' && choice.message?.tool_calls?.length) {
+                        const toolCall = choice.message.tool_calls[0];
+                        const toolName = toolCall.function.name;
+                        let args = {};
+                        try { args = JSON.parse(toolCall.function.arguments || '{}'); } catch {}
+                        let toolResult = '';
+                        try { toolResult = await executeTool(toolName, args); toolsRan.push(toolResult); }
+                        catch { toolResult = 'ran into an error 😒'; }
+                        turnMessages.push(choice.message);
+                        turnMessages.push({ role: 'tool', tool_call_id: toolCall.id, content: toolResult });
                     } else {
-                        finalReply = rawContent;
+                        const rawContent = choice.message?.content?.trim() || '';
+                        usedModelName = modelName.split('/').pop();
+                        if (rawContent.includes('<function=')) {
+                            const embedded = await processEmbeddedCalls(rawContent, executeTool);
+                            if (embedded) { toolsRan.push(...embedded.results); finalReply = stripEmbeddedFuncTags(embedded.cleaned); }
+                            else finalReply = stripEmbeddedFuncTags(rawContent);
+                        } else {
+                            finalReply = rawContent;
+                        }
+                        break;
                     }
-                    break;
                 }
             }
-        }
 
-        if (!finalReply && (XAI_KEY || GEMINI_KEY)) {
-            const fallbackExtReply = await callUncensoredAndFallbackProviders(turnMessages, toolsRan);
-            if (fallbackExtReply) {
-                finalReply = stripEmbeddedFuncTags(fallbackExtReply);
+            if ((provider === 'xai' || provider === 'gemini') && (XAI_KEY || GEMINI_KEY)) {
+                const fallbackExtReply = await callUncensoredAndFallbackProviders(turnMessages, toolsRan);
+                if (fallbackExtReply) {
+                    finalReply = stripEmbeddedFuncTags(fallbackExtReply);
+                }
+            }
+
+            if (provider === 'cloudflare' && hasCloudflare) {
+                console.info('[ULTRATECHAI] Cloudflare request starting', { model: CLOUDFLARE_MODEL, toolsEnabled: needsTools });
+                for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
+                    try {
+                        const cfPayload = { model: CLOUDFLARE_MODEL, messages: turnMessages, max_tokens: 2048 };
+                        if (needsTools) {
+                            cfPayload.tools = tools;
+                            cfPayload.tool_choice = 'auto';
+                        }
+                        const cfRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${encodeURIComponent(CLOUDFLARE_ACCOUNT_ID)}/ai/v1/chat/completions`, {
+                            method: 'POST',
+                            headers: { 'Authorization': `Bearer ${CLOUDFLARE_API_TOKEN}`, 'Content-Type': 'application/json' },
+                            body: JSON.stringify(cfPayload),
+                            signal: AbortSignal.timeout(30000)
+                        });
+                        const cfData = await cfRes.json().catch(() => ({}));
+                        if (!cfRes.ok) {
+                            recordProviderError(`Cloudflare AI (${cfRes.status}): ${cfData?.error?.message || cfData?.errors?.[0]?.message || 'request failed'}`);
+                            break;
+                        }
+                        const cfChoice = cfData.choices?.[0];
+                        if (!cfChoice) {
+                            recordProviderError('Cloudflare AI returned an empty completion');
+                            break;
+                        }
+                        if (cfChoice.finish_reason === 'tool_calls' && cfChoice.message?.tool_calls?.length) {
+                            const cfToolCall = cfChoice.message.tool_calls[0];
+                            let cfArgs = {};
+                            try { cfArgs = JSON.parse(cfToolCall.function.arguments || '{}'); } catch {}
+                            let cfToolResult = '';
+                            try {
+                                cfToolResult = await executeTool(cfToolCall.function.name, cfArgs);
+                                toolsRan.push(cfToolResult);
+                            } catch (cfToolError) {
+                                cfToolResult = `Tool execution failed: ${cfToolError?.message || 'unknown error'}`;
+                            }
+                            turnMessages.push(cfChoice.message);
+                            turnMessages.push({ role: 'tool', tool_call_id: cfToolCall.id, content: String(cfToolResult) });
+                            continue;
+                        }
+                        const cfRawContent = cfChoice.message?.content?.trim() || '';
+                        if (cfRawContent) {
+                            usedModelName = CLOUDFLARE_MODEL.split('/').pop();
+                            if (cfRawContent.includes('<function=')) {
+                                const cfEmbedded = await processEmbeddedCalls(cfRawContent, executeTool);
+                                if (cfEmbedded) {
+                                    toolsRan.push(...cfEmbedded.results);
+                                    finalReply = stripEmbeddedFuncTags(cfEmbedded.cleaned);
+                                } else finalReply = stripEmbeddedFuncTags(cfRawContent);
+                            } else finalReply = cfRawContent;
+                        }
+                        break;
+                    } catch (cfError) {
+                        recordProviderError(`Cloudflare AI error: ${cfError?.message || 'request failed'}`);
+                        break;
+                    }
+                }
             }
         }
 
         if (!finalReply) {
             finalReply = toolsRan.length
                 ? toolsRan.join('\n')
-                : `AI error 😒 (${providerErrors.length ? providerErrors.join(' | ') : (lastProviderError || 'configure valid Cloudflare, Groq, xAI, or Gemini credentials in env/.env')})`;
+                : `AI error 😒 (${providerErrors.length ? providerErrors.join(' | ') : (lastProviderError || 'configure valid Groq, Gemini, xAI, or Cloudflare credentials in env/.env')})`;
         }
 
         if (finalReply && toolsRan.length) {
