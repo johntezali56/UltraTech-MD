@@ -46,14 +46,17 @@ export function getNextGroqKey() {
   return fallback;
 }
 
-// Default provider order: cloudflare -> groq -> gemini (xAI removed)
+// Default provider order: cloudflare -> gemini -> grok (groq last, only if a key is set)
 export const AI_PROVIDER_PRIORITY = (
   clean(getEnv('AI_PROVIDER_PRIORITY') || getEnv('AI_PROVIDER')) ||
-  'cloudflare,groq,gemini'
+  'cloudflare,gemini,grok,groq'
 )
   .split(',')
   .map((p) => p.trim().toLowerCase())
-  .filter((p) => p && p !== 'xai' && p !== 'grok');
+  .map((p) => (p === 'xai' ? 'grok' : p))
+  .filter(Boolean);
+
+export const XAI_API_KEY = clean(getEnv('XAI_API_KEY') || getEnv('GROK_API_KEY') || getEnv('GROK_KEY'));
 
 export const OPENROUTER_API_KEY = clean(getEnv('OPENROUTER_API_KEY'));
 export const GEMINI_API_KEY = clean(getEnv('GEMINI_API_KEY'));
