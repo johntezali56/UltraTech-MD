@@ -484,24 +484,25 @@ export default async (context) => {
     };
 
     const GROQ_MODEL_POOL = [...new Set([FAST_MODEL, SMART_MODEL])];
-    const XAI_MODELS = asModelList(keysMod.XAI_MODELS || process.env.XAI_MODELS || process.env.GROK_MODELS, [keysMod.XAI_MODEL || process.env.XAI_MODEL || keysMod.GROK_MODEL || process.env.GROK_MODEL || 'grok-3-mini']);
+    const XAI_MODELS = asModelList(keysMod.XAI_MODELS || process.env.XAI_MODELS || process.env.GROK_MODELS, [keysMod.XAI_MODEL || process.env.XAI_MODEL || keysMod.GROK_MODEL || process.env.GROK_MODEL || 'grok-4.3']);
 
     const providerPriority = (
         cleanKey(process.env.AI_PROVIDER_PRIORITY)
         || cleanKey(process.env.AI_PROVIDER)
         || (Array.isArray(keysMod.AI_PROVIDER_PRIORITY) ? keysMod.AI_PROVIDER_PRIORITY.join(',') : '')
-        || 'cloudflare,groq,gemini'
+        || 'cloudflare,gemini,grok,groq'
     )
         .split(',')
         .map((p) => p.trim().toLowerCase())
+        .map((p) => (p === 'xai' ? 'grok' : p))
         .filter(Boolean);
 
     const cloudflareEnabled = String(process.env.ENABLE_CLOUDFLARE_AI || 'true').toLowerCase() !== 'false';
     const hasCloudflare = cloudflareEnabled && Boolean(CLOUDFLARE_API_TOKEN && CLOUDFLARE_ACCOUNT_ID);
 
-    if (!hasCloudflare && !GROQ_KEY && !GEMINI_KEY) {
+    if (!hasCloudflare && !GROQ_KEY && !GEMINI_KEY && !XAI_KEY) {
         console.error('[ULTRATECHAI] no configured provider credentials', { cloudflareToken: Boolean(CLOUDFLARE_API_TOKEN), cloudflareAccount: Boolean(CLOUDFLARE_ACCOUNT_ID), cloudflareEnabled, groq: Boolean(GROQ_KEY), xai: Boolean(XAI_KEY), gemini: Boolean(GEMINI_KEY) });
-        await sendUltraTechMessage(client, m.chat, { text: boxWrap('missing AI keys in env/.env — configure Groq, Gemini, xAI, or Cloudflare.', 'ULTRATECHAI') });
+        await sendUltraTechMessage(client, m.chat, { text: boxWrap('missing AI keys in env/.env — configure Cloudflare, Gemini, or Grok.', 'ULTRATECHAI') });
         return;
     }
 
@@ -957,41 +958,13 @@ export default async (context) => {
     const providerErrors = [];
     const recordProviderError = (message) => { if (message) { providerErrors.push(String(message)); lastProviderError = String(message); console.error('[ULTRATECHAI PROVIDER]', message); } };
     let usedModelName = '';
-    const GEMINI_MODELS = GEMINI_KEY.startsWith('AQ.')
-        ? ['gemini-4-hydrogen']
-        : asModelList(keysMod.GEMINI_MODELS, ['gemini-2.5-flash', 'gemini-2.5-flash-lite']);
+    // AQ. and AIza keys both go in x-goog-api-key on generateContent.
+    const GEMINI_MODELS = asModelList(
+        [process.env.GEMINI_MODEL || 'gemini-3.8-flash', ...asModelList(keysMod.GEMINI_MODELS, [])],
+        ['gemini-3.8-flash']
+    );
 
     async function fetchGeminiWithFallback(payload) {
-        if (GEMINI_KEY.startsWith('AQ.')) {
-            const input = (payload.contents || []).map(({ role, parts = [] }) => ({
-                type: role === 'model' ? 'model_output' : 'user_input',
-                content: parts.map(part => {
-                    if (part.text) return { type: 'text', text: part.text };
-                    if (part.inlineData) {
-                        return {
-                            type: 'image',
-                            mime_type: part.inlineData.mimeType,
-                            data: part.inlineData.data
-                        };
-                    }
-                    return null;
-                }).filter(Boolean)
-            }));
-            const res = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                    'x-goog-api-key': GEMINI_KEY
-                },
-                body: JSON.stringify({
-                    model: 'gemini-4-hydrogen',
-                    system_instruction: payload.systemInstruction?.parts?.map(part => part.text || '').join('\n') || '',
-                    input
-                })
-            });
-            return { res, model: 'gemini-4-hydrogen' };
-        }
-
         let lastRes = null;
         for (const model of GEMINI_MODELS) {
             const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
@@ -1010,8 +983,8 @@ export default async (context) => {
         return { res: lastRes, model: GEMINI_MODELS[0] };
     }
 
-    async function callUncensoredAndFallbackProviders(msgs, toolsRanOut) {
-        if (XAI_KEY) {
+    async function callFallbackProvider(provider, msgs, toolsRanOut) {
+        if (provider === 'grok' && XAI_KEY) {
             try {
                 const xMessages = msgs.map(x => ({ ...x }));
                 for (let turn = 0; turn < MAX_TOOL_TURNS; turn++) {
@@ -1060,7 +1033,7 @@ export default async (context) => {
             }
         }
 
-        if (GEMINI_KEY) {
+        if (provider === 'gemini' && GEMINI_KEY) {
             try {
                 const sys = msgs.find(x => x.role === 'system')?.content || '';
                 const contents = msgs.filter(x => x.role !== 'system').map((x, idx, arr) => {
@@ -1327,8 +1300,9 @@ export default async (context) => {
                 }
             }
 
-            if (provider === 'gemini' && GEMINI_KEY) {
-                const fallbackExtReply = await callUncensoredAndFallbackProviders(turnMessages, toolsRan);
+            if ((provider === 'gemini' && GEMINI_KEY) || (provider === 'grok' && XAI_KEY)) {
+                // Copy the history so one provider's tool messages don't leak into the next.
+                const fallbackExtReply = await callFallbackProvider(provider, [...turnMessages], toolsRan);
                 if (fallbackExtReply) {
                     finalReply = stripEmbeddedFuncTags(fallbackExtReply);
                 }
