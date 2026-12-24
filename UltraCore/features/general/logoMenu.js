@@ -1,3 +1,4 @@
+import { sendWithImage } from '../../libraries/menuImage.js';
 import { DateTime } from 'luxon';
 import { getSettings } from '../../libraries/fastSettings.js';
 import effectsMod from '../editing/effects.js';
@@ -41,7 +42,7 @@ export default {
 
         menuText += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
-        await client.sendMessage(m.chat, { text: menuText });
+        await sendWithImage(client, m, 'category', menuText);
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
     }
 };

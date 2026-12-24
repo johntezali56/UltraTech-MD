@@ -1,5 +1,5 @@
 import { botname } from '../../configuration/settings.js';
-import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { sendWithImage, sendLoading } from '../../libraries/menuImage.js';
 import { detectHostingPlatform } from '../../libraries/hostPlatform.js';
 
 const getGreeting = () => {
@@ -25,15 +25,12 @@ export default {
     aliases: ['p', 'speed', 'latency', 'response', 'pong'],
     description: 'Checks the bot response time and server status',
     run: async (context) => {
-        const { client, m, ultratechspeed, prefix } = context;
+        const { client, m, prefix } = context;
         const bName = botname || 'UltraTech-MD';
         try {
-            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-            await client.sendMessage(m.chat, { react: { text: '⚡', key: m.reactKey } });
-
             const startTime = Date.now();
+            await client.sendMessage(m.chat, { react: { text: '⚡', key: m.reactKey } });
             const latency = Date.now() - startTime;
-            const responseSpeed = (ultratechspeed || latency / 1000 || 0.0094).toFixed(4);
 
             const formatUptime = (seconds) => {
                 const d = Math.floor(seconds / 86400);
@@ -50,9 +47,10 @@ export default {
             const greeting = getGreeting();
             const platform = await detectHostingPlatform(getPlatform());
 
-            const text = `╭─❏ 「 Pɪɴɢ 」\n│ ${greeting}, ${displayName}\n│ Prefix : ${prefix || '.'}\n╰───────────────\n\n╭─❏ 「 Iɴꜰᴏ 」\n│ 𝐋𝐚𝐭𝐞𝐧𝐜𝐲 : ${responseSpeed}ms\n│ 𝐒𝐞𝐫𝐯𝐞𝐫 𝐓𝐢𝐦𝐞 : ${new Date().toLocaleString()}\n│ 𝐔𝐩𝐭𝐢𝐦𝐞 : ${formatUptime(process.uptime())}\n│ 𝐌𝐞𝐦𝐨𝐫𝐲 : ${usedMB}/${totalMB} MB\n│ 𝐍𝐨𝐝𝐞𝐉𝐒 : ${process.version}\n│ 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 : ${platform}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            const text = `╭─❏ 「 Pɪɴɢ 」\n│ ${greeting}, ${displayName}\n│ Prefix : ${prefix || '.'}\n╰───────────────\n\n╭─❏ 「 Iɴꜰᴏ 」\n│ 𝐋𝐚𝐭𝐞𝐧𝐜𝐲 : ${latency} ms\n│ 𝐒𝐞𝐫𝐯𝐞𝐫 𝐓𝐢𝐦𝐞 : ${new Date().toLocaleString()}\n│ 𝐔𝐩𝐭𝐢𝐦𝐞 : ${formatUptime(process.uptime())}\n│ 𝐌𝐞𝐦𝐨𝐫𝐲 : ${usedMB}/${totalMB} MB\n│ 𝐍𝐨𝐝𝐞𝐉𝐒 : ${process.version}\n│ 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 : ${platform}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
-            await sendInteractive(client, m, text);
+            if (await sendLoading(client, m, 'ping')) await client.sendMessage(m.chat, { text: text });
+            else await sendWithImage(client, m, 'ping', text);
             await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
         } catch (error) {
             await m.reply(`╭─❏ 「 Pɪɴɢ 」\n│ Something broke. Shocker.\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);

@@ -1,3 +1,4 @@
+import { sendWithImage } from '../../libraries/menuImage.js';
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
 import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
@@ -38,19 +39,6 @@ export default {
     menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-    await client.sendMessage(m.chat, {
-      text: menuText,
-      contextInfo: {
-        externalAdReply: {
-          showAdAttribution: false,
-          title: `UltraTech-MD WA bot`,
-          body: `𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
-          thumbnail: pict,
-          sourceUrl: `https://github.com/johntezali56/UltraTech-MD`,
-          mediaType: 1,
-          renderLargerThumbnail: true
-        }
-      }
-    });
+    await sendWithImage(client, m, 'category', menuText);
   }
 };

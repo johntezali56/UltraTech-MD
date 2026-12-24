@@ -1,3 +1,4 @@
+import { getMenuImage } from '../../libraries/menuImage.js';
 import { prepareWAMessageMedia } from '@whiskeysockets/baileys';
 import sharp from 'sharp';
 import { DateTime } from 'luxon';
@@ -91,10 +92,7 @@ export default {
 
             await client.relayMessage(m.chat, payload, {});
         } catch {
-            await client.sendMessage(m.chat, {
-                text: menuText.trim(),
-                mentions: [m.sender]
-            });
+            await client.sendMessage(m.chat, { image: getMenuImage('category'), caption: menuText.trim(), mentions: [m.sender] });
         }
     }
 };

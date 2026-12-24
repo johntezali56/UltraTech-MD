@@ -1,3 +1,4 @@
+import { sendWithImage } from '../../libraries/menuImage.js';
 import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
 
 const EFFECT_CMDS = [
@@ -33,18 +34,6 @@ export default {
         menuText += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-        await client.sendMessage(m.chat, {
-            text: menuText,
-            contextInfo: {
-                externalAdReply: {
-                    title: 'ULTRATECH-MD — Text Effects',
-                    body: '30 text effects. Go make something ugly.',
-                    mediaType: 1,
-                    thumbnail: pict,
-                    sourceUrl: 'https://github.com/johntezali56/UltraTech-MD',
-                    showAdAttribution: false,
-                    renderLargerThumbnail: false }
-            }
-        });
+        await sendWithImage(client, m, 'category', menuText);
     }
 };

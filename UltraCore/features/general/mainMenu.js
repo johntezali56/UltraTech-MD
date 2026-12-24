@@ -1,3 +1,4 @@
+import { getMenuImage, sendLoading } from '../../libraries/menuImage.js';
 import fs from 'fs';
 import path from 'path';
 import { ButtonV2 } from '@whiskeysockets/baileys';
@@ -75,7 +76,7 @@ export default {
     const prefix = context.prefix || '.';
     const font = await getMenuFont();
     const style = await getMenuStyle();
-    const image = loadMenuImage(pict);
+    const image = getMenuImage('menu') || loadMenuImage(pict);
     await client.sendMessage(m.chat, { react: { text: '🤖', key: m.key } }).catch(() => {});
 
     const bodyText = m.body || '';
@@ -108,6 +109,8 @@ export default {
       `${categories}\n` +
       `${style.footer}\n\n` +
       `_UltraTech-MD · v${BOT_VERSION}_`;
+
+    await sendLoading(client, m, 'menu');
 
     try {
       const button = new ButtonV2(client);
