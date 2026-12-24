@@ -1,4 +1,4 @@
-import { sendWithImage } from '../../libraries/menuImage.js';
+import { sendSubMenu } from '../../libraries/menuImage.js';
 import { getSettings } from '../../database/config.js';
 import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
 
@@ -32,7 +32,7 @@ export default {
     menuText += await formatMenuFooter();
 
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-        await sendWithImage(client, m, 'category', menuText);
+        await sendSubMenu(client, m, menuText, 'Automation', context.prefix || '.');
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
   }
 };

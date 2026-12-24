@@ -1,3 +1,4 @@
+import { sendSubMenu } from '../../libraries/menuImage.js';
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
 import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
@@ -37,7 +38,7 @@ export default {
     menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-        await client.sendMessage(m.chat, { text: menuText });
+        await sendSubMenu(client, m, menuText, 'Internet', context.prefix || '.');
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
   }
 };

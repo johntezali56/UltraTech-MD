@@ -1,4 +1,4 @@
-import { sendWithImage } from '../../libraries/menuImage.js';
+import { sendSubMenu } from '../../libraries/menuImage.js';
 import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
 
 const EFFECT_CMDS = [
@@ -34,6 +34,6 @@ export default {
         menuText += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-        await sendWithImage(client, m, 'category', menuText);
+        await sendSubMenu(client, m, menuText, 'Media', context.prefix || '.');
     }
 };

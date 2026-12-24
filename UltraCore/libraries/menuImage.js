@@ -37,3 +37,33 @@ export async function sendWithClip(client, m, key, text) {
         return sendWithImage(client, m, key, text);
     }
 }
+
+const SUBMENUS = [
+    ['Community', '👥 Community', 'groups'], ['Admin', '🛡️ Admin', 'owner'],
+    ['Settings', '⚙️ Settings', 'configuration'], ['Cognitive', '🧠 AI', 'intelligence'],
+    ['Internet', '🌐 Downloads', 'downloads'], ['System', '🖥️ General', 'general'],
+    ['Toolkit', '🛠️ Tools', 'utilities'], ['Vault', '🔐 Privacy', 'privacycommands'],
+    ['Media', '🖼️ Editor', 'editor'], ['Games', '🎮 Games', 'playgames'],
+    ['Sports', '⚽ Sports', 'sports'], ['Automation', '🔄 Reactions', 'reactions']
+];
+
+// Category list with a Back button and the next two categories.
+export async function sendSubMenu(client, m, text, category, prefix = '.') {
+    try {
+        const { ButtonV2 } = await import('@whiskeysockets/baileys');
+        const at = SUBMENUS.findIndex(item => item[0] === category);
+        const button = new ButtonV2(client);
+        button.setBody(text).setFooter('> ULTRATECH-MD');
+        const image = getMenuImage('category_wide');
+        if (image) button.setThumbnail(image);
+        button.addButton('⬅️ Back', `${prefix}menu`);
+        for (const step of [1, 2]) {
+            const [, label, command] = SUBMENUS[(at + step) % SUBMENUS.length];
+            button.addButton(label, `${prefix}${command}`);
+        }
+        return await button.send(m.chat, { userJid: client.user?.id || '' });
+    } catch (error) {
+        console.warn(`[MENU] Buttons unavailable: ${error.message}`);
+        return sendWithImage(client, m, 'category', text);
+    }
+}

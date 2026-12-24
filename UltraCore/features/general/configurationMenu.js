@@ -1,4 +1,4 @@
-import { sendWithImage } from '../../libraries/menuImage.js';
+import { sendSubMenu } from '../../libraries/menuImage.js';
 import { DateTime } from 'luxon';
 import { getSettings } from '../../database/config.js';
 import { getCommandCategories, formatCommandList, formatMenuLabel, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
@@ -37,6 +37,6 @@ export default {
     menuText += await formatMenuFooter();
 
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-    await sendWithImage(client, m, 'category', menuText);
+    await sendSubMenu(client, m, menuText, 'Settings', context.prefix || '.');
   }
 };
