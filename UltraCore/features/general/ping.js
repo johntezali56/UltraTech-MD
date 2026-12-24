@@ -1,5 +1,5 @@
 import { botname } from '../../configuration/settings.js';
-import { sendWithImage, sendLoading } from '../../libraries/menuImage.js';
+import { sendWithImage } from '../../libraries/menuImage.js';
 import { detectHostingPlatform } from '../../libraries/hostPlatform.js';
 
 const getGreeting = () => {
@@ -49,8 +49,7 @@ export default {
 
             const text = `╭─❏ 「 Pɪɴɢ 」\n│ ${greeting}, ${displayName}\n│ Prefix : ${prefix || '.'}\n╰───────────────\n\n╭─❏ 「 Iɴꜰᴏ 」\n│ 𝐋𝐚𝐭𝐞𝐧𝐜𝐲 : ${latency} ms\n│ 𝐒𝐞𝐫𝐯𝐞𝐫 𝐓𝐢𝐦𝐞 : ${new Date().toLocaleString()}\n│ 𝐔𝐩𝐭𝐢𝐦𝐞 : ${formatUptime(process.uptime())}\n│ 𝐌𝐞𝐦𝐨𝐫𝐲 : ${usedMB}/${totalMB} MB\n│ 𝐍𝐨𝐝𝐞𝐉𝐒 : ${process.version}\n│ 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 : ${platform}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
-            if (await sendLoading(client, m, 'ping')) await client.sendMessage(m.chat, { text: text });
-            else await sendWithImage(client, m, 'ping', text);
+            await sendWithImage(client, m, 'ping', text);
             await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
         } catch (error) {
             await m.reply(`╭─❏ 「 Pɪɴɢ 」\n│ Something broke. Shocker.\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);

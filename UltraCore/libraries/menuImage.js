@@ -26,16 +26,3 @@ export async function sendWithImage(client, m, key, text) {
     }
     return client.sendMessage(m.chat, { text });
 }
-
-// Plays a short looping "loading" clip, then returns so the reply can follow.
-export async function sendLoading(client, m, key, waitMs = 3000) {
-    try {
-        const video = fs.readFileSync(new URL(`../menu-images/${key}.mp4`, import.meta.url));
-        await client.sendMessage(m.chat, { video, gifPlayback: true });
-        await new Promise(resolve => setTimeout(resolve, waitMs));
-        return true;
-    } catch (error) {
-        console.warn(`[MENU] Animation unavailable: ${key} (${error.message})`);
-        return false;
-    }
-}
