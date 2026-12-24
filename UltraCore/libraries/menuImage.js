@@ -26,3 +26,14 @@ export async function sendWithImage(client, m, key, text) {
     }
     return client.sendMessage(m.chat, { text });
 }
+
+// One message: looping clip with the text as its caption; still picture if that fails.
+export async function sendWithClip(client, m, key, text) {
+    try {
+        const video = fs.readFileSync(new URL(`../menu-images/${key}.mp4`, import.meta.url));
+        return await client.sendMessage(m.chat, { video, gifPlayback: true, caption: text });
+    } catch (error) {
+        console.warn(`[MENU] Clip send failed: ${key} (${error.message})`);
+        return sendWithImage(client, m, key, text);
+    }
+}

@@ -92,7 +92,8 @@ export default {
 
             await client.relayMessage(m.chat, payload, {});
         } catch {
-            await client.sendMessage(m.chat, { image: getMenuImage('category'), caption: menuText.trim(), mentions: [m.sender] });
+            const image = getMenuImage('category');
+            await client.sendMessage(m.chat, image ? { image, caption: menuText.trim(), mentions: [m.sender] } : { text: menuText.trim(), mentions: [m.sender] });
         }
     }
 };

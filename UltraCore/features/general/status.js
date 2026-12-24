@@ -1,4 +1,4 @@
-import { sendWithImage, sendLoading } from '../../libraries/menuImage.js';
+import { sendWithClip } from '../../libraries/menuImage.js';
 import os from 'node:os';
 import fs from 'node:fs/promises';
 import { botname } from '../../configuration/settings.js';
@@ -83,8 +83,7 @@ export default {
                 `│ 🏗️ *Architecture:* ${process.arch}\n` +
                 `│\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
 
-            if (await sendLoading(client, m, 'status')) await client.sendMessage(m.chat, { text: report });
-            else await sendWithImage(client, m, 'status', report);
+            await sendWithClip(client, m, 'status', report);
             await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
         } catch (error) {
             await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});

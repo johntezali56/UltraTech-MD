@@ -1,4 +1,4 @@
-import { getMenuImage, sendLoading } from '../../libraries/menuImage.js';
+import { getMenuImage } from '../../libraries/menuImage.js';
 import fs from 'fs';
 import path from 'path';
 import { ButtonV2 } from '@whiskeysockets/baileys';
@@ -109,8 +109,6 @@ export default {
       `${categories}\n` +
       `${style.footer}\n\n` +
       `_UltraTech-MD · v${BOT_VERSION}_`;
-
-    await sendLoading(client, m, 'menu');
 
     try {
       const button = new ButtonV2(client);
