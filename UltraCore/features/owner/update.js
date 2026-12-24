@@ -10,7 +10,7 @@ import axios from 'axios';
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
-import { ButtonV2, prepareWAMessageMedia } from '@whiskeysockets/baileys';
+import { ButtonV2 } from '@whiskeysockets/baileys';
 
 const execAsync = promisify(exec);
 const fmt = (msg) => `╭─❏ 「 UPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
@@ -25,12 +25,9 @@ async function sendUpdateButtons(client, chat, text, prefix = '.') {
     try { if (fs.existsSync(imagePath)) image = fs.readFileSync(imagePath); } catch {}
     const buttons = new ButtonV2(client);
     buttons.setBody(text).setFooter('Choose when to install');
-    if (image) {
-        const preparedImage = await prepareWAMessageMedia({ image }, { upload: client.waUploadToServer });
-        buttons.setMedia({ headerType: 4, imageMessage: preparedImage.imageMessage });
-    }
-    buttons.addButton('𝐔𝐏𝐃𝐀𝐓𝐄 𝐍𝐎𝐖', `${prefix}updatenow`)
-        .addButton('𝐋𝐀𝐓𝐄𝐑 / 𝐂𝐀𝐍𝐂𝐄𝐋', `${prefix}updatelater`);
+    if (image) buttons.setThumbnail(image);
+    buttons.addButton('⬇️ Update now', `${prefix}updatenow`)
+        .addButton('⏳ Later', `${prefix}updatelater`);
     return buttons.send(chat, { userJid: client.user?.id || '' });
 }
 let idleRestartInterval = null;
@@ -59,7 +56,7 @@ async function sendPostUpdateRestartButtons(client, chat, root, info, prefix = '
     const buttons = new ButtonV2(client);
     buttons.setBody(body).setFooter('UltraTech-MD · Update complete');
     if (image) buttons.setThumbnail(image);
-    buttons.addButton('𝐑𝐄𝐒𝐓𝐀𝐑𝐓 𝐍𝐎𝐖', `${prefix}restartnow`).addButton('𝐑𝐄𝐒𝐓𝐀𝐑𝐓 𝐋𝐀𝐓𝐄𝐑', `${prefix}restartlater`);
+    buttons.addButton('🔄 Restart now', `${prefix}restartnow`).addButton('⏳ Restart later', `${prefix}restartlater`);
     return buttons.send(chat, { userJid: client.user?.id || '' });
 }
 async function editProgress(client, chat, key, stage, percent) { const n = Math.max(0, Math.min(10, Math.round(percent / 10))); const bar = '█'.repeat(n) + '░'.repeat(10-n); const text = fmt('LIVE UPDATE [' + percent + '%]\n│ ' + bar + '\n│ ' + stage + '\n│ Please wait...'); return key?.id ? client.sendMessage(chat, { text, edit: key }) : client.sendMessage(chat, { text }); }

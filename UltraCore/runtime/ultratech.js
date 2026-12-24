@@ -901,8 +901,7 @@ export default async (client, m, chatUpdate, store) => {
         // before maintenance-command exceptions so non-owners cannot update/restart
         // the bot while it is configured as private.
         if (cmd && !isPrivateOwner && mode === 'private') {
-            await m.reply('🔒 Private mode is enabled. Only the bot owner can use commands.');
-            return;
+            return; // stay silent for everyone else
         }
 
         const isPublicMaintenanceCommand = commandName === 'update' || commandName === 'restart';
