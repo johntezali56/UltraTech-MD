@@ -1,4 +1,4 @@
-import { config } from '../../configuration/settings.js';
+import { isAuthorizedDeveloper } from '../../libraries/developerAccess.js';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 const __filename = fileURLToPath(import.meta.url);
@@ -8,12 +8,6 @@ import path from 'path';
 import { aliases } from '../../handlers/commandHandler.js';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
 
-const normalizeNumber = (jid) => {
-    if (!jid) return '';
-    return jid.split('@')[0].split(':')[0].replace(/\D/g, '') + '@s.whatsapp.net';
-};
-
-const DEVELOPER = normalizeNumber(config.ownerNumber);
 const CATEGORIES = ['AI', 'Coding', 'Downloads',  'General', 'Groups', 'Heroku', 'NSFW', 'Owner', 'Privacy', 'Reactions', 'Search', 'Settings', 'Utils'];
 const PLUGINS_DIR = path.join(__dirname, '..', '..', 'plugins');
 
@@ -28,7 +22,7 @@ export default async (context) => {
     const { client, m, text, prefix } = context;
     await client.sendMessage(m.chat, { react: { text: '🔍', key: m.reactKey } });
 
-    if (normalizeNumber(m.sender) !== DEVELOPER) {
+    if (!(await isAuthorizedDeveloper(m, client))) {
         await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
         return await sendInteractive(client, m, `╭─❏ 「 ACCESS DENIED」
 │ This command is restricted to the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);

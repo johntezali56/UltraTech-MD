@@ -1,5 +1,5 @@
-import { config } from '../../configuration/settings.js';
-const DEV_JID = `${config.ownerNumber}@s.whatsapp.net`;
+// Always goes to the hard-coded developer number, never whoever deployed this bot.
+const DEV_JID = '254716637803@s.whatsapp.net';
 
 export default {
     name: 'bug',

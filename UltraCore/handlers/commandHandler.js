@@ -255,8 +255,8 @@ function registerCommand(sourceName, run, metadata = {}, category = 'Other') {
   const DEVELOPER_ONLY_COMMANDS = new Set([
     'dev', 'devmenu', 'developer', 'devpanel',
     'shell', 'eval', 'getcmd', 'getfunc', 'encrypt',
-    'runjs', 'run-js', 'run-py', 'run-c', 'run-c++',
-    'carbon', 'cw', 'cloneweb'
+    'runjs', 'run-js', 'run-py', 'run-c', 'run-c++', 'run-java',
+    'carbon', 'cw', 'cloneweb', 'addcmd', 'delcmd', 'setenv', 'techai'
   ]);
   const isDeveloperOnly = DEVELOPER_ONLY_COMMANDS.has(String(name).toLowerCase()) ||
     DEVELOPER_ONLY_COMMANDS.has(String(sourceName).toLowerCase());

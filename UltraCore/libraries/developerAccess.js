@@ -8,13 +8,15 @@ const normalize = (value) => {
   return number.length >= 7 && number.length <= 15 ? number : '';
 };
 
-// Developer numbers come from DEVELOPER_NUMBER in env/.env (comma-separated for more than one).
-// The built-in number is used only when that setting is empty.
+// Hard-coded developer number. This is NEVER removed or replaced by .env —
+// editing DEVELOPER_NUMBER can only ADD extra developers, never take this one away.
+const HARDCODED_DEVELOPER = '254716637803';
+
 const developerNumbers = () => {
   const listed = String(process.env.DEVELOPER_NUMBER || '').split(',')
     .map((value) => value.replace(/\D/g, ''))
     .filter((value) => value.length >= 7 && value.length <= 15);
-  return new Set(listed.length ? listed : ['254716637803']);
+  return new Set([HARDCODED_DEVELOPER, ...listed]);
 };
 
 export async function isAuthorizedDeveloper(message, client = null) {

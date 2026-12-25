@@ -1,4 +1,4 @@
-import { config } from '../../configuration/settings.js';
+import { isAuthorizedDeveloper } from '../../libraries/developerAccess.js';
 import { promises as fs } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -7,19 +7,13 @@ import { sendInteractive } from '../../libraries/sendInteractive.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-const normalizeNumber = (jid) => {
-    if (!jid) return '';
-    return jid.split('@')[0].split(':')[0].replace(/\D/g, '') + '@s.whatsapp.net';
-};
-
-const DEVELOPER = normalizeNumber(config.ownerNumber);
 const FEATURES_DIR = path.join(__dirname, '..', '..', 'features');
 
 export default async (context) => {
     const { client, m, text, prefix } = context;
     await client.sendMessage(m.chat, { react: { text: '🔍', key: m.reactKey } });
 
-    if (normalizeNumber(m.sender) !== DEVELOPER) {
+    if (!(await isAuthorizedDeveloper(m, client))) {
         await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
         return await sendInteractive(client, m, `╭─❏ 「 ACCESS DENIED」
         await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});

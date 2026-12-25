@@ -1,7 +1,7 @@
 import { c, cpp, node, python, java } from 'compile-run';
 import { sendInteractive } from '../../libraries/sendInteractive.js';
 export default async (context) => {
-    const { m } = context;
+    const { client, m } = context;
     await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
 
 
