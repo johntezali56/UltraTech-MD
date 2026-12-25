@@ -1288,7 +1288,13 @@ export default async (client, m, chatUpdate, store) => {
         }
         // A command has already been handled, so the AI should not answer it too.
         if (techaiEnabled && !cmd) {
-            techaiFeature({ client, m, body, isDev, settings, fq: fakeQuoted, prefix: usedPrefix }).catch(e => console.log('❌ [TECHAI]:', e.message));
+            const chatWithTechAI = () => techaiFeature({ client, m, body, isDev, settings, fq: fakeQuoted, prefix: usedPrefix });
+            // Actions (pictures, files, live info) run first, for trusted senders only.
+            const trusted = isDev || isSudo || m.key?.fromMe;
+            (trusted ? import('../libraries/techActions.js').then(mod => mod.default({ client, m, body })) : Promise.resolve(false))
+                .catch(e => { console.log('❌ [TECHAI ACTIONS]:', e.message); return false; })
+                .then(done => done || chatWithTechAI())
+                .catch(e => console.log('❌ [TECHAI]:', e.message));
         }
 
     } catch (e) {
