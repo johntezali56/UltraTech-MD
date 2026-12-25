@@ -38,8 +38,10 @@ button:active{transform:scale(.95)}
 <div class="info" id="inf"></div>
 <div class="ov" id="ov">
 <h2>PICK A SIDE</h2>
-<p>Play against the machine</p>
+<p>Vs bot: pick a level, then a side</p>
+<div class="row"><button class="lv" data-l="easy">Easy</button><button class="lv" data-l="normal">Normal</button><button class="lv" data-l="hard">Hard</button></div>
 <div class="row"><button id="pw">White</button><button id="pb">Black</button></div>
+<div class="row"><button id="p2">2 players</button><button id="rs" class="hide">Restore</button></div>
 </div>
 </div>
 <script>(function(){
@@ -180,10 +182,16 @@ val=1e9;
 for(i=0;i<ms.length;i++){val=Math.min(val,search(apply(s,ms[i]),depth-1,alpha,beta));beta=Math.min(beta,val);if(beta<=alpha)break}
 return val}
 
+var level='normal',KEY='ultra-chess',DAY=86400000;
+function saved(){try{var d=JSON.parse(localStorage.getItem(KEY));if(d&&Date.now()-d.at<DAY)return d;localStorage.removeItem(KEY)}catch(e){}return null}
+function save(){if(ov.className!=='ov hide')return;try{if(over||!legal(S).length||S.hm>=100)localStorage.removeItem(KEY);else localStorage.setItem(KEY,JSON.stringify({at:Date.now(),S:S,human:human,level:level}))}catch(e){}}
+function levels(){var x=document.querySelectorAll('.lv');for(var i=0;i<x.length;i++)x[i].style.background=x[i].getAttribute('data-l')===level?'#23f7ff55':''}
+function menu(){ov.className='ov';st.textContent='Choose a game';document.getElementById('rs').className=saved()?'':'hide';levels()}
 function best(s){
 var ms=legal(s);
 if(!ms.length)return null;
-var depth=ms.length>28?2:3,bestVal=s.t==='w'?-1e9:1e9,pick=[];
+if(level==='easy'&&Math.random()<.45)return ms[Math.floor(Math.random()*ms.length)];
+var depth=level==='easy'?1:level==='hard'?(ms.length<14?4:3):(ms.length>28?2:3),bestVal=s.t==='w'?-1e9:1e9,pick=[];
 for(var i=0;i<ms.length;i++){
 var v=search(apply(s,ms[i]),depth-1,-1e9,1e9);
 if(s.t==='w'){if(v>bestVal){bestVal=v;pick=[ms[i]]}else if(v===bestVal)pick.push(ms[i])}
@@ -193,6 +201,7 @@ return pick[Math.floor(Math.random()*pick.length)]}
 function coord(i){return 'abcdefgh'[i&7]+(8-(i>>3))}
 
 function draw(){
+save();
 var lastMv=hist.length?hist[hist.length-1].mv:null;
 var kSq=inCheck(S,S.t)?findKing(S,S.t):-1;
 for(var v=0;v<64;v++){
@@ -215,7 +224,7 @@ if(inCheck(S,S.t))st.textContent=(S.t==='w'?'Black':'White')+' wins by checkmate
 else st.textContent='Stalemate — draw';
 return}
 if(S.hm>=100){over=true;st.textContent='Draw by fifty-move rule';return}
-var who=S.t===human?'Your move':'Thinking...';
+var who=human==='2'?(S.t==='w'?'White':'Black')+' to move':S.t===human?'Your move':'Thinking...';
 st.textContent=who+(inCheck(S,S.t)?' — check!':'')}
 
 function history(){
@@ -235,7 +244,7 @@ draw();status();history()},180)}
 function tap(v){
 if(busy||over)return;
 var i=flip?63-v:v;
-if(S.t!==human)return;
+if(human!=='2'&&S.t!==human)return;
 if(sel>=0){
 var chosen=null;
 for(var q=0;q<moves.length;q++){if(moves[q].t===i){chosen=moves[q];break}}
@@ -250,7 +259,7 @@ hist.push({s:clone(S),mv:chosen});
 S=apply(S,chosen);
 sel=-1;moves=[];
 draw();status();history();
-if(!over)bot();
+if(!over&&human!=='2')bot();
 return}
 if(S.b[i]!=='.'&&side(S.b[i])===S.t){sel=i;moves=legal(S).filter(function(mm){return mm.f===i})}
 else{sel=-1;moves=[]}
@@ -266,17 +275,20 @@ if(human==='b')bot()}
 
 document.getElementById('pw').addEventListener('click',function(){start('w')});
 document.getElementById('pb').addEventListener('click',function(){start('b')});
-document.getElementById('nw').addEventListener('click',function(){ov.className='ov';st.textContent='Choose your side'});
+document.getElementById('nw').addEventListener('click',function(){if(!busy)menu()});
+document.getElementById('p2').addEventListener('click',function(){start('2')});
+document.getElementById('rs').addEventListener('click',function(){var d=saved();if(!d){menu();return}S=d.S;human=d.human;level=d.level;flip=human==='b';sel=-1;moves=[];hist=[];over=false;busy=false;ov.className='ov hide';draw();status();history();if(human!=='2'&&S.t!==human)bot()});
+[].forEach.call(document.querySelectorAll('.lv'),function(x){x.addEventListener('click',function(){level=x.getAttribute('data-l');levels()})});
 document.getElementById('fl').addEventListener('click',function(){flip=!flip;draw()});
 document.getElementById('un').addEventListener('click',function(){
 if(busy||!hist.length)return;
 over=false;
 var back=hist.pop();
 S=back.s;
-if(S.t!==human&&hist.length){var b2=hist.pop();S=b2.s}
+if(human!=='2'&&S.t!==human&&hist.length){var b2=hist.pop();S=b2.s}
 sel=-1;moves=[];draw();status();history()});
 
-S=fresh();draw();
+S=fresh();draw();menu();
 })();</script>
 </body></html>`;
 
