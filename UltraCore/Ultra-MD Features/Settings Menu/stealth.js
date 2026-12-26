@@ -1,0 +1,54 @@
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 STEALTH 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            const settings = await getSettings();
+            const isEnabled = settings.stealth === 'true' || settings.stealth === true;
+            const value = args[0]?.toLowerCase();
+
+            const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+            const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+
+            if (_ON.has(value)) {
+                if (isEnabled) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return await client.sendMessage(m.chat, { text: fmt('Stealth Mode is already ON. The bot works silently — actions happen, zero messages sent.') });
+                }
+                await updateSetting('stealth', true);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return await client.sendMessage(m.chat, { text: fmt('Stealth Mode: *ON 👻* — bot still deletes, kicks and moderates, but sends no messages. Ghost mode activated.') });
+            }
+
+            if (_OFF.has(value)) {
+                if (!isEnabled) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return await client.sendMessage(m.chat, { text: fmt('Stealth Mode already OFF, clown. 💡 Bot replies normally.') });
+                }
+                await updateSetting('stealth', false);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return await client.sendMessage(m.chat, { text: fmt('Stealth Mode: *OFF 💡* — bot talks again like normal.') });
+            }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 STEALTH」
+│ Status: ${settings.stealth ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}stealth on\n│ ${prefix}stealth off\n╰───────────────`);
+
+        } catch (err) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await client.sendMessage(m.chat, { text: fmt(`Crashed. 💀 Error: ${err.message}`) });
+        }
+    });
+};

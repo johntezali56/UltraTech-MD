@@ -1,0 +1,94 @@
+{
+  "name": "UltraTech-MD",
+  "description": "UltraTech-MD WhatsApp multi-device bot built on Node.js and Baileys.",
+  "website": "https://github.com/johntezali56/UltraTech-MD#readme",
+  "repository": "https://github.com/johntezali56/UltraTech-MD.git",
+  "logo": "./UltraCore/ultramd.jpg",
+  "success_url": "/",
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "nodejs",
+    "heroku",
+    "whatsapp bot",
+    "wa bot",
+    "ultra-md"
+  ],
+  "scripts": {
+    "postdeploy": "echo 'UltraTech-MD has been successfully deployed✅'"
+  },
+  "build": {
+    "languages": [
+      "nodejs"
+    ]
+  },
+  "env": {
+    "SESSION": {
+      "description": "Optional validated Baileys session bundle; leave blank to pair at /pair.",
+      "required": false
+    },
+    "NUMBER": {
+      "description": "Your WhatsApp number with country code, digits only.",
+      "required": true
+    },
+    "NAME": {
+      "description": "Owner display name.",
+      "required": false,
+      "value": "Ali"
+    },
+    "MODE": {
+      "description": "Default bot mode: public or private.",
+      "required": false,
+      "value": "private"
+    },
+    "PRESENCE": {
+      "description": "Default presence: online, typing, recording, or off.",
+      "required": false,
+      "value": "online"
+    },
+    "PREFIX": {
+      "description": "Command prefix.",
+      "required": false,
+      "value": "."
+    },
+    "BOT_NAME": {
+      "description": "Bot display name.",
+      "required": false,
+      "value": "UltraTech-MD"
+    },
+    "PORT": {
+      "description": "HTTP health and pairing page port.",
+      "required": false,
+      "value": "20343"
+    },
+    "GROK_KEY": {
+      "description": "Optional Grok/xAI API key.",
+      "required": false
+    },
+    "DEVELOPER_NUMBER": {
+      "description": "Private developer WhatsApp number (digits only). Configure this only in your private deployment settings.",
+      "required": false
+    },
+    "REPLICATE_API_TOKEN": {
+      "description": "Optional Replicate API token for AI music generation (.aisong). Keep this secret.",
+      "required": false
+    }
+  },
+  "addons": [
+    {
+      "plan": "heroku-postgresql",
+      "as": "DATABASE"
+    }
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    },
+    {
+      "url": "https://github.com/clhuang/heroku-buildpack-webp-binaries.git"
+    },
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-activestorage-preview"
+    }
+  ]
+}
