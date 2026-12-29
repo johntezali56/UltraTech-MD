@@ -41,9 +41,9 @@ jobs:
           set -euo pipefail
           count=0
           while IFS= read -r -d '' file; do
-            output="${file}.obfuscated"
+            outdir="$(mktemp -d)"
             javascript-obfuscator "$file" \
-              --output "$output" \
+              --output "$outdir" \
               --target node \
               --compact true \
               --control-flow-flattening false \
@@ -55,7 +55,14 @@ jobs:
               --string-array true \
               --string-array-encoding none \
               --string-array-threshold 0.65
-            mv "$output" "$file"
+            generated="$outdir/$(basename "$file")"
+            if [[ ! -f "$generated" ]]; then
+              echo "::error::Obfuscator did not create expected output for $file"
+              find "$outdir" -maxdepth 2 -type f -print
+              exit 1
+            fi
+            cp "$generated" "$file"
+            rm -rf "$outdir"
             node --check "$file"
             count=$((count + 1))
           done < <(find . -type f -name '*.js' \
