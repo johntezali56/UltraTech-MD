@@ -1,0 +1,75 @@
+name: Obfuscate annie-mongodb-test to main
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/obfuscate-annie.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: obfuscate-annie-to-main
+  cancel-in-progress: false
+
+jobs:
+  obfuscate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Preserve workflow and load source branch tree
+        shell: bash
+        run: |
+          mkdir -p /tmp/obfuscation-workflow
+          cp ".github/workflows/obfuscate-annie.yml" /tmp/obfuscation-workflow/workflow.yml
+          git fetch origin annie-mongodb-test
+          git read-tree --reset -u FETCH_HEAD
+          mkdir -p ".github/workflows"
+          cp /tmp/obfuscation-workflow/workflow.yml ".github/workflows/obfuscate-annie.yml"
+
+      - name: Install JavaScript Obfuscator
+        run: npm install --global javascript-obfuscator@5.9.0
+
+      - name: Obfuscate JavaScript source files
+        shell: bash
+        run: |
+          set -euo pipefail
+          count=0
+          while IFS= read -r -d '' file; do
+            output="${file}.obfuscated"
+            javascript-obfuscator "$file" \
+              --output "$output" \
+              --target node \
+              --compact true \
+              --control-flow-flattening false \
+              --dead-code-injection false \
+              --debug-protection false \
+              --disable-console-output false \
+              --rename-globals false \
+              --self-defending false \
+              --string-array true \
+              --string-array-encoding none \
+              --string-array-threshold 0.65
+            mv "$output" "$file"
+            node --check "$file"
+            count=$((count + 1))
+          done < <(find . -type f -name '*.js' \
+            -not -path './.git/*' \
+            -not -path './node_modules/*' -print0)
+          echo "Obfuscated and syntax-checked $count JavaScript files."
+          test "$count" -gt 0
+
+      - name: Commit and push obfuscated tree to main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Obfuscate annie-mongodb-test source"
+          git push origin HEAD:main
