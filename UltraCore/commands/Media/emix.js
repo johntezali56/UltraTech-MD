@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/editing/emix.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Editing Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x3e7ad2=a0_0xac53;(function(_0xd09516,_0x59b431){const _0x16b4cd=a0_0xac53,_0x58d606=_0xd09516();while(!![]){try{const _0x25d0e4=-parseInt(_0x16b4cd(0xe4))/0x1*(parseInt(_0x16b4cd(0xde))/0x2)+-parseInt(_0x16b4cd(0xdb))/0x3*(parseInt(_0x16b4cd(0xd9))/0x4)+parseInt(_0x16b4cd(0xda))/0x5+parseInt(_0x16b4cd(0xdd))/0x6*(parseInt(_0x16b4cd(0xe0))/0x7)+parseInt(_0x16b4cd(0xe1))/0x8*(-parseInt(_0x16b4cd(0xd8))/0x9)+parseInt(_0x16b4cd(0xdc))/0xa+parseInt(_0x16b4cd(0xe2))/0xb;if(_0x25d0e4===_0x59b431)break;else _0x58d606['push'](_0x58d606['shift']());}catch(_0x388bb9){_0x58d606['push'](_0x58d606['shift']());}}}(a0_0x2b2b,0xc32da));import*as a0_0x4c2c63 from'../../features/editing/emix.js';function a0_0xac53(_0xdb2c2d,_0x4ef491){_0xdb2c2d=_0xdb2c2d-0xd8;const _0x2b2b38=a0_0x2b2b();let _0xac53c5=_0x2b2b38[_0xdb2c2d];return _0xac53c5;}const sourcePlugin=a0_0x4c2c63[a0_0x3e7ad2(0xe6)]??a0_0x4c2c63,legacyCategory=a0_0x3e7ad2(0xe3),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x3e7ad2(0xe5)](_0x638589=>_0x638589&&typeof _0x638589==='object'?{..._0x638589,'__legacyCategory':legacyCategory}:_0x638589):sourcePlugin&&typeof sourcePlugin===a0_0x3e7ad2(0xdf)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x2b2b(){const _0x4251de=['172510hjikAp','6vxYAlq','12MVNvPK','object','1857681VUdQWV','52208uzrOLI','25998907CrlGHO','Editing\x20Menu','106567sIdgIt','map','default','360CKFVIi','28bTmNEV','2802040mgMgVZ','645723fUgbeA'];a0_0x2b2b=function(){return _0x4251de;};return a0_0x2b2b();}export default wrappedPlugin;

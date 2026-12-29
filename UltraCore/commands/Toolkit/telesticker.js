@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/tools/telesticker.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Tools Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x5e03d4=a0_0x48ba;function a0_0x1d09(){const _0x1f25fe=['14waakSp','Tools\x20Menu','5205609gLvXEQ','8qATukw','11309832NAqHLQ','39Elqyxa','object','250NskeNR','isArray','default','14598ywBRmX','94634srmJFu','385BqoQkK','7iePnOO','66680XSlLOK','4444350XNxhMI','170137tKdtBj'];a0_0x1d09=function(){return _0x1f25fe;};return a0_0x1d09();}function a0_0x48ba(_0x249404,_0x3daf0b){_0x249404=_0x249404-0xbd;const _0x1d0904=a0_0x1d09();let _0x48ba8f=_0x1d0904[_0x249404];return _0x48ba8f;}(function(_0x49a463,_0x5291bd){const _0x1b85e1=a0_0x48ba,_0x4f78be=_0x49a463();while(!![]){try{const _0x1c196c=parseInt(_0x1b85e1(0xcd))/0x1*(-parseInt(_0x1b85e1(0xc2))/0x2)+-parseInt(_0x1b85e1(0xcc))/0x3+-parseInt(_0x1b85e1(0xbf))/0x4*(parseInt(_0x1b85e1(0xbd))/0x5)+parseInt(_0x1b85e1(0xc0))/0x6*(parseInt(_0x1b85e1(0xbe))/0x7)+parseInt(_0x1b85e1(0xc5))/0x8*(-parseInt(_0x1b85e1(0xc4))/0x9)+parseInt(_0x1b85e1(0xc9))/0xa*(-parseInt(_0x1b85e1(0xc1))/0xb)+parseInt(_0x1b85e1(0xc6))/0xc*(parseInt(_0x1b85e1(0xc7))/0xd);if(_0x1c196c===_0x5291bd)break;else _0x4f78be['push'](_0x4f78be['shift']());}catch(_0x1fe373){_0x4f78be['push'](_0x4f78be['shift']());}}}(a0_0x1d09,0x9f3b5));import*as a0_0x38cbdf from'../../features/tools/telesticker.js';const sourcePlugin=a0_0x38cbdf[a0_0x5e03d4(0xcb)]??a0_0x38cbdf,legacyCategory=a0_0x5e03d4(0xc3),wrappedPlugin=Array[a0_0x5e03d4(0xca)](sourcePlugin)?sourcePlugin['map'](_0x3db44d=>_0x3db44d&&typeof _0x3db44d==='object'?{..._0x3db44d,'__legacyCategory':legacyCategory}:_0x3db44d):sourcePlugin&&typeof sourcePlugin===a0_0x5e03d4(0xc8)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

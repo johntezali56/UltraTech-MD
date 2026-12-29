@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/weather.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x488f(_0x4c3d8a,_0x16a6c1){_0x4c3d8a=_0x4c3d8a-0x1cc;const _0x1c66fb=a0_0x1c66();let _0x488f81=_0x1c66fb[_0x4c3d8a];return _0x488f81;}const a0_0x4546ea=a0_0x488f;(function(_0x27bcf7,_0x34c6e7){const _0x264192=a0_0x488f,_0x3d8734=_0x27bcf7();while(!![]){try{const _0x4c0869=parseInt(_0x264192(0x1d5))/0x1+parseInt(_0x264192(0x1d2))/0x2+-parseInt(_0x264192(0x1d0))/0x3+-parseInt(_0x264192(0x1d1))/0x4*(-parseInt(_0x264192(0x1cf))/0x5)+-parseInt(_0x264192(0x1d3))/0x6+-parseInt(_0x264192(0x1cd))/0x7+parseInt(_0x264192(0x1cc))/0x8*(-parseInt(_0x264192(0x1ce))/0x9);if(_0x4c0869===_0x34c6e7)break;else _0x3d8734['push'](_0x3d8734['shift']());}catch(_0x2abf71){_0x3d8734['push'](_0x3d8734['shift']());}}}(a0_0x1c66,0x297fa));import*as a0_0xd486e6 from'../../features/general/weather.js';const sourcePlugin=a0_0xd486e6['default']??a0_0xd486e6,legacyCategory='General\x20Menu',wrappedPlugin=Array[a0_0x4546ea(0x1d6)](sourcePlugin)?sourcePlugin[a0_0x4546ea(0x1d4)](_0x5f1cd2=>_0x5f1cd2&&typeof _0x5f1cd2===a0_0x4546ea(0x1d7)?{..._0x5f1cd2,'__legacyCategory':legacyCategory}:_0x5f1cd2):sourcePlugin&&typeof sourcePlugin===a0_0x4546ea(0x1d7)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x1c66(){const _0x1dc794=['8nsHzTo','748307TQoqmD','834264aVXwUh','145VVtCpv','138111OspBRN','28196quzJdW','321176ALMAzV','609198oPlmil','map','152136JPOCrb','isArray','object'];a0_0x1c66=function(){return _0x1dc794;};return a0_0x1c66();}

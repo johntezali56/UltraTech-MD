@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/downloads/mega.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Download Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x580fef=a0_0x39bc;function a0_0x512a(){const _0x701951=['3600222PbpzED','295556bWBEpC','25dFgfDz','865851EBFpGr','285ugezBg','35002836dVeUwp','1640DObFDc','4724454bhutLY','Download\x20Menu','88RRMvGn','object','5228OiTBwz','isArray','73620VpmyVQ'];a0_0x512a=function(){return _0x701951;};return a0_0x512a();}(function(_0x5db591,_0xfc6fe6){const _0x5e2f75=a0_0x39bc,_0x55b637=_0x5db591();while(!![]){try{const _0x9fd5ca=parseInt(_0x5e2f75(0xf1))/0x1*(-parseInt(_0x5e2f75(0xf8))/0x2)+-parseInt(_0x5e2f75(0xfb))/0x3+-parseInt(_0x5e2f75(0xfc))/0x4*(-parseInt(_0x5e2f75(0xfd))/0x5)+-parseInt(_0x5e2f75(0xf4))/0x6+-parseInt(_0x5e2f75(0xfe))/0x7*(parseInt(_0x5e2f75(0xf6))/0x8)+-parseInt(_0x5e2f75(0xfa))/0x9*(-parseInt(_0x5e2f75(0xf3))/0xa)+parseInt(_0x5e2f75(0xf2))/0xb;if(_0x9fd5ca===_0xfc6fe6)break;else _0x55b637['push'](_0x55b637['shift']());}catch(_0x47624a){_0x55b637['push'](_0x55b637['shift']());}}}(a0_0x512a,0xc34c9));import*as a0_0x3a7cf6 from'../../features/downloads/mega.js';function a0_0x39bc(_0x4b0760,_0x32bdc2){_0x4b0760=_0x4b0760-0xf1;const _0x512a61=a0_0x512a();let _0x39bc42=_0x512a61[_0x4b0760];return _0x39bc42;}const sourcePlugin=a0_0x3a7cf6['default']??a0_0x3a7cf6,legacyCategory=a0_0x580fef(0xf5),wrappedPlugin=Array[a0_0x580fef(0xf9)](sourcePlugin)?sourcePlugin['map'](_0x155b35=>_0x155b35&&typeof _0x155b35===a0_0x580fef(0xf7)?{..._0x155b35,'__legacyCategory':legacyCategory}:_0x155b35):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

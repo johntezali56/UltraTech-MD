@@ -1,3 +1,1 @@
-export default async (client, m, Owner, prefix) => {
-  };
-  
+export default async(_0x500997,_0x173220,_0x2932b2,_0x1ecdd3)=>{};

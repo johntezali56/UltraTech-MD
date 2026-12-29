@@ -1,3 +1,1 @@
-export async function enforceChannelFollow() {
-    return true;
-}
+export async function enforceChannelFollow(){return!![];}

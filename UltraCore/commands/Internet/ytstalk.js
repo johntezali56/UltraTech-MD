@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/search/ytstalk.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Search Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x5e169f=a0_0x3171;function a0_0x3171(_0x26108a,_0x3f26d0){_0x26108a=_0x26108a-0x1c2;const _0xf2a1f9=a0_0xf2a1();let _0x317194=_0xf2a1f9[_0x26108a];return _0x317194;}(function(_0x37c1db,_0x2b73ba){const _0x519943=a0_0x3171,_0x403d0e=_0x37c1db();while(!![]){try{const _0x6f166e=-parseInt(_0x519943(0x1c8))/0x1*(-parseInt(_0x519943(0x1ca))/0x2)+-parseInt(_0x519943(0x1cc))/0x3+-parseInt(_0x519943(0x1ce))/0x4*(parseInt(_0x519943(0x1c7))/0x5)+parseInt(_0x519943(0x1c2))/0x6+-parseInt(_0x519943(0x1cb))/0x7+-parseInt(_0x519943(0x1cf))/0x8+-parseInt(_0x519943(0x1c4))/0x9*(-parseInt(_0x519943(0x1c9))/0xa);if(_0x6f166e===_0x2b73ba)break;else _0x403d0e['push'](_0x403d0e['shift']());}catch(_0x216b80){_0x403d0e['push'](_0x403d0e['shift']());}}}(a0_0xf2a1,0x55965));import*as a0_0x284794 from'../../features/search/ytstalk.js';const sourcePlugin=a0_0x284794[a0_0x5e169f(0x1cd)]??a0_0x284794,legacyCategory=a0_0x5e169f(0x1d0),wrappedPlugin=Array[a0_0x5e169f(0x1c3)](sourcePlugin)?sourcePlugin[a0_0x5e169f(0x1c6)](_0x34183b=>_0x34183b&&typeof _0x34183b==='object'?{..._0x34183b,'__legacyCategory':legacyCategory}:_0x34183b):sourcePlugin&&typeof sourcePlugin===a0_0x5e169f(0x1c5)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0xf2a1(){const _0x2dd393=['326504uQAsAa','Search\x20Menu','3448758kYCAFa','isArray','396VdvJTZ','object','map','411555ZHahBC','316757RlgGJv','23330uWERZk','2EdcjBr','1397417WMZgwd','221847aJBWqV','default','16torIdj'];a0_0xf2a1=function(){return _0x2dd393;};return a0_0xf2a1();}

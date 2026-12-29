@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/downloads/youtubesearch.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Download Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x12ac08=a0_0x2e89;(function(_0x4d4385,_0x5345cd){const _0x9965b=a0_0x2e89,_0x3ffff0=_0x4d4385();while(!![]){try{const _0x590efb=parseInt(_0x9965b(0x7d))/0x1*(-parseInt(_0x9965b(0x79))/0x2)+-parseInt(_0x9965b(0x76))/0x3*(-parseInt(_0x9965b(0x83))/0x4)+-parseInt(_0x9965b(0x81))/0x5*(-parseInt(_0x9965b(0x7b))/0x6)+-parseInt(_0x9965b(0x77))/0x7*(parseInt(_0x9965b(0x7f))/0x8)+-parseInt(_0x9965b(0x78))/0x9+parseInt(_0x9965b(0x80))/0xa+parseInt(_0x9965b(0x85))/0xb*(-parseInt(_0x9965b(0x82))/0xc);if(_0x590efb===_0x5345cd)break;else _0x3ffff0['push'](_0x3ffff0['shift']());}catch(_0x125230){_0x3ffff0['push'](_0x3ffff0['shift']());}}}(a0_0x4a69,0x90c76));import*as a0_0x3ed13c from'../../features/downloads/youtubesearch.js';function a0_0x2e89(_0x2a4061,_0x182c27){_0x2a4061=_0x2a4061-0x76;const _0x4a6961=a0_0x4a69();let _0x2e8912=_0x4a6961[_0x2a4061];return _0x2e8912;}const sourcePlugin=a0_0x3ed13c[a0_0x12ac08(0x7e)]??a0_0x3ed13c,legacyCategory=a0_0x12ac08(0x7c),wrappedPlugin=Array[a0_0x12ac08(0x7a)](sourcePlugin)?sourcePlugin['map'](_0x532698=>_0x532698&&typeof _0x532698===a0_0x12ac08(0x84)?{..._0x532698,'__legacyCategory':legacyCategory}:_0x532698):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x4a69(){const _0x17409b=['6725000eeNxNW','776255VLBvQA','12yZVoEx','570068yDbFeF','object','5219357ieXCwT','12MwGisw','3507LttBPg','2324286TBnMFh','310342dmsyNw','isArray','12YcvBFX','Download\x20Menu','1jteFYh','default','1152cyvrNa'];a0_0x4a69=function(){return _0x17409b;};return a0_0x4a69();}

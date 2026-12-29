@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/group/gctools.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Group Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x110752=a0_0x34b0;function a0_0x34b0(_0x4ce03e,_0x14b6ad){_0x4ce03e=_0x4ce03e-0x1c5;const _0x4201=a0_0x4201();let _0x34b036=_0x4201[_0x4ce03e];return _0x34b036;}(function(_0x353682,_0x463b29){const _0x5aea8b=a0_0x34b0,_0x33ce27=_0x353682();while(!![]){try{const _0x5cc39e=parseInt(_0x5aea8b(0x1c8))/0x1+-parseInt(_0x5aea8b(0x1d2))/0x2*(parseInt(_0x5aea8b(0x1d1))/0x3)+parseInt(_0x5aea8b(0x1cf))/0x4+-parseInt(_0x5aea8b(0x1ce))/0x5+-parseInt(_0x5aea8b(0x1c6))/0x6*(parseInt(_0x5aea8b(0x1c9))/0x7)+-parseInt(_0x5aea8b(0x1c7))/0x8*(-parseInt(_0x5aea8b(0x1cd))/0x9)+-parseInt(_0x5aea8b(0x1ca))/0xa;if(_0x5cc39e===_0x463b29)break;else _0x33ce27['push'](_0x33ce27['shift']());}catch(_0x2db400){_0x33ce27['push'](_0x33ce27['shift']());}}}(a0_0x4201,0x8634d));function a0_0x4201(){const _0xb62db8=['193325YxxCDS','1893988mHrFWt','default','260025qdSAyE','2azExNn','map','114SzswIV','32KQjiXy','573417CSPzxg','239029SgJMup','6565920lFVQki','object','Group\x20Menu','2100420ftQjpI'];a0_0x4201=function(){return _0xb62db8;};return a0_0x4201();}import*as a0_0x3fbeee from'../../features/group/gctools.js';const sourcePlugin=a0_0x3fbeee[a0_0x110752(0x1d0)]??a0_0x3fbeee,legacyCategory=a0_0x110752(0x1cc),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x110752(0x1c5)](_0x30f2aa=>_0x30f2aa&&typeof _0x30f2aa===a0_0x110752(0x1cb)?{..._0x30f2aa,'__legacyCategory':legacyCategory}:_0x30f2aa):sourcePlugin&&typeof sourcePlugin===a0_0x110752(0x1cb)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

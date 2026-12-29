@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/settings/anticall.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Settings Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x4968f2=a0_0x686b;function a0_0x686b(_0x4692c6,_0x1c53e6){_0x4692c6=_0x4692c6-0xc4;const _0x27ed35=a0_0x27ed();let _0x686b51=_0x27ed35[_0x4692c6];return _0x686b51;}(function(_0x4d5d7e,_0x2cc1f8){const _0x457032=a0_0x686b,_0x521cbc=_0x4d5d7e();while(!![]){try{const _0x121d39=-parseInt(_0x457032(0xc6))/0x1*(-parseInt(_0x457032(0xc7))/0x2)+-parseInt(_0x457032(0xc4))/0x3+parseInt(_0x457032(0xd1))/0x4*(-parseInt(_0x457032(0xc5))/0x5)+parseInt(_0x457032(0xce))/0x6*(-parseInt(_0x457032(0xcc))/0x7)+parseInt(_0x457032(0xcb))/0x8+-parseInt(_0x457032(0xca))/0x9*(-parseInt(_0x457032(0xcd))/0xa)+parseInt(_0x457032(0xcf))/0xb*(parseInt(_0x457032(0xd0))/0xc);if(_0x121d39===_0x2cc1f8)break;else _0x521cbc['push'](_0x521cbc['shift']());}catch(_0xeef5dc){_0x521cbc['push'](_0x521cbc['shift']());}}}(a0_0x27ed,0xf3cf8));import*as a0_0x16dc6c from'../../features/settings/anticall.js';const sourcePlugin=a0_0x16dc6c['default']??a0_0x16dc6c,legacyCategory='Settings\x20Menu',wrappedPlugin=Array[a0_0x4968f2(0xc8)](sourcePlugin)?sourcePlugin['map'](_0x31e4fd=>_0x31e4fd&&typeof _0x31e4fd===a0_0x4968f2(0xc9)?{..._0x31e4fd,'__legacyCategory':legacyCategory}:_0x31e4fd):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x27ed(){const _0x210b0e=['isArray','object','58185VjdpqA','4884424OiiLFK','28eDSEzf','290DuMdxH','2675706GqcYez','33NxtNfD','16599108pbXRGa','8whsaPf','4730559fwFAXZ','2398075acvRdd','5296FegMYU','140TYeCOX'];a0_0x27ed=function(){return _0x210b0e;};return a0_0x27ed();}export default wrappedPlugin;

@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/commandCatalog.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x4ca6(_0x2dbb61,_0xe54731){_0x2dbb61=_0x2dbb61-0x11b;const _0x589df4=a0_0x589d();let _0x4ca691=_0x589df4[_0x2dbb61];return _0x4ca691;}const a0_0x12fa14=a0_0x4ca6;(function(_0x1c008a,_0x6ec993){const _0x589195=a0_0x4ca6,_0x570960=_0x1c008a();while(!![]){try{const _0x53055f=-parseInt(_0x589195(0x121))/0x1+parseInt(_0x589195(0x123))/0x2+-parseInt(_0x589195(0x11e))/0x3*(-parseInt(_0x589195(0x127))/0x4)+parseInt(_0x589195(0x11f))/0x5+parseInt(_0x589195(0x11b))/0x6*(parseInt(_0x589195(0x11d))/0x7)+-parseInt(_0x589195(0x122))/0x8+parseInt(_0x589195(0x120))/0x9*(-parseInt(_0x589195(0x124))/0xa);if(_0x53055f===_0x6ec993)break;else _0x570960['push'](_0x570960['shift']());}catch(_0x395d82){_0x570960['push'](_0x570960['shift']());}}}(a0_0x589d,0xdca80));import*as a0_0x210f76 from'../../features/general/commandCatalog.js';const sourcePlugin=a0_0x210f76[a0_0x12fa14(0x11c)]??a0_0x210f76,legacyCategory=a0_0x12fa14(0x125),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x12fa14(0x126)](_0x40ebeb=>_0x40ebeb&&typeof _0x40ebeb==='object'?{..._0x40ebeb,'__legacyCategory':legacyCategory}:_0x40ebeb):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x589d(){const _0x2c71e2=['3663163XVdXTg','873627rNrGlN','2661705MVNBWb','531dDIPqr','1157312VSISvS','782608pUaiUk','2504898rfXiOz','222710FGjlYz','General\x20Menu','map','16OoaefZ','6RqXXrx','default'];a0_0x589d=function(){return _0x2c71e2;};return a0_0x589d();}

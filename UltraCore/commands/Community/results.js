@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/sports/results.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Sports Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x10c6(){const _0x5348fd=['14qeKlNT','2643010ZJExcs','9hwQtaL','3040230nkXrIQ','2451232BeoxCQ','787029rTwwTK','371368MhAhqw','4896230aVNVnZ','Sports\x20Menu','map','4DUXbVV','default','32706GrykUg'];a0_0x10c6=function(){return _0x5348fd;};return a0_0x10c6();}const a0_0x565942=a0_0xd883;(function(_0x33b622,_0x4afe40){const _0x21fe10=a0_0xd883,_0x45d6e0=_0x33b622();while(!![]){try{const _0x27ed48=-parseInt(_0x21fe10(0x1cd))/0x1*(-parseInt(_0x21fe10(0x1cb))/0x2)+parseInt(_0x21fe10(0x1c6))/0x3+-parseInt(_0x21fe10(0x1d2))/0x4+parseInt(_0x21fe10(0x1cf))/0x5+parseInt(_0x21fe10(0x1d1))/0x6+-parseInt(_0x21fe10(0x1ce))/0x7*(-parseInt(_0x21fe10(0x1c7))/0x8)+parseInt(_0x21fe10(0x1d0))/0x9*(-parseInt(_0x21fe10(0x1c8))/0xa);if(_0x27ed48===_0x4afe40)break;else _0x45d6e0['push'](_0x45d6e0['shift']());}catch(_0x426588){_0x45d6e0['push'](_0x45d6e0['shift']());}}}(a0_0x10c6,0x564c1));import*as a0_0x4e9add from'../../features/sports/results.js';function a0_0xd883(_0x2c7b20,_0x5f5ba9){_0x2c7b20=_0x2c7b20-0x1c6;const _0x10c687=a0_0x10c6();let _0xd88363=_0x10c687[_0x2c7b20];return _0xd88363;}const sourcePlugin=a0_0x4e9add[a0_0x565942(0x1cc)]??a0_0x4e9add,legacyCategory=a0_0x565942(0x1c9),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x565942(0x1ca)](_0x2e7d9d=>_0x2e7d9d&&typeof _0x2e7d9d==='object'?{..._0x2e7d9d,'__legacyCategory':legacyCategory}:_0x2e7d9d):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

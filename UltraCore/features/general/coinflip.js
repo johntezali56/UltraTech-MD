@@ -1,17 +1,1 @@
-import { sendInteractive } from '../../libraries/sendInteractive.js';
-
-export default {
-    name: 'coinflip',
-    aliases: ['flip', 'coin', 'headstails'],
-    description: 'Flip a coin',
-    run: async (context) => {
-        const { client, m } = context;
-        const result = Math.random() < 0.5 ? '🪙 Heads' : '🪙 Tails';
-        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
-        return sendInteractive(client, m, `╭─❏ 「 Cᴏɪɴ Fʟɪᴘ」
-        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
-│
-│ ${result}\n│
-│ There. Decision made.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
-    }
-};
+function a0_0x18a4(_0x4e2080,_0xdc9925){_0x4e2080=_0x4e2080-0xf8;const _0x278a2e=a0_0x278a();let _0x18a447=_0x278a2e[_0x4e2080];return _0x18a447;}const a0_0xf73055=a0_0x18a4;(function(_0x40e50c,_0x59f156){const _0x54dc41=a0_0x18a4,_0x4a3aa6=_0x40e50c();while(!![]){try{const _0x28d914=parseInt(_0x54dc41(0x102))/0x1+-parseInt(_0x54dc41(0x105))/0x2*(-parseInt(_0x54dc41(0xf9))/0x3)+parseInt(_0x54dc41(0x103))/0x4*(parseInt(_0x54dc41(0x108))/0x5)+-parseInt(_0x54dc41(0x100))/0x6*(parseInt(_0x54dc41(0xf8))/0x7)+parseInt(_0x54dc41(0xfc))/0x8*(parseInt(_0x54dc41(0x104))/0x9)+parseInt(_0x54dc41(0xff))/0xa*(parseInt(_0x54dc41(0xfb))/0xb)+-parseInt(_0x54dc41(0x107))/0xc;if(_0x28d914===_0x59f156)break;else _0x4a3aa6['push'](_0x4a3aa6['shift']());}catch(_0x5858a2){_0x4a3aa6['push'](_0x4a3aa6['shift']());}}}(a0_0x278a,0x836e7));function a0_0x278a(){const _0x5e5b18=['12754788OzxmnM','10IWOpCM','🪙\x20Heads','786128BFnsfR','63BNErIf','coin','8338DXwgfp','8HwjPOl','Flip\x20a\x20coin','flip','8230RoETHa','42yYfAaY','random','224072SFXSwV','536088GLqMWX','2106747ihkAmN','98794KWjXdV','coinflip'];a0_0x278a=function(){return _0x5e5b18;};return a0_0x278a();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0xf73055(0x106),'aliases':[a0_0xf73055(0xfe),a0_0xf73055(0xfa),'headstails'],'description':a0_0xf73055(0xfd),'run':async _0x4ead73=>{const _0x2d2594=a0_0xf73055,{client:_0x41c4fe,m:_0x5e6e60}=_0x4ead73,_0x11cad7=Math[_0x2d2594(0x101)]()<0.5?_0x2d2594(0x109):'🪙\x20Tails';return await _0x41c4fe['sendMessage'](_0x5e6e60['chat'],{'react':{'text':'⌛','key':_0x5e6e60['reactKey']}}),sendInteractive(_0x41c4fe,_0x5e6e60,'╭─❏\x20「\x20Cᴏɪɴ\x20Fʟɪᴘ」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x0a│\x20'+_0x11cad7+'\x0a│\x0a│\x20There.\x20Decision\x20made.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};

@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/tools/fontsearch.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Tools Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+(function(_0xa53d53,_0xd6db98){const _0x139be0=a0_0x4395,_0x474d71=_0xa53d53();while(!![]){try{const _0x54ea3b=-parseInt(_0x139be0(0xad))/0x1+-parseInt(_0x139be0(0xa9))/0x2*(-parseInt(_0x139be0(0xa5))/0x3)+-parseInt(_0x139be0(0xab))/0x4+parseInt(_0x139be0(0xa8))/0x5*(parseInt(_0x139be0(0xac))/0x6)+parseInt(_0x139be0(0xa3))/0x7+parseInt(_0x139be0(0xaa))/0x8*(parseInt(_0x139be0(0xa6))/0x9)+-parseInt(_0x139be0(0xa7))/0xa*(parseInt(_0x139be0(0xa4))/0xb);if(_0x54ea3b===_0xd6db98)break;else _0x474d71['push'](_0x474d71['shift']());}catch(_0x601336){_0x474d71['push'](_0x474d71['shift']());}}}(a0_0xce6d,0x9692c));import*as a0_0x23ee60 from'../../features/tools/fontsearch.js';const sourcePlugin=a0_0x23ee60['default']??a0_0x23ee60,legacyCategory='Tools\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x32c961=>_0x32c961&&typeof _0x32c961==='object'?{..._0x32c961,'__legacyCategory':legacyCategory}:_0x32c961):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0xce6d(){const _0x4b2f9e=['576476qpCeZz','5578594ALeDJw','11Xpmiyt','3wMMRqg','10619937vhnmnr','8133890byxFdx','5ZkkkYM','468022UOxxAH','8eAAHoQ','2565544kVCile','2622318hNgnpa'];a0_0xce6d=function(){return _0x4b2f9e;};return a0_0xce6d();}function a0_0x4395(_0x30cb22,_0x25f731){_0x30cb22=_0x30cb22-0xa3;const _0xce6d40=a0_0xce6d();let _0x43951f=_0xce6d40[_0x30cb22];return _0x43951f;}export default wrappedPlugin;

@@ -1,8 +1,1 @@
-import { badwordManage } from './antibadword.js';
-
-export default {
-    name: 'removebadword',
-    aliases: ['unflagword', 'rbw', 'removeword', 'delbadword'],
-    description: 'Remove a custom bad word from this group. Usage: .removebadword <word>',
-    run: (context) => badwordManage(context, 'remove')
-};
+function a0_0x319b(){var _0x2c0be2=['12MpWvMb','unflagword','1318640tUFoBw','5XyJbos','955256KkoGZH','remove','Remove\x20a\x20custom\x20bad\x20word\x20from\x20this\x20group.\x20Usage:\x20.removebadword\x20<word>','removebadword','13854NKfDcb','2757902NwKwnu','2916018gDjmgH','930670CXCNEu','rbw','delbadword','153ZTPLan','80846SRBKEQ'];a0_0x319b=function(){return _0x2c0be2;};return a0_0x319b();}var a0_0xf36097=a0_0x12ce;function a0_0x12ce(_0xb55719,_0x7b56bb){_0xb55719=_0xb55719-0x136;var _0x319b97=a0_0x319b();var _0x12cee1=_0x319b97[_0xb55719];return _0x12cee1;}(function(_0x35ab97,_0x5cf863){var _0x5471e6=a0_0x12ce,_0x54d975=_0x35ab97();while(!![]){try{var _0x49cb7f=-parseInt(_0x5471e6(0x13b))/0x1*(-parseInt(_0x5471e6(0x13a))/0x2)+-parseInt(_0x5471e6(0x145))/0x3+-parseInt(_0x5471e6(0x13d))/0x4+parseInt(_0x5471e6(0x13e))/0x5*(-parseInt(_0x5471e6(0x143))/0x6)+-parseInt(_0x5471e6(0x144))/0x7+parseInt(_0x5471e6(0x13f))/0x8+-parseInt(_0x5471e6(0x139))/0x9*(-parseInt(_0x5471e6(0x136))/0xa);if(_0x49cb7f===_0x5cf863)break;else _0x54d975['push'](_0x54d975['shift']());}catch(_0x3aaf5b){_0x54d975['push'](_0x54d975['shift']());}}}(a0_0x319b,0x774d5));import{badwordManage}from'./antibadword.js';export default{'name':a0_0xf36097(0x142),'aliases':[a0_0xf36097(0x13c),a0_0xf36097(0x137),'removeword',a0_0xf36097(0x138)],'description':a0_0xf36097(0x141),'run':_0xc7cec0=>badwordManage(_0xc7cec0,a0_0xf36097(0x140))};

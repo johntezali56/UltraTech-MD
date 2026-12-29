@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/downloads/applemusic.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Download Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x4ed3d2=a0_0x3b74;function a0_0x4b67(){const _0x4397b3=['253563Jbqslc','1444834ACssqf','3rRXtlp','map','938236krFLIp','object','10rZPgrI','5269794GMKQaE','isArray','247776fhZeDH','2528652BHeFGe','7684713toqkNT'];a0_0x4b67=function(){return _0x4397b3;};return a0_0x4b67();}(function(_0x246cec,_0x52fd4e){const _0x4c7722=a0_0x3b74,_0x5e0a0b=_0x246cec();while(!![]){try{const _0x13c652=parseInt(_0x4c7722(0x173))/0x1+parseInt(_0x4c7722(0x174))/0x2*(-parseInt(_0x4c7722(0x175))/0x3)+parseInt(_0x4c7722(0x16b))/0x4*(-parseInt(_0x4c7722(0x16d))/0x5)+parseInt(_0x4c7722(0x16e))/0x6+-parseInt(_0x4c7722(0x171))/0x7+parseInt(_0x4c7722(0x170))/0x8+parseInt(_0x4c7722(0x172))/0x9;if(_0x13c652===_0x52fd4e)break;else _0x5e0a0b['push'](_0x5e0a0b['shift']());}catch(_0x47434c){_0x5e0a0b['push'](_0x5e0a0b['shift']());}}}(a0_0x4b67,0x71430));import*as a0_0x1da303 from'../../features/downloads/applemusic.js';function a0_0x3b74(_0x1543b8,_0x463a5c){_0x1543b8=_0x1543b8-0x16b;const _0x4b673d=a0_0x4b67();let _0x3b745b=_0x4b673d[_0x1543b8];return _0x3b745b;}const sourcePlugin=a0_0x1da303['default']??a0_0x1da303,legacyCategory='Download\x20Menu',wrappedPlugin=Array[a0_0x4ed3d2(0x16f)](sourcePlugin)?sourcePlugin[a0_0x4ed3d2(0x176)](_0x5586bd=>_0x5586bd&&typeof _0x5586bd===a0_0x4ed3d2(0x16c)?{..._0x5586bd,'__legacyCategory':legacyCategory}:_0x5586bd):sourcePlugin&&typeof sourcePlugin===a0_0x4ed3d2(0x16c)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

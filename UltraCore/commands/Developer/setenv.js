@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/developer/setenv.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Developer Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x477c(){const _0x452088=['Developer\x20Menu','112NgZJgv','505AGEGAP','779346FXrRks','object','6617216lcTxoN','165bYPJno','2647790xlSCEN','14836950vnsotu','93023CzMQRe','map','4911822mQFJoW','838BusnqP','5toCeSS'];a0_0x477c=function(){return _0x452088;};return a0_0x477c();}const a0_0x3f2c26=a0_0x1502;function a0_0x1502(_0x36d1a8,_0x205355){_0x36d1a8=_0x36d1a8-0x100;const _0x477c0c=a0_0x477c();let _0x150244=_0x477c0c[_0x36d1a8];return _0x150244;}(function(_0x354640,_0x5a3a9f){const _0x5139be=a0_0x1502,_0x1f2254=_0x354640();while(!![]){try{const _0x15803d=-parseInt(_0x5139be(0x100))/0x1*(-parseInt(_0x5139be(0x10a))/0x2)+parseInt(_0x5139be(0x109))/0x3+-parseInt(_0x5139be(0x103))/0x4*(-parseInt(_0x5139be(0x10b))/0x5)+-parseInt(_0x5139be(0x101))/0x6+parseInt(_0x5139be(0x107))/0x7*(-parseInt(_0x5139be(0x10d))/0x8)+parseInt(_0x5139be(0x106))/0x9+parseInt(_0x5139be(0x105))/0xa*(-parseInt(_0x5139be(0x104))/0xb);if(_0x15803d===_0x5a3a9f)break;else _0x1f2254['push'](_0x1f2254['shift']());}catch(_0x4cfef5){_0x1f2254['push'](_0x1f2254['shift']());}}}(a0_0x477c,0xd2f65));import*as a0_0x454621 from'../../features/developer/setenv.js';const sourcePlugin=a0_0x454621['default']??a0_0x454621,legacyCategory=a0_0x3f2c26(0x10c),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x3f2c26(0x108)](_0x5316c3=>_0x5316c3&&typeof _0x5316c3===a0_0x3f2c26(0x102)?{..._0x5316c3,'__legacyCategory':legacyCategory}:_0x5316c3):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

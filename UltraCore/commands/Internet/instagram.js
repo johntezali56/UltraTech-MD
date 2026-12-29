@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/downloads/instagram.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Download Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x566ff7=a0_0xf7ba;(function(_0x5532ed,_0x37c3aa){const _0x37a5eb=a0_0xf7ba,_0x155133=_0x5532ed();while(!![]){try{const _0x4ffc89=-parseInt(_0x37a5eb(0x18b))/0x1+-parseInt(_0x37a5eb(0x194))/0x2*(-parseInt(_0x37a5eb(0x198))/0x3)+parseInt(_0x37a5eb(0x18d))/0x4*(-parseInt(_0x37a5eb(0x199))/0x5)+-parseInt(_0x37a5eb(0x196))/0x6*(-parseInt(_0x37a5eb(0x18c))/0x7)+-parseInt(_0x37a5eb(0x18e))/0x8*(parseInt(_0x37a5eb(0x19a))/0x9)+-parseInt(_0x37a5eb(0x197))/0xa*(-parseInt(_0x37a5eb(0x18f))/0xb)+parseInt(_0x37a5eb(0x195))/0xc;if(_0x4ffc89===_0x37c3aa)break;else _0x155133['push'](_0x155133['shift']());}catch(_0x5e4345){_0x155133['push'](_0x155133['shift']());}}}(a0_0xda4c,0x1d23a));import*as a0_0x13c2bb from'../../features/downloads/instagram.js';const sourcePlugin=a0_0x13c2bb[a0_0x566ff7(0x18a)]??a0_0x13c2bb,legacyCategory=a0_0x566ff7(0x193),wrappedPlugin=Array[a0_0x566ff7(0x191)](sourcePlugin)?sourcePlugin[a0_0x566ff7(0x190)](_0xd7029b=>_0xd7029b&&typeof _0xd7029b===a0_0x566ff7(0x192)?{..._0xd7029b,'__legacyCategory':legacyCategory}:_0xd7029b):sourcePlugin&&typeof sourcePlugin===a0_0x566ff7(0x192)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0xf7ba(_0xe5a65a,_0x104cbf){_0xe5a65a=_0xe5a65a-0x18a;const _0xda4cd=a0_0xda4c();let _0xf7bad8=_0xda4cd[_0xe5a65a];return _0xf7bad8;}function a0_0xda4c(){const _0x3f4c7a=['object','Download\x20Menu','7914kHJLny','4599216oveKqe','270IeidNA','57170FnRqnN','114mToZSe','1605FYATOw','18YWMOAU','default','169159FaRnSs','14567tvGOfG','2524whhiFP','933616xRSqRm','187nqzMzP','map','isArray'];a0_0xda4c=function(){return _0x3f4c7a;};return a0_0xda4c();}export default wrappedPlugin;

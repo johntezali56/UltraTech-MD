@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/tools/crm-snip.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Tools Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x1021(){const _0x435ceb=['Tools\x20Menu','366468ezCxpO','24sBYNxn','38846vpMISE','default','5664792oHYqHR','object','18AigBUi','5186342qBpBcp','map','21gTmTGm','2250260eLwciX','1503115zAFXyb','4189116YfvdXJ'];a0_0x1021=function(){return _0x435ceb;};return a0_0x1021();}const a0_0x58d7fd=a0_0x48c4;(function(_0x48eb3c,_0x4bb31d){const _0x271718=a0_0x48c4,_0x34292f=_0x48eb3c();while(!![]){try{const _0x400d0e=-parseInt(_0x271718(0xd6))/0x1*(-parseInt(_0x271718(0xc9))/0x2)+parseInt(_0x271718(0xd0))/0x3*(-parseInt(_0x271718(0xd5))/0x4)+parseInt(_0x271718(0xd2))/0x5+parseInt(_0x271718(0xd3))/0x6+parseInt(_0x271718(0xce))/0x7+-parseInt(_0x271718(0xcb))/0x8+parseInt(_0x271718(0xcd))/0x9*(-parseInt(_0x271718(0xd1))/0xa);if(_0x400d0e===_0x4bb31d)break;else _0x34292f['push'](_0x34292f['shift']());}catch(_0x2ec1cc){_0x34292f['push'](_0x34292f['shift']());}}}(a0_0x1021,0x6337d));function a0_0x48c4(_0x1b2fe4,_0x11ef7b){_0x1b2fe4=_0x1b2fe4-0xc9;const _0x1021b7=a0_0x1021();let _0x48c475=_0x1021b7[_0x1b2fe4];return _0x48c475;}import*as a0_0x49819c from'../../features/tools/crm-snip.js';const sourcePlugin=a0_0x49819c[a0_0x58d7fd(0xca)]??a0_0x49819c,legacyCategory=a0_0x58d7fd(0xd4),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x58d7fd(0xcf)](_0x40390b=>_0x40390b&&typeof _0x40390b===a0_0x58d7fd(0xcc)?{..._0x40390b,'__legacyCategory':legacyCategory}:_0x40390b):sourcePlugin&&typeof sourcePlugin===a0_0x58d7fd(0xcc)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

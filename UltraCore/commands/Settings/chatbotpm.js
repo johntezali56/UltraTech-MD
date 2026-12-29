@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/settings/chatbotpm.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Settings Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x30e7(){const _0x4a3515=['isArray','119208hlxEzB','37713xgqcpB','894304EjsGRv','42616818pMqBEH','3644192HnyXNL','66BuGyXT','map','1820658fYhsrI','14kqkJMp','10ZlJpAS','6927710VsFFhU'];a0_0x30e7=function(){return _0x4a3515;};return a0_0x30e7();}const a0_0x226fe2=a0_0x1c90;(function(_0x2d5ab9,_0xe0091d){const _0x1fcfcb=a0_0x1c90,_0x39717b=_0x2d5ab9();while(!![]){try{const _0x48c24e=parseInt(_0x1fcfcb(0x142))/0x1*(-parseInt(_0x1fcfcb(0x13a))/0x2)+parseInt(_0x1fcfcb(0x141))/0x3+-parseInt(_0x1fcfcb(0x139))/0x4+-parseInt(_0x1fcfcb(0x13f))/0x5+-parseInt(_0x1fcfcb(0x13c))/0x6+-parseInt(_0x1fcfcb(0x13d))/0x7*(parseInt(_0x1fcfcb(0x137))/0x8)+parseInt(_0x1fcfcb(0x138))/0x9*(parseInt(_0x1fcfcb(0x13e))/0xa);if(_0x48c24e===_0xe0091d)break;else _0x39717b['push'](_0x39717b['shift']());}catch(_0x4b0a42){_0x39717b['push'](_0x39717b['shift']());}}}(a0_0x30e7,0xac8f0));import*as a0_0x31857c from'../../features/settings/chatbotpm.js';function a0_0x1c90(_0xace712,_0x585fb3){_0xace712=_0xace712-0x137;const _0x30e775=a0_0x30e7();let _0x1c9001=_0x30e775[_0xace712];return _0x1c9001;}const sourcePlugin=a0_0x31857c['default']??a0_0x31857c,legacyCategory='Settings\x20Menu',wrappedPlugin=Array[a0_0x226fe2(0x140)](sourcePlugin)?sourcePlugin[a0_0x226fe2(0x13b)](_0x51d815=>_0x51d815&&typeof _0x51d815==='object'?{..._0x51d815,'__legacyCategory':legacyCategory}:_0x51d815):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

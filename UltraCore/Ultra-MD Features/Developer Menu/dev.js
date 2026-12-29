@@ -1,8 +1,1 @@
-import devpanel from './devpanel.js';
-
-export default {
-    name: 'dev',
-    aliases: ['developer'],
-    description: 'Private UltraTech-MD developer dashboard',
-    run: async (context) => devpanel.run(context)
-};
+var a0_0x381224=a0_0x37d9;(function(_0x43144c,_0x55c862){var _0x2a52d7=a0_0x37d9,_0x805f24=_0x43144c();while(!![]){try{var _0x2d7476=parseInt(_0x2a52d7(0x159))/0x1*(-parseInt(_0x2a52d7(0x15d))/0x2)+parseInt(_0x2a52d7(0x161))/0x3+parseInt(_0x2a52d7(0x15e))/0x4+-parseInt(_0x2a52d7(0x157))/0x5+-parseInt(_0x2a52d7(0x160))/0x6+parseInt(_0x2a52d7(0x15c))/0x7*(parseInt(_0x2a52d7(0x15f))/0x8)+parseInt(_0x2a52d7(0x15b))/0x9;if(_0x2d7476===_0x55c862)break;else _0x805f24['push'](_0x805f24['shift']());}catch(_0x5e2aad){_0x805f24['push'](_0x805f24['shift']());}}}(a0_0x2140,0x1d75a));function a0_0x37d9(_0x5c88ac,_0x21358c){_0x5c88ac=_0x5c88ac-0x157;var _0x214072=a0_0x2140();var _0x37d9f8=_0x214072[_0x5c88ac];return _0x37d9f8;}import a0_0x50401b from'./devpanel.js';export default{'name':a0_0x381224(0x158),'aliases':[a0_0x381224(0x15a)],'description':a0_0x381224(0x162),'run':async _0x18fced=>a0_0x50401b['run'](_0x18fced)};function a0_0x2140(){var _0x431a54=['developer','2586258yiviGg','119QYkTAj','556IFySFx','780440mvVGjD','26360Sjypop','1400640GKwiGG','346869bgVcwt','Private\x20UltraTech-MD\x20developer\x20dashboard','514510DDkTIY','dev','709knjJbr'];a0_0x2140=function(){return _0x431a54;};return a0_0x2140();}

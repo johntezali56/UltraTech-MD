@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/group/promoteall.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Group Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x111d(){const _0xbca0a2=['map','7651380vXfjJo','10zDCPYg','4ZgPfNO','125711QkSyCf','3238501SJgtqp','4970934BjwLmk','object','424376vNwVKw','3372272aUrLfU','isArray','32778qwBqFM','90TjWKgN','9UbSOXK'];a0_0x111d=function(){return _0xbca0a2;};return a0_0x111d();}const a0_0x22f49a=a0_0x522b;(function(_0x1531b1,_0x17e261){const _0xc20235=a0_0x522b,_0xe43969=_0x1531b1();while(!![]){try{const _0x206765=parseInt(_0xc20235(0x164))/0x1*(parseInt(_0xc20235(0x163))/0x2)+-parseInt(_0xc20235(0x16d))/0x3*(-parseInt(_0xc20235(0x168))/0x4)+parseInt(_0xc20235(0x16c))/0x5*(-parseInt(_0xc20235(0x16b))/0x6)+parseInt(_0xc20235(0x165))/0x7+-parseInt(_0xc20235(0x169))/0x8+parseInt(_0xc20235(0x166))/0x9+parseInt(_0xc20235(0x162))/0xa*(-parseInt(_0xc20235(0x161))/0xb);if(_0x206765===_0x17e261)break;else _0xe43969['push'](_0xe43969['shift']());}catch(_0x355ba4){_0xe43969['push'](_0xe43969['shift']());}}}(a0_0x111d,0x5a249));import*as a0_0x281ac8 from'../../features/group/promoteall.js';function a0_0x522b(_0x4e1532,_0x1619d6){_0x4e1532=_0x4e1532-0x161;const _0x111d3d=a0_0x111d();let _0x522b2f=_0x111d3d[_0x4e1532];return _0x522b2f;}const sourcePlugin=a0_0x281ac8['default']??a0_0x281ac8,legacyCategory='Group\x20Menu',wrappedPlugin=Array[a0_0x22f49a(0x16a)](sourcePlugin)?sourcePlugin[a0_0x22f49a(0x16e)](_0x3099b5=>_0x3099b5&&typeof _0x3099b5===a0_0x22f49a(0x167)?{..._0x3099b5,'__legacyCategory':legacyCategory}:_0x3099b5):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

@@ -1,16 +1,1 @@
-import { developerGuard } from '../../libraries/developerAccess.js';
-import { sendInteractive } from '../../libraries/sendInteractive.js';
-
-export default async (context) => {
-    await developerGuard(context, async () => {
-        const { client, m } = context;
-        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
-        await sendInteractive(client, m, `╭─❏ 「 SHUTDOWN」
-│ 💀 UltraTech-MD going offline...
-│ Don't cry.
-╰───────────────
-> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
-        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
-        setTimeout(() => process.exit(0), 2000);
-    });
-};
+(function(_0x149cc8,_0x58dfbd){const _0x289b3a=a0_0x288f,_0x36ebd4=_0x149cc8();while(!![]){try{const _0x1030ff=parseInt(_0x289b3a(0xa9))/0x1+-parseInt(_0x289b3a(0xa5))/0x2+parseInt(_0x289b3a(0xae))/0x3*(parseInt(_0x289b3a(0xaf))/0x4)+-parseInt(_0x289b3a(0xa4))/0x5*(-parseInt(_0x289b3a(0xad))/0x6)+-parseInt(_0x289b3a(0xa8))/0x7+parseInt(_0x289b3a(0xb0))/0x8*(parseInt(_0x289b3a(0xac))/0x9)+-parseInt(_0x289b3a(0xaa))/0xa;if(_0x1030ff===_0x58dfbd)break;else _0x36ebd4['push'](_0x36ebd4['shift']());}catch(_0x26a41d){_0x36ebd4['push'](_0x36ebd4['shift']());}}}(a0_0x3182,0x647e1));import{developerGuard}from'../../libraries/developerAccess.js';function a0_0x288f(_0xa34996,_0x5bcbce){_0xa34996=_0xa34996-0xa4;const _0x3182d3=a0_0x3182();let _0x288f17=_0x3182d3[_0xa34996];return _0x288f17;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x41c920=>{await developerGuard(_0x41c920,async()=>{const _0x5e2412=a0_0x288f,{client:_0x3d215d,m:_0x2b8a8e}=_0x41c920;await _0x3d215d['sendMessage'](_0x2b8a8e[_0x5e2412(0xab)],{'react':{'text':'⌛','key':_0x2b8a8e['reactKey']}})[_0x5e2412(0xa6)](()=>{}),await sendInteractive(_0x3d215d,_0x2b8a8e,'╭─❏\x20「\x20SHUTDOWN」\x0a│\x20💀\x20UltraTech-MD\x20going\x20offline...\x0a│\x20Don\x27t\x20cry.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'),await _0x3d215d['sendMessage'](_0x2b8a8e[_0x5e2412(0xab)],{'react':{'text':'✅','key':_0x2b8a8e[_0x5e2412(0xa7)]}})['catch'](()=>{}),setTimeout(()=>process['exit'](0x0),0x7d0);});};function a0_0x3182(){const _0x41b2ad=['10303390kJfach','chat','892278tGyfTp','30woFOmY','3KhdQtn','2227228NFkBEz','16OSSBvx','336895OhKiFv','316502WSWbgU','catch','reactKey','1930481Zdkmdv','784004ZyCKTF'];a0_0x3182=function(){return _0x41b2ad;};return a0_0x3182();}

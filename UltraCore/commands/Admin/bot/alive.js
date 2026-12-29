@@ -1,9 +1,1 @@
-import * as sourceModule from "../../../features/general/alive.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Bot Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x40f9fe=a0_0x1e90;(function(_0x1bcc52,_0x29b224){const _0x1eb4b8=a0_0x1e90,_0x198acd=_0x1bcc52();while(!![]){try{const _0x36b898=parseInt(_0x1eb4b8(0xb6))/0x1+parseInt(_0x1eb4b8(0xaf))/0x2+-parseInt(_0x1eb4b8(0xb9))/0x3*(parseInt(_0x1eb4b8(0xae))/0x4)+parseInt(_0x1eb4b8(0xb3))/0x5*(parseInt(_0x1eb4b8(0xb4))/0x6)+-parseInt(_0x1eb4b8(0xad))/0x7+parseInt(_0x1eb4b8(0xac))/0x8*(parseInt(_0x1eb4b8(0xb7))/0x9)+parseInt(_0x1eb4b8(0xb5))/0xa*(parseInt(_0x1eb4b8(0xb8))/0xb);if(_0x36b898===_0x29b224)break;else _0x198acd['push'](_0x198acd['shift']());}catch(_0x45a010){_0x198acd['push'](_0x198acd['shift']());}}}(a0_0x5d5d,0xab088));function a0_0x1e90(_0x38b4b6,_0x4ef04a){_0x38b4b6=_0x38b4b6-0xac;const _0x5d5dd3=a0_0x5d5d();let _0x1e9040=_0x5d5dd3[_0x38b4b6];return _0x1e9040;}import*as a0_0x47dee9 from'../../../features/general/alive.js';const sourcePlugin=a0_0x47dee9[a0_0x40f9fe(0xbb)]??a0_0x47dee9,legacyCategory=a0_0x40f9fe(0xb1),wrappedPlugin=Array[a0_0x40f9fe(0xb2)](sourcePlugin)?sourcePlugin[a0_0x40f9fe(0xb0)](_0x44c913=>_0x44c913&&typeof _0x44c913===a0_0x40f9fe(0xba)?{..._0x44c913,'__legacyCategory':legacyCategory}:_0x44c913):sourcePlugin&&typeof sourcePlugin===a0_0x40f9fe(0xba)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x5d5d(){const _0x4af83f=['25kCAdpy','595974btqdGU','13450baNPvo','178287XufQHv','18KGWQSp','1903QatSSi','12PQSrxD','object','default','3216216LfmnjG','3835916WkpHem','1135276aeinfG','1344290JvQngJ','map','Bot\x20Menu','isArray'];a0_0x5d5d=function(){return _0x4af83f;};return a0_0x5d5d();}

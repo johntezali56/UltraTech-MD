@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/games/chess.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Games Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x1677(_0x17f3c5,_0x1c90fb){_0x17f3c5=_0x17f3c5-0xff;const _0x53f710=a0_0x53f7();let _0x16777b=_0x53f710[_0x17f3c5];return _0x16777b;}const a0_0x399b55=a0_0x1677;(function(_0x2cdf27,_0xf367b9){const _0x351fcd=a0_0x1677,_0x25ebaa=_0x2cdf27();while(!![]){try{const _0xb9a656=-parseInt(_0x351fcd(0x107))/0x1+parseInt(_0x351fcd(0x10a))/0x2*(-parseInt(_0x351fcd(0x10c))/0x3)+parseInt(_0x351fcd(0x108))/0x4*(-parseInt(_0x351fcd(0x105))/0x5)+parseInt(_0x351fcd(0x100))/0x6*(parseInt(_0x351fcd(0x104))/0x7)+parseInt(_0x351fcd(0xff))/0x8+-parseInt(_0x351fcd(0x102))/0x9+parseInt(_0x351fcd(0x10b))/0xa;if(_0xb9a656===_0xf367b9)break;else _0x25ebaa['push'](_0x25ebaa['shift']());}catch(_0x50be65){_0x25ebaa['push'](_0x25ebaa['shift']());}}}(a0_0x53f7,0x841bb));function a0_0x53f7(){const _0x5ab400=['default','6582699DnSzMA','object','273iumVLP','9530LNnQsp','Games\x20Menu','941384GnJpWz','1004WaSNsg','isArray','1833238FIqOzb','21570020iEYDhv','3ycZbqj','5881216koPfTf','110274FnrKjJ'];a0_0x53f7=function(){return _0x5ab400;};return a0_0x53f7();}import*as a0_0x40dca2 from'../../features/games/chess.js';const sourcePlugin=a0_0x40dca2[a0_0x399b55(0x101)]??a0_0x40dca2,legacyCategory=a0_0x399b55(0x106),wrappedPlugin=Array[a0_0x399b55(0x109)](sourcePlugin)?sourcePlugin['map'](_0x2e83cd=>_0x2e83cd&&typeof _0x2e83cd===a0_0x399b55(0x103)?{..._0x2e83cd,'__legacyCategory':legacyCategory}:_0x2e83cd):sourcePlugin&&typeof sourcePlugin===a0_0x399b55(0x103)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

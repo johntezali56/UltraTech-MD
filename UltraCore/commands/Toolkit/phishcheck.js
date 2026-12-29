@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/tools/phishcheck.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Tools Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x2b5ed1=a0_0x7fd4;(function(_0x26e4bd,_0x3509f8){const _0x4ba36b=a0_0x7fd4,_0x541438=_0x26e4bd();while(!![]){try{const _0x21f9f3=parseInt(_0x4ba36b(0x8c))/0x1*(-parseInt(_0x4ba36b(0x88))/0x2)+parseInt(_0x4ba36b(0x91))/0x3*(parseInt(_0x4ba36b(0x90))/0x4)+-parseInt(_0x4ba36b(0x8d))/0x5*(parseInt(_0x4ba36b(0x8f))/0x6)+-parseInt(_0x4ba36b(0x8e))/0x7+-parseInt(_0x4ba36b(0x8a))/0x8+-parseInt(_0x4ba36b(0x86))/0x9+-parseInt(_0x4ba36b(0x87))/0xa*(-parseInt(_0x4ba36b(0x85))/0xb);if(_0x21f9f3===_0x3509f8)break;else _0x541438['push'](_0x541438['shift']());}catch(_0x2d5c3e){_0x541438['push'](_0x541438['shift']());}}}(a0_0x3fa3,0x63d9f));import*as a0_0x29426a from'../../features/tools/phishcheck.js';function a0_0x7fd4(_0x399220,_0x2adec5){_0x399220=_0x399220-0x85;const _0x3fa398=a0_0x3fa3();let _0x7fd48c=_0x3fa398[_0x399220];return _0x7fd48c;}const sourcePlugin=a0_0x29426a['default']??a0_0x29426a,legacyCategory='Tools\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x2b5ed1(0x89)](_0x56fe21=>_0x56fe21&&typeof _0x56fe21==='object'?{..._0x56fe21,'__legacyCategory':legacyCategory}:_0x56fe21):sourcePlugin&&typeof sourcePlugin===a0_0x2b5ed1(0x8b)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x3fa3(){const _0x14af52=['164000qWbXeM','object','6313IvkYaE','215VOeoyc','3086755CkjeQK','77574myeYmy','3064544ENGNza','3ZkYnjc','136862DopoFG','5569803biTRQc','1160Wgtzsc','52maNNxg','map'];a0_0x3fa3=function(){return _0x14af52;};return a0_0x3fa3();}

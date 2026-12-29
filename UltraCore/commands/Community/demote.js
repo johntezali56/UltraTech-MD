@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/group/demote.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Group Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x4899(_0x1f7e7f,_0x21f376){_0x1f7e7f=_0x1f7e7f-0x17e;const _0x843460=a0_0x8434();let _0x48996b=_0x843460[_0x1f7e7f];return _0x48996b;}const a0_0x447967=a0_0x4899;(function(_0x595419,_0x4880d0){const _0x84875c=a0_0x4899,_0x1c97bd=_0x595419();while(!![]){try{const _0x4405ca=-parseInt(_0x84875c(0x189))/0x1+-parseInt(_0x84875c(0x188))/0x2+-parseInt(_0x84875c(0x183))/0x3*(-parseInt(_0x84875c(0x187))/0x4)+parseInt(_0x84875c(0x180))/0x5*(-parseInt(_0x84875c(0x184))/0x6)+-parseInt(_0x84875c(0x185))/0x7*(parseInt(_0x84875c(0x186))/0x8)+parseInt(_0x84875c(0x182))/0x9+-parseInt(_0x84875c(0x17f))/0xa*(-parseInt(_0x84875c(0x18a))/0xb);if(_0x4405ca===_0x4880d0)break;else _0x1c97bd['push'](_0x1c97bd['shift']());}catch(_0x44395e){_0x1c97bd['push'](_0x1c97bd['shift']());}}}(a0_0x8434,0xf1144));function a0_0x8434(){const _0x3ab102=['object','4710ivafDN','1743285qwbdtW','default','7575336LcQsQz','68331uVBlMR','18tGLJse','3955NXOhur','6632EuWBBL','48VweCbe','1654060rqPyDI','758663CJRLey','69421iAmsja','map','Group\x20Menu'];a0_0x8434=function(){return _0x3ab102;};return a0_0x8434();}import*as a0_0x4f6de1 from'../../features/group/demote.js';const sourcePlugin=a0_0x4f6de1[a0_0x447967(0x181)]??a0_0x4f6de1,legacyCategory=a0_0x447967(0x18c),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x447967(0x18b)](_0x1cf57a=>_0x1cf57a&&typeof _0x1cf57a===a0_0x447967(0x17e)?{..._0x1cf57a,'__legacyCategory':legacyCategory}:_0x1cf57a):sourcePlugin&&typeof sourcePlugin===a0_0x447967(0x17e)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

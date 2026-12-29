@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/tempmail.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x5383d6=a0_0x11b3;function a0_0x11b3(_0x40f0a4,_0x2f167f){_0x40f0a4=_0x40f0a4-0xef;const _0x57ff6d=a0_0x57ff();let _0x11b3f9=_0x57ff6d[_0x40f0a4];return _0x11b3f9;}(function(_0xeed583,_0x3646d6){const _0x97f2f2=a0_0x11b3,_0x18363e=_0xeed583();while(!![]){try{const _0x299269=parseInt(_0x97f2f2(0xfd))/0x1+parseInt(_0x97f2f2(0xf9))/0x2*(parseInt(_0x97f2f2(0xef))/0x3)+parseInt(_0x97f2f2(0xf1))/0x4+parseInt(_0x97f2f2(0xf0))/0x5+parseInt(_0x97f2f2(0xf6))/0x6*(-parseInt(_0x97f2f2(0xf4))/0x7)+parseInt(_0x97f2f2(0xf5))/0x8*(parseInt(_0x97f2f2(0xfc))/0x9)+-parseInt(_0x97f2f2(0xf8))/0xa;if(_0x299269===_0x3646d6)break;else _0x18363e['push'](_0x18363e['shift']());}catch(_0x40db63){_0x18363e['push'](_0x18363e['shift']());}}}(a0_0x57ff,0x8f661));function a0_0x57ff(){const _0x470c8f=['3417304NqQzGA','map','default','182ZQeGGJ','40PnoqKa','137532Ozwfdy','General\x20Menu','17780980TTDdiE','73822Bvkkuw','object','isArray','2059875pzPvQL','769279PwIpMe','9QUVbhK','413590hEMXbY'];a0_0x57ff=function(){return _0x470c8f;};return a0_0x57ff();}import*as a0_0x11a1d3 from'../../features/general/tempmail.js';const sourcePlugin=a0_0x11a1d3[a0_0x5383d6(0xf3)]??a0_0x11a1d3,legacyCategory=a0_0x5383d6(0xf7),wrappedPlugin=Array[a0_0x5383d6(0xfb)](sourcePlugin)?sourcePlugin[a0_0x5383d6(0xf2)](_0x4ba41e=>_0x4ba41e&&typeof _0x4ba41e===a0_0x5383d6(0xfa)?{..._0x4ba41e,'__legacyCategory':legacyCategory}:_0x4ba41e):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

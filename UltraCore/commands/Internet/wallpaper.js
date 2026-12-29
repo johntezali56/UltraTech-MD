@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/search/wallpaper.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Search Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x5f468b=a0_0x1382;(function(_0x56b904,_0x404fa5){const _0x34b669=a0_0x1382,_0x33b6bb=_0x56b904();while(!![]){try{const _0x3da03b=parseInt(_0x34b669(0x96))/0x1+parseInt(_0x34b669(0x9a))/0x2*(-parseInt(_0x34b669(0x98))/0x3)+parseInt(_0x34b669(0x99))/0x4+-parseInt(_0x34b669(0x97))/0x5+-parseInt(_0x34b669(0xa1))/0x6*(parseInt(_0x34b669(0xa3))/0x7)+-parseInt(_0x34b669(0xa0))/0x8*(-parseInt(_0x34b669(0x9b))/0x9)+parseInt(_0x34b669(0x9e))/0xa*(-parseInt(_0x34b669(0x9d))/0xb);if(_0x3da03b===_0x404fa5)break;else _0x33b6bb['push'](_0x33b6bb['shift']());}catch(_0x535efb){_0x33b6bb['push'](_0x33b6bb['shift']());}}}(a0_0x2292,0xc35ae));import*as a0_0x2d228b from'../../features/search/wallpaper.js';function a0_0x2292(){const _0x18eacf=['655992GPoSyv','Search\x20Menu','16996881ByrwUo','10jppynw','map','152UbLozU','24ReVdhW','object','312739GfjQdq','1153179UOjefe','4565325ahIquL','221211JWKzOe','4481112WaXUWu','6mLEHFA'];a0_0x2292=function(){return _0x18eacf;};return a0_0x2292();}function a0_0x1382(_0x2774c8,_0x199c3c){_0x2774c8=_0x2774c8-0x96;const _0x229251=a0_0x2292();let _0x1382ca=_0x229251[_0x2774c8];return _0x1382ca;}const sourcePlugin=a0_0x2d228b['default']??a0_0x2d228b,legacyCategory=a0_0x5f468b(0x9c),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x5f468b(0x9f)](_0x58e50e=>_0x58e50e&&typeof _0x58e50e===a0_0x5f468b(0xa2)?{..._0x58e50e,'__legacyCategory':legacyCategory}:_0x58e50e):sourcePlugin&&typeof sourcePlugin===a0_0x5f468b(0xa2)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

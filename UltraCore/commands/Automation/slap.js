@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/reactions/slap.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Reactions Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x59d8(_0x415750,_0x56150a){_0x415750=_0x415750-0x1b6;const _0x353536=a0_0x3535();let _0x59d839=_0x353536[_0x415750];return _0x59d839;}const a0_0x1c9487=a0_0x59d8;(function(_0x1d3439,_0x100227){const _0xb8bae1=a0_0x59d8,_0x2d38d0=_0x1d3439();while(!![]){try{const _0x8fc51a=-parseInt(_0xb8bae1(0x1bb))/0x1+-parseInt(_0xb8bae1(0x1c1))/0x2*(-parseInt(_0xb8bae1(0x1c2))/0x3)+parseInt(_0xb8bae1(0x1b9))/0x4+parseInt(_0xb8bae1(0x1b7))/0x5+parseInt(_0xb8bae1(0x1c0))/0x6+-parseInt(_0xb8bae1(0x1be))/0x7*(parseInt(_0xb8bae1(0x1ba))/0x8)+-parseInt(_0xb8bae1(0x1bf))/0x9*(parseInt(_0xb8bae1(0x1bd))/0xa);if(_0x8fc51a===_0x100227)break;else _0x2d38d0['push'](_0x2d38d0['shift']());}catch(_0x952aad){_0x2d38d0['push'](_0x2d38d0['shift']());}}}(a0_0x3535,0xf097f));import*as a0_0x4ef958 from'../../features/reactions/slap.js';const sourcePlugin=a0_0x4ef958[a0_0x1c9487(0x1bc)]??a0_0x4ef958,legacyCategory='Reactions\x20Menu',wrappedPlugin=Array[a0_0x1c9487(0x1b6)](sourcePlugin)?sourcePlugin['map'](_0x1f8242=>_0x1f8242&&typeof _0x1f8242===a0_0x1c9487(0x1b8)?{..._0x1f8242,'__legacyCategory':legacyCategory}:_0x1f8242):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x3535(){const _0x1bbd49=['1506399BqVybJ','default','240ozHMfH','9266971KQyysa','290817xGLLwW','11552148ahedjN','1049132fMnVkD','3csOHDb','isArray','8769745IIzmTI','object','1549448EcWEKE','8rLmVfE'];a0_0x3535=function(){return _0x1bbd49;};return a0_0x3535();}

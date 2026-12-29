@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/developer/encrypt.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Developer Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x3768(_0xd1f366,_0x2d03ce){_0xd1f366=_0xd1f366-0x14b;const _0x412641=a0_0x4126();let _0x3768c7=_0x412641[_0xd1f366];return _0x3768c7;}const a0_0xa85a15=a0_0x3768;(function(_0x7ea05d,_0x3f3994){const _0x3ea08e=a0_0x3768,_0x4ae9eb=_0x7ea05d();while(!![]){try{const _0x2586de=parseInt(_0x3ea08e(0x151))/0x1+-parseInt(_0x3ea08e(0x14c))/0x2+-parseInt(_0x3ea08e(0x153))/0x3*(parseInt(_0x3ea08e(0x157))/0x4)+-parseInt(_0x3ea08e(0x14e))/0x5*(parseInt(_0x3ea08e(0x154))/0x6)+parseInt(_0x3ea08e(0x150))/0x7*(parseInt(_0x3ea08e(0x156))/0x8)+parseInt(_0x3ea08e(0x155))/0x9*(-parseInt(_0x3ea08e(0x152))/0xa)+parseInt(_0x3ea08e(0x14f))/0xb;if(_0x2586de===_0x3f3994)break;else _0x4ae9eb['push'](_0x4ae9eb['shift']());}catch(_0x557025){_0x4ae9eb['push'](_0x4ae9eb['shift']());}}}(a0_0x4126,0xeed9c));import*as a0_0x4c60df from'../../features/developer/encrypt.js';const sourcePlugin=a0_0x4c60df['default']??a0_0x4c60df,legacyCategory=a0_0xa85a15(0x158),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0xa85a15(0x14b)](_0x2b278d=>_0x2b278d&&typeof _0x2b278d===a0_0xa85a15(0x14d)?{..._0x2b278d,'__legacyCategory':legacyCategory}:_0x2b278d):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x4126(){const _0x7938d4=['1009284YTeUQp','928100XYSzyj','168303LMNeJQ','21426SpgKDj','36Egoxbu','66088DhnXae','68JHymOp','Developer\x20Menu','map','271712GKipBE','object','2570rtesHc','16381640bOYFQZ','1505QXrbkG'];a0_0x4126=function(){return _0x7938d4;};return a0_0x4126();}

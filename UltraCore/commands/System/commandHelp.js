@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/commandHelp.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x21af2d=a0_0x36ff;(function(_0x365c70,_0x5a3387){const _0x4779c6=a0_0x36ff,_0x4071f5=_0x365c70();while(!![]){try{const _0x193da6=parseInt(_0x4779c6(0x17a))/0x1*(-parseInt(_0x4779c6(0x173))/0x2)+parseInt(_0x4779c6(0x16f))/0x3+parseInt(_0x4779c6(0x172))/0x4*(-parseInt(_0x4779c6(0x171))/0x5)+-parseInt(_0x4779c6(0x16e))/0x6*(-parseInt(_0x4779c6(0x176))/0x7)+parseInt(_0x4779c6(0x170))/0x8+-parseInt(_0x4779c6(0x179))/0x9*(parseInt(_0x4779c6(0x175))/0xa)+parseInt(_0x4779c6(0x177))/0xb*(-parseInt(_0x4779c6(0x178))/0xc);if(_0x193da6===_0x5a3387)break;else _0x4071f5['push'](_0x4071f5['shift']());}catch(_0x3cbc7a){_0x4071f5['push'](_0x4071f5['shift']());}}}(a0_0x5a2d,0x1c68a));import*as a0_0x598744 from'../../features/general/commandHelp.js';const sourcePlugin=a0_0x598744[a0_0x21af2d(0x16d)]??a0_0x598744,legacyCategory='General\x20Menu',wrappedPlugin=Array[a0_0x21af2d(0x174)](sourcePlugin)?sourcePlugin[a0_0x21af2d(0x16c)](_0x188c29=>_0x188c29&&typeof _0x188c29===a0_0x21af2d(0x16b)?{..._0x188c29,'__legacyCategory':legacyCategory}:_0x188c29):sourcePlugin&&typeof sourcePlugin===a0_0x21af2d(0x16b)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x5a2d(){const _0x258992=['object','map','default','390BqICFV','32172miYUIG','1413752WIDkIV','55VwwVft','18332aRYTOC','478YLRHUS','isArray','310UePFXy','7525Gcfgyq','231iOAYUR','37224ZibiHW','297rDGvbs','102phaszt'];a0_0x5a2d=function(){return _0x258992;};return a0_0x5a2d();}function a0_0x36ff(_0x37589c,_0x5f3f6b){_0x37589c=_0x37589c-0x16b;const _0x5a2d4f=a0_0x5a2d();let _0x36ff15=_0x5a2d4f[_0x37589c];return _0x36ff15;}export default wrappedPlugin;

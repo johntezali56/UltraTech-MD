@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/developer/cw.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Developer Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x2a8693=a0_0xb5c5;(function(_0x185c2b,_0x2b45b0){const _0x12357b=a0_0xb5c5,_0x5192d3=_0x185c2b();while(!![]){try{const _0x50923c=parseInt(_0x12357b(0xfc))/0x1*(-parseInt(_0x12357b(0xfa))/0x2)+-parseInt(_0x12357b(0xfd))/0x3+parseInt(_0x12357b(0xfb))/0x4*(-parseInt(_0x12357b(0xf8))/0x5)+parseInt(_0x12357b(0x102))/0x6*(-parseInt(_0x12357b(0x101))/0x7)+parseInt(_0x12357b(0xf9))/0x8+parseInt(_0x12357b(0x103))/0x9+parseInt(_0x12357b(0xfe))/0xa;if(_0x50923c===_0x2b45b0)break;else _0x5192d3['push'](_0x5192d3['shift']());}catch(_0x3d8321){_0x5192d3['push'](_0x5192d3['shift']());}}}(a0_0x49a9,0x95308));function a0_0x49a9(){const _0x4da064=['2575641DLjytK','27587710ycrXAM','Developer\x20Menu','map','3964541UWCbCU','12zBtoNL','9247581YXRnGK','object','default','isArray','10EhkILk','8122440eYDkrK','226178rpFPNK','2136684dARKLu','10Riqvhk'];a0_0x49a9=function(){return _0x4da064;};return a0_0x49a9();}import*as a0_0x24f486 from'../../features/developer/cw.js';const sourcePlugin=a0_0x24f486[a0_0x2a8693(0x105)]??a0_0x24f486,legacyCategory=a0_0x2a8693(0xff),wrappedPlugin=Array[a0_0x2a8693(0x106)](sourcePlugin)?sourcePlugin[a0_0x2a8693(0x100)](_0x3162d4=>_0x3162d4&&typeof _0x3162d4===a0_0x2a8693(0x104)?{..._0x3162d4,'__legacyCategory':legacyCategory}:_0x3162d4):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0xb5c5(_0x45764f,_0x4c25a1){_0x45764f=_0x45764f-0xf8;const _0x49a924=a0_0x49a9();let _0xb5c5c=_0x49a924[_0x45764f];return _0xb5c5c;}export default wrappedPlugin;

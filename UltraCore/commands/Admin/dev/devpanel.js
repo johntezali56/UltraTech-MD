@@ -1,9 +1,1 @@
-import * as sourceModule from "../../../features/developer/devpanel.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Developer Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x588c(_0x1448d9,_0x8cade9){_0x1448d9=_0x1448d9-0xc9;const _0x18277d=a0_0x1827();let _0x588c5c=_0x18277d[_0x1448d9];return _0x588c5c;}const a0_0x1838a4=a0_0x588c;(function(_0x257d51,_0x5670ec){const _0x24e48f=a0_0x588c,_0x8998ad=_0x257d51();while(!![]){try{const _0x466c25=-parseInt(_0x24e48f(0xcf))/0x1*(-parseInt(_0x24e48f(0xc9))/0x2)+-parseInt(_0x24e48f(0xcc))/0x3+-parseInt(_0x24e48f(0xd5))/0x4+-parseInt(_0x24e48f(0xcd))/0x5+parseInt(_0x24e48f(0xce))/0x6+-parseInt(_0x24e48f(0xd2))/0x7*(parseInt(_0x24e48f(0xd4))/0x8)+parseInt(_0x24e48f(0xd0))/0x9*(parseInt(_0x24e48f(0xd3))/0xa);if(_0x466c25===_0x5670ec)break;else _0x8998ad['push'](_0x8998ad['shift']());}catch(_0x24a284){_0x8998ad['push'](_0x8998ad['shift']());}}}(a0_0x1827,0xea920));import*as a0_0x342f95 from'../../../features/developer/devpanel.js';const sourcePlugin=a0_0x342f95[a0_0x1838a4(0xd1)]??a0_0x342f95,legacyCategory=a0_0x1838a4(0xca),wrappedPlugin=Array[a0_0x1838a4(0xcb)](sourcePlugin)?sourcePlugin['map'](_0x2b0d97=>_0x2b0d97&&typeof _0x2b0d97==='object'?{..._0x2b0d97,'__legacyCategory':legacyCategory}:_0x2b0d97):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x1827(){const _0x505876=['134370WniWCm','8Aifbxn','4344256hMfnYh','1301756LNLGFe','Developer\x20Menu','isArray','4470657QkFnXL','8721915xuIiCs','5930004XvVkjD','2jvxKZS','3105MPfJAq','default','11510723GCzvAK'];a0_0x1827=function(){return _0x505876;};return a0_0x1827();}export default wrappedPlugin;

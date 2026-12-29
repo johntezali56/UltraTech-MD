@@ -1,9 +1,1 @@
-import * as sourceModule from "../../../features/general/uptime.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Bot Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x276493=a0_0x4e4c;(function(_0x4988b2,_0x2ba0c1){const _0x5390ca=a0_0x4e4c,_0x3f25fd=_0x4988b2();while(!![]){try{const _0x56ef56=-parseInt(_0x5390ca(0x1c4))/0x1*(parseInt(_0x5390ca(0x1b9))/0x2)+parseInt(_0x5390ca(0x1b7))/0x3*(parseInt(_0x5390ca(0x1bf))/0x4)+parseInt(_0x5390ca(0x1be))/0x5*(-parseInt(_0x5390ca(0x1b6))/0x6)+parseInt(_0x5390ca(0x1bc))/0x7+parseInt(_0x5390ca(0x1ba))/0x8+parseInt(_0x5390ca(0x1c2))/0x9*(-parseInt(_0x5390ca(0x1b8))/0xa)+-parseInt(_0x5390ca(0x1c1))/0xb*(-parseInt(_0x5390ca(0x1c3))/0xc);if(_0x56ef56===_0x2ba0c1)break;else _0x3f25fd['push'](_0x3f25fd['shift']());}catch(_0x3e5be2){_0x3f25fd['push'](_0x3f25fd['shift']());}}}(a0_0x2b45,0x31e48));function a0_0x4e4c(_0x1889df,_0x5b568f){_0x1889df=_0x1889df-0x1b6;const _0x2b454f=a0_0x2b45();let _0x4e4c44=_0x2b454f[_0x1889df];return _0x4e4c44;}import*as a0_0x300a4b from'../../../features/general/uptime.js';const sourcePlugin=a0_0x300a4b['default']??a0_0x300a4b,legacyCategory='Bot\x20Menu',wrappedPlugin=Array[a0_0x276493(0x1c0)](sourcePlugin)?sourcePlugin[a0_0x276493(0x1bd)](_0x51f53b=>_0x51f53b&&typeof _0x51f53b===a0_0x276493(0x1bb)?{..._0x51f53b,'__legacyCategory':legacyCategory}:_0x51f53b):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x2b45(){const _0x1f7ceb=['map','5hJudSF','616284eTrtuM','isArray','653829ifeOcI','1523763oPVazv','12PyhLhF','3389xfmerU','1901058GLdwUI','3nAoRfr','10ZzjMlS','32tjYdgi','1106872TumeeB','object','2750055sXdgXC'];a0_0x2b45=function(){return _0x1f7ceb;};return a0_0x2b45();}

@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/settings/startmessage.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Settings Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x9c8c(_0x460742,_0x16ec7a){_0x460742=_0x460742-0xbb;const _0x4de367=a0_0x4de3();let _0x9c8c5e=_0x4de367[_0x460742];return _0x9c8c5e;}const a0_0x55210a=a0_0x9c8c;(function(_0x5ab5b4,_0xcfc78f){const _0x3497e1=a0_0x9c8c,_0x2383c1=_0x5ab5b4();while(!![]){try{const _0x7f1e72=-parseInt(_0x3497e1(0xc1))/0x1+parseInt(_0x3497e1(0xbc))/0x2+-parseInt(_0x3497e1(0xc6))/0x3+parseInt(_0x3497e1(0xc2))/0x4*(parseInt(_0x3497e1(0xbb))/0x5)+parseInt(_0x3497e1(0xc4))/0x6*(parseInt(_0x3497e1(0xbe))/0x7)+parseInt(_0x3497e1(0xbf))/0x8*(-parseInt(_0x3497e1(0xc5))/0x9)+-parseInt(_0x3497e1(0xc7))/0xa*(-parseInt(_0x3497e1(0xc0))/0xb);if(_0x7f1e72===_0xcfc78f)break;else _0x2383c1['push'](_0x2383c1['shift']());}catch(_0x4380cb){_0x2383c1['push'](_0x2383c1['shift']());}}}(a0_0x4de3,0x31ade));import*as a0_0x2e41b6 from'../../features/settings/startmessage.js';const sourcePlugin=a0_0x2e41b6[a0_0x55210a(0xc8)]??a0_0x2e41b6,legacyCategory='Settings\x20Menu',wrappedPlugin=Array[a0_0x55210a(0xbd)](sourcePlugin)?sourcePlugin['map'](_0x8ced75=>_0x8ced75&&typeof _0x8ced75===a0_0x55210a(0xc3)?{..._0x8ced75,'__legacyCategory':legacyCategory}:_0x8ced75):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x4de3(){const _0x15c392=['335ooXVVE','191694dAbguy','isArray','228781FjOEQL','4640RWbZnK','413105ZpuwAn','386999KerWfN','21380pkpbpp','object','66DCMuov','6147AgSwwJ','269205VMPYgb','70UJGnuO','default'];a0_0x4de3=function(){return _0x15c392;};return a0_0x4de3();}

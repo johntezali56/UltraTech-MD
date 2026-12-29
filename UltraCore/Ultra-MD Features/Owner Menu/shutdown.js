@@ -1,16 +1,1 @@
-import { developerGuard } from '../../libraries/developerAccess.js';
-import { sendInteractive } from '../../libraries/sendInteractive.js';
-
-export default async (context) => {
-    await developerGuard(context, async () => {
-        const { client, m } = context;
-        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
-        await sendInteractive(client, m, `╭─❏ 「 SHUTDOWN」
-│ 💀 UltraTech-MD going offline...
-│ Don't cry.
-╰───────────────
-> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
-        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
-        setTimeout(() => process.exit(0), 2000);
-    });
-};
+(function(_0xa9bc78,_0x1e52bc){const _0x56a5a2=a0_0x50cb,_0x46ed51=_0xa9bc78();while(!![]){try{const _0x117ed7=-parseInt(_0x56a5a2(0x197))/0x1*(-parseInt(_0x56a5a2(0x18b))/0x2)+parseInt(_0x56a5a2(0x190))/0x3*(parseInt(_0x56a5a2(0x191))/0x4)+-parseInt(_0x56a5a2(0x195))/0x5*(parseInt(_0x56a5a2(0x188))/0x6)+parseInt(_0x56a5a2(0x18a))/0x7*(parseInt(_0x56a5a2(0x193))/0x8)+-parseInt(_0x56a5a2(0x196))/0x9+parseInt(_0x56a5a2(0x18f))/0xa+parseInt(_0x56a5a2(0x192))/0xb*(-parseInt(_0x56a5a2(0x18d))/0xc);if(_0x117ed7===_0x1e52bc)break;else _0x46ed51['push'](_0x46ed51['shift']());}catch(_0x1f9388){_0x46ed51['push'](_0x46ed51['shift']());}}}(a0_0xb2aa,0xca894));function a0_0xb2aa(){const _0x384911=['sendMessage','50645ZwgPyU','1076678IVMcHM','catch','12ThIhxD','chat','8224930fGurxO','33YazeqA','116008jzqhwx','4179967QRKqRM','392vztLpw','reactKey','215ualsvs','10973205LhVyrB','2YAmrkT','exit','20076jnBVwV'];a0_0xb2aa=function(){return _0x384911;};return a0_0xb2aa();}function a0_0x50cb(_0x5d1c07,_0x2eca42){_0x5d1c07=_0x5d1c07-0x187;const _0xb2aa60=a0_0xb2aa();let _0x50cb0e=_0xb2aa60[_0x5d1c07];return _0x50cb0e;}import{developerGuard}from'../../libraries/developerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x5697b4=>{await developerGuard(_0x5697b4,async()=>{const _0x3bc2a1=a0_0x50cb,{client:_0x44b5c2,m:_0x5cf228}=_0x5697b4;await _0x44b5c2[_0x3bc2a1(0x189)](_0x5cf228[_0x3bc2a1(0x18e)],{'react':{'text':'⌛','key':_0x5cf228[_0x3bc2a1(0x194)]}})[_0x3bc2a1(0x18c)](()=>{}),await sendInteractive(_0x44b5c2,_0x5cf228,'╭─❏\x20「\x20SHUTDOWN」\x0a│\x20💀\x20UltraTech-MD\x20going\x20offline...\x0a│\x20Don\x27t\x20cry.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'),await _0x44b5c2['sendMessage'](_0x5cf228[_0x3bc2a1(0x18e)],{'react':{'text':'✅','key':_0x5cf228[_0x3bc2a1(0x194)]}})['catch'](()=>{}),setTimeout(()=>process[_0x3bc2a1(0x187)](0x0),0x7d0);});};

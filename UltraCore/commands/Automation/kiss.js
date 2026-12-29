@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/reactions/kiss.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Reactions Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x52a4ed=a0_0x553c;function a0_0x553c(_0x2d36b8,_0x2f86dc){_0x2d36b8=_0x2d36b8-0x191;const _0x293671=a0_0x2936();let _0x553c18=_0x293671[_0x2d36b8];return _0x553c18;}(function(_0x3eea14,_0x2425b4){const _0x16ce9a=a0_0x553c,_0x5273d5=_0x3eea14();while(!![]){try{const _0x325a2b=parseInt(_0x16ce9a(0x194))/0x1+-parseInt(_0x16ce9a(0x19c))/0x2+-parseInt(_0x16ce9a(0x191))/0x3+-parseInt(_0x16ce9a(0x193))/0x4*(parseInt(_0x16ce9a(0x197))/0x5)+parseInt(_0x16ce9a(0x195))/0x6+-parseInt(_0x16ce9a(0x199))/0x7*(-parseInt(_0x16ce9a(0x19b))/0x8)+parseInt(_0x16ce9a(0x19a))/0x9*(parseInt(_0x16ce9a(0x196))/0xa);if(_0x325a2b===_0x2425b4)break;else _0x5273d5['push'](_0x5273d5['shift']());}catch(_0x48b2f4){_0x5273d5['push'](_0x5273d5['shift']());}}}(a0_0x2936,0xadd96));import*as a0_0x175ded from'../../features/reactions/kiss.js';const sourcePlugin=a0_0x175ded['default']??a0_0x175ded,legacyCategory=a0_0x52a4ed(0x198),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x52a4ed(0x19d)](_0x17448a=>_0x17448a&&typeof _0x17448a===a0_0x52a4ed(0x192)?{..._0x17448a,'__legacyCategory':legacyCategory}:_0x17448a):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x2936(){const _0xbcc377=['object','8020YeReet','1286402QYGFzI','2171580LPWreC','8763100eeEzQQ','2835YMpSYr','Reactions\x20Menu','3618776zNKdwx','9ILTQhK','16FCFKDS','2352860cAyQkM','map','1599681ncibmS'];a0_0x2936=function(){return _0xbcc377;};return a0_0x2936();}export default wrappedPlugin;

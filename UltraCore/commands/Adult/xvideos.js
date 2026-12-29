@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/adult/xvideos.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Adult Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x4d1d(_0x2e1f97,_0x4a18ab){_0x2e1f97=_0x2e1f97-0x175;const _0x480353=a0_0x4803();let _0x4d1ddb=_0x480353[_0x2e1f97];return _0x4d1ddb;}const a0_0x466f5a=a0_0x4d1d;(function(_0xfc9cbd,_0x54f2c7){const _0x2a025c=a0_0x4d1d,_0x2d1f71=_0xfc9cbd();while(!![]){try{const _0x1bdeae=parseInt(_0x2a025c(0x176))/0x1+-parseInt(_0x2a025c(0x17e))/0x2*(parseInt(_0x2a025c(0x182))/0x3)+parseInt(_0x2a025c(0x180))/0x4+-parseInt(_0x2a025c(0x181))/0x5+-parseInt(_0x2a025c(0x179))/0x6+-parseInt(_0x2a025c(0x17d))/0x7*(-parseInt(_0x2a025c(0x178))/0x8)+parseInt(_0x2a025c(0x17a))/0x9*(parseInt(_0x2a025c(0x177))/0xa);if(_0x1bdeae===_0x54f2c7)break;else _0x2d1f71['push'](_0x2d1f71['shift']());}catch(_0xb473cc){_0x2d1f71['push'](_0x2d1f71['shift']());}}}(a0_0x4803,0x2c700));import*as a0_0x5b6af7 from'../../features/adult/xvideos.js';const sourcePlugin=a0_0x5b6af7[a0_0x466f5a(0x17c)]??a0_0x5b6af7,legacyCategory=a0_0x466f5a(0x175),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x466f5a(0x17b)](_0x413ca3=>_0x413ca3&&typeof _0x413ca3===a0_0x466f5a(0x17f)?{..._0x413ca3,'__legacyCategory':legacyCategory}:_0x413ca3):sourcePlugin&&typeof sourcePlugin===a0_0x466f5a(0x17f)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x4803(){const _0x3a4581=['29592KpGDgn','91130SsgsbQ','1568088FLGBuh','1170954XNiYIA','270BVncDv','map','default','7khPRWY','6Baeyxi','object','601932dKxTqY','283380APdTyo','215625zeeTLy','Adult\x20Menu'];a0_0x4803=function(){return _0x3a4581;};return a0_0x4803();}

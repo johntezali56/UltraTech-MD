@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/anime/waifu.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Anime Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x2e17af=a0_0x4e54;(function(_0x8007e0,_0x2c9641){const _0xc16b97=a0_0x4e54,_0x385157=_0x8007e0();while(!![]){try{const _0x2b49ee=-parseInt(_0xc16b97(0x73))/0x1+-parseInt(_0xc16b97(0x6e))/0x2+-parseInt(_0xc16b97(0x6b))/0x3*(-parseInt(_0xc16b97(0x6f))/0x4)+parseInt(_0xc16b97(0x6a))/0x5+-parseInt(_0xc16b97(0x6d))/0x6*(-parseInt(_0xc16b97(0x72))/0x7)+parseInt(_0xc16b97(0x68))/0x8+parseInt(_0xc16b97(0x67))/0x9*(-parseInt(_0xc16b97(0x71))/0xa);if(_0x2b49ee===_0x2c9641)break;else _0x385157['push'](_0x385157['shift']());}catch(_0xbc780c){_0x385157['push'](_0x385157['shift']());}}}(a0_0x40a5,0xd3965));import*as a0_0x3d5208 from'../../features/anime/waifu.js';const sourcePlugin=a0_0x3d5208[a0_0x2e17af(0x70)]??a0_0x3d5208,legacyCategory='Anime\x20Menu',wrappedPlugin=Array[a0_0x2e17af(0x69)](sourcePlugin)?sourcePlugin[a0_0x2e17af(0x6c)](_0x273bfd=>_0x273bfd&&typeof _0x273bfd===a0_0x2e17af(0x74)?{..._0x273bfd,'__legacyCategory':legacyCategory}:_0x273bfd):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x4e54(_0x6e9588,_0x3155c9){_0x6e9588=_0x6e9588-0x67;const _0x40a564=a0_0x40a5();let _0x4e54b9=_0x40a564[_0x6e9588];return _0x4e54b9;}function a0_0x40a5(){const _0x3e76d3=['662090vZqIoy','object','87831jVArHY','13606136ZcnyZI','isArray','437490jyzJbf','3969HSlWYH','map','1606344dThmIb','3083064etcmdF','4896DdOatg','default','620eXMhjG','7ZyxWkj'];a0_0x40a5=function(){return _0x3e76d3;};return a0_0x40a5();}export default wrappedPlugin;

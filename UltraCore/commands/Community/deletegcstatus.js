@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/group/deletegcstatus.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Group Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x3bec(){const _0x21ff57=['14610kduJMk','181053anMttv','17824WDhqtt','Group\x20Menu','815364sfmUIL','object','1993970yfEukp','map','2529IAEXKq','806430BPyGHg','8JJFDHK','1748470EMttpN','2107dhbfOV'];a0_0x3bec=function(){return _0x21ff57;};return a0_0x3bec();}function a0_0x1a6e(_0x349301,_0x17502a){_0x349301=_0x349301-0xb2;const _0x3becad=a0_0x3bec();let _0x1a6e74=_0x3becad[_0x349301];return _0x1a6e74;}const a0_0x305708=a0_0x1a6e;(function(_0x3a7c8d,_0x109420){const _0x2253a2=a0_0x1a6e,_0x2e6396=_0x3a7c8d();while(!![]){try{const _0x5d920d=parseInt(_0x2253a2(0xb8))/0x1+-parseInt(_0x2253a2(0xbb))/0x2+parseInt(_0x2253a2(0xb3))/0x3+parseInt(_0x2253a2(0xb4))/0x4*(-parseInt(_0x2253a2(0xbd))/0x5)+-parseInt(_0x2253a2(0xb7))/0x6*(-parseInt(_0x2253a2(0xb6))/0x7)+parseInt(_0x2253a2(0xb9))/0x8*(parseInt(_0x2253a2(0xb2))/0x9)+-parseInt(_0x2253a2(0xb5))/0xa;if(_0x5d920d===_0x109420)break;else _0x2e6396['push'](_0x2e6396['shift']());}catch(_0x686a8f){_0x2e6396['push'](_0x2e6396['shift']());}}}(a0_0x3bec,0x68acd));import*as a0_0x5e9971 from'../../features/group/deletegcstatus.js';const sourcePlugin=a0_0x5e9971['default']??a0_0x5e9971,legacyCategory=a0_0x305708(0xba),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x305708(0xbe)](_0xa8116c=>_0xa8116c&&typeof _0xa8116c===a0_0x305708(0xbc)?{..._0xa8116c,'__legacyCategory':legacyCategory}:_0xa8116c):sourcePlugin&&typeof sourcePlugin===a0_0x305708(0xbc)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

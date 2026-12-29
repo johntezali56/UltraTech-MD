@@ -1,9 +1,1 @@
-import * as sourceModule from "../../../features/owner/joingc.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Owner Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x482e(_0x49f080,_0x53faa3){_0x49f080=_0x49f080-0x102;const _0x49a4cc=a0_0x49a4();let _0x482e69=_0x49a4cc[_0x49f080];return _0x482e69;}const a0_0xb01810=a0_0x482e;(function(_0x498819,_0x202029){const _0xfd87eb=a0_0x482e,_0xc14826=_0x498819();while(!![]){try{const _0x15df83=-parseInt(_0xfd87eb(0x10a))/0x1*(-parseInt(_0xfd87eb(0x10d))/0x2)+parseInt(_0xfd87eb(0x102))/0x3+-parseInt(_0xfd87eb(0x109))/0x4*(-parseInt(_0xfd87eb(0x10b))/0x5)+parseInt(_0xfd87eb(0x106))/0x6+-parseInt(_0xfd87eb(0x108))/0x7*(-parseInt(_0xfd87eb(0x105))/0x8)+-parseInt(_0xfd87eb(0x103))/0x9*(parseInt(_0xfd87eb(0x10f))/0xa)+parseInt(_0xfd87eb(0x10e))/0xb*(-parseInt(_0xfd87eb(0x10c))/0xc);if(_0x15df83===_0x202029)break;else _0xc14826['push'](_0xc14826['shift']());}catch(_0x3cb076){_0xc14826['push'](_0xc14826['shift']());}}}(a0_0x49a4,0xe3897));import*as a0_0x30e9f1 from'../../../features/owner/joingc.js';const sourcePlugin=a0_0x30e9f1[a0_0xb01810(0x104)]??a0_0x30e9f1,legacyCategory='Owner\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0xb01810(0x110)](_0x51a51d=>_0x51a51d&&typeof _0x51a51d===a0_0xb01810(0x107)?{..._0x51a51d,'__legacyCategory':legacyCategory}:_0x51a51d):sourcePlugin&&typeof sourcePlugin===a0_0xb01810(0x107)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x49a4(){const _0x2cc778=['map','1984800kAfKsf','54SYAhVS','default','8QjKYtM','1475016iMRjZR','object','6307798njvddu','284dZaTJd','3bOlwzu','63590CMasVz','350076OiozDz','1216282mRhBQd','792DgvmLd','2505840WyaUrv'];a0_0x49a4=function(){return _0x2cc778;};return a0_0x49a4();}

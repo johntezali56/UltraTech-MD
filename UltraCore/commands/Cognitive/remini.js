@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/ai/remini.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "AI Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x2f00fd=a0_0x3613;function a0_0x3613(_0x1a54a2,_0x346b19){_0x1a54a2=_0x1a54a2-0xa3;const _0x297f00=a0_0x297f();let _0x361320=_0x297f00[_0x1a54a2];return _0x361320;}(function(_0x40189a,_0xf37027){const _0x63ddaf=a0_0x3613,_0x3b0d29=_0x40189a();while(!![]){try{const _0x42ac00=-parseInt(_0x63ddaf(0xac))/0x1*(parseInt(_0x63ddaf(0xaa))/0x2)+-parseInt(_0x63ddaf(0xae))/0x3*(-parseInt(_0x63ddaf(0xa8))/0x4)+parseInt(_0x63ddaf(0xad))/0x5+parseInt(_0x63ddaf(0xab))/0x6+-parseInt(_0x63ddaf(0xb0))/0x7+-parseInt(_0x63ddaf(0xa4))/0x8*(parseInt(_0x63ddaf(0xaf))/0x9)+-parseInt(_0x63ddaf(0xa6))/0xa;if(_0x42ac00===_0xf37027)break;else _0x3b0d29['push'](_0x3b0d29['shift']());}catch(_0x377390){_0x3b0d29['push'](_0x3b0d29['shift']());}}}(a0_0x297f,0xa2338));function a0_0x297f(){const _0x4587c0=['AI\x20Menu','272YmfldN','map','9931360EsSPET','default','28dTrGxk','object','312Xqgsim','7635792FfRfLr','3805RRcKdi','6409265mJNYIa','493617AytKhd','273087JtTYyi','2964528hWwuui'];a0_0x297f=function(){return _0x4587c0;};return a0_0x297f();}import*as a0_0x6ce121 from'../../features/ai/remini.js';const sourcePlugin=a0_0x6ce121[a0_0x2f00fd(0xa7)]??a0_0x6ce121,legacyCategory=a0_0x2f00fd(0xa3),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x2f00fd(0xa5)](_0x517613=>_0x517613&&typeof _0x517613==='object'?{..._0x517613,'__legacyCategory':legacyCategory}:_0x517613):sourcePlugin&&typeof sourcePlugin===a0_0x2f00fd(0xa9)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

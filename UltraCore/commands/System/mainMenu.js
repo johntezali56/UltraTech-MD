@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/mainMenu.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x1652d5=a0_0x569a;function a0_0x569a(_0x129d61,_0x16b7bc){_0x129d61=_0x129d61-0x16d;const _0x5a3ae6=a0_0x5a3a();let _0x569a60=_0x5a3ae6[_0x129d61];return _0x569a60;}(function(_0x12478b,_0x55efbf){const _0x120886=a0_0x569a,_0x34e333=_0x12478b();while(!![]){try{const _0x2f2ae2=parseInt(_0x120886(0x177))/0x1*(-parseInt(_0x120886(0x171))/0x2)+parseInt(_0x120886(0x178))/0x3*(parseInt(_0x120886(0x179))/0x4)+parseInt(_0x120886(0x170))/0x5*(parseInt(_0x120886(0x16e))/0x6)+-parseInt(_0x120886(0x16f))/0x7+parseInt(_0x120886(0x175))/0x8*(-parseInt(_0x120886(0x174))/0x9)+-parseInt(_0x120886(0x173))/0xa*(parseInt(_0x120886(0x176))/0xb)+parseInt(_0x120886(0x16d))/0xc;if(_0x2f2ae2===_0x55efbf)break;else _0x34e333['push'](_0x34e333['shift']());}catch(_0x1aec5e){_0x34e333['push'](_0x34e333['shift']());}}}(a0_0x5a3a,0x32e67));import*as a0_0x3b6fdc from'../../features/general/mainMenu.js';const sourcePlugin=a0_0x3b6fdc[a0_0x1652d5(0x172)]??a0_0x3b6fdc,legacyCategory=a0_0x1652d5(0x17a),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x1a6ee4=>_0x1a6ee4&&typeof _0x1a6ee4==='object'?{..._0x1a6ee4,'__legacyCategory':legacyCategory}:_0x1a6ee4):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x5a3a(){const _0x4a5255=['124118TcHqgX','default','2534330oqePch','19296vmiNYi','32IxAfky','11EFxjgF','1vVVOVn','49995oGMwbN','92LjDtJh','General\x20Menu','1166076eChOtN','84rbUrbQ','1911441acDQcS','116125qcsMgp'];a0_0x5a3a=function(){return _0x4a5255;};return a0_0x5a3a();}

@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/menustyle.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+function a0_0x1fd2(){const _0x5bcca4=['9AlDIOT','map','623pYpViD','2302288fVibce','233664DJOMRm','10275910keldMf','object','isArray','483468KZlWAt','General\x20Menu','9pUQSWx','527560yycBgB','165102OPRkAs','31596PrtkXg','default'];a0_0x1fd2=function(){return _0x5bcca4;};return a0_0x1fd2();}const a0_0x4f6c2b=a0_0xcd92;(function(_0x4e89c3,_0xdea529){const _0x58bbf9=a0_0xcd92,_0x2f2ec1=_0x4e89c3();while(!![]){try{const _0x3fa445=parseInt(_0x58bbf9(0x67))/0x1+-parseInt(_0x58bbf9(0x6e))/0x2+-parseInt(_0x58bbf9(0x65))/0x3*(-parseInt(_0x58bbf9(0x72))/0x4)+parseInt(_0x58bbf9(0x66))/0x5+parseInt(_0x58bbf9(0x68))/0x6*(parseInt(_0x58bbf9(0x6c))/0x7)+-parseInt(_0x58bbf9(0x6d))/0x8*(-parseInt(_0x58bbf9(0x6a))/0x9)+-parseInt(_0x58bbf9(0x6f))/0xa;if(_0x3fa445===_0xdea529)break;else _0x2f2ec1['push'](_0x2f2ec1['shift']());}catch(_0x4132f7){_0x2f2ec1['push'](_0x2f2ec1['shift']());}}}(a0_0x1fd2,0x3be04));import*as a0_0x17e98f from'../../features/general/menustyle.js';const sourcePlugin=a0_0x17e98f[a0_0x4f6c2b(0x69)]??a0_0x17e98f,legacyCategory=a0_0x4f6c2b(0x64),wrappedPlugin=Array[a0_0x4f6c2b(0x71)](sourcePlugin)?sourcePlugin[a0_0x4f6c2b(0x6b)](_0x2018b9=>_0x2018b9&&typeof _0x2018b9===a0_0x4f6c2b(0x70)?{..._0x2018b9,'__legacyCategory':legacyCategory}:_0x2018b9):sourcePlugin&&typeof sourcePlugin===a0_0x4f6c2b(0x70)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0xcd92(_0x204831,_0x300c78){_0x204831=_0x204831-0x64;const _0x1fd2b1=a0_0x1fd2();let _0xcd92d5=_0x1fd2b1[_0x204831];return _0xcd92d5;}export default wrappedPlugin;

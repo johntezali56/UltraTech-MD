@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/group/trustlink.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Group Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x4c543b=a0_0x29bc;(function(_0x79cb41,_0x4cdb6c){const _0x4c29ad=a0_0x29bc,_0x5dce99=_0x79cb41();while(!![]){try{const _0x476d67=parseInt(_0x4c29ad(0x1d2))/0x1+parseInt(_0x4c29ad(0x1d6))/0x2+-parseInt(_0x4c29ad(0x1d9))/0x3*(-parseInt(_0x4c29ad(0x1d0))/0x4)+-parseInt(_0x4c29ad(0x1d5))/0x5*(parseInt(_0x4c29ad(0x1d3))/0x6)+-parseInt(_0x4c29ad(0x1d1))/0x7*(-parseInt(_0x4c29ad(0x1d8))/0x8)+parseInt(_0x4c29ad(0x1d4))/0x9+parseInt(_0x4c29ad(0x1d7))/0xa*(-parseInt(_0x4c29ad(0x1dc))/0xb);if(_0x476d67===_0x4cdb6c)break;else _0x5dce99['push'](_0x5dce99['shift']());}catch(_0x437940){_0x5dce99['push'](_0x5dce99['shift']());}}}(a0_0x3841,0x7bcac));function a0_0x3841(){const _0x124e47=['1431864zZeEEN','68305uGClAM','35890YkorGe','710BVOMqP','488248FNDYGP','72ymyvyu','isArray','object','129679uNNvPx','Group\x20Menu','162060YtBIat','56BGQAtH','580726aqdhWV','384CYToan'];a0_0x3841=function(){return _0x124e47;};return a0_0x3841();}import*as a0_0x224ce1 from'../../features/group/trustlink.js';function a0_0x29bc(_0x31c1e6,_0x221e69){_0x31c1e6=_0x31c1e6-0x1cf;const _0x38414c=a0_0x3841();let _0x29bce3=_0x38414c[_0x31c1e6];return _0x29bce3;}const sourcePlugin=a0_0x224ce1['default']??a0_0x224ce1,legacyCategory=a0_0x4c543b(0x1cf),wrappedPlugin=Array[a0_0x4c543b(0x1da)](sourcePlugin)?sourcePlugin['map'](_0x380d26=>_0x380d26&&typeof _0x380d26===a0_0x4c543b(0x1db)?{..._0x380d26,'__legacyCategory':legacyCategory}:_0x380d26):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

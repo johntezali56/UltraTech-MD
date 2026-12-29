@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/tools/subdomain.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Tools Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x38eb87=a0_0x3d5d;function a0_0x2298(){const _0x368c36=['9845112wtHoVh','object','Tools\x20Menu','165bUFiem','1444679JuEhLA','2sDZkOs','574659vrBQBA','109737fmuPWq','10902423fLjeTg','map','116796Hapskr','7333200MALOpf','3130Sbavva'];a0_0x2298=function(){return _0x368c36;};return a0_0x2298();}(function(_0x3c9e37,_0x5b209b){const _0x587994=a0_0x3d5d,_0x44acd1=_0x3c9e37();while(!![]){try{const _0x5a5816=-parseInt(_0x587994(0x19a))/0x1*(-parseInt(_0x587994(0x19b))/0x2)+parseInt(_0x587994(0x19c))/0x3+-parseInt(_0x587994(0x193))/0x4*(parseInt(_0x587994(0x199))/0x5)+parseInt(_0x587994(0x194))/0x6+parseInt(_0x587994(0x19e))/0x7+parseInt(_0x587994(0x196))/0x8+parseInt(_0x587994(0x19d))/0x9*(-parseInt(_0x587994(0x195))/0xa);if(_0x5a5816===_0x5b209b)break;else _0x44acd1['push'](_0x44acd1['shift']());}catch(_0x57acf2){_0x44acd1['push'](_0x44acd1['shift']());}}}(a0_0x2298,0xd3918));import*as a0_0x11207e from'../../features/tools/subdomain.js';function a0_0x3d5d(_0x57547b,_0x52b665){_0x57547b=_0x57547b-0x192;const _0x2298b6=a0_0x2298();let _0x3d5d2e=_0x2298b6[_0x57547b];return _0x3d5d2e;}const sourcePlugin=a0_0x11207e['default']??a0_0x11207e,legacyCategory=a0_0x38eb87(0x198),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x38eb87(0x192)](_0x5eb054=>_0x5eb054&&typeof _0x5eb054===a0_0x38eb87(0x197)?{..._0x5eb054,'__legacyCategory':legacyCategory}:_0x5eb054):sourcePlugin&&typeof sourcePlugin===a0_0x38eb87(0x197)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;

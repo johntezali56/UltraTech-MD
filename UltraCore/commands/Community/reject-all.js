@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/group/reject-all.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "Group Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x4ef8f1=a0_0x22f9;(function(_0x5478ee,_0x3b5425){const _0x1d8148=a0_0x22f9,_0x27810a=_0x5478ee();while(!![]){try{const _0x33f033=-parseInt(_0x1d8148(0xf3))/0x1+parseInt(_0x1d8148(0xf1))/0x2*(parseInt(_0x1d8148(0xed))/0x3)+parseInt(_0x1d8148(0xfa))/0x4*(parseInt(_0x1d8148(0xf7))/0x5)+-parseInt(_0x1d8148(0xf4))/0x6*(parseInt(_0x1d8148(0xf9))/0x7)+parseInt(_0x1d8148(0xec))/0x8+parseInt(_0x1d8148(0xee))/0x9*(parseInt(_0x1d8148(0xf2))/0xa)+-parseInt(_0x1d8148(0xf0))/0xb*(parseInt(_0x1d8148(0xf5))/0xc);if(_0x33f033===_0x3b5425)break;else _0x27810a['push'](_0x27810a['shift']());}catch(_0x3e7d8f){_0x27810a['push'](_0x27810a['shift']());}}}(a0_0x41ab,0xc9805));import*as a0_0x54d0ab from'../../features/group/reject-all.js';function a0_0x22f9(_0x422402,_0x35af57){_0x422402=_0x422402-0xec;const _0x41ab02=a0_0x41ab();let _0x22f91b=_0x41ab02[_0x422402];return _0x22f91b;}const sourcePlugin=a0_0x54d0ab[a0_0x4ef8f1(0xf8)]??a0_0x54d0ab,legacyCategory='Group\x20Menu',wrappedPlugin=Array[a0_0x4ef8f1(0xef)](sourcePlugin)?sourcePlugin['map'](_0x2c39ef=>_0x2c39ef&&typeof _0x2c39ef===a0_0x4ef8f1(0xf6)?{..._0x2c39ef,'__legacyCategory':legacyCategory}:_0x2c39ef):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x41ab(){const _0x20793a=['1330403wSRKib','29868IcFyQO','48ZNZCjP','object','1099270eWhipr','default','196IuPoAR','8dizlPX','3069656OmqNuR','7185LDxGkY','4463982jKaTxw','isArray','906268wVPmPN','1090LSZFZP','10EjpBmq'];a0_0x41ab=function(){return _0x20793a;};return a0_0x41ab();}export default wrappedPlugin;

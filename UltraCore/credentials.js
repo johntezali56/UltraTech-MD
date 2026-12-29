@@ -9,47 +9,23 @@ const clean = (value) => {
   return cleaned;
 };
 
-const groqKeys = [
-  getEnv('GROQ_API_KEY'),
-  getEnv('GROQ_KEY'),
-  getEnv('GROQ_KEY_1'),
-  getEnv('GROQ_KEY_2'),
-  getEnv('GROQ_KEY_3'),
-  ...(String(getEnv('GROQ_KEYS') || '')).split(',')
 ].map(clean).filter(Boolean);
 
-export const GROQ_API_KEYS = [...new Set(groqKeys)];
-export const GROQ_API_KEY = GROQ_API_KEYS[0] || '';
 
-let groqIndex = 0;
-const failedGroqKeys = new Map();
-const GROQ_COOLDOWN_MS = 5 * 60 * 1000;
 
 export function markKeyFailed(key) {
   const cleaned = clean(key);
-  if (cleaned) failedGroqKeys.set(cleaned, Date.now());
 }
 
-export function getNextGroqKey() {
-  if (!GROQ_API_KEYS.length) return '';
   const now = Date.now();
-  for (let i = 0; i < GROQ_API_KEYS.length; i++) {
-    const candidate = GROQ_API_KEYS[(groqIndex + i) % GROQ_API_KEYS.length];
-    const failedAt = failedGroqKeys.get(candidate) || 0;
-    if (!failedAt || now - failedAt > GROQ_COOLDOWN_MS) {
-      groqIndex = (groqIndex + i + 1) % GROQ_API_KEYS.length;
       return candidate;
     }
   }
-  const fallback = GROQ_API_KEYS[groqIndex % GROQ_API_KEYS.length];
-  groqIndex = (groqIndex + 1) % GROQ_API_KEYS.length;
   return fallback;
 }
 
-// Default provider order: cloudflare -> gemini -> grok (groq last, only if a key is set)
 export const AI_PROVIDER_PRIORITY = (
   clean(getEnv('AI_PROVIDER_PRIORITY') || getEnv('AI_PROVIDER')) ||
-  'cloudflare,gemini,grok,groq'
 )
   .split(',')
   .map((p) => p.trim().toLowerCase())

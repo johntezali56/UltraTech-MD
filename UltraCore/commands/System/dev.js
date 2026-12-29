@@ -1,9 +1,1 @@
-import * as sourceModule from "../../features/general/dev.js";
-const sourcePlugin = sourceModule.default ?? sourceModule;
-const legacyCategory = "General Menu";
-const wrappedPlugin = Array.isArray(sourcePlugin)
-  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
-  : sourcePlugin && typeof sourcePlugin === 'object'
-    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
-    : sourcePlugin;
-export default wrappedPlugin;
+const a0_0x40d515=a0_0x2092;function a0_0x2092(_0x46a491,_0x33af37){_0x46a491=_0x46a491-0x163;const _0x30900a=a0_0x3090();let _0x2092e9=_0x30900a[_0x46a491];return _0x2092e9;}(function(_0x135814,_0x4f2ace){const _0x53d015=a0_0x2092,_0xf0cae8=_0x135814();while(!![]){try{const _0x277dea=-parseInt(_0x53d015(0x16f))/0x1+parseInt(_0x53d015(0x16a))/0x2*(parseInt(_0x53d015(0x16b))/0x3)+-parseInt(_0x53d015(0x166))/0x4+-parseInt(_0x53d015(0x168))/0x5*(-parseInt(_0x53d015(0x16c))/0x6)+-parseInt(_0x53d015(0x164))/0x7*(parseInt(_0x53d015(0x165))/0x8)+-parseInt(_0x53d015(0x16e))/0x9+parseInt(_0x53d015(0x167))/0xa;if(_0x277dea===_0x4f2ace)break;else _0xf0cae8['push'](_0xf0cae8['shift']());}catch(_0x1a205c){_0xf0cae8['push'](_0xf0cae8['shift']());}}}(a0_0x3090,0x8f029));import*as a0_0x3e815d from'../../features/general/dev.js';const sourcePlugin=a0_0x3e815d['default']??a0_0x3e815d,legacyCategory=a0_0x40d515(0x16d),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x40d515(0x163)](_0x29cd84=>_0x29cd84&&typeof _0x29cd84===a0_0x40d515(0x169)?{..._0x29cd84,'__legacyCategory':legacyCategory}:_0x29cd84):sourcePlugin&&typeof sourcePlugin===a0_0x40d515(0x169)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x3090(){const _0x9e0ef7=['object','200174wkHFQT','24WBOMTg','627702Lvnkbv','General\x20Menu','10260990BqTEuw','621612weqvLP','map','3712121ZIiSZl','8pZLoah','4090172mqkYAB','19488540FYUqtq','55bHcrLx'];a0_0x3090=function(){return _0x9e0ef7;};return a0_0x3090();}
