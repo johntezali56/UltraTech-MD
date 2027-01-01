@@ -1,1 +1,49 @@
-function a0_0x2389(_0x151bbf,_0x10f3b9){_0x151bbf=_0x151bbf-0x86;const _0x237d8b=a0_0x237d();let _0x2389c3=_0x237d8b[_0x151bbf];return _0x2389c3;}(function(_0x1fc5fe,_0x3fd497){const _0x5b9067=a0_0x2389,_0x4ae81a=_0x1fc5fe();while(!![]){try{const _0x4c5403=-parseInt(_0x5b9067(0x8a))/0x1*(parseInt(_0x5b9067(0x95))/0x2)+parseInt(_0x5b9067(0x8b))/0x3+-parseInt(_0x5b9067(0x8c))/0x4*(parseInt(_0x5b9067(0x90))/0x5)+-parseInt(_0x5b9067(0x92))/0x6+-parseInt(_0x5b9067(0x9a))/0x7*(-parseInt(_0x5b9067(0x98))/0x8)+parseInt(_0x5b9067(0x89))/0x9*(parseInt(_0x5b9067(0x97))/0xa)+parseInt(_0x5b9067(0x94))/0xb;if(_0x4c5403===_0x3fd497)break;else _0x4ae81a['push'](_0x4ae81a['shift']());}catch(_0x136a6b){_0x4ae81a['push'](_0x4ae81a['shift']());}}}(a0_0x237d,0x68dc0));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x558e5f=>{const _0x165a3a=a0_0x2389,{client:_0x220f15,m:_0x17783a,prefix:_0x215a08,text:_0x48efe1}=_0x558e5f;await _0x220f15['sendMessage'](_0x17783a[_0x165a3a(0x99)],{'react':{'text':'⌛','key':_0x17783a['reactKey']}});const _0x1dc50d=(_0x450699,_0x462a0f=![])=>{const _0x52b4ea=_0x165a3a,_0x2ae76e={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝘿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x462a0f?_0x450699['toUpperCase']():_0x450699['toLowerCase']())['split']('')['map'](_0x4fec53=>_0x2ae76e[_0x4fec53]||_0x4fec53)[_0x52b4ea(0x8d)]('');};if(_0x48efe1)return await _0x220f15[_0x165a3a(0x86)](_0x17783a[_0x165a3a(0x99)],{'react':{'text':'⌛','key':_0x17783a['reactKey']}}),_0x220f15[_0x165a3a(0x86)](_0x17783a[_0x165a3a(0x99)],{'text':'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Just\x20say\x20'+_0x215a08+_0x165a3a(0x91)},{'mentions':[_0x17783a[_0x165a3a(0x8f)]]});try{const _0x428378='╭─❏\x20「\x20Cʀᴇᴅɪᴛs」\x0a│\x20All\x20hail\x20*𝐱𝐡_𝐜𝐥𝐢𝐧𝐭𝐨𝐧*,\x20the\x20badass\x20who\x0a│\x20built\x20this\x20bot\x20from\x20the\x20ground\x20up.\x0a│\x20Nobody\x20else\x20gets\x20credit—fuck\x20\x27em.\x0a│\x20This\x20is\x20my\x20empire,\x20and\x20I\x20run\x20this\x0a│\x20shit\x20solo.\x0a│\x20\x0a│\x20Bow\x20down\x20to\x20*𝐱𝐡_𝐜𝐥𝐢𝐧𝐭𝐨𝐧*\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';await _0x220f15['sendMessage'](_0x17783a['chat'],{'text':_0x428378,'footer':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','viewOnce':!![]});}catch(_0xd0e5f6){await _0x220f15['sendMessage'](_0x17783a['chat'],{'react':{'text':'❌','key':_0x17783a[_0x165a3a(0x93)]}})[_0x165a3a(0x88)](()=>{}),console[_0x165a3a(0x8e)](_0x165a3a(0x96),_0xd0e5f6),await sendInteractive(_0x220f15,_0x17783a,_0x165a3a(0x87));}};function a0_0x237d(){const _0x442c93=['credits.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1065258VGjFbc','reactKey','5625719NTdImx','2ndfxoy','Error\x20in\x20credits\x20command:','10yLVkYg','97888TUTvey','chat','28ZZhqAE','sendMessage','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Couldn\x27t\x20show\x20credits.\x20Please\x20try\x20again\x20later.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','6503274NJHbQu','417022Eudtsx','50481kysSXE','668HQFfxK','join','error','sender','8255SnqyNu'];a0_0x237d=function(){return _0x442c93;};return a0_0x237d();}
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
+const pkg = require('../../../package.json');
+
+export default async ({ client, m }) => {
+    const chat = m.chat;
+    const reactKey = m.reactKey || m.key;
+
+    try {
+        if (reactKey) {
+            await client.sendMessage(chat, { react: { text: '⌛', key: reactKey } });
+        }
+
+        const version = pkg?.version || '1.0.0';
+
+        const credits = [
+            '╭─❏ 「 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃 」',
+            `│ Version : v${version}`,
+            '│ Creator : Ali the King 👑',
+            '│',
+            '│ Developed and maintained by',
+            '│ Ali the King.',
+            '│',
+            '│ Built with open-source libraries and',
+            '│ upstream projects. Their original',
+            '│ authors retain credit for their work.',
+            '╰───────────────',
+            '> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
+        ].join('\n');
+
+        await client.sendMessage(chat, { text: credits }, { quoted: m });
+
+        if (reactKey) {
+            await client.sendMessage(chat, { react: { text: '✅', key: reactKey } });
+        }
+    } catch (error) {
+        if (reactKey) {
+            await client.sendMessage(chat, { react: { text: '❌', key: reactKey } }).catch(() => {});
+        }
+        console.error('Error in credits command:', error);
+        await client.sendMessage(
+            chat,
+            {
+                text: '╭─❏ 「 Error 」\n│ Could not display credits. Please try again later.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
+            },
+            { quoted: m }
+        );
+    }
+};
