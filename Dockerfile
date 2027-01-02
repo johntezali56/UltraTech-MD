@@ -3,7 +3,7 @@ FROM node:22-alpine
 RUN apk add --no-cache \
     ffmpeg \
     imagemagick \
-    webp \
+    libwebp-tools \
     git \
     python3 \
     make \
