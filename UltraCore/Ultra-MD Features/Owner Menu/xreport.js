@@ -1,1 +1,88 @@
-const a0_0x5cfc82=a0_0x2638;function a0_0x5019(){const _0x22c9b6=['588NlaDKJ','239512kbReMW','reportId','24sngnrn','\x0a│\x20Report\x20ID:\x20','mentionedJid','172625nHARzp','╭─❏\x20「\x20XREPORT\x20」\x0a│\x20Failed\x20to\x20report\x20*','@s.whatsapp.net','chat','sendMessage','message','catch','6566370WTYmbU','reportInteropSpam','split','reactKey','46475OpUjMz','replace','2NieXWH','function','9RoOQHv','reportTarget','join','1668SvMMtc','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','*\x20was\x20reported\x20for\x20spam!!\x0a│\x20JID:\x20','11FqNYZY','157368LrXdkS','╭─❏\x20「\x20XREPORT\x20」\x0a│\x20Provide\x20a\x20valid\x20WhatsApp\x20number.\x0a│\x20Example:\x20*.xrp\x202547XXXXXXXX*\x0a│\x20Also\x20works\x20with\x20quote\x20/\x20@mention.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','quoted','╭─❏\x20「\x20XREPORT\x20」\x0a│\x20Number\x20*','397934ODWkwc','Report\x20a\x20number\x20for\x20interop\x20spam\x20via\x20Baileys\x20reportInteropSpam\x20(owner\x20only)','217bCoBLG','╭─❏\x20「\x20XREPORT\x20」\x0a│\x20Reporting\x20is\x20not\x20available\x0a│\x20on\x20this\x20Baileys\x20build.\x0a│\x20Update\x20Baileys\x20then\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a│\x20Status:\x20success\x20✅','length','xreport','sender'];a0_0x5019=function(){return _0x22c9b6;};return a0_0x5019();}(function(_0x1685e0,_0x777df){const _0x956d37=a0_0x2638,_0x56dac4=_0x1685e0();while(!![]){try{const _0x17412b=-parseInt(_0x956d37(0xec))/0x1*(parseInt(_0x956d37(0xf9))/0x2)+parseInt(_0x956d37(0x104))/0x3*(parseInt(_0x956d37(0xf5))/0x4)+-parseInt(_0x956d37(0x107))/0x5+-parseInt(_0x956d37(0xf1))/0x6*(parseInt(_0x956d37(0xfb))/0x7)+-parseInt(_0x956d37(0x102))/0x8*(-parseInt(_0x956d37(0xee))/0x9)+-parseInt(_0x956d37(0xe6))/0xa*(-parseInt(_0x956d37(0xf4))/0xb)+parseInt(_0x956d37(0x101))/0xc*(-parseInt(_0x956d37(0xea))/0xd);if(_0x17412b===_0x777df)break;else _0x56dac4['push'](_0x56dac4['shift']());}catch(_0x30c5e5){_0x56dac4['push'](_0x56dac4['shift']());}}}(a0_0x5019,0x5e024));function a0_0x2638(_0x20c6a0,_0x1ce8fd){_0x20c6a0=_0x20c6a0-0xe4;const _0x5019bf=a0_0x5019();let _0x2638c6=_0x5019bf[_0x20c6a0];return _0x2638c6;}import{config}from'../../configuration/settings.js';import a0_0x31e09c from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function cleanPhone(_0x37f16a){const _0x32beab=a0_0x2638;if(!_0x37f16a)return'';let _0x372ec1=String(_0x37f16a)['trim']();return _0x372ec1=_0x372ec1['replace'](/@s\.whatsapp\.net$/i,'')['replace'](/@lid$/i,'')[_0x32beab(0xe8)](':')[0x0],_0x372ec1=_0x372ec1[_0x32beab(0xeb)](/[^\d]/g,''),_0x372ec1;}export default{'name':a0_0x5cfc82(0xff),'aliases':['xrp','interopspam'],'description':a0_0x5cfc82(0xfa),'run':async _0x2a3ac4=>{await a0_0x31e09c(_0x2a3ac4,async()=>{const _0x1aac51=a0_0x2638,{client:_0x5a422a,m:_0x27e400,args:_0x12363c,sock:_0x55bb72}=_0x2a3ac4,_0x309dec=_0x55bb72||_0x5a422a;await _0x5a422a[_0x1aac51(0x10b)](_0x27e400['chat'],{'react':{'text':'⌛','key':_0x27e400['reactKey']}})[_0x1aac51(0xe5)](()=>{});let _0x1a3aaa='';if(_0x27e400[_0x1aac51(0xf7)])_0x1a3aaa=_0x27e400[_0x1aac51(0xf7)][_0x1aac51(0x100)]||'';else _0x27e400['mentionedJid']&&_0x27e400[_0x1aac51(0x106)]['length']?_0x1a3aaa=_0x27e400[_0x1aac51(0x106)][0x0]:_0x1a3aaa=(_0x12363c||[])[_0x1aac51(0xf0)]('')||_0x12363c&&_0x12363c[0x0]||'';const _0x206e5f=cleanPhone(_0x1a3aaa);if(!_0x206e5f||_0x206e5f['length']<0x7||_0x206e5f[_0x1aac51(0xfe)]>0xf)return await _0x5a422a[_0x1aac51(0x10b)](_0x27e400[_0x1aac51(0x10a)],{'react':{'text':'❌','key':_0x27e400[_0x1aac51(0xe9)]}})['catch'](()=>{}),sendInteractive(_0x5a422a,_0x27e400,_0x1aac51(0xf6));const _0x1297ca=_0x206e5f+_0x1aac51(0x109);if(typeof _0x309dec['reportTarget']!==_0x1aac51(0xed)&&typeof _0x309dec[_0x1aac51(0xe7)]!==_0x1aac51(0xed))return await _0x5a422a['sendMessage'](_0x27e400[_0x1aac51(0x10a)],{'react':{'text':'❌','key':_0x27e400[_0x1aac51(0xe9)]}})['catch'](()=>{}),sendInteractive(_0x5a422a,_0x27e400,_0x1aac51(0xfc));try{let _0x4fcebd=null;if(typeof _0x309dec[_0x1aac51(0xef)]===_0x1aac51(0xed)){const _0x257ab6=await _0x309dec[_0x1aac51(0xef)](_0x1297ca);_0x4fcebd=_0x257ab6?.[_0x1aac51(0x103)]||null;}else await _0x309dec[_0x1aac51(0xe7)](_0x1297ca);return await _0x5a422a['sendMessage'](_0x27e400[_0x1aac51(0x10a)],{'react':{'text':'✅','key':_0x27e400[_0x1aac51(0xe9)]}})[_0x1aac51(0xe5)](()=>{}),sendInteractive(_0x5a422a,_0x27e400,_0x1aac51(0xf8)+_0x206e5f+_0x1aac51(0xf3)+_0x1297ca+_0x1aac51(0xfd)+(_0x4fcebd?_0x1aac51(0x105)+_0x4fcebd:'')+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x542984){return await _0x5a422a[_0x1aac51(0x10b)](_0x27e400[_0x1aac51(0x10a)],{'react':{'text':'❌','key':_0x27e400[_0x1aac51(0xe9)]}})[_0x1aac51(0xe5)](()=>{}),sendInteractive(_0x5a422a,_0x27e400,_0x1aac51(0x108)+_0x206e5f+'*\x0a│\x20Error:\x20'+(_0x542984?.[_0x1aac51(0xe4)]||_0x542984)+_0x1aac51(0xf2));}});}};
+import { config } from '../../configuration/settings.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+function cleanPhone(input) {
+    if (!input) return '';
+    let s = String(input).trim();
+    s = s.replace(/@s\.whatsapp\.net$/i, '').replace(/@lid$/i, '').split(':')[0];
+    s = s.replace(/[^\d]/g, '');
+    return s;
+}
+
+export default {
+    name: 'xreport',
+    aliases: ['xrp', 'interopspam'],
+    description: 'Report a number for interop spam via Baileys reportInteropSpam (owner only)',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, args, sock } = context;
+            const bot = sock || client;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+            let raw = '';
+            if (m.quoted) {
+                raw = m.quoted.sender || '';
+            } else if (m.mentionedJid && m.mentionedJid.length) {
+                raw = m.mentionedJid[0];
+            } else {
+                raw = (args || []).join('') || (args && args[0]) || '';
+            }
+
+            const number = cleanPhone(raw);
+            if (!number || number.length < 7 || number.length > 15) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m,
+`╭─❏ 「 XREPORT 」
+│ Provide a valid WhatsApp number.
+│ Example: *.xrp 2547XXXXXXXX*
+│ Also works with quote / @mention.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+            }
+
+            const targetJid = number + '@s.whatsapp.net';
+
+            if (typeof bot.reportTarget !== 'function' && typeof bot.reportInteropSpam !== 'function') {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m,
+`╭─❏ 「 XREPORT 」
+│ Reporting is not available
+│ on this Baileys build.
+│ Update Baileys then try again.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+            }
+
+            try {
+                let reportId = null;
+                if (typeof bot.reportTarget === 'function') {
+                    const res = await bot.reportTarget(targetJid);
+                    reportId = res?.reportId || null;
+                } else {
+                    await bot.reportInteropSpam(targetJid);
+                }
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m,
+`╭─❏ 「 XREPORT 」
+│ Number *${number}* was reported for spam!!
+│ JID: ${targetJid}
+│ Status: success ✅${reportId ? `\n│ Report ID: ${reportId}` : ''}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+            } catch (error) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m,
+`╭─❏ 「 XREPORT 」
+│ Failed to report *${number}*
+│ Error: ${error?.message || error}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+            }
+        });
+    }
+};

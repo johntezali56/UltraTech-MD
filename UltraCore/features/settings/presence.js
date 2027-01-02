@@ -1,1 +1,85 @@
-const a0_0x4bd29b=a0_0x212e;function a0_0x5361(){const _0x2958d5=['enable','setoffline','offline','Presence\x20is\x20already\x20','setrecording','autoonline\x20on/off','Presence\x20set\x20to\x20','1993146Kksrim','presence\x20offline\x0a│\x20','toLowerCase','deactivated','reactKey','typing','start','body','9830864JaEchM','70754ephWTk','chat','sendMessage','enableonline','true','replace','presenceoffline','join','yes','recording','7lieKEe','has','4jmcMUu','setonline','toUpperCase','12384zaMKIR','deactivate','NOT\x20SET','disabled','autooffline','enablerecording','catch','enabletyping','online','settyping','presence','text','275658dQUdjb','stop','disable','autorecording','autoonline','split','23255YQsKfE','1867038NWoNrP','*\x0a│\x20\x0a│\x20Usage:\x0a│\x20','false','autotyping\x20on/off\x0a│\x20','3960iojwCg','autorecording\x20on/off\x0a│\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Current:\x20*'];a0_0x5361=function(){return _0x2958d5;};return a0_0x5361();}function a0_0x212e(_0x4f3573,_0x531f93){_0x4f3573=_0x4f3573-0x161;const _0x5361a5=a0_0x5361();let _0x212e3d=_0x5361a5[_0x4f3573];return _0x212e3d;}(function(_0x1fc4f0,_0x593e22){const _0x2fa085=a0_0x212e,_0x4af811=_0x1fc4f0();while(!![]){try{const _0x22b14d=parseInt(_0x2fa085(0x175))/0x1+-parseInt(_0x2fa085(0x194))/0x2+-parseInt(_0x2fa085(0x17c))/0x3+parseInt(_0x2fa085(0x166))/0x4*(-parseInt(_0x2fa085(0x17b))/0x5)+-parseInt(_0x2fa085(0x18b))/0x6*(-parseInt(_0x2fa085(0x164))/0x7)+parseInt(_0x2fa085(0x193))/0x8+-parseInt(_0x2fa085(0x169))/0x9*(parseInt(_0x2fa085(0x180))/0xa);if(_0x22b14d===_0x593e22)break;else _0x4af811['push'](_0x4af811['shift']());}catch(_0x109798){_0x4af811['push'](_0x4af811['shift']());}}}(a0_0x5361,0x99abd));import{getSettings,updateSetting}from'../../database/config.js';import{invalidateSettings}from'../../libraries/settingsCache.js';import a0_0x164f9b from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0xae2ba3=>'╭─❏\x20「\x20PRESENCE」\x0a│\x20'+_0xae2ba3+a0_0x4bd29b(0x182),ALIAS_MAP={'autorecording':'recording','setrecording':a0_0x4bd29b(0x163),'recording':a0_0x4bd29b(0x163),'presencerecording':'recording','enablerecording':a0_0x4bd29b(0x163),'autotyping':'typing','settyping':a0_0x4bd29b(0x190),'typing':a0_0x4bd29b(0x190),'presencetyping':a0_0x4bd29b(0x190),'enabletyping':a0_0x4bd29b(0x190),'autoonline':'online','setonline':a0_0x4bd29b(0x171),'enableonline':'online','presenceonline':a0_0x4bd29b(0x171),'online':'online','autooffline':a0_0x4bd29b(0x186),'setoffline':a0_0x4bd29b(0x186),'presenceoffline':a0_0x4bd29b(0x186)},_ON=new Set(['on',a0_0x4bd29b(0x184),'enabled','activate','activated',a0_0x4bd29b(0x198),'1',a0_0x4bd29b(0x162),a0_0x4bd29b(0x191)]),_OFF=new Set(['off',a0_0x4bd29b(0x177),a0_0x4bd29b(0x16c),a0_0x4bd29b(0x16a),a0_0x4bd29b(0x18e),a0_0x4bd29b(0x17e),'0','no',a0_0x4bd29b(0x176)]),VALID=['online',a0_0x4bd29b(0x186),'recording',a0_0x4bd29b(0x190)];export default{'name':a0_0x4bd29b(0x173),'aliases':[...new Set([a0_0x4bd29b(0x178),a0_0x4bd29b(0x188),a0_0x4bd29b(0x163),'presencerecording',a0_0x4bd29b(0x16e),'autotyping',a0_0x4bd29b(0x172),a0_0x4bd29b(0x190),'presencetyping',a0_0x4bd29b(0x170),a0_0x4bd29b(0x179),a0_0x4bd29b(0x167),a0_0x4bd29b(0x197),'presenceonline',a0_0x4bd29b(0x16d),a0_0x4bd29b(0x185),a0_0x4bd29b(0x19a)])],'description':'Set\x20or\x20toggle\x20bot\x20presence\x20status\x20(online/offline/recording/typing)','run':async _0x526c31=>{await a0_0x164f9b(_0x526c31,async()=>{const _0x1706de=a0_0x212e,{client:_0x12fe5d,m:_0x2881e7,args:_0x58f5f4,prefix:_0x2cc97f}=_0x526c31;await _0x12fe5d[_0x1706de(0x196)](_0x2881e7['chat'],{'react':{'text':'⌛','key':_0x2881e7[_0x1706de(0x18f)]}});try{const _0x24b23e=await getSettings(),_0x1a17b4=(_0x2881e7?.[_0x1706de(0x192)]||_0x2881e7?.[_0x1706de(0x174)]||'')[_0x1706de(0x18d)](),_0xd14e4e=_0x1a17b4[_0x1706de(0x199)](/^[^a-z0-9]+/,'')[_0x1706de(0x17a)](/\s+/)[0x0]||_0x1706de(0x173),_0x5b0a4e=ALIAS_MAP[_0xd14e4e];if(_0x5b0a4e){const _0x391f98=(_0x58f5f4[0x0]||'')['toLowerCase']();if(_OFF[_0x1706de(0x165)](_0x391f98))return await updateSetting(_0x1706de(0x173),'offline'),invalidateSettings(),await _0x12fe5d[_0x1706de(0x196)](_0x2881e7['chat'],{'react':{'text':'✅','key':_0x2881e7['reactKey']}}),sendInteractive(_0x12fe5d,_0x2881e7,fmt(_0x5b0a4e[_0x1706de(0x168)]()+'\x20disabled.\x20Presence\x20set\x20to\x20OFFLINE.'));const _0x38c957=_ON[_0x1706de(0x165)](_0x391f98)||_0x391f98===''?_0x5b0a4e:_0x5b0a4e;if(_0x24b23e[_0x1706de(0x173)]===_0x38c957&&_ON['has'](_0x391f98))return await _0x12fe5d[_0x1706de(0x196)](_0x2881e7[_0x1706de(0x195)],{'react':{'text':'❌','key':_0x2881e7['reactKey']}})[_0x1706de(0x16f)](()=>{}),sendInteractive(_0x12fe5d,_0x2881e7,fmt(_0x1706de(0x187)+_0x38c957['toUpperCase']()+'.'));return await updateSetting(_0x1706de(0x173),_0x38c957),invalidateSettings(),await _0x12fe5d[_0x1706de(0x196)](_0x2881e7[_0x1706de(0x195)],{'react':{'text':'✅','key':_0x2881e7[_0x1706de(0x18f)]}}),sendInteractive(_0x12fe5d,_0x2881e7,fmt(_0x1706de(0x18a)+_0x38c957[_0x1706de(0x168)]()+'!'));}const _0x315589=_0x58f5f4[_0x1706de(0x161)]('\x20')[_0x1706de(0x18d)]();if(VALID['includes'](_0x315589)){if(_0x24b23e[_0x1706de(0x173)]===_0x315589)return await _0x12fe5d[_0x1706de(0x196)](_0x2881e7['chat'],{'react':{'text':'❌','key':_0x2881e7['reactKey']}})['catch'](()=>{}),sendInteractive(_0x12fe5d,_0x2881e7,fmt(_0x1706de(0x187)+_0x315589['toUpperCase']()+'.'));return await updateSetting(_0x1706de(0x173),_0x315589),invalidateSettings(),await _0x12fe5d[_0x1706de(0x196)](_0x2881e7[_0x1706de(0x195)],{'react':{'text':'✅','key':_0x2881e7[_0x1706de(0x18f)]}}),sendInteractive(_0x12fe5d,_0x2881e7,fmt(_0x1706de(0x18a)+_0x315589[_0x1706de(0x168)]()+'!'));}return await _0x12fe5d[_0x1706de(0x196)](_0x2881e7[_0x1706de(0x195)],{'react':{'text':'📋','key':_0x2881e7['reactKey']}}),sendInteractive(_0x12fe5d,_0x2881e7,fmt(_0x1706de(0x183)+(_0x24b23e['presence']||_0x1706de(0x16b))['toUpperCase']()+_0x1706de(0x17d)+_0x2cc97f+'presence\x20online\x0a│\x20'+_0x2cc97f+_0x1706de(0x18c)+_0x2cc97f+'presence\x20recording\x0a│\x20'+_0x2cc97f+'presence\x20typing\x0a│\x20\x0a│\x20Shortcuts:\x0a│\x20'+_0x2cc97f+_0x1706de(0x181)+_0x2cc97f+_0x1706de(0x17f)+_0x2cc97f+_0x1706de(0x189)));}catch{return await _0x12fe5d[_0x1706de(0x196)](_0x2881e7[_0x1706de(0x195)],{'react':{'text':'❌','key':_0x2881e7['reactKey']}})['catch'](()=>{}),sendInteractive(_0x12fe5d,_0x2881e7,fmt('Failed\x20to\x20update\x20presence.\x20Check\x20DB.'));}});}};
+import { getSettings, updateSetting } from '../../database/config.js';
+import { invalidateSettings } from '../../libraries/settingsCache.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 PRESENCE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const ALIAS_MAP = {
+    'autorecording': 'recording', 'setrecording': 'recording', 'recording': 'recording',
+    'presencerecording': 'recording', 'enablerecording': 'recording',
+    'autotyping': 'typing', 'settyping': 'typing', 'typing': 'typing',
+    'presencetyping': 'typing', 'enabletyping': 'typing',
+    'autoonline': 'online', 'setonline': 'online', 'enableonline': 'online',
+    'presenceonline': 'online', 'online': 'online',
+    'autooffline': 'offline', 'setoffline': 'offline', 'presenceoffline': 'offline',
+};
+
+const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+const VALID = ['online', 'offline', 'recording', 'typing'];
+
+export default {
+    name: 'presence',
+    aliases: [...new Set([
+        'autorecording','setrecording','recording','presencerecording','enablerecording',
+        'autotyping','settyping','typing','presencetyping','enabletyping',
+        'autoonline','setonline','enableonline','presenceonline',
+        'autooffline','setoffline','presenceoffline',
+    ])],
+    description: 'Set or toggle bot presence status (online/offline/recording/typing)',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, args, prefix } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            try {
+                const settings = await getSettings();
+
+                const rawBody = (m?.body || m?.text || '').toLowerCase();
+                const rawCmd = rawBody.replace(/^[^a-z0-9]+/, '').split(/\s+/)[0] || 'presence';
+                const aliasType = ALIAS_MAP[rawCmd];
+
+                if (aliasType) {
+                    const arg = (args[0] || '').toLowerCase();
+                    if (_OFF.has(arg)) {
+                        await updateSetting('presence', 'offline');
+                        invalidateSettings();
+                        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                        return sendInteractive(client, m, fmt(`${aliasType.toUpperCase()} disabled. Presence set to OFFLINE.`));
+                    }
+                    const target = _ON.has(arg) || arg === '' ? aliasType : aliasType;
+                    if (settings.presence === target && _ON.has(arg)) {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                        return sendInteractive(client, m, fmt(`Presence is already ${target.toUpperCase()}.`));
+                    }
+                    await updateSetting('presence', target);
+                    invalidateSettings();
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    return sendInteractive(client, m, fmt(`Presence set to ${target.toUpperCase()}!`));
+                }
+
+                const value = args.join(' ').toLowerCase();
+
+                if (VALID.includes(value)) {
+                    if (settings.presence === value) {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                        return sendInteractive(client, m, fmt(`Presence is already ${value.toUpperCase()}.`));
+                    }
+                    await updateSetting('presence', value);
+                    invalidateSettings();
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    return sendInteractive(client, m, fmt(`Presence set to ${value.toUpperCase()}!`));
+                }
+
+                await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+                return sendInteractive(client, m, fmt(
+                    `Current: *${(settings.presence || 'NOT SET').toUpperCase()}*\n│ \n│ Usage:\n│ ${prefix}presence online\n│ ${prefix}presence offline\n│ ${prefix}presence recording\n│ ${prefix}presence typing\n│ \n│ Shortcuts:\n│ ${prefix}autorecording on/off\n│ ${prefix}autotyping on/off\n│ ${prefix}autoonline on/off`
+                ));
+            } catch {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`Failed to update presence. Check DB.`));
+            }
+        });
+    }
+};

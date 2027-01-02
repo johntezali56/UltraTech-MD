@@ -1,1 +1,32 @@
-function a0_0x2912(){const _0x22e9dc=['1020231UQCrkg','659372jRDeHI','trim','╭─❏\x20「\x20URL\x20Sʜᴏʀᴛᴇɴᴇʀ」\x0a│\x0a│\x20Couldn\x27t\x20shorten\x20that.\x20It\x20stays\x20long.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2577004yffPLa','2432988HcIpXM','sendMessage','slice','40HMDXaY','data','reactKey','get','4527250fzMgkD','shorten','chat','\x0a│\x20✅\x20Shortened:\x20','shorturl','177947WgalPb','1580kZYCMO','1ZqFzbL','Shorten\x20a\x20URL','4595772fDoezE','╭─❏\x20「\x20URL\x20Sʜᴏʀᴛᴇɴᴇʀ」\x0a│\x0a│\x20Give\x20me\x20a\x20valid\x20URL\x20to\x20shorten.\x0a│\x20Usage:\x20.shorten\x20https://example.com/very/long/url\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','7bDHpEn','http'];a0_0x2912=function(){return _0x22e9dc;};return a0_0x2912();}const a0_0x202d47=a0_0x3ad2;function a0_0x3ad2(_0x4f1639,_0x3b0c0e){_0x4f1639=_0x4f1639-0x10c;const _0x2912aa=a0_0x2912();let _0x3ad2e5=_0x2912aa[_0x4f1639];return _0x3ad2e5;}(function(_0x20d5c6,_0x2f5929){const _0x44930a=a0_0x3ad2,_0x26c129=_0x20d5c6();while(!![]){try{const _0x379ef3=-parseInt(_0x44930a(0x115))/0x1*(-parseInt(_0x44930a(0x11c))/0x2)+-parseInt(_0x44930a(0x120))/0x3+parseInt(_0x44930a(0x11f))/0x4+-parseInt(_0x44930a(0x10e))/0x5+parseInt(_0x44930a(0x117))/0x6*(-parseInt(_0x44930a(0x119))/0x7)+-parseInt(_0x44930a(0x123))/0x8*(parseInt(_0x44930a(0x11b))/0x9)+parseInt(_0x44930a(0x114))/0xa*(parseInt(_0x44930a(0x113))/0xb);if(_0x379ef3===_0x2f5929)break;else _0x26c129['push'](_0x26c129['shift']());}catch(_0x3b1e02){_0x26c129['push'](_0x26c129['shift']());}}}(a0_0x2912,0x755bc));import a0_0x23fb3a from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x202d47(0x10f),'aliases':[a0_0x202d47(0x112),'shrinkurl'],'description':a0_0x202d47(0x116),'run':async _0x5e216a=>{const _0x42aae4=a0_0x202d47,{client:_0x49c794,m:_0x55ba8e,text:_0x293459}=_0x5e216a;await _0x49c794['sendMessage'](_0x55ba8e['chat'],{'react':{'text':'⌛','key':_0x55ba8e[_0x42aae4(0x10c)]}});const _0x7f202b=(_0x293459||'')[_0x42aae4(0x11d)]();if(!_0x7f202b||!_0x7f202b['startsWith'](_0x42aae4(0x11a)))return sendInteractive(_0x49c794,_0x55ba8e,_0x42aae4(0x118));try{await _0x49c794['sendMessage'](_0x55ba8e[_0x42aae4(0x110)],{'react':{'text':'⌛','key':_0x55ba8e['reactKey']}});const _0x1d89b4=await a0_0x23fb3a[_0x42aae4(0x10d)]('https://tinyurl.com/api-create.php?url='+encodeURIComponent(_0x7f202b),{'timeout':0x1f40}),_0x1e0bcc=_0x1d89b4[_0x42aae4(0x124)];return await _0x49c794['sendMessage'](_0x55ba8e['chat'],{'react':{'text':'✅','key':_0x55ba8e[_0x42aae4(0x10c)]}}),sendInteractive(_0x49c794,_0x55ba8e,'╭─❏\x20「\x20URL\x20Sʜᴏʀᴛᴇɴᴇʀ」\x0a│\x0a│\x20🔗\x20Original:\x20'+_0x7f202b[_0x42aae4(0x122)](0x0,0x3c)+(_0x7f202b['length']>0x3c?'...':'')+_0x42aae4(0x111)+_0x1e0bcc+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch{return await _0x49c794[_0x42aae4(0x121)](_0x55ba8e['chat'],{'react':{'text':'❌','key':_0x55ba8e['reactKey']}}),sendInteractive(_0x49c794,_0x55ba8e,_0x42aae4(0x11e));}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'shorten',
+    aliases: ['shorturl', 'shrinkurl'],
+    description: 'Shorten a URL',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const url = (text || '').trim();
+        if (!url || !url.startsWith('http')) {
+            return sendInteractive(client, m, `╭─❏ 「 URL Sʜᴏʀᴛᴇɴᴇʀ」
+│
+│ Give me a valid URL to shorten.\n│ Usage: .shorten https://example.com/very/long/url\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const res = await axios.get(`https://tinyurl.com/api-create.php?url=${encodeURIComponent(url)}`, { timeout: 8000 });
+            const short = res.data;
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 URL Sʜᴏʀᴛᴇɴᴇʀ」
+│
+│ 🔗 Original: ${url.slice(0,60)}${url.length>60?'...':''}\n│ ✅ Shortened: ${short}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 URL Sʜᴏʀᴛᴇɴᴇʀ」
+│
+│ Couldn't shorten that. It stays long.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

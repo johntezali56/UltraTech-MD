@@ -1,1 +1,44 @@
-function a0_0x3fc4(){const _0x463b37=['230131nHMYLs','stop','*\x0a│\x20\x0a│\x20Flood:\x208\x20msgs\x20/\x206s\x20·\x20Same\x20text:\x204x\x20/\x2020s\x20·\x2018+/min\x0a│\x20\x0a│\x20Usage:\x0a│\x20*','antispam\x20kick*\x20→\x20kick\x20spammers\x0a│\x20*','strict','antispam\x20on*\x20\x20\x20→\x20warn\x20spammers\x0a│\x20*','enabled\x20in\x20WARN\x20mode\x20⚠️','This\x20command\x20is\x20for\x20groups\x20only.','14637RUaixQ','antispam','56SeZcAD','32GlZMoM','14760NmUhOt','130jcvZWQ','*\x0aUse:\x20*on*,\x20*off*,\x20or\x20*kick*','ban','start','reactKey','813869Midhhg','sendMessage','spamblock','remove','@g.us','ignored','yes','enabled','\x0a│\x20\x0a│\x20Spammers\x20(flood\x20/\x20repeat)\x20will\x20be\x20','has','disabled\x20❌','endsWith','toLowerCase','enable','deactivated','205150lnZYEh','off','antiflood','Toggle\x20anti-spam\x20for\x20group:\x20off\x20/\x20warn\x20/\x20kick.\x20Usage:\x20.antispam\x20on|off|kick','Invalid\x20option:\x20*','chat','474FROOuf','activated','antispam\x20off*\x20\x20→\x20disable\x0a│\x20\x0a│\x20Aliases:\x20on/enable/warn/kick/off/disable','599704QdDhnr','8991GjfAZL','catch','enabled\x20in\x20KICK\x20mode\x20🦾','nospam','warn'];a0_0x3fc4=function(){return _0x463b37;};return a0_0x3fc4();}const a0_0x4b844c=a0_0x50ad;(function(_0x512129,_0x5ebcd8){const _0x21c937=a0_0x50ad,_0x58fe56=_0x512129();while(!![]){try{const _0x56557f=-parseInt(_0x21c937(0x7f))/0x1+parseInt(_0x21c937(0x99))/0x2*(parseInt(_0x21c937(0x96))/0x3)+-parseInt(_0x21c937(0x88))/0x4+parseInt(_0x21c937(0x9a))/0x5*(parseInt(_0x21c937(0x85))/0x6)+-parseInt(_0x21c937(0xa0))/0x7+-parseInt(_0x21c937(0x98))/0x8*(-parseInt(_0x21c937(0x89))/0x9)+-parseInt(_0x21c937(0x9b))/0xa*(-parseInt(_0x21c937(0x8e))/0xb);if(_0x56557f===_0x5ebcd8)break;else _0x58fe56['push'](_0x58fe56['shift']());}catch(_0x191cf3){_0x58fe56['push'](_0x58fe56['shift']());}}}(a0_0x3fc4,0x1d06f));import{getGroupSettings,updateGroupSetting}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x50ad(_0xd47af,_0x4e8b66){_0xd47af=_0xd47af-0x74;const _0x3fc48c=a0_0x3fc4();let _0x50ad8e=_0x3fc48c[_0xd47af];return _0x50ad8e;}const fmt=_0x30eca9=>'╭─❏\x20「\x20ANTISPAM」\x0a│\x20'+_0x30eca9+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_ON=new Set(['on',a0_0x4b844c(0x7d),a0_0x4b844c(0x77),'activate',a0_0x4b844c(0x86),'true','1',a0_0x4b844c(0x76),a0_0x4b844c(0x9e),a0_0x4b844c(0x8d)]),_OFF=new Set(['off','disable','disabled','deactivate',a0_0x4b844c(0x7e),'false','0','no',a0_0x4b844c(0x8f)]),_KICK=new Set(['kick',a0_0x4b844c(0xa3),a0_0x4b844c(0x9d),'hard',a0_0x4b844c(0x92)]);export default{'name':'antispam','aliases':[a0_0x4b844c(0x8c),'blockspam',a0_0x4b844c(0xa2),a0_0x4b844c(0x81),'nflood'],'description':a0_0x4b844c(0x82),'run':async _0x2c468c=>{const _0x30503d=a0_0x4b844c,{client:_0x4e300e,m:_0x5bed40,args:_0x366b40,prefix:_0x40abb2}=_0x2c468c;if(!_0x5bed40[_0x30503d(0x84)]?.[_0x30503d(0x7b)](_0x30503d(0x74)))return sendInteractive(_0x4e300e,_0x5bed40,fmt(_0x30503d(0x95)));await _0x4e300e[_0x30503d(0xa1)](_0x5bed40[_0x30503d(0x84)],{'react':{'text':'⌛','key':_0x5bed40['reactKey']}});const _0x1cdea1=(_0x366b40[0x0]||'')[_0x30503d(0x7c)](),_0x9bfb0c=await getGroupSettings(_0x5bed40[_0x30503d(0x84)]),_0x3dc7f9=_0x9bfb0c?.[_0x30503d(0x97)]||'off';if(!_0x1cdea1)return await _0x4e300e[_0x30503d(0xa1)](_0x5bed40[_0x30503d(0x84)],{'react':{'text':'📋','key':_0x5bed40[_0x30503d(0x9f)]}})[_0x30503d(0x8a)](()=>{}),sendInteractive(_0x4e300e,_0x5bed40,fmt('Status:\x20*'+_0x3dc7f9['toUpperCase']()+_0x30503d(0x90)+_0x40abb2+_0x30503d(0x93)+_0x40abb2+_0x30503d(0x91)+_0x40abb2+_0x30503d(0x87)));let _0x4fb4aa;if(_KICK[_0x30503d(0x79)](_0x1cdea1))_0x4fb4aa='kick';else{if(_ON[_0x30503d(0x79)](_0x1cdea1))_0x4fb4aa='warn';else{if(_OFF[_0x30503d(0x79)](_0x1cdea1))_0x4fb4aa='off';else return await _0x4e300e[_0x30503d(0xa1)](_0x5bed40[_0x30503d(0x84)],{'react':{'text':'❌','key':_0x5bed40[_0x30503d(0x9f)]}})['catch'](()=>{}),sendInteractive(_0x4e300e,_0x5bed40,fmt(_0x30503d(0x83)+_0x1cdea1+_0x30503d(0x9c)));}}await updateGroupSetting(_0x5bed40['chat'],_0x30503d(0x97),_0x4fb4aa),await _0x4e300e[_0x30503d(0xa1)](_0x5bed40[_0x30503d(0x84)],{'react':{'text':'✅','key':_0x5bed40['reactKey']}})[_0x30503d(0x8a)](()=>{});const _0x3655d8=_0x4fb4aa===_0x30503d(0x80)?_0x30503d(0x7a):_0x4fb4aa==='kick'?_0x30503d(0x8b):_0x30503d(0x94);return sendInteractive(_0x4e300e,_0x5bed40,fmt('Anti-Spam\x20'+_0x3655d8+_0x30503d(0x78)+(_0x4fb4aa===_0x30503d(0x80)?_0x30503d(0x75):_0x4fb4aa==='kick'?'deleted\x20+\x20kicked':'deleted\x20+\x20warned')));}};
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 ANTISPAM」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const _ON   = new Set(['on','enable','enabled','activate','activated','true','1','yes','start','warn']);
+const _OFF  = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+const _KICK = new Set(['kick','remove','ban','hard','strict']);
+
+export default {
+    name: 'antispam',
+    aliases: ['nospam', 'blockspam', 'spamblock', 'antiflood', 'nflood'],
+    description: 'Toggle anti-spam for group: off / warn / kick. Usage: .antispam on|off|kick',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        if (!m.chat?.endsWith('@g.us')) {
+            return sendInteractive(client, m, fmt('This command is for groups only.'));
+        }
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const val = (args[0] || '').toLowerCase();
+        const gs = await getGroupSettings(m.chat);
+        const current = gs?.antispam || 'off';
+
+        if (!val) {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Status: *${current.toUpperCase()}*\n│ \n│ Flood: 8 msgs / 6s · Same text: 4x / 20s · 18+/min\n│ \n│ Usage:\n│ *${prefix}antispam on*   → warn spammers\n│ *${prefix}antispam kick* → kick spammers\n│ *${prefix}antispam off*  → disable\n│ \n│ Aliases: on/enable/warn/kick/off/disable`));
+        }
+
+        let newVal;
+        if (_KICK.has(val)) newVal = 'kick';
+        else if (_ON.has(val)) newVal = 'warn';
+        else if (_OFF.has(val)) newVal = 'off';
+        else {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Invalid option: *${val}*\nUse: *on*, *off*, or *kick*`));
+        }
+
+        await updateGroupSetting(m.chat, 'antispam', newVal);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        const desc = newVal === 'off' ? 'disabled ❌' : newVal === 'kick' ? 'enabled in KICK mode 🦾' : 'enabled in WARN mode ⚠️';
+        return sendInteractive(client, m, fmt(`Anti-Spam ${desc}\n│ \n│ Spammers (flood / repeat) will be ${newVal === 'off' ? 'ignored' : newVal === 'kick' ? 'deleted + kicked' : 'deleted + warned'}`));
+    }
+};

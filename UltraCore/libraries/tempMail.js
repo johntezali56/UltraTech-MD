@@ -1,1 +1,164 @@
-const a0_0x638921=a0_0x3d45;(function(_0x4756df,_0x1f3f21){const _0x4b9b97=a0_0x3d45,_0x38818a=_0x4756df();while(!![]){try{const _0x992039=-parseInt(_0x4b9b97(0x151))/0x1+parseInt(_0x4b9b97(0x14d))/0x2+-parseInt(_0x4b9b97(0x150))/0x3*(-parseInt(_0x4b9b97(0x153))/0x4)+parseInt(_0x4b9b97(0x168))/0x5*(-parseInt(_0x4b9b97(0x166))/0x6)+parseInt(_0x4b9b97(0x133))/0x7*(parseInt(_0x4b9b97(0x160))/0x8)+parseInt(_0x4b9b97(0x15b))/0x9+parseInt(_0x4b9b97(0x146))/0xa;if(_0x992039===_0x1f3f21)break;else _0x38818a['push'](_0x38818a['shift']());}catch(_0x5b4617){_0x38818a['push'](_0x38818a['shift']());}}}(a0_0x348a,0x461f1));import a0_0xe68e9f from'axios';import a0_0x18fbaa from'fs';import a0_0x37d7cf from'path';const UA=a0_0x638921(0x167),HEADERS={'User-Agent':UA},encodeSession=_0x577274=>Buffer[a0_0x638921(0x159)](JSON[a0_0x638921(0x157)](_0x577274))['toString'](a0_0x638921(0x16d)),decodeSession=_0x565d97=>JSON[a0_0x638921(0x143)](Buffer[a0_0x638921(0x159)](_0x565d97,a0_0x638921(0x16d))[a0_0x638921(0x155)]('utf8')),randomName=()=>a0_0x638921(0x132)+Math[a0_0x638921(0x163)]()[a0_0x638921(0x155)](0x24)[a0_0x638921(0x16a)](0x2,0xa),randomPassword=()=>Math[a0_0x638921(0x163)]()[a0_0x638921(0x155)](0x24)[a0_0x638921(0x16a)](0x2)+a0_0x638921(0x147),sleep=_0x5af071=>new Promise(_0x4cd3b2=>setTimeout(_0x4cd3b2,_0x5af071));async function request(_0x285a2c,_0x989aec=0x3){const _0x1be904=a0_0x638921;let _0x35553d=null;for(let _0x4af4b1=0x0;_0x4af4b1<_0x989aec;_0x4af4b1++){try{return await a0_0xe68e9f({'timeout':0x4e20,..._0x285a2c});}catch(_0x4efcf7){_0x35553d=_0x4efcf7;const _0x26db64=_0x4efcf7[_0x1be904(0x138)]?.['status'];if(_0x26db64!==0x1ad&&!(_0x26db64>=0x1f4))throw _0x4efcf7;await sleep(0x5dc*(_0x4af4b1+0x1));}}throw _0x35553d;}async function createMailTm(){const _0x4a39c3=a0_0x638921,{data:_0x1aafb3}=await request({'method':_0x4a39c3(0x172),'url':'https://api.mail.tm/domains','headers':HEADERS}),_0x152faa=_0x1aafb3[_0x4a39c3(0x139)]||[];if(!_0x152faa['length'])throw new Error(_0x4a39c3(0x16c));const _0x19caab=_0x152faa[Math[_0x4a39c3(0x145)](Math[_0x4a39c3(0x163)]()*_0x152faa[_0x4a39c3(0x154)])]['domain'],_0x8488cc=randomName()+'@'+_0x19caab,_0x1c4b4f=randomPassword();await request({'method':'post','url':_0x4a39c3(0x135),'data':{'address':_0x8488cc,'password':_0x1c4b4f},'headers':{...HEADERS,'Content-Type':'application/json'}});const {data:_0x10ef69}=await request({'method':'post','url':_0x4a39c3(0x142),'data':{'address':_0x8488cc,'password':_0x1c4b4f},'headers':{...HEADERS,'Content-Type':_0x4a39c3(0x152)}});if(!_0x10ef69[_0x4a39c3(0x131)])throw new Error('mail.tm\x20token\x20missing');return{'email':_0x8488cc,'sessionId':encodeSession({'p':'mt','e':_0x8488cc,'t':_0x10ef69[_0x4a39c3(0x131)]})};}async function createGuerrilla(){const _0x2a9f0b=a0_0x638921,_0x153796=await request({'method':_0x2a9f0b(0x172),'url':_0x2a9f0b(0x15d),'headers':HEADERS}),{email_addr:_0x3a1581,sid_token:_0x193141}=_0x153796[_0x2a9f0b(0x130)]||{};if(!_0x3a1581||!_0x193141)throw new Error(_0x2a9f0b(0x16f));const _0x4eb4f1=(_0x153796['headers']['set-cookie']||[])['map'](_0x47dbfc=>_0x47dbfc[_0x2a9f0b(0x13d)](';')[0x0])[_0x2a9f0b(0x156)](';\x20');return{'email':_0x3a1581,'sessionId':encodeSession({'p':'gm','e':_0x3a1581,'s':_0x193141,'c':_0x4eb4f1})};}export async function createTempMail(){const _0x16cf6e=a0_0x638921,_0x599f5d=[createMailTm,createGuerrilla];let _0x16b131=null;for(const _0x38cb47 of _0x599f5d){try{return await _0x38cb47();}catch(_0x3f00b4){_0x16b131=_0x3f00b4;}}throw _0x16b131||new Error(_0x16cf6e(0x164));}async function inboxMailTm(_0x1949fe){const _0xb05c5=a0_0x638921,_0xc8ad73={...HEADERS,'Authorization':_0xb05c5(0x13e)+_0x1949fe['t']},{data:_0x242a79}=await request({'method':_0xb05c5(0x172),'url':'https://api.mail.tm/messages','headers':_0xc8ad73}),_0x132e02=_0x242a79[_0xb05c5(0x139)]||[],_0x100d7b=[];for(const _0x38af2f of _0x132e02['slice'](0x0,0x5)){let _0x49df83=_0x38af2f[_0xb05c5(0x14e)]||'';try{const {data:_0x24c0d6}=await request({'method':_0xb05c5(0x172),'url':_0xb05c5(0x13c)+_0x38af2f['id'],'headers':_0xc8ad73});_0x49df83=_0x24c0d6['text']||_0x49df83;}catch{}_0x100d7b['push']({'from':_0x38af2f[_0xb05c5(0x159)]?.['address']||'Unknown','subject':_0x38af2f['subject']||'No\x20Subject','text':_0x49df83});}return{'total':_0x242a79['hydra:totalItems']??_0x132e02[_0xb05c5(0x154)],'emails':_0x100d7b};}function a0_0x3d45(_0x442b00,_0x30b243){_0x442b00=_0x442b00-0x130;const _0x348a13=a0_0x348a();let _0x3d453e=_0x348a13[_0x442b00];return _0x3d453e;}async function inboxGuerrilla(_0x1b46d6){const _0x22c116=a0_0x638921,_0x3adc44={...HEADERS,'Cookie':_0x1b46d6['c']||''},{data:_0xe91e2}=await request({'method':_0x22c116(0x172),'url':_0x22c116(0x134)+_0x1b46d6['s'],'headers':_0x3adc44}),_0x4c2fe8=(_0xe91e2[_0x22c116(0x161)]||[])['filter'](_0x3b08d7=>_0x3b08d7[_0x22c116(0x148)]!==_0x22c116(0x15c)),_0x2651b6=[];for(const _0x34f7a8 of _0x4c2fe8[_0x22c116(0x16a)](0x0,0x5)){let _0x315412=_0x34f7a8[_0x22c116(0x14c)]||'';try{const {data:_0x4ab613}=await request({'method':_0x22c116(0x172),'url':_0x22c116(0x15e)+_0x34f7a8['mail_id']+_0x22c116(0x137)+_0x1b46d6['s'],'headers':_0x3adc44});_0x315412=(_0x4ab613['mail_body']||'')[_0x22c116(0x16b)](/<[^>]*>/g,'\x20')[_0x22c116(0x16b)](/\s+/g,'\x20')[_0x22c116(0x169)]()||_0x315412;}catch{}_0x2651b6['push']({'from':_0x34f7a8[_0x22c116(0x148)]||_0x22c116(0x14b),'subject':_0x34f7a8[_0x22c116(0x158)]||_0x22c116(0x141),'text':_0x315412});}return{'total':_0x4c2fe8[_0x22c116(0x154)],'emails':_0x2651b6};}export async function checkTempInbox(_0x3c118b){const _0x3ce36d=a0_0x638921;let _0x2703f5;try{_0x2703f5=decodeSession(_0x3c118b);}catch{throw new Error(_0x3ce36d(0x15f));}if(_0x2703f5['p']==='mt')return inboxMailTm(_0x2703f5);if(_0x2703f5['p']==='gm')return inboxGuerrilla(_0x2703f5);throw new Error(_0x3ce36d(0x15f));}export function formatInboxText(_0x2360c2,_0x5b74d4){const _0x173191=a0_0x638921;if(_0x2360c2===0x0)return _0x173191(0x171);let _0x5adc05='╭─❏\x20「\x20Tᴇᴍᴘ\x20Iɴʙᴏx」\x0a│\x20Inbox:\x20'+_0x2360c2+_0x173191(0x170)+(_0x2360c2>0x1?'s':'')+_0x173191(0x13f);return _0x5b74d4[_0x173191(0x140)]((_0x42fa23,_0x450b83)=>{const _0x56e21e=_0x173191;_0x5adc05+=_0x56e21e(0x13a)+(_0x450b83+0x1)+_0x56e21e(0x15a)+(_0x42fa23[_0x56e21e(0x159)]||'Unknown')+'\x0a│\x20Subject:\x20'+(_0x42fa23['subject']||_0x56e21e(0x141))+'\x0a';if(_0x42fa23['text']&&_0x42fa23[_0x56e21e(0x16e)][_0x56e21e(0x169)]()){const _0x5ace7d=_0x42fa23[_0x56e21e(0x16e)]['replace'](/\r\n/g,'\x0a')[_0x56e21e(0x169)](),_0x4556d6=_0x5ace7d[_0x56e21e(0x14f)](0x0,0x1f4)+(_0x5ace7d[_0x56e21e(0x154)]>0x1f4?_0x56e21e(0x165):''),_0x5c4a90=_0x4556d6[_0x56e21e(0x13d)]('\x0a');_0x5adc05+='│\x20Content:\x20'+_0x5c4a90[0x0]+'\x0a';for(const _0x126e4e of _0x5c4a90[_0x56e21e(0x16a)](0x1))_0x5adc05+='│\x20'+_0x126e4e+'\x0a';}}),_0x5adc05+=_0x173191(0x144),_0x5adc05;}const CODE_FILE=a0_0x37d7cf[a0_0x638921(0x156)](process['cwd'](),a0_0x638921(0x130),a0_0x638921(0x13b));let codeMap=null;function loadCodeMap(){const _0x73a890=a0_0x638921;if(codeMap)return codeMap;try{codeMap=JSON['parse'](a0_0x18fbaa['readFileSync'](CODE_FILE,_0x73a890(0x14a)));}catch{codeMap={};}return codeMap;}function saveCodeMap(){const _0x4a32ab=a0_0x638921;try{a0_0x18fbaa[_0x4a32ab(0x162)](a0_0x37d7cf[_0x4a32ab(0x136)](CODE_FILE),{'recursive':!![]}),a0_0x18fbaa[_0x4a32ab(0x149)](CODE_FILE,JSON['stringify'](codeMap));}catch{}}export function registerSessionCode(_0x4d9469){const _0x46a33d=a0_0x638921,_0x2f0c8c=loadCodeMap();let _0x4af6bd;do{_0x4af6bd=Math['random']()[_0x46a33d(0x155)](0x24)[_0x46a33d(0x16a)](0x2,0xa);}while(_0x2f0c8c[_0x4af6bd]);_0x2f0c8c[_0x4af6bd]=_0x4d9469;const _0x9097c7=Object['keys'](_0x2f0c8c);if(_0x9097c7[_0x46a33d(0x154)]>0xc8){for(const _0x4a2e98 of _0x9097c7['slice'](0x0,_0x9097c7[_0x46a33d(0x154)]-0xc8))delete _0x2f0c8c[_0x4a2e98];}return saveCodeMap(),_0x4af6bd;}function a0_0x348a(){const _0x2c7add=['Bearer\x20','\x20found\x0a','forEach','No\x20Subject','https://api.mail.tm/token','parse','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','floor','295300SQdFbV','Aa1!','mail_from','writeFileSync','utf8','Unknown','mail_excerpt','162508pQKwdo','intro','substring','42474BDfvHo','290248EtOkfV','application/json','60iMEWqE','length','toString','join','stringify','mail_subject','from',':\x0a│\x20From:\x20','1050858QXzaoL','no-reply@guerrillamail.com','https://www.guerrillamail.com/ajax.php?f=get_email_address&ip=127.0.0.1&agent=Mozilla_foo','https://www.guerrillamail.com/ajax.php?f=fetch_email&email_id=','Invalid\x20session\x20ID','32NiEHSm','list','mkdirSync','random','All\x20temp\x20mail\x20providers\x20failed','...','6vKbTYZ','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0\x20Safari/537.36','2041395JOdQbd','trim','slice','replace','No\x20mail.tm\x20domains\x20available','base64url','text','Guerrilla\x20session\x20missing','\x20email','╭─❏\x20「\x20Tᴇᴍᴘ\x20Iɴʙᴏx」\x0a│\x20Inbox\x20is\x20empty,\x20genius.\x0a│\x20No\x20emails\x20yet.\x0a│\x20Use\x20your\x20temp\x20email\x20somewhere\x0a│\x20and\x20check\x20back.\x0a│\x20Total\x20Emails:\x200\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','get','data','token','ultratech','955199BFCvvN','https://www.guerrillamail.com/ajax.php?f=check_email&seq=0&sid_token=','https://api.mail.tm/accounts','dirname','&sid_token=','response','hydra:member','│\x20\x0a│\x20Email\x20','tempMailSessions.json','https://api.mail.tm/messages/','split'];a0_0x348a=function(){return _0x2c7add;};return a0_0x348a();}export function resolveSessionCode(_0x58163b){return loadCodeMap()[_0x58163b]||null;}
+import axios from 'axios';
+import fs from 'fs';
+import path from 'path';
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+const HEADERS = { 'User-Agent': UA };
+
+const encodeSession = (data) => Buffer.from(JSON.stringify(data)).toString('base64url');
+const decodeSession = (id) => JSON.parse(Buffer.from(id, 'base64url').toString('utf8'));
+
+const randomName = () => `ultratech${Math.random().toString(36).slice(2, 10)}`;
+const randomPassword = () => Math.random().toString(36).slice(2) + 'Aa1!';
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function request(config, retries = 3) {
+    let lastError = null;
+    for (let attempt = 0; attempt < retries; attempt++) {
+        try {
+            return await axios({ timeout: 20000, ...config });
+        } catch (e) {
+            lastError = e;
+            const status = e.response?.status;
+            if (status !== 429 && !(status >= 500)) throw e;
+            await sleep(1500 * (attempt + 1));
+        }
+    }
+    throw lastError;
+}
+
+async function createMailTm() {
+    const { data: domains } = await request({ method: 'get', url: 'https://api.mail.tm/domains', headers: HEADERS });
+    const list = domains['hydra:member'] || [];
+    if (!list.length) throw new Error('No mail.tm domains available');
+    const domain = list[Math.floor(Math.random() * list.length)].domain;
+    const address = `${randomName()}@${domain}`;
+    const password = randomPassword();
+    await request({ method: 'post', url: 'https://api.mail.tm/accounts', data: { address, password }, headers: { ...HEADERS, 'Content-Type': 'application/json' } });
+    const { data: auth } = await request({ method: 'post', url: 'https://api.mail.tm/token', data: { address, password }, headers: { ...HEADERS, 'Content-Type': 'application/json' } });
+    if (!auth.token) throw new Error('mail.tm token missing');
+    return { email: address, sessionId: encodeSession({ p: 'mt', e: address, t: auth.token }) };
+}
+
+async function createGuerrilla() {
+    const res = await request({ method: 'get', url: 'https://www.guerrillamail.com/ajax.php?f=get_email_address&ip=127.0.0.1&agent=Mozilla_foo', headers: HEADERS });
+    const { email_addr, sid_token } = res.data || {};
+    if (!email_addr || !sid_token) throw new Error('Guerrilla session missing');
+    const cookie = (res.headers['set-cookie'] || []).map(c => c.split(';')[0]).join('; ');
+    return { email: email_addr, sessionId: encodeSession({ p: 'gm', e: email_addr, s: sid_token, c: cookie }) };
+}
+
+export async function createTempMail() {
+    const providers = [createMailTm, createGuerrilla];
+    let lastError = null;
+    for (const create of providers) {
+        try {
+            return await create();
+        } catch (e) {
+            lastError = e;
+        }
+    }
+    throw lastError || new Error('All temp mail providers failed');
+}
+
+async function inboxMailTm(session) {
+    const headers = { ...HEADERS, Authorization: `Bearer ${session.t}` };
+    const { data } = await request({ method: 'get', url: 'https://api.mail.tm/messages', headers });
+    const list = data['hydra:member'] || [];
+    const emails = [];
+    for (const item of list.slice(0, 5)) {
+        let text = item.intro || '';
+        try {
+            const { data: full } = await request({ method: 'get', url: `https://api.mail.tm/messages/${item.id}`, headers });
+            text = full.text || text;
+        } catch {}
+        emails.push({ from: item.from?.address || 'Unknown', subject: item.subject || 'No Subject', text });
+    }
+    return { total: data['hydra:totalItems'] ?? list.length, emails };
+}
+
+async function inboxGuerrilla(session) {
+    const headers = { ...HEADERS, Cookie: session.c || '' };
+    const { data } = await request({ method: 'get', url: `https://www.guerrillamail.com/ajax.php?f=check_email&seq=0&sid_token=${session.s}`, headers });
+    const list = (data.list || []).filter(mail => mail.mail_from !== 'no-reply@guerrillamail.com');
+    const emails = [];
+    for (const item of list.slice(0, 5)) {
+        let text = item.mail_excerpt || '';
+        try {
+            const { data: full } = await request({ method: 'get', url: `https://www.guerrillamail.com/ajax.php?f=fetch_email&email_id=${item.mail_id}&sid_token=${session.s}`, headers });
+            text = (full.mail_body || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim() || text;
+        } catch {}
+        emails.push({ from: item.mail_from || 'Unknown', subject: item.mail_subject || 'No Subject', text });
+    }
+    return { total: list.length, emails };
+}
+
+export async function checkTempInbox(sessionId) {
+    let session;
+    try {
+        session = decodeSession(sessionId);
+    } catch {
+        throw new Error('Invalid session ID');
+    }
+    if (session.p === 'mt') return inboxMailTm(session);
+    if (session.p === 'gm') return inboxGuerrilla(session);
+    throw new Error('Invalid session ID');
+}
+
+export function formatInboxText(total, emails) {
+    if (total === 0) {
+        return `╭─❏ 「 Tᴇᴍᴘ Iɴʙᴏx」
+│ Inbox is empty, genius.
+│ No emails yet.
+│ Use your temp email somewhere
+│ and check back.
+│ Total Emails: 0
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    }
+    let inboxText = `╭─❏ 「 Tᴇᴍᴘ Iɴʙᴏx」
+│ Inbox: ${total} email${total > 1 ? 's' : ''} found\n`;
+    emails.forEach((email, index) => {
+        inboxText += `│ \n│ Email ${index + 1}:\n│ From: ${email.from || 'Unknown'}\n│ Subject: ${email.subject || 'No Subject'}\n`;
+        if (email.text && email.text.trim()) {
+            const cleanText = email.text.replace(/\r\n/g, '\n').trim();
+            const truncated = cleanText.substring(0, 500) + (cleanText.length > 500 ? '...' : '');
+            const lines = truncated.split('\n');
+            inboxText += `│ Content: ${lines[0]}\n`;
+            for (const line of lines.slice(1)) inboxText += `│ ${line}\n`;
+        }
+    });
+    inboxText += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    return inboxText;
+}
+
+const CODE_FILE = path.join(process.cwd(), 'data', 'tempMailSessions.json');
+let codeMap = null;
+
+function loadCodeMap() {
+    if (codeMap) return codeMap;
+    try { codeMap = JSON.parse(fs.readFileSync(CODE_FILE, 'utf8')); } catch { codeMap = {}; }
+    return codeMap;
+}
+
+function saveCodeMap() {
+    try {
+        fs.mkdirSync(path.dirname(CODE_FILE), { recursive: true });
+        fs.writeFileSync(CODE_FILE, JSON.stringify(codeMap));
+    } catch {}
+}
+
+export function registerSessionCode(sessionId) {
+    const map = loadCodeMap();
+    let code;
+    do { code = Math.random().toString(36).slice(2, 10); } while (map[code]);
+    map[code] = sessionId;
+    const keys = Object.keys(map);
+    if (keys.length > 200) { for (const k of keys.slice(0, keys.length - 200)) delete map[k]; }
+    saveCodeMap();
+    return code;
+}
+
+export function resolveSessionCode(code) {
+    return loadCodeMap()[code] || null;
+}

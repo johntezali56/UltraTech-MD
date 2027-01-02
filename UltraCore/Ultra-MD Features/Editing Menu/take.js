@@ -1,1 +1,137 @@
-(function(_0x274e46,_0x39a24a){const _0x553772=a0_0x3e72,_0x3dc591=_0x274e46();while(!![]){try{const _0x4d7c07=parseInt(_0x553772(0x11e))/0x1*(-parseInt(_0x553772(0x128))/0x2)+-parseInt(_0x553772(0x113))/0x3+parseInt(_0x553772(0x131))/0x4*(-parseInt(_0x553772(0x127))/0x5)+-parseInt(_0x553772(0x10c))/0x6*(parseInt(_0x553772(0x122))/0x7)+-parseInt(_0x553772(0x106))/0x8*(-parseInt(_0x553772(0x112))/0x9)+parseInt(_0x553772(0x12b))/0xa*(parseInt(_0x553772(0x118))/0xb)+-parseInt(_0x553772(0x11c))/0xc*(-parseInt(_0x553772(0x12c))/0xd);if(_0x4d7c07===_0x39a24a)break;else _0x3dc591['push'](_0x3dc591['shift']());}catch(_0x4cf1c9){_0x3dc591['push'](_0x3dc591['shift']());}}}(a0_0x48e4,0x992d9));import{Sticker,StickerTypes}from'wa-sticker-formatter';import{downloadContentFromMessage}from'@whiskeysockets/baileys';import{promises as a0_0x1bb21b}from'fs';import{fileURLToPath}from'url';import{dirname}from'path';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import a0_0x5da106 from'path';function a0_0x48e4(){const _0x577d69=['ᅠᅠᅠᅠ','6890TFHoCG','10yabVXM','sticker','mediaKey','1090XlOESm','13teUBrP','isAnimated','FULL','quoted','unlink','1124qKQECk','temp-take-','length','height','Failed\x20to\x20download\x20media','test','12345','mimetype','chat','mp4','8HTPfLm','stickerMessage','quotedMessage','Failed\x20to\x20download\x20sticker','audioMessage','toBuffer','5552814oOAKxN','error','imageMessage','sendMessage','message','extendedTextMessage','288756TVcllr','932046MunqFZ','videoMessage','╭─❏\x20「\x20TAKE\x20」\x0a│\x20\x0a│\x20Quote\x20or\x20send\x20an\x20image,\x20short\x20video,\x0a│\x20or\x20sticker\x20to\x20steal\x20the\x20watermark.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','audioStickerMessage','downloadMediaMessage','84667IfUoZV','download','transparent','seconds','26475108PPtzbv','writeFile','165306GPFDNk','from','now','contextInfo','7ucAgwx','WatermarkSticker\x20error:','╭─❏\x20「\x20ERROR\x20」\x0a│\x20\x0a│\x20Error\x20while\x20creating\x20sticker.\x0a│\x20Please\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','reactKey'];a0_0x48e4=function(){return _0x577d69;};return a0_0x48e4();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{patchStickerExif,sendAudioSticker}from'../../libraries/audioSticker.js';async function downloadMedia(_0x566230,_0x4050e1,_0xe28968){const _0x57a968=a0_0x3e72;try{const _0x2bee72=await downloadContentFromMessage(_0x566230,_0x4050e1);let _0x2fc219=Buffer[_0x57a968(0x11f)]([]);for await(const _0x5c44bd of _0x2bee72)_0x2fc219=Buffer['concat']([_0x2fc219,_0x5c44bd]);if(_0x2fc219[_0x57a968(0x133)])return _0x2fc219;}catch{}if(typeof _0xe28968==='function')try{const _0x37b632=await _0xe28968();if(_0x37b632&&_0x37b632[_0x57a968(0x133)])return _0x37b632;}catch{}return null;}function pickSoundSticker(_0x3d7bf5){const _0x331213=a0_0x3e72;if(!_0x3d7bf5)return null;if(_0x3d7bf5['mtype']==='audioStickerMessage'&&_0x3d7bf5['message']?.[_0x331213(0x107)]){const _0x2b8698=_0x3d7bf5[_0x331213(0x110)][_0x331213(0x107)];return{'stickerMsg':_0x2b8698,'audioMsg':_0x2b8698['audioMessage']||null};}if(_0x3d7bf5[_0x331213(0x110)]?.[_0x331213(0x116)]?.[_0x331213(0x110)]?.['stickerMessage']){const _0x56a197=_0x3d7bf5[_0x331213(0x110)]['audioStickerMessage']['message']['stickerMessage'];return{'stickerMsg':_0x56a197,'audioMsg':_0x56a197[_0x331213(0x10a)]||null};}return null;}function a0_0x3e72(_0x355f8d,_0x333e0b){_0x355f8d=_0x355f8d-0x101;const _0x48e435=a0_0x48e4();let _0x3e72a0=_0x48e435[_0x355f8d];return _0x3e72a0;}export default async _0x3728ff=>{const _0x15dd63=a0_0x3e72,{client:_0x12fa51,m:_0x1a78af,pushname:_0x4a07fa}=_0x3728ff;await _0x12fa51['sendMessage'](_0x1a78af['chat'],{'react':{'text':'⌛','key':_0x1a78af['reactKey']}});try{const _0x4f15de=pickSoundSticker(_0x1a78af)||pickSoundSticker(_0x1a78af[_0x15dd63(0x12f)]);if(_0x4f15de){const {stickerMsg:_0x533ea5,audioMsg:_0x1adb66}=_0x4f15de,_0x502905=await downloadMedia(_0x533ea5,_0x15dd63(0x129),()=>_0x1a78af['quoted']?.[_0x15dd63(0x119)]?.());if(!_0x502905||!_0x502905[_0x15dd63(0x133)])throw new Error(_0x15dd63(0x109));const _0x1553e4=await patchStickerExif(_0x502905,{'packname':_0x4a07fa||_0x15dd63(0x126),'author':''});_0x1adb66?.[_0x15dd63(0x12a)]?await sendAudioSticker(_0x12fa51,_0x1a78af['chat'],_0x1553e4,_0x1adb66,{'width':_0x533ea5['width']||0x200,'height':_0x533ea5[_0x15dd63(0x134)]||0x200,'isAnimated':!!_0x533ea5[_0x15dd63(0x12d)]}):await _0x12fa51['sendMessage'](_0x1a78af['chat'],{'sticker':_0x1553e4});await _0x12fa51[_0x15dd63(0x10f)](_0x1a78af[_0x15dd63(0x104)],{'react':{'text':'✅','key':_0x1a78af[_0x15dd63(0x125)]}});return;}let _0x2827af=null;if(_0x1a78af[_0x15dd63(0x110)]?.['imageMessage'])_0x2827af=_0x1a78af[_0x15dd63(0x110)][_0x15dd63(0x10e)];else{if(_0x1a78af['message']?.[_0x15dd63(0x114)])_0x2827af=_0x1a78af[_0x15dd63(0x110)]['videoMessage'];else{if(_0x1a78af['message']?.['stickerMessage'])_0x2827af=_0x1a78af[_0x15dd63(0x110)][_0x15dd63(0x107)];else{if(_0x1a78af['quoted']?.[_0x15dd63(0x110)]?.['imageMessage'])_0x2827af=_0x1a78af[_0x15dd63(0x12f)][_0x15dd63(0x110)][_0x15dd63(0x10e)];else{if(_0x1a78af[_0x15dd63(0x12f)]?.[_0x15dd63(0x110)]?.[_0x15dd63(0x114)])_0x2827af=_0x1a78af[_0x15dd63(0x12f)]['message']['videoMessage'];else{if(_0x1a78af['quoted']?.['message']?.['stickerMessage'])_0x2827af=_0x1a78af['quoted']['message']['stickerMessage'];else{if(_0x1a78af['message']?.[_0x15dd63(0x111)]?.['contextInfo']?.['quotedMessage']?.[_0x15dd63(0x10e)])_0x2827af=_0x1a78af[_0x15dd63(0x110)][_0x15dd63(0x111)][_0x15dd63(0x121)]['quotedMessage'][_0x15dd63(0x10e)];else{if(_0x1a78af[_0x15dd63(0x110)]?.['extendedTextMessage']?.['contextInfo']?.[_0x15dd63(0x108)]?.['videoMessage'])_0x2827af=_0x1a78af['message']['extendedTextMessage'][_0x15dd63(0x121)][_0x15dd63(0x108)][_0x15dd63(0x114)];else _0x1a78af[_0x15dd63(0x110)]?.['extendedTextMessage']?.[_0x15dd63(0x121)]?.['quotedMessage']?.['stickerMessage']&&(_0x2827af=_0x1a78af['message'][_0x15dd63(0x111)]['contextInfo'][_0x15dd63(0x108)][_0x15dd63(0x107)]);}}}}}}}if(!_0x2827af)return await _0x12fa51['sendMessage'](_0x1a78af[_0x15dd63(0x104)],{'react':{'text':'❌','key':_0x1a78af[_0x15dd63(0x125)]}}),sendInteractive(_0x12fa51,_0x1a78af,_0x15dd63(0x115));const _0x4c79b6=_0x2827af[_0x15dd63(0x103)]||'';if(!/image|video|webp/[_0x15dd63(0x101)](_0x4c79b6))return await _0x12fa51['sendMessage'](_0x1a78af['chat'],{'react':{'text':'❌','key':_0x1a78af['reactKey']}}),sendInteractive(_0x12fa51,_0x1a78af,'╭─❏\x20「\x20TAKE\x20」\x0a│\x20\x0a│\x20That\x27s\x20not\x20an\x20image,\x20video\x20or\x20sticker.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0xc65fcf=_0x2827af[_0x15dd63(0x11b)]||0x0;if(/video/['test'](_0x4c79b6)&&_0xc65fcf>0x1e)return await _0x12fa51['sendMessage'](_0x1a78af[_0x15dd63(0x104)],{'react':{'text':'❌','key':_0x1a78af[_0x15dd63(0x125)]}}),sendInteractive(_0x12fa51,_0x1a78af,'╭─❏\x20「\x20TAKE\x20」\x0a│\x20\x0a│\x20Videos\x20must\x20be\x2030\x20seconds\x20or\x20shorter.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x5d3d2d=await _0x12fa51[_0x15dd63(0x117)](_0x2827af);if(!_0x5d3d2d||_0x5d3d2d['length']===0x0)throw new Error(_0x15dd63(0x135));const _0x3378a0=/webp/[_0x15dd63(0x101)](_0x4c79b6)?'webp':/video/[_0x15dd63(0x101)](_0x4c79b6)?_0x15dd63(0x105):'jpg',_0x48d751=a0_0x5da106['join'](__dirname,_0x15dd63(0x132)+Date[_0x15dd63(0x120)]()+'.'+_0x3378a0);await a0_0x1bb21b[_0x15dd63(0x11d)](_0x48d751,_0x5d3d2d);const _0x420c96=new Sticker(_0x48d751,{'pack':_0x4a07fa||_0x15dd63(0x126),'author':'','type':StickerTypes[_0x15dd63(0x12e)],'categories':['🤩','🎉'],'id':_0x15dd63(0x102),'quality':0x32,'background':_0x15dd63(0x11a)}),_0x276e1b=await _0x420c96[_0x15dd63(0x10b)]();await _0x12fa51[_0x15dd63(0x10f)](_0x1a78af['chat'],{'react':{'text':'✅','key':_0x1a78af['reactKey']}}),await _0x12fa51['sendMessage'](_0x1a78af['chat'],{'sticker':_0x276e1b}),await a0_0x1bb21b[_0x15dd63(0x130)](_0x48d751)['catch'](()=>{});}catch(_0x4c8761){console[_0x15dd63(0x10d)](_0x15dd63(0x123),_0x4c8761),await _0x12fa51[_0x15dd63(0x10f)](_0x1a78af['chat'],{'react':{'text':'❌','key':_0x1a78af[_0x15dd63(0x125)]}}),await sendInteractive(_0x12fa51,_0x1a78af,_0x15dd63(0x124));}};
+import { Sticker, StickerTypes } from 'wa-sticker-formatter';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+import { promises as fs } from 'fs';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import path from 'path';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { patchStickerExif, sendAudioSticker } from '../../libraries/audioSticker.js';
+
+async function downloadMedia(mediaMsg, type, fallback) {
+    try {
+        const stream = await downloadContentFromMessage(mediaMsg, type);
+        let buffer = Buffer.from([]);
+        for await (const chunk of stream) buffer = Buffer.concat([buffer, chunk]);
+        if (buffer.length) return buffer;
+    } catch {}
+    if (typeof fallback === 'function') {
+        try {
+            const buffer = await fallback();
+            if (buffer && buffer.length) return buffer;
+        } catch {}
+    }
+    return null;
+}
+
+function pickSoundSticker(src) {
+    if (!src) return null;
+    if (src.mtype === 'audioStickerMessage' && src.message?.stickerMessage) {
+        const st = src.message.stickerMessage;
+        return { stickerMsg: st, audioMsg: st.audioMessage || null };
+    }
+    if (src.message?.audioStickerMessage?.message?.stickerMessage) {
+        const st = src.message.audioStickerMessage.message.stickerMessage;
+        return { stickerMsg: st, audioMsg: st.audioMessage || null };
+    }
+    return null;
+}
+
+export default async (context) => {
+    const { client, m, pushname } = context;
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+        const sound = pickSoundSticker(m) || pickSoundSticker(m.quoted);
+        if (sound) {
+            const { stickerMsg, audioMsg } = sound;
+            const webpBuf = await downloadMedia(stickerMsg, 'sticker', () => m.quoted?.download?.());
+            if (!webpBuf || !webpBuf.length) throw new Error('Failed to download sticker');
+            const patched = await patchStickerExif(webpBuf, { packname: pushname || 'ᅠᅠᅠᅠ', author: '' });
+            if (audioMsg?.mediaKey) {
+                await sendAudioSticker(client, m.chat, patched, audioMsg, {
+                    width: stickerMsg.width || 512,
+                    height: stickerMsg.height || 512,
+                    isAnimated: !!stickerMsg.isAnimated
+                });
+            } else {
+                await client.sendMessage(m.chat, { sticker: patched });
+            }
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return;
+        }
+
+        let mediaMsg = null;
+
+        if (m.message?.imageMessage) {
+            mediaMsg = m.message.imageMessage;
+        } else if (m.message?.videoMessage) {
+            mediaMsg = m.message.videoMessage;
+        } else if (m.message?.stickerMessage) {
+            mediaMsg = m.message.stickerMessage;
+        } else if (m.quoted?.message?.imageMessage) {
+            mediaMsg = m.quoted.message.imageMessage;
+        } else if (m.quoted?.message?.videoMessage) {
+            mediaMsg = m.quoted.message.videoMessage;
+        } else if (m.quoted?.message?.stickerMessage) {
+            mediaMsg = m.quoted.message.stickerMessage;
+        } else if (m.message?.extendedTextMessage?.contextInfo?.quotedMessage?.imageMessage) {
+            mediaMsg = m.message.extendedTextMessage.contextInfo.quotedMessage.imageMessage;
+        } else if (m.message?.extendedTextMessage?.contextInfo?.quotedMessage?.videoMessage) {
+            mediaMsg = m.message.extendedTextMessage.contextInfo.quotedMessage.videoMessage;
+        } else if (m.message?.extendedTextMessage?.contextInfo?.quotedMessage?.stickerMessage) {
+            mediaMsg = m.message.extendedTextMessage.contextInfo.quotedMessage.stickerMessage;
+        }
+
+        if (!mediaMsg) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, '╭─❏ 「 TAKE 」\n│ \n│ Quote or send an image, short video,\n│ or sticker to steal the watermark.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+        }
+
+        const mime = mediaMsg.mimetype || '';
+
+        if (!/image|video|webp/.test(mime)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, '╭─❏ 「 TAKE 」\n│ \n│ That\'s not an image, video or sticker.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+        }
+
+        const videoSeconds = mediaMsg.seconds || 0;
+        if (/video/.test(mime) && videoSeconds > 30) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, '╭─❏ 「 TAKE 」\n│ \n│ Videos must be 30 seconds or shorter.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+        }
+
+        const buffer = await client.downloadMediaMessage(mediaMsg);
+
+        if (!buffer || buffer.length === 0) {
+            throw new Error('Failed to download media');
+        }
+
+        const ext = /webp/.test(mime) ? 'webp' : /video/.test(mime) ? 'mp4' : 'jpg';
+        const tempFile = path.join(__dirname, `temp-take-${Date.now()}.${ext}`);
+        await fs.writeFile(tempFile, buffer);
+
+        const stickerResult = new Sticker(tempFile, {
+            pack: pushname || 'ᅠᅠᅠᅠ',
+            author: '',
+            type: StickerTypes.FULL,
+            categories: ['🤩', '🎉'],
+            id: '12345',
+            quality: 50,
+            background: 'transparent'
+        });
+
+        const stickerBuffer = await stickerResult.toBuffer();
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await client.sendMessage(m.chat, { sticker: stickerBuffer });
+
+        await fs.unlink(tempFile).catch(() => {});
+
+    } catch (error) {
+        console.error('WatermarkSticker error:', error);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, '╭─❏ 「 ERROR 」\n│ \n│ Error while creating sticker.\n│ Please try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+    }
+};

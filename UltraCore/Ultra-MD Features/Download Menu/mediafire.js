@@ -1,1 +1,47 @@
-(function(_0x46872d,_0x48f708){const _0x5a26dd=a0_0x2e8c,_0x30c780=_0x46872d();while(!![]){try{const _0x5365a1=-parseInt(_0x5a26dd(0xed))/0x1+-parseInt(_0x5a26dd(0x108))/0x2*(-parseInt(_0x5a26dd(0xfd))/0x3)+parseInt(_0x5a26dd(0x109))/0x4+parseInt(_0x5a26dd(0xe3))/0x5+-parseInt(_0x5a26dd(0x103))/0x6*(parseInt(_0x5a26dd(0x104))/0x7)+parseInt(_0x5a26dd(0xfb))/0x8+parseInt(_0x5a26dd(0xef))/0x9*(-parseInt(_0x5a26dd(0xf2))/0xa);if(_0x5365a1===_0x48f708)break;else _0x30c780['push'](_0x30c780['shift']());}catch(_0x35e667){_0x30c780['push'](_0x30c780['shift']());}}}(a0_0x3e18,0x8225c));import a0_0x298764 from'axios';import*as a0_0x6e708a from'cheerio';function a0_0x2e8c(_0x2e7a2b,_0x3f1e4c){_0x2e7a2b=_0x2e7a2b-0xe3;const _0x3e1880=a0_0x3e18();let _0x2e8cc4=_0x3e1880[_0x2e7a2b];return _0x2e8cc4;}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3e18(){const _0x5c5e1e=['\x0a│\x20Size:\x20','4406790jirYFP','error','split','application/octet-stream','trim','╭─❏\x20「\x20MEDIAFIRE」\x0a│\x20','Provide\x20a\x20MediaFire\x20link!','load','Download','6247224SRQEsl','get','12pdAesX','includes','reactKey','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','link','text','1741890GFngay','21QdpVIS','replace','href','data','141094mRKuWq','902420QaTTvB','3109245MKEGjW','a#downloadButton','catch','message','sendMessage','Download\x20failed.\x0a│\x20','UltraTech-MD','chat','\x0a│\x20Downloaded\x20by\x20','size','65837kOKbEG','name','9GXWTWP','mediafire-file'];a0_0x3e18=function(){return _0x5c5e1e;};return a0_0x3e18();}import{resolveMediafire,tryChain}from'../../libraries/downloaderChain.js';async function scrapeMediaFire(_0x8d1d65){const _0x24a2a5=a0_0x2e8c,_0x5a998e=await a0_0x298764[_0x24a2a5(0xfc)](_0x8d1d65,{'timeout':0x7530}),_0x29189e=a0_0x6e708a[_0x24a2a5(0xf9)](_0x5a998e[_0x24a2a5(0x107)]),_0x431a21=_0x29189e(_0x24a2a5(0xe4))['attr'](_0x24a2a5(0x106));if(!_0x431a21)throw new Error('download\x20button\x20not\x20found');const _0x193b9d=_0x29189e(_0x24a2a5(0xe4))[_0x24a2a5(0x102)]()['replace'](_0x24a2a5(0xfa),'')[_0x24a2a5(0x105)](/[()\n]/g,'')['trim'](),_0x44872c=_0x431a21[_0x24a2a5(0xf4)]('/')[0x5]||_0x24a2a5(0xf0);return{'link':_0x431a21,'name':_0x44872c,'size':_0x193b9d};}export default async _0x588a4d=>{const _0x3c95e0=a0_0x2e8c,{client:_0x55631f,m:_0x423731,text:_0x38dbfa,botname:_0xbc1f03}=_0x588a4d;await _0x55631f['sendMessage'](_0x423731[_0x3c95e0(0xea)],{'react':{'text':'⌛','key':_0x423731['reactKey']}})['catch'](()=>{});const _0x2459a9=_0x1ee37a=>_0x3c95e0(0xf7)+_0x1ee37a+_0x3c95e0(0x100);if(!_0x38dbfa)return await _0x55631f[_0x3c95e0(0xe7)](_0x423731[_0x3c95e0(0xea)],{'react':{'text':'❌','key':_0x423731['reactKey']}})[_0x3c95e0(0xe5)](()=>{}),sendInteractive(_0x55631f,_0x423731,_0x2459a9(_0x3c95e0(0xf8)));if(!_0x38dbfa[_0x3c95e0(0xfe)]('mediafire.com'))return await _0x55631f[_0x3c95e0(0xe7)](_0x423731['chat'],{'react':{'text':'❌','key':_0x423731[_0x3c95e0(0xff)]}})[_0x3c95e0(0xe5)](()=>{}),sendInteractive(_0x55631f,_0x423731,_0x2459a9('That\x20doesn\x27t\x20look\x20like\x20a\x20MediaFire\x20link.'));try{const _0x27728=await tryChain('MediaFire',[()=>resolveMediafire(_0x38dbfa[_0x3c95e0(0xf6)]()),()=>scrapeMediaFire(_0x38dbfa['trim']())]);await _0x55631f[_0x3c95e0(0xe7)](_0x423731[_0x3c95e0(0xea)],{'react':{'text':'✅','key':_0x423731[_0x3c95e0(0xff)]}})[_0x3c95e0(0xe5)](()=>{}),await _0x55631f[_0x3c95e0(0xe7)](_0x423731[_0x3c95e0(0xea)],{'document':{'url':_0x27728[_0x3c95e0(0x101)]},'fileName':_0x27728[_0x3c95e0(0xee)],'mimetype':_0x3c95e0(0xf5),'caption':'╭─❏\x20「\x20MEDIAFIRE\x20DL」\x0a│\x20File:\x20'+_0x27728[_0x3c95e0(0xee)]+(_0x27728[_0x3c95e0(0xec)]?_0x3c95e0(0xf1)+_0x27728['size']:'')+_0x3c95e0(0xeb)+(_0xbc1f03||_0x3c95e0(0xe9))+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x99024e){console[_0x3c95e0(0xf3)]('mediafire\x20error:',_0x99024e),await _0x55631f[_0x3c95e0(0xe7)](_0x423731['chat'],{'react':{'text':'❌','key':_0x423731[_0x3c95e0(0xff)]}})[_0x3c95e0(0xe5)](()=>{}),sendInteractive(_0x55631f,_0x423731,_0x2459a9(_0x3c95e0(0xe8)+(_0x99024e[_0x3c95e0(0xe6)]||_0x99024e)));}};
+import axios from 'axios';
+import * as cheerio from 'cheerio';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveMediafire, tryChain } from '../../libraries/downloaderChain.js';
+
+async function scrapeMediaFire(url) {
+  const res = await axios.get(url, { timeout: 30000 });
+  const $ = cheerio.load(res.data);
+  const link = $('a#downloadButton').attr('href');
+  if (!link) throw new Error('download button not found');
+  const size = $('a#downloadButton').text().replace('Download', '').replace(/[()\n]/g, '').trim();
+  const nama = link.split('/')[5] || 'mediafire-file';
+  return { link, name: nama, size };
+}
+
+export default async (context) => {
+  const { client, m, text, botname } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 MEDIAFIRE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt('Provide a MediaFire link!'));
+  }
+  if (!text.includes('mediafire.com')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That doesn't look like a MediaFire link."));
+  }
+
+  try {
+    const file = await tryChain('MediaFire', [
+      () => resolveMediafire(text.trim()),
+      () => scrapeMediaFire(text.trim())
+    ]);
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    await client.sendMessage(m.chat, {
+      document: { url: file.link },
+      fileName: file.name,
+      mimetype: 'application/octet-stream',
+      caption: `╭─❏ 「 MEDIAFIRE DL」\n│ File: ${file.name}${file.size ? `\n│ Size: ${file.size}` : ''}\n│ Downloaded by ${botname || 'UltraTech-MD'}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+    });
+  } catch (error) {
+    console.error('mediafire error:', error);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Download failed.\n│ ${error.message || error}`));
+  }
+};

@@ -1,1 +1,17 @@
-function a0_0x47c2(){var _0x2b7e57=['106164ClkEof','key','243378miWVfn','UltraTech','participant','0@s.whatsapp.net','1059435JJDpif','5HKkmxo','1359805espTFd','sender','11884110uKzeUB','3185176joBWDm','378yVeZBo','3287012XHEmmm','18ikSWDa'];a0_0x47c2=function(){return _0x2b7e57;};return a0_0x47c2();}(function(_0x341116,_0x106263){var _0x32027c=a0_0x50fc,_0x4c21c9=_0x341116();while(!![]){try{var _0x5d45c7=parseInt(_0x32027c(0x178))/0x1+parseInt(_0x32027c(0x172))/0x2+-parseInt(_0x32027c(0x176))/0x3+-parseInt(_0x32027c(0x16e))/0x4*(parseInt(_0x32027c(0x177))/0x5)+-parseInt(_0x32027c(0x170))/0x6*(-parseInt(_0x32027c(0x16d))/0x7)+parseInt(_0x32027c(0x16c))/0x8*(parseInt(_0x32027c(0x16f))/0x9)+-parseInt(_0x32027c(0x17a))/0xa;if(_0x5d45c7===_0x106263)break;else _0x4c21c9['push'](_0x4c21c9['shift']());}catch(_0x4d0148){_0x4c21c9['push'](_0x4c21c9['shift']());}}}(a0_0x47c2,0xd4643));function getFakeQuoted(_0x5268fd){var _0x486b89=a0_0x50fc;return{'key':{'participant':_0x486b89(0x175),'remoteJid':_0x486b89(0x175),'id':_0x5268fd?.['id']||_0x5268fd?.['key']?.['id']||'0'},'message':{'conversation':_0x486b89(0x173)},'contextInfo':{'mentionedJid':[_0x5268fd?.[_0x486b89(0x179)]||_0x5268fd?.[_0x486b89(0x171)]?.[_0x486b89(0x174)]||''],'forwardingScore':0x3e7,'isForwarded':!![]}};}function a0_0x50fc(_0x4bad70,_0x40601a){_0x4bad70=_0x4bad70-0x16c;var _0x47c246=a0_0x47c2();var _0x50fc88=_0x47c246[_0x4bad70];return _0x50fc88;}export{getFakeQuoted};
+
+  function getFakeQuoted(m) {
+      return {
+          key: {
+              participant: '0@s.whatsapp.net',
+              remoteJid: '0@s.whatsapp.net',
+              id: m?.id || m?.key?.id || '0' },
+          message: {
+              conversation: 'UltraTech' },
+          contextInfo: {
+              mentionedJid: [m?.sender || m?.key?.participant || ''],
+              forwardingScore: 999,
+              isForwarded: true } };
+  }
+
+  export { getFakeQuoted };
+  

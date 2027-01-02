@@ -1,1 +1,34 @@
-const a0_0x46f49b=a0_0x9213;(function(_0x455f23,_0x17d746){const _0x1e6678=a0_0x9213,_0x252720=_0x455f23();while(!![]){try{const _0x52bcf7=parseInt(_0x1e6678(0x1ef))/0x1+parseInt(_0x1e6678(0x200))/0x2*(-parseInt(_0x1e6678(0x1fb))/0x3)+parseInt(_0x1e6678(0x1f0))/0x4*(-parseInt(_0x1e6678(0x204))/0x5)+parseInt(_0x1e6678(0x202))/0x6*(-parseInt(_0x1e6678(0x20a))/0x7)+-parseInt(_0x1e6678(0x1f2))/0x8+-parseInt(_0x1e6678(0x206))/0x9*(-parseInt(_0x1e6678(0x205))/0xa)+parseInt(_0x1e6678(0x201))/0xb;if(_0x52bcf7===_0x17d746)break;else _0x252720['push'](_0x252720['shift']());}catch(_0x5d5809){_0x252720['push'](_0x252720['shift']());}}}(a0_0x2a25,0xb7470));import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0xc4b6a1,_0x1395df)=>'╭─❏\x20「\x20'+_0xc4b6a1+a0_0x46f49b(0x1f5)+_0x1395df+a0_0x46f49b(0x1f4);function a0_0x9213(_0x201973,_0x31140e){_0x201973=_0x201973-0x1ee;const _0x2a25db=a0_0x2a25();let _0x9213c1=_0x2a25db[_0x201973];return _0x9213c1;}function a0_0x2a25(){const _0x291739=['761745QKjQOO','24Jvknvq','sendMessage','7878568ZgfuuV','DeepSeek\x20AI\x20chat','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','」\x0a│\x20','https://apiii-xrina.my.id/ai/deepseek?text=','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/131.0.0.0\x20Safari/537.36','data','DEEPSEEK\x20AI','reactKey','195222SGmHPW','message','Ask\x20me\x20anything.\x0a│\x20Example:\x20.deepseek\x20write\x20a\x20haiku\x20about\x20rain','No\x20response\x20from\x20DeepSeek','status','6KCRuNu','29291020VODBDh','18VslTpL','json','1170005kLOfxe','10JBbgbz','3012489DiENeT','deepseekai','timeout','response','990577nNNKbp','catch','chat'];a0_0x2a25=function(){return _0x291739;};return a0_0x2a25();}export default{'name':'deepseek','aliases':[a0_0x46f49b(0x207),'r1'],'description':a0_0x46f49b(0x1f3),'run':async _0x434d22=>{const _0x45c834=a0_0x46f49b,{client:_0x5ab8e5,m:_0x10e882,text:_0xbd0da3}=_0x434d22;await _0x5ab8e5[_0x45c834(0x1f1)](_0x10e882[_0x45c834(0x1ee)],{'react':{'text':'⌛','key':_0x10e882[_0x45c834(0x1fa)]}})[_0x45c834(0x20b)](()=>{});if(!_0xbd0da3)return await _0x5ab8e5['sendMessage'](_0x10e882['chat'],{'react':{'text':'❌','key':_0x10e882[_0x45c834(0x1fa)]}})[_0x45c834(0x20b)](()=>{}),sendInteractive(_0x5ab8e5,_0x10e882,box('DEEPSEEK\x20AI',_0x45c834(0x1fd)));try{const _0x3fa223=await fetch(_0x45c834(0x1f6)+encodeURIComponent(_0xbd0da3),{'headers':{'User-Agent':_0x45c834(0x1f7)},'signal':AbortSignal[_0x45c834(0x208)](0x15f90)}),_0x1751e4=await _0x3fa223[_0x45c834(0x203)]();if(!_0x1751e4?.[_0x45c834(0x1ff)]||!_0x1751e4?.['data']?.[_0x45c834(0x209)])throw new Error(_0x1751e4?.[_0x45c834(0x1fc)]||_0x45c834(0x1fe));return await _0x5ab8e5[_0x45c834(0x1f1)](_0x10e882[_0x45c834(0x1ee)],{'react':{'text':'✅','key':_0x10e882[_0x45c834(0x1fa)]}})[_0x45c834(0x20b)](()=>{}),sendInteractive(_0x5ab8e5,_0x10e882,box('DEEPSEEK\x20AI',_0x1751e4[_0x45c834(0x1f8)][_0x45c834(0x209)]));}catch(_0x7a96ed){return console['error']('deepseek\x20error:',_0x7a96ed),await _0x5ab8e5[_0x45c834(0x1f1)](_0x10e882[_0x45c834(0x1ee)],{'react':{'text':'❌','key':_0x10e882[_0x45c834(0x1fa)]}})['catch'](()=>{}),sendInteractive(_0x5ab8e5,_0x10e882,box(_0x45c834(0x1f9),'Failed:\x20'+(_0x7a96ed['message']||_0x7a96ed)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'deepseek',
+  aliases: ['deepseekai', 'r1'],
+  description: 'DeepSeek AI chat',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('DEEPSEEK AI', 'Ask me anything.\n│ Example: .deepseek write a haiku about rain'));
+    }
+
+    try {
+      const res = await fetch(`https://apiii-xrina.my.id/ai/deepseek?text=${encodeURIComponent(text)}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(90000)
+      });
+      const data = await res.json();
+      if (!data?.status || !data?.data?.response) throw new Error(data?.message || 'No response from DeepSeek');
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('DEEPSEEK AI', data.data.response));
+    } catch (e) {
+      console.error('deepseek error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('DEEPSEEK AI', `Failed: ${e.message || e}`));
+    }
+  }
+};

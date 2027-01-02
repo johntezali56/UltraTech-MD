@@ -1,1 +1,412 @@
-const a0_0x24bbb0=a0_0x2f87;(function(_0x1828f0,_0x5e3694){const _0x5c1bf8=a0_0x2f87,_0x762d90=_0x1828f0();while(!![]){try{const _0x23c57a=-parseInt(_0x5c1bf8(0xd6))/0x1*(-parseInt(_0x5c1bf8(0xa5))/0x2)+parseInt(_0x5c1bf8(0xfb))/0x3+-parseInt(_0x5c1bf8(0xaa))/0x4+parseInt(_0x5c1bf8(0xf1))/0x5+-parseInt(_0x5c1bf8(0xdd))/0x6*(parseInt(_0x5c1bf8(0xfd))/0x7)+parseInt(_0x5c1bf8(0x9e))/0x8*(-parseInt(_0x5c1bf8(0xa6))/0x9)+parseInt(_0x5c1bf8(0xb4))/0xa*(parseInt(_0x5c1bf8(0x97))/0xb);if(_0x23c57a===_0x5e3694)break;else _0x762d90['push'](_0x762d90['shift']());}catch(_0x251cad){_0x762d90['push'](_0x762d90['shift']());}}}(a0_0xcc9d,0xc83a3));import{createCanvas,loadImage,GlobalFonts}from'@napi-rs/canvas';function a0_0x2f87(_0xfc815c,_0x4e9004){_0xfc815c=_0xfc815c-0x70;const _0xcc9d61=a0_0xcc9d();let _0x2f871b=_0xcc9d61[_0xfc815c];return _0x2f871b;}import a0_0x388af3 from'moment-timezone';import{getGroupSettings}from'../database/config.js';const _fc=new Set(),_fb=a0_0x24bbb0(0xc6);async function lf(_0x983b3c,_0x18cf86){const _0x49174b=a0_0x24bbb0;if(_fc[_0x49174b(0x102)](_0x18cf86))return;const _0x327124=await fetch(_fb+encodeURIComponent(_0x983b3c));if(!_0x327124['ok'])throw new Error('Font:\x20'+_0x983b3c);GlobalFonts['register'](Buffer['from'](await _0x327124[_0x49174b(0x8e)]()),_0x18cf86),_fc[_0x49174b(0x95)](_0x18cf86);}function rrp(_0x4bfedf,_0x5cb5f8,_0x1e301a,_0x170398,_0x525964,_0x15ce5c){const _0x11899a=a0_0x24bbb0;_0x4bfedf[_0x11899a(0x8b)](),_0x4bfedf[_0x11899a(0xd8)](_0x5cb5f8+_0x15ce5c,_0x1e301a),_0x4bfedf[_0x11899a(0xcf)](_0x5cb5f8+_0x170398-_0x15ce5c,_0x1e301a),_0x4bfedf['quadraticCurveTo'](_0x5cb5f8+_0x170398,_0x1e301a,_0x5cb5f8+_0x170398,_0x1e301a+_0x15ce5c),_0x4bfedf[_0x11899a(0xcf)](_0x5cb5f8+_0x170398,_0x1e301a+_0x525964-_0x15ce5c),_0x4bfedf[_0x11899a(0xc8)](_0x5cb5f8+_0x170398,_0x1e301a+_0x525964,_0x5cb5f8+_0x170398-_0x15ce5c,_0x1e301a+_0x525964),_0x4bfedf['lineTo'](_0x5cb5f8+_0x15ce5c,_0x1e301a+_0x525964),_0x4bfedf['quadraticCurveTo'](_0x5cb5f8,_0x1e301a+_0x525964,_0x5cb5f8,_0x1e301a+_0x525964-_0x15ce5c),_0x4bfedf[_0x11899a(0xcf)](_0x5cb5f8,_0x1e301a+_0x15ce5c),_0x4bfedf[_0x11899a(0xc8)](_0x5cb5f8,_0x1e301a,_0x5cb5f8+_0x15ce5c,_0x1e301a),_0x4bfedf[_0x11899a(0xe0)]();}function clamp(_0x58cbd7,_0x4da502,_0x5ed4fd){const _0x6bec95=a0_0x24bbb0;if(_0x58cbd7['measureText'](_0x4da502)[_0x6bec95(0x80)]<=_0x5ed4fd)return _0x4da502;while(_0x58cbd7[_0x6bec95(0xd2)](_0x4da502+'…')['width']>_0x5ed4fd&&_0x4da502[_0x6bec95(0xb6)]>0x0)_0x4da502=_0x4da502[_0x6bec95(0xa2)](0x0,-0x1);return _0x4da502+'…';}function fmtNum(_0x41bfe0){const _0x42f15a=a0_0x24bbb0;if(_0x41bfe0>=0xf4240)return(_0x41bfe0/0xf4240)[_0x42f15a(0x91)](0x1)+'M';if(_0x41bfe0>=0x3e8)return(_0x41bfe0/0x3e8)['toFixed'](0x1)+'K';return String(_0x41bfe0);}const AVATAR_COLORS=[['#8b5cf6',a0_0x24bbb0(0xed)],[a0_0x24bbb0(0xfe),a0_0x24bbb0(0x105)],[a0_0x24bbb0(0xbc),'#ef4444'],[a0_0x24bbb0(0x83),a0_0x24bbb0(0xfc)],[a0_0x24bbb0(0x10e),a0_0x24bbb0(0xe4)]];async function safeLoadPP(_0x131c0f){const _0x120cea=a0_0x24bbb0;if(!_0x131c0f)return null;try{const _0x217272=await fetch(_0x131c0f,{'headers':{'User-Agent':'Mozilla/5.0'},'signal':AbortSignal['timeout'](0x1388)});if(!_0x217272['ok'])return null;return await loadImage(Buffer['from'](await _0x217272[_0x120cea(0x8e)]()));}catch{return null;}}function drawAvatar(_0x486da6,_0x4df984,_0x40248e,_0x32f34c,_0x36bc79,_0x1fad04,_0x14a8c4){const _0x3edc89=a0_0x24bbb0;_0x486da6['save'](),_0x486da6[_0x3edc89(0x8b)](),_0x486da6[_0x3edc89(0xe1)](_0x32f34c,_0x36bc79,_0x1fad04,0x0,Math['PI']*0x2),_0x486da6[_0x3edc89(0xe6)]();if(_0x4df984)_0x486da6[_0x3edc89(0xbb)](_0x4df984,_0x32f34c-_0x1fad04,_0x36bc79-_0x1fad04,_0x1fad04*0x2,_0x1fad04*0x2);else{const [_0xc994f2,_0x147d39]=_0x14a8c4,_0x163a84=_0x486da6['createLinearGradient'](_0x32f34c-_0x1fad04,_0x36bc79-_0x1fad04,_0x32f34c+_0x1fad04,_0x36bc79+_0x1fad04);_0x163a84[_0x3edc89(0x104)](0x0,_0xc994f2),_0x163a84['addColorStop'](0x1,_0x147d39),_0x486da6[_0x3edc89(0xec)]=_0x163a84,_0x486da6['fillRect'](_0x32f34c-_0x1fad04,_0x36bc79-_0x1fad04,_0x1fad04*0x2,_0x1fad04*0x2),_0x486da6[_0x3edc89(0xb8)]=_0x3edc89(0xc7)+Math[_0x3edc89(0xcc)](_0x1fad04*0.6)+'px\x20SFBold',_0x486da6[_0x3edc89(0xec)]='#fff',_0x486da6['textAlign']=_0x3edc89(0xb1),_0x486da6[_0x3edc89(0xf9)]=_0x3edc89(0x7d),_0x486da6[_0x3edc89(0x92)]((_0x40248e||'?')[0x0][_0x3edc89(0x74)](),_0x32f34c,_0x36bc79),_0x486da6[_0x3edc89(0xf9)]=_0x3edc89(0x10a);}_0x486da6[_0x3edc89(0x109)]();}function a0_0xcc9d(){const _0x3d3215=['groupMetadata','toUpperCase','image','\x20SFBold','reduce','Realtime\x20group\x20activity\x20&\x20yapping\x20leaderboard','#f1f5f9','Members','all','12px\x20SFMedium','middle','rgba(29,43,100,0.65)','toLocaleString','width','forEach','resolvePhoneFromLid','#10b981','fillRect','get','floor','phone_number','fill','rgba(255,255,255,0.055)','bold\x2016px\x20SFBold','beginPath','botname','@newsletter','arrayBuffer','#07070e','rgba(255,255,255,0.022)','toFixed','fillText','left','subject','add','\x0aMembers:\x20','33fVwoff','Most\x20active\x20chatters','transparent','participants','Group\x20Analytics','#0c1120','rgba(255,255,255,0.075)','48Xfkgdf','rgba(15,52,67,0.65)','bold\x2019px\x20SFBold','_ultratechMsgCountsByGroup','slice','rgba(255,255,255,0.02)','14px\x20SFMedium','214670MlehkQ','2344338ToCMHG','rgba(255,255,255,0.045)','toBuffer','user','5708860GXpHEH','setLineDash','max','#94a3b8','right','Chat\x20Activity','createRadialGradient','center','SFRegular','textAlign','12433270FTjDKD','SFPRODISPLAYMEDIUM.OTF','length','@g.us','font','shadowColor','#475569','drawImage','#f97316','No\x20data\x20yet','26px','Live\x20Statistics','now','en-US','UltraTech-MD','_ultratechMsgCounts','stroke','lidPhoneCache','https://raw.githubusercontent.com/Reyz2902/font2/main/','bold\x20','quadraticCurveTo','#334155','jid','rgba(139,92,246,0.6)','round','replace','rgba(255,255,255,0.038)','lineTo','getContext','#64748b','measureText','Africa/Nairobi','count','lineWidth','1xEEKQf','image/jpeg','moveTo','#cd7c3e','DD\x20MMM\x20YYYY,\x20HH:mm','phone','Thu','6oLUOfS','name','12px\x20SFRegular','closePath','arc','split','13px\x20SFRegular','#8b5cf6','rgba(255,255,255,0.08)','clip','strokeStyle','rgba(255,255,255,0.025)','value','CLOSE_FRIENDS','IMAGE','fillStyle','#6366f1','shadowBlur','*[\x20📊\x20ULTRATECH-MD\x20DAILY\x20REPORT\x20]*\x0a\x0aGroup:\x20','#f59e0b','5819950cihKLN','format','\x20EAT','SFMedium','createLinearGradient','rgba(139,92,246,0)','rgba(255,255,255,0.065)','endsWith','textBaseline','Wed','1139973WcOinN','#22c55e','10997413fYgQWy','#06b6d4','rgba(139,92,246,0.3)','Active\x20Users','36px','has','11px\x20SFRegular','addColorStop','#3b82f6','label','\x20\x20·\x20\x20','chatToday','restore','alphabetic','_ultratechPushNames','SFPRODISPLAYREGULAR.OTF','[AUTOREPORT]\x20error:','#ec4899','@lid','avatar','\x0aTotal\x20Messages:\x20','bold\x2034px\x20SFBold'];a0_0xcc9d=function(){return _0x3d3215;};return a0_0xcc9d();}async function generateGroupStatsCanvas({groupName:_0x3bd782,members:_0x477e84,totalMsg:_0x10d835,activeUsers:_0x7b3660,topYappers:_0xf3bf58,activityData:_0x2e8e8e,botName:_0xafc557,timestamp:_0x217a2b}){const _0x552138=a0_0x24bbb0;await Promise[_0x552138(0x7b)]([lf('SFPRODISPLAYBOLD.OTF','SFBold'),lf(_0x552138(0xb5),_0x552138(0xf4)),lf(_0x552138(0x10c),_0x552138(0xb2))]);const _0x4d3c7c=0x4b0,_0x2afe51=0x24,_0x468cbf=0x14,_0x54e676=0x6e,_0xff2636=0x82,_0x543e54=0x190,_0x58832f=0x2c,_0x198a88=_0x2afe51+_0x54e676+_0x468cbf+_0xff2636+_0x468cbf+_0x543e54+_0x468cbf+_0x58832f+_0x2afe51,_0x36addb=createCanvas(_0x4d3c7c,_0x198a88),_0x1e6d95=_0x36addb[_0x552138(0xd0)]('2d'),_0x260f07=_0x1e6d95[_0x552138(0xf5)](0x0,0x0,_0x4d3c7c,_0x198a88);_0x260f07['addColorStop'](0x0,'#07070e'),_0x260f07['addColorStop'](0.5,_0x552138(0x9c)),_0x260f07[_0x552138(0x104)](0x1,_0x552138(0x8f)),_0x1e6d95['fillStyle']=_0x260f07,_0x1e6d95[_0x552138(0x84)](0x0,0x0,_0x4d3c7c,_0x198a88);const _0x461937=_0x1e6d95[_0x552138(0xb0)](0x0,0x0,0x0,0x0,0x0,_0x4d3c7c*0.55);_0x461937[_0x552138(0x104)](0x0,_0x552138(0x7e)),_0x461937[_0x552138(0x104)](0x1,_0x552138(0x99)),_0x1e6d95[_0x552138(0xec)]=_0x461937,_0x1e6d95[_0x552138(0x84)](0x0,0x0,_0x4d3c7c,_0x198a88);const _0x1391d6=_0x1e6d95[_0x552138(0xb0)](_0x4d3c7c,_0x198a88,0x0,_0x4d3c7c,_0x198a88,_0x4d3c7c*0.55);_0x1391d6[_0x552138(0x104)](0x0,_0x552138(0x9f)),_0x1391d6[_0x552138(0x104)](0x1,'transparent'),_0x1e6d95[_0x552138(0xec)]=_0x1391d6,_0x1e6d95[_0x552138(0x84)](0x0,0x0,_0x4d3c7c,_0x198a88),_0x1e6d95[_0x552138(0xe7)]=_0x552138(0x90),_0x1e6d95[_0x552138(0xd5)]=0x1;for(let _0x419c83=0x0;_0x419c83<_0x4d3c7c;_0x419c83+=0x48){_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95[_0x552138(0xd8)](_0x419c83,0x0),_0x1e6d95['lineTo'](_0x419c83,_0x198a88),_0x1e6d95['stroke']();}for(let _0x1c5b43=0x0;_0x1c5b43<_0x198a88;_0x1c5b43+=0x48){_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95[_0x552138(0xd8)](0x0,_0x1c5b43),_0x1e6d95[_0x552138(0xcf)](_0x4d3c7c,_0x1c5b43),_0x1e6d95['stroke']();}let _0x49c579=_0x2afe51;_0x1e6d95[_0x552138(0xb8)]=_0x552138(0x72),_0x1e6d95[_0x552138(0xec)]='#fff',_0x1e6d95['textAlign']=_0x552138(0x93),_0x1e6d95[_0x552138(0x92)](_0x552138(0x9b),_0x2afe51,_0x49c579+0x28),_0x1e6d95[_0x552138(0xb8)]='15px\x20SFMedium',_0x1e6d95[_0x552138(0xec)]=_0x552138(0xad),_0x1e6d95[_0x552138(0x92)](clamp(_0x1e6d95,_0x3bd782,_0x4d3c7c-_0x2afe51*0x2-0xc8),_0x2afe51,_0x49c579+0x44),_0x1e6d95[_0x552138(0xb8)]=_0x552138(0xe3),_0x1e6d95[_0x552138(0xec)]=_0x552138(0xba),_0x1e6d95['fillText'](_0x552138(0x78),_0x2afe51,_0x49c579+0x5a);const _0x3b6491=0xaa,_0x2c7a3c=0x26,_0x37018f=_0x4d3c7c-_0x2afe51-_0x3b6491,_0xa99bcd=_0x49c579+0x1c;rrp(_0x1e6d95,_0x37018f,_0xa99bcd,_0x3b6491,_0x2c7a3c,0xc),_0x1e6d95[_0x552138(0xec)]='rgba(15,23,42,0.95)',_0x1e6d95['fill'](),rrp(_0x1e6d95,_0x37018f,_0xa99bcd,_0x3b6491,_0x2c7a3c,0xc),_0x1e6d95[_0x552138(0xe7)]='rgba(255,255,255,0.07)',_0x1e6d95[_0x552138(0xd5)]=0x1,_0x1e6d95[_0x552138(0xc4)](),_0x1e6d95['save'](),_0x1e6d95['beginPath'](),_0x1e6d95['arc'](_0x37018f+0x14,_0xa99bcd+_0x2c7a3c/0x2,0x6,0x0,Math['PI']*0x2),_0x1e6d95[_0x552138(0xec)]=_0x552138(0xfc),_0x1e6d95[_0x552138(0xb9)]='#22c55e',_0x1e6d95[_0x552138(0xee)]=0xe,_0x1e6d95['fill'](),_0x1e6d95[_0x552138(0x109)](),_0x1e6d95[_0x552138(0xb8)]=_0x552138(0xa4),_0x1e6d95[_0x552138(0xec)]='#cbd5e1',_0x1e6d95[_0x552138(0xb3)]='left',_0x1e6d95[_0x552138(0x92)](_0x552138(0xbf),_0x37018f+0x23,_0xa99bcd+_0x2c7a3c/0x2+0x5),_0x49c579+=_0x54e676,_0x1e6d95[_0x552138(0xe7)]=_0x552138(0x89),_0x1e6d95[_0x552138(0xd5)]=0x1,_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95[_0x552138(0xd8)](_0x2afe51,_0x49c579),_0x1e6d95[_0x552138(0xcf)](_0x4d3c7c-_0x2afe51,_0x49c579),_0x1e6d95[_0x552138(0xc4)](),_0x49c579+=_0x468cbf;const _0x1ad960=(_0x4d3c7c-_0x2afe51*0x2-_0x468cbf*0x3)/0x4,_0x7125fd=[{'label':'Total\x20Messages','value':fmtNum(_0x10d835)},{'label':_0x552138(0x100),'value':fmtNum(_0x7b3660)},{'label':_0x552138(0x7a),'value':fmtNum(_0x477e84)},{'label':'Top\x20Yapper','value':clamp(_0x1e6d95,_0xf3bf58[0x0]?.[_0x552138(0xde)]?.['split']('\x20')[0x0]||'-',_0x1ad960-0x20)}];_0x7125fd['forEach']((_0xf13bff,_0x4dded7)=>{const _0x1435fc=_0x552138,_0x5dc6b1=_0x2afe51+_0x4dded7*(_0x1ad960+_0x468cbf),_0x70bef2=_0x49c579;rrp(_0x1e6d95,_0x5dc6b1,_0x70bef2,_0x1ad960,_0xff2636,0x12);const _0x25e351=_0x1e6d95[_0x1435fc(0xf5)](_0x5dc6b1,_0x70bef2,_0x5dc6b1+_0x1ad960,_0x70bef2+_0xff2636);_0x25e351[_0x1435fc(0x104)](0x0,_0x1435fc(0x9d)),_0x25e351[_0x1435fc(0x104)](0x1,_0x1435fc(0xa3)),_0x1e6d95['fillStyle']=_0x25e351,_0x1e6d95[_0x1435fc(0x88)](),rrp(_0x1e6d95,_0x5dc6b1,_0x70bef2,_0x1ad960,_0xff2636,0x12),_0x1e6d95[_0x1435fc(0xe7)]=_0x1435fc(0xe5),_0x1e6d95['lineWidth']=0x1,_0x1e6d95[_0x1435fc(0xc4)](),_0x1e6d95['save'](),_0x1e6d95[_0x1435fc(0x8b)](),_0x1e6d95['arc'](_0x5dc6b1+_0x1ad960+0xa,_0x70bef2-0x1c,0x48,0x0,Math['PI']*0x2),_0x1e6d95[_0x1435fc(0xec)]=_0x1435fc(0xe8),_0x1e6d95[_0x1435fc(0x88)](),_0x1e6d95[_0x1435fc(0x109)](),_0x1e6d95[_0x1435fc(0xb8)]=_0x1435fc(0xe3),_0x1e6d95['fillStyle']=_0x1435fc(0xd1),_0x1e6d95['textAlign']=_0x1435fc(0x93),_0x1e6d95['fillText'](_0xf13bff[_0x1435fc(0x106)],_0x5dc6b1+0x12,_0x70bef2+0x1c),_0x1e6d95['font']=_0x1435fc(0xc7)+(_0x4dded7===0x3?_0x1435fc(0xbe):_0x1435fc(0x101))+_0x1435fc(0x76),_0x1e6d95[_0x1435fc(0xec)]=_0x1435fc(0x79),_0x1e6d95[_0x1435fc(0x92)](_0xf13bff[_0x1435fc(0xe9)],_0x5dc6b1+0x12,_0x70bef2+0x52),_0x1e6d95[_0x1435fc(0xb8)]=_0x1435fc(0x7c),_0x1e6d95[_0x1435fc(0xec)]=_0x1435fc(0xfc),_0x1e6d95['fillText']('↑\x20'+a0_0x388af3(_0x217a2b)['tz'](_0x1435fc(0xd3))['format']('HH:mm')+_0x1435fc(0xf3),_0x5dc6b1+0x12,_0x70bef2+0x6c);}),_0x49c579+=_0xff2636+_0x468cbf;const _0x3bdc34=Math[_0x552138(0x86)](_0x4d3c7c*0.56)-_0x2afe51,_0xc364ef=_0x4d3c7c-_0x3bdc34-_0x2afe51*0x2-_0x468cbf,_0xdf3d5a=_0x2afe51,_0x5a23b2=_0x49c579;rrp(_0x1e6d95,_0xdf3d5a,_0x5a23b2,_0x3bdc34,_0x543e54,0x16),_0x1e6d95[_0x552138(0xec)]=_0x552138(0xce),_0x1e6d95[_0x552138(0x88)](),rrp(_0x1e6d95,_0xdf3d5a,_0x5a23b2,_0x3bdc34,_0x543e54,0x16),_0x1e6d95['strokeStyle']=_0x552138(0xf7),_0x1e6d95['lineWidth']=0x1,_0x1e6d95[_0x552138(0xc4)](),_0x1e6d95['font']=_0x552138(0xa0),_0x1e6d95[_0x552138(0xec)]=_0x552138(0x79),_0x1e6d95[_0x552138(0xb3)]=_0x552138(0x93),_0x1e6d95[_0x552138(0x92)](_0x552138(0xaf),_0xdf3d5a+0x18,_0x5a23b2+0x26),_0x1e6d95[_0x552138(0xb8)]=_0x552138(0xdf),_0x1e6d95[_0x552138(0xec)]=_0x552138(0xba),_0x1e6d95[_0x552138(0x92)]('Last\x207\x20days',_0xdf3d5a+0x18,_0x5a23b2+0x3a);const _0x4db084=_0xdf3d5a+0x34,_0x20fd2d=_0xdf3d5a+_0x3bdc34-0x1c,_0x15dbb8=_0x5a23b2+0x4c,_0x4306dc=_0x5a23b2+_0x543e54-0x34,_0x554c97=_0x20fd2d-_0x4db084,_0x23d454=_0x4306dc-_0x15dbb8,_0x5f1e11=['Mon','Tue',_0x552138(0xfa),_0x552138(0xdc),'Fri','Sat','Sun'],_0x176632=Math[_0x552138(0xac)](..._0x2e8e8e,0x1);for(let _0x4312e4=0x0;_0x4312e4<=0x4;_0x4312e4++){const _0x526b67=_0x15dbb8+_0x4312e4/0x4*_0x23d454;_0x1e6d95[_0x552138(0xe7)]=_0x552138(0x89),_0x1e6d95[_0x552138(0xd5)]=0x1,_0x1e6d95[_0x552138(0xab)]([0x4,0x4]),_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95[_0x552138(0xd8)](_0x4db084,_0x526b67),_0x1e6d95[_0x552138(0xcf)](_0x20fd2d,_0x526b67),_0x1e6d95['stroke'](),_0x1e6d95['setLineDash']([]),_0x1e6d95[_0x552138(0xb8)]='11px\x20SFRegular',_0x1e6d95[_0x552138(0xec)]=_0x552138(0xba),_0x1e6d95[_0x552138(0xb3)]=_0x552138(0xae),_0x1e6d95[_0x552138(0x92)](fmtNum(Math[_0x552138(0xcc)](_0x176632*(0x1-_0x4312e4/0x4))),_0x4db084-0x6,_0x526b67+0x4);}_0x5f1e11[_0x552138(0x81)]((_0x506777,_0x57d763)=>{const _0x183a5a=_0x552138,_0x3ac485=_0x4db084+_0x57d763/(_0x5f1e11[_0x183a5a(0xb6)]-0x1)*_0x554c97;_0x1e6d95[_0x183a5a(0xb8)]=_0x183a5a(0x103),_0x1e6d95[_0x183a5a(0xec)]=_0x183a5a(0xd1),_0x1e6d95[_0x183a5a(0xb3)]=_0x183a5a(0xb1),_0x1e6d95[_0x183a5a(0x92)](_0x506777,_0x3ac485,_0x4306dc+0x16);});const _0x59e1e1=_0x2e8e8e['map']((_0x32a4d8,_0x3b50ea)=>({'x':_0x4db084+_0x3b50ea/(_0x2e8e8e['length']-0x1)*_0x554c97,'y':_0x15dbb8+(0x1-_0x32a4d8/_0x176632)*_0x23d454})),_0x76c636=_0x1e6d95[_0x552138(0xf5)](0x0,_0x15dbb8,0x0,_0x4306dc);_0x76c636[_0x552138(0x104)](0x0,'rgba(139,92,246,0.45)'),_0x76c636[_0x552138(0x104)](0x1,_0x552138(0xf6)),_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95['moveTo'](_0x59e1e1[0x0]['x'],_0x4306dc),_0x59e1e1['forEach'](_0xf3d707=>_0x1e6d95['lineTo'](_0xf3d707['x'],_0xf3d707['y'])),_0x1e6d95[_0x552138(0xcf)](_0x59e1e1[_0x59e1e1[_0x552138(0xb6)]-0x1]['x'],_0x4306dc),_0x1e6d95['closePath'](),_0x1e6d95['fillStyle']=_0x76c636,_0x1e6d95['fill'](),_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95['moveTo'](_0x59e1e1[0x0]['x'],_0x59e1e1[0x0]['y']);for(let _0x3efa5d=0x1;_0x3efa5d<_0x59e1e1[_0x552138(0xb6)];_0x3efa5d++){const _0x5195ee=_0x59e1e1[_0x3efa5d-0x1],_0x1283c1=_0x59e1e1[_0x3efa5d],_0x12b30e=(_0x5195ee['x']+_0x1283c1['x'])/0x2;_0x1e6d95['bezierCurveTo'](_0x12b30e,_0x5195ee['y'],_0x12b30e,_0x1283c1['y'],_0x1283c1['x'],_0x1283c1['y']);}_0x1e6d95[_0x552138(0xe7)]=_0x552138(0xe4),_0x1e6d95['lineWidth']=3.5,_0x1e6d95['shadowColor']=_0x552138(0xcb),_0x1e6d95[_0x552138(0xee)]=0xc,_0x1e6d95[_0x552138(0xc4)](),_0x1e6d95['shadowBlur']=0x0,_0x59e1e1[_0x552138(0x81)]((_0xf07a32,_0x2cbb4f)=>{const _0x356f75=_0x552138;_0x1e6d95[_0x356f75(0x8b)](),_0x1e6d95[_0x356f75(0xe1)](_0xf07a32['x'],_0xf07a32['y'],_0x2cbb4f===_0x59e1e1[_0x356f75(0xb6)]-0x1?0x6:0x4,0x0,Math['PI']*0x2),_0x1e6d95[_0x356f75(0xec)]=_0x2cbb4f===_0x59e1e1[_0x356f75(0xb6)]-0x1?_0x356f75(0xe4):'rgba(139,92,246,0.6)',_0x1e6d95['fill'](),_0x2cbb4f===_0x59e1e1[_0x356f75(0xb6)]-0x1&&(_0x1e6d95[_0x356f75(0x8b)](),_0x1e6d95[_0x356f75(0xe1)](_0xf07a32['x'],_0xf07a32['y'],0xa,0x0,Math['PI']*0x2),_0x1e6d95[_0x356f75(0xe7)]=_0x356f75(0xff),_0x1e6d95[_0x356f75(0xd5)]=0x2,_0x1e6d95['stroke']());});const _0xc98cca=_0x2afe51+_0x3bdc34+_0x468cbf,_0x347d9d=_0x49c579;rrp(_0x1e6d95,_0xc98cca,_0x347d9d,_0xc364ef,_0x543e54,0x16),_0x1e6d95['fillStyle']='rgba(255,255,255,0.038)',_0x1e6d95[_0x552138(0x88)](),rrp(_0x1e6d95,_0xc98cca,_0x347d9d,_0xc364ef,_0x543e54,0x16),_0x1e6d95[_0x552138(0xe7)]=_0x552138(0xf7),_0x1e6d95['lineWidth']=0x1,_0x1e6d95[_0x552138(0xc4)](),_0x1e6d95[_0x552138(0xb8)]='bold\x2019px\x20SFBold',_0x1e6d95['fillStyle']=_0x552138(0x79),_0x1e6d95[_0x552138(0xb3)]='left',_0x1e6d95['fillText']('Top\x20Yappers',_0xc98cca+0x18,_0x347d9d+0x26),_0x1e6d95['font']=_0x552138(0xdf),_0x1e6d95[_0x552138(0xec)]=_0x552138(0xba),_0x1e6d95['fillText'](_0x552138(0x98),_0xc98cca+0x18,_0x347d9d+0x3a);const _0x25e4d0=(_0x543e54-0x48)/_0xf3bf58['length'];return _0xf3bf58[_0x552138(0x81)]((_0x1010ca,_0x41b967)=>{const _0x10be90=_0x552138,_0x4bc080=_0x347d9d+0x44+_0x41b967*_0x25e4d0,_0x360748=_0x25e4d0-0x8;rrp(_0x1e6d95,_0xc98cca+0xe,_0x4bc080,_0xc364ef-0x1c,_0x360748,0xe);const _0x4c3276=_0x1e6d95[_0x10be90(0xf5)](_0xc98cca+0xe,_0x4bc080,_0xc98cca+_0xc364ef-0xe,_0x4bc080+_0x360748);_0x4c3276['addColorStop'](0x0,'rgba(255,255,255,0.045)'),_0x4c3276['addColorStop'](0x1,'rgba(255,255,255,0.01)'),_0x1e6d95[_0x10be90(0xec)]=_0x4c3276,_0x1e6d95['fill'](),rrp(_0x1e6d95,_0xc98cca+0xe,_0x4bc080,_0xc364ef-0x1c,_0x360748,0xe),_0x1e6d95[_0x10be90(0xe7)]=_0x41b967===0x0?'rgba(245,158,11,0.35)':'rgba(255,255,255,0.05)',_0x1e6d95['lineWidth']=0x1,_0x1e6d95[_0x10be90(0xc4)](),rrp(_0x1e6d95,_0xc98cca+0xe,_0x4bc080+0x8,0x3,_0x360748-0x10,0x2),_0x1e6d95[_0x10be90(0xec)]=AVATAR_COLORS[_0x41b967][0x0],_0x1e6d95['fill']();const _0x3210a8=0x1a,_0xd53fba=_0xc98cca+0xe+0x14+_0x3210a8,_0x49e905=_0x4bc080+_0x360748/0x2;_0x1e6d95['save'](),_0x1e6d95[_0x10be90(0x8b)](),_0x1e6d95[_0x10be90(0xe1)](_0xd53fba,_0x49e905,_0x3210a8+2.5,0x0,Math['PI']*0x2),_0x1e6d95[_0x10be90(0xe7)]=_0x41b967===0x0?'rgba(245,158,11,0.7)':AVATAR_COLORS[_0x41b967][0x0]+'88',_0x1e6d95[_0x10be90(0xd5)]=0x2;_0x41b967===0x0&&(_0x1e6d95[_0x10be90(0xb9)]=_0x10be90(0xf0),_0x1e6d95[_0x10be90(0xee)]=0x8);_0x1e6d95['stroke'](),_0x1e6d95[_0x10be90(0x109)](),drawAvatar(_0x1e6d95,_0x1010ca['avatar'],_0x1010ca[_0x10be90(0xde)],_0xd53fba,_0x49e905,_0x3210a8,AVATAR_COLORS[_0x41b967]);const _0xed7b73=_0xd53fba+_0x3210a8+0xe;_0x1e6d95[_0x10be90(0xb8)]='bold\x2014px\x20SFBold',_0x1e6d95[_0x10be90(0xec)]=_0x10be90(0x79),_0x1e6d95[_0x10be90(0xb3)]='left',_0x1e6d95[_0x10be90(0x92)](clamp(_0x1e6d95,_0x1010ca[_0x10be90(0xde)],_0xc364ef-0x82),_0xed7b73,_0x4bc080+_0x360748/0x2-0x8);const _0x204f39=_0x1010ca['phone']&&_0x1010ca[_0x10be90(0xde)]==='+'+_0x1010ca['phone'],_0x2b0e57=!_0x204f39&&_0x1010ca[_0x10be90(0xdb)]?'+'+_0x1010ca[_0x10be90(0xdb)]+'\x20·\x20':'';_0x1e6d95[_0x10be90(0xb8)]=_0x10be90(0x103),_0x1e6d95['fillStyle']=_0x10be90(0xad),_0x1e6d95['fillText'](''+_0x2b0e57+fmtNum(_0x1010ca['count'])+'\x20msgs',_0xed7b73,_0x4bc080+_0x360748/0x2+0x9);const _0x404da0=['#f59e0b','#94a3b8',_0x10be90(0xd9),'#6366f1','#8b5cf6'];_0x1e6d95[_0x10be90(0xb8)]=_0x10be90(0x8a),_0x1e6d95['fillStyle']=_0x404da0[_0x41b967]||_0x10be90(0xba),_0x41b967===0x0&&(_0x1e6d95['shadowColor']=_0x10be90(0xf0),_0x1e6d95[_0x10be90(0xee)]=0x8),_0x1e6d95[_0x10be90(0xb3)]=_0x10be90(0xae),_0x1e6d95[_0x10be90(0x92)]('#'+(_0x41b967+0x1),_0xc98cca+_0xc364ef-0x12,_0x4bc080+_0x360748/0x2+0x6),_0x1e6d95[_0x10be90(0xee)]=0x0;}),_0x49c579+=_0x543e54+_0x468cbf,_0x1e6d95[_0x552138(0xe7)]=_0x552138(0xa7),_0x1e6d95[_0x552138(0xd5)]=0x1,_0x1e6d95[_0x552138(0x8b)](),_0x1e6d95[_0x552138(0xd8)](_0x2afe51,_0x49c579),_0x1e6d95[_0x552138(0xcf)](_0x4d3c7c-_0x2afe51,_0x49c579),_0x1e6d95['stroke'](),_0x1e6d95['font']=_0x552138(0xdf),_0x1e6d95['fillStyle']=_0x552138(0xc9),_0x1e6d95[_0x552138(0xb3)]='center',_0x1e6d95[_0x552138(0x92)](_0xafc557+_0x552138(0x107)+a0_0x388af3(_0x217a2b)['tz'](_0x552138(0xd3))[_0x552138(0xf2)](_0x552138(0xda))+'\x20EAT\x20\x20·\x20\x20UltraTech-MD\x20Auto\x20Report',_0x4d3c7c/0x2,_0x49c579+0x1c),_0x36addb[_0x552138(0xa8)](_0x552138(0xd7),{'quality':0x5f});}export async function generateAndSendReport(_0x1f124f,_0x25bb78){const _0x167ff8=a0_0x24bbb0;try{const _0x33e225=await _0x1f124f[_0x167ff8(0x73)](_0x25bb78),_0x20aa39=_0x33e225[_0x167ff8(0x94)]||_0x25bb78,_0x26de9a=_0x33e225['participants']?.[_0x167ff8(0xb6)]||0x0,_0xab445e=global[_0x167ff8(0xc3)]||{},_0x2992e5=global['_ultratechMsgCountsToday']||{},_0x5d6f24=global[_0x167ff8(0xa1)]||{},_0x1fed2d=globalThis[_0x167ff8(0x10b)]||new Map(),_0x3d95b3=_0x33e225[_0x167ff8(0x9a)]||[];function _0x49206e(_0x4cace9){const _0x17e7c9=_0x167ff8,_0x5e0c06=_0x4cace9['id']||'';if(!_0x5e0c06)return'';if(!_0x5e0c06['endsWith']('@lid'))return _0x5e0c06['split']('@')[0x0][_0x17e7c9(0xe2)](':')[0x0]['replace'](/\D/g,'');const _0x5370f7=_0x5e0c06['split']('@')[0x0][_0x17e7c9(0xe2)](':')[0x0],_0x4707b3=globalThis[_0x17e7c9(0xc5)]?.['get'](_0x5370f7);if(_0x4707b3)return String(_0x4707b3)['replace'](/\D/g,'');if(globalThis[_0x17e7c9(0x82)]){const _0x1a8199=globalThis['resolvePhoneFromLid'](_0x5e0c06);if(_0x1a8199&&!_0x1a8199['endsWith'](_0x17e7c9(0x10f)))return _0x1a8199[_0x17e7c9(0xe2)]('@')[0x0]['replace'](/\D/g,'');}for(const _0x387bcd of _0x3d95b3){const _0x2b6120=(_0x387bcd['id']||'')[_0x17e7c9(0xe2)]('@')[0x0][_0x17e7c9(0xe2)](':')[0x0];if(_0x2b6120===_0x5370f7){const _0x5d9b3c=_0x387bcd['phoneNumber']||_0x387bcd[_0x17e7c9(0x87)]||_0x387bcd['pn']||'';if(_0x5d9b3c)return String(_0x5d9b3c)[_0x17e7c9(0xcd)](/\D/g,'');const _0x5880e9=_0x387bcd['lid']||'';if(_0x5880e9&&!_0x5880e9[_0x17e7c9(0xf8)]('@lid'))return _0x5880e9[_0x17e7c9(0xe2)]('@')[0x0]['split'](':')[0x0][_0x17e7c9(0xcd)](/\D/g,'');}}return _0x5370f7;}const _0x38c77f=_0x3d95b3['filter'](_0x2cd3e6=>!_0x2cd3e6['id']?.[_0x167ff8(0xf8)](_0x167ff8(0x8d))&&!_0x2cd3e6['id']?.['endsWith'](_0x167ff8(0xb7)))['map'](_0x32a5d6=>{const _0x355e28=_0x167ff8,_0x420b11=_0x49206e(_0x32a5d6),_0x154bf2=_0x25bb78+':'+_0x420b11,_0x2eefba=_0x5d6f24[_0x154bf2]||_0xab445e[_0x420b11]||0x0,_0x39fa8e=_0x2992e5[_0x420b11]||0x0,_0x3a8c2=_0x1fed2d[_0x355e28(0x85)](_0x420b11)||(_0x420b11?'+'+_0x420b11:'?');return{'jid':_0x32a5d6['id'],'phone':_0x420b11,'name':_0x3a8c2,'count':_0x2eefba,'chatToday':_0x39fa8e,'avatar':null};})['filter'](_0x2cef5c=>_0x2cef5c['count']>0x0)['sort']((_0x18665a,_0x3a8239)=>_0x3a8239['count']-_0x18665a[_0x167ff8(0xd4)]),_0x402c80=_0x38c77f['reduce']((_0x3ca841,_0x5c2bf6)=>_0x3ca841+_0x5c2bf6[_0x167ff8(0xd4)],0x0),_0x1673a9=_0x38c77f[_0x167ff8(0xb6)],_0x42a068=_0x167ff8(0xef)+_0x20aa39+_0x167ff8(0x96)+_0x26de9a+_0x167ff8(0x71)+_0x402c80[_0x167ff8(0x7f)](_0x167ff8(0xc1))+'\x0aActive\x20Users:\x20'+_0x1673a9+'\x0a\x0a𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';let _0x18c5c7,_0x4af52d;if(!_0x38c77f[_0x167ff8(0xb6)]){const _0x5a5364=_0x3d95b3[_0x167ff8(0xa2)](0x0,0x5)['map'](_0x5bf367=>{const _0x1b1a2d=_0x49206e(_0x5bf367),_0x498bc6=_0x1fed2d['get'](_0x1b1a2d)||(_0x1b1a2d?'+'+_0x1b1a2d:'?');return{'jid':_0x5bf367['id'],'phone':_0x1b1a2d,'name':_0x498bc6,'count':0x0,'chatToday':0x0,'avatar':null};});_0x18c5c7=_0x5a5364['length']?_0x5a5364:[{'jid':null,'phone':'','name':_0x167ff8(0xbd),'count':0x0,'chatToday':0x0,'avatar':null}],_0x4af52d=[0x1,0x1,0x1,0x1,0x1,0x1,0x1];}else _0x18c5c7=_0x38c77f[_0x167ff8(0xa2)](0x0,0x5),_0x4af52d=[0.4,0.55,0.5,0.7,0.65,0.9,0x1]['map']((_0xc46d53,_0x39af8f)=>_0x39af8f===0x6?Math[_0x167ff8(0xac)](0x1,_0x38c77f[_0x167ff8(0x77)]((_0x2d8d21,_0x484c44)=>_0x2d8d21+(_0x484c44[_0x167ff8(0x108)]||0x0),0x0)):Math[_0x167ff8(0xac)](0x1,Math['round'](_0x402c80*_0xc46d53*0.1)));for(const _0x24d6b6 of _0x18c5c7){if(_0x24d6b6[_0x167ff8(0xca)])try{const _0x5a2f44=await _0x1f124f['profilePictureUrl'](_0x24d6b6[_0x167ff8(0xca)],_0x167ff8(0x75));if(_0x5a2f44)_0x24d6b6[_0x167ff8(0x70)]=await safeLoadPP(_0x5a2f44);}catch{_0x24d6b6[_0x167ff8(0x70)]=null;}}const _0x119206=await generateGroupStatsCanvas({'groupName':_0x20aa39,'members':_0x26de9a,'totalMsg':_0x402c80,'activeUsers':_0x1673a9,'topYappers':_0x18c5c7,'activityData':_0x4af52d,'botName':global[_0x167ff8(0x8c)]||_0x1f124f[_0x167ff8(0xa9)]?.[_0x167ff8(0xde)]||_0x167ff8(0xc2),'timestamp':Date[_0x167ff8(0xc0)]()});return await _0x1f124f['sendMessage'](_0x25bb78,{'image':_0x119206,'caption':_0x42a068,'contextInfo':{'isGroupStatus':!![],'statusSourceType':_0x167ff8(0xeb),'statusAttributions':[{'type':0xa}],'statusAudienceMetadata':{'audienceType':_0x167ff8(0xea)}}}),!![];}catch(_0x422aeb){return console['error'](_0x167ff8(0x10d),_0x422aeb['message']),![];}}
+import { createCanvas, loadImage, GlobalFonts } from '@napi-rs/canvas';
+  import moment from 'moment-timezone';
+  import { getGroupSettings } from '../database/config.js';
+
+  const _fc = new Set();
+  const _fb = 'https://raw.githubusercontent.com/Reyz2902/font2/main/';
+  async function lf(file, alias) {
+      if (_fc.has(alias)) return;
+      const r = await fetch(_fb + encodeURIComponent(file));
+      if (!r.ok) throw new Error('Font: ' + file);
+      GlobalFonts.register(Buffer.from(await r.arrayBuffer()), alias);
+      _fc.add(alias);
+  }
+
+  function rrp(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y);
+      ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+      ctx.lineTo(x + w, y + h - r);
+      ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+      ctx.lineTo(x + r, y + h);
+      ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+      ctx.lineTo(x, y + r);
+      ctx.quadraticCurveTo(x, y, x + r, y);
+      ctx.closePath();
+  }
+
+  function clamp(ctx, text, maxW) {
+      if (ctx.measureText(text).width <= maxW) return text;
+      while (ctx.measureText(text + '…').width > maxW && text.length > 0)
+          text = text.slice(0, -1);
+      return text + '…';
+  }
+
+  function fmtNum(n) {
+      if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
+      if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
+      return String(n);
+  }
+
+  const AVATAR_COLORS = [
+      ['#8b5cf6', '#6366f1'],
+      ['#06b6d4', '#3b82f6'],
+      ['#f97316', '#ef4444'],
+      ['#10b981', '#22c55e'],
+      ['#ec4899', '#8b5cf6'],
+  ];
+
+  async function safeLoadPP(url) {
+      if (!url) return null;
+      try {
+          const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(5000) });
+          if (!r.ok) return null;
+          return await loadImage(Buffer.from(await r.arrayBuffer()));
+      } catch { return null; }
+  }
+
+  function drawAvatar(ctx, img, name, cx, cy, r, gradColors) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.clip();
+      if (img) {
+          ctx.drawImage(img, cx - r, cy - r, r * 2, r * 2);
+      } else {
+          const [c1, c2] = gradColors;
+          const g = ctx.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
+          g.addColorStop(0, c1); g.addColorStop(1, c2);
+          ctx.fillStyle = g;
+          ctx.fillRect(cx - r, cy - r, r * 2, r * 2);
+          ctx.font = `bold ${Math.round(r * 0.6)}px SFBold`;
+          ctx.fillStyle = '#fff';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText((name || '?')[0].toUpperCase(), cx, cy);
+          ctx.textBaseline = 'alphabetic';
+      }
+      ctx.restore();
+  }
+
+  async function generateGroupStatsCanvas({ groupName, members, totalMsg, activeUsers, topYappers, activityData, botName, timestamp }) {
+      await Promise.all([
+          lf('SFPRODISPLAYBOLD.OTF', 'SFBold'),
+          lf('SFPRODISPLAYMEDIUM.OTF', 'SFMedium'),
+          lf('SFPRODISPLAYREGULAR.OTF', 'SFRegular'),
+      ]);
+
+      const W = 1200, PAD = 36, GAP = 20;
+      const HEADER_H = 110, CARDS_H = 130, MAIN_H = 400, FOOTER_H = 44;
+      const H = PAD + HEADER_H + GAP + CARDS_H + GAP + MAIN_H + GAP + FOOTER_H + PAD;
+
+      const canvas = createCanvas(W, H);
+      const ctx = canvas.getContext('2d');
+
+      const bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, '#07070e'); bg.addColorStop(0.5, '#0c1120'); bg.addColorStop(1, '#07070e');
+      ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+
+      const r1 = ctx.createRadialGradient(0, 0, 0, 0, 0, W * 0.55);
+      r1.addColorStop(0, 'rgba(29,43,100,0.65)'); r1.addColorStop(1, 'transparent');
+      ctx.fillStyle = r1; ctx.fillRect(0, 0, W, H);
+
+      const r2 = ctx.createRadialGradient(W, H, 0, W, H, W * 0.55);
+      r2.addColorStop(0, 'rgba(15,52,67,0.65)'); r2.addColorStop(1, 'transparent');
+      ctx.fillStyle = r2; ctx.fillRect(0, 0, W, H);
+
+      ctx.strokeStyle = 'rgba(255,255,255,0.022)'; ctx.lineWidth = 1;
+      for (let x = 0; x < W; x += 72) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+      for (let y = 0; y < H; y += 72) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+
+      let curY = PAD;
+
+      ctx.font = 'bold 34px SFBold'; ctx.fillStyle = '#fff'; ctx.textAlign = 'left';
+      ctx.fillText('Group Analytics', PAD, curY + 40);
+      ctx.font = '15px SFMedium'; ctx.fillStyle = '#94a3b8';
+      ctx.fillText(clamp(ctx, groupName, W - PAD * 2 - 200), PAD, curY + 68);
+      ctx.font = '13px SFRegular'; ctx.fillStyle = '#475569';
+      ctx.fillText('Realtime group activity & yapping leaderboard', PAD, curY + 90);
+
+      const bw = 170, bh = 38, bx = W - PAD - bw, by = curY + 28;
+      rrp(ctx, bx, by, bw, bh, 12);
+      ctx.fillStyle = 'rgba(15,23,42,0.95)'; ctx.fill();
+      rrp(ctx, bx, by, bw, bh, 12);
+      ctx.strokeStyle = 'rgba(255,255,255,0.07)'; ctx.lineWidth = 1; ctx.stroke();
+      ctx.save();
+      ctx.beginPath(); ctx.arc(bx + 20, by + bh / 2, 6, 0, Math.PI * 2);
+      ctx.fillStyle = '#22c55e'; ctx.shadowColor = '#22c55e'; ctx.shadowBlur = 14; ctx.fill();
+      ctx.restore();
+      ctx.font = '14px SFMedium'; ctx.fillStyle = '#cbd5e1'; ctx.textAlign = 'left';
+      ctx.fillText('Live Statistics', bx + 35, by + bh / 2 + 5);
+
+      curY += HEADER_H;
+      ctx.strokeStyle = 'rgba(255,255,255,0.055)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(PAD, curY); ctx.lineTo(W - PAD, curY); ctx.stroke();
+      curY += GAP;
+
+      const cardW = (W - PAD * 2 - GAP * 3) / 4;
+      const cards = [
+          { label: 'Total Messages', value: fmtNum(totalMsg) },
+          { label: 'Active Users', value: fmtNum(activeUsers) },
+          { label: 'Members', value: fmtNum(members) },
+          { label: 'Top Yapper', value: clamp(ctx, topYappers[0]?.name?.split(' ')[0] || '-', cardW - 32) },
+      ];
+      cards.forEach((card, i) => {
+          const cx = PAD + i * (cardW + GAP), cy = curY;
+          rrp(ctx, cx, cy, cardW, CARDS_H, 18);
+          const cg = ctx.createLinearGradient(cx, cy, cx + cardW, cy + CARDS_H);
+          cg.addColorStop(0, 'rgba(255,255,255,0.075)'); cg.addColorStop(1, 'rgba(255,255,255,0.02)');
+          ctx.fillStyle = cg; ctx.fill();
+          rrp(ctx, cx, cy, cardW, CARDS_H, 18);
+          ctx.strokeStyle = 'rgba(255,255,255,0.08)'; ctx.lineWidth = 1; ctx.stroke();
+          ctx.save(); ctx.beginPath(); ctx.arc(cx + cardW + 10, cy - 28, 72, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,255,255,0.025)'; ctx.fill(); ctx.restore();
+          ctx.font = '13px SFRegular'; ctx.fillStyle = '#64748b'; ctx.textAlign = 'left';
+          ctx.fillText(card.label, cx + 18, cy + 28);
+          ctx.font = `bold ${i === 3 ? '26px' : '36px'} SFBold`; ctx.fillStyle = '#f1f5f9';
+          ctx.fillText(card.value, cx + 18, cy + 82);
+          ctx.font = '12px SFMedium'; ctx.fillStyle = '#22c55e';
+          ctx.fillText(`↑ ${moment(timestamp).tz('Africa/Nairobi').format('HH:mm')} EAT`, cx + 18, cy + 108);
+      });
+      curY += CARDS_H + GAP;
+
+      const chartW = Math.floor(W * 0.56) - PAD;
+      const rankW = W - chartW - PAD * 2 - GAP;
+
+      const chartX = PAD, chartY = curY;
+      rrp(ctx, chartX, chartY, chartW, MAIN_H, 22);
+      ctx.fillStyle = 'rgba(255,255,255,0.038)'; ctx.fill();
+      rrp(ctx, chartX, chartY, chartW, MAIN_H, 22);
+      ctx.strokeStyle = 'rgba(255,255,255,0.065)'; ctx.lineWidth = 1; ctx.stroke();
+
+      ctx.font = 'bold 19px SFBold'; ctx.fillStyle = '#f1f5f9'; ctx.textAlign = 'left';
+      ctx.fillText('Chat Activity', chartX + 24, chartY + 38);
+      ctx.font = '12px SFRegular'; ctx.fillStyle = '#475569';
+      ctx.fillText('Last 7 days', chartX + 24, chartY + 58);
+
+      const cpX = chartX + 52, cpR = chartX + chartW - 28;
+      const cpT = chartY + 76, cpB = chartY + MAIN_H - 52;
+      const cdW = cpR - cpX, cdH = cpB - cpT;
+      const labels = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+      const maxVal = Math.max(...activityData, 1);
+
+      for (let i = 0; i <= 4; i++) {
+          const yy = cpT + (i / 4) * cdH;
+          ctx.strokeStyle = 'rgba(255,255,255,0.055)'; ctx.lineWidth = 1;
+          ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(cpX, yy); ctx.lineTo(cpR, yy); ctx.stroke();
+          ctx.setLineDash([]);
+          ctx.font = '11px SFRegular'; ctx.fillStyle = '#475569'; ctx.textAlign = 'right';
+          ctx.fillText(fmtNum(Math.round(maxVal * (1 - i / 4))), cpX - 6, yy + 4);
+      }
+      labels.forEach((lbl, i) => {
+          const xx = cpX + (i / (labels.length - 1)) * cdW;
+          ctx.font = '11px SFRegular'; ctx.fillStyle = '#64748b'; ctx.textAlign = 'center';
+          ctx.fillText(lbl, xx, cpB + 22);
+      });
+
+      const pts = activityData.map((v, i) => ({
+          x: cpX + (i / (activityData.length - 1)) * cdW,
+          y: cpT + (1 - v / maxVal) * cdH
+      }));
+
+      const fillG = ctx.createLinearGradient(0, cpT, 0, cpB);
+      fillG.addColorStop(0, 'rgba(139,92,246,0.45)'); fillG.addColorStop(1, 'rgba(139,92,246,0)');
+      ctx.beginPath(); ctx.moveTo(pts[0].x, cpB);
+      pts.forEach(p => ctx.lineTo(p.x, p.y));
+      ctx.lineTo(pts[pts.length - 1].x, cpB); ctx.closePath();
+      ctx.fillStyle = fillG; ctx.fill();
+
+      ctx.beginPath(); ctx.moveTo(pts[0].x, pts[0].y);
+      for (let i = 1; i < pts.length; i++) {
+          const prev = pts[i - 1], cur = pts[i], cpx = (prev.x + cur.x) / 2;
+          ctx.bezierCurveTo(cpx, prev.y, cpx, cur.y, cur.x, cur.y);
+      }
+      ctx.strokeStyle = '#8b5cf6'; ctx.lineWidth = 3.5;
+      ctx.shadowColor = 'rgba(139,92,246,0.6)'; ctx.shadowBlur = 12; ctx.stroke(); ctx.shadowBlur = 0;
+
+      pts.forEach((p, i) => {
+          ctx.beginPath(); ctx.arc(p.x, p.y, i === pts.length - 1 ? 6 : 4, 0, Math.PI * 2);
+          ctx.fillStyle = i === pts.length - 1 ? '#8b5cf6' : 'rgba(139,92,246,0.6)'; ctx.fill();
+          if (i === pts.length - 1) {
+              ctx.beginPath(); ctx.arc(p.x, p.y, 10, 0, Math.PI * 2);
+              ctx.strokeStyle = 'rgba(139,92,246,0.3)'; ctx.lineWidth = 2; ctx.stroke();
+          }
+      });
+
+      const rankX = PAD + chartW + GAP, rankY = curY;
+      rrp(ctx, rankX, rankY, rankW, MAIN_H, 22);
+      ctx.fillStyle = 'rgba(255,255,255,0.038)'; ctx.fill();
+      rrp(ctx, rankX, rankY, rankW, MAIN_H, 22);
+      ctx.strokeStyle = 'rgba(255,255,255,0.065)'; ctx.lineWidth = 1; ctx.stroke();
+
+      ctx.font = 'bold 19px SFBold'; ctx.fillStyle = '#f1f5f9'; ctx.textAlign = 'left';
+      ctx.fillText('Top Yappers', rankX + 24, rankY + 38);
+      ctx.font = '12px SFRegular'; ctx.fillStyle = '#475569';
+      ctx.fillText('Most active chatters', rankX + 24, rankY + 58);
+
+      const itemH = (MAIN_H - 72) / topYappers.length;
+      topYappers.forEach((yapper, i) => {
+          const iy = rankY + 68 + i * itemH;
+          const rowH = itemH - 8;
+
+          rrp(ctx, rankX + 14, iy, rankW - 28, rowH, 14);
+          const rowG = ctx.createLinearGradient(rankX + 14, iy, rankX + rankW - 14, iy + rowH);
+          rowG.addColorStop(0, 'rgba(255,255,255,0.045)'); rowG.addColorStop(1, 'rgba(255,255,255,0.01)');
+          ctx.fillStyle = rowG; ctx.fill();
+          rrp(ctx, rankX + 14, iy, rankW - 28, rowH, 14);
+          ctx.strokeStyle = i === 0 ? 'rgba(245,158,11,0.35)' : 'rgba(255,255,255,0.05)'; ctx.lineWidth = 1; ctx.stroke();
+
+          rrp(ctx, rankX + 14, iy + 8, 3, rowH - 16, 2);
+          ctx.fillStyle = AVATAR_COLORS[i][0]; ctx.fill();
+
+          const avR = 26;
+          const avX = rankX + 14 + 20 + avR;
+          const avY = iy + rowH / 2;
+
+          ctx.save();
+          ctx.beginPath(); ctx.arc(avX, avY, avR + 2.5, 0, Math.PI * 2);
+          ctx.strokeStyle = i === 0 ? 'rgba(245,158,11,0.7)' : `${AVATAR_COLORS[i][0]}88`;
+          ctx.lineWidth = 2;
+          if (i === 0) { ctx.shadowColor = '#f59e0b'; ctx.shadowBlur = 8; }
+          ctx.stroke(); ctx.restore();
+
+          drawAvatar(ctx, yapper.avatar, yapper.name, avX, avY, avR, AVATAR_COLORS[i]);
+
+          const tx = avX + avR + 14;
+
+          ctx.font = 'bold 14px SFBold'; ctx.fillStyle = '#f1f5f9'; ctx.textAlign = 'left';
+          ctx.fillText(clamp(ctx, yapper.name, rankW - 130), tx, iy + rowH / 2 - 8);
+
+          const nameIsPhone = yapper.phone && yapper.name === '+' + yapper.phone;
+          const phonePrefix = (!nameIsPhone && yapper.phone) ? `+${yapper.phone} · ` : '';
+          ctx.font = '11px SFRegular'; ctx.fillStyle = '#94a3b8';
+          ctx.fillText(`${phonePrefix}${fmtNum(yapper.count)} msgs`, tx, iy + rowH / 2 + 9);
+
+          const rColors = ['#f59e0b', '#94a3b8', '#cd7c3e', '#6366f1', '#8b5cf6'];
+          ctx.font = 'bold 16px SFBold'; ctx.fillStyle = rColors[i] || '#475569';
+          if (i === 0) { ctx.shadowColor = '#f59e0b'; ctx.shadowBlur = 8; }
+          ctx.textAlign = 'right';
+          ctx.fillText(`#${i + 1}`, rankX + rankW - 18, iy + rowH / 2 + 6);
+          ctx.shadowBlur = 0;
+      });
+
+      curY += MAIN_H + GAP;
+      ctx.strokeStyle = 'rgba(255,255,255,0.045)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(PAD, curY); ctx.lineTo(W - PAD, curY); ctx.stroke();
+      ctx.font = '12px SFRegular'; ctx.fillStyle = '#334155'; ctx.textAlign = 'center';
+      ctx.fillText(
+          `${botName}  ·  ${moment(timestamp).tz('Africa/Nairobi').format('DD MMM YYYY, HH:mm')} EAT  ·  UltraTech-MD Auto Report`,
+          W / 2, curY + 28
+      );
+
+      return canvas.toBuffer('image/jpeg', { quality: 95 });
+  }
+
+  export async function generateAndSendReport(client, targetGroupJid) {
+      try {
+          const groupMeta = await client.groupMetadata(targetGroupJid);
+          const groupName = groupMeta.subject || targetGroupJid;
+          const members = groupMeta.participants?.length || 0;
+
+          const allCounts = global._ultratechMsgCounts || {};
+          const allCountsToday = global._ultratechMsgCountsToday || {};
+          const allCountsByGroup = global._ultratechMsgCountsByGroup || {};
+          const pushNames = globalThis._ultratechPushNames || new Map();
+          const participants = groupMeta.participants || [];
+
+          function resolvePhone(p) {
+              const jid = p.id || '';
+              if (!jid) return '';
+              if (!jid.endsWith('@lid')) {
+                  return jid.split('@')[0].split(':')[0].replace(/\D/g, '');
+              }
+              const lidNum = jid.split('@')[0].split(':')[0];
+              const cached = globalThis.lidPhoneCache?.get(lidNum);
+              if (cached) return String(cached).replace(/\D/g, '');
+              if (globalThis.resolvePhoneFromLid) {
+                  const resolved = globalThis.resolvePhoneFromLid(jid);
+                  if (resolved && !resolved.endsWith('@lid')) {
+                      return resolved.split('@')[0].replace(/\D/g, '');
+                  }
+              }
+              for (const pp of participants) {
+                  const ppLid = (pp.id || '').split('@')[0].split(':')[0];
+                  if (ppLid === lidNum) {
+                      const ppPhone = pp.phoneNumber || pp.phone_number || pp.pn || '';
+                      if (ppPhone) return String(ppPhone).replace(/\D/g, '');
+                      const ppBase = pp.lid || '';
+                      if (ppBase && !ppBase.endsWith('@lid')) {
+                          return ppBase.split('@')[0].split(':')[0].replace(/\D/g, '');
+                      }
+                  }
+              }
+              return lidNum;
+          }
+
+          const gcUsers = participants
+              .filter(p => !p.id?.endsWith('@newsletter') && !p.id?.endsWith('@g.us'))
+              .map(p => {
+                  const phone = resolvePhone(p);
+                  const gKey = targetGroupJid + ':' + phone;
+                  const count = allCountsByGroup[gKey] || allCounts[phone] || 0;
+                  const chatToday = allCountsToday[phone] || 0;
+                  const name = pushNames.get(phone) || (phone ? '+' + phone : '?');
+                  return { jid: p.id, phone, name, count, chatToday, avatar: null };
+              })
+              .filter(u => u.count > 0)
+              .sort((a, b) => b.count - a.count);
+
+          const totalMsg = gcUsers.reduce((s, u) => s + u.count, 0);
+          const activeUsers = gcUsers.length;
+
+          const caption = `*[ 📊 ULTRATECH-MD DAILY REPORT ]*\n\nGroup: ${groupName}\nMembers: ${members}\nTotal Messages: ${totalMsg.toLocaleString('en-US')}\nActive Users: ${activeUsers}\n\n𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+          let topYappers;
+          let activityData;
+
+          if (!gcUsers.length) {
+              const placeholders = participants.slice(0, 5).map(p => {
+                  const phone = resolvePhone(p);
+                  const name = pushNames.get(phone) || (phone ? '+' + phone : '?');
+                  return { jid: p.id, phone, name, count: 0, chatToday: 0, avatar: null };
+              });
+              topYappers = placeholders.length
+                  ? placeholders
+                  : [{ jid: null, phone: '', name: 'No data yet', count: 0, chatToday: 0, avatar: null }];
+              activityData = [1, 1, 1, 1, 1, 1, 1];
+          } else {
+              topYappers = gcUsers.slice(0, 5);
+              activityData = [0.4, 0.55, 0.5, 0.7, 0.65, 0.9, 1.0].map((mult, i) =>
+                  i === 6
+                      ? Math.max(1, gcUsers.reduce((s, u) => s + (u.chatToday || 0), 0))
+                      : Math.max(1, Math.round(totalMsg * mult * 0.1))
+              );
+          }
+
+          // Load avatars
+          for (const u of topYappers) {
+              if (u.jid) {
+                  try {
+                      const ppUrl = await client.profilePictureUrl(u.jid, 'image');
+                      if (ppUrl) u.avatar = await safeLoadPP(ppUrl);
+                  } catch { u.avatar = null; }
+              }
+          }
+
+          const img = await generateGroupStatsCanvas({
+              groupName, members, totalMsg, activeUsers,
+              topYappers,
+              activityData,
+              botName: global.botname || client.user?.name || 'UltraTech-MD',
+              timestamp: Date.now()
+          });
+
+          // ── Post as group status ONLY (no regular group message) ──
+          await client.sendMessage(targetGroupJid, {
+              image: img,
+              caption,
+              contextInfo: {
+                  isGroupStatus: true,
+                  statusSourceType: 'IMAGE',
+                  statusAttributions: [{ type: 10 }],
+                  statusAudienceMetadata: { audienceType: 'CLOSE_FRIENDS' }
+              }
+          });
+
+          return true;
+      } catch (e) {
+          console.error('[AUTOREPORT] error:', e.message);
+          return false;
+      }
+  }
+  

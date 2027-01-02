@@ -1,1 +1,105 @@
-const a0_0x341182=a0_0xfc7e;(function(_0x337668,_0x4ab393){const _0x2fd860=a0_0xfc7e,_0x13c8a6=_0x337668();while(!![]){try{const _0x2037ab=-parseInt(_0x2fd860(0xe1))/0x1*(parseInt(_0x2fd860(0xbf))/0x2)+-parseInt(_0x2fd860(0xec))/0x3+parseInt(_0x2fd860(0xce))/0x4*(-parseInt(_0x2fd860(0xbc))/0x5)+-parseInt(_0x2fd860(0xdd))/0x6+parseInt(_0x2fd860(0xc4))/0x7*(parseInt(_0x2fd860(0xf2))/0x8)+-parseInt(_0x2fd860(0xfd))/0x9+-parseInt(_0x2fd860(0xee))/0xa*(-parseInt(_0x2fd860(0xd5))/0xb);if(_0x2037ab===_0x4ab393)break;else _0x13c8a6['push'](_0x13c8a6['shift']());}catch(_0x14f0c4){_0x13c8a6['push'](_0x13c8a6['shift']());}}}(a0_0x1aa6,0x3600d));function a0_0xfc7e(_0x41f61f,_0x591bdb){_0x41f61f=_0x41f61f-0xb5;const _0x1aa631=a0_0x1aa6();let _0xfc7eb8=_0x1aa631[_0x41f61f];return _0xfc7eb8;}import{getGroupSettings,updateGroupSetting,getGroupSettingsFresh,getKnownBots,addKnownBot,removeKnownBot}from'../../database/config.js';function a0_0x1aa6(){const _0x2de0a9=['antibot\x20warn*\x20\x20\x20→\x20warn\x20first,\x20kick\x20on\x20repeat\x0a│\x20*','false','90188MnZzvb','YES','baileysId','remove','contextInfo','scan','@s.whatsapp.net','10599083ICLsFm','*\x0a│\x20Use:\x20*warn*,\x20*remove*,\x20or\x20*off*','msg','mark','catch','antibot','toUpperCase','test','582204yrzTJw','map','Known\x20bots:\x0a│\x20','join','39QxkFBp','has','deactivate','text','endsWith','\x0a│\x20message\x20flooding:\x20','antibot\x20markbot*\x20(reply)\x20→\x20force-flag\x20as\x20bot\x0a│\x20*','replace','filter','Anti-Bot\x20*DISABLED\x20❌*\x0a│\x20Bots\x20are\x20now\x20allowed\x20in\x20this\x20group.','Status:\x20*','517479kMXkET','\x0a│\x20\x0a│\x20non-standard\x20message\x20ID:\x20','10MmwErJ','chat','length','participant','109256FegDPQ','lidOversized','\x0a│\x20Sender:\x20@','\x0a│\x20spammy\x20stylized\x20text:\x20','This\x20command\x20is\x20for\x20groups\x20only.','nobot','styledFont','burst','unmark','sendMessage','Invalid\x20option:\x20*','2206251tUqfSn','No\x20numbers\x20are\x20flagged\x20as\x20known\x20bots\x20yet.','off','Anti-Bot\x20set\x20to\x20*REMOVE\x20🚫*\x0a│\x20Any\x20bot\x20detected\x20is\x20kicked\x20instantly.\x0a│\x20No\x20second\x20chances.\x20😈','sender','markbot','reactKey','check','@g.us','45mFSunF','antibot\x20check*\x20to\x20see\x20what\x0a│\x20ANTIBOT\x20sees\x20for\x20that\x20message.','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','16678JVKMyp','(none)','disabled','quoted','antibots','154wTRnYr','split','\x20is\x20now\x20permanently\x20flagged\x20as\x20a\x0a│\x20known\x20bot.\x20Every\x20message\x20from\x20this\x0a│\x20number\x20in\x20any\x20group\x20with\x20ANTIBOT\x20ON\x0a│\x20will\x20be\x20auto-kicked,\x20no\x20scoring\x20needed.','enabled','Anti-Bot\x20set\x20to\x20*WARN\x20⚠️*\x0a│\x20First\x20offence\x20→\x20warning.\x0a│\x20Repeat\x20→\x20kicked.\x20🤖❌','warn','blockbot','Reply\x20to\x20the\x20bot\x27s\x20message\x20with\x0a│\x20*'];a0_0x1aa6=function(){return _0x2de0a9;};return a0_0x1aa6();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{computeBotScore}from'../../libraries/botSignature.js';const fmt=_0x48f5a3=>'╭─❏\x20「\x20ANTIBOT」\x0a│\x20'+_0x48f5a3+a0_0x341182(0xbe),_CHECK=new Set([a0_0x341182(0xba),'debug',a0_0x341182(0xdc),a0_0x341182(0xd3)]),_MARK=new Set([a0_0x341182(0xb8),a0_0x341182(0xd8)]),_UNMARK=new Set(['unmarkbot',a0_0x341182(0xfa)]),_num=_0x18af1c=>(_0x18af1c||'')['split']('@')[0x0][a0_0x341182(0xc5)](':')[0x0][a0_0x341182(0xe8)](/\D/g,'');export default{'name':a0_0x341182(0xda),'aliases':[a0_0x341182(0xf7),a0_0x341182(0xca),'botblock',a0_0x341182(0xc3),'removebots'],'description':'Toggle\x20anti-bot\x20protection.\x20Usage:\x20.antibot\x20warn|remove|off','run':async _0x10b9d8=>{const _0x32a81b=a0_0x341182,{client:_0x1c7018,m:_0x4bfc1d,args:_0x1aca73,prefix:_0x5c853f}=_0x10b9d8;if(!_0x4bfc1d[_0x32a81b(0xef)]?.[_0x32a81b(0xe5)](_0x32a81b(0xbb)))return sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x32a81b(0xf6)));await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'⌛','key':_0x4bfc1d[_0x32a81b(0xb9)]}});const _0x5c4641=(_0x1aca73[0x0]||'')['toLowerCase'](),_0x2a836a=await getGroupSettings(_0x4bfc1d[_0x32a81b(0xef)]),_0x4e5710=_0x2a836a?.['antibot']||_0x32a81b(0xb5);if(_CHECK[_0x32a81b(0xe2)](_0x5c4641)){if(!_0x4bfc1d['quoted'])return await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'❌','key':_0x4bfc1d[_0x32a81b(0xb9)]}})['catch'](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt('Reply\x20to\x20a\x20suspected\x20bot\x27s\x20message\x20with\x0a│\x20*'+_0x5c853f+_0x32a81b(0xbd)));const _0x179c88=_0x4bfc1d[_0x32a81b(0xc2)]['id']||'',_0x655eb2=_0x4bfc1d['quoted'][_0x32a81b(0xb7)]||'',_0x2f1550=_0x4bfc1d[_0x32a81b(0xc2)][_0x32a81b(0xe4)]||'',{score:_0xf6e995,signals:_0x19a101}=computeBotScore({'id':_0x179c88,'rawKeyJid':_0x4bfc1d[_0x32a81b(0xd7)]?.[_0x32a81b(0xd2)]?.[_0x32a81b(0xf1)]||'','resolvedSender':_0x655eb2,'text':_0x2f1550,'isBurst':![]});return await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'🔍','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt('Message\x20ID:\x20'+(_0x179c88||_0x32a81b(0xc0))+_0x32a81b(0xf4)+(_0x655eb2||'')['split']('@')[0x0]+_0x32a81b(0xed)+(_0x19a101[_0x32a81b(0xd0)]?_0x32a81b(0xcf):'no')+'\x0a│\x20fake\x20sender\x20ID:\x20'+(_0x19a101[_0x32a81b(0xf3)]?'YES':'no')+_0x32a81b(0xf5)+(_0x19a101[_0x32a81b(0xf8)]?_0x32a81b(0xcf):'no')+_0x32a81b(0xe6)+(_0x19a101[_0x32a81b(0xf9)]?'YES':'no')+'\x0a│\x20\x0a│\x20Score:\x20'+_0xf6e995+'/4\x20(kicks\x20at\x202,\x20warns\x20at\x201)'),{'mentions':[_0x655eb2][_0x32a81b(0xe9)](Boolean)});}if(_MARK['has'](_0x5c4641)||_UNMARK[_0x32a81b(0xe2)](_0x5c4641)){if(!_0x4bfc1d[_0x32a81b(0xc2)])return await _0x1c7018['sendMessage'](_0x4bfc1d['chat'],{'react':{'text':'❌','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x32a81b(0xcb)+_0x5c853f+'antibot\x20markbot*\x20to\x20permanently\x0a│\x20flag\x20that\x20sender\x20as\x20a\x20bot\x20everywhere.'));const _0x4c0f5d=_0x4bfc1d[_0x32a81b(0xc2)][_0x32a81b(0xb7)]||_0x4bfc1d[_0x32a81b(0xd7)]?.[_0x32a81b(0xd2)]?.[_0x32a81b(0xf1)]||'',_0x532704=_num(_0x4c0f5d);if(!_0x532704)return await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'❌','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt('Could\x20not\x20resolve\x20a\x20sender\x20number\x20from\x20that\x20message.'));if(_MARK[_0x32a81b(0xe2)](_0x5c4641))return await addKnownBot(_0x532704),await _0x1c7018['sendMessage'](_0x4bfc1d['chat'],{'react':{'text':'🤖','key':_0x4bfc1d[_0x32a81b(0xb9)]}})['catch'](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt('@'+_0x532704+_0x32a81b(0xc6)),{'mentions':[_0x4c0f5d]['filter'](Boolean)});return await removeKnownBot(_0x532704),await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d['chat'],{'react':{'text':'✅','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt('@'+_0x532704+'\x20removed\x20from\x20the\x20known-bots\x20list.'),{'mentions':[_0x4c0f5d][_0x32a81b(0xe9)](Boolean)});}if(_0x5c4641==='botlist'){const _0x2f5fc8=await getKnownBots();await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'📋','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{});if(!_0x2f5fc8[_0x32a81b(0xf0)])return sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x32a81b(0xfe)));return sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x32a81b(0xdf)+_0x2f5fc8[_0x32a81b(0xde)](_0x2afd60=>'@'+_0x2afd60)[_0x32a81b(0xe0)]('\x0a│\x20')),{'mentions':_0x2f5fc8[_0x32a81b(0xde)](_0x68dcba=>_0x68dcba+_0x32a81b(0xd4))});}const _0x38c9ba=_0x4e5710==='warn'?'WARN\x20⚠️':_0x4e5710===_0x32a81b(0xd1)?'REMOVE\x20🚫':'OFF\x20❌';if(!_0x5c4641)return await _0x1c7018['sendMessage'](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'📋','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x32a81b(0xeb)+_0x38c9ba+'*\x0a│\x20\x0a│\x20Detects\x20bot-style\x20message\x20IDs,\x20fake\x0a│\x20sender\x20IDs,\x20stylized\x20spam\x20text,\x20and\x0a│\x20message\x20flooding\x20(10+\x20msgs/3s).\x0a│\x20\x0a│\x20Usage:\x0a│\x20*'+_0x5c853f+_0x32a81b(0xcc)+_0x5c853f+'antibot\x20remove*\x20→\x20kick\x20instantly,\x20no\x20warning\x0a│\x20*'+_0x5c853f+'antibot\x20off*\x20\x20\x20→\x20disable\x0a│\x20\x0a│\x20*'+_0x5c853f+'antibot\x20check*\x20(reply\x20to\x20a\x20msg)\x20→\x20debug\x20score\x0a│\x20*'+_0x5c853f+_0x32a81b(0xe7)+_0x5c853f+'antibot\x20unmarkbot*\x20(reply)\x20→\x20unflag\x0a│\x20*'+_0x5c853f+'antibot\x20botlist*\x20→\x20show\x20flagged\x20numbers'));const _0x1fc3ef=_0x5c4641==='on'||_0x5c4641==='enable'||_0x5c4641===_0x32a81b(0xc7)||_0x5c4641==='activate'?_0x32a81b(0xc9):_0x5c4641==='disable'||_0x5c4641===_0x32a81b(0xc1)||_0x5c4641===_0x32a81b(0xe3)||_0x5c4641===_0x32a81b(0xcd)||_0x5c4641==='0'||_0x5c4641==='no'||_0x5c4641==='stop'?'off':_0x5c4641,_0x5308d5=[_0x32a81b(0xb5),_0x32a81b(0xc9),_0x32a81b(0xd1)];if(!_0x5308d5['includes'](_0x1fc3ef))return await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'❌','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x32a81b(0xfc)+_0x5c4641+_0x32a81b(0xd6)));if(_0x4e5710===_0x1fc3ef)return await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d['chat'],{'react':{'text':'⚠️','key':_0x4bfc1d[_0x32a81b(0xb9)]}})['catch'](()=>{}),sendInteractive(_0x1c7018,_0x4bfc1d,fmt('Antibot\x20is\x20already\x20*'+_0x1fc3ef[_0x32a81b(0xdb)]()+'*.\x20Pay\x20attention.'));await updateGroupSetting(_0x4bfc1d[_0x32a81b(0xef)],'antibot',_0x1fc3ef),await getGroupSettingsFresh(_0x4bfc1d[_0x32a81b(0xef)]),await _0x1c7018[_0x32a81b(0xfb)](_0x4bfc1d[_0x32a81b(0xef)],{'react':{'text':'✅','key':_0x4bfc1d[_0x32a81b(0xb9)]}})[_0x32a81b(0xd9)](()=>{});const _0x5e087b=_0x1fc3ef===_0x32a81b(0xb5)?_0x32a81b(0xea):_0x1fc3ef===_0x32a81b(0xc9)?_0x32a81b(0xc8):_0x32a81b(0xb6);return sendInteractive(_0x1c7018,_0x4bfc1d,fmt(_0x5e087b));}};
+import { getGroupSettings, updateGroupSetting, getGroupSettingsFresh, getKnownBots, addKnownBot, removeKnownBot } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { computeBotScore } from '../../libraries/botSignature.js';
+
+const fmt = (msg) => `╭─❏ 「 ANTIBOT」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const _CHECK = new Set(['check', 'debug', 'test', 'scan']);
+const _MARK = new Set(['markbot', 'mark']);
+const _UNMARK = new Set(['unmarkbot', 'unmark']);
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+export default {
+    name: 'antibot',
+    aliases: ['nobot', 'blockbot', 'botblock', 'antibots', 'removebots'],
+    description: 'Toggle anti-bot protection. Usage: .antibot warn|remove|off',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        if (!m.chat?.endsWith('@g.us')) {
+            return sendInteractive(client, m, fmt('This command is for groups only.'));
+        }
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const val = (args[0] || '').toLowerCase();
+        const gs = await getGroupSettings(m.chat);
+        const current = gs?.antibot || 'off';
+
+        if (_CHECK.has(val)) {
+            if (!m.quoted) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`Reply to a suspected bot's message with\n│ *${prefix}antibot check* to see what\n│ ANTIBOT sees for that message.`));
+            }
+            const qId = m.quoted.id || '';
+            const qSender = m.quoted.sender || '';
+            const qText = m.quoted.text || '';
+            const { score, signals } = computeBotScore({ id: qId, rawKeyJid: m.msg?.contextInfo?.participant || '', resolvedSender: qSender, text: qText, isBurst: false });
+            await client.sendMessage(m.chat, { react: { text: '🔍', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Message ID: ${qId || '(none)'}\n│ Sender: @${(qSender || '').split('@')[0]}\n│ \n│ non-standard message ID: ${signals.baileysId ? 'YES' : 'no'}\n│ fake sender ID: ${signals.lidOversized ? 'YES' : 'no'}\n│ spammy stylized text: ${signals.styledFont ? 'YES' : 'no'}\n│ message flooding: ${signals.burst ? 'YES' : 'no'}\n│ \n│ Score: ${score}/4 (kicks at 2, warns at 1)`), { mentions: [qSender].filter(Boolean) });
+        }
+
+        if (_MARK.has(val) || _UNMARK.has(val)) {
+            if (!m.quoted) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`Reply to the bot's message with\n│ *${prefix}antibot markbot* to permanently\n│ flag that sender as a bot everywhere.`));
+            }
+            const qSender = m.quoted.sender || m.msg?.contextInfo?.participant || '';
+            const qNum = _num(qSender);
+            if (!qNum) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Could not resolve a sender number from that message.'));
+            }
+            if (_MARK.has(val)) {
+                await addKnownBot(qNum);
+                await client.sendMessage(m.chat, { react: { text: '🤖', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`@${qNum} is now permanently flagged as a\n│ known bot. Every message from this\n│ number in any group with ANTIBOT ON\n│ will be auto-kicked, no scoring needed.`), { mentions: [qSender].filter(Boolean) });
+            }
+            await removeKnownBot(qNum);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`@${qNum} removed from the known-bots list.`), { mentions: [qSender].filter(Boolean) });
+        }
+
+        if (val === 'botlist') {
+            const bots = await getKnownBots();
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            if (!bots.length) return sendInteractive(client, m, fmt('No numbers are flagged as known bots yet.'));
+            return sendInteractive(client, m, fmt(`Known bots:\n│ ${bots.map(n => '@' + n).join('\n│ ')}`), { mentions: bots.map(n => n + '@s.whatsapp.net') });
+        }
+
+        const modeLabel =
+            current === 'warn'   ? 'WARN ⚠️'   :
+            current === 'remove' ? 'REMOVE 🚫' : 'OFF ❌';
+
+        if (!val) {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(
+                `Status: *${modeLabel}*\n│ \n│ Detects bot-style message IDs, fake\n│ sender IDs, stylized spam text, and\n│ message flooding (10+ msgs/3s).\n│ \n│ Usage:\n│ *${prefix}antibot warn*   → warn first, kick on repeat\n│ *${prefix}antibot remove* → kick instantly, no warning\n│ *${prefix}antibot off*   → disable\n│ \n│ *${prefix}antibot check* (reply to a msg) → debug score\n│ *${prefix}antibot markbot* (reply) → force-flag as bot\n│ *${prefix}antibot unmarkbot* (reply) → unflag\n│ *${prefix}antibot botlist* → show flagged numbers`
+            ));
+        }
+
+        const normalised =
+            val === 'on' || val === 'enable' || val === 'enabled' || val === 'activate' ? 'warn' :
+            val === 'disable' || val === 'disabled' || val === 'deactivate' || val === 'false' || val === '0' || val === 'no' || val === 'stop' ? 'off' :
+            val;
+
+        const validModes = ['off', 'warn', 'remove'];
+        if (!validModes.includes(normalised)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Invalid option: *${val}*\n│ Use: *warn*, *remove*, or *off*`));
+        }
+
+        if (current === normalised) {
+            await client.sendMessage(m.chat, { react: { text: '⚠️', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Antibot is already *${normalised.toUpperCase()}*. Pay attention.`));
+        }
+
+        await updateGroupSetting(m.chat, 'antibot', normalised);
+        await getGroupSettingsFresh(m.chat);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+
+        const desc =
+            normalised === 'off'    ? 'Anti-Bot *DISABLED ❌*\n│ Bots are now allowed in this group.' :
+            normalised === 'warn'   ? 'Anti-Bot set to *WARN ⚠️*\n│ First offence → warning.\n│ Repeat → kicked. 🤖❌' :
+                                     'Anti-Bot set to *REMOVE 🚫*\n│ Any bot detected is kicked instantly.\n│ No second chances. 😈';
+        return sendInteractive(client, m, fmt(desc));
+    }
+};

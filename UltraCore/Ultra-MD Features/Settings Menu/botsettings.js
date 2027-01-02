@@ -1,1 +1,104 @@
-const a0_0x531131=a0_0x4d38;(function(_0x5489a4,_0x474793){const _0x53da75=a0_0x4d38,_0x351af5=_0x5489a4();while(!![]){try{const _0x1b7a87=-parseInt(_0x53da75(0x186))/0x1+-parseInt(_0x53da75(0x185))/0x2*(-parseInt(_0x53da75(0x189))/0x3)+parseInt(_0x53da75(0x180))/0x4*(-parseInt(_0x53da75(0x1cf))/0x5)+-parseInt(_0x53da75(0x18f))/0x6*(-parseInt(_0x53da75(0x183))/0x7)+-parseInt(_0x53da75(0x1c8))/0x8+parseInt(_0x53da75(0x1c1))/0x9+-parseInt(_0x53da75(0x1d2))/0xa;if(_0x1b7a87===_0x474793)break;else _0x351af5['push'](_0x351af5['shift']());}catch(_0x10f4e5){_0x351af5['push'](_0x351af5['shift']());}}}(a0_0x5b33,0xe1f6b));function a0_0x4d38(_0x374767,_0x2ccb0b){_0x374767=_0x374767-0x175;const _0x5b33f2=a0_0x5b33();let _0x4d38da=_0x5b33f2[_0x374767];return _0x4d38da;}import{getSettings,getSudoUsers,getBannedUsers}from'../../database/config.js';function a0_0x5b33(){const _0x3091cc=['AI\x20replies\x20to\x20DMs\x20and\x20@mentions','Auto-View\x20Status','Forward\x20original\x20+\x20edited\x20text\x20to\x20DM','autoai','UltraTech-MD','🟢\x20ON','anticall','Auto-delete\x20commands\x20&\x20replies\x20(3s)','\x0a┗━━━━━━━━━━━━━━━━━━━━━━┛','Update\x20WhatsApp\x20bio\x20with\x20live\x20uptime','👁️\x20STATUS\x20&\x20AUTOMATION','mode','Send\x20blue\x20ticks\x20on\x20incoming\x20messages','anticall\x20on','Bot\x20Mode','chatbotpm','Displays\x20all\x20bot\x20settings\x20with\x20descriptions','•\x20*Sudo\x20Users:*\x20','botsettings','autobio','autoread\x20on','map','🟢\x20GC\x20Only','Send\x20welcome\x20alert\x20when\x20bot\x20connects','Auto-Like\x20Status','Automatically\x20view\x20contact\x20status\x20updates','device\x20ios','antidelete\x20on','antiviewonce\x20on','Auto-Read','Multi-Prefix','prefix','10994238vASSwi','antiedit\x20on','Command\x20trigger\x20symbol','Anti-View-Once','autoread','antidelete','Start\x20Message','6481288PaNMZX','autobio\x20on','catch','antiviewonce','React\x20to\x20messages\x20(on\x20/\x20dm\x20/\x20gc\x20/\x20off)','config','length','1275485RdcJlT','stealth\x20on','stealth','6583880ULpJwh','┏━━〔\x20*','Auto-React','\x20CONFIGURATION*\x0a\x0a','┃\x20\x20\x20↳\x20Ex:\x20`','React\x20to\x20contact\x20statuses\x20automatically','multiprefix\x20on','Presence','autoreact','Chatbot\x20(PM)','true','┃\x20\x20\x20_','device','keys','packname','Watermark\x20name\x20on\x20created\x20stickers','stickerwm\x20MyPack','12quzxDS','🧠\x20AI\x20&\x20PROTECTION','Bot\x20Prefix','3017qFdRJh','Anti-Call','794sDdzBi','102640mBKVAE','presence','join','7788iZfYhP','autolikeemoji','autolike','sendMessage','Anti-Edit','startmessage\x20off','14058ysNXfD','*\x20〕━━┓\x0a','Status\x20Emoji','•\x20*Banned\x20Users:*\x20','autoreact\x20on','startmessage','all','Public\x20=\x20all\x20users\x20|\x20Private\x20=\x20owner/sudo','Auto-reply\x20AI\x20chatbot\x20in\x20private\x20chats','🤖\x20CORE\x20&\x20GENERAL','💡\x20_Changes\x20save\x20instantly.\x20Owner\x20&\x20Sudo\x20access\x20only._\x0a','toUpperCase','multiprefix','public','reactKey','set','┃\x20▸\x20*','Reject\x20&\x20block\x20incoming\x20calls'];a0_0x5b33=function(){return _0x3091cc;};return a0_0x5b33();}import a0_0x38c429 from'../../utilities/botUtil/ownerAccess.js';import{botname}from'../../configuration/settings.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const isOn=_0xe35d50=>_0xe35d50===!![]||_0xe35d50===a0_0x531131(0x179)||_0xe35d50===0x1,badge=_0x366065=>isOn(_0x366065)?a0_0x531131(0x1a6):'🔴\x20OFF';export default{'name':'settings','aliases':[a0_0x531131(0x1cd),a0_0x531131(0x1b3),'mysettings',a0_0x531131(0x19e)],'description':a0_0x531131(0x1b1),'run':async _0x16572d=>{await a0_0x38c429(_0x16572d,async()=>{const _0x4bcf1f=a0_0x4d38,{client:_0x53df58,m:_0x5a0ae4,prefix:_0x5122a1}=_0x16572d,_0x4bea09=botname||_0x4bcf1f(0x1a5);await _0x53df58[_0x4bcf1f(0x18c)](_0x5a0ae4['chat'],{'react':{'text':'⌛','key':_0x5a0ae4[_0x4bcf1f(0x19d)]}});const [_0x1d5915,_0x4f97eb,_0x5c8232,_0x468260]=await Promise[_0x4bcf1f(0x195)]([getSettings(),getSudoUsers(),getBannedUsers(),_0x53df58['groupFetchAllParticipating']()[_0x4bcf1f(0x1ca)](()=>({}))]),_0xcc1478=Object[_0x4bcf1f(0x17c)](_0x468260)['length'],_0x5ae8eb=_0x1d5915['autoreact']==='dm'?'🟢\x20DM\x20Only':_0x1d5915[_0x4bcf1f(0x177)]==='gc'?_0x4bcf1f(0x1b7):badge(_0x1d5915[_0x4bcf1f(0x177)]),_0x57dbd0=[{'title':_0x4bcf1f(0x198),'items':[[_0x4bcf1f(0x182),_0x1d5915[_0x4bcf1f(0x1c0)]||'.',_0x5122a1+'prefix\x20!',_0x4bcf1f(0x1c3)],[_0x4bcf1f(0x1bf),badge(_0x1d5915[_0x4bcf1f(0x19b)]),_0x5122a1+_0x4bcf1f(0x175),'Respond\x20to\x20any\x20symbol\x20or\x20no\x20prefix'],[_0x4bcf1f(0x1af),(_0x1d5915[_0x4bcf1f(0x1ac)]||_0x4bcf1f(0x19c))[_0x4bcf1f(0x19a)](),_0x5122a1+'mode\x20private',_0x4bcf1f(0x196)],[_0x4bcf1f(0x176),(_0x1d5915[_0x4bcf1f(0x187)]||'online')[_0x4bcf1f(0x19a)](),_0x5122a1+'presence\x20typing','Status\x20shown:\x20online,\x20typing,\x20recording'],['Device\x20Mode',(_0x1d5915[_0x4bcf1f(0x17b)]||'default')[_0x4bcf1f(0x19a)](),_0x5122a1+_0x4bcf1f(0x1bb),'Button\x20UI\x20style\x20(android\x20/\x20ios\x20/\x20default)'],[_0x4bcf1f(0x1c7),badge(_0x1d5915[_0x4bcf1f(0x194)]),_0x5122a1+_0x4bcf1f(0x18e),_0x4bcf1f(0x1b8)],['Sticker\x20Pack',_0x1d5915[_0x4bcf1f(0x17d)]||_0x4bea09,_0x5122a1+_0x4bcf1f(0x17f),_0x4bcf1f(0x17e)]]},{'title':_0x4bcf1f(0x1ab),'items':[[_0x4bcf1f(0x1a2),badge(_0x1d5915['autoview']),_0x5122a1+'autoview\x20on',_0x4bcf1f(0x1ba)],[_0x4bcf1f(0x1b9),badge(_0x1d5915[_0x4bcf1f(0x18b)]),_0x5122a1+'autolike\x20on',_0x4bcf1f(0x1d7)],[_0x4bcf1f(0x191),_0x1d5915[_0x4bcf1f(0x18a)]||'❤️',_0x5122a1+'reaction\x20🔥','Emoji\x20used\x20for\x20auto-liking\x20statuses'],[_0x4bcf1f(0x1be),badge(_0x1d5915[_0x4bcf1f(0x1c5)]),_0x5122a1+_0x4bcf1f(0x1b5),_0x4bcf1f(0x1ad)],[_0x4bcf1f(0x1d4),_0x5ae8eb,_0x5122a1+_0x4bcf1f(0x193),_0x4bcf1f(0x1cc)],['Auto-Bio',badge(_0x1d5915[_0x4bcf1f(0x1b4)]),_0x5122a1+_0x4bcf1f(0x1c9),_0x4bcf1f(0x1aa)]]},{'title':_0x4bcf1f(0x181),'items':[['Auto\x20AI',badge(_0x1d5915[_0x4bcf1f(0x1a4)]),_0x5122a1+'autoai\x20on',_0x4bcf1f(0x1a1)],[_0x4bcf1f(0x178),badge(_0x1d5915[_0x4bcf1f(0x1b0)]),_0x5122a1+'chatbotpm\x20on',_0x4bcf1f(0x197)],['Anti-Delete',badge(_0x1d5915[_0x4bcf1f(0x1c6)]),_0x5122a1+_0x4bcf1f(0x1bc),'Recover\x20deleted\x20messages\x20to\x20your\x20DM'],[_0x4bcf1f(0x18d),badge(_0x1d5915['antiedit']),_0x5122a1+_0x4bcf1f(0x1c2),_0x4bcf1f(0x1a3)],[_0x4bcf1f(0x1c4),badge(_0x1d5915[_0x4bcf1f(0x1cb)]),_0x5122a1+_0x4bcf1f(0x1bd),'Save\x20view-once\x20media\x20to\x20your\x20DM'],[_0x4bcf1f(0x184),badge(_0x1d5915[_0x4bcf1f(0x1a7)]),_0x5122a1+_0x4bcf1f(0x1ae),_0x4bcf1f(0x1a0)],['Stealth\x20Mode',badge(_0x1d5915[_0x4bcf1f(0x1d1)]),_0x5122a1+_0x4bcf1f(0x1d0),_0x4bcf1f(0x1a8)]]}],_0x382acf=_0x57dbd0[_0x4bcf1f(0x1b6)](_0x314273=>{const _0x10a5c9=_0x4bcf1f,_0x5c8650=_0x314273['items'][_0x10a5c9(0x1b6)](([_0xfbc553,_0x5eb74a,_0x249fa2,_0x1c4cfb])=>_0x10a5c9(0x19f)+_0xfbc553+':*\x20'+_0x5eb74a+'\x0a'+(_0x10a5c9(0x17a)+_0x1c4cfb+'_\x0a')+(_0x10a5c9(0x1d6)+_0x249fa2+'`'))[_0x10a5c9(0x188)]('\x0a┃\x0a');return _0x10a5c9(0x1d3)+_0x314273['title']+_0x10a5c9(0x190)+_0x5c8650+_0x10a5c9(0x1a9);})[_0x4bcf1f(0x188)]('\x0a\x0a'),_0x34db77='⚙️\x20*'+_0x4bea09[_0x4bcf1f(0x19a)]()+_0x4bcf1f(0x1d5)+'📊\x20*System\x20Overview*\x0a'+(_0x4bcf1f(0x1b2)+_0x4f97eb[_0x4bcf1f(0x1ce)]+'\x0a')+(_0x4bcf1f(0x192)+_0x5c8232[_0x4bcf1f(0x1ce)]+'\x0a')+('•\x20*Active\x20Groups:*\x20'+_0xcc1478+'\x0a\x0a')+(_0x382acf+'\x0a\x0a')+_0x4bcf1f(0x199)+'>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';await sendInteractive(_0x53df58,_0x5a0ae4,_0x34db77),await _0x53df58[_0x4bcf1f(0x18c)](_0x5a0ae4['chat'],{'react':{'text':'✅','key':_0x5a0ae4['reactKey']}});});}};
+import { getSettings, getSudoUsers, getBannedUsers } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { botname } from '../../configuration/settings.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const isOn = (val) => val === true || val === 'true' || val === 1;
+const badge = (val) => (isOn(val) ? '🟢 ON' : '🔴 OFF');
+
+export default {
+  name: 'settings',
+  aliases: ['config', 'botsettings', 'mysettings', 'set'],
+  description: 'Displays all bot settings with descriptions',
+
+  run: async (context) => {
+    await ownerGuard(context, async () => {
+      const { client, m, prefix } = context;
+      const bName = botname || 'UltraTech-MD';
+
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+      const [settings, sudoUsers, bannedUsers, groups] = await Promise.all([
+        getSettings(),
+        getSudoUsers(),
+        getBannedUsers(),
+        client.groupFetchAllParticipating().catch(() => ({})),
+      ]);
+
+      const groupCount = Object.keys(groups).length;
+
+      const autoReactStatus =
+        settings.autoreact === 'dm'
+          ? '🟢 DM Only'
+          : settings.autoreact === 'gc'
+          ? '🟢 GC Only'
+          : badge(settings.autoreact);
+
+      const sections = [
+        {
+          title: '🤖 CORE & GENERAL',
+          items: [
+            ['Bot Prefix', settings.prefix || '.', `${prefix}prefix !`, 'Command trigger symbol'],
+            ['Multi-Prefix', badge(settings.multiprefix), `${prefix}multiprefix on`, 'Respond to any symbol or no prefix'],
+            ['Bot Mode', (settings.mode || 'public').toUpperCase(), `${prefix}mode private`, 'Public = all users | Private = owner/sudo'],
+            ['Presence', (settings.presence || 'online').toUpperCase(), `${prefix}presence typing`, 'Status shown: online, typing, recording'],
+            ['Device Mode', (settings.device || 'default').toUpperCase(), `${prefix}device ios`, 'Button UI style (android / ios / default)'],
+            ['Start Message', badge(settings.startmessage), `${prefix}startmessage off`, 'Send welcome alert when bot connects'],
+            ['Sticker Pack', settings.packname || bName, `${prefix}stickerwm MyPack`, 'Watermark name on created stickers'],
+          ],
+        },
+        {
+          title: '👁️ STATUS & AUTOMATION',
+          items: [
+            ['Auto-View Status', badge(settings.autoview), `${prefix}autoview on`, 'Automatically view contact status updates'],
+            ['Auto-Like Status', badge(settings.autolike), `${prefix}autolike on`, 'React to contact statuses automatically'],
+            ['Status Emoji', settings.autolikeemoji || '❤️', `${prefix}reaction 🔥`, 'Emoji used for auto-liking statuses'],
+            ['Auto-Read', badge(settings.autoread), `${prefix}autoread on`, 'Send blue ticks on incoming messages'],
+            ['Auto-React', autoReactStatus, `${prefix}autoreact on`, 'React to messages (on / dm / gc / off)'],
+            ['Auto-Bio', badge(settings.autobio), `${prefix}autobio on`, 'Update WhatsApp bio with live uptime'],
+          ],
+        },
+        {
+          title: '🧠 AI & PROTECTION',
+          items: [
+            ['Auto AI', badge(settings.autoai), `${prefix}autoai on`, 'AI replies to DMs and @mentions'],
+            ['Chatbot (PM)', badge(settings.chatbotpm), `${prefix}chatbotpm on`, 'Auto-reply AI chatbot in private chats'],
+            ['Anti-Delete', badge(settings.antidelete), `${prefix}antidelete on`, 'Recover deleted messages to your DM'],
+            ['Anti-Edit', badge(settings.antiedit), `${prefix}antiedit on`, 'Forward original + edited text to DM'],
+            ['Anti-View-Once', badge(settings.antiviewonce), `${prefix}antiviewonce on`, 'Save view-once media to your DM'],
+            ['Anti-Call', badge(settings.anticall), `${prefix}anticall on`, 'Reject & block incoming calls'],
+            ['Stealth Mode', badge(settings.stealth), `${prefix}stealth on`, 'Auto-delete commands & replies (3s)'],
+          ],
+        },
+      ];
+
+      const body = sections
+        .map((sec) => {
+          const rows = sec.items
+            .map(
+              ([name, status, example, desc]) =>
+                `┃ ▸ *${name}:* ${status}\n` +
+                `┃   _${desc}_\n` +
+                `┃   ↳ Ex: \`${example}\``
+            )
+            .join('\n┃\n');
+
+          return `┏━━〔 *${sec.title}* 〕━━┓\n${rows}\n┗━━━━━━━━━━━━━━━━━━━━━━┛`;
+        })
+        .join('\n\n');
+
+      const message =
+        `⚙️ *${bName.toUpperCase()} CONFIGURATION*\n\n` +
+        `📊 *System Overview*\n` +
+        `• *Sudo Users:* ${sudoUsers.length}\n` +
+        `• *Banned Users:* ${bannedUsers.length}\n` +
+        `• *Active Groups:* ${groupCount}\n\n` +
+        `${body}\n\n` +
+        `💡 _Changes save instantly. Owner & Sudo access only._\n` +
+        `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+      await sendInteractive(client, m, message);
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    });
+  },
+};

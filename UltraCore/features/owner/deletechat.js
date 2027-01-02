@@ -1,1 +1,51 @@
-(function(_0x7a6750,_0x29447b){const _0x39771c=a0_0xbd7c,_0xb3c1bb=_0x7a6750();while(!![]){try{const _0x211f4d=parseInt(_0x39771c(0x1eb))/0x1+-parseInt(_0x39771c(0x1d9))/0x2*(parseInt(_0x39771c(0x1ec))/0x3)+parseInt(_0x39771c(0x1e8))/0x4*(-parseInt(_0x39771c(0x1ea))/0x5)+parseInt(_0x39771c(0x1ee))/0x6+parseInt(_0x39771c(0x1e6))/0x7*(parseInt(_0x39771c(0x1de))/0x8)+-parseInt(_0x39771c(0x1da))/0x9*(parseInt(_0x39771c(0x1f2))/0xa)+-parseInt(_0x39771c(0x1f3))/0xb*(-parseInt(_0x39771c(0x1dd))/0xc);if(_0x211f4d===_0x29447b)break;else _0xb3c1bb['push'](_0xb3c1bb['shift']());}catch(_0xe8d9dc){_0xb3c1bb['push'](_0xb3c1bb['shift']());}}}(a0_0x783c,0x26bd1));import a0_0x382c4d from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0xbd7c(_0x21c8ab,_0x6ec157){_0x21c8ab=_0x21c8ab-0x1d9;const _0x783c1d=a0_0x783c();let _0xbd7c40=_0x783c1d[_0x21c8ab];return _0xbd7c40;}export default async _0x351f69=>{await a0_0x382c4d(_0x351f69,async()=>{const _0x4e81e6=a0_0xbd7c,{client:_0x2852c7,m:_0x77856b,store:_0x43a27a}=_0x351f69;await _0x2852c7[_0x4e81e6(0x1e7)](_0x77856b[_0x4e81e6(0x1e9)],{'react':{'text':'⌛','key':_0x77856b[_0x4e81e6(0x1e2)]}});if(!_0x77856b?.[_0x4e81e6(0x1e9)])return;if(_0x77856b['chat'][_0x4e81e6(0x1f4)](_0x4e81e6(0x1ef))||_0x77856b[_0x4e81e6(0x1e9)][_0x4e81e6(0x1f4)]('@newsletter'))return await _0x2852c7['sendMessage'](_0x77856b['chat'],{'react':{'text':'❌','key':_0x77856b[_0x4e81e6(0x1e2)]}})[_0x4e81e6(0x1db)](()=>{}),sendInteractive(_0x2852c7,_0x77856b,'╭─❏\x20「\x20DELETE\x20」\x0a│\x20Cannot\x20delete\x20this\x20type\x20of\x20chat.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{let _0x44cfb3;_0x43a27a?.['chats']?.[_0x77856b[_0x4e81e6(0x1e9)]]&&Array['isArray'](_0x43a27a[_0x4e81e6(0x1e0)][_0x77856b[_0x4e81e6(0x1e9)]])&&_0x43a27a[_0x4e81e6(0x1e0)][_0x77856b[_0x4e81e6(0x1e9)]]['length']&&(_0x44cfb3=_0x43a27a[_0x4e81e6(0x1e0)][_0x77856b[_0x4e81e6(0x1e9)]]['slice'](-0x1)),typeof _0x2852c7['deleteChat']===_0x4e81e6(0x1ed)?await _0x2852c7[_0x4e81e6(0x1df)](_0x77856b[_0x4e81e6(0x1e9)],_0x44cfb3):await _0x2852c7['chatModify']({'delete':!![],'lastMessages':_0x44cfb3},_0x77856b['chat']),await _0x2852c7[_0x4e81e6(0x1e7)](_0x77856b['chat'],{'react':{'text':'✅','key':_0x77856b['reactKey']}})['catch'](()=>{}),await sendInteractive(_0x2852c7,_0x77856b,'╭─❏\x20「\x20DELETED\x20」\x0a│\x20Chat\x20deleted.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x5b6a2b){await _0x2852c7['sendMessage'](_0x77856b[_0x4e81e6(0x1e9)],{'react':{'text':'❌','key':_0x77856b[_0x4e81e6(0x1e2)]}})[_0x4e81e6(0x1db)](()=>{});const _0x431f22=String(_0x5b6a2b?.[_0x4e81e6(0x1e1)]||_0x5b6a2b||'');if(_0x431f22[_0x4e81e6(0x1e3)](_0x4e81e6(0x1e5))||_0x431f22[_0x4e81e6(0x1e3)](_0x4e81e6(0x1f0))||_0x431f22['includes'](_0x4e81e6(0x1f1))||_0x5b6a2b?.[_0x4e81e6(0x1e4)]?.[_0x4e81e6(0x1dc)]===0x194)return sendInteractive(_0x2852c7,_0x77856b,'╭─❏\x20「\x20NOT\x20READY\x20」\x0a│\x20App\x20state\x20still\x20syncing\x20after\x20connect.\x0a│\x20Wait\x20a\x20few\x20seconds\x20then\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await sendInteractive(_0x2852c7,_0x77856b,'╭─❏\x20「\x20ERROR\x20」\x0a│\x20Failed\x20to\x20delete\x20chat.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}});};function a0_0x783c(){const _0x58aa2d=['reactKey','includes','output','myAppStateKey','1561hoyCWM','sendMessage','28TnDPSM','chat','76860cVtxrT','41815nRfAgI','111306EaWvvZ','function','603294ywbfKc','@broadcast','App\x20state\x20not\x20ready','app-state','2472800BuGvfz','6324274cfRtgC','endsWith','14ggkHOT','9aqwIkC','catch','statusCode','12eicxLh','2008OeRRFz','deleteChat','chats','message'];a0_0x783c=function(){return _0x58aa2d;};return a0_0x783c();}
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, store } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m?.chat) return;
+
+        if (m.chat.endsWith('@broadcast') || m.chat.endsWith('@newsletter')) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 DELETE 」
+│ Cannot delete this type of chat.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            let lastMessages;
+            if (store?.chats?.[m.chat] && Array.isArray(store.chats[m.chat]) && store.chats[m.chat].length) {
+                lastMessages = store.chats[m.chat].slice(-1);
+            }
+
+            if (typeof client.deleteChat === 'function') {
+                await client.deleteChat(m.chat, lastMessages);
+            } else {
+                await client.chatModify({ delete: true, lastMessages }, m.chat);
+            }
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 DELETED 」
+│ Chat deleted.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (err) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            const msg = String(err?.message || err || '');
+            if (msg.includes('myAppStateKey') || msg.includes('App state not ready') || msg.includes('app-state') || err?.output?.statusCode === 404) {
+                return sendInteractive(client, m, `╭─❏ 「 NOT READY 」
+│ App state still syncing after connect.
+│ Wait a few seconds then try again.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            await sendInteractive(client, m, `╭─❏ 「 ERROR 」
+│ Failed to delete chat.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

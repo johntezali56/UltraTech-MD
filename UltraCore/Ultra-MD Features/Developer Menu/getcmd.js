@@ -1,1 +1,170 @@
-const a0_0x101182=a0_0x4e61;function a0_0x47b0(){const _0x20016a=['.js','╭─❏\x20「\x20GETCMD」\x0a│\x20Usage:\x20','.js\x0a│\x20Category:\x20','message','chat','toString','javascript','Editing','reactKey','594108eoqhtO','Effects','1566320LDyzia','Groups','\x0a│\x20Size:\x20','5247800iTwVEX','join','ownerNumber','╭─❏\x20「\x20ACCESS\x20DENIED」\x0a│\x20This\x20command\x20is\x20restricted\x20to\x20the\x20bot\x20owner.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','867051314767696@bot','DEFAULT','43242dFzCPt','11543607lgxYjR','catch','Coding','188200BmAmAj','sendMessage','endsWith','\x20→\x20','base64','replace','10sVldVD','GenAICodeUXPrimitive','sender','map','2773684BLzOkb','╭─❏\x20「\x20COMMAND\x20FILE」\x0a│\x20File:\x20','General','Search','toLowerCase','NSFW','GenAISingleLayoutViewModel','getcmd\x20<name>\x0a│\x20\x0a│\x20Categories:\x0a','trim','119nppNBD','╭─❏\x20「\x20GETCMD\x20」\x0a│\x20Alias:\x20','\x22\x20not\x20found\x20in\x20any\x20category.\x0a│\x20\x0a│\x20Tip:\x20use\x20','╭─❏\x20「\x20NOT\x20FOUND」\x0a│\x20\x22','│\x20\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','split','3mggTRd','length','readFile'];a0_0x47b0=function(){return _0x20016a;};return a0_0x47b0();}function a0_0x4e61(_0x4a2b93,_0x262da8){_0x4a2b93=_0x4a2b93-0x1ad;const _0x47b051=a0_0x47b0();let _0x4e618f=_0x47b051[_0x4a2b93];return _0x4e618f;}(function(_0x230213,_0x44a310){const _0x2fa9dd=a0_0x4e61,_0x40d0b9=_0x230213();while(!![]){try{const _0x16ce73=-parseInt(_0x2fa9dd(0x1b9))/0x1+parseInt(_0x2fa9dd(0x1bb))/0x2+-parseInt(_0x2fa9dd(0x1ad))/0x3*(-parseInt(_0x2fa9dd(0x1d2))/0x4)+parseInt(_0x2fa9dd(0x1c8))/0x5+parseInt(_0x2fa9dd(0x1c4))/0x6*(parseInt(_0x2fa9dd(0x1db))/0x7)+parseInt(_0x2fa9dd(0x1be))/0x8+parseInt(_0x2fa9dd(0x1c5))/0x9*(-parseInt(_0x2fa9dd(0x1ce))/0xa);if(_0x16ce73===_0x44a310)break;else _0x40d0b9['push'](_0x40d0b9['shift']());}catch(_0xfa6456){_0x40d0b9['push'](_0x40d0b9['shift']());}}}(a0_0x47b0,0x658f0));import{config}from'../../configuration/settings.js';import{fileURLToPath}from'url';import{dirname}from'path';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import{promises as a0_0x17173b}from'fs';import a0_0x2818cf from'path';import{aliases}from'../../handlers/commandHandler.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const normalizeNumber=_0x6d36ac=>{const _0x3558e7=a0_0x4e61;if(!_0x6d36ac)return'';return _0x6d36ac['split']('@')[0x0][_0x3558e7(0x1e0)](':')[0x0][_0x3558e7(0x1cd)](/\D/g,'')+'@s.whatsapp.net';},DEVELOPER=normalizeNumber(config[a0_0x101182(0x1c0)]),CATEGORIES=['AI','Anime',a0_0x101182(0x1c7),'Downloads',a0_0x101182(0x1b7),a0_0x101182(0x1ba),a0_0x101182(0x1d4),a0_0x101182(0x1bc),'Heroku',a0_0x101182(0x1d7),'Owner','Privacy','Reactions',a0_0x101182(0x1d5),'Settings','Utils'],PLUGINS_DIR=a0_0x2818cf[a0_0x101182(0x1bf)](__dirname,'..','..','plugins');function resolveAlias(_0x3813d8){const _0x3ecc3b=a0_0x101182;try{if(aliases&&aliases[_0x3813d8[_0x3ecc3b(0x1d6)]()])return aliases[_0x3813d8[_0x3ecc3b(0x1d6)]()];}catch{}return _0x3813d8;}export default async _0x5861d2=>{const _0x3f49a0=a0_0x101182,{client:_0x22a640,m:_0x162eec,text:_0x5f3cbe,prefix:_0xc1614c}=_0x5861d2;await _0x22a640[_0x3f49a0(0x1c9)](_0x162eec['chat'],{'react':{'text':'🔍','key':_0x162eec['reactKey']}});if(normalizeNumber(_0x162eec[_0x3f49a0(0x1d0)])!==DEVELOPER)return await _0x22a640['sendMessage'](_0x162eec[_0x3f49a0(0x1b4)],{'react':{'text':'❌','key':_0x162eec[_0x3f49a0(0x1b8)]}}),await sendInteractive(_0x22a640,_0x162eec,_0x3f49a0(0x1c1));if(!_0x5f3cbe){const _0x28feb0=CATEGORIES[_0x3f49a0(0x1d1)](_0x144c0a=>'╭─❏\x20「\x20GETCMD\x20」\x0a│\x20•\x20'+_0x144c0a)[_0x3f49a0(0x1bf)]('\x0a');return await sendInteractive(_0x22a640,_0x162eec,_0x3f49a0(0x1b1)+_0xc1614c+_0x3f49a0(0x1d9)+_0x28feb0+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}const _0x168a8c=_0x5f3cbe[_0x3f49a0(0x1da)]()[_0x3f49a0(0x1ca)](_0x3f49a0(0x1b0))?_0x5f3cbe[_0x3f49a0(0x1da)]()['slice'](0x0,-0x3):_0x5f3cbe[_0x3f49a0(0x1da)](),_0x2741e5=resolveAlias(_0x168a8c);let _0x228013=![];for(const _0x182e18 of CATEGORIES){const _0x2b36ba=a0_0x2818cf[_0x3f49a0(0x1bf)](PLUGINS_DIR,_0x182e18,_0x2741e5+_0x3f49a0(0x1b0));try{const _0x422a87=await a0_0x17173b[_0x3f49a0(0x1af)](_0x2b36ba,'utf8'),_0x13680c=Buffer['from'](_0x422a87,'utf8'),_0x56e62e=_0x2741e5!==_0x168a8c?_0x3f49a0(0x1dc)+_0x168a8c+_0x3f49a0(0x1cb)+_0x2741e5+'\x0a':'',_0x5550b6=Math['random']()[_0x3f49a0(0x1b5)](0x24)['substring'](0x2),_0xbbf4a3=_0x3f49a0(0x1d3)+_0x2741e5+'.js\x0a│\x20Category:\x20'+_0x182e18+_0x3f49a0(0x1bd)+_0x422a87['length']+'\x20chars\x0a'+_0x56e62e+_0x3f49a0(0x1df),_0x1454a5=Buffer['from'](JSON['stringify']({'response_id':_0x5550b6,'sections':[{'view_model':{'primitive':{'text':_0xbbf4a3,'__typename':'GenAIMarkdownTextUXPrimitive'},'__typename':'GenAISingleLayoutViewModel'}},{'view_model':{'primitive':{'language':_0x3f49a0(0x1b6),'code_blocks':[{'content':_0x422a87,'type':_0x3f49a0(0x1c3)}],'__typename':_0x3f49a0(0x1cf)},'__typename':_0x3f49a0(0x1d8)}}]}))['toString'](_0x3f49a0(0x1cc)),_0xd87425={'messageContextInfo':{'threadId':[],'deviceListMetadata':{'senderKeyIndexes':[],'recipientKeyIndexes':[]},'deviceListMetadataVersion':0x2,'botMetadata':{'pluginMetadata':{},'richResponseSourcesMetadata':{'sources':[]}}},'botForwardedMessage':{'message':{'richResponseMessage':{'submessages':[{'messageType':0x2,'messageText':_0xbbf4a3},{'messageType':0x3,'codeMetadata':{'codeLanguage':'javascript','codeBlocks':[{'highlightType':0x0,'codeContent':_0x422a87}]}}],'messageType':0x1,'unifiedResponse':{'data':_0x1454a5},'contextInfo':{'mentionedJid':[],'groupMentions':[],'statusAttributions':[],'forwardingScore':0x2e7,'isForwarded':!![],'forwardedAiBotMessageInfo':{'botJid':_0x3f49a0(0x1c2)},'forwardOrigin':0x4}}}}},_0x28eddc={};await _0x22a640['sendMessage'](_0x162eec[_0x3f49a0(0x1b4)],{'react':{'text':'✅','key':_0x162eec[_0x3f49a0(0x1b8)]}}),await _0x22a640['relayMessage'](_0x162eec['chat'],_0xd87425,_0x28eddc),await _0x22a640['sendMessage'](_0x162eec['chat'],{'document':_0x13680c,'fileName':_0x2741e5+_0x3f49a0(0x1b0),'mimetype':'application/javascript','caption':'╭─❏\x20「\x20GETCMD\x20」\x0a│\x20📄\x20'+_0x2741e5+_0x3f49a0(0x1b2)+_0x182e18+'\x0a│\x20Size:\x20'+_0x422a87[_0x3f49a0(0x1ae)]+'\x20chars\x0a'+_0x56e62e+'╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'}),_0x228013=!![];break;}catch(_0x862384){if(_0x862384['code']!=='ENOENT')return await _0x22a640[_0x3f49a0(0x1c9)](_0x162eec[_0x3f49a0(0x1b4)],{'react':{'text':'❌','key':_0x162eec[_0x3f49a0(0x1b8)]}})[_0x3f49a0(0x1c6)](()=>{}),await sendInteractive(_0x22a640,_0x162eec,'╭─❏\x20「\x20ERROR」\x0a│\x20Error\x20reading\x20file:\x20'+_0x862384[_0x3f49a0(0x1b3)]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}!_0x228013&&(await _0x22a640[_0x3f49a0(0x1c9)](_0x162eec[_0x3f49a0(0x1b4)],{'react':{'text':'❌','key':_0x162eec['reactKey']}})[_0x3f49a0(0x1c6)](()=>{}),await sendInteractive(_0x22a640,_0x162eec,_0x3f49a0(0x1de)+_0x168a8c+_0x3f49a0(0x1dd)+_0xc1614c+'getcmd\x20with\x20no\x20args\x0a│\x20to\x20see\x20all\x20categories.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'));};
+import { config } from '../../configuration/settings.js';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { promises as fs } from 'fs';
+import path from 'path';
+import { aliases } from '../../handlers/commandHandler.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const normalizeNumber = (jid) => {
+    if (!jid) return '';
+    return jid.split('@')[0].split(':')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+};
+
+const DEVELOPER = normalizeNumber(config.ownerNumber);
+const CATEGORIES = ['AI', 'Anime', 'Coding', 'Downloads', 'Editing', 'Effects', 'General', 'Groups', 'Heroku', 'NSFW', 'Owner', 'Privacy', 'Reactions', 'Search', 'Settings', 'Utils'];
+const PLUGINS_DIR = path.join(__dirname, '..', '..', 'plugins');
+
+function resolveAlias(input) {
+    try {
+        if (aliases && aliases[input.toLowerCase()]) return aliases[input.toLowerCase()];
+    } catch {}
+    return input;
+}
+
+export default async (context) => {
+    const { client, m, text, prefix } = context;
+    await client.sendMessage(m.chat, { react: { text: '🔍', key: m.reactKey } });
+
+    if (normalizeNumber(m.sender) !== DEVELOPER) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        return await sendInteractive(client, m, `╭─❏ 「 ACCESS DENIED」
+│ This command is restricted to the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    if (!text) {
+        const categoryList = CATEGORIES.map(c => `╭─❏ 「 GETCMD 」
+│ • ${c}`).join('\n');
+        return await sendInteractive(client, m, `╭─❏ 「 GETCMD」
+│ Usage: ${prefix}getcmd <name>\n│ \n│ Categories:\n${categoryList}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    const rawInput = text.trim().endsWith('.js') ? text.trim().slice(0, -3) : text.trim();
+    const commandName = resolveAlias(rawInput);
+    let fileFound = false;
+
+    for (const category of CATEGORIES) {
+        const filePath = path.join(PLUGINS_DIR, category, `${commandName}.js`);
+        try {
+            const data = await fs.readFile(filePath, 'utf8');
+            const fileBuffer = Buffer.from(data, 'utf8');
+            const aliasNote = commandName !== rawInput ? `╭─❏ 「 GETCMD 」
+│ Alias: ${rawInput} → ${commandName}\n` : '';
+
+            const responseId = Math.random().toString(36).substring(2);
+            const introText = `╭─❏ 「 COMMAND FILE」
+│ File: ${commandName}.js\n│ Category: ${category}\n│ Size: ${data.length} chars\n${aliasNote}│ \n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            
+            const encodedData = Buffer.from(JSON.stringify({
+                "response_id": responseId,
+                "sections": [
+                    {
+                        "view_model": {
+                            "primitive": {
+                                "text": introText,
+                                "__typename": "GenAIMarkdownTextUXPrimitive"
+                            },
+                            "__typename": "GenAISingleLayoutViewModel"
+                        }
+                    },
+                    {
+                        "view_model": {
+                            "primitive": {
+                                "language": "javascript",
+                                "code_blocks": [
+                                    { "content": data, "type": "DEFAULT" }
+                                ],
+                                "__typename": "GenAICodeUXPrimitive"
+                            },
+                            "__typename": "GenAISingleLayoutViewModel"
+                        }
+                    }
+                ]
+            })).toString('base64');
+
+            const content = {
+                messageContextInfo: {
+                    threadId: [],
+                    deviceListMetadata: {
+                        senderKeyIndexes: [],
+                        recipientKeyIndexes: []
+                    },
+                    deviceListMetadataVersion: 2,
+                    botMetadata: {
+                        pluginMetadata: {},
+                        richResponseSourcesMetadata: {
+                            sources: []
+                        }
+                    }
+                },
+                botForwardedMessage: {
+                    message: {
+                        richResponseMessage: {
+                            submessages: [
+                                {
+                                    messageType: 2,
+                                    messageText: introText
+                                },
+                                {
+                                    messageType: 3,
+                                    codeMetadata: {
+                                        codeLanguage: "javascript",
+                                        codeBlocks: [
+                                            {
+                                                highlightType: 0,
+                                                codeContent: data
+                                            }
+                                        ]
+                                    }
+                                }
+                            ],
+                            messageType: 1,
+                            unifiedResponse: {
+                                data: encodedData
+                            },
+                            contextInfo: {
+                                mentionedJid: [],
+                                groupMentions: [],
+                                statusAttributions: [],
+                                forwardingScore: 743,
+                                isForwarded: true,
+                                forwardedAiBotMessageInfo: {
+                                    botJid: "867051314767696@bot"
+                                },
+                                forwardOrigin: 4
+                            }
+                        }
+                    }
+                }
+            };
+            const relayOption = {};
+            
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.relayMessage(m.chat, content, relayOption);
+            await client.sendMessage(m.chat, {
+                document: fileBuffer,
+                fileName: `${commandName}.js`,
+                mimetype: 'application/javascript',
+                caption: `╭─❏ 「 GETCMD 」
+│ 📄 ${commandName}.js\n│ Category: ${category}\n│ Size: ${data.length} chars\n${aliasNote}╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+            
+            fileFound = true;
+            break;
+        } catch (err) {
+            if (err.code !== 'ENOENT') {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Error reading file: ${err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        }
+    }
+
+    if (!fileFound) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(client, m, `╭─❏ 「 NOT FOUND」
+│ "${rawInput}" not found in any category.\n│ \n│ Tip: use ${prefix}getcmd with no args\n│ to see all categories.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

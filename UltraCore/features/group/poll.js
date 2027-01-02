@@ -1,1 +1,47 @@
-const a0_0x16960e=a0_0x1264;function a0_0x1264(_0x2bd5ff,_0x4ec403){_0x2bd5ff=_0x2bd5ff-0xf8;const _0x5f2443=a0_0x5f24();let _0x126490=_0x5f2443[_0x2bd5ff];return _0x126490;}(function(_0x5b450d,_0x5bb388){const _0x39a97a=a0_0x1264,_0x28de8d=_0x5b450d();while(!![]){try{const _0x7e2652=-parseInt(_0x39a97a(0xfb))/0x1+parseInt(_0x39a97a(0xfd))/0x2*(parseInt(_0x39a97a(0x10c))/0x3)+-parseInt(_0x39a97a(0x119))/0x4*(-parseInt(_0x39a97a(0xff))/0x5)+-parseInt(_0x39a97a(0x109))/0x6*(parseInt(_0x39a97a(0x105))/0x7)+-parseInt(_0x39a97a(0x101))/0x8+-parseInt(_0x39a97a(0x113))/0x9*(-parseInt(_0x39a97a(0x106))/0xa)+parseInt(_0x39a97a(0x104))/0xb;if(_0x7e2652===_0x5bb388)break;else _0x28de8d['push'](_0x28de8d['shift']());}catch(_0x4e042f){_0x28de8d['push'](_0x28de8d['shift']());}}}(a0_0x5f24,0x25fd0));import{sendInteractive}from'../../libraries/sendInteractive.js';const polls=new Map();function a0_0x5f24(){const _0x3061f0=['5️⃣','chat','createpoll','9️⃣','230171TsmmbL','sendMessage','382OkoylB','Create\x20a\x20group\x20poll','200040FFOifY','1️⃣','514560mAvLod','7️⃣','╭─❏\x20「\x20POLL\x20」\x0a│\x20Need\x20at\x20least\x20a\x20question\x20+\x202\x20options.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','5402133ZJLCpV','21KqzbRr','20FCdbeD','6️⃣','join','574698zAMqzG','slice','8️⃣','33TJobXP','2️⃣','map','reply','4️⃣','length','text','738990ltrCCt','trim','reactKey','filter','split','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','8ygQqQI','isGroup'];a0_0x5f24=function(){return _0x3061f0;};return a0_0x5f24();}export default{'name':'poll','alias':[a0_0x16960e(0xf9)],'description':a0_0x16960e(0xfe),'run':async _0x5b9e6d=>{const _0x114e80=a0_0x16960e,{client:_0x1eae49,m:_0x14a4dc}=_0x5b9e6d;await _0x1eae49['sendMessage'](_0x14a4dc[_0x114e80(0xf8)],{'react':{'text':'⌛','key':_0x14a4dc[_0x114e80(0x115)]}});if(!_0x14a4dc[_0x114e80(0x11a)])return await _0x1eae49[_0x114e80(0xfc)](_0x14a4dc[_0x114e80(0xf8)],{'react':{'text':'❌','key':_0x14a4dc['reactKey']}})['catch'](()=>{}),_0x14a4dc['reply']('╭─❏\x20「\x20POLL\x20」\x0a│\x20Group\x20only\x20command.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x5cf3a9=(_0x5b9e6d[_0x114e80(0x112)]||_0x5b9e6d['q']||'')[_0x114e80(0x114)]();if(!_0x5cf3a9['includes']('|'))return _0x14a4dc['reply']('╭─❏\x20「\x20POLL\x20」\x0a│\x20Format:\x20.poll\x20Question\x20|\x20Option1\x20|\x20Option2\x20|\x20...\x0a│\x20Example:\x20.poll\x20Best\x20bot?\x20|\x20UltraTech-MD\x20|\x20Other\x20bots\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x42b252=_0x5cf3a9[_0x114e80(0x117)]('|')[_0x114e80(0x10e)](_0x369e4c=>_0x369e4c['trim']())[_0x114e80(0x116)](Boolean);if(_0x42b252[_0x114e80(0x111)]<0x3)return await _0x1eae49[_0x114e80(0xfc)](_0x14a4dc[_0x114e80(0xf8)],{'react':{'text':'❌','key':_0x14a4dc[_0x114e80(0x115)]}})['catch'](()=>{}),_0x14a4dc[_0x114e80(0x10f)](_0x114e80(0x103));const _0x49a027=_0x42b252[0x0],_0x3dfbdf=_0x42b252[_0x114e80(0x10a)](0x1)[_0x114e80(0x10a)](0x0,0xc);try{await _0x1eae49['sendMessage'](_0x14a4dc[_0x114e80(0xf8)],{'poll':{'name':_0x49a027,'values':_0x3dfbdf,'selectableCount':0x1}});}catch{const _0xa33480=[_0x114e80(0x100),_0x114e80(0x10d),'3️⃣',_0x114e80(0x110),_0x114e80(0x11b),_0x114e80(0x107),_0x114e80(0x102),_0x114e80(0x10b),_0x114e80(0xfa),'🔟','⓫','⓬'],_0x23c189=_0x3dfbdf[_0x114e80(0x10e)]((_0x3c84a8,_0x10dc1d)=>'╭─❏\x20「\x20POLL\x20」\x0a│\x20'+(_0xa33480[_0x10dc1d]||'•')+'\x20'+_0x3c84a8)[_0x114e80(0x108)]('\x0a');await sendInteractive(_0x1eae49,_0x14a4dc,'╭─❏\x20「\x20POLL」\x0a│\x20❓\x20'+_0x49a027+'\x0a'+_0x23c189+_0x114e80(0x118));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+const polls = new Map();
+
+export default {
+    name: 'poll',
+    alias: ['createpoll'],
+    description: 'Create a group poll',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return m.reply(`╭─❏ 「 POLL 」
+│ Group only command.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const input = (context.text || context.q || '').trim();
+        if (!input.includes('|')) return m.reply(`╭─❏ 「 POLL 」
+│ Format: .poll Question | Option1 | Option2 | ...\n│ Example: .poll Best bot? | UltraTech-MD | Other bots\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        const parts = input.split('|').map(s => s.trim()).filter(Boolean);
+        if (parts.length < 3) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return m.reply(`╭─❏ 「 POLL 」
+│ Need at least a question + 2 options.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const question = parts[0];
+        const options = parts.slice(1).slice(0, 12);
+
+        try {
+            await client.sendMessage(m.chat, {
+                poll: {
+                    name: question,
+                    values: options,
+                    selectableCount: 1
+                }
+            });
+        } catch {
+            const nums = ['1️⃣','2️⃣','3️⃣','4️⃣','5️⃣','6️⃣','7️⃣','8️⃣','9️⃣','🔟','⓫','⓬'];
+            const optText = options.map((o,i) => `╭─❏ 「 POLL 」
+│ ${nums[i]||'•'} ${o}`).join('\n');
+            await sendInteractive(client, m, `╭─❏ 「 POLL」
+│ ❓ ${question}\n${optText}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

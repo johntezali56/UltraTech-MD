@@ -1,1 +1,58 @@
-const a0_0x273718=a0_0x5147;(function(_0x5d6cb0,_0x4d4bda){const _0x1f5594=a0_0x5147,_0x17d066=_0x5d6cb0();while(!![]){try{const _0x19f543=-parseInt(_0x1f5594(0xc5))/0x1*(-parseInt(_0x1f5594(0xb1))/0x2)+-parseInt(_0x1f5594(0xbb))/0x3+-parseInt(_0x1f5594(0xa9))/0x4*(-parseInt(_0x1f5594(0xbc))/0x5)+parseInt(_0x1f5594(0xc1))/0x6*(-parseInt(_0x1f5594(0xb9))/0x7)+parseInt(_0x1f5594(0xb3))/0x8+-parseInt(_0x1f5594(0xac))/0x9*(parseInt(_0x1f5594(0xb7))/0xa)+parseInt(_0x1f5594(0xc2))/0xb;if(_0x19f543===_0x4d4bda)break;else _0x17d066['push'](_0x17d066['shift']());}catch(_0xd619d5){_0x17d066['push'](_0x17d066['shift']());}}}(a0_0x5c14,0x7f2b7));import{getGroupSettings,updateGroupSetting}from'../../database/config.js';import a0_0xe93133 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x10d06f=>'╭─❏\x20「\x20GCPRESENCE\x20」\x0a│\x20'+_0x10d06f+a0_0x273718(0xc4),ON_VALUES=new Set(['on',a0_0x273718(0xba),a0_0x273718(0xb8),'true','1',a0_0x273718(0xc0)]),OFF_VALUES=new Set([a0_0x273718(0xad),a0_0x273718(0xbf),'disabled',a0_0x273718(0xc3),'0','stop']);function a0_0x5147(_0x442fae,_0x18a9b9){_0x442fae=_0x442fae-0xa7;const _0x5c14ba=a0_0x5c14();let _0x5147ba=_0x5c14ba[_0x442fae];return _0x5147ba;}function a0_0x5c14(){const _0x115c56=['chat','40HRzkVc','enabled','494907NdNevC','enable','1084416rPkhlB','5FjgwhS','✅\x20ON','gcpresence','disable','start','24NmqAxd','10853579KupeOd','false','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','11255TjrQjA','reactKey','has','sendMessage','\x20🙄','3492168XxHhDU','Status:\x20','stop\x20faking','2050641HALOZN','off','*ON*\x20✅','now\x20fake','gcpresence\x20on\x20\x20—\x20Enable\x0a│\x20\x20','2ucEqVo','\x20typing/recording\x20in\x20this\x20group.','1644584nJoHvs','*OFF*\x20❌','catch'];a0_0x5c14=function(){return _0x115c56;};return a0_0x5c14();}export default async _0x444808=>{await a0_0xe93133(_0x444808,async()=>{const _0x23861c=a0_0x5147,{client:_0x43e623,m:_0x451678,args:_0x568b3,prefix:_0xd42b65}=_0x444808;_0x43e623[_0x23861c(0xa7)](_0x451678[_0x23861c(0xb6)],{'react':{'text':'⌛','key':_0x451678['reactKey']}})['catch'](()=>{});const _0x4ebbf2=(_0x568b3[0x0]||'')['toLowerCase'](),_0x23de2d=_0x451678[_0x23861c(0xb6)],_0x2c5167=_0x23de2d['endsWith']('@g.us');let _0x20cd51=![];if(_0x2c5167){const _0x303226=await getGroupSettings(_0x23de2d);_0x20cd51=_0x303226?.[_0x23861c(0xbe)]===!![];}if(ON_VALUES[_0x23861c(0xc7)](_0x4ebbf2)||OFF_VALUES[_0x23861c(0xc7)](_0x4ebbf2)){const _0x3fbeb3=ON_VALUES[_0x23861c(0xc7)](_0x4ebbf2);if(_0x20cd51===_0x3fbeb3)return _0x43e623[_0x23861c(0xa7)](_0x451678['chat'],{'react':{'text':'❌','key':_0x451678[_0x23861c(0xc6)]}})[_0x23861c(0xb5)](()=>{}),sendInteractive(_0x43e623,_0x451678,fmt('GCPresence\x20is\x20already\x20'+(_0x3fbeb3?'ON':'OFF')+_0x23861c(0xa8)));if(!_0x2c5167)return _0x43e623[_0x23861c(0xa7)](_0x451678['chat'],{'react':{'text':'❌','key':_0x451678[_0x23861c(0xc6)]}})[_0x23861c(0xb5)](()=>{}),sendInteractive(_0x43e623,_0x451678,fmt('GCPresence\x20is\x20a\x20group-only\x20feature.\x20Use\x20it\x20inside\x20a\x20group.'));return await updateGroupSetting(_0x23de2d,_0x23861c(0xbe),_0x3fbeb3),_0x43e623['sendMessage'](_0x451678['chat'],{'react':{'text':'✅','key':_0x451678['reactKey']}})[_0x23861c(0xb5)](()=>{}),sendInteractive(_0x43e623,_0x451678,fmt('GCPresence\x20turned\x20'+(_0x3fbeb3?_0x23861c(0xae):_0x23861c(0xb4))+'\x0a│\x20The\x20bot\x20will\x20'+(_0x3fbeb3?_0x23861c(0xaf):_0x23861c(0xab))+_0x23861c(0xb2)));}const _0x1b3d14=_0x2c5167?_0x20cd51?_0x23861c(0xbd):'❌\x20OFF':'✅\x20ON\x20(always\x20active\x20in\x20DMs)';return _0x43e623[_0x23861c(0xa7)](_0x451678['chat'],{'react':{'text':'📋','key':_0x451678['reactKey']}})['catch'](()=>{}),sendInteractive(_0x43e623,_0x451678,fmt(_0x23861c(0xaa)+_0x1b3d14+'\x0a│\x20\x0a│\x20*Toggle:*\x0a│\x20\x20'+_0xd42b65+_0x23861c(0xb0)+_0xd42b65+'gcpresence\x20off\x20—\x20Disable\x0a│\x20\x0a│\x20Also\x20works:\x20enable/disable,\x20true/false'));});};
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+  import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+  import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  const fmt = (message) => `╭─❏ 「 GCPRESENCE 」\n│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+  const ON_VALUES  = new Set(['on', 'enable', 'enabled', 'true', '1', 'start']);
+  const OFF_VALUES = new Set(['off', 'disable', 'disabled', 'false', '0', 'stop']);
+
+  export default async (context) => {
+      await ownerGuard(context, async () => {
+          const { client, m, args, prefix } = context;
+
+          client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+          const value = (args[0] || '').toLowerCase();
+          const jid = m.chat;
+          const isGroup = jid.endsWith('@g.us');
+
+          let isEnabled = false;
+          if (isGroup) {
+              const groupSettings = await getGroupSettings(jid);
+              isEnabled = groupSettings?.gcpresence === true;
+          }
+
+          // Toggle on/off
+          if (ON_VALUES.has(value) || OFF_VALUES.has(value)) {
+              const action = ON_VALUES.has(value);
+
+              if (isEnabled === action) {
+                  client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                  return sendInteractive(client, m, fmt(`GCPresence is already ${action ? 'ON' : 'OFF'} 🙄`));
+              }
+
+              if (!isGroup) {
+                  client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                  return sendInteractive(client, m, fmt('GCPresence is a group-only feature. Use it inside a group.'));
+              }
+
+              await updateGroupSetting(jid, 'gcpresence', action);
+              client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+              return sendInteractive(client, m,
+                  fmt(`GCPresence turned ${action ? '*ON* ✅' : '*OFF* ❌'}\n│ The bot will ${action ? 'now fake' : 'stop faking'} typing/recording in this group.`)
+              );
+          }
+
+          // No argument — show current status
+          const statusLine = isGroup
+              ? (isEnabled ? '✅ ON' : '❌ OFF')
+              : '✅ ON (always active in DMs)';
+
+          client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, fmt(
+              `Status: ${statusLine}\n│ \n│ *Toggle:*\n│  ${prefix}gcpresence on  — Enable\n│  ${prefix}gcpresence off — Disable\n│ \n│ Also works: enable/disable, true/false`
+          ));
+      });
+  };
+  

@@ -1,1 +1,9 @@
-const a0_0x587f9c=a0_0x38c7;(function(_0x31625e,_0x11f80c){const _0x286ac8=a0_0x38c7,_0x3c4bbe=_0x31625e();while(!![]){try{const _0x34409c=parseInt(_0x286ac8(0x1b7))/0x1+-parseInt(_0x286ac8(0x1b8))/0x2+parseInt(_0x286ac8(0x1b9))/0x3*(parseInt(_0x286ac8(0x1ba))/0x4)+parseInt(_0x286ac8(0x1b5))/0x5*(-parseInt(_0x286ac8(0x1b6))/0x6)+-parseInt(_0x286ac8(0x1b4))/0x7*(parseInt(_0x286ac8(0x1bd))/0x8)+-parseInt(_0x286ac8(0x1bb))/0x9+parseInt(_0x286ac8(0x1b2))/0xa*(parseInt(_0x286ac8(0x1bc))/0xb);if(_0x34409c===_0x11f80c)break;else _0x3c4bbe['push'](_0x3c4bbe['shift']());}catch(_0x2d6535){_0x3c4bbe['push'](_0x3c4bbe['shift']());}}}(a0_0x3639,0xb82c0));import*as a0_0x4b7238 from'../../../features/owner/allvar.js';function a0_0x38c7(_0x1530bb,_0x5e6b28){_0x1530bb=_0x1530bb-0x1b1;const _0x3639dc=a0_0x3639();let _0x38c7fa=_0x3639dc[_0x1530bb];return _0x38c7fa;}const sourcePlugin=a0_0x4b7238['default']??a0_0x4b7238,legacyCategory=a0_0x587f9c(0x1bf),wrappedPlugin=Array[a0_0x587f9c(0x1b1)](sourcePlugin)?sourcePlugin[a0_0x587f9c(0x1b3)](_0x50479e=>_0x50479e&&typeof _0x50479e===a0_0x587f9c(0x1be)?{..._0x50479e,'__legacyCategory':legacyCategory}:_0x50479e):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x3639(){const _0x11b1d8=['isArray','12507850jfrkob','map','69839boBLkR','336220nUHveH','18MwQPXO','879458WCpAYX','1098934Ctwpvx','3mEUHkU','4602548CBoMtX','5023071MSZMdK','11XMiMtV','976iMYpbi','object','Owner\x20Menu'];a0_0x3639=function(){return _0x11b1d8;};return a0_0x3639();}export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/allvar.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

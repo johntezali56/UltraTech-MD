@@ -1,1 +1,84 @@
-const a0_0x400ee2=a0_0x1f43;(function(_0x1a5652,_0x37a549){const _0x40adeb=a0_0x1f43,_0x2c165f=_0x1a5652();while(!![]){try{const _0x2a9409=-parseInt(_0x40adeb(0xe2))/0x1+parseInt(_0x40adeb(0xbd))/0x2+parseInt(_0x40adeb(0xc0))/0x3+parseInt(_0x40adeb(0xcf))/0x4+parseInt(_0x40adeb(0xd1))/0x5+-parseInt(_0x40adeb(0xd7))/0x6+-parseInt(_0x40adeb(0xbc))/0x7*(-parseInt(_0x40adeb(0xe5))/0x8);if(_0x2a9409===_0x37a549)break;else _0x2c165f['push'](_0x2c165f['shift']());}catch(_0x5263bd){_0x2c165f['push'](_0x2c165f['shift']());}}}(a0_0x40af,0x6d82f));function a0_0x40af(){const _0x58ed2b=['fullmenu','Good\x20Evening','prefix','\x0a│\x20Library:\x20Baileys\x0a╰───────────────\x0a\x0a','866928NISLOQ','TIME_SIMPLE','general','setZone','╭─❏\x20「\x20Quick\x20Nav」\x0a│\x20Tap\x20a\x20category\x20to\x20jump\x20to\x20it\x0a╰───────────────','split','ios','Displays\x20the\x20full\x20bot\x20command\x20menu\x20by\x20category','toLocaleString','📜\x20General','fullcmds','889097bAxpTe','commandslist','𝐓𝐨𝐱𝐢𝐜-𝐌𝐃','1769080xmjBDs','user','toLowerCase','Good\x20Night','\x0a│\x20\x0a│\x20Bot:\x20','\x0a│\x20Mode:\x20','now','28uQZSeh','126740gnMJok','\x0a│\x20Prefix:\x20','groups','1005597ODAuVJ','Good\x20Afternoon','\x0a│\x20Time:\x20','reactKey','addButton','chat','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','fcmds','toUpperCase','sender','╭─❏\x20「\x20Fᴜʟʟ\x20Mᴇɴᴜ」\x0a│\x20Greetings,\x20@','hour','length','commands','╭─❏\x20「\x20','660252eBFcih','Africa/Nairobi','169860hWUSJm','sendMessage'];a0_0x40af=function(){return _0x58ed2b;};return a0_0x40af();}import{DateTime}from'luxon';import{getSettings}from'../../libraries/fastSettings.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{ButtonV2}from'@whiskeysockets/baileys';function a0_0x1f43(_0x318795,_0x5bb399){_0x318795=_0x318795-0xbb;const _0x40af94=a0_0x40af();let _0x1f4385=_0x40af94[_0x318795];return _0x1f4385;}import{getCommandCategories,formatCommandList}from'../../libraries/menuCommands.js';export default{'name':a0_0x400ee2(0xd3),'aliases':['allmenu',a0_0x400ee2(0xe3),'allcommands',a0_0x400ee2(0xe1),a0_0x400ee2(0xc7),'fm'],'description':a0_0x400ee2(0xde),'run':async _0x47a128=>{const _0x38c731=a0_0x400ee2,{client:_0x18a677,m:_0x5b6eeb,totalCommands:_0xfabd2e,mode:_0x5c2e73,pict:_0x477bf4}=_0x47a128;await _0x18a677['sendMessage'](_0x5b6eeb[_0x38c731(0xc5)],{'react':{'text':'⌛','key':_0x5b6eeb[_0x38c731(0xc3)]}});const _0x2e1651=_0x38c731(0xe4),_0x3adcc0=await getSettings(),_0x244dc6=_0x3adcc0[_0x38c731(0xd5)]||'',{categories:_0x333b45}=await getCommandCategories(),_0x497083=_0x333b45,_0x49a23=()=>{const _0x57d6ba=_0x38c731,_0x1a6485=DateTime[_0x57d6ba(0xbb)]()[_0x57d6ba(0xda)](process.env.BOT_TIMEZONE||process.env.TZ||'Africa/Nairobi')[_0x57d6ba(0xcb)];if(_0x1a6485>=0x5&&_0x1a6485<0xc)return'Good\x20Morning';if(_0x1a6485>=0xc&&_0x1a6485<0x12)return _0x57d6ba(0xc1);if(_0x1a6485>=0x12&&_0x1a6485<0x16)return _0x57d6ba(0xd4);return _0x57d6ba(0xe8);},_0x1e883f=()=>{const _0x496f53=_0x38c731;return DateTime['now']()['setZone'](process.env.BOT_TIMEZONE||process.env.TZ||_0x496f53(0xd0))[_0x496f53(0xdf)](DateTime[_0x496f53(0xd8)]);},_0x5e7a5c=(_0x3b7db1,_0x355edc=![])=>{const _0x1d8baf=_0x38c731,_0x15633e={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x355edc?_0x3b7db1[_0x1d8baf(0xc8)]():_0x3b7db1[_0x1d8baf(0xe7)]())['split']('')['map'](_0x502cd1=>_0x15633e[_0x502cd1]||_0x502cd1)['join']('');};let _0x11c345=_0x38c731(0xca)+_0x5b6eeb['sender'][_0x38c731(0xdc)]('@')[0x0][_0x38c731(0xdc)](':')[0x0]+_0x38c731(0xe9)+_0x2e1651+'\x0a│\x20Total\x20Commands:\x20'+_0xfabd2e+_0x38c731(0xc2)+_0x1e883f()+_0x38c731(0xbe)+(_0x244dc6||'None')+_0x38c731(0xea)+_0x5c2e73+_0x38c731(0xd6);for(const _0xecf3f0 of _0x497083){if(!_0xecf3f0[_0x38c731(0xcd)][_0x38c731(0xcc)])continue;_0x11c345+=_0x38c731(0xce)+_0xecf3f0['name']+'」\x0a',_0x11c345+=await formatCommandList(_0xecf3f0[_0x38c731(0xcd)])+'\x0a',_0x11c345+='╰───────────────\x0a\x0a';}_0x11c345+=_0x38c731(0xc6),await _0x18a677[_0x38c731(0xd2)](_0x5b6eeb[_0x38c731(0xc5)],{'react':{'text':'⌛','key':_0x5b6eeb[_0x38c731(0xc3)]}}),await _0x18a677[_0x38c731(0xd2)](_0x5b6eeb['chat'],{'text':_0x11c345,'contextInfo':{'mentionedJid':[_0x5b6eeb[_0x38c731(0xc9)]]}});const _0x1ab92e=await getDeviceMode();if(_0x1ab92e===_0x38c731(0xdd)){await _0x18a677[_0x38c731(0xd2)](_0x5b6eeb[_0x38c731(0xc5)],{'react':{'text':'✅','key':_0x5b6eeb[_0x38c731(0xc3)]}});return;}try{const _0x5d5b6c=new ButtonV2(_0x18a677);_0x5d5b6c['setBody'](_0x38c731(0xdb))['setFooter']('>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')[_0x38c731(0xc4)](_0x38c731(0xe0),_0x244dc6+_0x38c731(0xd9))[_0x38c731(0xc4)]('🛠️\x20Configuration',_0x244dc6+'configuration')['addButton']('👥\x20Groups',_0x244dc6+_0x38c731(0xbf)),await _0x5d5b6c['send'](_0x5b6eeb[_0x38c731(0xc5)],{'userJid':_0x18a677[_0x38c731(0xe6)]?.['id']||'','mentions':[_0x5b6eeb[_0x38c731(0xc9)]]}),await _0x18a677[_0x38c731(0xd2)](_0x5b6eeb[_0x38c731(0xc5)],{'react':{'text':'✅','key':_0x5b6eeb[_0x38c731(0xc3)]}});}catch{await _0x18a677[_0x38c731(0xd2)](_0x5b6eeb[_0x38c731(0xc5)],{'react':{'text':'✅','key':_0x5b6eeb['reactKey']}});}}};
+import { DateTime } from 'luxon';
+import { getSettings } from '../../libraries/fastSettings.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'fullmenu',
+  aliases: ['allmenu', 'commandslist', 'allcommands', 'fullcmds', 'fcmds', 'fm'],
+  description: 'Displays the full bot command menu by category',
+  run: async (context) => {
+    const { client, m, totalCommands, mode, pict } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const botname = '𝐓𝐨𝐱𝐢𝐜-𝐌𝐃';
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const { categories: liveCategories } = await getCommandCategories();
+    const categories = liveCategories;
+
+    const getGreeting = () => {
+      const currentHour = DateTime.now().setZone(process.env.BOT_TIMEZONE || process.env.TZ || 'Africa/Nairobi').hour;
+      if (currentHour >= 5 && currentHour < 12) return 'Good Morning';
+      if (currentHour >= 12 && currentHour < 18) return 'Good Afternoon';
+      if (currentHour >= 18 && currentHour < 22) return 'Good Evening';
+      return 'Good Night';
+    };
+
+    const getCurrentTimeInNairobi = () => {
+      return DateTime.now().setZone(process.env.BOT_TIMEZONE || process.env.TZ || 'Africa/Nairobi').toLocaleString(DateTime.TIME_SIMPLE);
+    };
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = `╭─❏ 「 Fᴜʟʟ Mᴇɴᴜ」\n│ Greetings, @${m.sender.split('@')[0].split(':')[0]}\n│ \n│ Bot: ${botname}\n│ Total Commands: ${totalCommands}\n│ Time: ${getCurrentTimeInNairobi()}\n│ Prefix: ${effectivePrefix || 'None'}\n│ Mode: ${mode}\n│ Library: Baileys\n╰───────────────\n\n`;
+
+    for (const category of categories) {
+      if (!category.commands.length) continue;
+      menuText += `╭─❏ 「 ${category.name}」\n`;
+      menuText += (await formatCommandList(category.commands)) + '\n';
+      menuText += `╰───────────────\n\n`;
+    }
+
+    menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    await client.sendMessage(m.chat, {
+      text: menuText,
+      contextInfo: { mentionedJid: [m.sender] }
+    });
+
+    const device = await getDeviceMode();
+
+    if (device === 'ios') {
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      return;
+    }
+
+    try {
+      const btnV2 = new ButtonV2(client);
+      btnV2.setBody(`╭─❏ 「 Quick Nav」\n│ Tap a category to jump to it\n╰───────────────`)
+          .setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')
+          .addButton('📜 General', `${effectivePrefix}general`)
+          .addButton('🛠️ Configuration', `${effectivePrefix}configuration`)
+          .addButton('👥 Groups', `${effectivePrefix}groups`);
+      await btnV2.send(m.chat, { userJid: client.user?.id || '', mentions: [m.sender] });
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    } catch {
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    }
+  }
+};

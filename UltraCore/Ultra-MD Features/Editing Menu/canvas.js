@@ -1,1 +1,68 @@
-function a0_0x1961(){const _0x3fce84=['sendMessage','9420150VBcYXF','spotify','canvas\x20My\x20Video\x20|\x20youtube\x20|\x20Subscribe\x20Now\x20|\x20BOT\x0a│\x20\x0a│\x20*Available\x20Types\x20(','spotifycard','text','*\x0a│\x20\x0a│\x20Valid\x20types:\x0a','1795280RPHCEB','weather','duckduckgo','quoted','21204pPMJsQ','│\x20•\x20','1424forstj','chat','youtube','applemusic','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sticker','7dVwltW','canvas\x20Title\x20|\x20type\x20|\x20text\x20|\x20watermark\x0a│\x20\x0a│\x20*Example:*\x0a│\x20','image','4rrVclH','\x0a│\x20*Title:*\x20','15522850OipgPA','shazam','):*\x0a','catch','ULTRATECH-MD','349596rYUwOd','lyrics','prefix','tiktok','map','1524592hJQMuA','Editing','reactKey','download','1427499CXtRpe','canvas','mimetype','wallpaper','tiktokcard','trim','playstore','replace','╭─❏\x20「\x20Cᴀɴᴠᴀs\x20Cᴀʀᴅ」\x0a│\x20Reply\x20to\x20an\x20image\x20to\x20use\x20this.\x0a│\x20\x0a│\x20*Usage:*\x0a│\x20','brave','unsplash','includes','youtubecard','wattpad','canvascard'];a0_0x1961=function(){return _0x3fce84;};return a0_0x1961();}const a0_0x315e98=a0_0x1ccc;(function(_0x3de92e,_0x474802){const _0x48a660=a0_0x1ccc,_0x5882be=_0x3de92e();while(!![]){try{const _0x357e54=-parseInt(_0x48a660(0x1f9))/0x1+-parseInt(_0x48a660(0x1f4))/0x2+parseInt(_0x48a660(0x1fd))/0x3*(-parseInt(_0x48a660(0x222))/0x4)+parseInt(_0x48a660(0x213))/0x5+parseInt(_0x48a660(0x20d))/0x6*(parseInt(_0x48a660(0x21f))/0x7)+parseInt(_0x48a660(0x219))/0x8*(-parseInt(_0x48a660(0x217))/0x9)+parseInt(_0x48a660(0x1ef))/0xa;if(_0x357e54===_0x474802)break;else _0x5882be['push'](_0x5882be['shift']());}catch(_0x1c07c6){_0x5882be['push'](_0x5882be['shift']());}}}(a0_0x1961,0xd87f7));import{uploadToUrl}from'../../libraries/toUrl.js';import{makeCanvas}from'../../libraries/ultratechApi.js';import{getSettings}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1ccc(_0x3abea,_0x41951d){_0x3abea=_0x3abea-0x1ef;const _0x1961a0=a0_0x1961();let _0x1ccc1a=_0x1961a0[_0x3abea];return _0x1ccc1a;}const CANVAS_TYPES=['spotify',a0_0x315e98(0x21b),'google',a0_0x315e98(0x1f7),a0_0x315e98(0x215),a0_0x315e98(0x206),a0_0x315e98(0x21c),'soundcloud','pinterest',a0_0x315e98(0x203),'happymod','apkpure',a0_0x315e98(0x207),a0_0x315e98(0x200),a0_0x315e98(0x20a),a0_0x315e98(0x214),a0_0x315e98(0x21e),a0_0x315e98(0x1f5),a0_0x315e98(0x1f0),'web',a0_0x315e98(0x221)];export default{'name':a0_0x315e98(0x1fe),'aliases':[a0_0x315e98(0x20b),a0_0x315e98(0x210),a0_0x315e98(0x209),a0_0x315e98(0x201)],'description':'Generate\x20themed\x20canvas\x20cards\x20from\x20an\x20image','category':a0_0x315e98(0x1fa),'run':async _0x9b608d=>{const _0x37f4cb=a0_0x315e98,{client:_0x2edad3,m:_0xbef7e}=_0x9b608d;await _0x2edad3[_0x37f4cb(0x20c)](_0xbef7e[_0x37f4cb(0x21a)],{'react':{'text':'⌛','key':_0xbef7e[_0x37f4cb(0x1fb)]}});const _0x456b0b=await getSettings(),_0x27bfb7=_0x456b0b[_0x37f4cb(0x1f6)]||'.',_0x1d2f6c=_0xbef7e[_0x37f4cb(0x216)]?_0xbef7e['quoted']:null,_0x1ed776=_0x1d2f6c?.[_0x37f4cb(0x1ff)]||'',_0x58309f=(_0xbef7e[_0x37f4cb(0x211)]||'')[_0x37f4cb(0x204)](/^S+s*/,'')[_0x37f4cb(0x202)](),_0x38b1c1=CANVAS_TYPES[_0x37f4cb(0x1f8)](_0x49c65a=>_0x37f4cb(0x218)+_0x49c65a)['join']('\x0a'),_0x39f0e4=_0x37f4cb(0x205)+_0x27bfb7+_0x37f4cb(0x220)+_0x27bfb7+'canvas\x20Blinding\x20Lights\x20|\x20spotify\x20|\x20The\x20Weeknd\x20|\x20ULTRATECH-MD\x0a│\x20'+_0x27bfb7+_0x37f4cb(0x20f)+CANVAS_TYPES['length']+_0x37f4cb(0x1f1)+_0x38b1c1+_0x37f4cb(0x21d);if(!_0x1d2f6c||!/image/['test'](_0x1ed776))return await _0x2edad3[_0x37f4cb(0x20c)](_0xbef7e['chat'],{'react':{'text':'❌','key':_0xbef7e[_0x37f4cb(0x1fb)]}})[_0x37f4cb(0x1f2)](()=>{}),_0x2edad3[_0x37f4cb(0x20c)](_0xbef7e[_0x37f4cb(0x21a)],{'text':_0x39f0e4});const _0x32589b=_0x58309f['split']('|')[_0x37f4cb(0x1f8)](_0x280081=>_0x280081[_0x37f4cb(0x202)]()),_0x511d7d=_0x32589b[0x0]||'Unknown\x20Title',_0x45a0ff=(_0x32589b[0x1]||_0x37f4cb(0x20e))['toLowerCase'](),_0x4bc037=CANVAS_TYPES[_0x37f4cb(0x208)](_0x45a0ff)?_0x45a0ff:_0x37f4cb(0x20e),_0xb95468=_0x32589b[0x2]||'',_0x19a45d=_0x32589b[0x3]||_0x37f4cb(0x1f3);if(_0x32589b[0x1]&&!CANVAS_TYPES['includes'](_0x45a0ff))return sendInteractive(_0x2edad3,_0xbef7e,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Invalid\x20type:\x20*'+_0x32589b[0x1]+_0x37f4cb(0x212)+_0x38b1c1+_0x37f4cb(0x21d));await _0x2edad3['sendMessage'](_0xbef7e[_0x37f4cb(0x21a)],{'react':{'text':'⌛','key':_0xbef7e['reactKey']}});try{const _0x17d2c8=await _0x1d2f6c[_0x37f4cb(0x1fc)](),_0x3ff521=await uploadToUrl(_0x17d2c8),_0x22b8f5=await makeCanvas(_0x3ff521,_0x511d7d,_0x4bc037,_0xb95468,_0x19a45d);await _0x2edad3['sendMessage'](_0xbef7e['chat'],{'react':{'text':'✅','key':_0xbef7e[_0x37f4cb(0x1fb)]}}),await _0x2edad3[_0x37f4cb(0x20c)](_0xbef7e[_0x37f4cb(0x21a)],{'image':_0x22b8f5,'caption':'╭─❏\x20「\x20Cᴀɴᴠᴀs\x20Cᴀʀᴅ」\x0a│\x20*Type:*\x20'+_0x4bc037+_0x37f4cb(0x223)+_0x511d7d+_0x37f4cb(0x21d)});}catch{await _0x2edad3['sendMessage'](_0xbef7e[_0x37f4cb(0x21a)],{'react':{'text':'❌','key':_0xbef7e[_0x37f4cb(0x1fb)]}}),await sendInteractive(_0x2edad3,_0xbef7e,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Canvas\x20generation\x20failed.\x20Try\x20again\x20later.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { uploadToUrl } from '../../libraries/toUrl.js';
+  import { makeCanvas } from '../../libraries/ultratechApi.js';
+    import { getSettings } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  const CANVAS_TYPES = [
+      'spotify', 'youtube', 'google', 'tiktok', 'duckduckgo', 'brave', 'applemusic',
+      'soundcloud', 'pinterest', 'playstore', 'happymod', 'apkpure', 'unsplash',
+      'wallpaper', 'wattpad', 'weather', 'sticker', 'lyrics', 'shazam', 'web', 'image',
+  ];
+
+  export default {
+      name: 'canvas',
+      aliases: ['canvascard', 'spotifycard', 'youtubecard', 'tiktokcard'],
+      description: 'Generate themed canvas cards from an image',
+      category: 'Editing',
+      run: async (context) => {
+          const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+          const settings = await getSettings();
+          const prefix = settings.prefix || '.';
+
+          const quoted = m.quoted ? m.quoted : null;
+          const mime = quoted?.mimetype || '';
+          const args = (m.text || '').replace(/^S+s*/, '').trim();
+
+          const typesList = CANVAS_TYPES.map(t => `│ • ${t}`).join('\n');
+          const usageMsg = `╭─❏ 「 Cᴀɴᴠᴀs Cᴀʀᴅ」
+│ Reply to an image to use this.\n│ \n│ *Usage:*\n│ ${prefix}canvas Title | type | text | watermark\n│ \n│ *Example:*\n│ ${prefix}canvas Blinding Lights | spotify | The Weeknd | ULTRATECH-MD\n│ ${prefix}canvas My Video | youtube | Subscribe Now | BOT\n│ \n│ *Available Types (${CANVAS_TYPES.length}):*\n${typesList}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+          if (!quoted || !/image/.test(mime)) {
+              await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+              return client.sendMessage(m.chat, { text: usageMsg });
+          }
+
+          const parts = args.split('|').map(s => s.trim());
+          const title = parts[0] || 'Unknown Title';
+          const rawType = (parts[1] || 'spotify').toLowerCase();
+          const type = CANVAS_TYPES.includes(rawType) ? rawType : 'spotify';
+          const text = parts[2] || '';
+          const watermark = parts[3] || 'ULTRATECH-MD';
+
+          if (parts[1] && !CANVAS_TYPES.includes(rawType)) {
+              return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Invalid type: *${parts[1]}*\n│ \n│ Valid types:\n${typesList}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+
+          await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+          try {
+              const media = await quoted.download();
+              const imgUrl = await uploadToUrl(media);
+              const cardBuf = await makeCanvas(imgUrl, title, type, text, watermark);
+
+              await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+              await client.sendMessage(m.chat, {
+                  image: cardBuf,
+                  caption: `╭─❏ 「 Cᴀɴᴠᴀs Cᴀʀᴅ」
+│ *Type:* ${type}\n│ *Title:* ${title}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+              });
+          } catch {
+              await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+              await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Canvas generation failed. Try again later.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+      }
+  };
+  

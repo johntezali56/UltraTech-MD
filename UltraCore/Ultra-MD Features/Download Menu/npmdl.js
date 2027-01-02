@@ -1,1 +1,67 @@
-const a0_0x349282=a0_0x38d4;function a0_0x38d4(_0x53c079,_0x3a8902){_0x53c079=_0x53c079-0x86;const _0x578c6f=a0_0x578c();let _0x38d4b5=_0x578c6f[_0x53c079];return _0x38d4b5;}(function(_0x1d4198,_0x3b7768){const _0xcb17d8=a0_0x38d4,_0x4ac890=_0x1d4198();while(!![]){try{const _0x2d3459=-parseInt(_0xcb17d8(0xa3))/0x1+-parseInt(_0xcb17d8(0xa4))/0x2+parseInt(_0xcb17d8(0x89))/0x3+parseInt(_0xcb17d8(0x8d))/0x4+-parseInt(_0xcb17d8(0xa5))/0x5+-parseInt(_0xcb17d8(0xa7))/0x6+-parseInt(_0xcb17d8(0xa1))/0x7*(-parseInt(_0xcb17d8(0x8c))/0x8);if(_0x2d3459===_0x3b7768)break;else _0x4ac890['push'](_0x4ac890['shift']());}catch(_0x1f15c5){_0x4ac890['push'](_0x4ac890['shift']());}}}(a0_0x578c,0xac584));import a0_0x3589f9 from'node-fetch';function a0_0x578c(){const _0x251b8f=['1288qAVFjU','2713168LNWnMw','chat','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Download\x20failed.\x0a│\x20Error:\x20','.tgz','reactKey','npmdownload','objects','No\x20download\x20link\x20found','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','NPM\x20download\x20error:','tarball','trim','package','npminstall','message','catch','includes','replace','*\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','npmdl','116802WdDiAL','latest','1049722OtjQfG','838924RMtEeA','6061215YsmVLk','application/gzip','1687728fNiDaG','No\x20latest\x20version\x20found','isArray','sendMessage','911703dwGyZD','&size=5','startsWith'];a0_0x578c=function(){return _0x251b8f;};return a0_0x578c();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x349282(0xa0),'aliases':[a0_0x349282(0x92),a0_0x349282(0x9a)],'description':'Download\x20NPM\x20package\x20as\x20.tgz\x20file','run':async _0x2e2b72=>{const _0x62b3ca=a0_0x349282,{client:_0x25c7e0,m:_0x4695ea,text:_0x4b6636}=_0x2e2b72;await _0x25c7e0['sendMessage'](_0x4695ea['chat'],{'react':{'text':'⌛','key':_0x4695ea[_0x62b3ca(0x91)]}});try{let _0x173fbd=(_0x4b6636||'')[_0x62b3ca(0x98)]();if(!_0x173fbd)return await _0x25c7e0['sendMessage'](_0x4695ea[_0x62b3ca(0x8e)],{'react':{'text':'❌','key':_0x4695ea[_0x62b3ca(0x91)]}})[_0x62b3ca(0x9c)](()=>{}),sendInteractive(_0x25c7e0,_0x4695ea,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Provide\x20a\x20package\x20name,\x0a│\x20you\x20incompetent\x20fool.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await _0x25c7e0[_0x62b3ca(0x88)](_0x4695ea['chat'],{'react':{'text':'⌛','key':_0x4695ea['reactKey']}});if(_0x173fbd[_0x62b3ca(0x8b)]('@')&&!_0x173fbd[_0x62b3ca(0x9d)]('/')){const _0x2b6db2=await a0_0x3589f9('https://registry.npmjs.org/-/v1/search?text='+encodeURIComponent(_0x173fbd)+_0x62b3ca(0x8a)),_0x5f1330=await _0x2b6db2['json'](),_0x180dfc=_0x5f1330?.[_0x62b3ca(0x93)]||[];if(!Array[_0x62b3ca(0x87)](_0x180dfc)||_0x180dfc['length']===0x0)return await _0x25c7e0[_0x62b3ca(0x88)](_0x4695ea[_0x62b3ca(0x8e)],{'react':{'text':'❌','key':_0x4695ea['reactKey']}}),sendInteractive(_0x25c7e0,_0x4695ea,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20No\x20packages\x20found\x20in\x20scope\x20*'+_0x173fbd+_0x62b3ca(0x9f));_0x173fbd=_0x180dfc[0x0]?.['name']||_0x180dfc[0x0]?.[_0x62b3ca(0x99)]?.['name']||_0x173fbd;}const _0x204bfb=await a0_0x3589f9('https://registry.npmjs.org/'+encodeURIComponent(_0x173fbd)),_0x5b8096=await _0x204bfb['json'](),_0x3fd9a6=_0x5b8096['dist-tags']?.[_0x62b3ca(0xa2)];if(!_0x3fd9a6)throw new Error(_0x62b3ca(0x86));const _0x701fd9=_0x5b8096['versions']?.[_0x3fd9a6]?.['dist']?.[_0x62b3ca(0x97)];if(!_0x701fd9)throw new Error(_0x62b3ca(0x94));const _0x201ab2=await a0_0x3589f9(_0x701fd9),_0xbf4049=await _0x201ab2['arrayBuffer'](),_0x4f7d42=_0x173fbd[_0x62b3ca(0x9e)](/\//g,'-')+'-'+_0x3fd9a6+_0x62b3ca(0x90);await _0x25c7e0[_0x62b3ca(0x88)](_0x4695ea['chat'],{'react':{'text':'✅','key':_0x4695ea[_0x62b3ca(0x91)]}}),await _0x25c7e0[_0x62b3ca(0x88)](_0x4695ea['chat'],{'document':Buffer['from'](_0xbf4049),'fileName':_0x4f7d42,'mimetype':_0x62b3ca(0xa6),'caption':'╭─❏\x20「\x20NPM」\x0a│\x20'+_0x173fbd+'\x20v'+_0x3fd9a6+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x5b2e35){console['error'](_0x62b3ca(0x96),_0x5b2e35),await _0x25c7e0['sendMessage'](_0x4695ea[_0x62b3ca(0x8e)],{'react':{'text':'❌','key':_0x4695ea[_0x62b3ca(0x91)]}}),await sendInteractive(_0x25c7e0,_0x4695ea,_0x62b3ca(0x8f)+_0x5b2e35[_0x62b3ca(0x9b)]+_0x62b3ca(0x95));}}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'npmdl',
+    aliases: ['npmdownload', 'npminstall'],
+    description: 'Download NPM package as .tgz file',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            let query = (text || '').trim();
+            if (!query) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Provide a package name,\n│ you incompetent fool.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (query.startsWith('@') && !query.includes('/')) {
+                const searchRes = await fetch(`https://registry.npmjs.org/-/v1/search?text=${encodeURIComponent(query)}&size=5`);
+                const searchData = await searchRes.json();
+
+                const list = searchData?.objects || [];
+                if (!Array.isArray(list) || list.length === 0) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                    return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ No packages found in scope *${query}*\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                }
+                
+                query = list[0]?.name || list[0]?.package?.name || query;
+            }
+
+            const npmRes = await fetch(`https://registry.npmjs.org/${encodeURIComponent(query)}`);
+            const data = await npmRes.json();
+            
+            const latest = data["dist-tags"]?.latest;
+            if (!latest) throw new Error('No latest version found');
+            
+            const tarball = data.versions?.[latest]?.dist?.tarball;
+            if (!tarball) throw new Error('No download link found');
+
+            const fileRes = await fetch(tarball);
+            const fileBuffer = await fileRes.arrayBuffer();
+            
+            const fileName = `${query.replace(/\//g, '-')}-${latest}.tgz`;
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            
+            await client.sendMessage(m.chat, {
+                document: Buffer.from(fileBuffer),
+                fileName: fileName,
+                mimetype: 'application/gzip',
+                caption: `╭─❏ 「 NPM」
+│ ${query} v${latest}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+
+        } catch (error) {
+            console.error('NPM download error:', error);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Download failed.\n│ Error: ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

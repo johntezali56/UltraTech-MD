@@ -1,1 +1,46 @@
-const a0_0x4364c0=a0_0x5cd5;(function(_0x3a3644,_0x1000b9){const _0x470378=a0_0x5cd5,_0x22dbe0=_0x3a3644();while(!![]){try{const _0x8b875=-parseInt(_0x470378(0x1d3))/0x1+-parseInt(_0x470378(0x1b8))/0x2+parseInt(_0x470378(0x1c5))/0x3+parseInt(_0x470378(0x1c8))/0x4+-parseInt(_0x470378(0x1be))/0x5+-parseInt(_0x470378(0x1cd))/0x6+-parseInt(_0x470378(0x1a8))/0x7*(-parseInt(_0x470378(0x1b0))/0x8);if(_0x8b875===_0x1000b9)break;else _0x22dbe0['push'](_0x22dbe0['shift']());}catch(_0xc59fea){_0x22dbe0['push'](_0x22dbe0['shift']());}}}(a0_0x5e03,0x8df3d));import{getGroupSettings,updateGroupSetting}from'../../database/config.js';function a0_0x5cd5(_0x342ea1,_0x1583f3){_0x342ea1=_0x342ea1-0x1a8;const _0x5e0396=a0_0x5e03();let _0x5cd5d5=_0x5e0396[_0x342ea1];return _0x5cd5d5;}function a0_0x5e03(){const _0xcdd4f2=['This\x20command\x20is\x20for\x20groups\x20only.','enabled\x20in\x20KICK\x20mode\x20🦾','ban','Invalid\x20option:\x20*','allowed','stickerblock','@g.us','2228300AGmREM','hard','blocksticker','╭─❏\x20「\x20ANTISTICKER」\x0a│\x20','chat','deactivate','717635oLpSxK','antisticker\x20off*\x20→\x20disable\x0a│\x20\x0a│\x20Aliases:\x20on/enable/warn/kick/off/disable','deactivated','deleted\x20+\x20sender\x20kicked','off','has','reactKey','793974LXEwAK','strict','endsWith','476028pVRriM','antissticker','Anti-Sticker\x20','enabled\x20in\x20WARN\x20mode\x20⚠️','catch','6261024DUZRDP','stop','antisticker','yes','enabled','start','647009fPVfvx','Toggle\x20anti-sticker:\x20off\x20/\x20warn\x20/\x20kick.\x20Usage:\x20.antisticker\x20on|off|kick','kick','warn','disabled','Status:\x20*','7LAkXQN','false','sendMessage','delete','true','deleted\x20+\x20sender\x20warned','toUpperCase','antisticker\x20on*\x20\x20→\x20warn\x20on\x20sticker\x0a│\x20*','25167696KrQZmF'];a0_0x5e03=function(){return _0xcdd4f2;};return a0_0x5e03();}import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x18330a=>a0_0x4364c0(0x1bb)+_0x18330a+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_ON=new Set(['on','enable',a0_0x4364c0(0x1d1),'activate','activated',a0_0x4364c0(0x1ac),'1',a0_0x4364c0(0x1d0),a0_0x4364c0(0x1d2),a0_0x4364c0(0x1ab)]),_WARN=new Set([a0_0x4364c0(0x1d6)]),_OFF=new Set([a0_0x4364c0(0x1c2),'disable',a0_0x4364c0(0x1d7),a0_0x4364c0(0x1bd),a0_0x4364c0(0x1c0),a0_0x4364c0(0x1a9),'0','no',a0_0x4364c0(0x1ce)]),_KICK=new Set(['kick','remove',a0_0x4364c0(0x1b3),a0_0x4364c0(0x1b9),a0_0x4364c0(0x1c6)]);export default{'name':a0_0x4364c0(0x1cf),'aliases':['nosticker',a0_0x4364c0(0x1ba),a0_0x4364c0(0x1b6),a0_0x4364c0(0x1c9),'nsticker'],'description':a0_0x4364c0(0x1d4),'run':async _0x37c9a5=>{const _0x294daf=a0_0x4364c0,{client:_0x4263e1,m:_0x3e64e5,args:_0x11e285,prefix:_0x584d6e}=_0x37c9a5;if(!_0x3e64e5[_0x294daf(0x1bc)]?.[_0x294daf(0x1c7)](_0x294daf(0x1b7)))return sendInteractive(_0x4263e1,_0x3e64e5,fmt(_0x294daf(0x1b1)));await _0x4263e1[_0x294daf(0x1aa)](_0x3e64e5[_0x294daf(0x1bc)],{'react':{'text':'⌛','key':_0x3e64e5['reactKey']}});const _0x1c967d=(_0x11e285[0x0]||'')['toLowerCase'](),_0x2fdcdd=await getGroupSettings(_0x3e64e5[_0x294daf(0x1bc)]),_0x1f9d1=_0x2fdcdd?.['antisticker']||'off';if(!_0x1c967d)return await _0x4263e1[_0x294daf(0x1aa)](_0x3e64e5['chat'],{'react':{'text':'📋','key':_0x3e64e5[_0x294daf(0x1c4)]}})[_0x294daf(0x1cc)](()=>{}),sendInteractive(_0x4263e1,_0x3e64e5,fmt(_0x294daf(0x1d8)+_0x1f9d1[_0x294daf(0x1ae)]()+'*\x0a│\x20\x0a│\x20Usage:\x0a│\x20*'+_0x584d6e+_0x294daf(0x1af)+_0x584d6e+'antisticker\x20kick*\x20→\x20kick\x20on\x20sticker\x0a│\x20*'+_0x584d6e+_0x294daf(0x1bf)));let _0x4ea9de;if(_KICK[_0x294daf(0x1c3)](_0x1c967d))_0x4ea9de='kick';else{if(_WARN['has'](_0x1c967d))_0x4ea9de='warn';else{if(_ON['has'](_0x1c967d))_0x4ea9de=_0x294daf(0x1ab);else{if(_OFF[_0x294daf(0x1c3)](_0x1c967d))_0x4ea9de=_0x294daf(0x1c2);else return await _0x4263e1[_0x294daf(0x1aa)](_0x3e64e5[_0x294daf(0x1bc)],{'react':{'text':'❌','key':_0x3e64e5['reactKey']}})[_0x294daf(0x1cc)](()=>{}),sendInteractive(_0x4263e1,_0x3e64e5,fmt(_0x294daf(0x1b4)+_0x1c967d+'*\x0aUse:\x20*on*,\x20*delete*,\x20*warn*,\x20*kick*,\x20or\x20*off*'));}}}await updateGroupSetting(_0x3e64e5[_0x294daf(0x1bc)],_0x294daf(0x1cf),_0x4ea9de),await _0x4263e1['sendMessage'](_0x3e64e5[_0x294daf(0x1bc)],{'react':{'text':'✅','key':_0x3e64e5[_0x294daf(0x1c4)]}})['catch'](()=>{});const _0x31151b=_0x4ea9de===_0x294daf(0x1c2)?'disabled\x20❌':_0x4ea9de===_0x294daf(0x1d5)?_0x294daf(0x1b2):_0x294daf(0x1cb);return sendInteractive(_0x4263e1,_0x3e64e5,fmt(_0x294daf(0x1ca)+_0x31151b+'\x0a│\x20\x0a│\x20Stickers\x20will\x20be\x20'+(_0x4ea9de===_0x294daf(0x1c2)?_0x294daf(0x1b5):_0x4ea9de===_0x294daf(0x1d5)?_0x294daf(0x1c1):_0x294daf(0x1ad))));}};
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 ANTISTICKER」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start','delete']);
+const _WARN = new Set(['warn']);
+const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+const _KICK = new Set(['kick','remove','ban','hard','strict']);
+
+export default {
+    name: 'antisticker',
+    aliases: ['nosticker', 'blocksticker', 'stickerblock', 'antissticker', 'nsticker'],
+    description: 'Toggle anti-sticker: off / warn / kick. Usage: .antisticker on|off|kick',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        if (!m.chat?.endsWith('@g.us')) {
+            return sendInteractive(client, m, fmt('This command is for groups only.'));
+        }
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const val = (args[0] || '').toLowerCase();
+        const gs = await getGroupSettings(m.chat);
+        const current = gs?.antisticker || 'off';
+
+        if (!val) {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Status: *${current.toUpperCase()}*\n│ \n│ Usage:\n│ *${prefix}antisticker on*  → warn on sticker\n│ *${prefix}antisticker kick* → kick on sticker\n│ *${prefix}antisticker off* → disable\n│ \n│ Aliases: on/enable/warn/kick/off/disable`));
+        }
+
+        let newVal;
+        if (_KICK.has(val)) newVal = 'kick';
+        else if (_WARN.has(val)) newVal = 'warn';
+        else if (_ON.has(val)) newVal = 'delete';
+        else if (_OFF.has(val)) newVal = 'off';
+        else {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Invalid option: *${val}*\nUse: *on*, *delete*, *warn*, *kick*, or *off*`));
+        }
+
+        await updateGroupSetting(m.chat, 'antisticker', newVal);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        const desc = newVal === 'off' ? 'disabled ❌' : newVal === 'kick' ? 'enabled in KICK mode 🦾' : 'enabled in WARN mode ⚠️';
+        return sendInteractive(client, m, fmt(`Anti-Sticker ${desc}\n│ \n│ Stickers will be ${newVal === 'off' ? 'allowed' : newVal === 'kick' ? 'deleted + sender kicked' : 'deleted + sender warned'}`));
+    }
+};

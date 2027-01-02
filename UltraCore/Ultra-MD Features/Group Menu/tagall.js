@@ -1,1 +1,33 @@
-function a0_0x194a(){const _0x3a8b39=['split','1460eRyxRL','1629507CFjouN','reactKey','1852uVVQDC','replace','filter','│\x20Command\x20meant\x20for\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','2lCpMRX','@s.whatsapp.net','1032199xhjStf','10cvfacK','481572BvOOWO','participants','jid','369xpwvXR','map','endsWith','Yo,\x20listen\x20up!','│\x20Message:\x20','isGroup','chat','5968IMPPgf','941457IuLEmt','join','213999LRBUqO','│\x20Failed\x20to\x20tag\x20participants.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20TAG\x20ALL\x20」'];a0_0x194a=function(){return _0x3a8b39;};return a0_0x194a();}(function(_0x32f3be,_0x2d29e9){const _0x3bd043=a0_0x1e05,_0x2d8c23=_0x32f3be();while(!![]){try{const _0x7bfe46=parseInt(_0x3bd043(0x167))/0x1+-parseInt(_0x3bd043(0x173))/0x2*(parseInt(_0x3bd043(0x165))/0x3)+parseInt(_0x3bd043(0x16e))/0x4*(parseInt(_0x3bd043(0x16b))/0x5)+-parseInt(_0x3bd043(0x177))/0x6+parseInt(_0x3bd043(0x175))/0x7+parseInt(_0x3bd043(0x164))/0x8*(-parseInt(_0x3bd043(0x15d))/0x9)+parseInt(_0x3bd043(0x176))/0xa*(parseInt(_0x3bd043(0x16c))/0xb);if(_0x7bfe46===_0x2d29e9)break;else _0x2d8c23['push'](_0x2d8c23['shift']());}catch(_0x109631){_0x2d8c23['push'](_0x2d8c23['shift']());}}}(a0_0x194a,0x35bda));import{resolveTargetJid}from'../../libraries/lidResolver.js';function a0_0x1e05(_0x57c963,_0x2837eb){_0x57c963=_0x57c963-0x15b;const _0x194a2e=a0_0x194a();let _0x1e05e1=_0x194a2e[_0x57c963];return _0x1e05e1;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x8793cf=>{const _0x3241a8=a0_0x1e05,{client:_0x14422f,m:_0x4c8484,groupMetadata:_0x17c8e5,text:_0x5727c9}=_0x8793cf;await _0x14422f['sendMessage'](_0x4c8484['chat'],{'react':{'text':'⌛','key':_0x4c8484[_0x3241a8(0x16d)]}});if(!_0x4c8484[_0x3241a8(0x162)])return sendInteractive(_0x14422f,_0x4c8484,_0x3241a8(0x171));const _0x2893dd=(_0x4213dc,_0x5f1fe0)=>{const _0x4e2c52=_0x3241a8;if(_0x4213dc['pn'])return String(_0x4213dc['pn'])[_0x4e2c52(0x16f)](/\D/g,'')+'@s.whatsapp.net';const _0x2f2b95=_0x4213dc[_0x4e2c52(0x15c)]||_0x4213dc['id']||'';if(_0x2f2b95&&!_0x2f2b95[_0x4e2c52(0x15f)]('@lid'))return _0x2f2b95[_0x4e2c52(0x16a)](':')[0x0]['split']('@')[0x0][_0x4e2c52(0x16f)](/\D/g,'')+_0x4e2c52(0x174);return resolveTargetJid(_0x2f2b95,_0x5f1fe0);};try{const _0x390502=_0x17c8e5?.[_0x3241a8(0x15b)]||[],_0x10a3d5=_0x390502[_0x3241a8(0x15e)](_0x1c8a5b=>_0x2893dd(_0x1c8a5b,_0x390502))[_0x3241a8(0x170)](Boolean),_0x447eac=[_0x3241a8(0x169),_0x3241a8(0x161)+(_0x5727c9?_0x5727c9:_0x3241a8(0x160)),'│\x20',..._0x10a3d5['map'](_0x279fbd=>'│\x20@'+_0x279fbd[_0x3241a8(0x16a)]('@')[0x0]),'╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'][_0x3241a8(0x166)]('\x0a');await _0x14422f['sendMessage'](_0x4c8484[_0x3241a8(0x163)],{'text':_0x447eac,'mentions':_0x10a3d5}),await _0x14422f[_0x3241a8(0x172)](_0x4c8484['chat'],{'react':{'text':'✅','key':_0x4c8484[_0x3241a8(0x16d)]}});}catch(_0x31d8c7){await _0x14422f[_0x3241a8(0x172)](_0x4c8484[_0x3241a8(0x163)],{'react':{'text':'❌','key':_0x4c8484[_0x3241a8(0x16d)]}}),await sendInteractive(_0x14422f,_0x4c8484,_0x3241a8(0x168));}};
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    const { client, m, groupMetadata, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    if (!m.isGroup) return sendInteractive(client, m, `│ Command meant for groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+    const resolveParticipantJid = (p, participants) => {
+        if (p.pn) return String(p.pn).replace(/\D/g, '') + '@s.whatsapp.net';
+        const base = p.jid || p.id || '';
+        if (base && !base.endsWith('@lid')) return base.split(':')[0].split('@')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+        return resolveTargetJid(base, participants);
+    };
+
+    try {
+        const participants = groupMetadata?.participants || [];
+        const mentions = participants.map(p => resolveParticipantJid(p, participants)).filter(Boolean);
+        const txt = [
+            `╭─❏ 「 TAG ALL 」`,
+            `│ Message: ${text ? text : 'Yo, listen up!'}`,
+            `│ `,
+            ...mentions.map(id => `│ @${id.split('@')[0]}`),
+            `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        ].join('\n');
+        await client.sendMessage(m.chat, { text: txt, mentions });
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    } catch (error) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, `│ Failed to tag participants.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

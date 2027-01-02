@@ -1,1 +1,191 @@
-const a0_0x2dc723=a0_0x1ead;(function(_0x5e01e5,_0x2a3401){const _0x994bab=a0_0x1ead,_0x46135b=_0x5e01e5();while(!![]){try{const _0x523a83=parseInt(_0x994bab(0x1d4))/0x1*(parseInt(_0x994bab(0x1bd))/0x2)+parseInt(_0x994bab(0x1e4))/0x3*(parseInt(_0x994bab(0x1bc))/0x4)+-parseInt(_0x994bab(0x1e3))/0x5*(-parseInt(_0x994bab(0x1e9))/0x6)+-parseInt(_0x994bab(0x1d9))/0x7*(-parseInt(_0x994bab(0x1d0))/0x8)+-parseInt(_0x994bab(0x1bf))/0x9*(parseInt(_0x994bab(0x1b9))/0xa)+-parseInt(_0x994bab(0x1dd))/0xb*(parseInt(_0x994bab(0x1ce))/0xc)+parseInt(_0x994bab(0x1ba))/0xd*(-parseInt(_0x994bab(0x1b8))/0xe);if(_0x523a83===_0x2a3401)break;else _0x46135b['push'](_0x46135b['shift']());}catch(_0x2ed98d){_0x46135b['push'](_0x46135b['shift']());}}}(a0_0x6af6,0xa46cd));import{randomUUID}from'node:crypto';import{generateWAMessageFromContent}from'@whiskeysockets/baileys';function a0_0x1ead(_0x3a8a7d,_0x468836){_0x3a8a7d=_0x3a8a7d-0x1b5;const _0x6af6f0=a0_0x6af6();let _0x1ead1e=_0x6af6f0[_0x3a8a7d];return _0x1ead1e;}function a0_0x6af6(){const _0x260cce=['GenAIUnifiedResponseSection','Coffee\x20—\x20Wikipedia','richt','14rwbXqH','812440dWQYvX','10073219efouJn','airich','160312ExtjBh','2qtZzfl','Steps','63uaayTu','GenAIMarkdownTextUXPrimitive','image/jpeg','steps','log','https://en.wikipedia.org/wiki/Coffee','THINKING','IMAGE_GEN','key','https://www.healthline.com/favicon.ico','catch','Coffee:\x20Health\x20Benefits,\x20Nutrition,\x20and\x20Risks\x20—\x20Healthline','GenAIImagePrimitive','chat','message','2999676lcUbYV','relayMessage','8tzoIHZ','259786046210223@bot','GenAIStepWebLinkSource','GenAIMetadataTextPrimitive','215047qRHbsj','FETCHED','Getting\x20started','GenAIStepThoughtEntry','toString','8052618zKEwQT','from','FOAUnifiedResponseTab','https://github.com','55BOenqe','Send\x20a\x20test\x20AI\x20rich\x20response\x20with\x20steps','details','https://en.wikipedia.org/static/images/icons/wikipedia.png','Health\x20benefits','Thoughts','10byQkBU','72HahEds','progress','Full\x20steps','richsteps','What\x20coffee\x20is','2818884NDbBDV','GenAIBotProgressStatusPrimitive','GenAISingleLayoutViewModel','coffee.jpg','Coffee\x20is\x20a\x20brewed\x20drink\x20made\x20from\x20roasted\x20coffee\x20beans,\x20the\x20seeds\x20of\x20berries\x20from\x20certain\x20Coffea\x20species.','richtest'];a0_0x6af6=function(){return _0x260cce;};return a0_0x6af6();}import{sendInteractive}from'../../libraries/sendInteractive.js';const IMG='https://upload.lntrl.dev/f/beypeyg.jpg',buildSteps=()=>[{'__typename':a0_0x2dc723(0x1d7),'header':a0_0x2dc723(0x1d6)},{'__typename':'GenAIStepThoughtEntry','header':a0_0x2dc723(0x1e8),'body':a0_0x2dc723(0x1ed),'sources':[{'__typename':a0_0x2dc723(0x1d2),'url':a0_0x2dc723(0x1c4),'title':a0_0x2dc723(0x1b6),'favicon_url':a0_0x2dc723(0x1e0)}]},{'__typename':a0_0x2dc723(0x1d7),'header':a0_0x2dc723(0x1e1),'body':'Coffee\x20is\x20rich\x20in\x20antioxidants\x20and\x20may\x20support\x20alertness,\x20mood\x20and\x20metabolism\x20when\x20enjoyed\x20in\x20moderation.','sources':[{'__typename':a0_0x2dc723(0x1d2),'url':'https://www.healthline.com/nutrition/coffee-benefits','title':a0_0x2dc723(0x1ca),'favicon_url':a0_0x2dc723(0x1c8)},{'__typename':a0_0x2dc723(0x1d2),'url':a0_0x2dc723(0x1dc),'title':'GitHub','favicon_url':'https://github.githubassets.com/favicons/favicon.png'}]},{'__typename':'GenAIStepThoughtEntry','header':'A\x20closer\x20look','body':'Here\x20is\x20a\x20visual\x20overview\x20to\x20go\x20with\x20the\x20summary.','artifacts':[{'__typename':a0_0x2dc723(0x1cb),'asset_query_status':a0_0x2dc723(0x1d5),'preview_image':{'url':IMG,'mime_type':'image/jpeg','width':0x320,'height':0x1c2},'full_image':{'url':IMG,'mime_type':a0_0x2dc723(0x1c1),'width':0x640,'height':0x384},'source':{'source_type':a0_0x2dc723(0x1c6),'source_display_name':a0_0x2dc723(0x1ec)}}]}],buildScreens=_0x168fa8=>[{'__typename':'FOAUnifiedResponseEmbeddedScreen','title':a0_0x2dc723(0x1e2),'content':[{'__typename':'FOAEmbeddedScreenContentTabbed','tabs':[{'__typename':a0_0x2dc723(0x1db),'id':a0_0x2dc723(0x1c2),'tab_header':a0_0x2dc723(0x1be),'sections':[],'step_entries':_0x168fa8}]}]}],buildPayload=_0x2dcf18=>{const _0x182667=a0_0x2dc723,_0xc3c67c=buildSteps(),_0xa7a442=buildScreens(_0xc3c67c),_0x352199=_0x2dcf18==='details'?[{'__typename':_0x182667(0x1b5),'view_model':{'__typename':'GenAISingleLayoutViewModel','primitive':{'__typename':_0x182667(0x1d3),'text':_0x182667(0x1e6)}}}]:[{'__typename':_0x182667(0x1b5),'view_model':{'__typename':'GenAISingleLayoutViewModel','primitive':{'__typename':_0x182667(0x1c0),'text':'Here\x20is\x20what\x20I\x20found\x20about\x20coffee,\x20step\x20by\x20step.'}}},{'__typename':_0x182667(0x1b5),'view_model':{'__typename':_0x182667(0x1eb),'primitive':{'__typename':_0x182667(0x1ea),'title':'Full\x20steps','is_in_progress':!![],'icon':_0x182667(0x1c5)}}}];return{'__typename':'GenAIUnifiedResponse','response_id':randomUUID(),'sections':_0x352199,'embedded_screens':_0xa7a442};};export default{'name':a0_0x2dc723(0x1ee),'aliases':[a0_0x2dc723(0x1bb),a0_0x2dc723(0x1e7),a0_0x2dc723(0x1b7)],'description':a0_0x2dc723(0x1de),'run':async _0x29438c=>{const _0x389c55=a0_0x2dc723,{client:_0x4327d4,m:_0x34aad8,args:_0x22620f}=_0x29438c,_0x403a2d=String(_0x22620f?.[0x0]||'')['toLowerCase']()===_0x389c55(0x1df)?_0x389c55(0x1df):_0x389c55(0x1e5);try{const _0xbca8bd=buildPayload(_0x403a2d),_0x450f2d=generateWAMessageFromContent(_0x34aad8[_0x389c55(0x1cc)],{'botForwardedMessage':{'message':{'richResponseMessage':{'messageType':0x1,'unifiedResponse':{'data':Buffer[_0x389c55(0x1da)](JSON['stringify'](_0xbca8bd))[_0x389c55(0x1d8)]('base64')},'contextInfo':{'forwardingScore':0x3,'isForwarded':!![],'forwardedAiBotMessageInfo':{'botJid':_0x389c55(0x1d1)},'forwardOrigin':0x4,'botMessageSharingInfo':{'botEntryPointOrigin':0x1,'forwardScore':0x4}}}}}},{'userJid':_0x4327d4['user']?.['id']});await _0x4327d4[_0x389c55(0x1cf)](_0x34aad8['chat'],_0x450f2d[_0x389c55(0x1cd)],{'messageId':_0x450f2d[_0x389c55(0x1c7)]['id']});}catch(_0x275e6e){console[_0x389c55(0x1c3)]('[RICHTEST]\x20rich\x20response\x20failed:',_0x275e6e?.['message']||_0x275e6e),await sendInteractive(_0x4327d4,_0x34aad8,'╭─❏\x20「\x20RICHTEST\x20」\x0a│\x20The\x20rich\x20response\x20could\x20not\x20be\x20sent\x20on\x20this\x20WhatsApp\x20version.\x0a│\x20Try\x20again\x20after\x20updating\x20WhatsApp.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')[_0x389c55(0x1c9)](()=>{});}}};
+import { randomUUID } from 'node:crypto';
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const IMG = 'https://upload.lntrl.dev/f/beypeyg.jpg';
+
+const buildSteps = () => [
+    {
+        __typename: 'GenAIStepThoughtEntry',
+        header: 'Getting started'
+    },
+    {
+        __typename: 'GenAIStepThoughtEntry',
+        header: 'What coffee is',
+        body: 'Coffee is a brewed drink made from roasted coffee beans, the seeds of berries from certain Coffea species.',
+        sources: [
+            {
+                __typename: 'GenAIStepWebLinkSource',
+                url: 'https://en.wikipedia.org/wiki/Coffee',
+                title: 'Coffee — Wikipedia',
+                favicon_url: 'https://en.wikipedia.org/static/images/icons/wikipedia.png'
+            }
+        ]
+    },
+    {
+        __typename: 'GenAIStepThoughtEntry',
+        header: 'Health benefits',
+        body: 'Coffee is rich in antioxidants and may support alertness, mood and metabolism when enjoyed in moderation.',
+        sources: [
+            {
+                __typename: 'GenAIStepWebLinkSource',
+                url: 'https://www.healthline.com/nutrition/coffee-benefits',
+                title: 'Coffee: Health Benefits, Nutrition, and Risks — Healthline',
+                favicon_url: 'https://www.healthline.com/favicon.ico'
+            },
+            {
+                __typename: 'GenAIStepWebLinkSource',
+                url: 'https://github.com',
+                title: 'GitHub',
+                favicon_url: 'https://github.githubassets.com/favicons/favicon.png'
+            }
+        ]
+    },
+    {
+        __typename: 'GenAIStepThoughtEntry',
+        header: 'A closer look',
+        body: 'Here is a visual overview to go with the summary.',
+        artifacts: [
+            {
+                __typename: 'GenAIImagePrimitive',
+                asset_query_status: 'FETCHED',
+                preview_image: {
+                    url: IMG,
+                    mime_type: 'image/jpeg',
+                    width: 800,
+                    height: 450
+                },
+                full_image: {
+                    url: IMG,
+                    mime_type: 'image/jpeg',
+                    width: 1600,
+                    height: 900
+                },
+                source: {
+                    source_type: 'IMAGE_GEN',
+                    source_display_name: 'coffee.jpg'
+                }
+            }
+        ]
+    }
+];
+
+const buildScreens = (stepEntries) => [
+    {
+        __typename: 'FOAUnifiedResponseEmbeddedScreen',
+        title: 'Thoughts',
+        content: [
+            {
+                __typename: 'FOAEmbeddedScreenContentTabbed',
+                tabs: [
+                    {
+                        __typename: 'FOAUnifiedResponseTab',
+                        id: 'steps',
+                        tab_header: 'Steps',
+                        sections: [],
+                        step_entries: stepEntries
+                    }
+                ]
+            }
+        ]
+    }
+];
+
+const buildPayload = (variant) => {
+    const stepEntries = buildSteps();
+    const embeddedScreens = buildScreens(stepEntries);
+    const sections = variant === 'details'
+        ? [
+            {
+                __typename: 'GenAIUnifiedResponseSection',
+                view_model: {
+                    __typename: 'GenAISingleLayoutViewModel',
+                    primitive: {
+                        __typename: 'GenAIMetadataTextPrimitive',
+                        text: 'Full steps'
+                    }
+                }
+            }
+        ]
+        : [
+            {
+                __typename: 'GenAIUnifiedResponseSection',
+                view_model: {
+                    __typename: 'GenAISingleLayoutViewModel',
+                    primitive: {
+                        __typename: 'GenAIMarkdownTextUXPrimitive',
+                        text: 'Here is what I found about coffee, step by step.'
+                    }
+                }
+            },
+            {
+                __typename: 'GenAIUnifiedResponseSection',
+                view_model: {
+                    __typename: 'GenAISingleLayoutViewModel',
+                    primitive: {
+                        __typename: 'GenAIBotProgressStatusPrimitive',
+                        title: 'Full steps',
+                        is_in_progress: true,
+                        icon: 'THINKING'
+                    }
+                }
+            }
+        ];
+    return {
+        __typename: 'GenAIUnifiedResponse',
+        response_id: randomUUID(),
+        sections,
+        embedded_screens: embeddedScreens
+    };
+};
+
+export default {
+    name: 'richtest',
+    aliases: ['airich', 'richsteps', 'richt'],
+    description: 'Send a test AI rich response with steps',
+    run: async (context) => {
+        const { client, m, args } = context;
+        const variant = String(args?.[0] || '').toLowerCase() === 'details' ? 'details' : 'progress';
+        try {
+            const payload = buildPayload(variant);
+            const waMsg = generateWAMessageFromContent(
+                m.chat,
+                {
+                    botForwardedMessage: {
+                        message: {
+                            richResponseMessage: {
+                                messageType: 1,
+                                unifiedResponse: {
+                                    data: Buffer.from(JSON.stringify(payload)).toString('base64')
+                                },
+                                contextInfo: {
+                                    forwardingScore: 3,
+                                    isForwarded: true,
+                                    forwardedAiBotMessageInfo: {
+                                        botJid: '259786046210223@bot'
+                                    },
+                                    forwardOrigin: 4,
+                                    botMessageSharingInfo: {
+                                        botEntryPointOrigin: 1,
+                                        forwardScore: 4
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                { userJid: client.user?.id }
+            );
+            await client.relayMessage(m.chat, waMsg.message, { messageId: waMsg.key.id });
+        } catch (e) {
+            console.log('[RICHTEST] rich response failed:', e?.message || e);
+            await sendInteractive(client, m,
+                `╭─❏ 「 RICHTEST 」
+│ The rich response could not be sent on this WhatsApp version.
+│ Try again after updating WhatsApp.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            ).catch(() => {});
+        }
+    }
+};

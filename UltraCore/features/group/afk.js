@@ -1,1 +1,28 @@
-const a0_0x108c13=a0_0x16e7;function a0_0x16e7(_0x1e076d,_0x53c664){_0x1e076d=_0x1e076d-0x1c5;const _0x484340=a0_0x4843();let _0x16e77f=_0x484340[_0x1e076d];return _0x16e77f;}(function(_0x1e9687,_0x4403f7){const _0x1db0ac=a0_0x16e7,_0x5012ca=_0x1e9687();while(!![]){try{const _0x1f87d6=-parseInt(_0x1db0ac(0x1cc))/0x1*(parseInt(_0x1db0ac(0x1d1))/0x2)+-parseInt(_0x1db0ac(0x1dd))/0x3*(-parseInt(_0x1db0ac(0x1c7))/0x4)+parseInt(_0x1db0ac(0x1d2))/0x5*(parseInt(_0x1db0ac(0x1db))/0x6)+-parseInt(_0x1db0ac(0x1d6))/0x7*(-parseInt(_0x1db0ac(0x1c8))/0x8)+parseInt(_0x1db0ac(0x1d3))/0x9+parseInt(_0x1db0ac(0x1d5))/0xa*(-parseInt(_0x1db0ac(0x1cb))/0xb)+parseInt(_0x1db0ac(0x1c5))/0xc*(parseInt(_0x1db0ac(0x1cd))/0xd);if(_0x1f87d6===_0x4403f7)break;else _0x5012ca['push'](_0x5012ca['shift']());}catch(_0x14316f){_0x5012ca['push'](_0x5012ca['shift']());}}}(a0_0x4843,0xe8b3f));import{setAfk,removeAfk,isAfk}from'../../runtime-features/afk.js';function a0_0x4843(){const _0x1da749=['289652WhRrmT','6003CwrxPc','143avpuan','Set\x20yourself\x20as\x20AFK','text','split','546sJBKPf','4075NUhmhU','13139100oYbTgI','sendMessage','570RJSXbk','14uMlwkB','chat','sender','away','\x20went\x20AFK.\x0a│\x20Reason:\x20','7806HsZsub','╭─❏\x20「\x20AFK\x20」\x0a│\x20AFK\x20removed.\x20Welcome\x20back,\x20ghost.\x20👁️\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1809ytLgBi','1073256wGnWiu','reactKey','2804YYtwkI','664632QvwMtL','╭─❏\x20「\x20AFK\x20SET」\x0a│\x20@','afk'];a0_0x4843=function(){return _0x1da749;};return a0_0x4843();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x108c13(0x1ca),'alias':[a0_0x108c13(0x1d9),'brb'],'description':a0_0x108c13(0x1ce),'run':async _0x57872d=>{const _0x47cffe=a0_0x108c13,{client:_0x173688,m:_0x55a51a}=_0x57872d;await _0x173688[_0x47cffe(0x1d4)](_0x55a51a[_0x47cffe(0x1d7)],{'react':{'text':'⌛','key':_0x55a51a[_0x47cffe(0x1c6)]}});const _0x378eb7=_0x55a51a[_0x47cffe(0x1d8)][_0x47cffe(0x1d0)]('@')[0x0]['split'](':')[0x0],_0x310163=_0x57872d[_0x47cffe(0x1cf)]||_0x57872d['q']||'no\x20reason';if(isAfk(_0x378eb7))return removeAfk(_0x378eb7),await _0x173688['sendMessage'](_0x55a51a[_0x47cffe(0x1d7)],{'react':{'text':'❌','key':_0x55a51a[_0x47cffe(0x1c6)]}})['catch'](()=>{}),sendInteractive(_0x173688,_0x55a51a,_0x47cffe(0x1dc));return setAfk(_0x378eb7,_0x310163),_0x173688[_0x47cffe(0x1d4)](_0x55a51a[_0x47cffe(0x1d7)],{'text':_0x47cffe(0x1c9)+_0x378eb7+_0x47cffe(0x1da)+_0x310163+'\x0a│\x20Don\x27t\x20bother\x20them.\x20🚫\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentions':[_0x55a51a[_0x47cffe(0x1d8)]]});}};
+import { setAfk, removeAfk, isAfk } from '../../runtime-features/afk.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'afk',
+    alias: ['away', 'brb'],
+    description: 'Set yourself as AFK',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const senderNum = m.sender.split('@')[0].split(':')[0];
+        const reason = context.text || context.q || 'no reason';
+
+        if (isAfk(senderNum)) {
+            removeAfk(senderNum);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 AFK 」
+│ AFK removed. Welcome back, ghost. 👁️\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        setAfk(senderNum, reason);
+        return client.sendMessage(m.chat, {
+            text: `╭─❏ 「 AFK SET」
+│ @${senderNum} went AFK.\n│ Reason: ${reason}\n│ Don't bother them. 🚫\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+            mentions: [m.sender]
+        });
+    }
+};

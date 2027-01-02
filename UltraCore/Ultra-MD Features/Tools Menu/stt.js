@@ -1,1 +1,97 @@
-const a0_0x1f9e6e=a0_0x90f2;(function(_0x574ddc,_0x1f5ade){const _0x3bf272=a0_0x90f2,_0x5500a4=_0x574ddc();while(!![]){try{const _0x31063c=-parseInt(_0x3bf272(0x18a))/0x1+-parseInt(_0x3bf272(0x19f))/0x2*(parseInt(_0x3bf272(0x171))/0x3)+parseInt(_0x3bf272(0x1a3))/0x4*(parseInt(_0x3bf272(0x17e))/0x5)+parseInt(_0x3bf272(0x183))/0x6+parseInt(_0x3bf272(0x176))/0x7*(-parseInt(_0x3bf272(0x170))/0x8)+-parseInt(_0x3bf272(0x188))/0x9*(-parseInt(_0x3bf272(0x197))/0xa)+parseInt(_0x3bf272(0x174))/0xb;if(_0x31063c===_0x1f5ade)break;else _0x5500a4['push'](_0x5500a4['shift']());}catch(_0x27c4f0){_0x5500a4['push'](_0x5500a4['shift']());}}}(a0_0x41e2,0x4471a));import{runtimeEnv}from'../../configuration/settings.js';import{downloadContentFromMessage}from'@whiskeysockets/baileys';function a0_0x90f2(_0x19724b,_0x4dcd4a){_0x19724b=_0x19724b-0x16f;const _0x41e288=a0_0x41e2();let _0x90f299=_0x41e288[_0x19724b];return _0x90f299;}function a0_0x41e2(){const _0x2423c6=['138tsWhiW','reactKey','extendedTextMessage','2945701QdIEPF','error','21gtzKBp','Transcribes\x20voice\x20notes\x20and\x20audio\x20messages\x20to\x20text','stt_','╭─❏\x20「\x20STT」\x0a│\x20👂\x20*Transcription:*\x0a│\x20\x0a│\x20','sendMessage','╭─❏\x20「\x20STT」\x0a│\x20Reply\x20to\x20a\x20voice\x20note\x20or\x20audio\x20message,\x0a│\x20you\x20muppet.\x20I\x27m\x20not\x20magic\x20—\x20I\x20can\x27t\x0a│\x20transcribe\x20thin\x20air.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','response','response_format','8235ZnqzeG','trim','speechtotext','post','status','2296872StljZr','text','message','getHeaders','GROQ_API_KEYS','13671ysLFfc','GROQ_KEY_1','365879MtzcvR','file','╭─❏\x20「\x20STT」\x0a│\x20Transcription\x20crashed.\x20Whisper\x20took\x20one\x0a│\x20listen\x20and\x20gave\x20up\x20—\x20honestly\x20can\x27t\x0a│\x20blame\x20it.\x0a│\x20\x0a│\x20Error:\x20','https://api.groq.com/openai/v1/audio/transcriptions','Bearer\x20','audio','╭─❏\x20「\x20STT」\x0a│\x20No\x20GROQ\x20key\x20set.\x20Add\x20GROQ_KEY_1\x20to\x20env\x20vars.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','quotedMessage','catch','join','unlink','filter','1420uwvWZz','voicetotext','.ogg','\x0a│\x20\x0a│\x20_You\x27re\x20welcome.\x20Now\x20learn\x20to\x20type\x0a│\x20next\x20time._\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','length','append','getNextGroqKey','╭─❏\x20「\x20STT」\x0a│\x20I\x20listened\x20to\x20that\x20rubbish\x20and\x20got\x0a│\x20absolutely\x20nothing.\x20Either\x20you\x20mumbled\x0a│\x20or\x20you\x20sent\x20silence.\x20Both\x20are\x20equally\x0a│\x20useless.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','18268knkCtF','../../credentials.js','from','STT\x20error:','964hchoUQ','audioMessage','audio.ogg','524904eZeBmB'];a0_0x41e2=function(){return _0x2423c6;};return a0_0x41e2();}import a0_0x3d5bc3 from'axios';import a0_0x345853 from'fs/promises';import a0_0x7f052 from'fs';import a0_0x4269b6 from'path';import a0_0x2c7896 from'os';import a0_0x2cbe87 from'form-data';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'stt','aliases':[a0_0x1f9e6e(0x180),a0_0x1f9e6e(0x198)],'description':a0_0x1f9e6e(0x177),'run':async _0x86c26c=>{const _0x4d9670=a0_0x1f9e6e,{client:_0x482204,m:_0x2cd896,prefix:_0x17303a}=_0x86c26c;await _0x482204[_0x4d9670(0x17a)](_0x2cd896[_0x4d9670(0x191)],{'react':{'text':'⌛','key':_0x2cd896[_0x4d9670(0x172)]}});let _0x3b5859={};try{_0x3b5859=await import(_0x4d9670(0x1a0));}catch{}const _0x256f8d=_0x3b5859[_0x4d9670(0x187)]?.[_0x4d9670(0x19b)]?_0x3b5859[_0x4d9670(0x187)]:[_0x3b5859['GROQ_API_KEY']||runtimeEnv[_0x4d9670(0x189)]||runtimeEnv['GROQ_API_KEY']||''][_0x4d9670(0x196)](Boolean);if(!_0x256f8d[_0x4d9670(0x19b)])return await _0x482204['sendMessage'](_0x2cd896['chat'],{'react':{'text':'❌','key':_0x2cd896['reactKey']}})[_0x4d9670(0x193)](()=>{}),sendInteractive(_0x482204,_0x2cd896,_0x4d9670(0x190));let _0x155db0=_0x3b5859[_0x4d9670(0x19d)]?.()||_0x256f8d[0x0];const _0xafba35=_0x2cd896[_0x4d9670(0x185)]?.[_0x4d9670(0x173)]?.['contextInfo']?.[_0x4d9670(0x192)],_0x3106b1=_0x2cd896[_0x4d9670(0x185)]?.[_0x4d9670(0x1a4)],_0x204926=_0xafba35?.[_0x4d9670(0x1a4)],_0x3e7986=_0x3106b1||_0x204926;if(!_0x3e7986)return await _0x482204['sendMessage'](_0x2cd896[_0x4d9670(0x191)],{'react':{'text':'❌','key':_0x2cd896['reactKey']}}),sendInteractive(_0x482204,_0x2cd896,_0x4d9670(0x17b));await _0x482204[_0x4d9670(0x17a)](_0x2cd896['chat'],{'react':{'text':'👂','key':_0x2cd896['reactKey']}});const _0x173735=a0_0x4269b6[_0x4d9670(0x194)](a0_0x2c7896['tmpdir'](),_0x4d9670(0x178)+Date['now']()+_0x4d9670(0x199));try{const _0x5f55ae=await downloadContentFromMessage(_0x3e7986,_0x4d9670(0x18f));let _0x135fcf=Buffer[_0x4d9670(0x1a1)]([]);for await(const _0x1e1157 of _0x5f55ae){_0x135fcf=Buffer['concat']([_0x135fcf,_0x1e1157]);}await a0_0x345853['writeFile'](_0x173735,_0x135fcf);const _0x42562b=new a0_0x2cbe87();_0x42562b['append'](_0x4d9670(0x18b),a0_0x7f052['createReadStream'](_0x173735),{'filename':_0x4d9670(0x16f),'contentType':'audio/ogg'}),_0x42562b[_0x4d9670(0x19c)]('model','whisper-large-v3'),_0x42562b[_0x4d9670(0x19c)](_0x4d9670(0x17d),'json');let _0x5b669b;for(let _0xdfa7b4=0x0;_0xdfa7b4<_0x256f8d[_0x4d9670(0x19b)];_0xdfa7b4++){const _0x1d2a90=_0x3b5859['getNextGroqKey']?.()||_0x256f8d[_0xdfa7b4];if(!_0x1d2a90)continue;try{_0x5b669b=await a0_0x3d5bc3[_0x4d9670(0x181)](_0x4d9670(0x18d),_0x42562b,{'headers':{..._0x42562b[_0x4d9670(0x186)](),'Authorization':_0x4d9670(0x18e)+_0x1d2a90}});break;}catch(_0x3a7d89){if((_0x3a7d89[_0x4d9670(0x17c)]?.[_0x4d9670(0x182)]===0x1ad||_0x3a7d89[_0x4d9670(0x17c)]?.[_0x4d9670(0x182)]===0x191||_0x3a7d89[_0x4d9670(0x17c)]?.['status']===0x193)&&_0x256f8d[_0x4d9670(0x19b)]>0x1){_0x3b5859['markKeyFailed']?.(_0x1d2a90);continue;}throw _0x3a7d89;}}if(!_0x5b669b)throw new Error('All\x20GROQ\x20keys\x20exhausted');const _0xefa891=_0x5b669b['data']?.[_0x4d9670(0x184)]?.[_0x4d9670(0x17f)]();if(!_0xefa891)return await _0x482204[_0x4d9670(0x17a)](_0x2cd896[_0x4d9670(0x191)],{'react':{'text':'❌','key':_0x2cd896[_0x4d9670(0x172)]}}),sendInteractive(_0x482204,_0x2cd896,_0x4d9670(0x19e));await _0x482204['sendMessage'](_0x2cd896[_0x4d9670(0x191)],{'react':{'text':'✅','key':_0x2cd896['reactKey']}}),await sendInteractive(_0x482204,_0x2cd896,_0x4d9670(0x179)+_0xefa891+_0x4d9670(0x19a));}catch(_0x1fd7a9){console[_0x4d9670(0x175)](_0x4d9670(0x1a2),_0x1fd7a9),await _0x482204[_0x4d9670(0x17a)](_0x2cd896['chat'],{'react':{'text':'❌','key':_0x2cd896[_0x4d9670(0x172)]}}),await sendInteractive(_0x482204,_0x2cd896,_0x4d9670(0x18c)+_0x1fd7a9[_0x4d9670(0x185)]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}finally{a0_0x345853[_0x4d9670(0x195)](_0x173735)[_0x4d9670(0x193)](()=>{});}}};
+import { runtimeEnv } from '../../configuration/settings.js';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+import axios from 'axios';
+import fsPromises from 'fs/promises';
+import fs from 'fs';
+import path from 'path';
+import os from 'os';
+import FormData from 'form-data';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'stt',
+    aliases: ['speechtotext', 'voicetotext'],
+    description: 'Transcribes voice notes and audio messages to text',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let _km = {};
+        try { _km = await import('../../credentials.js'); } catch {}
+        const _groqKeys = _km.GROQ_API_KEYS?.length ? _km.GROQ_API_KEYS : [_km.GROQ_API_KEY || runtimeEnv.GROQ_KEY_1 || runtimeEnv.GROQ_API_KEY || ''].filter(Boolean);
+        if (!_groqKeys.length) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 STT」
+│ No GROQ key set. Add GROQ_KEY_1 to env vars.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        let GROQ_API_KEY = _km.getNextGroqKey?.() || _groqKeys[0];
+
+        const quoted = m.message?.extendedTextMessage?.contextInfo?.quotedMessage;
+        const directAudio = m.message?.audioMessage;
+        const quotedAudio = quoted?.audioMessage;
+        const audioMsg = directAudio || quotedAudio;
+
+        if (!audioMsg) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 STT」
+│ Reply to a voice note or audio message,\n│ you muppet. I'm not magic — I can't\n│ transcribe thin air.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '👂', key: m.reactKey } });
+
+        const tmpFile = path.join(os.tmpdir(), `stt_${Date.now()}.ogg`);
+
+        try {
+            const stream = await downloadContentFromMessage(audioMsg, 'audio');
+            let buffer = Buffer.from([]);
+            for await (const chunk of stream) {
+                buffer = Buffer.concat([buffer, chunk]);
+            }
+
+            await fsPromises.writeFile(tmpFile, buffer);
+
+            const form = new FormData();
+            form.append('file', fs.createReadStream(tmpFile), { filename: 'audio.ogg', contentType: 'audio/ogg' });
+            form.append('model', 'whisper-large-v3');
+            form.append('response_format', 'json');
+
+            let response;
+            for (let _i = 0; _i < _groqKeys.length; _i++) {
+                const _k = _km.getNextGroqKey?.() || _groqKeys[_i];
+                if (!_k) continue;
+                try {
+                    response = await axios.post('https://api.groq.com/openai/v1/audio/transcriptions', form, {
+                        headers: { ...form.getHeaders(), Authorization: `Bearer ${_k}` } });
+                    break;
+                } catch (e) {
+                    if ((e.response?.status === 429 || e.response?.status === 401 || e.response?.status === 403) && _groqKeys.length > 1) {
+                        _km.markKeyFailed?.(_k);
+                        continue;
+                    }
+                    throw e;
+                }
+            }
+            if (!response) throw new Error('All GROQ keys exhausted');
+
+            const transcribed = response.data?.text?.trim();
+
+            if (!transcribed) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                return sendInteractive(client, m, `╭─❏ 「 STT」
+│ I listened to that rubbish and got\n│ absolutely nothing. Either you mumbled\n│ or you sent silence. Both are equally\n│ useless.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 STT」
+│ 👂 *Transcription:*\n│ \n│ ${transcribed}\n│ \n│ _You're welcome. Now learn to type\n│ next time._\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        } catch (error) {
+            console.error('STT error:', error);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 STT」
+│ Transcription crashed. Whisper took one\n│ listen and gave up — honestly can't\n│ blame it.\n│ \n│ Error: ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } finally {
+            fsPromises.unlink(tmpFile).catch(() => {});
+        }
+    }
+};

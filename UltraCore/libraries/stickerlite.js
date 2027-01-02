@@ -1,1 +1,209 @@
-const a0_0x1742cb=a0_0x2570;(function(_0x427555,_0x40c6c1){const _0x52d818=a0_0x2570,_0x447557=_0x427555();while(!![]){try{const _0x1bf371=parseInt(_0x52d818(0x10f))/0x1+parseInt(_0x52d818(0x11d))/0x2+-parseInt(_0x52d818(0xf7))/0x3+-parseInt(_0x52d818(0x11f))/0x4*(parseInt(_0x52d818(0xfb))/0x5)+-parseInt(_0x52d818(0xf3))/0x6+-parseInt(_0x52d818(0x104))/0x7+parseInt(_0x52d818(0xe3))/0x8*(-parseInt(_0x52d818(0xf5))/0x9);if(_0x1bf371===_0x40c6c1)break;else _0x447557['push'](_0x447557['shift']());}catch(_0x3cbac2){_0x447557['push'](_0x447557['shift']());}}}(a0_0x3f80,0x3213e));import a0_0x362fdf from'fs';import a0_0x47e198 from'path';import a0_0x3f4b5c from'os';import a0_0x12147e from'crypto';import{execFile,execSync}from'child_process';import{promisify}from'util';function a0_0x3f80(){const _0x1a9fc8=['stderr','max','toString','push','readUInt32LE','16280GLnjJp','fps=','Could\x20not\x20download\x20sticker\x20source','toBuffer','utf8','RIFF','isBuffer','hex','options','min','default','CROPPED','-compression_level','stringify','-loop','unlinkSync','28914zIIwTn','GIF8','252ehHHax','/usr/bin/ffmpeg','271311aZYvat','trim','FFmpeg\x20failed:\x20','existsSync','2455VALGPS','message','out.webp','from','FFmpeg\x20produced\x20an\x20empty\x20sticker','-vf','-lossless','subarray','EXIF','2198924KZreSZ','Unsupported\x20sticker\x20input','which\x20ffmpeg','now','concat','-q:v','write','random','writeFileSync','string','/usr/local/bin/ffmpeg','408866gguDXP','quality','out.png','path','test','join','CIRCLE','WEBP','Output\x20is\x20not\x20a\x20valid\x20WebP','VP8X','writeUIntLE','ascii','alloc','crop','783506lfrhkH','isArray','1052vEfROa','-an','full','data','DEFAULT','writeUInt32LE','readFileSync','length'];a0_0x3f80=function(){return _0x1a9fc8;};return a0_0x3f80();}import{createRequire}from'module';import a0_0x3ac41e from'node-fetch';const require=createRequire(import.meta.url),execFileAsync=promisify(execFile),StickerTypes={'DEFAULT':a0_0x1742cb(0xed),'FULL':a0_0x1742cb(0x121),'CROPPED':a0_0x1742cb(0x11c),'CIRCLE':'circle'},MAX_ANIMATED=0x384*0x400;let cachedFfmpeg=null;function ffmpegBin(){const _0xc1c859=a0_0x1742cb;if(cachedFfmpeg)return cachedFfmpeg;const _0x5ec7a0=[()=>{const _0x29edaa=a0_0x2570;try{const _0x1597d9=require('@ffmpeg-installer/ffmpeg')[_0x29edaa(0x112)];return _0x1597d9&&a0_0x362fdf[_0x29edaa(0xfa)](_0x1597d9)?_0x1597d9:null;}catch{return null;}},()=>{const _0x3ef854=a0_0x2570;try{const _0x48e4a6=require('ffmpeg-static');return _0x48e4a6&&a0_0x362fdf[_0x3ef854(0xfa)](_0x48e4a6)?_0x48e4a6:null;}catch{return null;}},()=>{const _0x576e4f=a0_0x2570;try{return execSync(_0x576e4f(0x106),{'encoding':_0x576e4f(0xe7)})[_0x576e4f(0xf8)]()||null;}catch{return null;}},()=>_0xc1c859(0xf6),()=>_0xc1c859(0x10e)];for(const _0x46fcf2 of _0x5ec7a0){const _0x530a18=_0x46fcf2();if(_0x530a18&&a0_0x362fdf['existsSync'](_0x530a18))return cachedFfmpeg=_0x530a18,_0x530a18;}return cachedFfmpeg='ffmpeg',cachedFfmpeg;}async function runFfmpeg(_0x1e17f1){const _0x5b8f12=a0_0x1742cb;try{await execFileAsync(ffmpegBin(),_0x1e17f1,{'maxBuffer':0x14*0x400*0x400,'timeout':0xea60});}catch(_0x1e81e8){const _0x3dced8=String(_0x1e81e8[_0x5b8f12(0x127)]||_0x1e81e8[_0x5b8f12(0xfc)]||'')['trim']()['split']('\x0a')['slice'](-0x3)['join']('\x20');throw new Error(_0x5b8f12(0xf9)+_0x3dced8);}}function tmp(_0xcb4760){const _0x8d202a=a0_0x1742cb;return a0_0x47e198[_0x8d202a(0x114)](a0_0x3f4b5c['tmpdir'](),'sl_'+Date[_0x8d202a(0x107)]()+'_'+Math[_0x8d202a(0x10b)]()[_0x8d202a(0x129)](0x24)['slice'](0x2)+'_'+_0xcb4760);}function rm(_0x1c4227){const _0x1a006e=a0_0x1742cb;try{if(_0x1c4227&&a0_0x362fdf['existsSync'](_0x1c4227))a0_0x362fdf[_0x1a006e(0xf2)](_0x1c4227);}catch{}}const isWebp=_0x11ffe0=>_0x11ffe0[a0_0x1742cb(0x126)]>0xc&&_0x11ffe0[a0_0x1742cb(0x129)]('ascii',0x0,0x4)===a0_0x1742cb(0xe8)&&_0x11ffe0[a0_0x1742cb(0x129)](a0_0x1742cb(0x11a),0x8,0xc)==='WEBP';function a0_0x2570(_0x12e735,_0x46dbb4){_0x12e735=_0x12e735-0xe2;const _0x3f8026=a0_0x3f80();let _0x25707c=_0x3f8026[_0x12e735];return _0x25707c;}function isAnimatedWebp(_0x34cef8){const _0x4d6248=a0_0x1742cb;return isWebp(_0x34cef8)&&_0x34cef8[_0x4d6248(0x129)](_0x4d6248(0x11a),0xc,0x10)==='VP8X'&&(_0x34cef8[0x14]&0x2)!==0x0;}function isVideoLike(_0x2329b5){const _0x59a284=a0_0x1742cb;if(_0x2329b5[_0x59a284(0x126)]<0xc)return![];if(_0x2329b5[_0x59a284(0x129)](_0x59a284(0x11a),0x4,0x8)==='ftyp')return!![];if(_0x2329b5[0x0]===0x1a&&_0x2329b5[0x1]===0x45&&_0x2329b5[0x2]===0xdf&&_0x2329b5[0x3]===0xa3)return!![];if(_0x2329b5[_0x59a284(0x129)]('ascii',0x0,0x4)===_0x59a284(0xf4))return!![];return![];}function buildExif(_0x587062,_0x59460e,_0x2495d3,_0x44d743){const _0x571dee=a0_0x1742cb,_0x448c68={'sticker-pack-id':_0x44d743||a0_0x12147e['randomBytes'](0x10)['toString'](_0x571dee(0xea)),'sticker-pack-name':_0x587062||'','sticker-pack-publisher':_0x59460e||'','emojis':Array[_0x571dee(0x11e)](_0x2495d3)&&_0x2495d3[_0x571dee(0x126)]?_0x2495d3:['']},_0xdadcb8=Buffer['from']([0x49,0x49,0x2a,0x0,0x8,0x0,0x0,0x0,0x1,0x0,0x41,0x57,0x7,0x0,0x0,0x0,0x0,0x0,0x16,0x0,0x0,0x0]),_0x36ba89=Buffer['from'](JSON[_0x571dee(0xf0)](_0x448c68),_0x571dee(0xe7)),_0x329e10=Buffer[_0x571dee(0x108)]([_0xdadcb8,_0x36ba89]);return _0x329e10[_0x571dee(0x119)](_0x36ba89['length'],0xe,0x4),_0x329e10;}function makeChunk(_0x2ec1b4,_0x1e1626){const _0x51be6e=a0_0x1742cb,_0x570727=Buffer['alloc'](0x8);return _0x570727[_0x51be6e(0x10a)](_0x2ec1b4,0x0,0x4,_0x51be6e(0x11a)),_0x570727[_0x51be6e(0x124)](_0x1e1626['length'],0x4),Buffer[_0x51be6e(0x108)]([_0x570727,_0x1e1626,_0x1e1626[_0x51be6e(0x126)]%0x2?Buffer[_0x51be6e(0x11b)](0x1):Buffer[_0x51be6e(0x11b)](0x0)]);}function injectExif(_0x40a2f8,_0x5d1a43){const _0x2bff26=a0_0x1742cb;if(!isWebp(_0x40a2f8))throw new Error(_0x2bff26(0x117));const _0x4033fa=_0x40a2f8['subarray'](0xc),_0x1b8179=makeChunk('EXIF',_0x5d1a43);let _0x383ce8;if(_0x4033fa['toString'](_0x2bff26(0x11a),0x0,0x4)===_0x2bff26(0x118)){const _0x254f72=[];let _0x148b1f=0x0;while(_0x148b1f+0x8<=_0x4033fa[_0x2bff26(0x126)]){const _0x2ef0db=_0x4033fa['toString'](_0x2bff26(0x11a),_0x148b1f,_0x148b1f+0x4),_0x5e7e63=_0x4033fa[_0x2bff26(0xe2)](_0x148b1f+0x4),_0x52c05e=0x8+_0x5e7e63+_0x5e7e63%0x2;if(_0x2ef0db!==_0x2bff26(0x103))_0x254f72[_0x2bff26(0x12a)](Buffer[_0x2bff26(0xfe)](_0x4033fa[_0x2bff26(0x102)](_0x148b1f,Math[_0x2bff26(0xec)](_0x148b1f+_0x52c05e,_0x4033fa[_0x2bff26(0x126)]))));_0x148b1f+=_0x52c05e;}_0x254f72[0x0][0x8]|=0x8,_0x383ce8=Buffer[_0x2bff26(0x108)]([..._0x254f72,_0x1b8179]);}else{const _0x56398d=Buffer[_0x2bff26(0x11b)](0xa);_0x56398d[0x0]=0x8|0x10,_0x56398d[_0x2bff26(0x119)](0x1ff,0x4,0x3),_0x56398d['writeUIntLE'](0x1ff,0x7,0x3),_0x383ce8=Buffer[_0x2bff26(0x108)]([makeChunk('VP8X',_0x56398d),_0x4033fa,_0x1b8179]);}const _0x501f22=Buffer['concat']([Buffer['from']('RIFF'),Buffer[_0x2bff26(0x11b)](0x4),Buffer['from'](_0x2bff26(0x116)),_0x383ce8]);return _0x501f22['writeUInt32LE'](_0x501f22[_0x2bff26(0x126)]-0x8,0x4),_0x501f22;}function filterFor(_0x22b1af){const _0x4bc6e2=a0_0x1742cb;if(_0x22b1af===StickerTypes[_0x4bc6e2(0xee)]||_0x22b1af===StickerTypes[_0x4bc6e2(0x115)])return'scale=512:512:force_original_aspect_ratio=increase,crop=512:512,format=rgba';return'scale=512:512:force_original_aspect_ratio=decrease,format=rgba,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000';}async function loadInput(_0x46cea3){const _0x37bc7b=a0_0x1742cb;if(Buffer[_0x37bc7b(0xe9)](_0x46cea3))return _0x46cea3;if(typeof _0x46cea3===_0x37bc7b(0x10d)){if(/^https?:\/\//i[_0x37bc7b(0x113)](_0x46cea3)){const _0x57f1a8=await a0_0x3ac41e(_0x46cea3);if(!_0x57f1a8['ok'])throw new Error(_0x37bc7b(0xe5));return Buffer[_0x37bc7b(0xfe)](await _0x57f1a8['arrayBuffer']());}if(a0_0x362fdf['existsSync'](_0x46cea3))return a0_0x362fdf[_0x37bc7b(0x125)](_0x46cea3);}throw new Error(_0x37bc7b(0x105));}class Sticker{constructor(_0x507d99,_0x81bff6={}){const _0x467e94=a0_0x1742cb;this[_0x467e94(0x122)]=_0x507d99,this[_0x467e94(0xeb)]=_0x81bff6;}async[a0_0x1742cb(0xe6)](){const _0x1cce68=a0_0x1742cb,{pack:pack='',author:author='',type:type=StickerTypes[_0x1cce68(0x123)],categories:_0x5257b5,id:_0x124e79}=this[_0x1cce68(0xeb)],_0x322d07=Math[_0x1cce68(0xec)](0x64,Math[_0x1cce68(0x128)](0x5,Number(this['options'][_0x1cce68(0x110)])||0x32)),_0x189933=await loadInput(this[_0x1cce68(0x122)]),_0x193088=buildExif(pack,author,_0x5257b5,_0x124e79);if(isAnimatedWebp(_0x189933))return injectExif(_0x189933,_0x193088);const _0x21a030=tmp('in'),_0x989b24=tmp(_0x1cce68(0xfd));a0_0x362fdf[_0x1cce68(0x10c)](_0x21a030,_0x189933);try{const _0x229e6e=filterFor(type);let _0x960617;if(isVideoLike(_0x189933)){const _0x34e3b2=[{'fps':0xf,'q':_0x322d07,'t':0x6},{'fps':0xc,'q':Math[_0x1cce68(0x128)](0xa,_0x322d07-0xf),'t':0x5},{'fps':0xa,'q':Math[_0x1cce68(0x128)](0xa,_0x322d07-0x19),'t':0x4},{'fps':0x8,'q':0xf,'t':0x3}];for(const _0x431c89 of _0x34e3b2){rm(_0x989b24),await runFfmpeg(['-y','-i',_0x21a030,'-t',String(_0x431c89['t']),_0x1cce68(0x100),_0x1cce68(0xe4)+_0x431c89['fps']+','+_0x229e6e,'-c:v','libwebp',_0x1cce68(0x101),'0',_0x1cce68(0x109),String(_0x431c89['q']),_0x1cce68(0xef),'4',_0x1cce68(0xf1),'0','-preset',_0x1cce68(0xed),_0x1cce68(0x120),_0x989b24]),_0x960617=a0_0x362fdf[_0x1cce68(0x125)](_0x989b24);if(_0x960617[_0x1cce68(0x126)]<=MAX_ANIMATED)break;}}else await runFfmpeg(['-y','-i',_0x21a030,'-frames:v','1',_0x1cce68(0x100),_0x229e6e,'-c:v','libwebp','-lossless','0','-q:v',String(Math[_0x1cce68(0x128)](_0x322d07,0x3c)),_0x1cce68(0xef),'6',_0x989b24]),_0x960617=a0_0x362fdf[_0x1cce68(0x125)](_0x989b24);if(!_0x960617||!_0x960617[_0x1cce68(0x126)])throw new Error(_0x1cce68(0xff));return injectExif(_0x960617,_0x193088);}finally{rm(_0x21a030),rm(_0x989b24);}}}async function toPng(_0x2457bf){const _0x4de6fc=a0_0x1742cb,_0x306929=tmp('in'),_0x59ca9f=tmp(_0x4de6fc(0x111));a0_0x362fdf['writeFileSync'](_0x306929,_0x2457bf);try{return await runFfmpeg(['-y','-i',_0x306929,'-frames:v','1',_0x59ca9f]),a0_0x362fdf[_0x4de6fc(0x125)](_0x59ca9f);}finally{rm(_0x306929),rm(_0x59ca9f);}}export{Sticker,StickerTypes,toPng,ffmpegBin};
+import fs from 'fs';
+import path from 'path';
+import os from 'os';
+import crypto from 'crypto';
+import { execFile, execSync } from 'child_process';
+import { promisify } from 'util';
+import { createRequire } from 'module';
+import fetch from 'node-fetch';
+
+const require = createRequire(import.meta.url);
+const execFileAsync = promisify(execFile);
+
+const StickerTypes = { DEFAULT: 'default', FULL: 'full', CROPPED: 'crop', CIRCLE: 'circle' };
+const MAX_ANIMATED = 900 * 1024;
+
+let cachedFfmpeg = null;
+function ffmpegBin() {
+    if (cachedFfmpeg) return cachedFfmpeg;
+    const candidates = [
+        () => { try { const b = require('@ffmpeg-installer/ffmpeg').path; return b && fs.existsSync(b) ? b : null; } catch { return null; } },
+        () => { try { const b = require('ffmpeg-static'); return b && fs.existsSync(b) ? b : null; } catch { return null; } },
+        () => { try { return execSync('which ffmpeg', { encoding: 'utf8' }).trim() || null; } catch { return null; } },
+        () => '/usr/bin/ffmpeg',
+        () => '/usr/local/bin/ffmpeg'
+    ];
+    for (const c of candidates) {
+        const p = c();
+        if (p && fs.existsSync(p)) { cachedFfmpeg = p; return p; }
+    }
+    cachedFfmpeg = 'ffmpeg';
+    return cachedFfmpeg;
+}
+
+async function runFfmpeg(args) {
+    try {
+        await execFileAsync(ffmpegBin(), args, { maxBuffer: 20 * 1024 * 1024, timeout: 60000 });
+    } catch (e) {
+        const detail = String(e.stderr || e.message || '').trim().split('\n').slice(-3).join(' ');
+        throw new Error('FFmpeg failed: ' + detail);
+    }
+}
+
+function tmp(name) {
+    return path.join(os.tmpdir(), `sl_${Date.now()}_${Math.random().toString(36).slice(2)}_${name}`);
+}
+function rm(f) { try { if (f && fs.existsSync(f)) fs.unlinkSync(f); } catch {} }
+
+const isWebp = b => b.length > 12 && b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP';
+function isAnimatedWebp(b) {
+    return isWebp(b) && b.toString('ascii', 12, 16) === 'VP8X' && (b[20] & 0x02) !== 0;
+}
+function isVideoLike(b) {
+    if (b.length < 12) return false;
+    if (b.toString('ascii', 4, 8) === 'ftyp') return true;
+    if (b[0] === 0x1a && b[1] === 0x45 && b[2] === 0xdf && b[3] === 0xa3) return true;
+    if (b.toString('ascii', 0, 4) === 'GIF8') return true;
+    return false;
+}
+
+function buildExif(pack, author, categories, id) {
+    const json = {
+        'sticker-pack-id': id || crypto.randomBytes(16).toString('hex'),
+        'sticker-pack-name': pack || '',
+        'sticker-pack-publisher': author || '',
+        emojis: Array.isArray(categories) && categories.length ? categories : ['']
+    };
+    const header = Buffer.from([
+        0x49, 0x49, 0x2a, 0x00, 0x08, 0x00, 0x00, 0x00, 0x01, 0x00,
+        0x41, 0x57, 0x07, 0x00, 0x00, 0x00, 0x00, 0x00, 0x16, 0x00, 0x00, 0x00
+    ]);
+    const jsonBuf = Buffer.from(JSON.stringify(json), 'utf8');
+    const exif = Buffer.concat([header, jsonBuf]);
+    exif.writeUIntLE(jsonBuf.length, 14, 4);
+    return exif;
+}
+
+function makeChunk(fourcc, data) {
+    const h = Buffer.alloc(8);
+    h.write(fourcc, 0, 4, 'ascii');
+    h.writeUInt32LE(data.length, 4);
+    return Buffer.concat([h, data, data.length % 2 ? Buffer.alloc(1) : Buffer.alloc(0)]);
+}
+
+function injectExif(webp, exif) {
+    if (!isWebp(webp)) throw new Error('Output is not a valid WebP');
+    const body = webp.subarray(12);
+    const exifChunk = makeChunk('EXIF', exif);
+    let chunks;
+
+    if (body.toString('ascii', 0, 4) === 'VP8X') {
+        const parts = [];
+        let off = 0;
+        while (off + 8 <= body.length) {
+            const id = body.toString('ascii', off, off + 4);
+            const size = body.readUInt32LE(off + 4);
+            const total = 8 + size + (size % 2);
+            if (id !== 'EXIF') parts.push(Buffer.from(body.subarray(off, Math.min(off + total, body.length))));
+            off += total;
+        }
+        parts[0][8] |= 0x08;
+        chunks = Buffer.concat([...parts, exifChunk]);
+    } else {
+        const vp8x = Buffer.alloc(10);
+        vp8x[0] = 0x08 | 0x10;
+        vp8x.writeUIntLE(511, 4, 3);
+        vp8x.writeUIntLE(511, 7, 3);
+        chunks = Buffer.concat([makeChunk('VP8X', vp8x), body, exifChunk]);
+    }
+
+    const out = Buffer.concat([Buffer.from('RIFF'), Buffer.alloc(4), Buffer.from('WEBP'), chunks]);
+    out.writeUInt32LE(out.length - 8, 4);
+    return out;
+}
+
+function filterFor(type) {
+    if (type === StickerTypes.CROPPED || type === StickerTypes.CIRCLE) {
+        return 'scale=512:512:force_original_aspect_ratio=increase,crop=512:512,format=rgba';
+    }
+    return 'scale=512:512:force_original_aspect_ratio=decrease,format=rgba,pad=512:512:(ow-iw)/2:(oh-ih)/2:color=0x00000000';
+}
+
+async function loadInput(data) {
+    if (Buffer.isBuffer(data)) return data;
+    if (typeof data === 'string') {
+        if (/^https?:\/\//i.test(data)) {
+            const res = await fetch(data);
+            if (!res.ok) throw new Error('Could not download sticker source');
+            return Buffer.from(await res.arrayBuffer());
+        }
+        if (fs.existsSync(data)) return fs.readFileSync(data);
+    }
+    throw new Error('Unsupported sticker input');
+}
+
+class Sticker {
+    constructor(data, options = {}) {
+        this.data = data;
+        this.options = options;
+    }
+
+    async toBuffer() {
+        const { pack = '', author = '', type = StickerTypes.DEFAULT, categories, id } = this.options;
+        const quality = Math.min(100, Math.max(5, Number(this.options.quality) || 50));
+        const input = await loadInput(this.data);
+        const exif = buildExif(pack, author, categories, id);
+
+        if (isAnimatedWebp(input)) return injectExif(input, exif);
+
+        const inPath = tmp('in');
+        const outPath = tmp('out.webp');
+        fs.writeFileSync(inPath, input);
+
+        try {
+            const vf = filterFor(type);
+            let webp;
+
+            if (isVideoLike(input)) {
+                const attempts = [
+                    { fps: 15, q: quality, t: 6 },
+                    { fps: 12, q: Math.max(10, quality - 15), t: 5 },
+                    { fps: 10, q: Math.max(10, quality - 25), t: 4 },
+                    { fps: 8, q: 15, t: 3 }
+                ];
+                for (const a of attempts) {
+                    rm(outPath);
+                    await runFfmpeg([
+                        '-y', '-i', inPath, '-t', String(a.t),
+                        '-vf', `fps=${a.fps},${vf}`,
+                        '-c:v', 'libwebp', '-lossless', '0', '-q:v', String(a.q),
+                        '-compression_level', '4', '-loop', '0', '-preset', 'default', '-an',
+                        outPath
+                    ]);
+                    webp = fs.readFileSync(outPath);
+                    if (webp.length <= MAX_ANIMATED) break;
+                }
+            } else {
+                await runFfmpeg([
+                    '-y', '-i', inPath, '-frames:v', '1',
+                    '-vf', vf,
+                    '-c:v', 'libwebp', '-lossless', '0', '-q:v', String(Math.max(quality, 60)),
+                    '-compression_level', '6',
+                    outPath
+                ]);
+                webp = fs.readFileSync(outPath);
+            }
+
+            if (!webp || !webp.length) throw new Error('FFmpeg produced an empty sticker');
+            return injectExif(webp, exif);
+        } finally {
+            rm(inPath);
+            rm(outPath);
+        }
+    }
+}
+
+async function toPng(input) {
+    const inPath = tmp('in');
+    const outPath = tmp('out.png');
+    fs.writeFileSync(inPath, input);
+    try {
+        await runFfmpeg(['-y', '-i', inPath, '-frames:v', '1', outPath]);
+        return fs.readFileSync(outPath);
+    } finally {
+        rm(inPath);
+        rm(outPath);
+    }
+}
+
+export { Sticker, StickerTypes, toPng, ffmpegBin };

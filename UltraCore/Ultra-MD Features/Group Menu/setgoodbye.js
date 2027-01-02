@@ -1,1 +1,50 @@
-const a0_0x384a52=a0_0xbd03;(function(_0x1328a,_0x413e3e){const _0x5bb199=a0_0xbd03,_0x480664=_0x1328a();while(!![]){try{const _0x229a12=-parseInt(_0x5bb199(0xab))/0x1+-parseInt(_0x5bb199(0xb0))/0x2+parseInt(_0x5bb199(0xa8))/0x3+-parseInt(_0x5bb199(0xbd))/0x4*(parseInt(_0x5bb199(0xa4))/0x5)+parseInt(_0x5bb199(0xb2))/0x6*(-parseInt(_0x5bb199(0xb3))/0x7)+-parseInt(_0x5bb199(0xb5))/0x8+parseInt(_0x5bb199(0xa1))/0x9;if(_0x229a12===_0x413e3e)break;else _0x480664['push'](_0x480664['shift']());}catch(_0x55659a){_0x480664['push'](_0x480664['shift']());}}}(a0_0x1039,0xf1b5e));import{getGroupSettings,updateGroupSetting}from'../../database/config.js';function a0_0x1039(){const _0x55450a=['1166570tEmJul','setgoodbye\x20reset','Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.','Set\x20a\x20custom\x20goodbye\x20message\x20for\x20this\x20group.\x20Use\x20{user}\x20for\x20the\x20leaving\x20member\x27s\x20mention.','toLowerCase','2342790fRXTJE','trim','6PpqlHR','4884341SlpdMQ','」\x0a│\x20','3461560bfYeMk','reactKey','setgoodbye','Goodbye\x20message\x20reset\x20to\x20default.','...','length','goodbyemsg','sendMessage','3628ensGPc','chat','╭─❏\x20「\x20','slice','SETGOODBYE','32496021zmnKio','\x0a│\x20\x0a│\x20Usage:\x20','custom_goodbye','2325fOLxHq','setgoodbye\x20<message>\x0a│\x20Use\x20{user}\x20=\x20member\x20mention\x0a│\x20Use\x20{group}\x20=\x20group\x20name\x0a│\x20To\x20reset\x20to\x20default:\x20','customgoodbye','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3808665OMEDcs','Group\x20only\x20command.','setgoodbyemsg'];a0_0x1039=function(){return _0x55450a;};return a0_0x1039();}import a0_0x623890 from'../../utilities/botUtil/ownerAccess.js';function a0_0xbd03(_0x4a5fea,_0x3f5d08){_0x4a5fea=_0x4a5fea-0x9e;const _0x103918=a0_0x1039();let _0xbd0377=_0x103918[_0x4a5fea];return _0xbd0377;}import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=(_0x5eb910,_0x157c61)=>a0_0x384a52(0x9e)+_0x5eb910+a0_0x384a52(0xb4)+_0x157c61+a0_0x384a52(0xa7);export default{'name':a0_0x384a52(0xb7),'aliases':[a0_0x384a52(0xbb),a0_0x384a52(0xa6),a0_0x384a52(0xaa)],'description':a0_0x384a52(0xae),'run':async _0x2d5a8a=>{await a0_0x623890(_0x2d5a8a,async()=>{const _0x398e7f=a0_0xbd03,{client:_0x145e78,m:_0x524c35,text:_0x163bdf,prefix:_0x2bb11a,isGroup:_0xea152,isBotAdmin:_0x1b5432}=_0x2d5a8a;await _0x145e78['sendMessage'](_0x524c35[_0x398e7f(0xbe)],{'react':{'text':'⌛','key':_0x524c35[_0x398e7f(0xb6)]}});if(!_0xea152)return await _0x145e78['sendMessage'](_0x524c35[_0x398e7f(0xbe)],{'react':{'text':'❌','key':_0x524c35['reactKey']}})['catch'](()=>{}),sendInteractive(_0x145e78,_0x524c35,fmt('SETGOODBYE',_0x398e7f(0xa9)));if(!_0x1b5432)return await _0x145e78[_0x398e7f(0xbc)](_0x524c35[_0x398e7f(0xbe)],{'react':{'text':'❌','key':_0x524c35['reactKey']}})['catch'](()=>{}),sendInteractive(_0x145e78,_0x524c35,fmt(_0x398e7f(0xa0),_0x398e7f(0xad)));const _0x54fc03=await getGroupSettings(_0x524c35[_0x398e7f(0xbe)]);if(!_0x54fc03['goodbye'])return await _0x145e78[_0x398e7f(0xbc)](_0x524c35['chat'],{'react':{'text':'❌','key':_0x524c35['reactKey']}})['catch'](()=>{}),sendInteractive(_0x145e78,_0x524c35,fmt(_0x398e7f(0xa0),'Goodbye\x20is\x20OFF\x20for\x20this\x20group.\x0a│\x20Enable\x20it\x20first:\x20'+_0x2bb11a+'goodbye\x20on'));if(!_0x163bdf||_0x163bdf['trim']()===''){const _0x2485d2=_0x54fc03[_0x398e7f(0xa3)]||'';await _0x145e78[_0x398e7f(0xbc)](_0x524c35[_0x398e7f(0xbe)],{'react':{'text':'📋','key':_0x524c35['reactKey']}})['catch'](()=>{});const _0x5b326a=_0x2485d2?'Current\x20custom:\x0a│\x20'+_0x2485d2[_0x398e7f(0x9f)](0x0,0x78)+(_0x2485d2['length']>0x78?_0x398e7f(0xb9):''):'No\x20custom\x20message\x20set\x20(using\x20default).';return sendInteractive(_0x145e78,_0x524c35,fmt(_0x398e7f(0xa0),_0x5b326a+_0x398e7f(0xa2)+_0x2bb11a+_0x398e7f(0xa5)+_0x2bb11a+_0x398e7f(0xac)));}if(_0x163bdf[_0x398e7f(0xb1)]()[_0x398e7f(0xaf)]()==='reset')return await updateGroupSetting(_0x524c35[_0x398e7f(0xbe)],_0x398e7f(0xa3),''),await _0x145e78['sendMessage'](_0x524c35[_0x398e7f(0xbe)],{'react':{'text':'✅','key':_0x524c35[_0x398e7f(0xb6)]}}),sendInteractive(_0x145e78,_0x524c35,fmt(_0x398e7f(0xa0),_0x398e7f(0xb8)));return await updateGroupSetting(_0x524c35[_0x398e7f(0xbe)],'custom_goodbye',_0x163bdf[_0x398e7f(0xb1)]()),await _0x145e78[_0x398e7f(0xbc)](_0x524c35[_0x398e7f(0xbe)],{'react':{'text':'✅','key':_0x524c35[_0x398e7f(0xb6)]}}),sendInteractive(_0x145e78,_0x524c35,fmt(_0x398e7f(0xa0),'Custom\x20goodbye\x20message\x20set!\x0a│\x20\x0a│\x20Preview:\x0a│\x20'+_0x163bdf[_0x398e7f(0xb1)]()['slice'](0x0,0x78)+(_0x163bdf['trim']()[_0x398e7f(0xba)]>0x78?_0x398e7f(0xb9):'')));});}};
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+    name: 'setgoodbye',
+    aliases: ['goodbyemsg', 'customgoodbye', 'setgoodbyemsg'],
+    description: 'Set a custom goodbye message for this group. Use {user} for the leaving member\'s mention.',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, text, prefix, isGroup, isBotAdmin } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (!isGroup) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETGOODBYE", "Group only command."));
+            }
+
+            if (!isBotAdmin) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETGOODBYE", "Promote the bot to admin to execute this command."));
+            }
+
+            const gs = await getGroupSettings(m.chat);
+            if (!gs.goodbye) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETGOODBYE", `Goodbye is OFF for this group.\n│ Enable it first: ${prefix}goodbye on`));
+            }
+
+            if (!text || text.trim() === '') {
+                const current = gs.custom_goodbye || '';
+                await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+                const preview = current ? `Current custom:\n│ ${current.slice(0, 120)}${current.length > 120 ? '...' : ''}` : 'No custom message set (using default).';
+                return sendInteractive(client, m, fmt("SETGOODBYE", `${preview}\n│ \n│ Usage: ${prefix}setgoodbye <message>\n│ Use {user} = member mention\n│ Use {group} = group name\n│ To reset to default: ${prefix}setgoodbye reset`));
+            }
+
+            if (text.trim().toLowerCase() === 'reset') {
+                await updateGroupSetting(m.chat, 'custom_goodbye', '');
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("SETGOODBYE", "Goodbye message reset to default."));
+            }
+
+            await updateGroupSetting(m.chat, 'custom_goodbye', text.trim());
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, fmt("SETGOODBYE", `Custom goodbye message set!\n│ \n│ Preview:\n│ ${text.trim().slice(0, 120)}${text.trim().length > 120 ? '...' : ''}`));
+        });
+    }
+};

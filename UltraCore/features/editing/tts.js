@@ -1,1 +1,110 @@
-const a0_0x24b6ee=a0_0x241e;(function(_0x170b16,_0x38b274){const _0x415a53=a0_0x241e,_0x1a023a=_0x170b16();while(!![]){try{const _0x53693a=-parseInt(_0x415a53(0x14f))/0x1+-parseInt(_0x415a53(0x149))/0x2+parseInt(_0x415a53(0x143))/0x3+parseInt(_0x415a53(0x15c))/0x4*(parseInt(_0x415a53(0x162))/0x5)+-parseInt(_0x415a53(0x14a))/0x6+-parseInt(_0x415a53(0x163))/0x7+parseInt(_0x415a53(0x157))/0x8*(parseInt(_0x415a53(0x146))/0x9);if(_0x53693a===_0x38b274)break;else _0x1a023a['push'](_0x1a023a['shift']());}catch(_0x949e94){_0x1a023a['push'](_0x1a023a['shift']());}}}(a0_0x4a76,0xe6d27));function a0_0x241e(_0x78fcd0,_0x3c9265){_0x78fcd0=_0x78fcd0-0x13d;const _0x4a7676=a0_0x4a76();let _0x241e7c=_0x4a7676[_0x78fcd0];return _0x241e7c;}import a0_0x128293 from'google-tts-api';function a0_0x4a76(){const _0x536925=['speak','tts\x20lang:sw\x20Habari*','Convert\x20text\x20to\x20speech\x20audio.\x20Usage:\x20.tts\x20text\x20|\x20.tts\x20lang:sw\x20text','8GjdREP','Text\x20cannot\x20be\x20empty\x20after\x20removing\x20the\x20language\x20flag.','catch','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','match','4442260HpXODU','toLowerCase','No\x20text\x20provided!\x0aUsage:\x20*','slice','message','from','5YlmOht','10437378izNiIv','join','texttospeech','audio/mpeg','status','push','TTS\x20fetch\x20failed:\x20','text','tts','sendMessage','quoted','trim','*/*','2625390ICKLBf','tts2','https://translate.google.com/','27645282CGPzWv','getAllAudioUrls','length','1259166WhqiFH','6581136gyZBMd','chat','https://translate.google.com','read','╭─❏\x20「\x20TTS」\x0a│\x20','894453iGjizE','zh-CN','TTS\x20failed:\x20','reactKey','say'];a0_0x4a76=function(){return _0x536925;};return a0_0x4a76();}import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x3b0d7d=>a0_0x24b6ee(0x14e)+_0x3b0d7d+a0_0x24b6ee(0x15a),LANG_MAP={'en':'en','english':'en','sw':'sw','swahili':'sw','fr':'fr','french':'fr','de':'de','german':'de','es':'es','spanish':'es','pt':'pt','portuguese':'pt','ar':'ar','arabic':'ar','hi':'hi','hindi':'hi','zh':a0_0x24b6ee(0x150),'chinese':a0_0x24b6ee(0x150),'ja':'ja','japanese':'ja','ko':'ko','korean':'ko','ru':'ru','russian':'ru','it':'it','italian':'it'};export default{'name':a0_0x24b6ee(0x13e),'aliases':[a0_0x24b6ee(0x165),a0_0x24b6ee(0x154),'voice',a0_0x24b6ee(0x153),a0_0x24b6ee(0x14d),a0_0x24b6ee(0x144),'voiceit'],'description':a0_0x24b6ee(0x156),'run':async _0x324785=>{const _0x2b8cd7=a0_0x24b6ee,{client:_0x15e0d2,m:_0xdd97f3,args:_0x45b14d,prefix:_0x4622c1}=_0x324785;await _0x15e0d2['sendMessage'](_0xdd97f3[_0x2b8cd7(0x14b)],{'react':{'text':'⌛','key':_0xdd97f3[_0x2b8cd7(0x152)]}});let _0x4da60d=_0x45b14d[_0x2b8cd7(0x164)]('\x20')['trim']();if(!_0x4da60d&&_0xdd97f3[_0x2b8cd7(0x140)]?.[_0x2b8cd7(0x13d)])_0x4da60d=_0xdd97f3['quoted'][_0x2b8cd7(0x13d)][_0x2b8cd7(0x141)]();if(!_0x4da60d)return await _0x15e0d2[_0x2b8cd7(0x13f)](_0xdd97f3['chat'],{'react':{'text':'❌','key':_0xdd97f3[_0x2b8cd7(0x152)]}})[_0x2b8cd7(0x159)](()=>{}),sendInteractive(_0x15e0d2,_0xdd97f3,fmt(_0x2b8cd7(0x15e)+_0x4622c1+'tts\x20<text>*\x0aWith\x20language:\x20*'+_0x4622c1+_0x2b8cd7(0x155)));let _0x12509a='en';const _0x2b14ec=_0x4da60d[_0x2b8cd7(0x15b)](/^lang:(\w+)\s+/i);if(_0x2b14ec){const _0x28c03a=_0x2b14ec[0x1][_0x2b8cd7(0x15d)]();_0x12509a=LANG_MAP[_0x28c03a]||_0x28c03a,_0x4da60d=_0x4da60d[_0x2b8cd7(0x15f)](_0x2b14ec[0x0]['length'])['trim']();}if(!_0x4da60d)return await _0x15e0d2[_0x2b8cd7(0x13f)](_0xdd97f3[_0x2b8cd7(0x14b)],{'react':{'text':'❌','key':_0xdd97f3['reactKey']}})[_0x2b8cd7(0x159)](()=>{}),sendInteractive(_0x15e0d2,_0xdd97f3,fmt(_0x2b8cd7(0x158)));if(_0x4da60d[_0x2b8cd7(0x148)]>0x1f4)_0x4da60d=_0x4da60d[_0x2b8cd7(0x15f)](0x0,0x1f4);try{const _0x1fe258=a0_0x128293[_0x2b8cd7(0x147)](_0x4da60d,{'lang':_0x12509a,'slow':![],'host':_0x2b8cd7(0x14c)}),_0x2d5e16=[];for(const {url:_0x1c8edf}of _0x1fe258){const _0x43ba8a=await fetch(_0x1c8edf,{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)','Referer':_0x2b8cd7(0x145),'Accept':_0x2b8cd7(0x142)}});if(!_0x43ba8a['ok'])throw new Error(_0x2b8cd7(0x169)+_0x43ba8a[_0x2b8cd7(0x167)]);const _0x2dd34b=Buffer[_0x2b8cd7(0x161)](await _0x43ba8a['arrayBuffer']());_0x2d5e16[_0x2b8cd7(0x168)](_0x2dd34b);}const _0x531129=_0x2d5e16['length']>0x1?Buffer['concat'](_0x2d5e16):_0x2d5e16[0x0];if(!_0x531129||_0x531129[_0x2b8cd7(0x148)]<0x64)throw new Error('Empty\x20audio\x20returned\x20from\x20TTS');await _0x15e0d2[_0x2b8cd7(0x13f)](_0xdd97f3['chat'],{'react':{'text':'✅','key':_0xdd97f3[_0x2b8cd7(0x152)]}})[_0x2b8cd7(0x159)](()=>{}),await _0x15e0d2[_0x2b8cd7(0x13f)](_0xdd97f3[_0x2b8cd7(0x14b)],{'audio':_0x531129,'mimetype':_0x2b8cd7(0x166),'fileName':'tts.mp3','ptt':![]},{'quoted':_0xdd97f3});}catch(_0x13f365){return await _0x15e0d2[_0x2b8cd7(0x13f)](_0xdd97f3['chat'],{'react':{'text':'❌','key':_0xdd97f3[_0x2b8cd7(0x152)]}})[_0x2b8cd7(0x159)](()=>{}),sendInteractive(_0x15e0d2,_0xdd97f3,fmt(_0x2b8cd7(0x151)+(_0x13f365?.[_0x2b8cd7(0x160)]||String(_0x13f365))['split']('\x0a')[0x0]));}}};
+import googleTTS from 'google-tts-api';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 TTS」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const LANG_MAP = {
+    en: 'en', english: 'en',
+    sw: 'sw', swahili: 'sw',
+    fr: 'fr', french: 'fr',
+    de: 'de', german: 'de',
+    es: 'es', spanish: 'es',
+    pt: 'pt', portuguese: 'pt',
+    ar: 'ar', arabic: 'ar',
+    hi: 'hi', hindi: 'hi',
+    zh: 'zh-CN', chinese: 'zh-CN',
+    ja: 'ja', japanese: 'ja',
+    ko: 'ko', korean: 'ko',
+    ru: 'ru', russian: 'ru',
+    it: 'it', italian: 'it',
+};
+
+export default {
+    name: 'tts',
+    aliases: ['texttospeech', 'speak', 'voice', 'say', 'read', 'tts2', 'voiceit'],
+    description: 'Convert text to speech audio. Usage: .tts text | .tts lang:sw text',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let rawText = args.join(' ').trim();
+        if (!rawText && m.quoted?.text) rawText = m.quoted.text.trim();
+
+        if (!rawText) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`No text provided!\nUsage: *${prefix}tts <text>*\nWith language: *${prefix}tts lang:sw Habari*`));
+        }
+
+        let lang = 'en';
+        const langMatch = rawText.match(/^lang:(\w+)\s+/i);
+        if (langMatch) {
+            const key = langMatch[1].toLowerCase();
+            lang = LANG_MAP[key] || key;
+            rawText = rawText.slice(langMatch[0].length).trim();
+        }
+
+        if (!rawText) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Text cannot be empty after removing the language flag.'));
+        }
+
+        if (rawText.length > 500) rawText = rawText.slice(0, 500);
+
+        // Two hosts for the same google-tts-api library: translate.google.com is
+        // the existing primary (unchanged behavior on success); translate.googleapis.com
+        // is a separate, genuinely different endpoint used only if the primary fails,
+        // so a primary outage no longer takes the whole command down. Neither needs a key.
+        const HOSTS = ['https://translate.google.com', 'https://translate.googleapis.com'];
+        let audio = null;
+        let lastErr = null;
+
+        for (const host of HOSTS) {
+            try {
+                audio = await synthesizeViaGoogle(rawText, lang, host);
+                break;
+            } catch (e) {
+                lastErr = e;
+            }
+        }
+
+        if (!audio) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('TTS failed on both providers (translate.google.com, translate.googleapis.com): ' + (lastErr?.message || String(lastErr)).split('\n')[0]));
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        await client.sendMessage(m.chat, {
+            audio: audio,
+            mimetype: 'audio/mpeg',
+            fileName: 'tts.mp3',
+            ptt: false,
+        }, { quoted: m });
+    }
+};
+
+async function synthesizeViaGoogle(rawText, lang, host) {
+    const urls = googleTTS.getAllAudioUrls(rawText, { lang, slow: false, host });
+    const buffers = [];
+    for (const { url } of urls) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 15000);
+        try {
+            const res = await fetch(url, {
+                headers: {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)',
+                    'Referer': host + '/',
+                    'Accept': '*/*',
+                },
+                signal: controller.signal
+            });
+            if (!res.ok) throw new Error(`TTS fetch failed via ${host}: ${res.status}`);
+            const buf = Buffer.from(await res.arrayBuffer());
+            buffers.push(buf);
+        } finally {
+            clearTimeout(timer);
+        }
+    }
+    const audio = buffers.length > 1 ? Buffer.concat(buffers) : buffers[0];
+    if (!audio || audio.length < 100) throw new Error(`Empty audio returned from TTS via ${host}`);
+    return audio;
+}

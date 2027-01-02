@@ -1,1 +1,38 @@
-(function(_0x47e98e,_0x3f05f2){const _0x3b808b=a0_0x1e12,_0x26e38a=_0x47e98e();while(!![]){try{const _0x48f9fd=-parseInt(_0x3b808b(0x1c6))/0x1*(parseInt(_0x3b808b(0x1c3))/0x2)+-parseInt(_0x3b808b(0x1b4))/0x3*(-parseInt(_0x3b808b(0x1c7))/0x4)+-parseInt(_0x3b808b(0x1c8))/0x5*(-parseInt(_0x3b808b(0x1b6))/0x6)+-parseInt(_0x3b808b(0x1b1))/0x7+-parseInt(_0x3b808b(0x1bf))/0x8*(-parseInt(_0x3b808b(0x1be))/0x9)+parseInt(_0x3b808b(0x1b3))/0xa+-parseInt(_0x3b808b(0x1af))/0xb;if(_0x48f9fd===_0x3f05f2)break;else _0x26e38a['push'](_0x26e38a['shift']());}catch(_0x344bdd){_0x26e38a['push'](_0x26e38a['shift']());}}}(a0_0x4567,0x8648d));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1e12(_0x415a03,_0x4a2ec4){_0x415a03=_0x415a03-0x1ae;const _0x456790=a0_0x4567();let _0x1e12e7=_0x456790[_0x415a03];return _0x1e12e7;}import{searchWeb}from'../../libraries/googleImages.js';export default async _0x483d0e=>{const _0xceb1ee=a0_0x1e12,{client:_0x4f2b77,m:_0x14391c,text:_0x23c427}=_0x483d0e;await _0x4f2b77[_0xceb1ee(0x1ba)](_0x14391c[_0xceb1ee(0x1c1)],{'react':{'text':'⌛','key':_0x14391c[_0xceb1ee(0x1b8)]}});if(!_0x23c427)return await _0x4f2b77['sendMessage'](_0x14391c[_0xceb1ee(0x1c1)],{'react':{'text':'❌','key':_0x14391c['reactKey']}})[_0xceb1ee(0x1c0)](()=>{}),sendInteractive(_0x4f2b77,_0x14391c,_0xceb1ee(0x1c5));try{const _0x319920=await searchWeb(_0x23c427,0x5);let _0x443c67='';_0x443c67+=_0xceb1ee(0x1c4),_0x443c67+=_0xceb1ee(0x1b7)+_0x23c427+'\x0a';for(let _0x9bedda=0x0;_0x9bedda<_0x319920[_0xceb1ee(0x1bd)];_0x9bedda++){_0x443c67+=_0xceb1ee(0x1b9)+(_0x9bedda+0x1)+'\x0a',_0x443c67+='│\x20🪧\x20Title:\x20'+_0x319920[_0x9bedda][_0xceb1ee(0x1ae)]+'\x0a',_0x443c67+=_0xceb1ee(0x1bb)+(_0x319920[_0x9bedda]['snippet']||'-')+'\x0a',_0x443c67+='│\x20🌐\x20Link:\x20'+_0x319920[_0x9bedda][_0xceb1ee(0x1bc)]+'\x0a';}_0x443c67+=_0xceb1ee(0x1b5),await _0x4f2b77[_0xceb1ee(0x1ba)](_0x14391c[_0xceb1ee(0x1c1)],{'react':{'text':'✅','key':_0x14391c[_0xceb1ee(0x1b8)]}})[_0xceb1ee(0x1c0)](()=>{}),sendInteractive(_0x4f2b77,_0x14391c,_0x443c67);}catch(_0x308689){await _0x4f2b77['sendMessage'](_0x14391c[_0xceb1ee(0x1c1)],{'react':{'text':'❌','key':_0x14391c[_0xceb1ee(0x1b8)]}})[_0xceb1ee(0x1c0)](()=>{}),sendInteractive(_0x4f2b77,_0x14391c,_0xceb1ee(0x1c2)+_0x308689[_0xceb1ee(0x1b2)]+_0xceb1ee(0x1b0));}};function a0_0x4567(){const _0x4bd2bd=['╭─❏\x20「\x20GOOGLE\x20SEARCH\x20」\x0a','╭─❏\x20「\x20USAGE\x20」\x0a│\x20🚫\x20Please\x20provide\x20a\x20search\x20term!\x0a│\x20Example:\x20.google\x20What\x20is\x20treason\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','511NYRviU','19420eEWIji','55pwFNSv','title','4658808AoLpex','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2126894ROmTBb','message','9923290kvNrdc','285LaKHde','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','270420bWEaao','│\x20🔍\x20Search\x20Term:\x20','reactKey','│\x20Result\x20','sendMessage','│\x20📝\x20Description:\x20','link','length','90OoxSOp','151288TflmKZ','catch','chat','╭─❏\x20「\x20ERROR\x20」\x0a│\x20❌\x20An\x20error\x20occurred:\x20','3370rAUvJI'];a0_0x4567=function(){return _0x4bd2bd;};return a0_0x4567();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { searchWeb } from '../../libraries/googleImages.js';
+
+export default async (context) => {
+  const { client, m, text } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m,
+      `╭─❏ 「 USAGE 」\n│ 🚫 Please provide a search term!\n│ Example: .google What is treason\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+    );
+  }
+
+  try {
+    const items = await searchWeb(text, 5);
+
+    let tex = "";
+    tex += "╭─❏ 「 GOOGLE SEARCH 」\n";
+    tex += "│ 🔍 Search Term: " + text + "\n";
+
+    for (let i = 0; i < items.length; i++) {
+      tex += "│ Result " + (i + 1) + "\n";
+      tex += "│ 🪧 Title: " + items[i].title + "\n";
+      tex += "│ 📝 Description: " + (items[i].snippet || '-') + "\n";
+      tex += "│ 🌐 Link: " + items[i].link + "\n";
+    }
+    tex += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, tex);
+  } catch (e) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m,
+      `╭─❏ 「 ERROR 」\n│ ❌ An error occurred: ${e.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+    );
+  }
+};

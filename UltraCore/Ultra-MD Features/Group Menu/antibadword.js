@@ -1,1 +1,92 @@
-const a0_0x4bcbe9=a0_0x1c2f;function a0_0x1ea3(){const _0x42f6cd=['Anti-Bad\x20Word\x20set\x20to\x20*KICK\x20🚫*\x0a│\x20Bad\x20words\x20=\x20Instant\x20kick.\x20No\x20second\x20chances.','disable','Toggle\x20anti-bad-word\x20protection.\x20Usage:\x20.antibadword\x20warn|kick|delete|off','644gKPClZ','join','OFF\x20❌','Removed\x20*','14110rxCreq','97379vCYtlI','chat','\x20<word>','length','18tyteyS','off','Anti-Bad\x20Word\x20*DISABLED\x20❌*\x0a│\x20Bad\x20words\x20are\x20now\x20allowed\x20in\x20this\x20group.','*.\x20Pay\x20attention.','*\x0a│\x20\x0a│\x20Detects\x20a\x20preset\x20list\x20of\x20bad\x20words\x20plus\x0a│\x20any\x20words\x20your\x20group\x20has\x20added.\x0a│\x20\x0a│\x20Usage:\x0a│\x20*','stop','6OCOfyn','removebadword\x20<word>*\x20→\x20remove\x20a\x20custom\x20bad\x20word\x0a│\x20*','kick','*\x20warns\x20they\x27re\x20auto-kicked.','includes','removebadword','863331WGnPyJ','antibadword\x20kick*\x20\x20\x20→\x20delete\x20+\x20instant\x20kick\x0a│\x20*','1480730mXXqEX','endsWith','1583040WkDcUg','false','antibadword\x20warn*\x20\x20\x20→\x20warn\x20first,\x20kick\x20on\x20repeat\x0a│\x20*','nobadword','╭─❏\x20「\x20ANTIBADWORD」\x0a│\x20','*\x20from\x20this\x20group\x27s\x20bad\x20word\x20list.','Custom\x20bad\x20words:\x0a│\x20','3139038YZVAZj','WARN\x20⚠️','enabled','*\x20to\x20this\x20group\x27s\x20bad\x20word\x20list.','warn','toUpperCase','No\x20custom\x20bad\x20words\x20added\x20yet.','antiswear','delete','2395266BMADXS','activate','add','Invalid\x20option:\x20*','antibadword','trim','catch','Usage:\x20','disabled','This\x20command\x20is\x20for\x20groups\x20only.','antibadword\x20off*\x20\x20\x20\x20→\x20disable\x0a│\x20\x0a│\x20*','Status:\x20*','sendMessage','@g.us','reactKey','Added\x20*','\x0a│\x20','toLowerCase'];a0_0x1ea3=function(){return _0x42f6cd;};return a0_0x1ea3();}(function(_0x15f852,_0x25756f){const _0x2e2aed=a0_0x1c2f,_0x4dcda4=_0x15f852();while(!![]){try{const _0x2c3d36=parseInt(_0x2e2aed(0x1a7))/0x1*(-parseInt(_0x2e2aed(0x173))/0x2)+parseInt(_0x2e2aed(0x179))/0x3+-parseInt(_0x2e2aed(0x1a2))/0x4*(-parseInt(_0x2e2aed(0x1a6))/0x5)+-parseInt(_0x2e2aed(0x18d))/0x6+parseInt(_0x2e2aed(0x184))/0x7+parseInt(_0x2e2aed(0x17d))/0x8*(-parseInt(_0x2e2aed(0x16d))/0x9)+parseInt(_0x2e2aed(0x17b))/0xa;if(_0x2c3d36===_0x25756f)break;else _0x4dcda4['push'](_0x4dcda4['shift']());}catch(_0x2cf4c9){_0x4dcda4['push'](_0x4dcda4['shift']());}}}(a0_0x1ea3,0x3d67e));function a0_0x1c2f(_0x45ee4d,_0x2272ef){_0x45ee4d=_0x45ee4d-0x16d;const _0x1ea3f6=a0_0x1ea3();let _0x1c2fb3=_0x1ea3f6[_0x45ee4d];return _0x1c2fb3;}import{getGroupSettings,updateGroupSetting,getGroupSettingsFresh,getWarnLimit,getBadWords,addBadWord,removeBadWord}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x5aa28d=>a0_0x4bcbe9(0x181)+_0x5aa28d+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',validModes=[a0_0x4bcbe9(0x16e),a0_0x4bcbe9(0x188),'kick',a0_0x4bcbe9(0x18c)];export default{'name':a0_0x4bcbe9(0x191),'aliases':['badword',a0_0x4bcbe9(0x180),a0_0x4bcbe9(0x18b),'antiprofanity'],'description':a0_0x4bcbe9(0x1a1),'run':async _0x1b20b7=>{const _0x18fee2=a0_0x4bcbe9,{client:_0x44c43a,m:_0x31bdc6,args:_0x5697df,prefix:_0x26dc1d}=_0x1b20b7;if(!_0x31bdc6[_0x18fee2(0x1a8)]?.[_0x18fee2(0x17c)]('@g.us'))return sendInteractive(_0x44c43a,_0x31bdc6,fmt(_0x18fee2(0x196)));await _0x44c43a['sendMessage'](_0x31bdc6['chat'],{'react':{'text':'⌛','key':_0x31bdc6[_0x18fee2(0x19b)]}});const _0x32fdcd=(_0x5697df[0x0]||'')[_0x18fee2(0x19e)](),_0x273eda=await getGroupSettings(_0x31bdc6[_0x18fee2(0x1a8)]),_0x4f85cc=_0x273eda?.[_0x18fee2(0x191)]||_0x18fee2(0x16e),_0x430091=_0x32fdcd==='on'||_0x32fdcd==='enable'||_0x32fdcd===_0x18fee2(0x186)||_0x32fdcd===_0x18fee2(0x18e)?'warn':_0x32fdcd===_0x18fee2(0x1a0)||_0x32fdcd===_0x18fee2(0x195)||_0x32fdcd==='deactivate'||_0x32fdcd===_0x18fee2(0x17e)||_0x32fdcd==='0'||_0x32fdcd==='no'||_0x32fdcd===_0x18fee2(0x172)?_0x18fee2(0x16e):_0x32fdcd;if(!_0x430091){const _0x15f36f=_0x4f85cc==='warn'?_0x18fee2(0x185):_0x4f85cc==='kick'?'KICK\x20🚫':_0x4f85cc===_0x18fee2(0x18c)?'DELETE\x20🗑️':_0x18fee2(0x1a4);return await _0x44c43a['sendMessage'](_0x31bdc6[_0x18fee2(0x1a8)],{'react':{'text':'📋','key':_0x31bdc6[_0x18fee2(0x19b)]}})[_0x18fee2(0x193)](()=>{}),sendInteractive(_0x44c43a,_0x31bdc6,fmt(_0x18fee2(0x198)+_0x15f36f+_0x18fee2(0x171)+_0x26dc1d+_0x18fee2(0x17f)+_0x26dc1d+_0x18fee2(0x17a)+_0x26dc1d+'antibadword\x20delete*\x20→\x20delete\x20only,\x20no\x20punishment\x0a│\x20*'+_0x26dc1d+_0x18fee2(0x197)+_0x26dc1d+'addbadword\x20<word>*\x20→\x20add\x20a\x20custom\x20bad\x20word\x0a│\x20*'+_0x26dc1d+_0x18fee2(0x174)+_0x26dc1d+'badwordlist*\x20→\x20show\x20custom\x20bad\x20words'));}if(!validModes[_0x18fee2(0x177)](_0x430091))return await _0x44c43a['sendMessage'](_0x31bdc6[_0x18fee2(0x1a8)],{'react':{'text':'❌','key':_0x31bdc6[_0x18fee2(0x19b)]}})['catch'](()=>{}),sendInteractive(_0x44c43a,_0x31bdc6,fmt(_0x18fee2(0x190)+_0x32fdcd+'*\x0a│\x20Use:\x20*warn*,\x20*kick*,\x20*delete*,\x20or\x20*off*'));if(_0x4f85cc===_0x430091)return await _0x44c43a['sendMessage'](_0x31bdc6[_0x18fee2(0x1a8)],{'react':{'text':'⚠️','key':_0x31bdc6[_0x18fee2(0x19b)]}})['catch'](()=>{}),sendInteractive(_0x44c43a,_0x31bdc6,fmt('Antibadword\x20is\x20already\x20*'+_0x430091[_0x18fee2(0x189)]()+_0x18fee2(0x170)));await updateGroupSetting(_0x31bdc6[_0x18fee2(0x1a8)],'antibadword',_0x430091),await getGroupSettingsFresh(_0x31bdc6['chat']),await _0x44c43a['sendMessage'](_0x31bdc6[_0x18fee2(0x1a8)],{'react':{'text':'✅','key':_0x31bdc6[_0x18fee2(0x19b)]}})[_0x18fee2(0x193)](()=>{});const _0x16727b=await getWarnLimit(_0x31bdc6[_0x18fee2(0x1a8)]),_0x5649c5=_0x430091==='off'?_0x18fee2(0x16f):_0x430091===_0x18fee2(0x188)?'Anti-Bad\x20Word\x20set\x20to\x20*WARN\x20⚠️*\x0a│\x20Message\x20deleted\x20+\x20sender\x20warned.\x0a│\x20At\x20*'+_0x16727b+_0x18fee2(0x176):_0x430091===_0x18fee2(0x175)?_0x18fee2(0x19f):'Anti-Bad\x20Word\x20set\x20to\x20*DELETE\x20🗑️*\x0a│\x20Message\x20deleted,\x20no\x20warning\x20or\x20kick.';return sendInteractive(_0x44c43a,_0x31bdc6,fmt(_0x5649c5));}};export const badwordManage=async(_0x524e98,_0xfa8b4f)=>{const _0xdfc49=a0_0x4bcbe9,{client:_0x461c63,m:_0x30234b,args:_0x405722,prefix:_0x58cba5}=_0x524e98;if(!_0x30234b[_0xdfc49(0x1a8)]?.[_0xdfc49(0x17c)](_0xdfc49(0x19a)))return sendInteractive(_0x461c63,_0x30234b,fmt('This\x20command\x20is\x20for\x20groups\x20only.'));await _0x461c63['sendMessage'](_0x30234b['chat'],{'react':{'text':'⌛','key':_0x30234b[_0xdfc49(0x19b)]}});if(_0xfa8b4f==='list'){const _0x22d85e=await getBadWords(_0x30234b[_0xdfc49(0x1a8)]);await _0x461c63[_0xdfc49(0x199)](_0x30234b[_0xdfc49(0x1a8)],{'react':{'text':'📋','key':_0x30234b['reactKey']}})[_0xdfc49(0x193)](()=>{});if(!_0x22d85e[_0xdfc49(0x1aa)])return sendInteractive(_0x461c63,_0x30234b,fmt(_0xdfc49(0x18a)));return sendInteractive(_0x461c63,_0x30234b,fmt(_0xdfc49(0x183)+_0x22d85e[_0xdfc49(0x1a3)](_0xdfc49(0x19d))));}const _0x435d6a=_0x405722['join']('\x20')[_0xdfc49(0x19e)]()[_0xdfc49(0x192)]();if(!_0x435d6a)return await _0x461c63['sendMessage'](_0x30234b[_0xdfc49(0x1a8)],{'react':{'text':'❌','key':_0x30234b[_0xdfc49(0x19b)]}})[_0xdfc49(0x193)](()=>{}),sendInteractive(_0x461c63,_0x30234b,fmt(_0xdfc49(0x194)+_0x58cba5+(_0xfa8b4f===_0xdfc49(0x18f)?'addbadword':_0xdfc49(0x178))+_0xdfc49(0x1a9)));if(_0xfa8b4f===_0xdfc49(0x18f))return await addBadWord(_0x30234b['chat'],_0x435d6a),await _0x461c63[_0xdfc49(0x199)](_0x30234b[_0xdfc49(0x1a8)],{'react':{'text':'✅','key':_0x30234b[_0xdfc49(0x19b)]}})[_0xdfc49(0x193)](()=>{}),sendInteractive(_0x461c63,_0x30234b,fmt(_0xdfc49(0x19c)+_0x435d6a+_0xdfc49(0x187)));return await removeBadWord(_0x30234b[_0xdfc49(0x1a8)],_0x435d6a),await _0x461c63[_0xdfc49(0x199)](_0x30234b[_0xdfc49(0x1a8)],{'react':{'text':'✅','key':_0x30234b['reactKey']}})[_0xdfc49(0x193)](()=>{}),sendInteractive(_0x461c63,_0x30234b,fmt(_0xdfc49(0x1a5)+_0x435d6a+_0xdfc49(0x182)));};
+import { getGroupSettings, updateGroupSetting, getGroupSettingsFresh, getWarnLimit, getBadWords, addBadWord, removeBadWord } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 ANTIBADWORD」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const validModes = ['off', 'warn', 'kick', 'delete'];
+
+export default {
+    name: 'antibadword',
+    aliases: ['badword', 'nobadword', 'antiswear', 'antiprofanity'],
+    description: 'Toggle anti-bad-word protection. Usage: .antibadword warn|kick|delete|off',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        if (!m.chat?.endsWith('@g.us')) {
+            return sendInteractive(client, m, fmt('This command is for groups only.'));
+        }
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const val = (args[0] || '').toLowerCase();
+        const gs = await getGroupSettings(m.chat);
+        const current = gs?.antibadword || 'off';
+
+        const normalised =
+            val === 'on' || val === 'enable' || val === 'enabled' || val === 'activate' ? 'warn' :
+            val === 'disable' || val === 'disabled' || val === 'deactivate' || val === 'false' || val === '0' || val === 'no' || val === 'stop' ? 'off' :
+            val;
+
+        if (!normalised) {
+            const modeLabel =
+                current === 'warn'   ? 'WARN ⚠️'   :
+                current === 'kick'   ? 'KICK 🚫'   :
+                current === 'delete' ? 'DELETE 🗑️' : 'OFF ❌';
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(
+                `Status: *${modeLabel}*\n│ \n│ Detects a preset list of bad words plus\n│ any words your group has added.\n│ \n│ Usage:\n│ *${prefix}antibadword warn*   → warn first, kick on repeat\n│ *${prefix}antibadword kick*   → delete + instant kick\n│ *${prefix}antibadword delete* → delete only, no punishment\n│ *${prefix}antibadword off*    → disable\n│ \n│ *${prefix}addbadword <word>* → add a custom bad word\n│ *${prefix}removebadword <word>* → remove a custom bad word\n│ *${prefix}badwordlist* → show custom bad words`
+            ));
+        }
+
+        if (!validModes.includes(normalised)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Invalid option: *${val}*\n│ Use: *warn*, *kick*, *delete*, or *off*`));
+        }
+
+        if (current === normalised) {
+            await client.sendMessage(m.chat, { react: { text: '⚠️', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Antibadword is already *${normalised.toUpperCase()}*. Pay attention.`));
+        }
+
+        await updateGroupSetting(m.chat, 'antibadword', normalised);
+        await getGroupSettingsFresh(m.chat);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+
+        const warnLimit = await getWarnLimit(m.chat);
+        const desc =
+            normalised === 'off'    ? 'Anti-Bad Word *DISABLED ❌*\n│ Bad words are now allowed in this group.' :
+            normalised === 'warn'   ? `Anti-Bad Word set to *WARN ⚠️*\n│ Message deleted + sender warned.\n│ At *${warnLimit}* warns they're auto-kicked.` :
+            normalised === 'kick'   ? 'Anti-Bad Word set to *KICK 🚫*\n│ Bad words = Instant kick. No second chances.' :
+                                     'Anti-Bad Word set to *DELETE 🗑️*\n│ Message deleted, no warning or kick.';
+        return sendInteractive(client, m, fmt(desc));
+    }
+};
+
+export const badwordManage = async (context, action) => {
+    const { client, m, args, prefix } = context;
+    if (!m.chat?.endsWith('@g.us')) {
+        return sendInteractive(client, m, fmt('This command is for groups only.'));
+    }
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    if (action === 'list') {
+        const words = await getBadWords(m.chat);
+        await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+        if (!words.length) return sendInteractive(client, m, fmt('No custom bad words added yet.'));
+        return sendInteractive(client, m, fmt(`Custom bad words:\n│ ${words.join('\n│ ')}`));
+    }
+
+    const word = args.join(' ').toLowerCase().trim();
+    if (!word) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(`Usage: ${prefix}${action === 'add' ? 'addbadword' : 'removebadword'} <word>`));
+    }
+
+    if (action === 'add') {
+        await addBadWord(m.chat, word);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(`Added *${word}* to this group's bad word list.`));
+    }
+
+    await removeBadWord(m.chat, word);
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Removed *${word}* from this group's bad word list.`));
+};

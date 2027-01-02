@@ -1,1 +1,9 @@
-const a0_0x990a0e=a0_0x4b04;(function(_0x38f389,_0x25e0a5){const _0x5d5e17=a0_0x4b04,_0x15d5de=_0x38f389();while(!![]){try{const _0x313f52=parseInt(_0x5d5e17(0xb1))/0x1+parseInt(_0x5d5e17(0xb0))/0x2*(parseInt(_0x5d5e17(0xa7))/0x3)+parseInt(_0x5d5e17(0xad))/0x4*(parseInt(_0x5d5e17(0xab))/0x5)+-parseInt(_0x5d5e17(0xa5))/0x6*(-parseInt(_0x5d5e17(0xb2))/0x7)+-parseInt(_0x5d5e17(0xac))/0x8+parseInt(_0x5d5e17(0xb4))/0x9+parseInt(_0x5d5e17(0xae))/0xa*(-parseInt(_0x5d5e17(0xb3))/0xb);if(_0x313f52===_0x25e0a5)break;else _0x15d5de['push'](_0x15d5de['shift']());}catch(_0x509b3b){_0x15d5de['push'](_0x15d5de['shift']());}}}(a0_0x521b,0x4ec24));function a0_0x4b04(_0x5a4c1e,_0x4ce380){_0x5a4c1e=_0x5a4c1e-0xa5;const _0x521bb5=a0_0x521b();let _0x4b046a=_0x521bb5[_0x5a4c1e];return _0x4b046a;}import*as a0_0x5bba3e from'../../features/general/fancy.js';function a0_0x521b(){const _0x2211a9=['7CyFPqj','11616iCrjyU','1136259dOGIHY','896466AsoLjs','isArray','543ApVmVb','object','map','default','5aCwmXm','3249680rMJdHX','2479316eDTCFj','7100togGOZ','General\x20Menu','156sCxzHL','568957EdzkvV'];a0_0x521b=function(){return _0x2211a9;};return a0_0x521b();}const sourcePlugin=a0_0x5bba3e[a0_0x990a0e(0xaa)]??a0_0x5bba3e,legacyCategory=a0_0x990a0e(0xaf),wrappedPlugin=Array[a0_0x990a0e(0xa6)](sourcePlugin)?sourcePlugin[a0_0x990a0e(0xa9)](_0x2b6ac8=>_0x2b6ac8&&typeof _0x2b6ac8===a0_0x990a0e(0xa8)?{..._0x2b6ac8,'__legacyCategory':legacyCategory}:_0x2b6ac8):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/general/fancy.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "General Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

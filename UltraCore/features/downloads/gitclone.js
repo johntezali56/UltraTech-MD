@@ -1,1 +1,31 @@
-function a0_0x1cb3(_0x1064b7,_0x1db56d){_0x1064b7=_0x1064b7-0x115;const _0xcf4491=a0_0xcf44();let _0x1cb334=_0xcf4491[_0x1064b7];return _0x1cb334;}(function(_0x5bb6ec,_0x2ef970){const _0x208f1e=a0_0x1cb3,_0x3d8358=_0x5bb6ec();while(!![]){try{const _0x27fbf2=parseInt(_0x208f1e(0x129))/0x1*(-parseInt(_0x208f1e(0x122))/0x2)+-parseInt(_0x208f1e(0x123))/0x3*(-parseInt(_0x208f1e(0x127))/0x4)+-parseInt(_0x208f1e(0x126))/0x5*(-parseInt(_0x208f1e(0x121))/0x6)+-parseInt(_0x208f1e(0x11a))/0x7+-parseInt(_0x208f1e(0x118))/0x8+-parseInt(_0x208f1e(0x11b))/0x9+parseInt(_0x208f1e(0x128))/0xa;if(_0x27fbf2===_0x2ef970)break;else _0x3d8358['push'](_0x3d8358['shift']());}catch(_0x47b543){_0x3d8358['push'](_0x3d8358['shift']());}}}(a0_0xcf44,0x1ee10));function a0_0xcf44(){const _0x5b5b41=['356916VQbNHC','1871577ooCYky','╭─❏\x20「\x20GITCLONE\x20」\x0a│\x20Where\x27s\x20the\x20link,\x20you\x20forgetful\x20moron?\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','reactKey','replace','catch','483876nhLOQV','2IzXZIe','3rWowog','.zip','match','10RzbRuW','654056WnxUfz','5040440UfxCJh','220055mKpdzw','https://api.github.com/repos/','get','content-disposition','1786992mvQShu','sendMessage'];a0_0xcf44=function(){return _0x5b5b41;};return a0_0xcf44();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x34e02d=>{const _0x4dba28=a0_0x1cb3,{client:_0x2c7a68,m:_0x532461,text:_0x17b894}=_0x34e02d;await _0x2c7a68[_0x4dba28(0x119)](_0x532461['chat'],{'react':{'text':'⌛','key':_0x532461[_0x4dba28(0x11e)]}});if(!_0x17b894)return await _0x2c7a68['sendMessage'](_0x532461[_0x4dba28(0x11d)],{'react':{'text':'❌','key':_0x532461[_0x4dba28(0x11e)]}})[_0x4dba28(0x120)](()=>{}),sendInteractive(_0x2c7a68,_0x532461,_0x4dba28(0x11c));if(!_0x17b894['includes']('github.com'))return sendInteractive(_0x2c7a68,_0x532461,'╭─❏\x20「\x20GITCLONE\x20」\x0a│\x20Is\x20that\x20even\x20a\x20GitHub\x20repo\x20link?!\x20Think\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await _0x2c7a68['sendMessage'](_0x532461[_0x4dba28(0x11d)],{'react':{'text':'⌛','key':_0x532461['reactKey']}});try{let _0x5df096=/(?:https|git)(?::\/\/|@)github\.com[\/:]([^\/:]+)\/(.+)/i,[,_0x232dbc,_0x27ff41]=_0x17b894[_0x4dba28(0x125)](_0x5df096)||[];_0x27ff41=_0x27ff41[_0x4dba28(0x11f)](/.git$/,'');let _0x37e737=_0x4dba28(0x115)+_0x232dbc+'/'+_0x27ff41+'/zipball',_0x2e19f5=(await fetch(_0x37e737,{'method':'HEAD'}))['headers'][_0x4dba28(0x116)](_0x4dba28(0x117))['match'](/attachment; filename=(.*)/)[0x1];await _0x2c7a68['sendMessage'](_0x532461[_0x4dba28(0x11d)],{'document':{'url':_0x37e737},'fileName':_0x2e19f5+_0x4dba28(0x124),'mimetype':'application/zip'}),await _0x2c7a68[_0x4dba28(0x119)](_0x532461[_0x4dba28(0x11d)],{'react':{'text':'✅','key':_0x532461[_0x4dba28(0x11e)]}});}catch(_0x268a1e){await _0x2c7a68['sendMessage'](_0x532461['chat'],{'react':{'text':'❌','key':_0x532461[_0x4dba28(0x11e)]}}),sendInteractive(_0x2c7a68,_0x532461,'╭─❏\x20「\x20ERROR\x20」\x0a│\x20Git\x20clone\x20failed.\x20Skill\x20issue.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+export default async (context) => {
+
+  const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+  if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 GITCLONE 」
+│ Where's the link, you forgetful moron?\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+  }
+  if (!text.includes('github.com')) return sendInteractive(client, m, `╭─❏ 「 GITCLONE 」
+│ Is that even a GitHub repo link?! Think again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+  try {
+      let regex1 = /(?:https|git)(?::\/\/|@)github\.com[\/:]([^\/:]+)\/(.+)/i
+      let [, user3, repo] = text.match(regex1) || []
+      repo = repo.replace(/.git$/, '')
+      let url = `https://api.github.com/repos/${user3}/${repo}/zipball`
+      let filename = (await fetch(url, {method: 'HEAD'})).headers.get('content-disposition').match(/attachment; filename=(.*)/)[1]
+      await client.sendMessage(m.chat, { document: { url: url }, fileName: filename+'.zip', mimetype: 'application/zip' })
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+  } catch (err) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+      sendInteractive(client, m, `╭─❏ 「 ERROR 」
+│ Git clone failed. Skill issue.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+  }
+
+  }

@@ -1,1 +1,36 @@
-const a0_0x220e50=a0_0x27c9;(function(_0x5d2408,_0x1e5aa2){const _0x2770a8=a0_0x27c9,_0x2c7251=_0x5d2408();while(!![]){try{const _0x5204de=parseInt(_0x2770a8(0x9b))/0x1*(parseInt(_0x2770a8(0x90))/0x2)+-parseInt(_0x2770a8(0x8b))/0x3*(-parseInt(_0x2770a8(0x8f))/0x4)+parseInt(_0x2770a8(0x93))/0x5*(parseInt(_0x2770a8(0x9f))/0x6)+-parseInt(_0x2770a8(0x99))/0x7+-parseInt(_0x2770a8(0x9d))/0x8+-parseInt(_0x2770a8(0x91))/0x9*(-parseInt(_0x2770a8(0x9c))/0xa)+-parseInt(_0x2770a8(0x8d))/0xb;if(_0x5204de===_0x1e5aa2)break;else _0x2c7251['push'](_0x2c7251['shift']());}catch(_0x135cb9){_0x2c7251['push'](_0x2c7251['shift']());}}}(a0_0x1d16,0xb07a4));import{fileURLToPath}from'url';import{dirname}from'path';function a0_0x27c9(_0x59a4d8,_0x53428e){_0x59a4d8=_0x59a4d8-0x8b;const _0x1d1641=a0_0x1d16();let _0x27c973=_0x1d1641[_0x59a4d8];return _0x27c973;}const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import{getSettings}from'../../database/config.js';function a0_0x1d16(){const _0x2cc702=['join','animmenu','key','2315593hmYnAr','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','327788ASlkis','12770qCrkEL','11331208osoUtq','╭─❏\x20「\x20ANIMEMENU」\x0a','4434MlWHmn','reactKey','find','Anime\x20Menu','16206UjbofS','animemenu','22824362OsooLZ','catch','832RsjTjc','4cFxtIz','9873CkKowi','chat','9235cIHGUj','commands','split'];a0_0x1d16=function(){return _0x2cc702;};return a0_0x1d16();}import{getCommandCategories,formatCommandList}from'../../libraries/menuCommands.js';export default{'name':a0_0x220e50(0x8c),'aliases':[a0_0x220e50(0x97),'animelist'],'description':'Displays\x20the\x20Anime\x20commands\x20menu','run':async _0xe16d7b=>{const _0x521cbf=a0_0x220e50,{client:_0x49f926,m:_0x45550b,pict:_0x42e303,prefix:_0x8b0657}=_0xe16d7b;await _0x49f926['sendMessage'](_0x45550b['chat'],{'react':{'text':'⌛','key':_0x45550b[_0x521cbf(0xa0)]}});const _0x15fbf1=_0x1d5578=>{const _0x420931=_0x521cbf,_0x54268f={'a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return _0x1d5578['toLowerCase']()[_0x420931(0x95)]('')['map'](_0x4b17a4=>_0x54268f[_0x4b17a4]||_0x4b17a4)[_0x420931(0x96)]('');},{categories:_0x3db0a2}=await getCommandCategories(),_0x466317=_0x3db0a2[_0x521cbf(0xa1)](_0x222751=>_0x222751[_0x521cbf(0x98)]===_0x521cbf(0xa2))?.[_0x521cbf(0x94)]||[];let _0x4bbd85=_0x521cbf(0x9e);_0x4bbd85+=await formatCommandList(_0x466317)+'\x0a',_0x4bbd85+=_0x521cbf(0x9a),await _0x49f926['sendMessage'](_0x45550b[_0x521cbf(0x92)],{'react':{'text':'⌛','key':_0x45550b[_0x521cbf(0xa0)]}}),await _0x49f926['sendMessage'](_0x45550b[_0x521cbf(0x92)],{'text':_0x4bbd85}),await _0x49f926['sendMessage'](_0x45550b[_0x521cbf(0x92)],{'react':{'text':'✅','key':_0x45550b['reactKey']}})[_0x521cbf(0x8e)](()=>{});}};
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { getSettings } from '../../database/config.js';
+import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+
+export default {
+    name: 'animemenu',
+    aliases: ['animmenu', 'animelist'],
+    description: 'Displays the Anime commands menu',
+    run: async (context) => {
+        const { client, m, pict, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const toFancyFont = (text) => {
+            const fonts = {
+                'a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢',
+                'n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'
+            };
+            return text.toLowerCase().split('').map(c => fonts[c] || c).join('');
+        };
+
+        const { categories } = await getCommandCategories();
+        const commandFiles = categories.find(category => category.key === 'Anime Menu')?.commands || [];
+
+        let menuText = `╭─❏ 「 ANIMEMENU」
+`;
+        menuText += (await formatCommandList(commandFiles)) + '\n';
+        menuText += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                await client.sendMessage(m.chat, { text: menuText });
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    }
+};

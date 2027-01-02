@@ -1,1 +1,9 @@
-const a0_0x38e356=a0_0x5983;function a0_0x5983(_0x56972f,_0x36c422){_0x56972f=_0x56972f-0x163;const _0x27b6fd=a0_0x27b6();let _0x5983b9=_0x27b6fd[_0x56972f];return _0x5983b9;}(function(_0x33da15,_0x2a8b0d){const _0x15d747=a0_0x5983,_0x5084f0=_0x33da15();while(!![]){try{const _0x278d59=parseInt(_0x15d747(0x16c))/0x1*(-parseInt(_0x15d747(0x16e))/0x2)+-parseInt(_0x15d747(0x170))/0x3*(-parseInt(_0x15d747(0x169))/0x4)+-parseInt(_0x15d747(0x163))/0x5*(-parseInt(_0x15d747(0x168))/0x6)+parseInt(_0x15d747(0x164))/0x7+-parseInt(_0x15d747(0x166))/0x8*(-parseInt(_0x15d747(0x16b))/0x9)+parseInt(_0x15d747(0x16a))/0xa+-parseInt(_0x15d747(0x167))/0xb;if(_0x278d59===_0x2a8b0d)break;else _0x5084f0['push'](_0x5084f0['shift']());}catch(_0x420876){_0x5084f0['push'](_0x5084f0['shift']());}}}(a0_0x27b6,0x67051));import*as a0_0xaa174d from'../../features/settings/events.js';const sourcePlugin=a0_0xaa174d[a0_0x38e356(0x16d)]??a0_0xaa174d,legacyCategory='Settings\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x38e356(0x16f)](_0x2f72c6=>_0x2f72c6&&typeof _0x2f72c6===a0_0x38e356(0x165)?{..._0x2f72c6,'__legacyCategory':legacyCategory}:_0x2f72c6):sourcePlugin&&typeof sourcePlugin===a0_0x38e356(0x165)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x27b6(){const _0x3abf56=['object','8hLsxmj','17883767edFrew','18dAOsbp','4ZxxChX','6025680PaCFLM','4612293CeIpHn','127QkMews','default','12782CStmzJ','map','1494855edWVzb','963330UrpPet','4676665wEsGuR'];a0_0x27b6=function(){return _0x3abf56;};return a0_0x27b6();}export default wrappedPlugin;
+import * as sourceModule from "../../features/settings/events.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

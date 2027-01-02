@@ -1,1 +1,121 @@
-function a0_0x236a(){const _0x2796f9=['groupMetadata','lid','🚫\x20@','sendMessage','\x20more\x20and\x20you\x27re\x20GONE.','phone_number','has','split','sender','7966KPfLoA','participantAlt','filter',',\x20WhatsApp\x20group/channel\x20links\x20are\x20not\x20allowed\x20here.\x0a│\x20Message\x20deleted.','endsWith','key','2766llMGxX','replace','1483980eKQizk','extendedTextMessage','chat','\x20sent\x20a\x20WhatsApp\x20group/channel\x20link.\x0aMake\x20me\x20admin\x20so\x20I\x20can\x20act.','kick','9GZuIXU','participant','phoneNumber','\x20KICKED!\x0a│\x20Reason:\x20WhatsApp\x20group/channel\x20links\x20are\x20not\x20allowed\x20here.\x0a│\x20Warns:\x20','32252QKBaSU','jid','conversation','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','fromMe','caption','delete','some','includes','participants','1004685bvTchD','201FMxvxc','groupParticipantsUpdate','antilinkgc','message','remove','1081346iDGdGT','231678TBoMjI','decodeJid','toLowerCase','off','ownerNumber','text','4737112AuisEo','admin'];a0_0x236a=function(){return _0x2796f9;};return a0_0x236a();}const a0_0x4c1eb9=a0_0x5c49;(function(_0x3fa623,_0x37e949){const _0x111013=a0_0x5c49,_0x2b7eb2=_0x3fa623();while(!![]){try{const _0x1d1eed=-parseInt(_0x111013(0x126))/0x1+parseInt(_0x111013(0x125))/0x2+-parseInt(_0x111013(0x120))/0x3*(-parseInt(_0x111013(0x115))/0x4)+-parseInt(_0x111013(0x11f))/0x5+-parseInt(_0x111013(0x13d))/0x6*(parseInt(_0x111013(0x137))/0x7)+parseInt(_0x111013(0x12c))/0x8*(parseInt(_0x111013(0x144))/0x9)+-parseInt(_0x111013(0x13f))/0xa;if(_0x1d1eed===_0x37e949)break;else _0x2b7eb2['push'](_0x2b7eb2['shift']());}catch(_0x20c50b){_0x2b7eb2['push'](_0x2b7eb2['shift']());}}}(a0_0x236a,0x8a86a));import{config}from'../configuration/settings.js';import{getGroupSettings,addWarn,resetWarn,getWarnLimit}from'../database/config.js';function a0_0x5c49(_0xec64d4,_0x2eec7a){_0xec64d4=_0xec64d4-0x112;const _0x236a6b=a0_0x236a();let _0x5c4938=_0x236a6b[_0xec64d4];return _0x5c4938;}import{resolveTargetJid}from'../libraries/lidResolver.js';const DEV_NUMBER=config[a0_0x4c1eb9(0x12a)],_num=_0x2ba930=>(_0x2ba930||'')['split']('@')[0x0][a0_0x4c1eb9(0x135)](':')[0x0][a0_0x4c1eb9(0x13e)](/\D/g,''),_idSet=_0x5dbd97=>{const _0x2fd087=a0_0x4c1eb9,_0x489f44=new Set();for(const _0x4cac59 of[_0x5dbd97[_0x2fd087(0x113)],_0x5dbd97[_0x2fd087(0x133)],_0x5dbd97['pn'],_0x5dbd97['id'],_0x5dbd97[_0x2fd087(0x116)],_0x5dbd97[_0x2fd087(0x12f)]]){const _0x28f1f2=_num(_0x4cac59||'');if(_0x28f1f2)_0x489f44['add'](_0x28f1f2);}return _0x489f44;},isDevJid=_0x614dc4=>_num(_0x614dc4)===DEV_NUMBER,fmt=_0x105c4b=>'╭─❏\x20「\x20ANTILINKGC\x20」\x0a│\x20'+_0x105c4b+a0_0x4c1eb9(0x118),WA_LINK_RE=/(?:https?:\/\/)?(?:www\.)?(?:chat\.whatsapp\.com\/[A-Za-z0-9]+|whatsapp\.com\/channel\/[A-Za-z0-9_-]+)/i;export default async(_0x392077,_0x3ef4b6)=>{const _0x231b49=a0_0x4c1eb9;try{if(!_0x3ef4b6||!_0x3ef4b6[_0x231b49(0x141)]||!_0x3ef4b6['chat'][_0x231b49(0x13b)]('@g.us'))return;if(_0x3ef4b6[_0x231b49(0x13c)]?.[_0x231b49(0x119)])return;if(isDevJid(_0x3ef4b6[_0x231b49(0x136)]))return;const _0x78d6ca=await getGroupSettings(_0x3ef4b6[_0x231b49(0x141)]),_0x277de7=(_0x78d6ca[_0x231b49(0x122)]||_0x231b49(0x129))[_0x231b49(0x128)]();if(_0x277de7===_0x231b49(0x129))return;const _0x54388b=_0x3ef4b6[_0x231b49(0x123)]||{},_0x1444ae=_0x3ef4b6[_0x231b49(0x12b)]||_0x54388b[_0x231b49(0x117)]||_0x54388b[_0x231b49(0x140)]?.[_0x231b49(0x12b)]||_0x54388b['imageMessage']?.['caption']||_0x54388b['videoMessage']?.[_0x231b49(0x11a)]||_0x54388b['documentMessage']?.[_0x231b49(0x11a)]||'';if(!WA_LINK_RE['test'](_0x1444ae))return;try{const _0x4d2456=await _0x392077['groupInviteCode'](_0x3ef4b6[_0x231b49(0x141)]);if(_0x1444ae[_0x231b49(0x11d)](_0x4d2456)||_0x1444ae['includes']('chat.whatsapp.com/'+_0x4d2456))return;}catch{}const _0x18cdf2=await _0x392077[_0x231b49(0x12e)](_0x3ef4b6[_0x231b49(0x141)]),_0x3fd417=resolveTargetJid(_0x3ef4b6[_0x231b49(0x136)],_0x18cdf2['participants']);if(!_0x3fd417)return;const _0x289dce=_num(_0x3fd417),_0x1da033=_0x392077[_0x231b49(0x127)]?_0x392077['decodeJid'](_0x392077['user']['id']):_0x392077['user']?.['id']||'',_0x4318a6=_num(_0x1da033),_0x58945f=new Set([_0x289dce,_num(_0x3ef4b6[_0x231b49(0x136)]),_num(_0x3ef4b6['key']?.[_0x231b49(0x112)]),_num(_0x3ef4b6[_0x231b49(0x13c)]?.[_0x231b49(0x138)])]['filter'](Boolean)),_0x14ea47=new Set([_0x4318a6,_num(_0x392077['user']?.[_0x231b49(0x12f)])][_0x231b49(0x139)](Boolean)),_0x388cc9=_0x18cdf2[_0x231b49(0x11e)]['some'](_0x4301b8=>{const _0x7a3f8c=_0x231b49;if(_0x4301b8[_0x7a3f8c(0x12d)]!==_0x7a3f8c(0x12d)&&_0x4301b8['admin']!=='superadmin')return![];const _0x5ba78e=_idSet(_0x4301b8);return[..._0x58945f][_0x7a3f8c(0x11c)](_0x2c0faa=>_0x5ba78e[_0x7a3f8c(0x134)](_0x2c0faa));}),_0x28fda2=_0x18cdf2[_0x231b49(0x11e)][_0x231b49(0x11c)](_0x71be55=>{const _0x1e3705=_0x231b49;if(_0x71be55[_0x1e3705(0x12d)]!==_0x1e3705(0x12d)&&_0x71be55[_0x1e3705(0x12d)]!=='superadmin')return![];const _0x5ea0a3=_idSet(_0x71be55);return[..._0x14ea47][_0x1e3705(0x11c)](_0xd23b43=>_0x5ea0a3['has'](_0xd23b43));});if(_0x388cc9)return;const _0x5107cd=_0x289dce||_0x3fd417[_0x231b49(0x135)]('@')[0x0];if(!_0x28fda2){await _0x392077[_0x231b49(0x131)](_0x3ef4b6[_0x231b49(0x141)],{'text':fmt('@'+_0x5107cd+_0x231b49(0x142)),'mentions':[_0x3fd417]});return;}try{await _0x392077[_0x231b49(0x131)](_0x3ef4b6[_0x231b49(0x141)],{'delete':{'remoteJid':_0x3ef4b6['chat'],'fromMe':![],'id':_0x3ef4b6[_0x231b49(0x13c)]['id'],'participant':_0x3ef4b6[_0x231b49(0x13c)][_0x231b49(0x112)]||_0x3ef4b6['sender']}});}catch{}if(_0x277de7===_0x231b49(0x11b)||_0x277de7==='on'){await _0x392077['sendMessage'](_0x3ef4b6['chat'],{'text':fmt(_0x231b49(0x130)+_0x5107cd+_0x231b49(0x13a)),'mentions':[_0x3fd417]});return;}if(_0x277de7===_0x231b49(0x143)){try{await _0x392077[_0x231b49(0x121)](_0x3ef4b6['chat'],[_0x3fd417],_0x231b49(0x124)),await _0x392077[_0x231b49(0x131)](_0x3ef4b6['chat'],{'text':fmt('🚨\x20@'+_0x5107cd+'\x20KICKED!\x0a│\x20Reason:\x20WhatsApp\x20group/channel\x20links\x20are\x20not\x20allowed\x20here.'),'mentions':[_0x3fd417]});}catch{}return;}const _0x4af24c=await getWarnLimit(_0x3ef4b6['chat']),_0x37f81f=await addWarn(_0x3ef4b6[_0x231b49(0x141)],_0x5107cd),_0xbb7689=_0x4af24c-_0x37f81f;if(_0x37f81f>=_0x4af24c){await resetWarn(_0x3ef4b6[_0x231b49(0x141)],_0x5107cd);try{await _0x392077['groupParticipantsUpdate'](_0x3ef4b6['chat'],[_0x3fd417],_0x231b49(0x124));}catch{}await _0x392077['sendMessage'](_0x3ef4b6[_0x231b49(0x141)],{'text':fmt('🚨\x20@'+_0x5107cd+_0x231b49(0x114)+_0x37f81f+'/'+_0x4af24c),'mentions':[_0x3fd417]});}else await _0x392077[_0x231b49(0x131)](_0x3ef4b6[_0x231b49(0x141)],{'text':fmt('⚠️\x20@'+_0x5107cd+',\x20warned!\x0a│\x20Reason:\x20WhatsApp\x20group/channel\x20links\x20are\x20not\x20allowed\x20here.\x0a│\x20Message\x20deleted.\x0a│\x20Warns:\x20'+_0x37f81f+'/'+_0x4af24c+'\x0a│\x20'+_0xbb7689+_0x231b49(0x132)),'mentions':[_0x3fd417]});}catch(_0x759686){}};
+import { config } from '../configuration/settings.js';
+import { getGroupSettings, addWarn, resetWarn, getWarnLimit } from '../database/config.js';
+import { resolveTargetJid } from '../libraries/lidResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+const _idSet = (p) => {
+    const ids = new Set();
+    for (const v of [p.phoneNumber, p.phone_number, p.pn, p.id, p.jid, p.lid]) {
+        const n = _num(v || '');
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+const isDevJid = (jid) => _num(jid) === DEV_NUMBER;
+const fmt = (msg) => `╭─❏ 「 ANTILINKGC 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const WA_LINK_RE = /(?:https?:\/\/)?(?:www\.)?(?:chat\.whatsapp\.com\/[A-Za-z0-9]+|whatsapp\.com\/channel\/[A-Za-z0-9_-]+)/i;
+
+export default async (client, m) => {
+    try {
+        if (!m || !m.chat || !m.chat.endsWith('@g.us')) return;
+        if (m.key?.fromMe) return;
+        if (isDevJid(m.sender)) return;
+
+        const groupSettings = await getGroupSettings(m.chat);
+        const mode = (groupSettings.antilinkgc || 'off').toLowerCase();
+        if (mode === 'off') return;
+
+        const msg = m.message || {};
+        const text = (m.text || msg.conversation || msg.extendedTextMessage?.text ||
+            msg.imageMessage?.caption || msg.videoMessage?.caption ||
+            msg.documentMessage?.caption || '');
+        if (!WA_LINK_RE.test(text)) return;
+
+        try {
+            const ownCode = await client.groupInviteCode(m.chat);
+            if (text.includes(ownCode) || text.includes(`chat.whatsapp.com/${ownCode}`)) return;
+        } catch {}
+
+        const groupMetadata = await client.groupMetadata(m.chat);
+        const sender = resolveTargetJid(m.sender, groupMetadata.participants);
+        if (!sender) return;
+
+        const senderNum = _num(sender);
+        const botRaw = client.decodeJid ? client.decodeJid(client.user.id) : (client.user?.id || '');
+        const botNum = _num(botRaw);
+
+        const senderIds = new Set([senderNum, _num(m.sender), _num(m.key?.participant), _num(m.key?.participantAlt)].filter(Boolean));
+        const botIds = new Set([botNum, _num(client.user?.lid)].filter(Boolean));
+        const isAdmin = groupMetadata.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...senderIds].some(n => ids.has(n));
+        });
+        const isBotAdmin = groupMetadata.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...botIds].some(n => ids.has(n));
+        });
+        if (isAdmin) return;
+
+        const username = senderNum || sender.split('@')[0];
+
+        if (!isBotAdmin) {
+            await client.sendMessage(m.chat, {
+                text: fmt(`@${username} sent a WhatsApp group/channel link.\nMake me admin so I can act.`),
+                mentions: [sender]
+            });
+            return;
+        }
+
+        try {
+            await client.sendMessage(m.chat, {
+                delete: {
+                    remoteJid: m.chat,
+                    fromMe: false,
+                    id: m.key.id,
+                    participant: m.key.participant || m.sender
+                }
+            });
+        } catch {}
+
+        if (mode === 'delete' || mode === 'on') {
+            await client.sendMessage(m.chat, {
+                text: fmt(`🚫 @${username}, WhatsApp group/channel links are not allowed here.\n│ Message deleted.`),
+                mentions: [sender]
+            });
+            return;
+        }
+
+        if (mode === 'kick') {
+            try {
+                await client.groupParticipantsUpdate(m.chat, [sender], 'remove');
+                await client.sendMessage(m.chat, {
+                    text: fmt(`🚨 @${username} KICKED!\n│ Reason: WhatsApp group/channel links are not allowed here.`),
+                    mentions: [sender]
+                });
+            } catch {}
+            return;
+        }
+
+        const MAX_WARNS = await getWarnLimit(m.chat);
+        const newCount = await addWarn(m.chat, username);
+        const remaining = MAX_WARNS - newCount;
+
+        if (newCount >= MAX_WARNS) {
+            await resetWarn(m.chat, username);
+            try { await client.groupParticipantsUpdate(m.chat, [sender], 'remove'); } catch {}
+            await client.sendMessage(m.chat, {
+                text: fmt(`🚨 @${username} KICKED!\n│ Reason: WhatsApp group/channel links are not allowed here.\n│ Warns: ${newCount}/${MAX_WARNS}`),
+                mentions: [sender]
+            });
+        } else {
+            await client.sendMessage(m.chat, {
+                text: fmt(`⚠️ @${username}, warned!\n│ Reason: WhatsApp group/channel links are not allowed here.\n│ Message deleted.\n│ Warns: ${newCount}/${MAX_WARNS}\n│ ${remaining} more and you're GONE.`),
+                mentions: [sender]
+            });
+        }
+    } catch (e) {}
+};

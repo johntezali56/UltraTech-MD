@@ -1,1 +1,52 @@
-(function(_0x196f76,_0x432488){const _0x51caeb=a0_0x2f4d,_0x50bd2b=_0x196f76();while(!![]){try{const _0x2b6074=parseInt(_0x51caeb(0x19d))/0x1*(parseInt(_0x51caeb(0x1a1))/0x2)+-parseInt(_0x51caeb(0x1a4))/0x3*(-parseInt(_0x51caeb(0x1a9))/0x4)+parseInt(_0x51caeb(0x1a6))/0x5+parseInt(_0x51caeb(0x18f))/0x6+-parseInt(_0x51caeb(0x198))/0x7*(-parseInt(_0x51caeb(0x1a5))/0x8)+-parseInt(_0x51caeb(0x194))/0x9*(parseInt(_0x51caeb(0x1aa))/0xa)+-parseInt(_0x51caeb(0x195))/0xb;if(_0x2b6074===_0x432488)break;else _0x50bd2b['push'](_0x50bd2b['shift']());}catch(_0x14cdfb){_0x50bd2b['push'](_0x50bd2b['shift']());}}}(a0_0x14ed,0x61586));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2f4d(_0x12f2af,_0x39f22c){_0x12f2af=_0x12f2af-0x18e;const _0x14ed20=a0_0x14ed();let _0x2f4db1=_0x14ed20[_0x12f2af];return _0x2f4db1;}export default async _0x3914cd=>{const _0x4cb88b=a0_0x2f4d,{client:_0x31b3a0,m:_0x2db469,chatUpdate:_0x3779a0,store:_0x3e39f8,isBotAdmin:_0x1f6a45,isAdmin:_0xbdd671}=_0x3914cd;await _0x31b3a0['sendMessage'](_0x2db469['chat'],{'react':{'text':'⌛','key':_0x2db469[_0x4cb88b(0x1a8)]}});if(!_0x2db469[_0x4cb88b(0x192)])return await _0x31b3a0[_0x4cb88b(0x19a)](_0x2db469['chat'],{'react':{'text':'❌','key':_0x2db469['reactKey']}})['catch'](()=>{}),sendInteractive(_0x31b3a0,_0x2db469,_0x4cb88b(0x193));if(!_0xbdd671)return await _0x31b3a0['sendMessage'](_0x2db469[_0x4cb88b(0x18e)],{'react':{'text':'❌','key':_0x2db469[_0x4cb88b(0x1a8)]}})[_0x4cb88b(0x19f)](()=>{}),sendInteractive(_0x31b3a0,_0x2db469,_0x4cb88b(0x1a2));if(!_0x1f6a45)return await _0x31b3a0[_0x4cb88b(0x19a)](_0x2db469[_0x4cb88b(0x18e)],{'react':{'text':'❌','key':_0x2db469['reactKey']}})['catch'](()=>{}),sendInteractive(_0x31b3a0,_0x2db469,_0x4cb88b(0x1a0));const _0x506e5d=await _0x31b3a0[_0x4cb88b(0x190)](_0x2db469[_0x4cb88b(0x18e)]);if(_0x506e5d[_0x4cb88b(0x19e)]===0x0)return await _0x31b3a0[_0x4cb88b(0x19a)](_0x2db469[_0x4cb88b(0x18e)],{'react':{'text':'❌','key':_0x2db469[_0x4cb88b(0x1a8)]}})['catch'](()=>{}),sendInteractive(_0x31b3a0,_0x2db469,'╭─❏\x20「\x20NO\x20REQUESTS」\x0a│\x20No\x20pending\x20requests.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await _0x31b3a0['sendMessage'](_0x2db469[_0x4cb88b(0x18e)],{'react':{'text':'❌','key':_0x2db469[_0x4cb88b(0x1a8)]}});for(const _0x2380b4 of _0x506e5d){try{const _0x5f1610=await _0x31b3a0['groupRequestParticipantsUpdate'](_0x2db469[_0x4cb88b(0x18e)],[_0x2380b4[_0x4cb88b(0x196)]],_0x4cb88b(0x1a7));console[_0x4cb88b(0x19b)](_0x5f1610);}catch(_0x50ef45){return await _0x31b3a0[_0x4cb88b(0x19a)](_0x2db469[_0x4cb88b(0x18e)],{'react':{'text':'❌','key':_0x2db469[_0x4cb88b(0x1a8)]}})[_0x4cb88b(0x19f)](()=>{}),console[_0x4cb88b(0x199)](_0x4cb88b(0x19c),_0x50ef45),sendInteractive(_0x31b3a0,_0x2db469,_0x4cb88b(0x197)+_0x2380b4[_0x4cb88b(0x196)][_0x4cb88b(0x191)]('@')[0x0]+_0x4cb88b(0x1a3),{'mentions':[_0x2380b4['jid']]});}}sendInteractive(_0x31b3a0,_0x2db469,_0x4cb88b(0x1ab));};function a0_0x14ed(){const _0x1bcc31=['40djqdZl','10430ZGaboM','╭─❏\x20「\x20APPROVED」\x0a│\x20Ugh,\x20fine,\x20all\x20the\x20desperate\x0a│\x20wannabes\x20got\x20approved.\x0a│\x20Happy\x20now,\x20you\x20pest?\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','928344ReVrDo','groupRequestParticipantsList','split','isGroup','╭─❏\x20「\x20ERROR」\x0a│\x20This\x20command\x20is\x20for\x20groups\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','5553PfPmvQ','3931048ROqePF','jid','╭─❏\x20「\x20ERROR」\x0a│\x20Couldn\x27t\x20approve\x20@','7YxMOFX','error','sendMessage','log','Error\x20approving\x20participant:','1QApIHr','length','catch','╭─❏\x20「\x20ERROR」\x0a│\x20I\x20don\x27t\x20have\x20admin\x20rights.\x20Please\x20make\x20me\x20admin.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','906606uAzTdY','╭─❏\x20「\x20ERROR」\x0a│\x20Only\x20admins\x20can\x20do\x20this.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','.\x20Please\x20check\x20your\x20group.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','12849QaXmrr','5205768bbdtwA','490235IOUQIL','approve','reactKey'];a0_0x14ed=function(){return _0x1bcc31;};return a0_0x14ed();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+export default async (context) => {
+  const { client, m, chatUpdate, store, isBotAdmin, isAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+  if (!m.isGroup) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ This command is for groups only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+
+  if (!isAdmin) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Only admins can do this.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+
+  if (!isBotAdmin) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ I don't have admin rights. Please make me admin.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+
+  const responseList = await client.groupRequestParticipantsList(m.chat);
+
+  if (responseList.length === 0) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 NO REQUESTS」
+│ No pending requests.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+
+  await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+
+  for (const participant of responseList) {
+    try {
+      const response = await client.groupRequestParticipantsUpdate(
+        m.chat,
+        [participant.jid],
+        "approve"
+      );
+      console.log(response);
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error('Error approving participant:', error);
+      return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Couldn't approve @${participant.jid.split('@')[0]}. Please check your group.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`, { mentions: [participant.jid] });
+    }
+  }
+
+  sendInteractive(client, m, `╭─❏ 「 APPROVED」
+│ Ugh, fine, all the desperate\n│ wannabes got approved.\n│ Happy now, you pest?\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+};

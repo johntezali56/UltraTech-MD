@@ -1,1 +1,9 @@
-function a0_0xe21d(_0x5675fe,_0x57532b){_0x5675fe=_0x5675fe-0x139;const _0xbb95c5=a0_0xbb95();let _0xe21d4e=_0xbb95c5[_0x5675fe];return _0xe21d4e;}const a0_0x4617c1=a0_0xe21d;function a0_0xbb95(){const _0x3005c9=['isArray','Settings\x20Menu','map','74289gqjJwJ','199165GXhGqw','1613065XbEyNx','184248Zrjqff','231JhbasD','548516QdMjkg','object','64360DAJWrK','742866Ystvra','14bUHpVM','410noecAZ','default'];a0_0xbb95=function(){return _0x3005c9;};return a0_0xbb95();}(function(_0x419ab1,_0x3b11bb){const _0x118cb3=a0_0xe21d,_0x4c0896=_0x419ab1();while(!![]){try{const _0xdd497b=parseInt(_0x118cb3(0x142))/0x1+parseInt(_0x118cb3(0x13b))/0x2*(parseInt(_0x118cb3(0x141))/0x3)+-parseInt(_0x118cb3(0x146))/0x4+-parseInt(_0x118cb3(0x143))/0x5+-parseInt(_0x118cb3(0x13a))/0x6+-parseInt(_0x118cb3(0x145))/0x7*(parseInt(_0x118cb3(0x139))/0x8)+parseInt(_0x118cb3(0x144))/0x9*(parseInt(_0x118cb3(0x13c))/0xa);if(_0xdd497b===_0x3b11bb)break;else _0x4c0896['push'](_0x4c0896['shift']());}catch(_0x2381b9){_0x4c0896['push'](_0x4c0896['shift']());}}}(a0_0xbb95,0x58944));import*as a0_0x174f02 from'../../features/settings/autoai.js';const sourcePlugin=a0_0x174f02[a0_0x4617c1(0x13d)]??a0_0x174f02,legacyCategory=a0_0x4617c1(0x13f),wrappedPlugin=Array[a0_0x4617c1(0x13e)](sourcePlugin)?sourcePlugin[a0_0x4617c1(0x140)](_0x28ffe4=>_0x28ffe4&&typeof _0x28ffe4==='object'?{..._0x28ffe4,'__legacyCategory':legacyCategory}:_0x28ffe4):sourcePlugin&&typeof sourcePlugin===a0_0x4617c1(0x147)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/settings/autoai.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

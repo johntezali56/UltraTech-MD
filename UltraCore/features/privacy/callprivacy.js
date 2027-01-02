@@ -1,1 +1,48 @@
-(function(_0x540d0e,_0x3ba004){const _0x237462=a0_0x3aad,_0x29cb56=_0x540d0e();while(!![]){try{const _0x35d44f=-parseInt(_0x237462(0x126))/0x1*(parseInt(_0x237462(0x118))/0x2)+parseInt(_0x237462(0x125))/0x3+parseInt(_0x237462(0x11d))/0x4+-parseInt(_0x237462(0x115))/0x5+parseInt(_0x237462(0x120))/0x6+parseInt(_0x237462(0x12a))/0x7*(-parseInt(_0x237462(0x12c))/0x8)+parseInt(_0x237462(0x121))/0x9;if(_0x35d44f===_0x3ba004)break;else _0x29cb56['push'](_0x29cb56['shift']());}catch(_0x4684bd){_0x29cb56['push'](_0x29cb56['shift']());}}}(a0_0x2d24,0x89d81));import a0_0x258b31 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{ButtonV2}from'@whiskeysockets/baileys';function a0_0x3aad(_0xecd558,_0x1b3b1b){_0xecd558=_0xecd558-0x115;const _0x2d2490=a0_0x2d24();let _0x3aad41=_0x2d2490[_0xecd558];return _0x3aad41;}export default async _0x1f22c6=>{await a0_0x258b31(_0x1f22c6,async()=>{const _0x39054a=a0_0x3aad,{client:_0x38178b,m:_0x3b9cc8,args:_0x2ec69a,prefix:_0x3999b5}=_0x1f22c6;await _0x38178b['sendMessage'](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'⌛','key':_0x3b9cc8[_0x39054a(0x12f)]}});const _0x92442=_0x23306f=>_0x39054a(0x122)+_0x23306f+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_0x1ff66a=[_0x39054a(0x129),_0x39054a(0x128),'none'],_0x4ce9e1=(_0x2ec69a[0x0]||'')['toLowerCase']();if(_0x1ff66a[_0x39054a(0x117)](_0x4ce9e1))try{return await _0x38178b['sendMessage'](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'⌛','key':_0x3b9cc8['reactKey']}}),await _0x38178b[_0x39054a(0x12d)](_0x4ce9e1),await _0x38178b[_0x39054a(0x123)](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'✅','key':_0x3b9cc8[_0x39054a(0x12f)]}}),_0x3b9cc8[_0x39054a(0x12e)](_0x92442(_0x39054a(0x12b)+_0x4ce9e1+'*'));}catch(_0x2384d4){return await _0x38178b['sendMessage'](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'❌','key':_0x3b9cc8[_0x39054a(0x12f)]}}),_0x3b9cc8['reply'](_0x92442(_0x39054a(0x127)+_0x2384d4['message']?.[_0x39054a(0x130)](0x0,0x3c)));}const _0x31a58d=_0x92442(_0x39054a(0x11c)+_0x3999b5+_0x39054a(0x116)+_0x3999b5+_0x39054a(0x11e)+_0x3999b5+'callprivacy\x20none'),_0xee2614=await getDeviceMode();if(_0xee2614==='ios')return await _0x38178b[_0x39054a(0x123)](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'📋','key':_0x3b9cc8['reactKey']}}),await sendInteractive(_0x38178b,_0x3b9cc8,_0x31a58d);try{const _0x3fb56b=new ButtonV2(_0x38178b);_0x3fb56b['setBody'](_0x31a58d)[_0x39054a(0x119)]('All\x20✅',_0x3999b5+'callprivacy\x20all')['addButton']('Known\x20👥',_0x3999b5+_0x39054a(0x131))[_0x39054a(0x119)](_0x39054a(0x11a),_0x3999b5+_0x39054a(0x124)),await _0x3fb56b['send'](_0x3b9cc8['chat'],{'userJid':_0x38178b[_0x39054a(0x11f)]?.['id']||''}),await _0x38178b['sendMessage'](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'✅','key':_0x3b9cc8[_0x39054a(0x12f)]}});}catch{await sendInteractive(_0x38178b,_0x3b9cc8,_0x31a58d),await _0x38178b['sendMessage'](_0x3b9cc8[_0x39054a(0x11b)],{'react':{'text':'✅','key':_0x3b9cc8[_0x39054a(0x12f)]}});}});};function a0_0x2d24(){const _0x19eebb=['╭─❏\x20「\x20CALL\x20PRIVACY」\x0a│\x20','sendMessage','callprivacy\x20none','1006428cLtelh','14540JZJHwB','Failed:\x20','known','all','62909lVxalm','Call\x20privacy\x20set\x20to:\x20*','152CeZjbZ','updateCallPrivacy','reply','reactKey','slice','callprivacy\x20known','2616515rBxRDn','callprivacy\x20all\x0a│\x20','includes','98yqydJu','addButton','None\x20🚫','chat','Who\x20can\x20call\x20you?\x0a\x0a│\x20','4208924msuRQE','callprivacy\x20known\x0a│\x20','user','829668QcJbLu','4006260szWvuV'];a0_0x2d24=function(){return _0x19eebb;};return a0_0x2d24();}
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 CALL PRIVACY」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        const options = ['all', 'known', 'none'];
+        const value = (args[0] || '').toLowerCase();
+
+        if (options.includes(value)) {
+            try {
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                await client.updateCallPrivacy(value);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return m.reply(fmt(`Call privacy set to: *${value}*`));
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                return m.reply(fmt(`Failed: ${e.message?.slice(0, 60)}`));
+            }
+        }
+
+        const bodyText = fmt(`Who can call you?\n\n│ ${prefix}callprivacy all\n│ ${prefix}callprivacy known\n│ ${prefix}callprivacy none`);
+        const _devMode = await getDeviceMode();
+        if (_devMode === 'ios') {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+            return await sendInteractive(client, m, bodyText);
+        }
+
+        try {
+            const btnV2 = new ButtonV2(client);
+            btnV2.setBody(bodyText)
+
+                .addButton('All ✅', `${prefix}callprivacy all`)
+                .addButton('Known 👥', `${prefix}callprivacy known`)
+                .addButton('None 🚫', `${prefix}callprivacy none`);
+            await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch {
+            await sendInteractive(client, m, bodyText);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        }
+    });
+};

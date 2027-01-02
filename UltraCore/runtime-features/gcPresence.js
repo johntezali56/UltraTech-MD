@@ -1,1 +1,16 @@
-function a0_0xdbd6(){const _0x1e9121=['16470kgjnyT','1048696CLZVOC','37870JVcraP','5192915UcDECK','2629kQIeoy','random','chat','98498JNmgIG','isGroup','13302LZGgML','floor','2712CVCkyN','618wukSTF','12CZdjyQ','recording','length','898776nhluWb'];a0_0xdbd6=function(){return _0x1e9121;};return a0_0xdbd6();}(function(_0x4fb775,_0x2cba57){const _0x5cdb54=a0_0xe8ba,_0x131848=_0x4fb775();while(!![]){try{const _0x25c940=parseInt(_0x5cdb54(0x1a4))/0x1*(-parseInt(_0x5cdb54(0x19e))/0x2)+parseInt(_0x5cdb54(0x1a7))/0x3+-parseInt(_0x5cdb54(0x1a9))/0x4+-parseInt(_0x5cdb54(0x1a8))/0x5*(-parseInt(_0x5cdb54(0x1a3))/0x6)+-parseInt(_0x5cdb54(0x1ab))/0x7+parseInt(_0x5cdb54(0x1a2))/0x8*(parseInt(_0x5cdb54(0x1a0))/0x9)+parseInt(_0x5cdb54(0x1aa))/0xa*(parseInt(_0x5cdb54(0x19b))/0xb);if(_0x25c940===_0x2cba57)break;else _0x131848['push'](_0x131848['shift']());}catch(_0x45f34e){_0x131848['push'](_0x131848['shift']());}}}(a0_0xdbd6,0x6ddd2));import{getGroupSettings}from'../database/config.js';function a0_0xe8ba(_0x1fa25d,_0xf073c8){_0x1fa25d=_0x1fa25d-0x19b;const _0xdbd69a=a0_0xdbd6();let _0xe8ba60=_0xdbd69a[_0x1fa25d];return _0xe8ba60;}export default async(_0x24190f,_0x345e9e)=>{const _0x40a720=a0_0xe8ba;if(!_0x345e9e[_0x40a720(0x19f)])return;const _0x4b9caa=await getGroupSettings(_0x345e9e['chat']),_0x51c662=_0x4b9caa?.['gcpresence'];if(_0x51c662){let _0x4bcc52=[_0x40a720(0x1a5),'composing'],_0x1bfc48=_0x4bcc52[Math[_0x40a720(0x1a1)](Math[_0x40a720(0x19c)]()*_0x4bcc52[_0x40a720(0x1a6)])];try{await _0x24190f['sendPresenceUpdate'](_0x1bfc48,_0x345e9e[_0x40a720(0x19d)]);}catch(_0x32038f){}}};
+import { getGroupSettings } from '../database/config.js';
+
+export default async (client, m) => {
+    if (!m.isGroup) return;
+
+    const groupSettings = await getGroupSettings(m.chat);
+    const gcpresence = groupSettings?.gcpresence;
+    if (gcpresence) {
+        let presenceTypes = ["recording", "composing"];
+        let selectedPresence = presenceTypes[Math.floor(Math.random() * presenceTypes.length)];
+        try {
+            await client.sendPresenceUpdate(selectedPresence, m.chat);
+        } catch (e) {
+        }
+    }
+};

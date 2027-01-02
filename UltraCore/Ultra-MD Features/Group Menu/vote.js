@@ -1,1 +1,95 @@
-const a0_0x22f774=a0_0x3472;(function(_0x318d87,_0x55f869){const _0x1aecaf=a0_0x3472,_0x4f73e8=_0x318d87();while(!![]){try{const _0xcbbe68=-parseInt(_0x1aecaf(0x191))/0x1*(-parseInt(_0x1aecaf(0x1ad))/0x2)+parseInt(_0x1aecaf(0x19b))/0x3*(parseInt(_0x1aecaf(0x1c0))/0x4)+-parseInt(_0x1aecaf(0x197))/0x5+-parseInt(_0x1aecaf(0x1c3))/0x6*(-parseInt(_0x1aecaf(0x193))/0x7)+parseInt(_0x1aecaf(0x1a9))/0x8+parseInt(_0x1aecaf(0x1b3))/0x9*(parseInt(_0x1aecaf(0x198))/0xa)+-parseInt(_0x1aecaf(0x18e))/0xb;if(_0xcbbe68===_0x55f869)break;else _0x4f73e8['push'](_0x4f73e8['shift']());}catch(_0x308932){_0x4f73e8['push'](_0x4f73e8['shift']());}}}(a0_0xe78f,0x62f3a));import{sendInteractive}from'../../libraries/sendInteractive.js';import{encodePollVoteButton}from'../../libraries/pollVote.js';import{getPollSecret}from'../../libraries/pollSecrets.js';function a0_0x3472(_0x112634,_0x15445b){_0x112634=_0x112634-0x18d;const _0xe78fe6=a0_0xe78f();let _0x34725d=_0xe78fe6[_0x112634];return _0x34725d;}const box=(_0xa21911,_0x2da7da)=>{const _0x5d80e1=a0_0x3472,_0x140efc=String(_0x2da7da)[_0x5d80e1(0x190)]('\x0a')['map'](_0x12838d=>_0x12838d[_0x5d80e1(0x1ac)]('│')?_0x12838d:'│\x20'+_0x12838d)[_0x5d80e1(0x194)]('\x0a');return'╭─❏\x20「\x20'+_0xa21911+_0x5d80e1(0x1bb)+_0x140efc+_0x5d80e1(0x1c1);};function a0_0xe78f(){const _0x161753=['𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','quick_reply','loadMessage','catch','messageSecret','\x20」\x0a','Couldn\x27t\x20send\x20the\x20vote\x20buttons:\x20','📊\x20*','*\x0aTap\x20an\x20option\x20to\x20vote:','Poll','5324mJIxWa','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','quotedMessage','18RKlKiW','pollCreationMessage','chat','13406195SycnFZ','quoted','split','2qlPVVa','secret','1407497wgAOrz','join','isArray','chats','171690WyyKob','100340eiXCod','key','sender','186FRlaAg','msg','sendMessage','length','slice','filter','messageContextInfo','I\x20can\x27t\x20read\x20that\x20poll\x27s\x20details.\x20Try\x20again.','I\x20wasn\x27t\x20here\x20when\x20that\x20poll\x20was\x20posted,\x20so\x20I\x20don\x27t\x20have\x20its\x20voting\x20key.\x0a│\x20Post\x20a\x20fresh\x20poll\x20while\x20I\x27m\x20online,\x20then\x20reply\x20.vote\x20to\x20it.','map','optionName','Reply\x20to\x20a\x20poll\x20to\x20vote\x20with\x20quick-reply\x20buttons','options','reactKey','1811344RxOemU','*\x0aPick\x20an\x20option\x20to\x20vote:','Vote','startsWith','495386NYDbXs','find','creatorJid','contextInfo','That\x20poll\x20has\x20no\x20options\x20I\x20can\x20read.','name','225EuhJLE','VOTE'];a0_0xe78f=function(){return _0x161753;};return a0_0xe78f();}export default{'name':'vote','aliases':['pollvote'],'description':a0_0x22f774(0x1a6),'run':async _0x14f96a=>{const _0xa21825=a0_0x22f774,{client:_0x1ab8b9,m:_0x81073d,store:_0x155644}=_0x14f96a;await _0x1ab8b9[_0xa21825(0x19d)](_0x81073d[_0xa21825(0x18d)],{'react':{'text':'⌛','key':_0x81073d[_0xa21825(0x1a8)]}});const _0x2a7852=async _0x3a7166=>{const _0x56bea9=_0xa21825;return await _0x1ab8b9['sendMessage'](_0x81073d[_0x56bea9(0x18d)],{'react':{'text':'❌','key':_0x81073d[_0x56bea9(0x1a8)]}})[_0x56bea9(0x1b9)](()=>{}),sendInteractive(_0x1ab8b9,_0x81073d,box(_0x56bea9(0x1b4),_0x3a7166));};if(!_0x81073d[_0xa21825(0x18f)])return _0x2a7852('Reply\x20to\x20a\x20poll\x20with\x20.vote\x20—\x20I\x27ll\x20give\x20you\x20buttons\x20for\x20each\x20option.');const _0xb1ea1d=_0x81073d[_0xa21825(0x18f)]?.['mtype']||'';if(_0xb1ea1d!==_0xa21825(0x1c4)&&_0xb1ea1d!=='pollCreationMessageV3')return _0x2a7852('That\x27s\x20not\x20a\x20poll.\x20Reply\x20to\x20a\x20poll\x20message\x20with\x20.vote.');const _0x6f87bb=_0x81073d[_0xa21825(0x18f)],_0x321cab=(_0x6f87bb[_0xa21825(0x1a7)]||[])[_0xa21825(0x1a4)](_0x30ef8c=>_0x30ef8c[_0xa21825(0x1a5)])[_0xa21825(0x1a0)](Boolean);if(!_0x321cab[_0xa21825(0x19e)])return _0x2a7852(_0xa21825(0x1b1));const _0x3941be=_0x6f87bb[_0xa21825(0x1b2)]||_0xa21825(0x1bf),_0x5536f6=_0x81073d[_0xa21825(0x18f)]['id'];let _0x1755f4=_0x81073d[_0xa21825(0x18f)][_0xa21825(0x19a)]||'';if(!_0x5536f6||!_0x1755f4)return _0x2a7852(_0xa21825(0x1a2));let _0xd86f38=null;try{const _0x267d17=getPollSecret(_0x81073d['chat'],_0x5536f6);if(_0x267d17){_0xd86f38=_0x267d17[_0xa21825(0x192)];if(_0x267d17[_0xa21825(0x1af)])_0x1755f4=_0x267d17['creatorJid'];}}catch{}if(!_0xd86f38)try{const _0x48448c=await _0x155644?.[_0xa21825(0x1b8)]?.(_0x81073d['chat'],_0x5536f6,_0x1ab8b9);_0xd86f38=_0x48448c?.[_0xa21825(0x1b6)]?.[_0xa21825(0x1a1)]?.[_0xa21825(0x1ba)]||_0x48448c?.[_0xa21825(0x1a1)]?.[_0xa21825(0x1ba)]||null;if(!_0xd86f38&&Array[_0xa21825(0x195)](_0x155644?.['chats']?.[_0x81073d[_0xa21825(0x18d)]])){const _0x18aea3=_0x155644[_0xa21825(0x196)][_0x81073d[_0xa21825(0x18d)]][_0xa21825(0x1a0)](_0x495b90=>_0x495b90?.[_0xa21825(0x199)]?.['id']===_0x5536f6),_0x144427=_0x18aea3[_0xa21825(0x1ae)](_0x345596=>_0x345596?.['message']?.['messageContextInfo']?.[_0xa21825(0x1ba)]||_0x345596?.[_0xa21825(0x1a1)]?.[_0xa21825(0x1ba)]);if(_0x144427)_0xd86f38=_0x144427[_0xa21825(0x1b6)]?.[_0xa21825(0x1a1)]?.['messageSecret']||_0x144427[_0xa21825(0x1a1)][_0xa21825(0x1ba)];}}catch{}!_0xd86f38&&(_0xd86f38=_0x81073d[_0xa21825(0x19c)]?.[_0xa21825(0x1b0)]?.[_0xa21825(0x1c2)]?.[_0xa21825(0x1a1)]?.[_0xa21825(0x1ba)]||null);if(!_0xd86f38)return _0x2a7852(_0xa21825(0x1a3));try{_0x321cab[_0xa21825(0x19e)]<=0x3?await _0x1ab8b9['sendMessage'](_0x81073d[_0xa21825(0x18d)],{'text':_0xa21825(0x1bd)+_0x3941be+_0xa21825(0x1be),'footer':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','interactiveButtons':_0x321cab['map'](_0x4f8c78=>({'name':_0xa21825(0x1b7),'buttonParamsJson':JSON['stringify']({'display_text':_0x4f8c78,'id':encodePollVoteButton(_0x5536f6,_0x1755f4,_0xd86f38,_0x4f8c78)})}))}):await _0x1ab8b9[_0xa21825(0x19d)](_0x81073d[_0xa21825(0x18d)],{'text':_0xa21825(0x1bd)+_0x3941be+_0xa21825(0x1aa),'footer':_0xa21825(0x1b5),'buttonText':_0xa21825(0x1ab),'sections':[{'title':_0x3941be,'rows':_0x321cab['map'](_0x5095f1=>({'title':_0x5095f1,'rowId':encodePollVoteButton(_0x5536f6,_0x1755f4,_0xd86f38,_0x5095f1)}))}]}),await _0x1ab8b9[_0xa21825(0x19d)](_0x81073d['chat'],{'react':{'text':'✅','key':_0x81073d['reactKey']}});}catch(_0x182503){return console['error']('[VOTE]\x20send\x20failed:',_0x182503?.['message']||_0x182503),_0x2a7852(_0xa21825(0x1bc)+String(_0x182503?.[_0xa21825(0x1b6)]||_0x182503)[_0xa21825(0x19f)](0x0,0x50));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { encodePollVoteButton } from '../../libraries/pollVote.js';
+import { getPollSecret } from '../../libraries/pollSecrets.js';
+
+const box = (title, body) => {
+    const lines = String(body).split('\n').map(l => l.startsWith('│') ? l : `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n${lines}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+export default {
+    name: 'vote',
+    aliases: ['pollvote'],
+    description: 'Reply to a poll to vote with quick-reply buttons',
+    run: async (context) => {
+        const { client, m, store } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fail = async (text) => {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, box('VOTE', text));
+        };
+
+        if (!m.quoted) {
+            return fail("Reply to a poll with .vote — I'll give you buttons for each option.");
+        }
+
+        const qtype = m.quoted?.mtype || '';
+        if (qtype !== 'pollCreationMessage' && qtype !== 'pollCreationMessageV3') {
+            return fail("That's not a poll. Reply to a poll message with .vote.");
+        }
+
+        const poll = m.quoted;
+        const options = (poll.options || []).map(o => o.optionName).filter(Boolean);
+        if (!options.length) {
+            return fail("That poll has no options I can read.");
+        }
+
+        const pollName = poll.name || 'Poll';
+        const pollId = m.quoted.id;
+        let creatorJid = m.quoted.sender || '';
+        if (!pollId || !creatorJid) {
+            return fail("I can't read that poll's details. Try again.");
+        }
+
+        let secret = null;
+        try {
+            const live = getPollSecret(m.chat, pollId);
+            if (live) {
+                secret = live.secret;
+                if (live.creatorJid) creatorJid = live.creatorJid;
+            }
+        } catch {}
+        if (!secret) {
+            try {
+                const stored = await store?.loadMessage?.(m.chat, pollId, client);
+                secret = stored?.message?.messageContextInfo?.messageSecret || stored?.messageContextInfo?.messageSecret || null;
+                if (!secret && Array.isArray(store?.chats?.[m.chat])) {
+                    const cands = store.chats[m.chat].filter(x => x?.key?.id === pollId);
+                    const found = cands.find(c => c?.message?.messageContextInfo?.messageSecret || c?.messageContextInfo?.messageSecret);
+                    if (found) secret = found.message?.messageContextInfo?.messageSecret || found.messageContextInfo.messageSecret;
+                }
+            } catch {}
+        }
+        if (!secret) {
+            secret = m.msg?.contextInfo?.quotedMessage?.messageContextInfo?.messageSecret || null;
+        }
+        if (!secret) {
+            return fail("I wasn't here when that poll was posted, so I don't have its voting key.\n│ Post a fresh poll while I'm online, then reply .vote to it.");
+        }
+
+        try {
+            if (options.length <= 3) {
+                await client.sendMessage(m.chat, {
+                    text: `📊 *${pollName}*\nTap an option to vote:`,
+                    footer: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',
+                    interactiveButtons: options.map((name) => ({
+                        name: 'quick_reply',
+                        buttonParamsJson: JSON.stringify({ display_text: name, id: encodePollVoteButton(pollId, creatorJid, secret, name) })
+                    }))
+                });
+            } else {
+                await client.sendMessage(m.chat, {
+                    text: `📊 *${pollName}*\nPick an option to vote:`,
+                    footer: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',
+                    buttonText: 'Vote',
+                    sections: [{ title: pollName, rows: options.map((name) => ({ title: name, rowId: encodePollVoteButton(pollId, creatorJid, secret, name) })) }]
+                });
+            }
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch (e) {
+            console.error('[VOTE] send failed:', e?.message || e);
+            return fail(`Couldn't send the vote buttons: ${String(e?.message || e).slice(0, 80)}`);
+        }
+    }
+};

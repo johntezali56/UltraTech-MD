@@ -1,1 +1,61 @@
-(function(_0x312f89,_0x586dfb){const _0x276036=a0_0x4a19,_0x51cf34=_0x312f89();while(!![]){try{const _0x1226c9=-parseInt(_0x276036(0x15c))/0x1*(parseInt(_0x276036(0x159))/0x2)+-parseInt(_0x276036(0x15f))/0x3*(parseInt(_0x276036(0x14e))/0x4)+-parseInt(_0x276036(0x14b))/0x5*(parseInt(_0x276036(0x160))/0x6)+-parseInt(_0x276036(0x15e))/0x7*(parseInt(_0x276036(0x15d))/0x8)+-parseInt(_0x276036(0x14f))/0x9*(parseInt(_0x276036(0x153))/0xa)+parseInt(_0x276036(0x161))/0xb*(-parseInt(_0x276036(0x158))/0xc)+parseInt(_0x276036(0x14d))/0xd;if(_0x1226c9===_0x586dfb)break;else _0x51cf34['push'](_0x51cf34['shift']());}catch(_0x5dca05){_0x51cf34['push'](_0x51cf34['shift']());}}}(a0_0xd7cd,0xe2d7f));function a0_0x4a19(_0x40f9e1,_0x1f8516){_0x40f9e1=_0x40f9e1-0x14b;const _0xd7cdb=a0_0xd7cd();let _0x4a19a4=_0xd7cdb[_0x40f9e1];return _0x4a19a4;}import{getSettings,updateSetting}from'../../database/config.js';import a0_0x5b4578 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x8a7c28=>{await a0_0x5b4578(_0x8a7c28,async()=>{const _0x50c004=a0_0x4a19,{client:_0x80c89e,m:_0x2ff636,args:_0x12c005}=_0x8a7c28,_0x5cf10c=_0x12c005[0x0],_0x266daf=await getSettings();if(_0x5cf10c==='null'){if(!_0x266daf['prefix'])return await _0x80c89e[_0x50c004(0x157)](_0x2ff636[_0x50c004(0x151)],{'react':{'text':'⌛','key':_0x2ff636[_0x50c004(0x152)]}}),await _0x80c89e[_0x50c004(0x157)](_0x2ff636[_0x50c004(0x151)],{'react':{'text':'❌','key':_0x2ff636['reactKey']}})[_0x50c004(0x15b)](()=>{}),await sendInteractive(_0x80c89e,_0x2ff636,_0x50c004(0x154));await updateSetting('prefix',''),await _0x80c89e[_0x50c004(0x157)](_0x2ff636['chat'],{'react':{'text':'✅','key':_0x2ff636[_0x50c004(0x152)]}}),await sendInteractive(_0x80c89e,_0x2ff636,_0x50c004(0x14c));}else{if(_0x5cf10c){if(_0x266daf[_0x50c004(0x150)]===_0x5cf10c)return await _0x80c89e['sendMessage'](_0x2ff636[_0x50c004(0x151)],{'react':{'text':'❌','key':_0x2ff636[_0x50c004(0x152)]}})[_0x50c004(0x15b)](()=>{}),await sendInteractive(_0x80c89e,_0x2ff636,'╭─❏\x20「\x20PREFIX\x20」\x0a│\x20Prefix\x20is\x20already\x20'+_0x5cf10c+'.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await updateSetting(_0x50c004(0x150),_0x5cf10c),await _0x80c89e[_0x50c004(0x157)](_0x2ff636[_0x50c004(0x151)],{'react':{'text':'✅','key':_0x2ff636[_0x50c004(0x152)]}}),await sendInteractive(_0x80c89e,_0x2ff636,_0x50c004(0x162)+_0x5cf10c+'!\x20🔥\x0a│\x20Obey\x20the\x20new\x20order,\x20king!\x20😈\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}else await sendInteractive(_0x80c89e,_0x2ff636,_0x50c004(0x163)+(_0x266daf['prefix']||_0x50c004(0x156))+_0x50c004(0x15a)+(_0x266daf[_0x50c004(0x150)]||'.')+'prefix\x20null\x22\x20to\x20go\x20prefixless\x20or\x20\x22'+(_0x266daf[_0x50c004(0x150)]||'.')+_0x50c004(0x155));}});};function a0_0xd7cd(){const _0x380cce=['No\x20prefix,\x20peasant!\x20🥶','sendMessage','147048MlybMc','42916RWFFjW','\x0a│\x20Use\x20\x22','catch','68MNSpij','2822648sVybyn','7gncmUR','602391itsMMF','6uSVXYe','55sHMnHF','╭─❏\x20「\x20PREFIX\x20」\x0a│\x20New\x20prefix\x20set\x20to\x20','╭─❏\x20「\x20PREFIX\x20」\x0a│\x20Current\x20Prefix:\x20','1612865YEOhvj','╭─❏\x20「\x20PREFIX\x20」\x0a│\x20Prefix\x20obliterated!\x20🔥\x0a│\x20I’m\x20prefixless\x20now,\x20bow\x20down!\x20😈\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','64554802CiZPXt','4TCAmRH','7379946HmasZV','prefix','chat','reactKey','20dpHJEO','╭─❏\x20「\x20PREFIX\x20」\x0a│\x20Already\x20prefixless,\x20you\x20clueless\x20twit!\x20😈\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','prefix\x20<symbol>\x22\x20to\x20set\x20one,\x20noob!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0xd7cd=function(){return _0x380cce;};return a0_0xd7cd();}
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args } = context;
+    const newPrefix = args[0];
+
+    const settings = await getSettings();
+
+    if (newPrefix === 'null') {
+      if (!settings.prefix) {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await sendInteractive(client, m, 
+          `╭─❏ 「 PREFIX 」
+│ Already prefixless, you clueless twit! 😈
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        );
+      }
+      await updateSetting('prefix', '');
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      await sendInteractive(client, m, 
+        `╭─❏ 「 PREFIX 」
+│ Prefix obliterated! 🔥
+│ I’m prefixless now, bow down! 😈
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+      );
+    } else if (newPrefix) {
+      if (settings.prefix === newPrefix) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await sendInteractive(client, m, 
+          `╭─❏ 「 PREFIX 」
+│ Prefix is already ${newPrefix}.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        );
+      }
+      await updateSetting('prefix', newPrefix);
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      await sendInteractive(client, m, 
+        `╭─❏ 「 PREFIX 」
+│ New prefix set to ${newPrefix}! 🔥
+│ Obey the new order, king! 😈
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+      );
+    } else {
+      await sendInteractive(client, m, 
+        `╭─❏ 「 PREFIX 」
+│ Current Prefix: ${settings.prefix || 'No prefix, peasant! 🥶'}
+│ Use "${settings.prefix || '.'}prefix null" to go prefixless or "${settings.prefix || '.'}prefix <symbol>" to set one, noob!
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+      );
+    }
+  });
+};

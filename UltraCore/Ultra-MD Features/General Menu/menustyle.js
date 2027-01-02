@@ -1,1 +1,23 @@
-function a0_0x13a0(){const _0x5e3dca=['33548571KtZDrN','36127TsyaJO','8485875WzkfFe','chat','sendMessage','786HQpdhd','menutheme','name','\x0aIt\x20will\x20be\x20used\x20by\x20supported\x20command\x20category\x20menus.','menuStyle','9514456zpHrJS','1158299GDzzRX','find','Menu\x20style\x20updated:\x20','menustyle\x20<1-11>\x20to\x20select\x20a\x20style.','412034LhOVDj','menustyle\x20list.','list','289640ojGfup','Choose\x20a\x20style\x20from\x201\x20to\x2011.\x20Use\x20','map','menustyle','\x20\x20←\x20active','toLowerCase','18lchruR','join','\x0a╰────────────\x0aUse\x20'];a0_0x13a0=function(){return _0x5e3dca;};return a0_0x13a0();}function a0_0x2804(_0x443c81,_0x36e930){_0x443c81=_0x443c81-0x129;const _0x13a05c=a0_0x13a0();let _0x280450=_0x13a05c[_0x443c81];return _0x280450;}const a0_0x4b7d9a=a0_0x2804;(function(_0x59a7ea,_0xa3a695){const _0x2e3e40=a0_0x2804,_0x49b987=_0x59a7ea();while(!![]){try{const _0x1d376d=parseInt(_0x2e3e40(0x137))/0x1+-parseInt(_0x2e3e40(0x13b))/0x2*(-parseInt(_0x2e3e40(0x129))/0x3)+parseInt(_0x2e3e40(0x13e))/0x4+parseInt(_0x2e3e40(0x12e))/0x5+-parseInt(_0x2e3e40(0x131))/0x6*(parseInt(_0x2e3e40(0x12d))/0x7)+parseInt(_0x2e3e40(0x136))/0x8+-parseInt(_0x2e3e40(0x12c))/0x9;if(_0x1d376d===_0xa3a695)break;else _0x49b987['push'](_0x49b987['shift']());}catch(_0x625e4){_0x49b987['push'](_0x49b987['shift']());}}}(a0_0x13a0,0xe7d4f));import{getSettings,updateSetting}from'../../database/config.js';import a0_0x4b6fcf from'../../utilities/botUtil/ownerAccess.js';import{MENU_STYLES}from'../../libraries/menuCommands.js';export default{'name':a0_0x4b7d9a(0x141),'aliases':[a0_0x4b7d9a(0x132),'liststyle'],'description':'Change\x20the\x20command\x20menu\x20listing\x20style','run':async _0x15e518=>a0_0x4b6fcf(_0x15e518,async()=>{const _0x305b5e=a0_0x4b7d9a,{client:_0x459628,m:_0x5cedb2,args:_0x1d97f3,prefix:prefix='.'}=_0x15e518,_0x112a8f=await getSettings(),_0x54d231=Number(_0x112a8f['menuStyle']||0x1),_0x2869e8=String(_0x1d97f3?.[0x0]||'')[_0x305b5e(0x143)]();if(!_0x2869e8||_0x2869e8===_0x305b5e(0x13d)){const _0x53a332=MENU_STYLES[_0x305b5e(0x140)](_0x383c27=>'│\x20'+_0x383c27['id']+'.\x20'+_0x383c27[_0x305b5e(0x133)]+(_0x383c27['id']===_0x54d231?_0x305b5e(0x142):''))[_0x305b5e(0x12a)]('\x0a');return _0x459628['sendMessage'](_0x5cedb2[_0x305b5e(0x12f)],{'text':'╭─「\x20MENU\x20STYLES\x20」\x0a'+_0x53a332+_0x305b5e(0x12b)+prefix+_0x305b5e(0x13a)},{'quoted':_0x5cedb2});}const _0x1562b7=MENU_STYLES[_0x305b5e(0x138)](_0x3106be=>String(_0x3106be['id'])===_0x2869e8||_0x3106be[_0x305b5e(0x133)]['toLowerCase']()===_0x2869e8);if(!_0x1562b7)return _0x459628['sendMessage'](_0x5cedb2['chat'],{'text':_0x305b5e(0x13f)+prefix+_0x305b5e(0x13c)},{'quoted':_0x5cedb2});return await updateSetting(_0x305b5e(0x135),_0x1562b7['id']),_0x459628[_0x305b5e(0x130)](_0x5cedb2['chat'],{'text':_0x305b5e(0x139)+_0x1562b7['id']+'.\x20'+_0x1562b7[_0x305b5e(0x133)]+_0x305b5e(0x134)},{'quoted':_0x5cedb2});})};
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { MENU_STYLES } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'menustyle',
+  aliases: ['menutheme', 'liststyle'],
+  description: 'Change the command menu listing style',
+  run: async (context) => ownerGuard(context, async () => {
+    const { client, m, args, prefix = '.' } = context;
+    const settings = await getSettings();
+    const current = Number(settings.menuStyle || 1);
+    const requested = String(args?.[0] || '').toLowerCase();
+    if (!requested || requested === 'list') {
+      const lines = MENU_STYLES.map(style => `│ ${style.id}. ${style.name}${style.id === current ? '  ← active' : ''}`).join('\n');
+      return client.sendMessage(m.chat, { text: `╭─「 MENU STYLES 」\n${lines}\n╰────────────\nUse ${prefix}menustyle <1-11> to select a style.` }, { quoted: m });
+    }
+    const selected = MENU_STYLES.find(style => String(style.id) === requested || style.name.toLowerCase() === requested);
+    if (!selected) return client.sendMessage(m.chat, { text: `Choose a style from 1 to 11. Use ${prefix}menustyle list.` }, { quoted: m });
+    await updateSetting('menuStyle', selected.id);
+    return client.sendMessage(m.chat, { text: `Menu style updated: ${selected.id}. ${selected.name}\nIt will be used by supported command category menus.` }, { quoted: m });
+  })
+};

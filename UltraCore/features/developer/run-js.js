@@ -1,1 +1,35 @@
-(function(_0x2c626d,_0x23bca7){const _0x28064c=a0_0xffd2,_0x3792ae=_0x2c626d();while(!![]){try{const _0x2fa36f=-parseInt(_0x28064c(0x1a6))/0x1+-parseInt(_0x28064c(0x19c))/0x2*(-parseInt(_0x28064c(0x1ad))/0x3)+parseInt(_0x28064c(0x1a9))/0x4+parseInt(_0x28064c(0x19f))/0x5+-parseInt(_0x28064c(0x1a1))/0x6+-parseInt(_0x28064c(0x1a3))/0x7+-parseInt(_0x28064c(0x1a5))/0x8*(-parseInt(_0x28064c(0x19d))/0x9);if(_0x2fa36f===_0x23bca7)break;else _0x3792ae['push'](_0x3792ae['shift']());}catch(_0x2b03eb){_0x3792ae['push'](_0x3792ae['shift']());}}}(a0_0x1ae0,0xcc1e7));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0xffd2(_0x13db7f,_0x2f9630){_0x13db7f=_0x13db7f-0x19c;const _0x1ae0cc=a0_0x1ae0();let _0xffd282=_0x1ae0cc[_0x13db7f];return _0xffd282;}import{node}from'compile-run';function a0_0x1ae0(){const _0x3735bb=['sendMessage','chat','runSource','stdout','log','│\x20stderr:\x20','reactKey','66dRgYBO','18jzgYPc','text','6978510jlvUcD','catch','3640614GaRSGZ','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','11122307vWGZgk','╭─❏\x20「\x20JS\x20COMPILER」\x0a│\x20Provide\x20JavaScript\x20code\x20or\x20quote\x20one.\x0a│\x20Example:\x20.runjs\x20console.log(\x22hello\x22)\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3651272LHZZpz','650175zgajuj','stderr','╭─❏\x20「\x20JS\x20OUTPUT」\x0a│\x20','2053796ujehsp','╭─❏\x20「\x20JS\x20ERROR」\x0a│\x20','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','No\x20output','78177czkFQg','quoted'];a0_0x1ae0=function(){return _0x3735bb;};return a0_0x1ae0();}export default async _0x30226e=>{const _0x1e3fdb=a0_0xffd2,{m:_0x380f7d,text:_0x2366f1}=_0x30226e;await client[_0x1e3fdb(0x1af)](_0x380f7d[_0x1e3fdb(0x1b0)],{'react':{'text':'⌛','key':_0x380f7d['reactKey']}});let _0x1b255c=_0x2366f1;_0x380f7d[_0x1e3fdb(0x1ae)]&&_0x380f7d['quoted'][_0x1e3fdb(0x19e)]&&(_0x1b255c=_0x380f7d[_0x1e3fdb(0x1ae)][_0x1e3fdb(0x19e)]);if(!_0x1b255c)return await client['sendMessage'](_0x380f7d['chat'],{'react':{'text':'❌','key':_0x380f7d[_0x1e3fdb(0x1b5)]}})[_0x1e3fdb(0x1a0)](()=>{}),sendInteractive(client,_0x380f7d,_0x1e3fdb(0x1a4));try{let _0x28c74d=await node[_0x1e3fdb(0x1b1)](_0x1b255c);console[_0x1e3fdb(0x1b3)](_0x28c74d);let _0x4a5bdc=_0x28c74d[_0x1e3fdb(0x1b2)]||_0x1e3fdb(0x1ac),_0x227198=_0x28c74d[_0x1e3fdb(0x1a7)]?_0x1e3fdb(0x1b4)+_0x28c74d[_0x1e3fdb(0x1a7)]+'\x0a':'';sendInteractive(client,_0x380f7d,_0x1e3fdb(0x1a8)+_0x4a5bdc+'\x0a'+_0x227198+_0x1e3fdb(0x1ab));}catch(_0x2dff1b){await client[_0x1e3fdb(0x1af)](_0x380f7d[_0x1e3fdb(0x1b0)],{'react':{'text':'❌','key':_0x380f7d['reactKey']}})[_0x1e3fdb(0x1a0)](()=>{}),console[_0x1e3fdb(0x1b3)](_0x2dff1b),sendInteractive(client,_0x380f7d,_0x1e3fdb(0x1aa)+(_0x2dff1b['stderr']||_0x2dff1b['message'])+_0x1e3fdb(0x1a2));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+    import { node } from 'compile-run';
+export default async (context) => {
+    const { m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    let code = text;
+
+    if (m.quoted && m.quoted.text) {
+        code = m.quoted.text;
+    }
+
+    if (!code) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 JS COMPILER」
+│ Provide JavaScript code or quote one.\n│ Example: .runjs console.log("hello")\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    try {
+        let result = await node.runSource(code);
+        console.log(result);
+        
+        let output = result.stdout || 'No output';
+        let error = result.stderr ? `│ stderr: ${result.stderr}\n` : '';
+        
+        sendInteractive(client, m, `╭─❏ 「 JS OUTPUT」
+│ ${output}\n${error}╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        
+    } catch (err) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        console.log(err);
+        sendInteractive(client, m, `╭─❏ 「 JS ERROR」
+│ ${err.stderr || err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

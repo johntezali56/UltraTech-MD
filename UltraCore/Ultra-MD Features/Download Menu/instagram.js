@@ -1,1 +1,31 @@
-function a0_0x2317(){const _0x45ae41=['╭─❏\x20「\x20Instagram\x20DL」\x0a│\x20','url','error','253650TvIKwZ','Instagram\x20Post','toLocaleString','N/A','chat','64XrHIdb','6477812IyOBSV','slice','igdl\x20error:','192trYdLt','806380CvwQOS','\x0a│\x20👤\x20@','mp4','250603mPDghN','140525hjPTOq','102oUnCFt','╭─❏\x20「\x20IGDL」\x0a│\x20Give\x20me\x20an\x20Instagram\x20link.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','type','instagram.com','403286SMXrOD','6vJfZAq','╭─❏\x20「\x20IGDL」\x0a│\x20That\x27s\x20not\x20an\x20Instagram\x20link.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','27yXXUDZ','video/mp4','reactKey','╭─❏\x20「\x20IGDL」\x0a│\x20Failed:\x20','trim','2Idcuux','includes','50116qnDKRr','catch'];a0_0x2317=function(){return _0x45ae41;};return a0_0x2317();}(function(_0x429a28,_0x4138ec){const _0x3a2b2c=a0_0x51e0,_0x3f386a=_0x429a28();while(!![]){try{const _0x429e60=-parseInt(_0x3a2b2c(0x127))/0x1*(parseInt(_0x3a2b2c(0x113))/0x2)+parseInt(_0x3a2b2c(0x106))/0x3*(parseInt(_0x3a2b2c(0x115))/0x4)+-parseInt(_0x3a2b2c(0x11a))/0x5*(parseInt(_0x3a2b2c(0x10c))/0x6)+parseInt(_0x3a2b2c(0x105))/0x7*(-parseInt(_0x3a2b2c(0x11f))/0x8)+parseInt(_0x3a2b2c(0x10e))/0x9*(parseInt(_0x3a2b2c(0x124))/0xa)+parseInt(_0x3a2b2c(0x120))/0xb+parseInt(_0x3a2b2c(0x123))/0xc*(-parseInt(_0x3a2b2c(0x10b))/0xd);if(_0x429e60===_0x4138ec)break;else _0x3f386a['push'](_0x3f386a['shift']());}catch(_0x2bc793){_0x3f386a['push'](_0x3f386a['shift']());}}}(a0_0x2317,0x48e0b));function a0_0x51e0(_0x42ade9,_0x158243){_0x42ade9=_0x42ade9-0x105;const _0x231779=a0_0x2317();let _0x51e00d=_0x231779[_0x42ade9];return _0x51e00d;}import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveInstagram,dlDownload}from'../../libraries/downloaderChain.js';export default async _0x3fc72a=>{const _0x97c42b=a0_0x51e0,{client:_0x3c176a,m:_0x474543,text:_0x509c5c}=_0x3fc72a;await _0x3c176a[_0x97c42b(0x108)](_0x474543[_0x97c42b(0x11e)],{'react':{'text':'⌛','key':_0x474543[_0x97c42b(0x110)]}})[_0x97c42b(0x116)](()=>{});if(!_0x509c5c)return await _0x3c176a[_0x97c42b(0x108)](_0x474543[_0x97c42b(0x11e)],{'react':{'text':'❌','key':_0x474543[_0x97c42b(0x110)]}})['catch'](()=>{}),sendInteractive(_0x3c176a,_0x474543,_0x97c42b(0x107));if(!_0x509c5c[_0x97c42b(0x114)](_0x97c42b(0x10a)))return sendInteractive(_0x3c176a,_0x474543,_0x97c42b(0x10d));try{const {media:_0x19586c,title:_0x2c7404,username:_0x49d412,likes:_0x420f23,comment:_0x5a6453}=await resolveInstagram(_0x509c5c[_0x97c42b(0x112)]());await _0x3c176a['sendMessage'](_0x474543['chat'],{'react':{'text':'✅','key':_0x474543[_0x97c42b(0x110)]}})[_0x97c42b(0x116)](()=>{});for(const _0x6fde13 of _0x19586c[_0x97c42b(0x121)](0x0,0x5)){try{const _0x2a46f3=await dlDownload(_0x6fde13[_0x97c42b(0x118)],{'headers':{'Referer':'https://www.instagram.com/'},'minBytes':0x3e8}),_0x25bd2a=_0x97c42b(0x117)+(_0x2c7404||_0x97c42b(0x11b))[_0x97c42b(0x121)](0x0,0x64)+_0x97c42b(0x125)+(_0x49d412||'unknown')+'\x0a│\x20❤️\x20'+(_0x420f23?Number(_0x420f23)[_0x97c42b(0x11c)]():'N/A')+'\x20likes\x20|\x20💬\x20'+(_0x5a6453?Number(_0x5a6453)['toLocaleString']():_0x97c42b(0x11d))+'\x20comments\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';_0x6fde13[_0x97c42b(0x109)]===_0x97c42b(0x126)?await _0x3c176a[_0x97c42b(0x108)](_0x474543[_0x97c42b(0x11e)],{'video':_0x2a46f3,'caption':_0x25bd2a,'mimetype':_0x97c42b(0x10f)}):await _0x3c176a[_0x97c42b(0x108)](_0x474543[_0x97c42b(0x11e)],{'image':_0x2a46f3,'caption':_0x25bd2a});}catch{}}}catch(_0xd7d576){console[_0x97c42b(0x119)](_0x97c42b(0x122),_0xd7d576),await _0x3c176a['sendMessage'](_0x474543[_0x97c42b(0x11e)],{'react':{'text':'❌','key':_0x474543[_0x97c42b(0x110)]}})[_0x97c42b(0x116)](()=>{}),sendInteractive(_0x3c176a,_0x474543,_0x97c42b(0x111)+_0xd7d576['message']+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveInstagram, dlDownload } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, '╭─❏ 「 IGDL」\n│ Give me an Instagram link.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+  }
+  if (!text.includes('instagram.com')) return sendInteractive(client, m, '╭─❏ 「 IGDL」\n│ That\'s not an Instagram link.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+  try {
+    const { media, title, username, likes, comment } = await resolveInstagram(text.trim());
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    for (const item of media.slice(0, 5)) {
+      try {
+        const buf = await dlDownload(item.url, { headers: { Referer: 'https://www.instagram.com/' }, minBytes: 1000 });
+        const cap = `╭─❏ 「 Instagram DL」\n│ ${(title || 'Instagram Post').slice(0, 100)}\n│ 👤 @${username || 'unknown'}\n│ ❤️ ${likes ? Number(likes).toLocaleString() : 'N/A'} likes | 💬 ${comment ? Number(comment).toLocaleString() : 'N/A'} comments\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        if (item.type === 'mp4') {
+          await client.sendMessage(m.chat, { video: buf, caption: cap, mimetype: 'video/mp4' });
+        } else {
+          await client.sendMessage(m.chat, { image: buf, caption: cap });
+        }
+      } catch {}
+    }
+  } catch (e) {
+    console.error('igdl error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, `╭─❏ 「 IGDL」\n│ Failed: ${e.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+};

@@ -1,1 +1,226 @@
-const a0_0x32e7aa=a0_0x3c92;(function(_0x1bc474,_0x22eb29){const _0x47feb7=a0_0x3c92,_0x200d50=_0x1bc474();while(!![]){try{const _0x334396=parseInt(_0x47feb7(0xad))/0x1*(parseInt(_0x47feb7(0x90))/0x2)+-parseInt(_0x47feb7(0xe7))/0x3+-parseInt(_0x47feb7(0xa9))/0x4*(parseInt(_0x47feb7(0xa6))/0x5)+parseInt(_0x47feb7(0xe8))/0x6+parseInt(_0x47feb7(0xf0))/0x7*(parseInt(_0x47feb7(0xa2))/0x8)+-parseInt(_0x47feb7(0xdc))/0x9+-parseInt(_0x47feb7(0xea))/0xa;if(_0x334396===_0x22eb29)break;else _0x200d50['push'](_0x200d50['shift']());}catch(_0x4e3418){_0x200d50['push'](_0x200d50['shift']());}}}(a0_0x4f36,0xb1c26));import{config}from'../configuration/settings.js';import a0_0x837cf6 from'crypto';import a0_0x57b200 from'https';import a0_0x4d575f from'jszip';import{getCachedSettings}from'../libraries/settingsCache.js';function a0_0x3c92(_0x1378ac,_0x4e6884){_0x1378ac=_0x1378ac-0x8e;const _0x4f360a=a0_0x4f36();let _0x3c92d6=_0x4f360a[_0x1378ac];return _0x3c92d6;}function sha256(_0x424436){const _0x1dc594=a0_0x3c92;return a0_0x837cf6[_0x1dc594(0xc5)](_0x1dc594(0xaa))[_0x1dc594(0xcd)](_0x424436)[_0x1dc594(0xd6)]();}function toB64Url(_0x2420e3){const _0x146475=a0_0x3c92;return Buffer[_0x146475(0x93)](_0x2420e3)['toString'](_0x146475(0xae))['replace'](/\+/g,'-')[_0x146475(0xcc)](/\//g,'_')['replace'](/=+$/g,'');}function isWebP(_0x4e8d76){const _0x813245=a0_0x3c92;return _0x4e8d76[_0x813245(0xb6)]>=0xc&&_0x4e8d76['toString'](_0x813245(0xc2),0x0,0x4)==='RIFF'&&_0x4e8d76[_0x813245(0xdb)]('ascii',0x8,0xc)==='WEBP';}function isAnimatedWebP(_0x4bb2b0){const _0xdd0834=a0_0x3c92;if(!isWebP(_0x4bb2b0))return![];let _0x904da9=0xc;while(_0x904da9<_0x4bb2b0[_0xdd0834(0xb6)]-0x8){const _0x391278=_0x4bb2b0['toString'](_0xdd0834(0xc2),_0x904da9,_0x904da9+0x4),_0x333a98=_0x4bb2b0['readUInt32LE'](_0x904da9+0x4);if(_0x391278===_0xdd0834(0x9b)&&_0x4bb2b0[_0x904da9+0x8]&0x2)return!![];if(_0x391278===_0xdd0834(0xab)||_0x391278==='ANMF')return!![];_0x904da9+=0x8+_0x333a98+_0x333a98%0x2;}return![];}function classifySticker(_0x269f22){const _0x2ed3b4=a0_0x3c92;return{'ext':_0x2ed3b4(0xf9),'mimetype':_0x2ed3b4(0xe2),'isAnimated':isAnimatedWebP(_0x269f22),'isLottie':![]};}async function makeTrayWebp(_0x4f7cdd){const _0x17b37b=a0_0x3c92,_0x10a278=await import(_0x17b37b(0xe9))[_0x17b37b(0xe5)](()=>null);if(!_0x10a278?.[_0x17b37b(0xf3)])throw new Error(_0x17b37b(0xda));return await _0x10a278['default'](_0x4f7cdd,{'animated':![]})[_0x17b37b(0xec)](0xfc,0xfc,{'fit':'cover'})[_0x17b37b(0xf9)]()['toBuffer']();}async function makeBlankTrayWebp(){const _0x5ccd9d=a0_0x3c92,_0x954902=await import(_0x5ccd9d(0xe9))['catch'](()=>null);if(!_0x954902?.['default'])throw new Error(_0x5ccd9d(0xda));return await _0x954902[_0x5ccd9d(0xf3)]({'create':{'width':0xfc,'height':0xfc,'channels':0x4,'background':{'r':0x0,'g':0x0,'b':0x0,'alpha':0x0}}})[_0x5ccd9d(0xf9)]()['toBuffer']();}async function makeThumbnailJpeg(_0x4c809f){const _0x3dbfef=a0_0x3c92,_0x3e6299=await import('sharp')[_0x3dbfef(0xe5)](()=>null);if(!_0x3e6299?.['default'])throw new Error(_0x3dbfef(0xda));return await _0x3e6299['default'](_0x4c809f)[_0x3dbfef(0xec)](0xfc,0xfc,{'fit':_0x3dbfef(0xd7)})[_0x3dbfef(0xc1)]()[_0x3dbfef(0xb9)]();}async function uploadToServer(_0xc74800,_0x560a85,{hkdf:_0x24a13c,mediaPath:_0xea2cf1,mediaKey:mediaKey=a0_0x837cf6[a0_0x32e7aa(0xa7)](0x20)}){const _0x45caf0=a0_0x32e7aa,_0x3f8fc4=Buffer[_0x45caf0(0x93)](a0_0x837cf6['hkdfSync'](_0x45caf0(0xaa),mediaKey,Buffer[_0x45caf0(0xb4)](0x20),Buffer[_0x45caf0(0x93)](_0x24a13c),0x70)),_0x5281d5=_0x3f8fc4['subarray'](0x0,0x10),_0x3a696c=_0x3f8fc4[_0x45caf0(0xb5)](0x10,0x30),_0x58f9cf=_0x3f8fc4[_0x45caf0(0xb5)](0x30,0x50),_0x333f45=a0_0x837cf6[_0x45caf0(0xce)](_0x45caf0(0xf5),_0x3a696c,_0x5281d5),_0x8bb378=Buffer['concat']([_0x333f45[_0x45caf0(0xcd)](_0x560a85),_0x333f45['final']()]),_0x2a610c=a0_0x837cf6[_0x45caf0(0xa0)](_0x45caf0(0xaa),_0x58f9cf)[_0x45caf0(0xcd)](_0x5281d5)['update'](_0x8bb378)[_0x45caf0(0xd6)]()[_0x45caf0(0xb5)](0x0,0xa),_0x7f317e=Buffer['concat']([_0x8bb378,_0x2a610c]),_0x3626bc=sha256(_0x560a85),_0x61d4ca=sha256(_0x7f317e),_0x52c6d2=await _0xc74800[_0x45caf0(0x97)]({'tag':'iq','attrs':{'id':_0xc74800[_0x45caf0(0x98)]?.()??Date['now']()[_0x45caf0(0xdb)](),'to':_0x45caf0(0xe4),'type':_0x45caf0(0xd3),'xmlns':'w:m'},'content':[{'tag':_0x45caf0(0x99),'attrs':{}}]}),_0x56ee4c=_0x52c6d2[_0x45caf0(0x8f)]?.['find'](_0x22f614=>_0x22f614[_0x45caf0(0xbd)]==='media_conn');if(!_0x56ee4c)throw new Error(_0x45caf0(0xde));const _0x358b1b=_0x56ee4c['attrs']?.['auth'];if(!_0x358b1b)throw new Error('media_conn\x20auth\x20not\x20found');const _0x286b8a=(_0x56ee4c['content']||[])[_0x45caf0(0xfa)](_0x3f695e=>_0x3f695e['tag']===_0x45caf0(0xb1))[_0x45caf0(0xfb)](_0x2d78c1=>_0x2d78c1[_0x45caf0(0xb2)]?.[_0x45caf0(0xfe)])['filter'](Boolean);if(!_0x286b8a['length'])throw new Error(_0x45caf0(0x91));const _0x4c0e5e=encodeURIComponent(_0x61d4ca['toString']('base64')[_0x45caf0(0xcc)](/\+/g,'-')[_0x45caf0(0xcc)](/\//g,'_')['replace'](/=+$/g,''));let _0x1c5752;for(const _0x5a514e of _0x286b8a){try{const _0x1a58c6=await new Promise((_0x1ed10a,_0x5aab8f)=>{const _0xa10f2=_0x45caf0,_0x313e99=new URL(_0xa10f2(0x95)+_0x5a514e+_0xea2cf1+'/'+_0x4c0e5e+_0xa10f2(0xbe)+encodeURIComponent(_0x358b1b)+_0xa10f2(0xfc)+_0x4c0e5e),_0x32ebbc=a0_0x57b200['request']({'hostname':_0x313e99['hostname'],'port':0x1bb,'path':_0x313e99['pathname']+_0x313e99['search'],'method':_0xa10f2(0xa8),'headers':{'Origin':_0xa10f2(0xf2),'Referer':_0xa10f2(0x94),'Content-Type':_0xa10f2(0xf6),'Content-Length':_0x7f317e[_0xa10f2(0xb6)]}},_0x44a865=>{let _0x2921a7='';_0x44a865['on']('data',_0x225f22=>_0x2921a7+=_0x225f22),_0x44a865['on']('end',()=>{const _0x4d5711=a0_0x3c92;if(_0x44a865['statusCode']<0xc8||_0x44a865['statusCode']>=0x12c)return _0x5aab8f(new Error(_0x4d5711(0xc8)+_0x44a865[_0x4d5711(0xdd)]+':\x20'+_0x2921a7));try{_0x1ed10a(JSON[_0x4d5711(0xd0)](_0x2921a7));}catch{_0x5aab8f(new Error('Response\x20not\x20JSON:\x20'+_0x2921a7));}});});_0x32ebbc['on'](_0xa10f2(0xb7),_0x5aab8f),_0x32ebbc['write'](_0x7f317e),_0x32ebbc[_0xa10f2(0xbf)]();}),_0x24aa7c=_0x1a58c6[_0x45caf0(0xd1)]??_0x1a58c6[_0x45caf0(0xa1)]??_0x1a58c6['url']??_0x1a58c6[_0x45caf0(0xd2)];if(!_0x24aa7c)throw new Error(_0x45caf0(0xe0));return{'mediaKey':mediaKey,'fileLength':_0x560a85[_0x45caf0(0xb6)],'fileSha256':_0x3626bc,'fileEncSha256':_0x61d4ca,'directPath':_0x24aa7c,..._0x1a58c6};}catch(_0x136632){_0x1c5752=_0x136632;}}throw _0x1c5752??new Error(_0x45caf0(0xcf));}async function sendCustomStickerPack(_0x447270,_0x4e811c,_0x1037db,_0x21dfa1){const _0x3569e1=a0_0x32e7aa,_0x1a1562=new a0_0x4d575f(),_0x427092=[];for(const _0x5241c8 of _0x1037db){const _0x3a28fd=toB64Url(sha256(_0x5241c8[_0x3569e1(0xe1)]))+'.'+_0x5241c8[_0x3569e1(0xf7)];_0x1a1562['file'](_0x3a28fd,_0x5241c8['buffer']),_0x427092[_0x3569e1(0xa4)]({'fileName':_0x3a28fd,'isAnimated':_0x5241c8['isAnimated'],'emojis':[''],'accessibilityLabel':'','isLottie':_0x5241c8['isLottie'],'mimetype':_0x5241c8['mimetype']});}const _0x344743=_0x3569e1(0xb0),_0x54a364=_0x1037db[_0x3569e1(0xfd)](_0x20bc3e=>!_0x20bc3e[_0x3569e1(0xbc)])?.[_0x3569e1(0xe1)],_0xf48d9=_0x54a364?await makeTrayWebp(_0x54a364):await makeBlankTrayWebp();_0x1a1562[_0x3569e1(0xe3)](_0x344743,_0xf48d9);const _0xfc6d82=await _0x1a1562[_0x3569e1(0x9f)]({'type':'nodebuffer','compression':_0x3569e1(0xca)}),_0x36f545=await uploadToServer(_0x447270,_0xfc6d82,{'hkdf':_0x3569e1(0xb8),'mediaPath':_0x3569e1(0xf8)}),_0x298a98=await makeThumbnailJpeg(_0xf48d9),_0x381494=await uploadToServer(_0x447270,_0x298a98,{'hkdf':'WhatsApp\x20Sticker\x20Pack\x20Thumbnail\x20Keys','mediaPath':'/mms/thumbnail-sticker-pack','mediaKey':_0x36f545[_0x3569e1(0xa5)]});await _0x447270[_0x3569e1(0xc6)](_0x4e811c['chat'],{'messageContextInfo':{'messageSecret':a0_0x837cf6['randomBytes'](0x20)},'stickerPackMessage':{'stickerPackId':_0x3569e1(0xac)+a0_0x837cf6[_0x3569e1(0xa7)](0x8)['toString']('hex'),'name':_0x21dfa1[_0x3569e1(0xed)],'publisher':_0x21dfa1[_0x3569e1(0xc0)],'packDescription':_0x21dfa1[_0x3569e1(0x9e)],'stickers':_0x427092,'fileLength':_0x36f545[_0x3569e1(0xff)],'fileSha256':_0x36f545['fileSha256'],'fileEncSha256':_0x36f545['fileEncSha256'],'mediaKey':_0x36f545[_0x3569e1(0xa5)],'directPath':_0x36f545['directPath'],'mediaKeyTimestamp':Math[_0x3569e1(0x9a)](Date['now']()/0x3e8),'stickerPackSize':_0x36f545['fileLength'],'stickerPackOrigin':0x2,'trayIconFileName':_0x344743,'thumbnailDirectPath':_0x381494['directPath'],'thumbnailSha256':_0x381494['fileSha256'],'thumbnailEncSha256':_0x381494['fileEncSha256'],'thumbnailHeight':0xfc,'thumbnailWidth':0xfc,'imageDataHash':_0x381494['fileSha256'][_0x3569e1(0xdb)](_0x3569e1(0xae))}},{'quoted':_0x4e811c});}function a0_0x4f36(){const _0x562a2d=['content','104704qNoygD','no\x20upload\x20hosts\x20found','message','from','https://web.whatsapp.com/','https://','now','query','generateMessageTag','media_conn','floor','VP8X','text','[STICKERLY]\x20error:','description','generateAsync','createHmac','directPath','7952992NSaiEZ','author','push','mediaKey','45EWpfYA','randomBytes','POST','280408jrtTYX','sha256','ANIM','Pack_','12VDZjBZ','base64','log','tray_icon.webp','host','attrs','url','alloc','subarray','length','error','WhatsApp\x20Sticker\x20Pack\x20Keys','toBuffer','sender','image','isLottie','tag','?auth=','end','publisher','jpeg','ascii','trim','fromMe','createHash','relayMessage','\x0a❀\x20Sending:\x20','Upload\x20failed\x20','test','STORE','slice','replace','update','createCipheriv','all\x20upload\x20hosts\x20failed','parse','direct_path','path','set','sendMessage','chat','digest','cover','files','❌\x20That\x20pack\x20has\x20no\x20stickers.','Install\x20sharp\x20first:\x0anpm\x20i\x20sharp','toString','2618523eRbqjG','statusCode','media_conn\x20not\x20found','packname','directPath\x20not\x20found','buffer','image/webp','file','s.whatsapp.net','catch','packs','34185SLsGTh','3791634pUwgVt','sharp','5929250utxcAI','\x0a❀\x20','resize','name','stickerlySession','arrayBuffer','7smJnDz','prefix','https://web.whatsapp.com','default','min','aes-256-cbc','application/octet-stream','ext','/mms/sticker-pack','webp','filter','map','&token=','find','hostname','fileLength','[STICKERLY]\x20fetch\x20error:'];a0_0x4f36=function(){return _0x562a2d;};return a0_0x4f36();}async function sendStickerPack(_0x2857a6,_0x5d185e,_0x1e2df5,_0x460e55){const _0x119ce9=a0_0x32e7aa,_0x372551=0x1e,_0x46aec8=[];for(let _0x27159e=0x0;_0x27159e<_0x1e2df5['length'];_0x27159e+=_0x372551)_0x46aec8[_0x119ce9(0xa4)](_0x1e2df5[_0x119ce9(0xcb)](_0x27159e,_0x27159e+_0x372551));for(const _0x8b1531 of _0x46aec8){const _0xb04a3d=[];for(const _0x52ed67 of _0x8b1531){try{const _0x2ccb0e=await fetch(_0x52ed67[_0x119ce9(0xbb)]);if(!_0x2ccb0e['ok'])continue;const _0x2aad27=Buffer['from'](await _0x2ccb0e[_0x119ce9(0xef)]());_0xb04a3d[_0x119ce9(0xa4)]({'buffer':_0x2aad27,...classifySticker(_0x2aad27)});}catch(_0x5763e3){console['log'](_0x119ce9(0x8e),_0x5763e3[_0x119ce9(0x92)]);}}if(!_0xb04a3d[_0x119ce9(0xb6)])continue;await sendCustomStickerPack(_0x2857a6,_0x5d185e,_0xb04a3d,_0x460e55),await new Promise(_0x8c9745=>setTimeout(_0x8c9745,0x3e8));}}export default async(_0x398eb6,_0x3a48)=>{const _0x3aba41=a0_0x32e7aa;try{if(!_0x3a48?.[_0x3aba41(0x9c)]||_0x3a48['key']?.[_0x3aba41(0xc4)])return;const _0x14f37a=_0x3a48['text'][_0x3aba41(0xc3)]();if(!/^(10|[1-9])$/[_0x3aba41(0xc9)](_0x14f37a))return;const _0x225f73=globalThis[_0x3aba41(0xee)]?.[_0x3a48['sender']];if(!_0x225f73)return;if(_0x225f73[_0x3aba41(0xd5)]&&_0x225f73['chat']!==_0x3a48['chat'])return;if(_0x225f73['expiresAt']&&Date[_0x3aba41(0x96)]()>_0x225f73['expiresAt']){delete globalThis[_0x3aba41(0xee)][_0x3a48[_0x3aba41(0xba)]];return;}const _0x2adf1b=_0x225f73[_0x3aba41(0xe6)][Number(_0x14f37a)-0x1];delete globalThis['stickerlySession'][_0x3a48[_0x3aba41(0xba)]];if(!_0x2adf1b)return;await _0x398eb6['sendMessage'](_0x3a48['chat'],{'text':'❀\x20Sending\x20*'+_0x2adf1b[_0x3aba41(0xed)]+'*\x0a❀\x20Total\x20stickers:\x20'+_0x2adf1b[_0x3aba41(0xd8)]['length']+_0x3aba41(0xc7)+Math[_0x3aba41(0xf4)](_0x2adf1b['files']['length'],0x1e)+_0x3aba41(0xeb)+_0x2adf1b[_0x3aba41(0xb3)]},{'quoted':_0x3a48});const _0x38f292=_0x2adf1b[_0x3aba41(0xd8)][_0x3aba41(0xcb)](0x0,0x1e)[_0x3aba41(0xfb)](_0x2128af=>({'image':_0x2adf1b[_0x3aba41(0xf1)]+_0x2128af}));if(!_0x38f292[_0x3aba41(0xb6)]){await _0x398eb6[_0x3aba41(0xd4)](_0x3a48['chat'],{'text':_0x3aba41(0xd9)},{'quoted':_0x3a48});return;}const _0x1b8597=await getCachedSettings();await sendStickerPack(_0x398eb6,_0x3a48,_0x38f292,{'name':_0x2adf1b[_0x3aba41(0xed)],'publisher':_0x1b8597?.[_0x3aba41(0xdf)]||'UltraTech-MD','description':_0x1b8597?.[_0x3aba41(0xa3)]||config[_0x3aba41(0xa3)]});}catch(_0x501cfd){console[_0x3aba41(0xaf)](_0x3aba41(0x9d),_0x501cfd[_0x3aba41(0x92)]);}};
+import { config } from '../configuration/settings.js';
+import crypto from 'crypto';
+import https from 'https';
+import JSZip from 'jszip';
+import { getCachedSettings } from '../libraries/settingsCache.js';
+
+function sha256(buffer) {
+    return crypto.createHash('sha256').update(buffer).digest();
+}
+
+function toB64Url(buffer) {
+    return Buffer.from(buffer).toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+}
+
+function isWebP(buffer) {
+    return buffer.length >= 12 && buffer.toString('ascii', 0, 4) === 'RIFF' && buffer.toString('ascii', 8, 12) === 'WEBP';
+}
+
+function isAnimatedWebP(buffer) {
+    if (!isWebP(buffer)) return false;
+    let offset = 12;
+    while (offset < buffer.length - 8) {
+        const chunk = buffer.toString('ascii', offset, offset + 4);
+        const size = buffer.readUInt32LE(offset + 4);
+        if (chunk === 'VP8X' && (buffer[offset + 8] & 0x02)) return true;
+        if (chunk === 'ANIM' || chunk === 'ANMF') return true;
+        offset += 8 + size + (size % 2);
+    }
+    return false;
+}
+
+function classifySticker(buffer) {
+    return { ext: 'webp', mimetype: 'image/webp', isAnimated: isAnimatedWebP(buffer), isLottie: false };
+}
+
+async function makeTrayWebp(buffer) {
+    const sharpMod = await import('sharp').catch(() => null);
+    if (!sharpMod?.default) throw new Error('Install sharp first:\nnpm i sharp');
+    return await sharpMod.default(buffer, { animated: false }).resize(252, 252, { fit: 'cover' }).webp().toBuffer();
+}
+
+async function makeBlankTrayWebp() {
+    const sharpMod = await import('sharp').catch(() => null);
+    if (!sharpMod?.default) throw new Error('Install sharp first:\nnpm i sharp');
+    return await sharpMod.default({ create: { width: 252, height: 252, channels: 4, background: { r: 0, g: 0, b: 0, alpha: 0 } } }).webp().toBuffer();
+}
+
+async function makeThumbnailJpeg(buffer) {
+    const sharpMod = await import('sharp').catch(() => null);
+    if (!sharpMod?.default) throw new Error('Install sharp first:\nnpm i sharp');
+    return await sharpMod.default(buffer).resize(252, 252, { fit: 'cover' }).jpeg().toBuffer();
+}
+
+async function uploadToServer(client, buffer, { hkdf, mediaPath, mediaKey = crypto.randomBytes(32) }) {
+    const expanded = Buffer.from(crypto.hkdfSync('sha256', mediaKey, Buffer.alloc(32), Buffer.from(hkdf), 112));
+    const iv = expanded.subarray(0, 16);
+    const cipherKey = expanded.subarray(16, 48);
+    const macKey = expanded.subarray(48, 80);
+
+    const cipher = crypto.createCipheriv('aes-256-cbc', cipherKey, iv);
+    const encrypted = Buffer.concat([cipher.update(buffer), cipher.final()]);
+    const mac = crypto.createHmac('sha256', macKey).update(iv).update(encrypted).digest().subarray(0, 10);
+    const encBuffer = Buffer.concat([encrypted, mac]);
+
+    const fileSha256 = sha256(buffer);
+    const fileEncSha256 = sha256(encBuffer);
+
+    const iq = await client.query({
+        tag: 'iq',
+        attrs: { id: client.generateMessageTag?.() ?? Date.now().toString(), to: 's.whatsapp.net', type: 'set', xmlns: 'w:m' },
+        content: [{ tag: 'media_conn', attrs: {} }]
+    });
+
+    const mediaConn = iq.content?.find(v => v.tag === 'media_conn');
+    if (!mediaConn) throw new Error('media_conn not found');
+    const auth = mediaConn.attrs?.auth;
+    if (!auth) throw new Error('media_conn auth not found');
+
+    const hosts = (mediaConn.content || []).filter(v => v.tag === 'host').map(v => v.attrs?.hostname).filter(Boolean);
+    if (!hosts.length) throw new Error('no upload hosts found');
+
+    const token = encodeURIComponent(fileEncSha256.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, ''));
+
+    let lastError;
+    for (const host of hosts) {
+        try {
+            const json = await new Promise((resolve, reject) => {
+                const url = new URL(`https://${host}${mediaPath}/${token}?auth=${encodeURIComponent(auth)}&token=${token}`);
+                const req = https.request({
+                    hostname: url.hostname,
+                    port: 443,
+                    path: url.pathname + url.search,
+                    method: 'POST',
+                    headers: { Origin: 'https://web.whatsapp.com', Referer: 'https://web.whatsapp.com/', 'Content-Type': 'application/octet-stream', 'Content-Length': encBuffer.length }
+                }, (res) => {
+                    let body = '';
+                    res.on('data', c => body += c);
+                    res.on('end', () => {
+                        if (res.statusCode < 200 || res.statusCode >= 300) return reject(new Error(`Upload failed ${res.statusCode}: ${body}`));
+                        try { resolve(JSON.parse(body)); } catch { reject(new Error(`Response not JSON: ${body}`)); }
+                    });
+                });
+                req.on('error', reject);
+                req.write(encBuffer);
+                req.end();
+            });
+
+            const directPath = json.direct_path ?? json.directPath ?? json.url ?? json.path;
+            if (!directPath) throw new Error('directPath not found');
+            return { mediaKey, fileLength: buffer.length, fileSha256, fileEncSha256, directPath, ...json };
+        } catch (e) {
+            lastError = e;
+        }
+    }
+    throw lastError ?? new Error('all upload hosts failed');
+}
+
+async function sendCustomStickerPack(client, m, pack, meta) {
+    const zip = new JSZip();
+    const stickersMetadata = [];
+
+    for (const item of pack) {
+        const fileName = `${toB64Url(sha256(item.buffer))}.${item.ext}`;
+        zip.file(fileName, item.buffer);
+        stickersMetadata.push({ fileName, isAnimated: item.isAnimated, emojis: [''], accessibilityLabel: '', isLottie: item.isLottie, mimetype: item.mimetype });
+    }
+
+    const trayIconFileName = 'tray_icon.webp';
+    const traySource = pack.find(v => !v.isLottie)?.buffer;
+    const trayBuffer = traySource ? await makeTrayWebp(traySource) : await makeBlankTrayWebp();
+    zip.file(trayIconFileName, trayBuffer);
+
+    const archive = await zip.generateAsync({ type: 'nodebuffer', compression: 'STORE' });
+    const packUpload = await uploadToServer(client, archive, { hkdf: 'WhatsApp Sticker Pack Keys', mediaPath: '/mms/sticker-pack' });
+
+    const thumbnailBuffer = await makeThumbnailJpeg(trayBuffer);
+    const thumbUpload = await uploadToServer(client, thumbnailBuffer, { hkdf: 'WhatsApp Sticker Pack Thumbnail Keys', mediaPath: '/mms/thumbnail-sticker-pack', mediaKey: packUpload.mediaKey });
+
+    await client.relayMessage(m.chat, {
+        messageContextInfo: { messageSecret: crypto.randomBytes(32) },
+        stickerPackMessage: {
+            stickerPackId: 'Pack_' + crypto.randomBytes(8).toString('hex'),
+            name: meta.name,
+            publisher: meta.publisher,
+            packDescription: meta.description,
+            stickers: stickersMetadata,
+            fileLength: packUpload.fileLength,
+            fileSha256: packUpload.fileSha256,
+            fileEncSha256: packUpload.fileEncSha256,
+            mediaKey: packUpload.mediaKey,
+            directPath: packUpload.directPath,
+            mediaKeyTimestamp: Math.floor(Date.now() / 1000),
+            stickerPackSize: packUpload.fileLength,
+            stickerPackOrigin: 2,
+            trayIconFileName,
+            thumbnailDirectPath: thumbUpload.directPath,
+            thumbnailSha256: thumbUpload.fileSha256,
+            thumbnailEncSha256: thumbUpload.fileEncSha256,
+            thumbnailHeight: 252,
+            thumbnailWidth: 252,
+            imageDataHash: thumbUpload.fileSha256.toString('base64')
+        }
+    }, { quoted: m });
+}
+
+async function sendStickerPack(client, m, urls, meta) {
+    const size = 30;
+    const chunks = [];
+    for (let i = 0; i < urls.length; i += size) chunks.push(urls.slice(i, i + size));
+
+    for (const chunk of chunks) {
+        const pack = [];
+        for (const item of chunk) {
+            try {
+                const res = await fetch(item.image);
+                if (!res.ok) continue;
+                const buffer = Buffer.from(await res.arrayBuffer());
+                pack.push({ buffer, ...classifySticker(buffer) });
+            } catch (e) {
+                console.log('[STICKERLY] fetch error:', e.message);
+            }
+        }
+        if (!pack.length) continue;
+        await sendCustomStickerPack(client, m, pack, meta);
+        await new Promise(resolve => setTimeout(resolve, 1000));
+    }
+}
+
+export default async (client, m) => {
+    try {
+        if (!m?.text || m.key?.fromMe) return;
+        const picked = m.text.trim();
+        if (!/^(10|[1-9])$/.test(picked)) return;
+
+        const session = globalThis.stickerlySession?.[m.sender];
+        if (!session) return;
+        if (session.chat && session.chat !== m.chat) return;
+        if (session.expiresAt && Date.now() > session.expiresAt) {
+            delete globalThis.stickerlySession[m.sender];
+            return;
+        }
+
+        const pick = session.packs[Number(picked) - 1];
+        delete globalThis.stickerlySession[m.sender];
+        if (!pick) return;
+
+        await client.sendMessage(m.chat, {
+            text: `❀ Sending *${pick.name}*\n❀ Total stickers: ${pick.files.length}\n❀ Sending: ${Math.min(pick.files.length, 30)}\n❀ ${pick.url}`
+        }, { quoted: m });
+
+        const urls = pick.files.slice(0, 30).map(file => ({ image: pick.prefix + file }));
+        if (!urls.length) {
+            await client.sendMessage(m.chat, { text: '❌ That pack has no stickers.' }, { quoted: m });
+            return;
+        }
+
+        const settings = await getCachedSettings();
+        await sendStickerPack(client, m, urls, {
+            name: pick.name,
+            publisher: settings?.packname || 'UltraTech-MD',
+            description: settings?.author || config.author
+        });
+    } catch (e) {
+        console.log('[STICKERLY] error:', e.message);
+    }
+};

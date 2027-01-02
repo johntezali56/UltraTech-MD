@@ -1,1 +1,718 @@
-const a0_0x2e0db1=a0_0x5ad0;function a0_0xe9e9(){const _0x57326c=['conversation_history','DO\x20$\x20BEGIN\x20IF\x20(SELECT\x20data_type\x20FROM\x20information_schema.columns\x20WHERE\x20table_name=\x27group_settings\x27\x20AND\x20column_name=\x27antibot\x27)\x20=\x20\x27integer\x27\x20THEN\x20ALTER\x20TABLE\x20group_settings\x20ALTER\x20COLUMN\x20antibot\x20TYPE\x20TEXT\x20USING\x20CASE\x20WHEN\x20antibot\x20=\x201\x20THEN\x20\x27warn\x27\x20ELSE\x20\x27off\x27\x20END;\x20END\x20IF;\x20END\x20$','data','splice','SELECT\x20key,\x20value\x20FROM\x20settings','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20settings\x20(key\x20TEXT\x20PRIMARY\x20KEY\x20NOT\x20NULL,\x20value\x20TEXT\x20NOT\x20NULL)','9570bgOmDb','warn_limit','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20bad_words\x20TEXT\x20DEFAULT\x20\x27[]\x27','num','stringify','all','antilinkgc','insert','DELETE\x20FROM\x20msg_store\x20WHERE\x20id\x20=\x20$1\x20AND\x20jid\x20=\x20$2','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antigroupstatus\x20TEXT\x20DEFAULT\x20\x27off\x27','PG\x20connect\x20timeout','time','SELECT\x20warns\x20FROM\x20warn_data\x20WHERE\x20jid\x20=\x20$1\x20AND\x20\x22user\x22\x20=\x20$2','settings','SELECT\x20value\x20FROM\x20settings\x20WHERE\x20key\x20=\x20\x27known_bots\x27','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20lid_phone\x20(lid\x20TEXT\x20PRIMARY\x20KEY,\x20phone\x20TEXT\x20NOT\x20NULL)','⚠️\x20[DB]\x20JSON\x20init\x20failed:','entries','assign','trim','1679898bcgwfu','floor','message','allowed_users','antilink','SELECT\x20num\x20FROM\x20sudo_users','DELETE\x20FROM\x20msg_store\x20WHERE\x20timestamp\x20<\x20$1','writeFileSync','trusted_links','presence','5649770RdLTDm','⚠️\x20[PG\x20POOL\x20ERROR]:','existsSync','rows','map','warns','antighost_mode','indexOf','bannedUsers','INSERT\x20INTO\x20msg_store\x20(id,\x20jid,\x20sender,\x20message,\x20timestamp)\x20VALUES\x20($1,\x20$2,\x20$3,\x20$4,\x20$5)\x20ON\x20CONFLICT\x20(id,\x20jid)\x20DO\x20UPDATE\x20SET\x20message\x20=\x20$4,\x20timestamp\x20=\x20$5','SELECT\x20phone\x20FROM\x20lid_phone\x20WHERE\x20lid\x20=\x20$1\x20LIMIT\x201','warn','SELECT\x20role,\x20message\x20FROM\x20conversation_history\x20WHERE\x20num\x20=\x20$1\x20ORDER\x20BY\x20timestamp\x20DESC\x20LIMIT\x20$2','antighost_last','query','includes','SELECT\x201','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20welcome_image\x20TEXT\x20DEFAULT\x20\x27\x27','antigroupstatus','report','custom_goodbye','CREATE\x20INDEX\x20IF\x20NOT\x20EXISTS\x20idx_gs_jid\x20ON\x20group_settings(jid)','bannedGroups','parse','antispam','delete','SELECT\x20num\x20FROM\x20allowed_users','INSERT\x20INTO\x20allowed_users\x20(num)\x20VALUES\x20($1)\x20ON\x20CONFLICT\x20DO\x20NOTHING','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antighost_last\x20BIGINT\x20DEFAULT\x200','keys','CREATE\x20INDEX\x20IF\x20NOT\x20EXISTS\x20idx_ch_num\x20ON\x20conversation_history(num)','catch','warn_data','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antilinkgc\x20TEXT\x20DEFAULT\x20\x27off\x27','run','known_bots','INSERT\x20INTO\x20settings\x20(key,\x20value)\x20VALUES\x20($1,\x20$2)\x20ON\x20CONFLICT\x20(key)\x20DO\x20UPDATE\x20SET\x20value\x20=\x20$2','144XxPafb','22217MpNGBM','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20group_settings\x20(\x0a\x20\x20\x20\x20\x20\x20\x20\x20jid\x20TEXT\x20PRIMARY\x20KEY,\x20antidelete\x20INTEGER\x20DEFAULT\x201,\x20gcpresence\x20INTEGER\x20DEFAULT\x200,\x0a\x20\x20\x20\x20\x20\x20\x20\x20events\x20INTEGER\x20DEFAULT\x200,\x20antidemote\x20INTEGER\x20DEFAULT\x200,\x20antipromote\x20INTEGER\x20DEFAULT\x200,\x0a\x20\x20\x20\x20\x20\x20\x20\x20antilink\x20TEXT\x20DEFAULT\x20\x27off\x27,\x20antistatusmention\x20TEXT\x20DEFAULT\x20\x27off\x27,\x20antitag\x20INTEGER\x20DEFAULT\x200,\x0a\x20\x20\x20\x20\x20\x20\x20\x20welcome\x20INTEGER\x20DEFAULT\x200,\x20goodbye\x20INTEGER\x20DEFAULT\x200,\x20warn_limit\x20INTEGER\x20DEFAULT\x203,\x0a\x20\x20\x20\x20\x20\x20\x20\x20antiforeign\x20INTEGER\x20DEFAULT\x200,\x20custom_welcome\x20TEXT\x20DEFAULT\x20\x27\x27,\x20custom_goodbye\x20TEXT\x20DEFAULT\x20\x27\x27,\x0a\x20\x20\x20\x20\x20\x20\x20\x20trusted_links\x20TEXT\x20DEFAULT\x20\x27[]\x27,\x20antisticker\x20TEXT\x20DEFAULT\x20\x27off\x27,\x0a\x20\x20\x20\x20\x20\x20\x20\x20antispam\x20TEXT\x20DEFAULT\x20\x27off\x27,\x20antibot\x20TEXT\x20DEFAULT\x20\x27off\x27,\x0a\x20\x20\x20\x20\x20\x20\x20\x20antibadword\x20TEXT\x20DEFAULT\x20\x27off\x27,\x20bad_words\x20TEXT\x20DEFAULT\x20\x27[]\x27,\x20antigroupstatus\x20TEXT\x20DEFAULT\x20\x27off\x27,\x0a\x20\x20\x20\x20\x20\x20\x20\x20welcome_image\x20TEXT\x20DEFAULT\x20\x27\x27,\x20antilinkgc\x20TEXT\x20DEFAULT\x20\x27off\x27,\x20stealth\x20INTEGER\x20DEFAULT\x200,\x0a\x20\x20\x20\x20\x20\x20\x20\x20antighost\x20INTEGER\x20DEFAULT\x200,\x20antighost_days\x20INTEGER\x20DEFAULT\x207,\x20antighost_mode\x20TEXT\x20DEFAULT\x20\x27report\x27,\x20antighost_last\x20BIGINT\x20DEFAULT\x200\x0a\x20\x20\x20\x20)','groupSettings','3260680DEKCEl','CREATE\x20INDEX\x20IF\x20NOT\x20EXISTS\x20idx_ms_jid\x20ON\x20msg_store(jid)','timestamp','botName','DELETE\x20FROM\x20conversation_history\x20WHERE\x20num\x20=\x20$1','antipromote','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20conversation_history\x20(\x0a\x20\x20\x20\x20\x20\x20\x20\x20id\x20SERIAL\x20PRIMARY\x20KEY,\x20num\x20TEXT\x20NOT\x20NULL,\x20role\x20TEXT\x20NOT\x20NULL,\x0a\x20\x20\x20\x20\x20\x20\x20\x20message\x20TEXT\x20NOT\x20NULL,\x20timestamp\x20BIGINT\x20DEFAULT\x20EXTRACT(epoch\x20FROM\x20NOW())::BIGINT\x0a\x20\x20\x20\x20)','19255MNNBPr','false','filter','get','INSERT\x20INTO\x20warn_data\x20(jid,\x20\x22user\x22,\x20warns)\x20VALUES\x20($1,\x20$2,\x201)\x20ON\x20CONFLICT\x20(jid,\x20\x22user\x22)\x20DO\x20UPDATE\x20SET\x20warns\x20=\x20warn_data.warns\x20+\x201\x20RETURNING\x20warns','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20custom_goodbye\x20TEXT\x20DEFAULT\x20\x27\x27','value','banned_groups','json','antighost','isArray','DELETE\x20FROM\x20settings\x20WHERE\x20key\x20=\x20$1','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antiforeign\x20INTEGER\x20DEFAULT\x200','UPDATE\x20group_settings\x20SET\x20','msg_store','gcpresence','10irSUDi','✅\x20[DB]\x20Using\x20JSON\x20file\x20database\x20(whatsasena.json)','ttl','push','_m_','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antighost_days\x20INTEGER\x20DEFAULT\x207','INSERT\x20INTO\x20sudo_users\x20(num)\x20VALUES\x20($1)\x20ON\x20CONFLICT\x20DO\x20NOTHING','length','lid_phone','1197141vpxGEz','group_settings','stealth','off','true','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antibot\x20TEXT\x20DEFAULT\x20\x27off\x27','slice','sudo_users','goodbye','race','set','DATABASE_URL','INSERT\x20INTO\x20lid_phone\x20(lid,\x20phone)\x20VALUES\x20($1,\x20$2)\x20ON\x20CONFLICT\x20(lid)\x20DO\x20UPDATE\x20SET\x20phone\x20=\x20$2','reverse','toLowerCase','sudoUsers','antibot','12321XVSxif','antidelete','key','error','antisticker','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20custom_welcome\x20TEXT\x20DEFAULT\x20\x27\x27','log','bad_words','INSERT\x20INTO\x20conversation_history\x20(num,\x20role,\x20message)\x20VALUES\x20($1,\x20$2,\x20$3)','antighost_days','now','jid','welcome_image','knownBots'];a0_0xe9e9=function(){return _0x57326c;};return a0_0xe9e9();}(function(_0x4c7f1a,_0x4d0080){const _0x311090=a0_0x5ad0,_0x3c1b90=_0x4c7f1a();while(!![]){try{const _0x175575=parseInt(_0x311090(0x272))/0x1*(parseInt(_0x311090(0x200))/0x2)+parseInt(_0x311090(0x209))/0x3+parseInt(_0x311090(0x271))/0x4*(parseInt(_0x311090(0x27c))/0x5)+-parseInt(_0x311090(0x242))/0x6+-parseInt(_0x311090(0x24c))/0x7+-parseInt(_0x311090(0x275))/0x8+parseInt(_0x311090(0x21a))/0x9*(parseInt(_0x311090(0x22e))/0xa);if(_0x175575===_0x4d0080)break;else _0x3c1b90['push'](_0x3c1b90['shift']());}catch(_0x244597){_0x3c1b90['push'](_0x3c1b90['shift']());}}}(a0_0xe9e9,0x7155f));import{runtimeEnv}from'../configuration/settings.js';import{config}from'../configuration/settings.js';import a0_0x2ddd07 from'path';import a0_0x51c38c from'fs';import{Pool}from'pg';const _jsonDefaults=()=>({'settings':{},'group_settings':{},'conversation_history':[],'sudo_users':[],'banned_users':[],'allowed_users':[],'warn_data':{},'msg_store':{},'lid_phone':{}});let _jsonData=null,_jsonSaveTimer=null;const _jsonPath=a0_0x2ddd07['resolve']('./whatsasena.json');function _jsonFlush(){const _0x2569d3=a0_0x5ad0;try{a0_0x51c38c[_0x2569d3(0x249)](_jsonPath,JSON[_0x2569d3(0x232)](_jsonData,null,0x2));}catch{}}function a0_0x5ad0(_0x4631ba,_0x272e96){_0x4631ba=_0x4631ba-0x1f4;const _0xe9e987=a0_0xe9e9();let _0x5ad0ad=_0xe9e987[_0x4631ba];return _0x5ad0ad;}function _jsonSave(){if(_jsonSaveTimer)clearTimeout(_jsonSaveTimer);_jsonSaveTimer=setTimeout(_jsonFlush,0x190);}function initJson(){const _0x532ffc=a0_0x5ad0;try{if(a0_0x51c38c[_0x532ffc(0x24e)](_jsonPath)){const _0x49649f=a0_0x51c38c['readFileSync'](_jsonPath,'utf-8');_jsonData=Object[_0x532ffc(0x240)](_jsonDefaults(),JSON[_0x532ffc(0x263)](_0x49649f));}else _jsonData=_jsonDefaults();_backend=_0x532ffc(0x1f8),console['log'](_0x532ffc(0x201));}catch(_0xce9326){console['log'](_0x532ffc(0x23e),_0xce9326['message']);throw _0xce9326;}}const _GS_DEFAULTS={'jid':'','antidelete':0x1,'gcpresence':0x0,'events':0x0,'antidemote':0x0,'antipromote':0x0,'antilink':a0_0x2e0db1(0x20c),'antistatusmention':'off','antitag':0x0,'welcome':0x0,'goodbye':0x0,'warn_limit':0x3,'antiforeign':0x0,'custom_welcome':'','custom_goodbye':'','trusted_links':'[]','antisticker':'off','antispam':'off','antibot':'off','antibadword':a0_0x2e0db1(0x20c),'bad_words':'[]','antigroupstatus':a0_0x2e0db1(0x20c),'welcome_image':'','antilinkgc':a0_0x2e0db1(0x20c),'stealth':0x0,'antighost':0x0,'antighost_days':0x7,'antighost_mode':a0_0x2e0db1(0x25f),'antighost_last':0x0};function _jsonOp(_0x12d0aa,_0x377947,_0x2c5697){const _0x114a52=a0_0x2e0db1,_0x587fdc=(_0x377947||'')[_0x114a52(0x217)]()['trim']();if(_0x587fdc['includes'](_0x114a52(0x245))){const _0x564161=_jsonData['allowed_users'];if(_0x12d0aa===_0x114a52(0x233))return _0x564161['map'](_0x47986c=>({'num':_0x47986c}));if(_0x12d0aa==='run'&&_0x587fdc[_0x114a52(0x25b)](_0x114a52(0x265))){const _0x12cfcd=_0x564161['indexOf'](_0x2c5697[0x0]);if(_0x12cfcd>-0x1)_0x564161['splice'](_0x12cfcd,0x1);_jsonSave();return;}if(_0x12d0aa==='run'){if(!_0x564161[_0x114a52(0x25b)](_0x2c5697[0x0]))_0x564161['push'](_0x2c5697[0x0]);_jsonSave();return;}}if(_0x587fdc[_0x114a52(0x25b)](_0x114a52(0x210))){const _0x1d3bd9=_jsonData['sudo_users'];if(_0x12d0aa===_0x114a52(0x233))return _0x1d3bd9['map'](_0x12f8ae=>({'num':_0x12f8ae}));if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc['includes']('delete')){const _0x5d5a54=_0x1d3bd9[_0x114a52(0x253)](_0x2c5697[0x0]);if(_0x5d5a54>-0x1)_0x1d3bd9[_0x114a52(0x22b)](_0x5d5a54,0x1);_jsonSave();return;}if(_0x12d0aa===_0x114a52(0x26e)){if(!_0x1d3bd9[_0x114a52(0x25b)](_0x2c5697[0x0]))_0x1d3bd9[_0x114a52(0x203)](_0x2c5697[0x0]);_jsonSave();return;}}if(_0x587fdc['includes']('banned_users')){const _0x3cad6a=_jsonData['banned_users'];if(_0x12d0aa==='all')return _0x3cad6a[_0x114a52(0x250)](_0x5140e9=>({'num':_0x5140e9}));if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc[_0x114a52(0x25b)]('delete')){const _0xc8c49a=_0x3cad6a[_0x114a52(0x253)](_0x2c5697[0x0]);if(_0xc8c49a>-0x1)_0x3cad6a['splice'](_0xc8c49a,0x1);_jsonSave();return;}if(_0x12d0aa===_0x114a52(0x26e)){if(!_0x3cad6a[_0x114a52(0x25b)](_0x2c5697[0x0]))_0x3cad6a[_0x114a52(0x203)](_0x2c5697[0x0]);_jsonSave();return;}}if(_0x587fdc[_0x114a52(0x25b)]('settings')&&!_0x587fdc['includes'](_0x114a52(0x20a))){if(_0x12d0aa==='all'){const _0x3fb0b7=[];for(const [_0x9b9891,_0x3c0fc8]of Object[_0x114a52(0x23f)](_jsonData[_0x114a52(0x23b)]))_0x3fb0b7['push']({'key':_0x9b9891,'value':_0x3c0fc8});return _0x3fb0b7;}if(_0x12d0aa==='run'){_jsonData[_0x114a52(0x23b)][_0x2c5697[0x0]]=_0x2c5697[0x1],_jsonSave();return;}}if(_0x587fdc['includes'](_0x114a52(0x20a))){if(_0x12d0aa==='get'){const _0x29655b=_jsonData[_0x114a52(0x20a)][_0x2c5697[0x0]];return _0x29655b?{..._GS_DEFAULTS,..._0x29655b}:null;}_0x12d0aa==='run'&&_0x587fdc[_0x114a52(0x25b)]('insert')&&_0x2c5697[0x0]&&!_jsonData['group_settings'][_0x2c5697[0x0]]&&(_jsonData[_0x114a52(0x20a)][_0x2c5697[0x0]]={..._GS_DEFAULTS,'jid':_0x2c5697[0x0]},_jsonSave());return;}if(_0x587fdc['includes']('conversation_history')){if(_0x12d0aa==='all'){const _0xe8a727=_0x2c5697[0x0],_0x5e985d=_0x2c5697[0x1]||0x14;return _jsonData[_0x114a52(0x228)]['filter'](_0x5d9326=>_0x5d9326[_0x114a52(0x231)]===_0xe8a727)[_0x114a52(0x20f)](-_0x5e985d);}if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc[_0x114a52(0x25b)](_0x114a52(0x235))){_jsonData['conversation_history'][_0x114a52(0x203)]({'num':_0x2c5697[0x0],'role':_0x2c5697[0x1],'message':_0x2c5697[0x2],'timestamp':Math[_0x114a52(0x243)](Date[_0x114a52(0x224)]()/0x3e8)});if(_jsonData[_0x114a52(0x228)][_0x114a52(0x207)]>0x7d0)_jsonData[_0x114a52(0x228)]=_jsonData['conversation_history'][_0x114a52(0x20f)](-0x3e8);_jsonSave();return;}if(_0x12d0aa==='run'&&_0x587fdc[_0x114a52(0x25b)](_0x114a52(0x265))&&_0x2c5697['length']===0x1){_jsonData[_0x114a52(0x228)]=_jsonData[_0x114a52(0x228)][_0x114a52(0x27e)](_0x5bb750=>_0x5bb750[_0x114a52(0x231)]!==_0x2c5697[0x0]),_jsonSave();return;}if(_0x12d0aa===_0x114a52(0x26e)){const _0x40878b=_0x2c5697[0x0];_jsonData[_0x114a52(0x228)]=_jsonData[_0x114a52(0x228)][_0x114a52(0x27e)](_0x576b1e=>(_0x576b1e[_0x114a52(0x277)]||0x0)>_0x40878b),_jsonSave();return;}}if(_0x587fdc[_0x114a52(0x25b)]('warn_data')){const _0x3fbae6=(_0x2c5697[0x0]||'')+'|'+(_0x2c5697[0x1]||'');if(_0x12d0aa===_0x114a52(0x27f))return _jsonData[_0x114a52(0x26c)][_0x3fbae6]!==undefined?{'warns':_jsonData[_0x114a52(0x26c)][_0x3fbae6]}:null;if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc[_0x114a52(0x25b)](_0x114a52(0x265))){delete _jsonData[_0x114a52(0x26c)][_0x3fbae6],_jsonSave();return;}if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc[_0x114a52(0x25b)]('insert')){_jsonData[_0x114a52(0x26c)][_0x3fbae6]=0x1,_jsonSave();return;}if(_0x12d0aa==='run'&&_0x587fdc['includes']('update')){_jsonData[_0x114a52(0x26c)][_0x3fbae6]=(_jsonData['warn_data'][_0x3fbae6]||0x0)+0x1,_jsonSave();return;}}if(_0x587fdc['includes']('msg_store')){if(_0x12d0aa===_0x114a52(0x27f))return _jsonData[_0x114a52(0x1fe)][_0x2c5697[0x0]]||null;if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc[_0x114a52(0x25b)]('insert')){_jsonData[_0x114a52(0x1fe)][_0x2c5697[0x0]]={'id':_0x2c5697[0x0],'jid':_0x2c5697[0x1],'sender':_0x2c5697[0x2],'message':_0x2c5697[0x3],'timestamp':_0x2c5697[0x4]};const _0x51f41e=Object['keys'](_jsonData['msg_store']);_0x51f41e[_0x114a52(0x207)]>0x3e8&&delete _jsonData['msg_store'][_0x51f41e[0x0]];_jsonSave();return;}if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc[_0x114a52(0x25b)](_0x114a52(0x265))&&_0x2c5697['length']>=0x2){delete _jsonData[_0x114a52(0x1fe)][_0x2c5697[0x0]],_jsonSave();return;}if(_0x12d0aa===_0x114a52(0x26e)&&_0x587fdc['includes']('delete')){const _0x4b5b84=_0x2c5697[0x0];for(const [_0x1c473f,_0x103e88]of Object['entries'](_jsonData[_0x114a52(0x1fe)])){if((_0x103e88[_0x114a52(0x277)]||0x0)<_0x4b5b84)delete _jsonData['msg_store'][_0x1c473f];}_jsonSave();return;}}if(_0x587fdc['includes'](_0x114a52(0x208))){if(_0x12d0aa==='get')return _jsonData[_0x114a52(0x208)][_0x2c5697[0x0]]?{'phone':_jsonData[_0x114a52(0x208)][_0x2c5697[0x0]]}:null;if(_0x12d0aa==='run'&&_0x587fdc[_0x114a52(0x25b)]('insert')){_jsonData[_0x114a52(0x208)][_0x2c5697[0x0]]=_0x2c5697[0x1];const _0x2bb9bb=Object[_0x114a52(0x269)](_jsonData[_0x114a52(0x208)]);_0x2bb9bb[_0x114a52(0x207)]>0x1f4&&delete _jsonData[_0x114a52(0x208)][_0x2bb9bb[0x0]];_jsonSave();return;}}return _0x12d0aa===_0x114a52(0x233)?[]:null;}let _backend=null,_pg=null,_ready=null;const cache={'settings':{'data':null,'time':0x0,'ttl':0x7530},'sudoUsers':{'data':null,'time':0x0,'ttl':0xea60},'bannedUsers':{'data':null,'time':0x0,'ttl':0xea60},'bannedGroups':{'data':null,'time':0x0,'ttl':0x7530},'knownBots':{'data':null,'time':0x0},'groupSettings':new Map()},GS_TTL=0xea60;function isCacheValid(_0xa75a30){const _0x4d3b6e=a0_0x2e0db1;return _0xa75a30[_0x4d3b6e(0x22a)]!==null&&Date['now']()-_0xa75a30[_0x4d3b6e(0x239)]<_0xa75a30[_0x4d3b6e(0x202)];}const _settingsListeners=[],_sudoListeners=[],_bannedListeners=[];function registerSettingsListener(_0x547ae2){const _0x5dbe1f=a0_0x2e0db1;_settingsListeners[_0x5dbe1f(0x203)](_0x547ae2);}function registerSudoListener(_0x3d1798){const _0x4b2d2b=a0_0x2e0db1;_sudoListeners[_0x4b2d2b(0x203)](_0x3d1798);}function registerBannedListener(_0x2bd3d5){const _0x377f3a=a0_0x2e0db1;_bannedListeners[_0x377f3a(0x203)](_0x2bd3d5);}function _notify(_0x4f8293){_0x4f8293['forEach'](_0x485f04=>{try{_0x485f04();}catch{}});}function getBackend(){return _backend;}const PG_SCHEMA=[a0_0x2e0db1(0x22d),a0_0x2e0db1(0x273),a0_0x2e0db1(0x27b),'CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20sudo_users\x20(num\x20TEXT\x20PRIMARY\x20KEY)','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20banned_users\x20(num\x20TEXT\x20PRIMARY\x20KEY)','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20allowed_users\x20(num\x20TEXT\x20PRIMARY\x20KEY)','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20warn_data\x20(jid\x20TEXT\x20NOT\x20NULL,\x20\x22user\x22\x20TEXT\x20NOT\x20NULL,\x20warns\x20INTEGER\x20DEFAULT\x200,\x20PRIMARY\x20KEY\x20(jid,\x20\x22user\x22))','CREATE\x20TABLE\x20IF\x20NOT\x20EXISTS\x20msg_store\x20(\x0a\x20\x20\x20\x20\x20\x20\x20\x20id\x20TEXT\x20NOT\x20NULL,\x20jid\x20TEXT\x20NOT\x20NULL,\x20sender\x20TEXT,\x20message\x20TEXT\x20NOT\x20NULL,\x0a\x20\x20\x20\x20\x20\x20\x20\x20timestamp\x20BIGINT\x20NOT\x20NULL,\x20PRIMARY\x20KEY\x20(id,\x20jid)\x0a\x20\x20\x20\x20)',a0_0x2e0db1(0x23d),a0_0x2e0db1(0x26a),'CREATE\x20INDEX\x20IF\x20NOT\x20EXISTS\x20idx_ms_ts\x20ON\x20msg_store(timestamp)',a0_0x2e0db1(0x276),'CREATE\x20INDEX\x20IF\x20NOT\x20EXISTS\x20idx_ch_ts\x20ON\x20conversation_history(timestamp)',a0_0x2e0db1(0x261)];async function tryInitPg(){const _0x21893f=a0_0x2e0db1;try{const _0x4ebca6=new Pool({'connectionString':runtimeEnv[_0x21893f(0x214)],'ssl':{'rejectUnauthorized':![]},'connectionTimeoutMillis':0x2710,'idleTimeoutMillis':0x493e0,'max':0xa,'min':0x1,'allowExitOnIdle':![],'keepAlive':!![],'keepAliveInitialDelayMillis':0x2710});_0x4ebca6['on'](_0x21893f(0x21d),_0x131fe2=>{const _0x5b6021=_0x21893f;console['log'](_0x5b6021(0x24d),_0x131fe2['message']);}),await Promise[_0x21893f(0x212)]([_0x4ebca6[_0x21893f(0x25a)](_0x21893f(0x25c)),new Promise((_0x807dbf,_0x3b9043)=>setTimeout(()=>_0x3b9043(new Error(_0x21893f(0x238))),0x4e20))]);for(const _0x2fec26 of PG_SCHEMA){try{await _0x4ebca6[_0x21893f(0x25a)](_0x2fec26);}catch{}}const _0x44feca=[_0x21893f(0x1fc),_0x21893f(0x21f),_0x21893f(0x1f5),'ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20trusted_links\x20TEXT\x20DEFAULT\x20\x27[]\x27','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antisticker\x20TEXT\x20DEFAULT\x20\x27off\x27','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antispam\x20TEXT\x20DEFAULT\x20\x27off\x27',_0x21893f(0x20e),_0x21893f(0x229),'ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antibadword\x20TEXT\x20DEFAULT\x20\x27off\x27',_0x21893f(0x230),_0x21893f(0x237),_0x21893f(0x25d),_0x21893f(0x26d),'ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20stealth\x20INTEGER\x20DEFAULT\x200','ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antighost\x20INTEGER\x20DEFAULT\x200',_0x21893f(0x205),'ALTER\x20TABLE\x20group_settings\x20ADD\x20COLUMN\x20IF\x20NOT\x20EXISTS\x20antighost_mode\x20TEXT\x20DEFAULT\x20\x27report\x27',_0x21893f(0x268)];for(const _0x5e3d8a of _0x44feca){try{await _0x4ebca6[_0x21893f(0x25a)](_0x5e3d8a);}catch{}}return setInterval(()=>{const _0x4a43a0=_0x21893f;_0x4ebca6['query'](_0x4a43a0(0x25c))[_0x4a43a0(0x26b)](()=>{});},0x3*0x3c*0x3e8),_pg=_0x4ebca6,_backend='pg',console[_0x21893f(0x220)]('✅\x20[DB]\x20Using\x20PostgreSQL'),!![];}catch(_0x258f57){return console['log']('⚠️\x20[DB]\x20PostgreSQL\x20unavailable\x20('+_0x258f57['message']+')\x20—\x20using\x20fallback'),![];}}_ready=((async()=>{const _0x3ebbb8=a0_0x2e0db1;if(runtimeEnv['DATABASE_URL']){const _0x522625=await tryInitPg();if(!_0x522625)try{initJson();}catch(_0x4d42c5){console['log']('⚠️\x20[DB]\x20JSON\x20fallback\x20also\x20failed:',_0x4d42c5[_0x3ebbb8(0x244)]);}}else try{initJson();}catch(_0x358894){console[_0x3ebbb8(0x220)]('⚠️\x20[DB]\x20JSON\x20init\x20failed:',_0x358894[_0x3ebbb8(0x244)]);}})());async function ensureReady(){await _ready;}async function qAll(_0x497700,_0x2e92ed=[]){const _0x2487e2=a0_0x2e0db1;await ensureReady();if(_backend==='pg')return(await _pg[_0x2487e2(0x25a)](_0x497700,_0x2e92ed))[_0x2487e2(0x24f)];return _jsonOp(_0x2487e2(0x233),_0x497700,_0x2e92ed)||[];}async function qGet(_0x234146,_0x4ad29d=[]){const _0x457b0b=a0_0x2e0db1;await ensureReady();if(_backend==='pg')return(await _pg['query'](_0x234146,_0x4ad29d))[_0x457b0b(0x24f)][0x0]||null;return _jsonOp('get',_0x234146,_0x4ad29d)||null;}async function qRun(_0x38641d,_0x5d079a=[]){await ensureReady();if(_backend==='pg'){await _pg['query'](_0x38641d,_0x5d079a);return;}_jsonOp('run',_0x38641d,_0x5d079a);}async function initializeDatabase(){await ensureReady();}async function getSettings(){const _0x5cb9e4=a0_0x2e0db1;if(isCacheValid(cache[_0x5cb9e4(0x23b)]))return cache['settings'][_0x5cb9e4(0x22a)];const _0x4a7d87=await qAll(_0x5cb9e4(0x22c)),_0x2f18c1={'prefix':config['prefix'],'mode':config['mode'],'botname':config[_0x5cb9e4(0x278)],'startmessage':!![],'menuStyle':0x1,'chatbotpm':![],'autoview':!![],'autoread':![],'antidelete':![],'stealth':![],'autoai':![],'techai':!![],'ultratechagent':!![],'anticall':![],'antiviewonce':![],'presence':config[_0x5cb9e4(0x24b)]},_0x5698ae={..._0x2f18c1};for(const _0x3e6e0d of _0x4a7d87){try{_0x5698ae[_0x3e6e0d[_0x5cb9e4(0x21c)]]=JSON[_0x5cb9e4(0x263)](_0x3e6e0d[_0x5cb9e4(0x1f6)]);}catch{_0x5698ae[_0x3e6e0d[_0x5cb9e4(0x21c)]]=_0x3e6e0d[_0x5cb9e4(0x1f6)];}}return cache[_0x5cb9e4(0x23b)]['data']=_0x5698ae,cache['settings'][_0x5cb9e4(0x239)]=Date['now'](),_0x5698ae;}async function updateSetting(_0x1bb2e1,_0x543cfe){const _0x26fe0e=a0_0x2e0db1,_0x534a98=JSON['stringify'](_0x543cfe);await qRun(_0x26fe0e(0x270),[_0x1bb2e1,_0x534a98]),cache[_0x26fe0e(0x23b)][_0x26fe0e(0x22a)]=null,_notify(_settingsListeners);}async function getGroupSettingsFresh(_0x3a94c0){const _0x67b077=a0_0x2e0db1;return cache[_0x67b077(0x274)][_0x67b077(0x265)](_0x3a94c0),getGroupSettings(_0x3a94c0);}async function getGroupSettings(_0x14cd9b){const _0x410a77=a0_0x2e0db1,_0x5b5930=cache[_0x410a77(0x274)][_0x410a77(0x27f)](_0x14cd9b);if(_0x5b5930&&Date[_0x410a77(0x224)]()-_0x5b5930[_0x410a77(0x239)]<GS_TTL)return _0x5b5930[_0x410a77(0x22a)];const _0x5aa533=await qGet('SELECT\x20*\x20FROM\x20group_settings\x20WHERE\x20jid\x20=\x20$1',[_0x14cd9b]),_0x18a5bc=_0x5aa533?{'antidelete':!!_0x5aa533[_0x410a77(0x21b)],'gcpresence':!!_0x5aa533[_0x410a77(0x1ff)],'events':!!_0x5aa533['events'],'antidemote':!!_0x5aa533['antidemote'],'antipromote':!!_0x5aa533[_0x410a77(0x27a)],'antilink':_0x5aa533[_0x410a77(0x246)]||_0x410a77(0x20c),'antistatusmention':_0x5aa533['antistatusmention']||'off','antitag':!!_0x5aa533['antitag'],'welcome':!!_0x5aa533['welcome'],'goodbye':!!_0x5aa533[_0x410a77(0x211)],'warn_limit':_0x5aa533[_0x410a77(0x22f)]||0x3,'antiforeign':!!_0x5aa533['antiforeign'],'custom_welcome':_0x5aa533['custom_welcome']||'','custom_goodbye':_0x5aa533[_0x410a77(0x260)]||'','trusted_links':_0x5aa533[_0x410a77(0x24a)]||'[]','antisticker':_0x5aa533[_0x410a77(0x21e)]||_0x410a77(0x20c),'antispam':_0x5aa533[_0x410a77(0x264)]||_0x410a77(0x20c),'antibot':_0x5aa533[_0x410a77(0x219)]===_0x410a77(0x257)||_0x5aa533['antibot']==='remove'?_0x5aa533[_0x410a77(0x219)]:_0x5aa533[_0x410a77(0x219)]===0x1||_0x5aa533[_0x410a77(0x219)]===!![]||_0x5aa533[_0x410a77(0x219)]==='1'?'warn':'off','antibadword':_0x5aa533['antibadword']||'off','bad_words':_0x5aa533[_0x410a77(0x221)]||'[]','antigroupstatus':_0x5aa533[_0x410a77(0x25e)]||'off','welcome_image':_0x5aa533[_0x410a77(0x226)]||'','antilinkgc':_0x5aa533[_0x410a77(0x234)]||'off','stealth':!!_0x5aa533[_0x410a77(0x20b)],'antighost':!!_0x5aa533[_0x410a77(0x1f9)],'antighost_days':_0x5aa533['antighost_days']||0x7,'antighost_mode':_0x5aa533[_0x410a77(0x252)]||_0x410a77(0x25f),'antighost_last':_0x5aa533[_0x410a77(0x259)]||0x0}:{'antidelete':!![],'gcpresence':![],'events':![],'antidemote':![],'antipromote':![],'antilink':_0x410a77(0x20c),'antistatusmention':_0x410a77(0x20c),'antitag':![],'welcome':![],'goodbye':![],'warn_limit':0x3,'antiforeign':![],'custom_welcome':'','custom_goodbye':'','trusted_links':'[]','antisticker':'off','antispam':_0x410a77(0x20c),'antibot':'off','antibadword':'off','bad_words':'[]','antigroupstatus':_0x410a77(0x20c),'welcome_image':'','antilinkgc':'off','stealth':![],'antighost':![],'antighost_days':0x7,'antighost_mode':_0x410a77(0x25f),'antighost_last':0x0};return cache['groupSettings'][_0x410a77(0x213)](_0x14cd9b,{'data':_0x18a5bc,'time':Date['now']()}),_0x18a5bc;}async function updateGroupSetting(_0x3a35f6,_0x1e1041,_0xe70de6){const _0x346f80=a0_0x2e0db1;await ensureReady();const _0x59c7f6=_0xe70de6===!![]||_0xe70de6===_0x346f80(0x20d)?0x1:_0xe70de6===![]||_0xe70de6===_0x346f80(0x27d)?0x0:_0xe70de6;_backend==='pg'?(await _pg[_0x346f80(0x25a)]('INSERT\x20INTO\x20group_settings\x20(jid)\x20VALUES\x20($1)\x20ON\x20CONFLICT\x20(jid)\x20DO\x20NOTHING',[_0x3a35f6]),await _pg[_0x346f80(0x25a)](_0x346f80(0x1fd)+_0x1e1041+'\x20=\x20$1\x20WHERE\x20jid\x20=\x20$2',[_0x59c7f6,_0x3a35f6])):(!_jsonData[_0x346f80(0x20a)][_0x3a35f6]&&(_jsonData['group_settings'][_0x3a35f6]={..._GS_DEFAULTS,'jid':_0x3a35f6}),_jsonData[_0x346f80(0x20a)][_0x3a35f6][_0x1e1041]=_0x59c7f6,_jsonSave()),cache[_0x346f80(0x274)][_0x346f80(0x265)](_0x3a35f6);}async function listAntighostGroups(){const _0x17de74=a0_0x2e0db1;await ensureReady();if(_backend==='pg'){const _0x2308fb=await qAll('SELECT\x20jid,\x20antighost_days,\x20antighost_mode,\x20antighost_last\x20FROM\x20group_settings\x20WHERE\x20antighost\x20=\x201');return(_0x2308fb||[])[_0x17de74(0x250)](_0x1307b1=>({'jid':_0x1307b1[_0x17de74(0x225)],'antighost_days':_0x1307b1[_0x17de74(0x223)]||0x7,'antighost_mode':_0x1307b1[_0x17de74(0x252)]||_0x17de74(0x25f),'antighost_last':_0x1307b1[_0x17de74(0x259)]||0x0}));}const _0xf5f0ce=[];for(const [_0x4d0030,_0x3b6214]of Object[_0x17de74(0x23f)](_jsonData[_0x17de74(0x20a)]||{})){_0x3b6214&&(_0x3b6214[_0x17de74(0x1f9)]===0x1||_0x3b6214['antighost']===!![]||_0x3b6214[_0x17de74(0x1f9)]==='1')&&_0xf5f0ce['push']({'jid':_0x4d0030,'antighost_days':_0x3b6214['antighost_days']||0x7,'antighost_mode':_0x3b6214[_0x17de74(0x252)]||_0x17de74(0x25f),'antighost_last':_0x3b6214['antighost_last']||0x0});}return _0xf5f0ce;}async function getTrustedLinks(_0x56d259){const _0x179ed9=a0_0x2e0db1,_0x21e6c4=await getGroupSettings(_0x56d259);try{return JSON[_0x179ed9(0x263)](_0x21e6c4[_0x179ed9(0x24a)]||'[]');}catch{return[];}}async function addTrustedLink(_0x4dd9ad,_0x196fb7){const _0x534c01=a0_0x2e0db1,_0x47d9de=await getTrustedLinks(_0x4dd9ad);!_0x47d9de[_0x534c01(0x25b)](_0x196fb7)&&(_0x47d9de[_0x534c01(0x203)](_0x196fb7),await updateGroupSetting(_0x4dd9ad,'trusted_links',JSON[_0x534c01(0x232)](_0x47d9de)));}async function removeTrustedLink(_0x34aa5b,_0x33252e){const _0x3fe306=a0_0x2e0db1,_0x3b2c31=await getTrustedLinks(_0x34aa5b),_0x2f43c7=_0x3b2c31['filter'](_0x42c35b=>_0x42c35b!==_0x33252e);await updateGroupSetting(_0x34aa5b,_0x3fe306(0x24a),JSON['stringify'](_0x2f43c7));}async function getBadWords(_0x683c2){const _0x24de7b=a0_0x2e0db1,_0x40da92=await getGroupSettings(_0x683c2);try{return JSON['parse'](_0x40da92[_0x24de7b(0x221)]||'[]');}catch{return[];}}async function addBadWord(_0x2eaa0e,_0x3c1552){const _0x1da0fc=a0_0x2e0db1,_0x1776f4=await getBadWords(_0x2eaa0e),_0x52e99d=_0x3c1552['toLowerCase']()[_0x1da0fc(0x241)]();_0x52e99d&&!_0x1776f4[_0x1da0fc(0x25b)](_0x52e99d)&&(_0x1776f4[_0x1da0fc(0x203)](_0x52e99d),await updateGroupSetting(_0x2eaa0e,_0x1da0fc(0x221),JSON[_0x1da0fc(0x232)](_0x1776f4)));}async function removeBadWord(_0x177508,_0xfed9fc){const _0x486c30=a0_0x2e0db1,_0xfa7ed4=await getBadWords(_0x177508),_0x581bf8=_0xfed9fc['toLowerCase']()[_0x486c30(0x241)](),_0xad6260=_0xfa7ed4['filter'](_0x109cc3=>_0x109cc3!==_0x581bf8);await updateGroupSetting(_0x177508,'bad_words',JSON['stringify'](_0xad6260));}async function getBannedGroups(){const _0x15409d=a0_0x2e0db1;if(isCacheValid(cache['bannedGroups']))return cache[_0x15409d(0x262)]['data'];const _0x17707f=await qGet('SELECT\x20value\x20FROM\x20settings\x20WHERE\x20key\x20=\x20\x27banned_groups\x27',[]);let _0x1c89dd=[];if(_0x17707f?.[_0x15409d(0x1f6)])try{_0x1c89dd=JSON[_0x15409d(0x263)](_0x17707f['value']);}catch{_0x1c89dd=[];}else{if(_backend==='json'&&_jsonData?.['settings']?.[_0x15409d(0x1f7)])try{_0x1c89dd=JSON['parse'](_jsonData['settings']['banned_groups']);}catch{_0x1c89dd=[];}}if(!Array[_0x15409d(0x1fa)](_0x1c89dd))_0x1c89dd=[];return cache[_0x15409d(0x262)]['data']=_0x1c89dd,cache[_0x15409d(0x262)]['time']=Date['now'](),_0x1c89dd;}async function addBannedGroup(_0x50ca1d){const _0x11dc17=a0_0x2e0db1,_0x329942=await getBannedGroups();!_0x329942[_0x11dc17(0x25b)](_0x50ca1d)&&(_0x329942[_0x11dc17(0x203)](_0x50ca1d),await updateSetting(_0x11dc17(0x1f7),JSON['stringify'](_0x329942)),cache[_0x11dc17(0x262)]['data']=null);}async function removeBannedGroup(_0x12a406){const _0x5328c1=a0_0x2e0db1,_0x12a5df=await getBannedGroups(),_0x3c9b47=_0x12a5df[_0x5328c1(0x27e)](_0x58c4a0=>_0x58c4a0!==_0x12a406);await updateSetting('banned_groups',JSON['stringify'](_0x3c9b47)),cache[_0x5328c1(0x262)][_0x5328c1(0x22a)]=null;}async function getKnownBots(){const _0x1e5ca6=a0_0x2e0db1;if(isCacheValid(cache[_0x1e5ca6(0x227)]))return cache['knownBots']['data'];const _0x163b4c=await qGet(_0x1e5ca6(0x23c),[]);let _0x4d9345=[];if(_0x163b4c?.[_0x1e5ca6(0x1f6)])try{_0x4d9345=JSON[_0x1e5ca6(0x263)](_0x163b4c['value']);}catch{_0x4d9345=[];}else{if(_backend==='json'&&_jsonData?.['settings']?.['known_bots'])try{_0x4d9345=JSON[_0x1e5ca6(0x263)](_jsonData['settings']['known_bots']);}catch{_0x4d9345=[];}}if(!Array['isArray'](_0x4d9345))_0x4d9345=[];return cache[_0x1e5ca6(0x227)]['data']=_0x4d9345,cache[_0x1e5ca6(0x227)]['time']=Date['now'](),_0x4d9345;}async function addKnownBot(_0x3cfaeb){const _0x250225=a0_0x2e0db1,_0x4c2545=await getKnownBots();!_0x4c2545[_0x250225(0x25b)](_0x3cfaeb)&&(_0x4c2545[_0x250225(0x203)](_0x3cfaeb),await updateSetting(_0x250225(0x26f),JSON[_0x250225(0x232)](_0x4c2545)),cache[_0x250225(0x227)][_0x250225(0x22a)]=null);}async function removeKnownBot(_0x3acb2a){const _0x96fb0=a0_0x2e0db1,_0x3ef362=await getKnownBots(),_0x8e4c65=_0x3ef362['filter'](_0xc4525a=>_0xc4525a!==_0x3acb2a);await updateSetting(_0x96fb0(0x26f),JSON['stringify'](_0x8e4c65)),cache[_0x96fb0(0x227)][_0x96fb0(0x22a)]=null;}async function banUser(_0x58437f){const _0x3c2b84=a0_0x2e0db1;await qRun('INSERT\x20INTO\x20banned_users\x20(num)\x20VALUES\x20($1)\x20ON\x20CONFLICT\x20DO\x20NOTHING',[_0x58437f]),cache[_0x3c2b84(0x254)][_0x3c2b84(0x22a)]=null,_notify(_bannedListeners);}async function unbanUser(_0x42e3f7){const _0x41958a=a0_0x2e0db1;await qRun('DELETE\x20FROM\x20banned_users\x20WHERE\x20num\x20=\x20$1',[_0x42e3f7]),cache[_0x41958a(0x254)][_0x41958a(0x22a)]=null,_notify(_bannedListeners);}async function getBannedUsers(){const _0x15121c=a0_0x2e0db1;if(isCacheValid(cache[_0x15121c(0x254)]))return cache[_0x15121c(0x254)][_0x15121c(0x22a)];const _0x306a68=await qAll('SELECT\x20num\x20FROM\x20banned_users'),_0x282a24=_0x306a68[_0x15121c(0x250)](_0x2da28f=>_0x2da28f[_0x15121c(0x231)]);return cache[_0x15121c(0x254)]['data']=_0x282a24,cache[_0x15121c(0x254)]['time']=Date[_0x15121c(0x224)](),_0x282a24;}async function addSudoUser(_0x47d24b){const _0x3e42c8=a0_0x2e0db1;await qRun(_0x3e42c8(0x206),[_0x47d24b]),cache['sudoUsers']['data']=null,_notify(_sudoListeners);}async function removeSudoUser(_0x513a47){const _0x2abc61=a0_0x2e0db1;await qRun('DELETE\x20FROM\x20sudo_users\x20WHERE\x20num\x20=\x20$1',[_0x513a47]),cache['sudoUsers'][_0x2abc61(0x22a)]=null,_notify(_sudoListeners);}async function getSudoUsers(){const _0x30d4e0=a0_0x2e0db1;if(isCacheValid(cache['sudoUsers']))return cache[_0x30d4e0(0x218)][_0x30d4e0(0x22a)];const _0x81f415=await qAll(_0x30d4e0(0x247)),_0x34c781=_0x81f415[_0x30d4e0(0x250)](_0x382c3e=>_0x382c3e['num']);return cache[_0x30d4e0(0x218)][_0x30d4e0(0x22a)]=_0x34c781,cache['sudoUsers']['time']=Date[_0x30d4e0(0x224)](),_0x34c781;}async function getAllowedUsers(){const _0x5f4aa0=a0_0x2e0db1,_0x4de5a5=await qAll(_0x5f4aa0(0x266));return _0x4de5a5[_0x5f4aa0(0x250)](_0x4bc86c=>_0x4bc86c[_0x5f4aa0(0x231)]);}async function addAllowedUser(_0x58beca){const _0x36ad38=a0_0x2e0db1;await qRun(_0x36ad38(0x267),[_0x58beca]);}async function removeAllowedUser(_0x3b3900){await qRun('DELETE\x20FROM\x20allowed_users\x20WHERE\x20num\x20=\x20$1',[_0x3b3900]);}async function getConversationHistory(_0x2af224,_0x2d36a7=0x14){const _0x1bd860=a0_0x2e0db1,_0xe7a2d1=await qAll(_0x1bd860(0x258),[_0x2af224,_0x2d36a7]);return _0xe7a2d1[_0x1bd860(0x216)]();}async function addConversationMessage(_0x4405d5,_0x5bfdfb,_0x369c9c){const _0x4ef36b=a0_0x2e0db1;await qRun(_0x4ef36b(0x222),[_0x4405d5,_0x5bfdfb,_0x369c9c]);if(_backend==='pg')_pg['query']('DELETE\x20FROM\x20conversation_history\x20WHERE\x20num\x20=\x20$1\x20AND\x20id\x20NOT\x20IN\x20(SELECT\x20id\x20FROM\x20conversation_history\x20WHERE\x20num\x20=\x20$1\x20ORDER\x20BY\x20timestamp\x20DESC\x20LIMIT\x2050)',[_0x4405d5])[_0x4ef36b(0x26b)](()=>{});else{const _0x27b9ee=_jsonData[_0x4ef36b(0x228)],_0xccf886=_0x27b9ee[_0x4ef36b(0x27e)](_0x5b9d2b=>_0x5b9d2b[_0x4ef36b(0x231)]===_0x4405d5);if(_0xccf886['length']>0x32){const _0x235a18=_0xccf886[_0x4ef36b(0x20f)](0x0,_0xccf886[_0x4ef36b(0x207)]-0x32);_jsonData[_0x4ef36b(0x228)]=_0x27b9ee['filter'](_0x308540=>!_0x235a18[_0x4ef36b(0x25b)](_0x308540)),_jsonSave();}}}async function clearConversationHistory(_0x2cde89){const _0xfae1d8=a0_0x2e0db1;await qRun(_0xfae1d8(0x279),[_0x2cde89]);}function clearOldConversationHistory(_0x1a2e44=0x5){const _0x548328=a0_0x2e0db1,_0x33fcd4=Math['floor'](Date[_0x548328(0x224)]()/0x3e8)-_0x1a2e44*0xe10;if(_backend==='pg')_pg['query']('DELETE\x20FROM\x20conversation_history\x20WHERE\x20timestamp\x20<\x20$1',[_0x33fcd4])[_0x548328(0x26b)](()=>{});else _jsonData&&(_jsonData[_0x548328(0x228)]=_jsonData['conversation_history']['filter'](_0x9f80af=>(_0x9f80af['timestamp']||0x0)>_0x33fcd4),_jsonSave());}async function getWarnCount(_0x39a639,_0x3d8fe9){const _0x3135c3=a0_0x2e0db1,_0x5275dd=await qGet(_0x3135c3(0x23a),[_0x39a639,_0x3d8fe9]);return _0x5275dd?_0x5275dd[_0x3135c3(0x251)]:0x0;}async function addWarn(_0x45c3c3,_0x573e38){const _0x2e1497=a0_0x2e0db1;try{await ensureReady();if(_backend==='pg'){const _0x475678=await _pg['query'](_0x2e1497(0x1f4),[_0x45c3c3,_0x573e38]);return _0x475678[_0x2e1497(0x24f)][0x0]?.[_0x2e1497(0x251)]||0x1;}const _0x2f2bbb=_0x45c3c3+'|'+_0x573e38;return _jsonData['warn_data'][_0x2f2bbb]=(_jsonData['warn_data'][_0x2f2bbb]||0x0)+0x1,_jsonSave(),_jsonData[_0x2e1497(0x26c)][_0x2f2bbb];}catch(_0x312929){return console[_0x2e1497(0x220)]('❌\x20[ADDWARN]:',_0x312929[_0x2e1497(0x244)]),0x0;}}async function resetWarn(_0x1b374b,_0x5eddbc){await qRun('DELETE\x20FROM\x20warn_data\x20WHERE\x20jid\x20=\x20$1\x20AND\x20\x22user\x22\x20=\x20$2',[_0x1b374b,_0x5eddbc]);}async function setWarnLimit(_0x7cf21d,_0x2f3bc6){const _0x19ce09=a0_0x2e0db1;await updateGroupSetting(_0x7cf21d,_0x19ce09(0x22f),parseInt(_0x2f3bc6)||0x3);}async function getWarnLimit(_0x3455ea){const _0x36fd8b=a0_0x2e0db1,_0x2cbf60=await getGroupSettings(_0x3455ea);return _0x2cbf60[_0x36fd8b(0x22f)]||0x3;}async function saveMessage(_0x683da1,_0x257e21,_0x399ef3,_0x1e2b34){const _0x5b767a=a0_0x2e0db1;await qRun(_0x5b767a(0x255),[_0x683da1,_0x257e21,_0x399ef3||'',JSON[_0x5b767a(0x232)](_0x1e2b34),Date[_0x5b767a(0x224)]()]);}async function getMessage(_0x1f58fb){const _0x51e0aa=a0_0x2e0db1,_0x25ff12=await qGet('SELECT\x20*\x20FROM\x20msg_store\x20WHERE\x20id\x20=\x20$1\x20LIMIT\x201',[_0x1f58fb]);if(!_0x25ff12)return null;try{return{'id':_0x25ff12['id'],'jid':_0x25ff12['jid'],'sender':_0x25ff12['sender'],'message':JSON[_0x51e0aa(0x263)](_0x25ff12[_0x51e0aa(0x244)]),'timestamp':_0x25ff12['timestamp']};}catch{return null;}}async function deleteMessage(_0x5997a7,_0x4874ff){const _0x54276f=a0_0x2e0db1;await qRun(_0x54276f(0x236),[_0x5997a7,_0x4874ff]);}async function cleanupOldMsgStore(_0x46bc0d=0xc*0x3c*0x3c*0x3e8){const _0x1cf224=a0_0x2e0db1,_0x48b9a6=Date[_0x1cf224(0x224)]()-_0x46bc0d;await qRun(_0x1cf224(0x248),[_0x48b9a6]);}setInterval(()=>cleanupOldMsgStore(),0xc*0x3c*0x3c*0x3e8),setInterval(()=>clearOldConversationHistory(0x1),0x3c*0x3c*0x3e8);async function mapLidToPhone(_0x15cbfc,_0x200785){const _0x32d879=a0_0x2e0db1;if(!_0x15cbfc||!_0x200785)return;await qRun(_0x32d879(0x215),[_0x15cbfc,_0x200785]);}async function getPhoneFromLid(_0x235783){const _0x2c3540=a0_0x2e0db1;if(!_0x235783)return null;const _0x3632a4=await qGet(_0x2c3540(0x256),[_0x235783]);return _0x3632a4?.['phone']||null;}async function getMentionEntry(_0x4ab06b){const _0x376111=a0_0x2e0db1;await ensureReady();if(!_0x4ab06b)return null;const _0x394481=_0x376111(0x204)+_0x4ab06b;if(_backend==='pg'){const _0x29a0fe=await _pg[_0x376111(0x25a)]('SELECT\x20value\x20FROM\x20settings\x20WHERE\x20key\x20=\x20$1',[_0x394481]);if(!_0x29a0fe[_0x376111(0x24f)][0x0])return null;try{return JSON['parse'](_0x29a0fe[_0x376111(0x24f)][0x0][_0x376111(0x1f6)]);}catch{return null;}}const _0x510cef=_jsonData?.[_0x376111(0x23b)]?.[_0x394481];if(_0x510cef===undefined||_0x510cef===null)return null;if(typeof _0x510cef==='string')try{return JSON[_0x376111(0x263)](_0x510cef);}catch{return null;}return _0x510cef;}async function setMentionEntry(_0x59ed6c,_0x23eb4d){const _0xfc1384=a0_0x2e0db1;await ensureReady();if(!_0x59ed6c)return;const _0x13155f='_m_'+_0x59ed6c,_0x5c8307=JSON[_0xfc1384(0x232)](_0x23eb4d);_backend==='pg'?await _pg[_0xfc1384(0x25a)]('INSERT\x20INTO\x20settings\x20(key,\x20value)\x20VALUES\x20($1,\x20$2)\x20ON\x20CONFLICT\x20(key)\x20DO\x20UPDATE\x20SET\x20value\x20=\x20$2',[_0x13155f,_0x5c8307]):_jsonData?.[_0xfc1384(0x23b)]&&(_jsonData[_0xfc1384(0x23b)][_0x13155f]=_0x23eb4d,_jsonSave());}async function removeMentionEntry(_0x121c36){const _0x2207d1=a0_0x2e0db1;await ensureReady();if(!_0x121c36)return;const _0x188731=_0x2207d1(0x204)+_0x121c36;_backend==='pg'?await _pg['query'](_0x2207d1(0x1fb),[_0x188731]):_jsonData?.['settings']&&(delete _jsonData[_0x2207d1(0x23b)][_0x188731],_jsonSave());}export{getBackend,registerSettingsListener,registerSudoListener,registerBannedListener,initializeDatabase,getSettings,updateSetting,getGroupSettings,getGroupSettingsFresh,updateGroupSetting,listAntighostGroups,getKnownBots,addKnownBot,removeKnownBot,banUser,unbanUser,getBannedUsers,addSudoUser,removeSudoUser,getSudoUsers,getAllowedUsers,addAllowedUser,removeAllowedUser,getConversationHistory,addConversationMessage,clearConversationHistory,clearOldConversationHistory,getWarnCount,addWarn,resetWarn,setWarnLimit,getWarnLimit,saveMessage,getMessage,deleteMessage,cleanupOldMsgStore,mapLidToPhone,getPhoneFromLid,getTrustedLinks,addTrustedLink,removeTrustedLink,getBadWords,addBadWord,removeBadWord,getBannedGroups,addBannedGroup,removeBannedGroup,getMentionEntry,setMentionEntry,removeMentionEntry};
+import { runtimeEnv } from '../configuration/settings.js';
+import { config } from '../configuration/settings.js';
+import path from 'path';
+import fs from 'fs';
+import { Pool } from 'pg';
+
+const _jsonDefaults = () => ({
+    settings: {},
+    group_settings: {},
+    conversation_history: [],
+    sudo_users: [],
+    banned_users: [],
+    allowed_users: [],
+    warn_data: {},
+    msg_store: {},
+    lid_phone: {}
+});
+
+let _jsonData = null;
+let _jsonSaveTimer = null;
+const _jsonPath = path.resolve('./whatsasena.json');
+
+function _jsonFlush() {
+    try { fs.writeFileSync(_jsonPath, JSON.stringify(_jsonData, null, 2)); } catch {}
+}
+
+function _jsonSave() {
+    if (_jsonSaveTimer) clearTimeout(_jsonSaveTimer);
+    _jsonSaveTimer = setTimeout(_jsonFlush, 400);
+}
+
+function initJson() {
+    try {
+        if (fs.existsSync(_jsonPath)) {
+            const raw = fs.readFileSync(_jsonPath, 'utf-8');
+            _jsonData = Object.assign(_jsonDefaults(), JSON.parse(raw));
+        } else {
+            _jsonData = _jsonDefaults();
+        }
+        _backend = 'json';
+        console.log('✅ [DB] Using JSON file database (whatsasena.json)');
+    } catch (e) {
+        console.log('⚠️ [DB] JSON init failed:', e.message);
+        throw e;
+    }
+}
+
+const _GS_DEFAULTS = {
+    jid: '', antidelete: 1, gcpresence: 0, events: 0, antidemote: 0, antipromote: 0,
+    antilink: 'off', antistatusmention: 'off', antitag: 0, welcome: 0, goodbye: 0,
+    warn_limit: 3, antiforeign: 0, custom_welcome: '', custom_goodbye: '', trusted_links: '[]',
+    antisticker: 'off', antispam: 'off', antibot: 'off',
+    antibadword: 'off', bad_words: '[]', antigroupstatus: 'off', welcome_image: '', antilinkgc: 'off', stealth: 0,
+    antighost: 0, antighost_days: 7, antighost_mode: 'report', antighost_last: 0
+};
+
+function _jsonOp(type, sql, params) {
+    const s = (sql || '').toLowerCase().trim();
+    if (s.includes('allowed_users')) {
+        const arr = _jsonData.allowed_users;
+        if (type === 'all') return arr.map(num => ({ num }));
+        if (type === 'run' && s.includes('delete')) { const i = arr.indexOf(params[0]); if (i > -1) arr.splice(i, 1); _jsonSave(); return; }
+        if (type === 'run') { if (!arr.includes(params[0])) arr.push(params[0]); _jsonSave(); return; }
+    }
+    if (s.includes('sudo_users')) {
+        const arr = _jsonData.sudo_users;
+        if (type === 'all') return arr.map(num => ({ num }));
+        if (type === 'run' && s.includes('delete')) { const i = arr.indexOf(params[0]); if (i > -1) arr.splice(i, 1); _jsonSave(); return; }
+        if (type === 'run') { if (!arr.includes(params[0])) arr.push(params[0]); _jsonSave(); return; }
+    }
+    if (s.includes('banned_users')) {
+        const arr = _jsonData.banned_users;
+        if (type === 'all') return arr.map(num => ({ num }));
+        if (type === 'run' && s.includes('delete')) { const i = arr.indexOf(params[0]); if (i > -1) arr.splice(i, 1); _jsonSave(); return; }
+        if (type === 'run') { if (!arr.includes(params[0])) arr.push(params[0]); _jsonSave(); return; }
+    }
+    if (s.includes('settings') && !s.includes('group_settings')) {
+        if (type === 'all') { const r = []; for (const [k, v] of Object.entries(_jsonData.settings)) r.push({ key: k, value: v }); return r; }
+        if (type === 'run') { _jsonData.settings[params[0]] = params[1]; _jsonSave(); return; }
+    }
+    if (s.includes('group_settings')) {
+        if (type === 'get') {
+            const gs = _jsonData.group_settings[params[0]];
+            return gs ? { ..._GS_DEFAULTS, ...gs } : null;
+        }
+        if (type === 'run' && s.includes('insert') && params[0] && !_jsonData.group_settings[params[0]]) {
+            _jsonData.group_settings[params[0]] = { ..._GS_DEFAULTS, jid: params[0] };
+            _jsonSave();
+        }
+        return;
+    }
+    if (s.includes('conversation_history')) {
+        if (type === 'all') {
+            const num = params[0]; const lim = params[1] || 20;
+            return _jsonData.conversation_history.filter(r => r.num === num).slice(-lim);
+        }
+        if (type === 'run' && s.includes('insert')) {
+            _jsonData.conversation_history.push({ num: params[0], role: params[1], message: params[2], timestamp: Math.floor(Date.now() / 1000) });
+            if (_jsonData.conversation_history.length > 2000) _jsonData.conversation_history = _jsonData.conversation_history.slice(-1000);
+            _jsonSave(); return;
+        }
+        if (type === 'run' && s.includes('delete') && params.length === 1) {
+            _jsonData.conversation_history = _jsonData.conversation_history.filter(r => r.num !== params[0]);
+            _jsonSave(); return;
+        }
+        if (type === 'run') {
+            const cutoff = params[0];
+            _jsonData.conversation_history = _jsonData.conversation_history.filter(r => (r.timestamp || 0) > cutoff);
+            _jsonSave(); return;
+        }
+    }
+    if (s.includes('warn_data')) {
+        const key = (params[0] || '') + '|' + (params[1] || '');
+        if (type === 'get') return _jsonData.warn_data[key] !== undefined ? { warns: _jsonData.warn_data[key] } : null;
+        if (type === 'run' && s.includes('delete')) { delete _jsonData.warn_data[key]; _jsonSave(); return; }
+        if (type === 'run' && s.includes('insert')) { _jsonData.warn_data[key] = 1; _jsonSave(); return; }
+        if (type === 'run' && s.includes('update')) { _jsonData.warn_data[key] = (_jsonData.warn_data[key] || 0) + 1; _jsonSave(); return; }
+    }
+    if (s.includes('msg_store')) {
+        if (type === 'get') return _jsonData.msg_store[params[0]] || null;
+        if (type === 'run' && s.includes('insert')) {
+            _jsonData.msg_store[params[0]] = { id: params[0], jid: params[1], sender: params[2], message: params[3], timestamp: params[4] };
+            const keys = Object.keys(_jsonData.msg_store);
+            if (keys.length > 1000) { delete _jsonData.msg_store[keys[0]]; }
+            _jsonSave(); return;
+        }
+        if (type === 'run' && s.includes('delete') && params.length >= 2) { delete _jsonData.msg_store[params[0]]; _jsonSave(); return; }
+        if (type === 'run' && s.includes('delete')) {
+            const cutoff = params[0];
+            for (const [k, v] of Object.entries(_jsonData.msg_store)) { if ((v.timestamp || 0) < cutoff) delete _jsonData.msg_store[k]; }
+            _jsonSave(); return;
+        }
+    }
+    if (s.includes('lid_phone')) {
+        if (type === 'get') return _jsonData.lid_phone[params[0]] ? { phone: _jsonData.lid_phone[params[0]] } : null;
+        if (type === 'run' && s.includes('insert')) {
+            _jsonData.lid_phone[params[0]] = params[1];
+            const keys = Object.keys(_jsonData.lid_phone);
+            if (keys.length > 500) { delete _jsonData.lid_phone[keys[0]]; }
+            _jsonSave(); return;
+        }
+    }
+    return type === 'all' ? [] : null;
+}
+
+let _backend = null;
+let _pg = null;
+let _ready = null;
+
+const cache = {
+    settings: { data: null, time: 0, ttl: 30000 },
+    sudoUsers: { data: null, time: 0, ttl: 60000 },
+    bannedUsers: { data: null, time: 0, ttl: 60000 },
+    bannedGroups: { data: null, time: 0, ttl: 30000 },
+    knownBots: { data: null, time: 0 },
+    groupSettings: new Map()
+};
+const GS_TTL = 60000;
+function isCacheValid(e) { return e.data !== null && (Date.now() - e.time) < e.ttl; }
+
+const _settingsListeners = [];
+const _sudoListeners = [];
+const _bannedListeners = [];
+function registerSettingsListener(fn) { _settingsListeners.push(fn); }
+function registerSudoListener(fn) { _sudoListeners.push(fn); }
+function registerBannedListener(fn) { _bannedListeners.push(fn); }
+function _notify(list) { list.forEach(fn => { try { fn(); } catch {} }); }
+function getBackend() { return _backend; }
+
+const PG_SCHEMA = [
+    `CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY NOT NULL, value TEXT NOT NULL)`,
+    `CREATE TABLE IF NOT EXISTS group_settings (
+        jid TEXT PRIMARY KEY, antidelete INTEGER DEFAULT 1, gcpresence INTEGER DEFAULT 0,
+        events INTEGER DEFAULT 0, antidemote INTEGER DEFAULT 0, antipromote INTEGER DEFAULT 0,
+        antilink TEXT DEFAULT 'off', antistatusmention TEXT DEFAULT 'off', antitag INTEGER DEFAULT 0,
+        welcome INTEGER DEFAULT 0, goodbye INTEGER DEFAULT 0, warn_limit INTEGER DEFAULT 3,
+        antiforeign INTEGER DEFAULT 0, custom_welcome TEXT DEFAULT '', custom_goodbye TEXT DEFAULT '',
+        trusted_links TEXT DEFAULT '[]', antisticker TEXT DEFAULT 'off',
+        antispam TEXT DEFAULT 'off', antibot TEXT DEFAULT 'off',
+        antibadword TEXT DEFAULT 'off', bad_words TEXT DEFAULT '[]', antigroupstatus TEXT DEFAULT 'off',
+        welcome_image TEXT DEFAULT '', antilinkgc TEXT DEFAULT 'off', stealth INTEGER DEFAULT 0,
+        antighost INTEGER DEFAULT 0, antighost_days INTEGER DEFAULT 7, antighost_mode TEXT DEFAULT 'report', antighost_last BIGINT DEFAULT 0
+    )`,
+    `CREATE TABLE IF NOT EXISTS conversation_history (
+        id SERIAL PRIMARY KEY, num TEXT NOT NULL, role TEXT NOT NULL,
+        message TEXT NOT NULL, timestamp BIGINT DEFAULT EXTRACT(epoch FROM NOW())::BIGINT
+    )`,
+    `CREATE TABLE IF NOT EXISTS sudo_users (num TEXT PRIMARY KEY)`,
+    `CREATE TABLE IF NOT EXISTS banned_users (num TEXT PRIMARY KEY)`,
+    `CREATE TABLE IF NOT EXISTS allowed_users (num TEXT PRIMARY KEY)`,
+    `CREATE TABLE IF NOT EXISTS warn_data (jid TEXT NOT NULL, "user" TEXT NOT NULL, warns INTEGER DEFAULT 0, PRIMARY KEY (jid, "user"))`,
+    `CREATE TABLE IF NOT EXISTS msg_store (
+        id TEXT NOT NULL, jid TEXT NOT NULL, sender TEXT, message TEXT NOT NULL,
+        timestamp BIGINT NOT NULL, PRIMARY KEY (id, jid)
+    )`,
+    `CREATE TABLE IF NOT EXISTS lid_phone (lid TEXT PRIMARY KEY, phone TEXT NOT NULL)`,
+    `CREATE INDEX IF NOT EXISTS idx_ch_num ON conversation_history(num)`,
+    `CREATE INDEX IF NOT EXISTS idx_ms_ts ON msg_store(timestamp)`,
+    `CREATE INDEX IF NOT EXISTS idx_ms_jid ON msg_store(jid)`,
+    `CREATE INDEX IF NOT EXISTS idx_ch_ts ON conversation_history(timestamp)`,
+    `CREATE INDEX IF NOT EXISTS idx_gs_jid ON group_settings(jid)`
+];
+
+async function tryInitPg() {
+    try {
+        const pool = new Pool({
+            connectionString: runtimeEnv.DATABASE_URL,
+            ssl: { rejectUnauthorized: false },
+            connectionTimeoutMillis: 10000,
+            idleTimeoutMillis: 300000,
+            max: 10,
+            min: 1,
+            allowExitOnIdle: false,
+            keepAlive: true,
+            keepAliveInitialDelayMillis: 10000
+        });
+        pool.on('error', (err) => { console.log('⚠️ [PG POOL ERROR]:', err.message); });
+        await Promise.race([
+            pool.query('SELECT 1'),
+            new Promise((_, rej) => setTimeout(() => rej(new Error('PG connect timeout')), 20000))
+        ]);
+        for (const sql of PG_SCHEMA) { try { await pool.query(sql); } catch {} }
+        const alters = [
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antiforeign INTEGER DEFAULT 0`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS custom_welcome TEXT DEFAULT ''`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS custom_goodbye TEXT DEFAULT ''`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS trusted_links TEXT DEFAULT '[]'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antisticker TEXT DEFAULT 'off'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antispam TEXT DEFAULT 'off'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antibot TEXT DEFAULT 'off'`,
+            `DO $ BEGIN IF (SELECT data_type FROM information_schema.columns WHERE table_name='group_settings' AND column_name='antibot') = 'integer' THEN ALTER TABLE group_settings ALTER COLUMN antibot TYPE TEXT USING CASE WHEN antibot = 1 THEN 'warn' ELSE 'off' END; END IF; END $`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antibadword TEXT DEFAULT 'off'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS bad_words TEXT DEFAULT '[]'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antigroupstatus TEXT DEFAULT 'off'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS welcome_image TEXT DEFAULT ''`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antilinkgc TEXT DEFAULT 'off'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS stealth INTEGER DEFAULT 0`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antighost INTEGER DEFAULT 0`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antighost_days INTEGER DEFAULT 7`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antighost_mode TEXT DEFAULT 'report'`,
+            `ALTER TABLE group_settings ADD COLUMN IF NOT EXISTS antighost_last BIGINT DEFAULT 0`,
+        ];
+        for (const a of alters) { try { await pool.query(a); } catch {} }
+        setInterval(() => { pool.query('SELECT 1').catch(() => {}); }, 3 * 60 * 1000);
+        _pg = pool;
+        _backend = 'pg';
+        console.log('✅ [DB] Using PostgreSQL');
+        return true;
+    } catch (e) {
+        console.log(`⚠️ [DB] PostgreSQL unavailable (${e.message}) — using fallback`);
+        return false;
+    }
+}
+
+_ready = (async () => {
+    if (runtimeEnv.DATABASE_URL) {
+        const ok = await tryInitPg();
+        if (!ok) {
+            try { initJson(); } catch (e) { console.log('⚠️ [DB] JSON fallback also failed:', e.message); }
+        }
+    } else {
+        try { initJson(); } catch (e) { console.log('⚠️ [DB] JSON init failed:', e.message); }
+    }
+})();
+
+async function ensureReady() { await _ready; }
+
+async function qAll(sqlPg, params = []) {
+    await ensureReady();
+    if (_backend === 'pg') return (await _pg.query(sqlPg, params)).rows;
+    return _jsonOp('all', sqlPg, params) || [];
+}
+
+async function qGet(sqlPg, params = []) {
+    await ensureReady();
+    if (_backend === 'pg') return (await _pg.query(sqlPg, params)).rows[0] || null;
+    return _jsonOp('get', sqlPg, params) || null;
+}
+
+async function qRun(sqlPg, params = []) {
+    await ensureReady();
+    if (_backend === 'pg') { await _pg.query(sqlPg, params); return; }
+    _jsonOp('run', sqlPg, params);
+}
+
+async function initializeDatabase() { await ensureReady(); }
+
+async function getSettings() {
+    if (isCacheValid(cache.settings)) return cache.settings.data;
+    const rows = await qAll('SELECT key, value FROM settings');
+    const defaults = {
+        prefix: config.prefix, mode: config.mode, botname: config.botName, startmessage: true, menuStyle: 1,
+        chatbotpm: false, autoview: true, autoread: false, antidelete: false, stealth: false,
+        autoai: false, ultratechagent: false, anticall: false, antiviewonce: false, antidm: false, presence: config.presence
+    };
+    const s = { ...defaults };
+    for (const r of rows) {
+        try { s[r.key] = JSON.parse(r.value); } catch { s[r.key] = r.value; }
+    }
+    cache.settings.data = s;
+    cache.settings.time = Date.now();
+    return s;
+}
+
+async function updateSetting(key, value) {
+    const v = JSON.stringify(value);
+    await qRun(
+        'INSERT INTO settings (key, value) VALUES ($1, $2) ON CONFLICT (key) DO UPDATE SET value = $2',
+        [key, v]
+    );
+    cache.settings.data = null;
+    _notify(_settingsListeners);
+}
+
+async function getGroupSettingsFresh(jid) {
+    cache.groupSettings.delete(jid);
+    return getGroupSettings(jid);
+}
+
+async function getGroupSettings(jid) {
+    const cached = cache.groupSettings.get(jid);
+    if (cached && (Date.now() - cached.time) < GS_TTL) return cached.data;
+    const row = await qGet('SELECT * FROM group_settings WHERE jid = $1', [jid]);
+    const data = row ? {
+        antidelete: !!row.antidelete, gcpresence: !!row.gcpresence, events: !!row.events,
+        antidemote: !!row.antidemote, antipromote: !!row.antipromote, antilink: row.antilink || 'off',
+        antistatusmention: row.antistatusmention || 'off', antitag: !!row.antitag,
+        welcome: !!row.welcome, goodbye: !!row.goodbye, warn_limit: row.warn_limit || 3,
+        antiforeign: !!row.antiforeign,
+        custom_welcome: row.custom_welcome || '',
+        custom_goodbye: row.custom_goodbye || '',
+        trusted_links: row.trusted_links || '[]',
+        antisticker: row.antisticker || 'off',
+        antispam: row.antispam || 'off',
+        antibot: (row.antibot === 'warn' || row.antibot === 'remove') ? row.antibot : (row.antibot === 1 || row.antibot === true || row.antibot === '1') ? 'warn' : 'off',
+        antibadword: row.antibadword || 'off',
+        bad_words: row.bad_words || '[]',
+        antigroupstatus: row.antigroupstatus || 'off',
+        welcome_image: row.welcome_image || '',
+        antilinkgc: row.antilinkgc || 'off',
+        stealth: !!row.stealth,
+        antighost: !!row.antighost,
+        antighost_days: row.antighost_days || 7,
+        antighost_mode: row.antighost_mode || 'report',
+        antighost_last: row.antighost_last || 0
+    } : {
+        antidelete: true, gcpresence: false, events: false, antidemote: false, antipromote: false,
+        antilink: 'off', antistatusmention: 'off', antitag: false, welcome: false, goodbye: false,
+        warn_limit: 3, antiforeign: false, custom_welcome: '', custom_goodbye: '', trusted_links: '[]',
+        antisticker: 'off', antispam: 'off', antibot: 'off',
+        antibadword: 'off', bad_words: '[]', antigroupstatus: 'off',
+        welcome_image: '', antilinkgc: 'off', stealth: false,
+        antighost: false, antighost_days: 7, antighost_mode: 'report', antighost_last: 0
+    };
+    cache.groupSettings.set(jid, { data, time: Date.now() });
+    return data;
+}
+
+async function updateGroupSetting(jid, key, value) {
+    await ensureReady();
+    const _sv = (value === true || value === 'true') ? 1 : (value === false || value === 'false') ? 0 : value;
+    if (_backend === 'pg') {
+        await _pg.query('INSERT INTO group_settings (jid) VALUES ($1) ON CONFLICT (jid) DO NOTHING', [jid]);
+        await _pg.query(`UPDATE group_settings SET ${key} = $1 WHERE jid = $2`, [_sv, jid]);
+    } else {
+        if (!_jsonData.group_settings[jid]) {
+            _jsonData.group_settings[jid] = { ..._GS_DEFAULTS, jid };
+        }
+        _jsonData.group_settings[jid][key] = _sv;
+        _jsonSave();
+    }
+    cache.groupSettings.delete(jid);
+}
+
+async function listAntighostGroups() {
+    await ensureReady();
+    if (_backend === 'pg') {
+        const rows = await qAll(`SELECT jid, antighost_days, antighost_mode, antighost_last FROM group_settings WHERE antighost = 1`);
+        return (rows || []).map(r => ({ jid: r.jid, antighost_days: r.antighost_days || 7, antighost_mode: r.antighost_mode || 'report', antighost_last: r.antighost_last || 0 }));
+    }
+    const out = [];
+    for (const [jid, gs] of Object.entries(_jsonData.group_settings || {})) {
+        if (gs && (gs.antighost === 1 || gs.antighost === true || gs.antighost === '1')) {
+            out.push({ jid, antighost_days: gs.antighost_days || 7, antighost_mode: gs.antighost_mode || 'report', antighost_last: gs.antighost_last || 0 });
+        }
+    }
+    return out;
+}
+
+async function getTrustedLinks(jid) {
+    const gs = await getGroupSettings(jid);
+    try { return JSON.parse(gs.trusted_links || '[]'); } catch { return []; }
+}
+
+async function addTrustedLink(jid, domain) {
+    const current = await getTrustedLinks(jid);
+    if (!current.includes(domain)) {
+        current.push(domain);
+        await updateGroupSetting(jid, 'trusted_links', JSON.stringify(current));
+    }
+}
+
+async function removeTrustedLink(jid, domain) {
+    const current = await getTrustedLinks(jid);
+    const updated = current.filter(d => d !== domain);
+    await updateGroupSetting(jid, 'trusted_links', JSON.stringify(updated));
+}
+
+async function getBadWords(jid) {
+    const gs = await getGroupSettings(jid);
+    try { return JSON.parse(gs.bad_words || '[]'); } catch { return []; }
+}
+
+async function addBadWord(jid, word) {
+    const current = await getBadWords(jid);
+    const w = word.toLowerCase().trim();
+    if (w && !current.includes(w)) {
+        current.push(w);
+        await updateGroupSetting(jid, 'bad_words', JSON.stringify(current));
+    }
+}
+
+async function removeBadWord(jid, word) {
+    const current = await getBadWords(jid);
+    const w = word.toLowerCase().trim();
+    const updated = current.filter(d => d !== w);
+    await updateGroupSetting(jid, 'bad_words', JSON.stringify(updated));
+}
+
+async function getBannedGroups() {
+    if (isCacheValid(cache.bannedGroups)) return cache.bannedGroups.data;
+    const row = await qGet("SELECT value FROM settings WHERE key = 'banned_groups'", []);
+    let data = [];
+    if (row?.value) {
+        try { data = JSON.parse(row.value); } catch { data = []; }
+    } else if (_backend === 'json' && _jsonData?.settings?.banned_groups) {
+        try { data = JSON.parse(_jsonData.settings.banned_groups); } catch { data = []; }
+    }
+    if (!Array.isArray(data)) data = [];
+    cache.bannedGroups.data = data;
+    cache.bannedGroups.time = Date.now();
+    return data;
+}
+
+async function addBannedGroup(jid) {
+    const current = await getBannedGroups();
+    if (!current.includes(jid)) {
+        current.push(jid);
+        await updateSetting('banned_groups', JSON.stringify(current));
+        cache.bannedGroups.data = null;
+    }
+}
+
+async function removeBannedGroup(jid) {
+    const current = await getBannedGroups();
+    const updated = current.filter(g => g !== jid);
+    await updateSetting('banned_groups', JSON.stringify(updated));
+    cache.bannedGroups.data = null;
+}
+
+async function getKnownBots() {
+    if (isCacheValid(cache.knownBots)) return cache.knownBots.data;
+    const row = await qGet("SELECT value FROM settings WHERE key = 'known_bots'", []);
+    let data = [];
+    if (row?.value) {
+        try { data = JSON.parse(row.value); } catch { data = []; }
+    } else if (_backend === 'json' && _jsonData?.settings?.known_bots) {
+        try { data = JSON.parse(_jsonData.settings.known_bots); } catch { data = []; }
+    }
+    if (!Array.isArray(data)) data = [];
+    cache.knownBots.data = data;
+    cache.knownBots.time = Date.now();
+    return data;
+}
+
+async function addKnownBot(num) {
+    const current = await getKnownBots();
+    if (!current.includes(num)) {
+        current.push(num);
+        await updateSetting('known_bots', JSON.stringify(current));
+        cache.knownBots.data = null;
+    }
+}
+
+async function removeKnownBot(num) {
+    const current = await getKnownBots();
+    const updated = current.filter(n => n !== num);
+    await updateSetting('known_bots', JSON.stringify(updated));
+    cache.knownBots.data = null;
+}
+
+async function banUser(num) {
+    await qRun('INSERT INTO banned_users (num) VALUES ($1) ON CONFLICT DO NOTHING', [num]);
+    cache.bannedUsers.data = null;
+    _notify(_bannedListeners);
+}
+
+async function unbanUser(num) {
+    await qRun('DELETE FROM banned_users WHERE num = $1', [num]);
+    cache.bannedUsers.data = null;
+    _notify(_bannedListeners);
+}
+
+async function getBannedUsers() {
+    if (isCacheValid(cache.bannedUsers)) return cache.bannedUsers.data;
+    const rows = await qAll('SELECT num FROM banned_users');
+    const data = rows.map(r => r.num);
+    cache.bannedUsers.data = data;
+    cache.bannedUsers.time = Date.now();
+    return data;
+}
+
+async function addSudoUser(num) {
+    await qRun('INSERT INTO sudo_users (num) VALUES ($1) ON CONFLICT DO NOTHING', [num]);
+    cache.sudoUsers.data = null;
+    _notify(_sudoListeners);
+}
+
+async function removeSudoUser(num) {
+    await qRun('DELETE FROM sudo_users WHERE num = $1', [num]);
+    cache.sudoUsers.data = null;
+    _notify(_sudoListeners);
+}
+
+async function getSudoUsers() {
+    if (isCacheValid(cache.sudoUsers)) return cache.sudoUsers.data;
+    const rows = await qAll('SELECT num FROM sudo_users');
+    const data = rows.map(r => r.num);
+    cache.sudoUsers.data = data;
+    cache.sudoUsers.time = Date.now();
+    return data;
+}
+
+async function getAllowedUsers() {
+    const rows = await qAll('SELECT num FROM allowed_users');
+    return rows.map(r => r.num);
+}
+
+async function addAllowedUser(num) {
+    await qRun('INSERT INTO allowed_users (num) VALUES ($1) ON CONFLICT DO NOTHING', [num]);
+}
+
+async function removeAllowedUser(num) {
+    await qRun('DELETE FROM allowed_users WHERE num = $1', [num]);
+}
+
+async function getConversationHistory(num, limit = 20) {
+    const rows = await qAll(
+        'SELECT role, message FROM conversation_history WHERE num = $1 ORDER BY timestamp DESC LIMIT $2',
+        [num, limit]
+    );
+    return rows.reverse();
+}
+
+async function addConversationMessage(num, role, message) {
+    await qRun(
+        'INSERT INTO conversation_history (num, role, message) VALUES ($1, $2, $3)',
+        [num, role, message]
+    );
+    if (_backend === 'pg') {
+        _pg.query('DELETE FROM conversation_history WHERE num = $1 AND id NOT IN (SELECT id FROM conversation_history WHERE num = $1 ORDER BY timestamp DESC LIMIT 50)', [num]).catch(() => {});
+    } else {
+        const arr = _jsonData.conversation_history;
+        const userMsgs = arr.filter(r => r.num === num);
+        if (userMsgs.length > 50) {
+            const toRemove = userMsgs.slice(0, userMsgs.length - 50);
+            _jsonData.conversation_history = arr.filter(r => !toRemove.includes(r));
+            _jsonSave();
+        }
+    }
+}
+
+async function clearConversationHistory(num) {
+    await qRun('DELETE FROM conversation_history WHERE num = $1', [num]);
+}
+
+function clearOldConversationHistory(hoursOld = 5) {
+    const cutoff = Math.floor(Date.now() / 1000) - hoursOld * 3600;
+    if (_backend === 'pg') {
+        _pg.query('DELETE FROM conversation_history WHERE timestamp < $1', [cutoff]).catch(() => {});
+    } else if (_jsonData) {
+        _jsonData.conversation_history = _jsonData.conversation_history.filter(r => (r.timestamp || 0) > cutoff);
+        _jsonSave();
+    }
+}
+
+async function getWarnCount(jid, user) {
+    const row = await qGet('SELECT warns FROM warn_data WHERE jid = $1 AND "user" = $2', [jid, user]);
+    return row ? row.warns : 0;
+}
+
+async function addWarn(jid, user) {
+    try {
+        await ensureReady();
+        if (_backend === 'pg') {
+            const res = await _pg.query(
+                'INSERT INTO warn_data (jid, "user", warns) VALUES ($1, $2, 1) ON CONFLICT (jid, "user") DO UPDATE SET warns = warn_data.warns + 1 RETURNING warns',
+                [jid, user]
+            );
+            return res.rows[0]?.warns || 1;
+        }
+        const key = jid + '|' + user;
+        _jsonData.warn_data[key] = (_jsonData.warn_data[key] || 0) + 1;
+        _jsonSave();
+        return _jsonData.warn_data[key];
+    } catch (e) { console.log('❌ [ADDWARN]:', e.message); return 0; }
+}
+
+async function resetWarn(jid, user) {
+    await qRun('DELETE FROM warn_data WHERE jid = $1 AND "user" = $2', [jid, user]);
+}
+
+async function setWarnLimit(jid, limit) {
+    await updateGroupSetting(jid, 'warn_limit', parseInt(limit) || 3);
+}
+
+async function getWarnLimit(jid) {
+    const gs = await getGroupSettings(jid);
+    return gs.warn_limit || 3;
+}
+
+async function saveMessage(id, jid, sender, messageObj) {
+    await qRun(
+        'INSERT INTO msg_store (id, jid, sender, message, timestamp) VALUES ($1, $2, $3, $4, $5) ON CONFLICT (id, jid) DO UPDATE SET message = $4, timestamp = $5',
+        [id, jid, sender || '', JSON.stringify(messageObj), Date.now()]
+    );
+}
+
+async function getMessage(id) {
+    const row = await qGet('SELECT * FROM msg_store WHERE id = $1 LIMIT 1', [id]);
+    if (!row) return null;
+    try { return { id: row.id, jid: row.jid, sender: row.sender, message: JSON.parse(row.message), timestamp: row.timestamp }; }
+    catch { return null; }
+}
+
+async function deleteMessage(id, jid) {
+    await qRun('DELETE FROM msg_store WHERE id = $1 AND jid = $2', [id, jid]);
+}
+
+async function cleanupOldMsgStore(maxAgeMs = 12 * 60 * 60 * 1000) {
+    const cutoff = Date.now() - maxAgeMs;
+    await qRun('DELETE FROM msg_store WHERE timestamp < $1', [cutoff]);
+}
+
+setInterval(() => cleanupOldMsgStore(), 12 * 60 * 60 * 1000);
+setInterval(() => clearOldConversationHistory(1), 60 * 60 * 1000);
+
+async function mapLidToPhone(lid, phone) {
+    if (!lid || !phone) return;
+    await qRun(
+        'INSERT INTO lid_phone (lid, phone) VALUES ($1, $2) ON CONFLICT (lid) DO UPDATE SET phone = $2',
+        [lid, phone]
+    );
+}
+
+async function getPhoneFromLid(lid) {
+    if (!lid) return null;
+    const row = await qGet('SELECT phone FROM lid_phone WHERE lid = $1 LIMIT 1', [lid]);
+    return row?.phone || null;
+}
+
+
+  async function getMentionEntry(num) {
+      await ensureReady();
+      if (!num) return null;
+      const key = '_m_' + num;
+      if (_backend === 'pg') {
+          const res = await _pg.query('SELECT value FROM settings WHERE key = $1', [key]);
+          if (!res.rows[0]) return null;
+          try { return JSON.parse(res.rows[0].value); } catch { return null; }
+      }
+      const raw = _jsonData?.settings?.[key];
+      if (raw === undefined || raw === null) return null;
+      if (typeof raw === 'string') { try { return JSON.parse(raw); } catch { return null; } }
+      return raw;
+  }
+
+  async function setMentionEntry(num, entry) {
+      await ensureReady();
+      if (!num) return;
+      const key = '_m_' + num;
+      const value = JSON.stringify(entry);
+      if (_backend === 'pg') {
+          await _pg.query('INSERT INTO settings (key, value) VALUES ($1, $2) ON CONFLICT (key) DO UPDATE SET value = $2', [key, value]);
+      } else {
+          if (_jsonData?.settings) { _jsonData.settings[key] = entry; _jsonSave(); }
+      }
+  }
+
+  async function removeMentionEntry(num) {
+      await ensureReady();
+      if (!num) return;
+      const key = '_m_' + num;
+      if (_backend === 'pg') {
+          await _pg.query('DELETE FROM settings WHERE key = $1', [key]);
+      } else {
+          if (_jsonData?.settings) { delete _jsonData.settings[key]; _jsonSave(); }
+      }
+  }
+
+  export {
+    getBackend,
+    registerSettingsListener, registerSudoListener, registerBannedListener,
+    initializeDatabase, getSettings, updateSetting,
+    getGroupSettings, getGroupSettingsFresh, updateGroupSetting, listAntighostGroups,
+    getKnownBots, addKnownBot, removeKnownBot,
+    banUser, unbanUser, getBannedUsers,
+    addSudoUser, removeSudoUser, getSudoUsers,
+    getAllowedUsers, addAllowedUser, removeAllowedUser,
+    getConversationHistory, addConversationMessage, clearConversationHistory, clearOldConversationHistory,
+    getWarnCount, addWarn, resetWarn, setWarnLimit, getWarnLimit,
+    saveMessage, getMessage, deleteMessage, cleanupOldMsgStore,
+    mapLidToPhone, getPhoneFromLid,
+    getTrustedLinks, addTrustedLink, removeTrustedLink,
+    getBadWords, addBadWord, removeBadWord,
+    getBannedGroups, addBannedGroup, removeBannedGroup,
+    getMentionEntry, setMentionEntry, removeMentionEntry
+};

@@ -1,1 +1,49 @@
-const a0_0x247973=a0_0xbde6;(function(_0x1b8bbc,_0x1014b2){const _0x26bfe3=a0_0xbde6,_0x2d2a80=_0x1b8bbc();while(!![]){try{const _0x19589e=-parseInt(_0x26bfe3(0x1b3))/0x1+-parseInt(_0x26bfe3(0x1c3))/0x2+parseInt(_0x26bfe3(0x1ac))/0x3+-parseInt(_0x26bfe3(0x1af))/0x4+parseInt(_0x26bfe3(0x1c4))/0x5+parseInt(_0x26bfe3(0x1ca))/0x6*(-parseInt(_0x26bfe3(0x1c6))/0x7)+-parseInt(_0x26bfe3(0x1ba))/0x8*(-parseInt(_0x26bfe3(0x1a6))/0x9);if(_0x19589e===_0x1014b2)break;else _0x2d2a80['push'](_0x2d2a80['shift']());}catch(_0x374dc5){_0x2d2a80['push'](_0x2d2a80['shift']());}}}(a0_0x4612,0xbbf16));import{developerGuard,isAuthorizedDeveloper}from'../../libraries/developerAccess.js';function a0_0xbde6(_0x42105f,_0x4783de){_0x42105f=_0x42105f-0x1a5;const _0x461233=a0_0x4612();let _0xbde645=_0x461233[_0x42105f];return _0xbde645;}import{sendInteractive}from'../../libraries/sendInteractive.js';import a0_0x1b6f69 from'os';function a0_0x4612(){const _0x309954=['MB)\x0a│\x20Prefix:\x20','\x20·\x20msgs\x20','27BBenyX','OWNER','botstats-dev','\x0a│\x20CRM:\x20','arch','\x0a│\x20Platform:\x20','1305312mKNJLl','catch','DEV','4825844aLiVdW','n/a','uptime','*\x0a│\x20Bot:\x20','1292551wwulJJ','\x0a│\x20Node:\x20','hostname','\x0a│\x20Host:\x20','totalMessages','floor','sendMessage','11397840MHekSn','getStats','heapUsed','chat','╭─❏\x20「\x20DEVPANEL\x20」\x0a│\x20Failed:\x20','reactKey','message','user','devpanel','2222022BoESZK','5630930xGzlLK','USER','2989RSYzhK','BOT','toFixed','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','20454qYFMzn','\x0a│\x20Uptime:\x20','crmstore','ownerpanel'];a0_0x4612=function(){return _0x309954;};return a0_0x4612();}export default{'name':a0_0x247973(0x1c2),'aliases':['devinfo','sysinfo',a0_0x247973(0x1cd),a0_0x247973(0x1a8)],'description':'Developer/owner/sudo-only\x20system\x20health\x20panel','run':async _0x1e5d3b=>{await developerGuard(_0x1e5d3b,async()=>{const _0x466116=a0_0xbde6,{client:_0x4fe428,m:_0x23225c,isDev:_0x3da477,isSudo:_0x1508f8,itsMe:_0x53ae46,Owner:_0x324bf4,botNumber:_0x15065b,settings:_0x5d5fc2}=_0x1e5d3b;await _0x4fe428['sendMessage'](_0x23225c[_0x466116(0x1bd)],{'react':{'text':'⌛','key':_0x23225c[_0x466116(0x1bf)]}})['catch'](()=>{});try{const _0x43781a=process['memoryUsage'](),_0x563fea=(_0x43781a['rss']/0x400/0x400)[_0x466116(0x1c8)](0x1),_0x504a22=(_0x43781a[_0x466116(0x1bc)]/0x400/0x400)[_0x466116(0x1c8)](0x1),_0x1b42f1=process[_0x466116(0x1b1)](),_0x27071b=Math['floor'](_0x1b42f1/0x15180),_0x1383bd=Math[_0x466116(0x1b8)](_0x1b42f1%0x15180/0xe10),_0x15c244=Math[_0x466116(0x1b8)](_0x1b42f1%0xe10/0x3c),_0x5d8663=Math[_0x466116(0x1b8)](_0x1b42f1%0x3c),_0x894f4d=global[_0x466116(0x1cc)]?.[_0x466116(0x1bb)]?.()||{},_0x1ac7e2=await isAuthorizedDeveloper(_0x23225c,_0x4fe428),_0x45d663=_0x53ae46?_0x466116(0x1c7):_0x1ac7e2||_0x3da477?_0x466116(0x1ae):_0x1508f8?'SUDO':_0x324bf4?_0x466116(0x1a7):_0x466116(0x1c5),_0x4b918d='╭─❏\x20「\x20DEVPANEL\x20」\x0a│\x20Role:\x20*'+_0x45d663+_0x466116(0x1b2)+(_0x15065b||_0x4fe428[_0x466116(0x1c1)]?.['id']||_0x466116(0x1b0))+_0x466116(0x1b4)+process['version']+_0x466116(0x1ab)+a0_0x1b6f69['platform']()+'\x20'+a0_0x1b6f69[_0x466116(0x1aa)]()+_0x466116(0x1cb)+_0x27071b+'d\x20'+_0x1383bd+'h\x20'+_0x15c244+'m\x20'+_0x5d8663+'s\x0a│\x20RAM:\x20'+_0x563fea+'MB\x20(heap\x20'+_0x504a22+_0x466116(0x1ce)+(_0x5d5fc2?.['prefix']||'(none)')+_0x466116(0x1a9)+(_0x894f4d['backend']||'json')+_0x466116(0x1a5)+(_0x894f4d['messages']??_0x894f4d[_0x466116(0x1b7)]??0x0)+_0x466116(0x1b6)+a0_0x1b6f69[_0x466116(0x1b5)]()+_0x466116(0x1c9);await sendInteractive(_0x4fe428,_0x23225c,_0x4b918d),await _0x4fe428[_0x466116(0x1b9)](_0x23225c[_0x466116(0x1bd)],{'react':{'text':'✅','key':_0x23225c[_0x466116(0x1bf)]}})['catch'](()=>{});}catch(_0x24851f){await _0x4fe428[_0x466116(0x1b9)](_0x23225c[_0x466116(0x1bd)],{'react':{'text':'❌','key':_0x23225c[_0x466116(0x1bf)]}})[_0x466116(0x1ad)](()=>{}),await sendInteractive(_0x4fe428,_0x23225c,_0x466116(0x1be)+(_0x24851f?.[_0x466116(0x1c0)]||_0x24851f)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}});}};
+import { developerGuard, isAuthorizedDeveloper } from '../../libraries/developerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import os from 'os';
+
+export default {
+    name: 'devpanel',
+    aliases: ['devinfo', 'sysinfo', 'ownerpanel', 'botstats-dev'],
+    description: 'Developer/owner/sudo-only system health panel',
+    run: async (context) => {
+        await developerGuard(context, async () => {
+            const { client, m, isDev, isSudo, itsMe, Owner, botNumber, settings } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+            try {
+                const mem = process.memoryUsage();
+                const usedMB = (mem.rss / 1024 / 1024).toFixed(1);
+                const heapMB = (mem.heapUsed / 1024 / 1024).toFixed(1);
+                const uptime = process.uptime();
+                const d = Math.floor(uptime / 86400);
+                const h = Math.floor((uptime % 86400) / 3600);
+                const min = Math.floor((uptime % 3600) / 60);
+                const s = Math.floor(uptime % 60);
+                const crm = global.crmstore?.getStats?.() || {};
+                const verifiedDeveloper = await isAuthorizedDeveloper(m, client);
+                const role = itsMe ? 'BOT' : (verifiedDeveloper || isDev ? 'DEV' : (isSudo ? 'SUDO' : (Owner ? 'OWNER' : 'USER')));
+
+                const body =
+`╭─❏ 「 DEVPANEL 」
+│ Role: *${role}*
+│ Bot: ${botNumber || client.user?.id || 'n/a'}
+│ Node: ${process.version}
+│ Platform: ${os.platform()} ${os.arch()}
+│ Uptime: ${d}d ${h}h ${min}m ${s}s
+│ RAM: ${usedMB}MB (heap ${heapMB}MB)
+│ Prefix: ${settings?.prefix || '(none)'}
+│ CRM: ${crm.backend || 'json'} · msgs ${crm.messages ?? crm.totalMessages ?? 0}
+│ Host: ${os.hostname()}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+                await sendInteractive(client, m, body);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                await sendInteractive(client, m, `╭─❏ 「 DEVPANEL 」\n│ Failed: ${e?.message || e}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        });
+    }
+};

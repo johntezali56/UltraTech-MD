@@ -1,1 +1,118 @@
-(function(_0x300a69,_0x24c1aa){const _0x162ac9=a0_0x2694,_0x2fc187=_0x300a69();while(!![]){try{const _0xec0c8b=-parseInt(_0x162ac9(0xd1))/0x1+parseInt(_0x162ac9(0xeb))/0x2*(-parseInt(_0x162ac9(0xee))/0x3)+parseInt(_0x162ac9(0xd7))/0x4+parseInt(_0x162ac9(0xd3))/0x5+-parseInt(_0x162ac9(0xe4))/0x6+-parseInt(_0x162ac9(0xf7))/0x7+parseInt(_0x162ac9(0xf4))/0x8*(parseInt(_0x162ac9(0xec))/0x9);if(_0xec0c8b===_0x24c1aa)break;else _0x2fc187['push'](_0x2fc187['shift']());}catch(_0x30b0c0){_0x2fc187['push'](_0x2fc187['shift']());}}}(a0_0x4bf6,0xc207e));function a0_0x4bf6(){const _0xcbf0ab=['test','toBuffer','reactKey','8VSUdFp','video','download','3599596QVkhrg','join','╭─❏\x20「\x20STICKER」\x0a│\x20Send\x20an\x20image\x20or\x20short\x20video\x20first.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','function','\x20MB).\x20Max\x20is\x208\x20MB.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','seconds','882066ZCEzFv','length','7031125pyMueb','videoMessage','catch','downloaded\x20media\x20was\x20empty','529240OlEBBe','message','context','imageMessage','Sticker\x20error:\x20','concat','CROPPED','msg','╭─❏\x20「\x20ERROR」\x0a│\x20Error\x20while\x20creating\x20sticker.\x0a│\x20Try\x20again,\x20you\x20failure.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','from','chat','fileLength','mtype','8089512LuDilk','run','sendMessage','toLowerCase','push','sticker','UltraTech-MD','27422LjxSLL','21338622wbDZBV','stickerMessage','81jgNTnQ','12345','╭─❏\x20「\x20STICKER」\x0a│\x20Video\x20too\x20large\x20('];a0_0x4bf6=function(){return _0xcbf0ab;};return a0_0x4bf6();}import{Sticker,StickerTypes}from'../../libraries/stickerlite.js';import a0_0x4724ec from'async';const {queue}=a0_0x4724ec;function a0_0x2694(_0x289367,_0x3f6f9f){_0x289367=_0x289367-0xce;const _0x4bf629=a0_0x4bf6();let _0x269400=_0x4bf629[_0x289367];return _0x269400;}import{downloadContentFromMessage}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';const commandQueue=queue(async(_0x1839f5,_0x328cb3)=>{const _0x5e6403=a0_0x2694;try{await _0x1839f5[_0x5e6403(0xe5)](_0x1839f5[_0x5e6403(0xd9)]);}catch(_0x50ff3b){console['error']('Sticker\x20queue\x20error:\x20'+_0x50ff3b['message']);}_0x328cb3();},0x1),downloadBuffer=async(_0x338033,_0x1d5c2d,_0x151a7e)=>{const _0x2bf11a=a0_0x2694;try{const _0x43b046=await downloadContentFromMessage(_0x338033,_0x1d5c2d);let _0x14ccc5=Buffer[_0x2bf11a(0xe0)]([]);for await(const _0x2d5ca0 of _0x43b046)_0x14ccc5=Buffer[_0x2bf11a(0xdc)]([_0x14ccc5,_0x2d5ca0]);if(_0x14ccc5['length'])return _0x14ccc5;}catch{}if(typeof _0x151a7e==='function'){const _0x35933d=await _0x151a7e();if(_0x35933d&&_0x35933d[_0x2bf11a(0xd2)])return _0x35933d;}throw new Error(_0x2bf11a(0xd6));};export default async _0x590ba9=>{const _0x7405a3=a0_0x2694,{client:_0x4fc43c,m:_0x2c0491,packname:_0x21bf28,args:_0x5882f8}=_0x590ba9,_0x1c877c=_0x590ba9['quoted']||null;await _0x4fc43c[_0x7405a3(0xe6)](_0x2c0491['chat'],{'react':{'text':'⌛','key':_0x2c0491[_0x7405a3(0xf3)]}}),commandQueue[_0x7405a3(0xe8)]({'context':_0x590ba9,'run':async({client:_0x4e78c5,m:_0x2837d4})=>{const _0x5d7d7f=_0x7405a3;try{let _0x39f8a9=null,_0x2636bf=null,_0x47e7c2=null;const _0x530612=_0x1c877c||_0x2837d4['quoted'];if(_0x2837d4[_0x5d7d7f(0xe3)]===_0x5d7d7f(0xda)||_0x2837d4[_0x5d7d7f(0xd8)]?.[_0x5d7d7f(0xda)])_0x39f8a9=_0x2837d4[_0x5d7d7f(0xd8)]?.[_0x5d7d7f(0xda)]||_0x2837d4[_0x5d7d7f(0xde)],_0x2636bf='image',_0x47e7c2=typeof _0x2837d4['download']===_0x5d7d7f(0xce)?()=>_0x2837d4[_0x5d7d7f(0xf6)]():null;else{if(_0x2837d4[_0x5d7d7f(0xe3)]===_0x5d7d7f(0xd4)||_0x2837d4['message']?.[_0x5d7d7f(0xd4)])_0x39f8a9=_0x2837d4[_0x5d7d7f(0xd8)]?.['videoMessage']||_0x2837d4[_0x5d7d7f(0xde)],_0x2636bf=_0x5d7d7f(0xf5),_0x47e7c2=typeof _0x2837d4['download']==='function'?()=>_0x2837d4[_0x5d7d7f(0xf6)]():null;else{if(_0x2837d4[_0x5d7d7f(0xe3)]==='stickerMessage'||_0x2837d4['message']?.['stickerMessage'])_0x39f8a9=_0x2837d4[_0x5d7d7f(0xd8)]?.['stickerMessage']||_0x2837d4[_0x5d7d7f(0xde)],_0x2636bf=_0x5d7d7f(0xe9),_0x47e7c2=typeof _0x2837d4[_0x5d7d7f(0xf6)]===_0x5d7d7f(0xce)?()=>_0x2837d4['download']():null;else{if(_0x530612){if(_0x530612[_0x5d7d7f(0xe3)]===_0x5d7d7f(0xda))_0x39f8a9=_0x530612,_0x2636bf='image';else{if(_0x530612[_0x5d7d7f(0xe3)]===_0x5d7d7f(0xd4))_0x39f8a9=_0x530612,_0x2636bf=_0x5d7d7f(0xf5);else _0x530612[_0x5d7d7f(0xe3)]===_0x5d7d7f(0xed)&&(_0x39f8a9=_0x530612,_0x2636bf=_0x5d7d7f(0xe9));}if(_0x39f8a9&&typeof _0x530612[_0x5d7d7f(0xf6)]===_0x5d7d7f(0xce))_0x47e7c2=()=>_0x530612[_0x5d7d7f(0xf6)]();}}}}if(!_0x39f8a9)return await _0x4e78c5[_0x5d7d7f(0xe6)](_0x2837d4[_0x5d7d7f(0xe1)],{'react':{'text':'❌','key':_0x2837d4['reactKey']}}),sendInteractive(_0x4e78c5,_0x2837d4,_0x5d7d7f(0xf9));if(_0x2636bf===_0x5d7d7f(0xf5)){const _0x4c2ded=Number(_0x39f8a9[_0x5d7d7f(0xe2)]||0x0)/(0x400*0x400);if(_0x4c2ded>0x8)return await _0x4e78c5[_0x5d7d7f(0xe6)](_0x2837d4[_0x5d7d7f(0xe1)],{'react':{'text':'❌','key':_0x2837d4[_0x5d7d7f(0xf3)]}}),sendInteractive(_0x4e78c5,_0x2837d4,_0x5d7d7f(0xf0)+_0x4c2ded['toFixed'](0x1)+_0x5d7d7f(0xcf));if(_0x39f8a9[_0x5d7d7f(0xd0)]>0x1e)return await _0x4e78c5[_0x5d7d7f(0xe6)](_0x2837d4[_0x5d7d7f(0xe1)],{'react':{'text':'❌','key':_0x2837d4['reactKey']}}),sendInteractive(_0x4e78c5,_0x2837d4,'╭─❏\x20「\x20STICKER」\x0a│\x20Videos\x20must\x20be\x2030\x20seconds\x20or\x20shorter.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}const _0x325a2f=_0x2636bf===_0x5d7d7f(0xe9)?'sticker':_0x2636bf,_0x426a97=await downloadBuffer(_0x39f8a9,_0x325a2f,_0x47e7c2),_0x63e6bb=String(Array['isArray'](_0x5882f8)?_0x5882f8[_0x5d7d7f(0xf8)]('\x20'):'')[_0x5d7d7f(0xe7)](),_0x9b60c4=/\b(full|whole|fit|contain)\b/[_0x5d7d7f(0xf1)](_0x63e6bb),_0x2695dd=new Sticker(_0x426a97,{'pack':_0x21bf28||_0x5d7d7f(0xea),'author':'','type':_0x9b60c4?StickerTypes['FULL']:StickerTypes[_0x5d7d7f(0xdd)],'categories':['🤩','🎉'],'id':_0x5d7d7f(0xef),'quality':_0x2636bf==='video'?0x28:0x5a}),_0x3be6b4=await _0x2695dd[_0x5d7d7f(0xf2)]();await _0x4e78c5[_0x5d7d7f(0xe6)](_0x2837d4['chat'],{'react':{'text':'✅','key':_0x2837d4[_0x5d7d7f(0xf3)]}}),await _0x4e78c5['sendMessage'](_0x2837d4[_0x5d7d7f(0xe1)],{'sticker':_0x3be6b4});}catch(_0x123607){await _0x4e78c5['sendMessage'](_0x2837d4['chat'],{'react':{'text':'❌','key':_0x2837d4[_0x5d7d7f(0xf3)]}})[_0x5d7d7f(0xd5)](()=>{}),console['error'](_0x5d7d7f(0xdb)+_0x123607['message']),await sendInteractive(_0x4e78c5,_0x2837d4,_0x5d7d7f(0xdf));}}});};
+import { Sticker, StickerTypes } from '../../libraries/stickerlite.js';
+import asyncPkg from 'async';
+const { queue } = asyncPkg;
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const commandQueue = queue(async (task, callback) => {
+    try {
+        await task.run(task.context);
+    } catch (error) {
+        console.error(`Sticker queue error: ${error.message}`);
+    }
+    callback();
+}, 1);
+
+const downloadBuffer = async (mediaMsg, dlType, fallback) => {
+    try {
+        const stream = await downloadContentFromMessage(mediaMsg, dlType);
+        let buffer = Buffer.from([]);
+        for await (const chunk of stream) buffer = Buffer.concat([buffer, chunk]);
+        if (buffer.length) return buffer;
+    } catch {}
+    if (typeof fallback === 'function') {
+        const buffer = await fallback();
+        if (buffer && buffer.length) return buffer;
+    }
+    throw new Error('downloaded media was empty');
+};
+
+export default async (context) => {
+    const { client, m, packname, args } = context;
+    const quotedCtx = context.quoted || null;
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    commandQueue.push({
+        context,
+        run: async ({ client, m }) => {
+            try {
+                let mediaMsg = null;
+                let mediaType = null;
+                let fallback = null;
+
+                const quoted = quotedCtx || m.quoted;
+                if (m.mtype === 'imageMessage' || m.message?.imageMessage) {
+                    mediaMsg = m.message?.imageMessage || m.msg;
+                    mediaType = 'image';
+                    fallback = typeof m.download === 'function' ? () => m.download() : null;
+                } else if (m.mtype === 'videoMessage' || m.message?.videoMessage) {
+                    mediaMsg = m.message?.videoMessage || m.msg;
+                    mediaType = 'video';
+                    fallback = typeof m.download === 'function' ? () => m.download() : null;
+                } else if (m.mtype === 'stickerMessage' || m.message?.stickerMessage) {
+                    mediaMsg = m.message?.stickerMessage || m.msg;
+                    mediaType = 'sticker';
+                    fallback = typeof m.download === 'function' ? () => m.download() : null;
+                } else if (quoted) {
+                    if (quoted.mtype === 'imageMessage') {
+                        mediaMsg = quoted;
+                        mediaType = 'image';
+                    } else if (quoted.mtype === 'videoMessage') {
+                        mediaMsg = quoted;
+                        mediaType = 'video';
+                    } else if (quoted.mtype === 'stickerMessage') {
+                        mediaMsg = quoted;
+                        mediaType = 'sticker';
+                    }
+                    if (mediaMsg && typeof quoted.download === 'function') fallback = () => quoted.download();
+                }
+
+                if (!mediaMsg) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                    return sendInteractive(client, m, `╭─❏ 「 STICKER」
+│ Send an image or short video first.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                }
+
+                if (mediaType === 'video') {
+                    const sizeMB = Number(mediaMsg.fileLength || 0) / (1024 * 1024);
+                    if (sizeMB > 8) {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                        return sendInteractive(client, m, `╭─❏ 「 STICKER」
+│ Video too large (${sizeMB.toFixed(1)} MB). Max is 8 MB.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                    }
+                    if (mediaMsg.seconds > 30) {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                        return sendInteractive(client, m, `╭─❏ 「 STICKER」
+│ Videos must be 30 seconds or shorter.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                    }
+                }
+
+                const dlType = mediaType === 'sticker' ? 'sticker' : mediaType;
+                const buffer = await downloadBuffer(mediaMsg, dlType, fallback);
+
+                const opt = String(Array.isArray(args) ? args.join(' ') : '').toLowerCase();
+                const keepWhole = /\b(full|whole|fit|contain)\b/.test(opt);
+
+                const sticker = new Sticker(buffer, {
+                    pack: packname || 'UltraTech-MD',
+                    author: '',
+                    type: keepWhole ? StickerTypes.FULL : StickerTypes.CROPPED,
+                    categories: ['🤩', '🎉'],
+                    id: '12345',
+                    quality: mediaType === 'video' ? 40 : 90
+                });
+
+                const stickerBuffer = await sticker.toBuffer();
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await client.sendMessage(m.chat, { sticker: stickerBuffer });
+
+            } catch (error) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                console.error(`Sticker error: ${error.message}`);
+                await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Error while creating sticker.\n│ Try again, you failure.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        }
+    });
+};

@@ -1,1 +1,57 @@
-const a0_0x380ff9=a0_0x124c;(function(_0xa5a40a,_0x322a55){const _0x572c58=a0_0x124c,_0x15fe1e=_0xa5a40a();while(!![]){try{const _0x12826e=-parseInt(_0x572c58(0x172))/0x1+parseInt(_0x572c58(0x18a))/0x2*(-parseInt(_0x572c58(0x187))/0x3)+parseInt(_0x572c58(0x185))/0x4*(-parseInt(_0x572c58(0x179))/0x5)+-parseInt(_0x572c58(0x175))/0x6*(parseInt(_0x572c58(0x17b))/0x7)+-parseInt(_0x572c58(0x178))/0x8*(-parseInt(_0x572c58(0x189))/0x9)+parseInt(_0x572c58(0x177))/0xa*(-parseInt(_0x572c58(0x174))/0xb)+parseInt(_0x572c58(0x173))/0xc;if(_0x12826e===_0x322a55)break;else _0x15fe1e['push'](_0x15fe1e['shift']());}catch(_0x5a5693){_0x15fe1e['push'](_0x15fe1e['shift']());}}}(a0_0x2157,0xa2600));import a0_0x20a0cd from'fs';function a0_0x124c(_0xc35623,_0x36ae9e){_0xc35623=_0xc35623-0x16f;const _0x215714=a0_0x2157();let _0x124c89=_0x215714[_0xc35623];return _0x124c89;}import a0_0x36d9a2 from'path';import{fileURLToPath}from'url';function a0_0x2157(){const _0x46afcb=['Error\x20in\x20test\x20command:','Sends\x20a\x20test\x20voice\x20note\x20to\x20check\x20if\x20you\x27re\x20worthy','reactKey','error','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Yo,\x20@','join','Ali','existsSync','✅\x20Found\x20audio\x20file\x20at:\x20','1243384zKYapV','❌\x20Audio\x20file\x20not\x20found\x20at\x20any\x20of\x20the\x20following\x20paths:','6087iKIAKR','chat','44595dPbqYB','482CWSFvc','sender','sendMessage','test.mp3','catch','split','1037185coJpbG','28918848ewWnpr','11hiIvoj','42vRnXcd','audio/mpeg','3209840iTPLoX','1240QxGErw','5iUYXNq','╭─❏\x20「\x20Fᴀɪʟᴇᴅ」\x0a│\x20Shit,\x20couldn\x27t\x20find\x20test.mp3\x20in\x0a│\x20Ali/.\x20Fix\x20your\x20files,\x20you\x20slacker.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','354837kzkNzl'];a0_0x2157=function(){return _0x46afcb;};return a0_0x2157();}import{dirname}from'path';import{sendInteractive}from'../../libraries/sendInteractive.js';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);export default{'name':'test','aliases':['tst','testcmd'],'description':a0_0x380ff9(0x17d),'run':async _0x212fb7=>{const _0x6205d1=a0_0x380ff9,{client:_0x180daa,m:_0x42eac2,botname:_0x31c40e,text:_0x337b45}=_0x212fb7;if(_0x337b45)return await _0x180daa[_0x6205d1(0x18c)](_0x42eac2[_0x6205d1(0x188)],{'react':{'text':'⌛','key':_0x42eac2[_0x6205d1(0x17e)]}}),_0x180daa[_0x6205d1(0x18c)](_0x42eac2[_0x6205d1(0x188)],{'text':_0x6205d1(0x180)+_0x42eac2[_0x6205d1(0x18b)]['split']('@')[0x0][_0x6205d1(0x171)](':')[0x0]+',\x20what\x27s\x20this\x20extra\x0a│\x20garbage?\x20Just\x20say\x20.test,\x20you\x20clown.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},{'mentions':[_0x42eac2[_0x6205d1(0x18b)]]});try{const _0x3bf7db=[a0_0x36d9a2[_0x6205d1(0x181)](__dirname,'Ali','test.mp3'),a0_0x36d9a2['join'](process['cwd'](),_0x6205d1(0x182),_0x6205d1(0x16f)),a0_0x36d9a2[_0x6205d1(0x181)](__dirname,'..',_0x6205d1(0x182),_0x6205d1(0x16f))];let _0x59a930=null;for(const _0x1939cf of _0x3bf7db){if(a0_0x20a0cd[_0x6205d1(0x183)](_0x1939cf)){_0x59a930=_0x1939cf;break;}}_0x59a930?(console['log'](_0x6205d1(0x184)+_0x59a930),await _0x180daa[_0x6205d1(0x18c)](_0x42eac2[_0x6205d1(0x188)],{'audio':{'url':_0x59a930},'ptt':!![],'mimetype':_0x6205d1(0x176),'fileName':_0x6205d1(0x16f)})):(console['error'](_0x6205d1(0x186),_0x3bf7db),await sendInteractive(_0x180daa,_0x42eac2,_0x6205d1(0x17a)));}catch(_0x443548){await _0x180daa['sendMessage'](_0x42eac2[_0x6205d1(0x188)],{'react':{'text':'❌','key':_0x42eac2['reactKey']}})[_0x6205d1(0x170)](()=>{}),console[_0x6205d1(0x17f)](_0x6205d1(0x17c),_0x443548),await sendInteractive(_0x180daa,_0x42eac2,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Something\x20went\x20wrong\x20with\x20the\x20test\x20audio.\x20Please\x20try\x20again\x20later.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+export default {
+  name: 'test',
+  aliases: ['tst', 'testcmd'],
+  description: 'Sends a test voice note to check if you\'re worthy',
+  run: async (context) => {
+    const { client, m, botname, text } = context;
+
+    if (text) {
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+      return client.sendMessage(m.chat, { text: `╭─❏ 「 Eʀʀᴏʀ」
+│ Yo, @${m.sender.split('@')[0].split(':')[0]}, what's this extra\n│ garbage? Just say .test, you clown.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` }, { mentions: [m.sender] });
+    }
+
+    try {
+      const possibleAudioPaths = [
+        path.join(__dirname, 'Ali', 'test.mp3'),
+        path.join(process.cwd(), 'Ali', 'test.mp3'),
+        path.join(__dirname, '..', 'Ali', 'test.mp3'),
+      ];
+
+      let audioPath = null;
+      for (const possiblePath of possibleAudioPaths) {
+        if (fs.existsSync(possiblePath)) {
+          audioPath = possiblePath;
+          break;
+        }
+      }
+
+      if (audioPath) {
+        console.log(`✅ Found audio file at: ${audioPath}`);
+        await client.sendMessage(m.chat, {
+          audio: { url: audioPath },
+          ptt: true,
+          mimetype: 'audio/mpeg',
+          fileName: 'test.mp3'
+        });
+      } else {
+        console.error('❌ Audio file not found at any of the following paths:', possibleAudioPaths);
+        await sendInteractive(client, m, `╭─❏ 「 Fᴀɪʟᴇᴅ」
+│ Shit, couldn't find test.mp3 in\n│ Ali/. Fix your files, you slacker.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error('Error in test command:', error);
+      await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Something went wrong with the test audio. Please try again later.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+  }
+};

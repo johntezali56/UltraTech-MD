@@ -1,1 +1,9 @@
-const a0_0x1b6769=a0_0x4fc7;(function(_0x441c58,_0x1a137e){const _0x4acf65=a0_0x4fc7,_0x4bfb59=_0x441c58();while(!![]){try{const _0xae2560=-parseInt(_0x4acf65(0x19f))/0x1+-parseInt(_0x4acf65(0x19b))/0x2+-parseInt(_0x4acf65(0x19e))/0x3*(-parseInt(_0x4acf65(0x1a4))/0x4)+-parseInt(_0x4acf65(0x1a5))/0x5+-parseInt(_0x4acf65(0x19c))/0x6*(parseInt(_0x4acf65(0x19d))/0x7)+parseInt(_0x4acf65(0x1a0))/0x8*(parseInt(_0x4acf65(0x1a3))/0x9)+parseInt(_0x4acf65(0x198))/0xa;if(_0xae2560===_0x1a137e)break;else _0x4bfb59['push'](_0x4bfb59['shift']());}catch(_0x5caf45){_0x4bfb59['push'](_0x4bfb59['shift']());}}}(a0_0x408b,0x27066));function a0_0x4fc7(_0x3cc777,_0x426b8b){_0x3cc777=_0x3cc777-0x198;const _0x408b0f=a0_0x408b();let _0x4fc7c9=_0x408b0f[_0x3cc777];return _0x4fc7c9;}function a0_0x408b(){const _0x448c49=['72918TjOCUk','40mluTWx','map','object','422451UdwUyR','13728rdpdkO','332240DOaUFn','1883430FuJgji','Owner\x20Menu','default','318cNLfZd','14646Upggfm','581AulGTZ','69FIVfNM'];a0_0x408b=function(){return _0x448c49;};return a0_0x408b();}import*as a0_0x4dce13 from'../../../features/owner/autoreport.js';const sourcePlugin=a0_0x4dce13[a0_0x1b6769(0x19a)]??a0_0x4dce13,legacyCategory=a0_0x1b6769(0x199),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x1b6769(0x1a1)](_0x13055a=>_0x13055a&&typeof _0x13055a==='object'?{..._0x13055a,'__legacyCategory':legacyCategory}:_0x13055a):sourcePlugin&&typeof sourcePlugin===a0_0x1b6769(0x1a2)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/autoreport.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

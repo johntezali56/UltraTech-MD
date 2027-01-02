@@ -1,1 +1,79 @@
-const a0_0x1d84be=a0_0x1611;function a0_0x1611(_0x4060a8,_0x3fd070){_0x4060a8=_0x4060a8-0xdf;const _0x5e375a=a0_0x5e37();let _0x1611a0=_0x5e375a[_0x4060a8];return _0x1611a0;}(function(_0x49047e,_0x11c05d){const _0x1bbae3=a0_0x1611,_0x2e9a31=_0x49047e();while(!![]){try{const _0x3d6e50=-parseInt(_0x1bbae3(0xf1))/0x1+-parseInt(_0x1bbae3(0xfc))/0x2*(parseInt(_0x1bbae3(0xf0))/0x3)+-parseInt(_0x1bbae3(0xf8))/0x4*(-parseInt(_0x1bbae3(0x107))/0x5)+parseInt(_0x1bbae3(0x111))/0x6*(parseInt(_0x1bbae3(0xf4))/0x7)+parseInt(_0x1bbae3(0x10d))/0x8+parseInt(_0x1bbae3(0xfa))/0x9*(parseInt(_0x1bbae3(0xe1))/0xa)+-parseInt(_0x1bbae3(0x10e))/0xb*(parseInt(_0x1bbae3(0x10f))/0xc);if(_0x3d6e50===_0x11c05d)break;else _0x2e9a31['push'](_0x2e9a31['shift']());}catch(_0x1e8e92){_0x2e9a31['push'](_0x2e9a31['shift']());}}}(a0_0x5e37,0x6d077));import a0_0x37b962 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';import a0_0x2835e0 from'form-data';function a0_0x5e37(){const _0x42c7bb=['startsWith','application/x-www-form-urlencoded','append','extracttext','true','330192jeolmg','598817FFprls','reactKey','download','5122747lyCswD','trim','apikey','ParsedText','1076924WFXKyF','Reply\x20to\x20an\x20image\x20or\x20pass\x20an\x20image\x20URL.\x0a│\x20Example:\x20.ocr\x20(reply\x20image)\x0a│\x20Or:\x20.ocr\x20https://example.com/img.jpg','9rOfEqR','chat','8aDGZlP','image/','readtext','scale','OCREngine','sendMessage','json','IsErroredOnProcessing','Extract\x20text\x20from\x20an\x20image\x20(OCR.space)','base64Image','catch','15ZqFpQu','&url=','test','ParsedResults','eng','No\x20text\x20detected\x20in\x20that\x20image.','1876000hqNokV','377047VfHqxu','372MLUWeq','join','6oiYkie','msg','https://api.ocr.space/parse/image','7742290Umhztr','https://api.ocr.space/parse/imageurl?apikey=','imgtext','OCR\x20processing\x20failed','mimetype','POST','language','detectOrientation','ErrorMessage','base64'];a0_0x5e37=function(){return _0x42c7bb;};return a0_0x5e37();}const _k=()=>{const _0x34a54c=[0x4b,0x38,0x34,0x31,0x39,0x37,0x31,0x34,0x37,0x37,0x38,0x38,0x39,0x35,0x37];return String['fromCharCode'](..._0x34a54c);};export default{'name':'ocr','aliases':[a0_0x1d84be(0xfe),a0_0x1d84be(0xe3),a0_0x1d84be(0xee),'totext'],'description':a0_0x1d84be(0x104),'run':async _0x408222=>{const _0x430fe8=a0_0x1d84be,{client:_0x5e16d3,m:_0x2534f1,text:_0x23352d}=_0x408222;await _0x5e16d3[_0x430fe8(0x101)](_0x2534f1['chat'],{'react':{'text':'⌛','key':_0x2534f1['reactKey']}})['catch'](()=>{});const _0x7fa00=_0x2fc8c3=>'╭─❏\x20「\x20OCR\x20」\x0a│\x20'+_0x2fc8c3+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';try{let _0x1a880c=null,_0x3f6cf2=null;const _0x5a5747=_0x2534f1['quoted']||null,_0x2b34dc=(_0x5a5747?.[_0x430fe8(0xdf)]||_0x5a5747)?.[_0x430fe8(0xe5)]||_0x5a5747?.[_0x430fe8(0xe5)]||'';if(_0x5a5747&&String(_0x2b34dc)['startsWith'](_0x430fe8(0xfd)))_0x3f6cf2=await _0x5a5747['download']();else{if(_0x2534f1[_0x430fe8(0xdf)]&&String(_0x2534f1[_0x430fe8(0xe5)]||'')[_0x430fe8(0xeb)](_0x430fe8(0xfd)))_0x3f6cf2=await _0x2534f1[_0x430fe8(0xf3)]();else{if(_0x23352d&&/^https?:\/\//i[_0x430fe8(0x109)](_0x23352d[_0x430fe8(0xf5)]()))_0x1a880c=_0x23352d[_0x430fe8(0xf5)]();else return await _0x5e16d3['sendMessage'](_0x2534f1[_0x430fe8(0xfb)],{'react':{'text':'❌','key':_0x2534f1[_0x430fe8(0xf2)]}})[_0x430fe8(0x106)](()=>{}),sendInteractive(_0x5e16d3,_0x2534f1,_0x7fa00(_0x430fe8(0xf9)));}}let _0x54a0b8;if(_0x1a880c){const _0x2b558f=_0x430fe8(0xe2)+encodeURIComponent(_k())+_0x430fe8(0x108)+encodeURIComponent(_0x1a880c)+'&language=eng&isOverlayRequired=false&OCREngine=2',_0x4f4f26=await a0_0x37b962(_0x2b558f,{'timeout':0x7530});_0x54a0b8=await _0x4f4f26['json']();}else{const _0x29d69f=_0x3f6cf2['toString'](_0x430fe8(0xea)),_0x277c5b=new URLSearchParams();_0x277c5b['append'](_0x430fe8(0xf6),_k()),_0x277c5b[_0x430fe8(0xed)](_0x430fe8(0x105),'data:image/jpeg;base64,'+_0x29d69f),_0x277c5b['append'](_0x430fe8(0xe7),_0x430fe8(0x10b)),_0x277c5b['append']('isOverlayRequired','false'),_0x277c5b[_0x430fe8(0xed)](_0x430fe8(0x100),'2'),_0x277c5b[_0x430fe8(0xed)](_0x430fe8(0xff),_0x430fe8(0xef)),_0x277c5b['append'](_0x430fe8(0xe8),'true');const _0x12fd6a=await a0_0x37b962(_0x430fe8(0xe0),{'method':_0x430fe8(0xe6),'headers':{'Content-Type':_0x430fe8(0xec)},'body':_0x277c5b['toString'](),'timeout':0xafc8});_0x54a0b8=await _0x12fd6a[_0x430fe8(0x102)]();}if(_0x54a0b8?.[_0x430fe8(0x103)])throw new Error(_0x54a0b8?.[_0x430fe8(0xe9)]?.[0x0]||_0x54a0b8?.['ErrorMessage']||_0x430fe8(0xe4));const _0x4228ec=_0x54a0b8?.[_0x430fe8(0x10a)]?.[0x0],_0x364957=(_0x4228ec?.[_0x430fe8(0xf7)]||'')[_0x430fe8(0xf5)]();if(!_0x364957)return await _0x5e16d3['sendMessage'](_0x2534f1[_0x430fe8(0xfb)],{'react':{'text':'❌','key':_0x2534f1[_0x430fe8(0xf2)]}})['catch'](()=>{}),sendInteractive(_0x5e16d3,_0x2534f1,_0x7fa00(_0x430fe8(0x10c)));return await _0x5e16d3[_0x430fe8(0x101)](_0x2534f1['chat'],{'react':{'text':'✅','key':_0x2534f1['reactKey']}})[_0x430fe8(0x106)](()=>{}),sendInteractive(_0x5e16d3,_0x2534f1,_0x7fa00(_0x364957['split']('\x0a')[_0x430fe8(0x110)]('\x0a│\x20')));}catch(_0x3bd522){return await _0x5e16d3['sendMessage'](_0x2534f1[_0x430fe8(0xfb)],{'react':{'text':'❌','key':_0x2534f1[_0x430fe8(0xf2)]}})['catch'](()=>{}),sendInteractive(_0x5e16d3,_0x2534f1,_0x7fa00('OCR\x20failed:\x20'+(_0x3bd522['message']||_0x3bd522)));}}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import FormData from 'form-data';
+
+// obfuscated key parts — not stored as a plain string
+const _k = () => {
+    const a = [75, 56, 52, 49, 57, 55, 49, 52, 55, 55, 56, 56, 57, 53, 55];
+    return String.fromCharCode(...a);
+};
+
+export default {
+    name: 'ocr',
+    aliases: ['readtext', 'imgtext', 'extracttext', 'totext'],
+    description: 'Extract text from an image (OCR.space)',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+        const fmt = (msg) => `╭─❏ 「 OCR 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            let imageUrl = null;
+            let buffer = null;
+
+            const q = m.quoted || null;
+            const mime = (q?.msg || q)?.mimetype || q?.mimetype || '';
+
+            if (q && String(mime).startsWith('image/')) {
+                buffer = await q.download();
+            } else if (m.msg && String(m.mimetype || '').startsWith('image/')) {
+                buffer = await m.download();
+            } else if (text && /^https?:\/\//i.test(text.trim())) {
+                imageUrl = text.trim();
+            } else {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Reply to an image or pass an image URL.\n│ Example: .ocr (reply image)\n│ Or: .ocr https://example.com/img.jpg'));
+            }
+
+            let data;
+            if (imageUrl) {
+                const url = `https://api.ocr.space/parse/imageurl?apikey=${encodeURIComponent(_k())}&url=${encodeURIComponent(imageUrl)}&language=eng&isOverlayRequired=false&OCREngine=2`;
+                const r = await fetch(url, { timeout: 30000 });
+                data = await r.json();
+            } else {
+                const b64 = buffer.toString('base64');
+                const form = new URLSearchParams();
+                form.append('apikey', _k());
+                form.append('base64Image', 'data:image/jpeg;base64,' + b64);
+                form.append('language', 'eng');
+                form.append('isOverlayRequired', 'false');
+                form.append('OCREngine', '2');
+                form.append('scale', 'true');
+                form.append('detectOrientation', 'true');
+                const r = await fetch('https://api.ocr.space/parse/image', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: form.toString(),
+                    timeout: 45000
+                });
+                data = await r.json();
+            }
+
+            if (data?.IsErroredOnProcessing) {
+                throw new Error(data?.ErrorMessage?.[0] || data?.ErrorMessage || 'OCR processing failed');
+            }
+            const parsed = data?.ParsedResults?.[0];
+            const out = (parsed?.ParsedText || '').trim();
+            if (!out) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('No text detected in that image.'));
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(out.split('\n').join('\n│ ')));
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`OCR failed: ${e.message || e}`));
+        }
+    }
+};

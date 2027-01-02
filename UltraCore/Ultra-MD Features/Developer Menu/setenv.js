@@ -1,1 +1,84 @@
-const a0_0x5a82a7=a0_0x1021;(function(_0x448c3e,_0x5ed07d){const _0x1fa52d=a0_0x1021,_0x3a29c5=_0x448c3e();while(!![]){try{const _0x33346a=parseInt(_0x1fa52d(0x1ea))/0x1+parseInt(_0x1fa52d(0x1ec))/0x2+-parseInt(_0x1fa52d(0x1e7))/0x3+parseInt(_0x1fa52d(0x211))/0x4+parseInt(_0x1fa52d(0x20c))/0x5+parseInt(_0x1fa52d(0x1ff))/0x6+-parseInt(_0x1fa52d(0x1db))/0x7;if(_0x33346a===_0x5ed07d)break;else _0x3a29c5['push'](_0x3a29c5['shift']());}catch(_0x1ba57d){_0x3a29c5['push'](_0x3a29c5['shift']());}}}(a0_0x5c62,0x547e3));function a0_0x1021(_0x492187,_0x3fceea){_0x492187=_0x492187-0x1d7;const _0x5c6242=a0_0x5c62();let _0x102178=_0x5c6242[_0x492187];return _0x102178;}import a0_0x49f8d2 from'node:fs/promises';import a0_0x1a71e0 from'node:path';import{fileURLToPath}from'node:url';import{sendInteractive}from'../../libraries/sendInteractive.js';const ROOT=a0_0x1a71e0[a0_0x5a82a7(0x206)](a0_0x1a71e0[a0_0x5a82a7(0x215)](fileURLToPath(import.meta.url)),'../../..'),ENV_FILE=a0_0x1a71e0['join'](ROOT,a0_0x5a82a7(0x1e1),'.env'),ALLOWED_KEYS=new Set([a0_0x5a82a7(0x1de),'GROQ_KEY',a0_0x5a82a7(0x20f),a0_0x5a82a7(0x1fe),'GROQ_KEY_3','GROQ_KEYS','REPLICATE_API_TOKEN','REPLICATE_API_KEY',a0_0x5a82a7(0x20d),a0_0x5a82a7(0x1ee),'OPENROUTER_API_KEY',a0_0x5a82a7(0x216),a0_0x5a82a7(0x204),'GITHUB_TOKEN',a0_0x5a82a7(0x214),a0_0x5a82a7(0x1df),a0_0x5a82a7(0x1f2),a0_0x5a82a7(0x217),'GOOGLE_CSE_API_KEY','GOOGLE_CSE_CX',a0_0x5a82a7(0x1e8),a0_0x5a82a7(0x20e),a0_0x5a82a7(0x1da),a0_0x5a82a7(0x1fd),a0_0x5a82a7(0x1ed),a0_0x5a82a7(0x1e4),a0_0x5a82a7(0x1e9),'SIDY_API_KEY','SERPER_API_KEY',a0_0x5a82a7(0x1e3),'DEVELOPER_NUMBER']),footer=a0_0x5a82a7(0x1ef),reply=(_0x4d62cd,_0x586dae,_0x1ef944)=>sendInteractive(_0x4d62cd,_0x586dae,_0x1ef944+a0_0x5a82a7(0x1fb)+footer);function escapeEnvValue(_0x350e51){const _0x270460=a0_0x5a82a7,_0x1d6b06=String(_0x350e51)['trim']();if(!_0x1d6b06)throw new Error(_0x270460(0x200));if(/[\r\n\0]/[_0x270460(0x1f3)](_0x1d6b06))throw new Error('The\x20value\x20must\x20be\x20on\x20one\x20line.');return/^[A-Za-z0-9_./:@+-]+$/['test'](_0x1d6b06)?_0x1d6b06:JSON[_0x270460(0x1f1)](_0x1d6b06);}function a0_0x5c62(){const _0x807440=['╭─❏\x20「\x20ENV\x20UPDATED\x20」\x0a│\x20','1868805AgOUjQ','GEMINI_API_KEY','ACRCLOUD_ACCESS_KEY','GROQ_KEY_1','╭─❏\x20「\x20PRIVATE\x20CHAT\x20ONLY\x20」\x0a│\x20Send\x20.setenv\x20directly\x20to\x20the\x20bot\x20in\x20a\x20private\x20chat.\x20Never\x20post\x20API\x20keys\x20in\x20groups.','844380psXFtp','slice','trim','GH_TOKEN','dirname','XAI_API_KEY','ELLYTUBE_API_KEY','╭─❏\x20「\x20INVALID\x20VALUE\x20」\x0a│\x20','isGroup','chmod','ACRCLOUD_ACCESS_SECRET','8182447QmXEls','endsWith','\x20was\x20saved\x20securely\x20in\x20env/.env.\x0a│\x20The\x20value\x20was\x20not\x20displayed.\x0a│\x20Restart\x20the\x20bot\x20to\x20load\x20it\x20in\x20every\x20module:\x0a│\x20.restart\x20confirm\x0a│\x0a│\x20If\x20this\x20key\x20is\x20also\x20set\x20in\x20your\x20hosting\x20panel,\x20update\x20it\x20there\x20too;\x20platform\x20variables\x20take\x20priority.','GROQ_API_KEY','ULTRATECH_API_KEY','rename','env','code','TAVILY_API_KEY','REMINI_API_KEY','pid','file\x20error','1791786SsFlds','FGSI_API_KEY','OMDB_API_KEY','545572vuRyDb','chat','1094118XxmToT','OCR_SPACE_API_KEY','OPENAI_API_KEY','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mkdir','stringify','RYUU_API_KEY','test','readFile','status','╭─❏\x20「\x20ENV\x20KEY\x20NOT\x20ALLOWED\x20」\x0a│\x20This\x20command\x20only\x20accepts\x20approved\x20API-key\x20settings.\x0a│\x20Check\x20supported\x20keys\x20with\x20.setenv\x20status.','.tmp','^\x5cs*','\x0a│\x20','indexOf','\x0a╰───────────────\x0a>\x20','\x5cs*=\x5cs*\x5cS+','TALKNOTES_SECRET','GROQ_KEY_2','2608674Mpnlle','The\x20value\x20cannot\x20be\x20empty.','length','utf8','replace','GROK_KEY','No\x20supported\x20API\x20keys\x20configured.','resolve','╭─❏\x20「\x20UPDATE\x20ENV\x20」\x0a│\x20Usage:\x20.setenv\x20KEY\x20value\x0a│\x20Example:\x20.setenv\x20GROQ_KEY_1\x20your_groq_key\x0a│\x20Check\x20configured\x20keys:\x20.setenv\x20status','╭─❏\x20「\x20ENV\x20STATUS\x20」\x0a│\x20Configured\x20keys:\x20','toLowerCase','╭─❏\x20「\x20ENV\x20UPDATE\x20FAILED\x20」\x0a│\x20Could\x20not\x20safely\x20write\x20env/.env:\x20'];a0_0x5c62=function(){return _0x807440;};return a0_0x5c62();}async function showStatus(_0x1e6e0f,_0x2df6d4){const _0x485704=a0_0x5a82a7;let _0x14b1e9='';try{_0x14b1e9=await a0_0x49f8d2[_0x485704(0x1f4)](ENV_FILE,_0x485704(0x202));}catch{}const _0x3f13c6=[...ALLOWED_KEYS]['filter'](_0x38b981=>{const _0x131668=_0x485704,_0x26eedc=Boolean(process.env[_0x38b981]),_0x1d717c=new RegExp(_0x131668(0x1f8)+_0x38b981+_0x131668(0x1fc),'m')[_0x131668(0x1f3)](_0x14b1e9);return _0x26eedc||_0x1d717c;});return reply(_0x1e6e0f,_0x2df6d4,_0x485704(0x208)+_0x3f13c6[_0x485704(0x201)]+_0x485704(0x1f9)+(_0x3f13c6['length']?_0x3f13c6['join'](',\x20'):_0x485704(0x205))+'\x0a│\x20Values\x20are\x20never\x20displayed.\x0a│\x0a│\x20Set\x20one\x20with:\x0a│\x20.setenv\x20GROQ_KEY_1\x20your_key\x0a│\x20.setenv\x20REPLICATE_API_TOKEN\x20your_token');}export default async function setenv(_0x4d6ef8){const _0x498b9=a0_0x5a82a7,{client:_0x13716a,m:_0x24b0f2,text:text=''}=_0x4d6ef8;if(_0x24b0f2?.[_0x498b9(0x1d8)]||String(_0x24b0f2?.[_0x498b9(0x1eb)]||'')[_0x498b9(0x1dc)]('@g.us'))return reply(_0x13716a,_0x24b0f2,_0x498b9(0x210));const _0x433957=String(text)[_0x498b9(0x213)]();if(!_0x433957||_0x433957[_0x498b9(0x209)]()===_0x498b9(0x1f5))return showStatus(_0x13716a,_0x24b0f2);const _0x54326c=_0x433957[_0x498b9(0x1fa)]('\x20');if(_0x54326c<0x1)return reply(_0x13716a,_0x24b0f2,_0x498b9(0x207));const _0x3b4dbe=_0x433957['slice'](0x0,_0x54326c)[_0x498b9(0x213)]()['toUpperCase'](),_0x381eeb=_0x433957['slice'](_0x54326c+0x1)[_0x498b9(0x213)]();if(!/^[A-Z][A-Z0-9_]{1,63}$/['test'](_0x3b4dbe)||!ALLOWED_KEYS['has'](_0x3b4dbe))return reply(_0x13716a,_0x24b0f2,_0x498b9(0x1f6));let _0x164d78;try{_0x164d78=escapeEnvValue(_0x381eeb);}catch(_0x2e9452){return reply(_0x13716a,_0x24b0f2,_0x498b9(0x1d7)+_0x2e9452['message']);}try{await a0_0x49f8d2[_0x498b9(0x1f0)](a0_0x1a71e0[_0x498b9(0x215)](ENV_FILE),{'recursive':!![]});let _0x1f3601='';try{_0x1f3601=await a0_0x49f8d2[_0x498b9(0x1f4)](ENV_FILE,_0x498b9(0x202));}catch(_0x1378f1){if(_0x1378f1[_0x498b9(0x1e2)]!=='ENOENT')throw _0x1378f1;}const _0x493615=_0x3b4dbe+'='+_0x164d78,_0x5d68aa=new RegExp('^\x5cs*'+_0x3b4dbe+'\x5cs*=.*$','m'),_0x25bc5f=_0x5d68aa[_0x498b9(0x1f3)](_0x1f3601)?_0x1f3601[_0x498b9(0x203)](_0x5d68aa,_0x493615):''+_0x1f3601['replace'](/\s*$/,'')+(_0x1f3601['trim']()?'\x0a':'')+_0x493615+'\x0a',_0x557a62=ENV_FILE+'.'+process[_0x498b9(0x1e5)]+_0x498b9(0x1f7);await a0_0x49f8d2['writeFile'](_0x557a62,_0x25bc5f,{'encoding':_0x498b9(0x202),'mode':0x180}),await a0_0x49f8d2[_0x498b9(0x1d9)](_0x557a62,0x180),await a0_0x49f8d2[_0x498b9(0x1e0)](_0x557a62,ENV_FILE),process.env[_0x3b4dbe]=_0x381eeb;try{if(_0x24b0f2?.['key'])await _0x13716a['sendMessage'](_0x24b0f2['chat'],{'delete':_0x24b0f2['key']});}catch{}return reply(_0x13716a,_0x24b0f2,_0x498b9(0x20b)+_0x3b4dbe+_0x498b9(0x1dd));}catch(_0x27b7c8){return reply(_0x13716a,_0x24b0f2,_0x498b9(0x20a)+String(_0x27b7c8?.['message']||_0x498b9(0x1e6))[_0x498b9(0x212)](0x0,0x78));}}
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../..');
+const ENV_FILE = path.join(ROOT, 'env', '.env');
+const ALLOWED_KEYS = new Set([
+  'GROQ_API_KEY', 'GROQ_KEY', 'GROQ_KEY_1', 'GROQ_KEY_2', 'GROQ_KEY_3', 'GROQ_KEYS',
+  'REPLICATE_API_TOKEN', 'REPLICATE_API_KEY', 'GEMINI_API_KEY', 'OPENAI_API_KEY',
+  'OPENROUTER_API_KEY', 'XAI_API_KEY', 'GROK_KEY', 'GITHUB_TOKEN', 'GH_TOKEN',
+  'ULTRATECH_API_KEY', 'RYUU_API_KEY', 'ELLYTUBE_API_KEY', 'GOOGLE_CSE_API_KEY',
+  'GOOGLE_CSE_CX', 'FGSI_API_KEY', 'ACRCLOUD_ACCESS_KEY', 'ACRCLOUD_ACCESS_SECRET',
+  'TALKNOTES_SECRET', 'OCR_SPACE_API_KEY', 'REMINI_API_KEY', 'OMDB_API_KEY', 'SIDY_API_KEY',
+  'SERPER_API_KEY', 'TAVILY_API_KEY', 'DEVELOPER_NUMBER'
+]);
+
+const footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+const reply = (client, m, body) => sendInteractive(client, m, `${body}\n╰───────────────\n> ${footer}`);
+
+function escapeEnvValue(value) {
+  const raw = String(value).trim();
+  if (!raw) throw new Error('The value cannot be empty.');
+  if (/[\r\n\0]/.test(raw)) throw new Error('The value must be on one line.');
+  return /^[A-Za-z0-9_./:@+-]+$/.test(raw) ? raw : JSON.stringify(raw);
+}
+
+async function showStatus(client, m) {
+  let content = '';
+  try { content = await fs.readFile(ENV_FILE, 'utf8'); } catch {}
+  const configured = [...ALLOWED_KEYS].filter((key) => {
+    const inProcess = Boolean(process.env[key]);
+    const inFile = new RegExp(`^\\s*${key}\\s*=\\s*\\S+`, 'm').test(content);
+    return inProcess || inFile;
+  });
+  return reply(client, m, `╭─❏ 「 ENV STATUS 」\n│ Configured keys: ${configured.length}\n│ ${configured.length ? configured.join(', ') : 'No supported API keys configured.'}\n│ Values are never displayed.\n│\n│ Set one with:\n│ .setenv GROQ_KEY_1 your_key\n│ .setenv REPLICATE_API_TOKEN your_token`);
+}
+
+export default async function setenv(context) {
+  const { client, m, text = '' } = context;
+  if (m?.isGroup || String(m?.chat || '').endsWith('@g.us')) {
+    return reply(client, m, '╭─❏ 「 PRIVATE CHAT ONLY 」\n│ Send .setenv directly to the bot in a private chat. Never post API keys in groups.');
+  }
+  const input = String(text).trim();
+  if (!input || input.toLowerCase() === 'status') {
+    return showStatus(client, m);
+  }
+
+  const splitAt = input.indexOf(' ');
+  if (splitAt < 1) {
+    return reply(client, m, `╭─❏ 「 UPDATE ENV 」\n│ Usage: .setenv KEY value\n│ Example: .setenv GROQ_KEY_1 your_groq_key\n│ Check configured keys: .setenv status`);
+  }
+
+  const key = input.slice(0, splitAt).trim().toUpperCase();
+  const value = input.slice(splitAt + 1).trim();
+  if (!/^[A-Z][A-Z0-9_]{1,63}$/.test(key) || !ALLOWED_KEYS.has(key)) {
+    return reply(client, m, `╭─❏ 「 ENV KEY NOT ALLOWED 」\n│ This command only accepts approved API-key settings.\n│ Check supported keys with .setenv status.`);
+  }
+
+  let encoded;
+  try { encoded = escapeEnvValue(value); }
+  catch (error) { return reply(client, m, `╭─❏ 「 INVALID VALUE 」\n│ ${error.message}`); }
+
+  try {
+    await fs.mkdir(path.dirname(ENV_FILE), { recursive: true });
+    let current = '';
+    try { current = await fs.readFile(ENV_FILE, 'utf8'); } catch (error) { if (error.code !== 'ENOENT') throw error; }
+    const line = `${key}=${encoded}`;
+    const matcher = new RegExp(`^\\s*${key}\\s*=.*$`, 'm');
+    const next = matcher.test(current)
+      ? current.replace(matcher, line)
+      : `${current.replace(/\s*$/, '')}${current.trim() ? '\n' : ''}${line}\n`;
+    const temp = `${ENV_FILE}.${process.pid}.tmp`;
+    await fs.writeFile(temp, next, { encoding: 'utf8', mode: 0o600 });
+    await fs.chmod(temp, 0o600);
+    await fs.rename(temp, ENV_FILE);
+    process.env[key] = value;
+    // Best-effort deletion of the message containing the secret. The bot never echoes or logs it.
+    try { if (m?.key) await client.sendMessage(m.chat, { delete: m.key }); } catch {}
+    return reply(client, m, `╭─❏ 「 ENV UPDATED 」\n│ ${key} was saved securely in env/.env.\n│ The value was not displayed.\n│ Restart the bot to load it in every module:\n│ .restart confirm\n│\n│ If this key is also set in your hosting panel, update it there too; platform variables take priority.`);
+  } catch (error) {
+    return reply(client, m, `╭─❏ 「 ENV UPDATE FAILED 」\n│ Could not safely write env/.env: ${String(error?.message || 'file error').slice(0, 120)}`);
+  }
+}

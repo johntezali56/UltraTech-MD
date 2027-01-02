@@ -1,1 +1,119 @@
-const a0_0x157fe4=a0_0x5419;(function(_0x406d00,_0x4eb8b6){const _0x55d8f9=a0_0x5419,_0x3b7985=_0x406d00();while(!![]){try{const _0x2d9022=parseInt(_0x55d8f9(0x10d))/0x1*(-parseInt(_0x55d8f9(0x114))/0x2)+-parseInt(_0x55d8f9(0x10b))/0x3+-parseInt(_0x55d8f9(0xf4))/0x4+parseInt(_0x55d8f9(0xf7))/0x5+parseInt(_0x55d8f9(0x10a))/0x6*(-parseInt(_0x55d8f9(0xf0))/0x7)+-parseInt(_0x55d8f9(0x111))/0x8+parseInt(_0x55d8f9(0x10c))/0x9;if(_0x2d9022===_0x4eb8b6)break;else _0x3b7985['push'](_0x3b7985['shift']());}catch(_0x52db25){_0x3b7985['push'](_0x3b7985['shift']());}}}(a0_0x87a6,0xafe21));import{fileURLToPath}from'url';import{dirname}from'path';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);function a0_0x5419(_0x2cdf0e,_0x55a710){_0x2cdf0e=_0x2cdf0e-0xde;const _0x87a652=a0_0x87a6();let _0x5419e4=_0x87a652[_0x2cdf0e];return _0x5419e4;}import{promises as a0_0x203012}from'fs';import a0_0x4a3e52 from'path';function a0_0x87a6(){const _0x319585=['Command\x20\x22','access','11802PAAZxg','toString','split','Buffer','2739352IIoMqN','};\x0a','futureProofMessage','3581645FiwIsW','sendMessage','?t=','viewOnceMessageV2','writeFile','unlink','editedMessage','A\x20command\x20named\x20\x22','test','chat','fakeObj','from','General','const\x20revive\x20=\x20(x)\x20=>\x20Array.isArray(x)\x20?\x20x.map(revive)\x20:\x20(x\x20&&\x20typeof\x20x\x20===\x20\x22object\x22)\x20?\x20(typeof\x20x.__b64__\x20===\x20\x22string\x22\x20?\x20Buffer.from(x.__b64__,\x20\x22base64\x22)\x20:\x20Object.fromEntries(Object.entries(x).map(([k,\x20v])\x20=>\x20[k,\x20revive(v)])))\x20:\x20x;\x0a','\x20\x20\x20\x20await\x20client.sendJson(m.chat,\x20revive(data));\x0a','associatedChildMessage','file://','mkdir','now','4470yxOHSo','552324RFCRiR','27108612Vbnben','3SfQnhP','catch','The\x20code\x20needs\x20an\x20\x22export\x20default\x22\x20so\x20it\x20can\x20load\x20as\x20a\x20command.','message','6981968CmDSlT','download','viewOnceMessage','6812hMjbDA','find','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','.js','commentMessage','quoted','export\x20default\x20async\x20(context)\x20=>\x20{\x0a','replace','slice','reactKey','\x22\x20already\x20exists\x20in\x20General.\x0a│\x20Use\x20delcmd\x20','data','utf8','deviceSentMessage','search','fileName','isArray','map','documentMessage','╭─❏\x20「\x20ADDCMD」\x0a│\x20','base64','viewOnceMessageV2Extension'];a0_0x87a6=function(){return _0x319585;};return a0_0x87a6();}import a0_0x42cf00 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const GENERAL_DIR=a0_0x4a3e52['join'](__dirname,'..',a0_0x157fe4(0x103)),STRUCT_KEYS=['ephemeralMessage',a0_0x157fe4(0x113),a0_0x157fe4(0xfa),a0_0x157fe4(0xed),'documentWithCaptionMessage',a0_0x157fe4(0xfd),a0_0x157fe4(0xe5),a0_0x157fe4(0xf6),a0_0x157fe4(0x118),'botInvokeMessage','botForwardedMessage',a0_0x157fe4(0x106)],unwrap=_0x2136d9=>{const _0x332682=a0_0x157fe4;let _0xa91fc7=_0x2136d9,_0x392fa8=0x0;while(_0xa91fc7&&_0x392fa8<0x19){const _0x3fbe7b=STRUCT_KEYS[_0x332682(0x115)](_0x1d899e=>_0xa91fc7[_0x1d899e]);if(!_0x3fbe7b)break;_0xa91fc7=_0xa91fc7[_0x3fbe7b][_0x332682(0x110)]||_0xa91fc7[_0x3fbe7b],_0x392fa8++;}return _0xa91fc7;},encode=_0x3e3cf6=>{const _0x33e395=a0_0x157fe4;if(_0x3e3cf6===null||_0x3e3cf6===undefined)return _0x3e3cf6;if(Buffer['isBuffer'](_0x3e3cf6))return{'__b64__':_0x3e3cf6[_0x33e395(0xf1)](_0x33e395(0xec))};if(_0x3e3cf6 instanceof Uint8Array)return{'__b64__':Buffer[_0x33e395(0x102)](_0x3e3cf6)['toString']('base64')};if(Array['isArray'](_0x3e3cf6))return _0x3e3cf6[_0x33e395(0xe9)](encode);if(typeof _0x3e3cf6==='object'){if(_0x3e3cf6['type']===_0x33e395(0xf3)&&Array[_0x33e395(0xe8)](_0x3e3cf6['data']))return{'__b64__':Buffer['from'](_0x3e3cf6[_0x33e395(0xe3)])['toString']('base64')};const _0xcfe9b={};for(const [_0x241b89,_0xc58ccf]of Object['entries'](_0x3e3cf6))_0xcfe9b[_0x241b89]=encode(_0xc58ccf);return _0xcfe9b;}return _0x3e3cf6;},sanitizeName=_0x152e72=>(_0x152e72||'')['toLowerCase']()[a0_0x157fe4(0xdf)](/\.js$/i,'')['replace'](/[^a-z0-9_-]/g,'')[a0_0x157fe4(0xe0)](0x0,0x28),buildFromMessage=_0x31673b=>{const _0x2a1b04=a0_0x157fe4,_0x30e32b=unwrap(_0x31673b)||_0x31673b,_0x117d0d=JSON['stringify'](encode(_0x30e32b),null,0x2);return'const\x20data\x20=\x20'+_0x117d0d+';\x0a'+_0x2a1b04(0x104)+_0x2a1b04(0xde)+'\x20\x20\x20\x20const\x20{\x20client,\x20m\x20}\x20=\x20context;\x0a'+_0x2a1b04(0x105)+_0x2a1b04(0xf5);};export default async _0x4b1e86=>{await a0_0x42cf00(_0x4b1e86,async()=>{const _0x266ae6=a0_0x5419,{client:_0x3669fa,m:_0x537db4,text:_0x3f3b67}=_0x4b1e86;await _0x3669fa[_0x266ae6(0xf8)](_0x537db4[_0x266ae6(0x100)],{'react':{'text':'⌛','key':_0x537db4['reactKey']}});const _0x576831=_0xb934ca=>_0x266ae6(0xeb)+_0xb934ca+_0x266ae6(0x116),_0x1d5ba4=(_0x3f3b67||'')['trim'](),_0x50db49=_0x1d5ba4[_0x266ae6(0xe6)](/\s/),_0x232b13=_0x50db49===-0x1?_0x1d5ba4:_0x1d5ba4['slice'](0x0,_0x50db49),_0x8d3f4=_0x50db49===-0x1?'':_0x1d5ba4['slice'](_0x50db49+0x1)['trim']();let _0x457843=sanitizeName(_0x232b13),_0x255bdf='';if(_0x8d3f4&&/export\s+default|module\.exports|=>/[_0x266ae6(0xff)](_0x8d3f4))_0x255bdf=_0x8d3f4;else{if(_0x537db4['quoted']){const _0x243618=_0x537db4[_0x266ae6(0x119)]?.['mtype']===_0x266ae6(0xea)||!!_0x537db4[_0x266ae6(0x119)]?.[_0x266ae6(0xea)]||!!_0x537db4['quoted']?.['fileName'];if(_0x243618){const _0x10e128=await _0x537db4[_0x266ae6(0x119)][_0x266ae6(0x112)]();_0x255bdf=(_0x10e128||Buffer[_0x266ae6(0x102)](''))[_0x266ae6(0xf1)](_0x266ae6(0xe4))['trim']();if(!_0x457843)_0x457843=sanitizeName((_0x537db4['quoted']?.[_0x266ae6(0xe7)]||'')[_0x266ae6(0xdf)](/\.js$/i,''));}else{const _0xda9016=_0x537db4['quoted']?.[_0x266ae6(0x101)]?.[_0x266ae6(0x110)]||_0x537db4['msg']?.['contextInfo']?.['quotedMessage']||null;if(_0xda9016)_0x255bdf=buildFromMessage(_0xda9016);}}else _0x8d3f4&&(_0x255bdf=_0x8d3f4);}if(!_0x457843)return await _0x3669fa['sendMessage'](_0x537db4['chat'],{'react':{'text':'❌','key':_0x537db4[_0x266ae6(0xe1)]}})['catch'](()=>{}),sendInteractive(_0x3669fa,_0x537db4,_0x576831('Provide\x20a\x20name.\x20Usage:\x20addcmd\x20<name>\x20<code>,\x20or\x20reply\x20to\x20a\x20.js\x20file\x20or\x20a\x20message\x20with\x20addcmd\x20<name>.'));if(!_0x255bdf)return await _0x3669fa['sendMessage'](_0x537db4[_0x266ae6(0x100)],{'react':{'text':'❌','key':_0x537db4['reactKey']}})['catch'](()=>{}),sendInteractive(_0x3669fa,_0x537db4,_0x576831('No\x20code\x20found.\x20Add\x20code\x20after\x20the\x20name,\x20or\x20reply\x20to\x20a\x20.js\x20file\x20or\x20a\x20message/buttons\x20to\x20convert.'));if(!/export\s+default/['test'](_0x255bdf))return await _0x3669fa['sendMessage'](_0x537db4[_0x266ae6(0x100)],{'react':{'text':'❌','key':_0x537db4[_0x266ae6(0xe1)]}})[_0x266ae6(0x10e)](()=>{}),sendInteractive(_0x3669fa,_0x537db4,_0x576831(_0x266ae6(0x10f)));const _0x2fc5bd=a0_0x4a3e52['join'](GENERAL_DIR,_0x457843+_0x266ae6(0x117));let _0x27fcf6=![];try{await a0_0x203012[_0x266ae6(0xef)](_0x2fc5bd),_0x27fcf6=!![];}catch{}if(_0x27fcf6)return await _0x3669fa[_0x266ae6(0xf8)](_0x537db4[_0x266ae6(0x100)],{'react':{'text':'❌','key':_0x537db4['reactKey']}})[_0x266ae6(0x10e)](()=>{}),sendInteractive(_0x3669fa,_0x537db4,_0x576831(_0x266ae6(0xfe)+_0x457843+_0x266ae6(0xe2)+_0x457843+'\x20first\x20to\x20replace\x20it.'));try{await a0_0x203012[_0x266ae6(0x108)](GENERAL_DIR,{'recursive':!![]}),await a0_0x203012[_0x266ae6(0xfb)](_0x2fc5bd,_0x255bdf,_0x266ae6(0xe4)),await import(_0x266ae6(0x107)+_0x2fc5bd+_0x266ae6(0xf9)+Date[_0x266ae6(0x109)]());}catch(_0x1ad3b1){return await a0_0x203012[_0x266ae6(0xfc)](_0x2fc5bd)[_0x266ae6(0x10e)](()=>{}),await _0x3669fa[_0x266ae6(0xf8)](_0x537db4['chat'],{'react':{'text':'❌','key':_0x537db4[_0x266ae6(0xe1)]}})[_0x266ae6(0x10e)](()=>{}),sendInteractive(_0x3669fa,_0x537db4,_0x576831('Invalid\x20command\x20code,\x20nothing\x20was\x20added:\x20'+String(_0x1ad3b1?.[_0x266ae6(0x110)]||_0x1ad3b1)[_0x266ae6(0xf2)]('\x0a')[0x0]));}await _0x3669fa[_0x266ae6(0xf8)](_0x537db4['chat'],{'react':{'text':'✅','key':_0x537db4[_0x266ae6(0xe1)]}}),await sendInteractive(_0x3669fa,_0x537db4,_0x576831(_0x266ae6(0xee)+_0x457843+'\x22\x20added\x20to\x20General.\x0a│\x20Restarting\x20to\x20load\x20it...')),setTimeout(()=>{process['exit'](0x0);},0x7d0);});};
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { promises as fs } from 'fs';
+import path from 'path';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const GENERAL_DIR = path.join(__dirname, '..', 'General');
+
+const STRUCT_KEYS = ['ephemeralMessage', 'viewOnceMessage', 'viewOnceMessageV2', 'viewOnceMessageV2Extension', 'documentWithCaptionMessage', 'editedMessage', 'deviceSentMessage', 'futureProofMessage', 'commentMessage', 'botInvokeMessage', 'botForwardedMessage', 'associatedChildMessage'];
+
+const unwrap = (msg) => {
+    let cur = msg;
+    let guard = 0;
+    while (cur && guard < 25) {
+        const k = STRUCT_KEYS.find((key) => cur[key]);
+        if (!k) break;
+        cur = cur[k].message || cur[k];
+        guard++;
+    }
+    return cur;
+};
+
+const encode = (val) => {
+    if (val === null || val === undefined) return val;
+    if (Buffer.isBuffer(val)) return { __b64__: val.toString('base64') };
+    if (val instanceof Uint8Array) return { __b64__: Buffer.from(val).toString('base64') };
+    if (Array.isArray(val)) return val.map(encode);
+    if (typeof val === 'object') {
+        if (val.type === 'Buffer' && Array.isArray(val.data)) return { __b64__: Buffer.from(val.data).toString('base64') };
+        const out = {};
+        for (const [k, v] of Object.entries(val)) out[k] = encode(v);
+        return out;
+    }
+    return val;
+};
+
+const sanitizeName = (s) => (s || '').toLowerCase().replace(/\.js$/i, '').replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+
+const buildFromMessage = (raw) => {
+    const core = unwrap(raw) || raw;
+    const payload = JSON.stringify(encode(core), null, 2);
+    return 'const data = ' + payload + ';\n' +
+        'const revive = (x) => Array.isArray(x) ? x.map(revive) : (x && typeof x === "object") ? (typeof x.__b64__ === "string" ? Buffer.from(x.__b64__, "base64") : Object.fromEntries(Object.entries(x).map(([k, v]) => [k, revive(v)]))) : x;\n' +
+        'export default async (context) => {\n' +
+        '    const { client, m } = context;\n' +
+        '    await client.sendJson(m.chat, revive(data));\n' +
+        '};\n';
+};
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 ADDCMD」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        const trimmed = (text || '').trim();
+        const firstSpace = trimmed.search(/\s/);
+        const nameToken = firstSpace === -1 ? trimmed : trimmed.slice(0, firstSpace);
+        const inlineRest = firstSpace === -1 ? '' : trimmed.slice(firstSpace + 1).trim();
+
+        let name = sanitizeName(nameToken);
+        let code = '';
+
+        if (inlineRest && /export\s+default|module\.exports|=>/.test(inlineRest)) {
+            code = inlineRest;
+        } else if (m.quoted) {
+            const isDoc = m.quoted?.mtype === 'documentMessage' || !!m.quoted?.documentMessage || !!m.quoted?.fileName;
+            if (isDoc) {
+                const buf = await m.quoted.download();
+                code = (buf || Buffer.from('')).toString('utf8').trim();
+                if (!name) name = sanitizeName((m.quoted?.fileName || '').replace(/\.js$/i, ''));
+            } else {
+                const raw = m.quoted?.fakeObj?.message || m.msg?.contextInfo?.quotedMessage || null;
+                if (raw) code = buildFromMessage(raw);
+            }
+        } else if (inlineRest) {
+            code = inlineRest;
+        }
+
+        if (!name) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Provide a name. Usage: addcmd <name> <code>, or reply to a .js file or a message with addcmd <name>.'));
+        }
+        if (!code) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('No code found. Add code after the name, or reply to a .js file or a message/buttons to convert.'));
+        }
+        if (!/export\s+default/.test(code)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('The code needs an "export default" so it can load as a command.'));
+        }
+
+        const targetPath = path.join(GENERAL_DIR, `${name}.js`);
+        let exists = false;
+        try { await fs.access(targetPath); exists = true; } catch {}
+        if (exists) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`A command named "${name}" already exists in General.\n│ Use delcmd ${name} first to replace it.`));
+        }
+
+        try {
+            await fs.mkdir(GENERAL_DIR, { recursive: true });
+            await fs.writeFile(targetPath, code, 'utf8');
+            await import(`file://${targetPath}?t=${Date.now()}`);
+        } catch (e) {
+            await fs.unlink(targetPath).catch(() => {});
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Invalid command code, nothing was added: ' + String(e?.message || e).split('\n')[0]));
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await sendInteractive(client, m, fmt(`Command "${name}" added to General.\n│ Restarting to load it...`));
+        setTimeout(() => { process.exit(0); }, 2000);
+    });
+};

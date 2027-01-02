@@ -1,1 +1,61 @@
-const a0_0x271a41=a0_0x2940;(function(_0x59d28d,_0x4f93b2){const _0x1f5cf3=a0_0x2940,_0x4bf622=_0x59d28d();while(!![]){try{const _0xfcb7c8=parseInt(_0x1f5cf3(0x12a))/0x1*(-parseInt(_0x1f5cf3(0x12e))/0x2)+parseInt(_0x1f5cf3(0x11e))/0x3*(-parseInt(_0x1f5cf3(0x12c))/0x4)+-parseInt(_0x1f5cf3(0x11c))/0x5*(-parseInt(_0x1f5cf3(0x12d))/0x6)+parseInt(_0x1f5cf3(0x130))/0x7+-parseInt(_0x1f5cf3(0x129))/0x8*(-parseInt(_0x1f5cf3(0x11d))/0x9)+-parseInt(_0x1f5cf3(0x12f))/0xa*(parseInt(_0x1f5cf3(0x123))/0xb)+-parseInt(_0x1f5cf3(0x132))/0xc*(-parseInt(_0x1f5cf3(0x122))/0xd);if(_0xfcb7c8===_0x4f93b2)break;else _0x4bf622['push'](_0x4bf622['shift']());}catch(_0x399d2e){_0x4bf622['push'](_0x4bf622['shift']());}}}(a0_0x53f5,0xf38ac));const afkMap=new Map();function a0_0x2940(_0x21b700,_0x21cd3d){_0x21b700=_0x21b700-0x117;const _0x53f54d=a0_0x53f5();let _0x2940eb=_0x53f54d[_0x21b700];return _0x2940eb;}function getAllMentioned(_0x40bbeb){const _0x44ab5d=a0_0x2940,_0x5f043f=new Set(),_0x25b6af=_0x40bbeb[_0x44ab5d(0x120)]||{};for(const _0x9fabd0 of Object['values'](_0x25b6af)){if(!_0x9fabd0||typeof _0x9fabd0!=='object')continue;const _0x243e1c=_0x9fabd0[_0x44ab5d(0x118)]||_0x9fabd0[_0x44ab5d(0x120)]?.[_0x44ab5d(0x118)];if(_0x243e1c?.['mentionedJid']){for(const _0x4c8da5 of _0x243e1c['mentionedJid'])_0x5f043f['add'](_0x4c8da5);}if(_0x243e1c?.['participant'])_0x5f043f['add'](_0x243e1c[_0x44ab5d(0x126)]);if(_0x243e1c?.[_0x44ab5d(0x11f)]){const _0x19d6f7=_0x243e1c[_0x44ab5d(0x126)];if(_0x19d6f7)_0x5f043f[_0x44ab5d(0x121)](_0x19d6f7);}}if(_0x40bbeb['mentionedJid']){for(const _0x1f0285 of _0x40bbeb[_0x44ab5d(0x11a)])_0x5f043f[_0x44ab5d(0x121)](_0x1f0285);}return[..._0x5f043f][_0x44ab5d(0x135)](Boolean);}export default async(_0x25c21d,_0x1e8aac)=>{const _0x32f760=a0_0x2940;if(!_0x1e8aac||!_0x1e8aac['sender'])return;const _0x1de820=_0x1e8aac[_0x32f760(0x124)][_0x32f760(0x117)]('@')[0x0]['split'](':')[0x0];if(afkMap[_0x32f760(0x127)](_0x1de820)){const {reason:_0x368f39,time:_0x57f366}=afkMap['get'](_0x1de820),_0x217a4a=Math[_0x32f760(0x134)]((Date['now']()-_0x57f366)/0xea60);afkMap[_0x32f760(0x133)](_0x1de820);try{await _0x25c21d[_0x32f760(0x11b)](_0x1e8aac['chat'],{'text':_0x32f760(0x131)+_0x1de820+'\x20finally\x20crawled\x20back.\x0a│\x20Was\x20AFK\x20for\x20'+_0x217a4a+_0x32f760(0x125)+(_0x217a4a!==0x1?'s':'')+'.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentions':[_0x1e8aac[_0x32f760(0x124)]]});}catch{}return;}const _0x5c360d=getAllMentioned(_0x1e8aac),_0x30dbaa=new Set();for(const _0x50983a of _0x5c360d){const _0x1de1d5=_0x50983a[_0x32f760(0x117)]('@')[0x0]['split'](':')[0x0];if(!_0x1de1d5||_0x1de1d5===_0x1de820||_0x30dbaa['has'](_0x1de1d5))continue;if(afkMap['has'](_0x1de1d5)){const {reason:_0x11ba58,time:_0x1d8cbb}=afkMap['get'](_0x1de1d5),_0x1cb5e6=Math['floor']((Date['now']()-_0x1d8cbb)/0xea60);_0x30dbaa[_0x32f760(0x121)](_0x1de1d5);try{await _0x25c21d[_0x32f760(0x11b)](_0x1e8aac[_0x32f760(0x136)],{'text':_0x32f760(0x128)+_0x1de1d5+'\x20is\x20currently\x20AFK.\x0a│\x20Reason:\x20'+(_0x11ba58||'none\x20given\x20💀')+'\x0a│\x20Since:\x20'+_0x1cb5e6+'\x20min'+(_0x1cb5e6!==0x1?'s':'')+_0x32f760(0x119),'mentions':[_0x50983a,_0x1e8aac[_0x32f760(0x124)]]});}catch{}}}};export const setAfk=(_0x377289,_0x400527)=>afkMap['set'](_0x377289,{'reason':_0x400527,'time':Date[a0_0x271a41(0x12b)]()});function a0_0x53f5(){const _0x29885d=['delete','floor','filter','chat','split','contextInfo','\x20ago\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentionedJid','sendMessage','4689335QCkPxA','4725sAOUoH','873843RSoMuu','quotedMessage','message','add','72319KuWINH','11YGwMNw','sender','\x20min','participant','has','╭─❏\x20「\x20AFK\x20ALERT」\x0a│\x20@','28344HeXehw','214066gPzkhf','now','20aLMEQO','6HePjlA','18BqCObH','2161050rGIghu','5542649fKqCbG','╭─❏\x20「\x20BACK\x20ONLINE」\x0a│\x20@','2172hXEbiT'];a0_0x53f5=function(){return _0x29885d;};return a0_0x53f5();}export const removeAfk=_0x30244a=>afkMap[a0_0x271a41(0x133)](_0x30244a);export const isAfk=_0x570c9b=>afkMap[a0_0x271a41(0x127)](_0x570c9b);
+const afkMap = new Map();
+
+  function getAllMentioned(m) {
+      const allMentions = new Set();
+      const msg = m.message || {};
+      for (const val of Object.values(msg)) {
+          if (!val || typeof val !== 'object') continue;
+          const ctx = val.contextInfo || val.message?.contextInfo;
+          if (ctx?.mentionedJid) for (const j of ctx.mentionedJid) allMentions.add(j);
+          if (ctx?.participant) allMentions.add(ctx.participant);
+          if (ctx?.quotedMessage) {
+              const qp = ctx.participant;
+              if (qp) allMentions.add(qp);
+          }
+      }
+      if (m.mentionedJid) for (const j of m.mentionedJid) allMentions.add(j);
+      return [...allMentions].filter(Boolean);
+  }
+
+  export default async (client, m) => {
+      if (!m || !m.sender) return;
+      const senderNum = m.sender.split('@')[0].split(':')[0];
+
+      if (afkMap.has(senderNum)) {
+          const { reason, time } = afkMap.get(senderNum);
+          const mins = Math.floor((Date.now() - time) / 60000);
+          afkMap.delete(senderNum);
+          try {
+              await client.sendMessage(m.chat, {
+                  text: `╭─❏ 「 BACK ONLINE」\n│ @${senderNum} finally crawled back.\n│ Was AFK for ${mins} min${mins !== 1 ? 's' : ''}.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                  mentions: [m.sender]
+              });
+          } catch {}
+          return;
+      }
+
+      const mentioned = getAllMentioned(m);
+      const alerted = new Set();
+
+      for (const jid of mentioned) {
+          const num = jid.split('@')[0].split(':')[0];
+          if (!num || num === senderNum || alerted.has(num)) continue;
+
+          if (afkMap.has(num)) {
+              const { reason, time } = afkMap.get(num);
+              const mins = Math.floor((Date.now() - time) / 60000);
+              alerted.add(num);
+              try {
+                  await client.sendMessage(m.chat, {
+                      text: `╭─❏ 「 AFK ALERT」\n│ @${num} is currently AFK.\n│ Reason: ${reason || 'none given 💀'}\n│ Since: ${mins} min${mins !== 1 ? 's' : ''} ago\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                      mentions: [jid, m.sender]
+                  });
+              } catch {}
+          }
+      }
+  };
+
+  export const setAfk    = (num, reason) => afkMap.set(num, { reason, time: Date.now() });
+  export const removeAfk = (num) => afkMap.delete(num);
+  export const isAfk     = (num) => afkMap.has(num);
+  

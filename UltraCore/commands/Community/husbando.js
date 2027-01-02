@@ -1,1 +1,9 @@
-const a0_0x419983=a0_0x2386;function a0_0x2386(_0x25e84a,_0x138207){_0x25e84a=_0x25e84a-0x11f;const _0x434af8=a0_0x434a();let _0x238633=_0x434af8[_0x25e84a];return _0x238633;}(function(_0x5d8d4e,_0x2c33c8){const _0x5e8927=a0_0x2386,_0x55565f=_0x5d8d4e();while(!![]){try{const _0x4fae11=parseInt(_0x5e8927(0x123))/0x1*(-parseInt(_0x5e8927(0x127))/0x2)+-parseInt(_0x5e8927(0x12b))/0x3+-parseInt(_0x5e8927(0x120))/0x4*(-parseInt(_0x5e8927(0x12c))/0x5)+-parseInt(_0x5e8927(0x126))/0x6*(-parseInt(_0x5e8927(0x129))/0x7)+-parseInt(_0x5e8927(0x12a))/0x8*(-parseInt(_0x5e8927(0x124))/0x9)+-parseInt(_0x5e8927(0x125))/0xa*(parseInt(_0x5e8927(0x121))/0xb)+parseInt(_0x5e8927(0x122))/0xc;if(_0x4fae11===_0x2c33c8)break;else _0x55565f['push'](_0x55565f['shift']());}catch(_0x2c703e){_0x55565f['push'](_0x55565f['shift']());}}}(a0_0x434a,0x85897));import*as a0_0x425064 from'../../features/anime/husbando.js';const sourcePlugin=a0_0x425064[a0_0x419983(0x128)]??a0_0x425064,legacyCategory='Anime\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x443b50=>_0x443b50&&typeof _0x443b50===a0_0x419983(0x11f)?{..._0x443b50,'__legacyCategory':legacyCategory}:_0x443b50):sourcePlugin&&typeof sourcePlugin===a0_0x419983(0x11f)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x434a(){const _0x48053c=['1923402GlOtcu','2125075tfzzsj','object','4sEGeji','88acrOIN','25928208SGXsDm','694757pSBwBI','9lFJjcT','1336430paUHLO','6xoNLba','2nMAEvh','default','2315509nvDrka','284128qxGtPj'];a0_0x434a=function(){return _0x48053c;};return a0_0x434a();}
+import * as sourceModule from "../../features/anime/husbando.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Anime Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

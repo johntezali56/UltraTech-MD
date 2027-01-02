@@ -1,1 +1,9 @@
-function a0_0x29bc(){const _0x184b59=['8QWOpKu','6lJkPmH','1129360XWBpAN','3247324bJHzlG','2738385NyTVgR','181242LmNdpw','291691ALEGbJ','583878BTEYnD','default','isArray','object','3640609mLtTdR','45IatbmN','map'];a0_0x29bc=function(){return _0x184b59;};return a0_0x29bc();}const a0_0x4ee0ae=a0_0x57e9;(function(_0x4530f0,_0x1d0731){const _0x223921=a0_0x57e9,_0xeebf31=_0x4530f0();while(!![]){try{const _0x3d5c23=parseInt(_0x223921(0x8d))/0x1*(-parseInt(_0x223921(0x96))/0x2)+parseInt(_0x223921(0x8e))/0x3+parseInt(_0x223921(0x98))/0x4+-parseInt(_0x223921(0x93))/0x5*(-parseInt(_0x223921(0x8c))/0x6)+parseInt(_0x223921(0x92))/0x7+parseInt(_0x223921(0x95))/0x8*(-parseInt(_0x223921(0x99))/0x9)+parseInt(_0x223921(0x97))/0xa;if(_0x3d5c23===_0x1d0731)break;else _0xeebf31['push'](_0xeebf31['shift']());}catch(_0x27de6d){_0xeebf31['push'](_0xeebf31['shift']());}}}(a0_0x29bc,0xb2b65));function a0_0x57e9(_0x3b83fd,_0x4e8c9e){_0x3b83fd=_0x3b83fd-0x8c;const _0x29bcd2=a0_0x29bc();let _0x57e932=_0x29bcd2[_0x3b83fd];return _0x57e932;}import*as a0_0x448a22 from'../../features/editing/rip.js';const sourcePlugin=a0_0x448a22[a0_0x4ee0ae(0x8f)]??a0_0x448a22,legacyCategory='Editing\x20Menu',wrappedPlugin=Array[a0_0x4ee0ae(0x90)](sourcePlugin)?sourcePlugin[a0_0x4ee0ae(0x94)](_0x2a219a=>_0x2a219a&&typeof _0x2a219a===a0_0x4ee0ae(0x91)?{..._0x2a219a,'__legacyCategory':legacyCategory}:_0x2a219a):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/editing/rip.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Editing Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

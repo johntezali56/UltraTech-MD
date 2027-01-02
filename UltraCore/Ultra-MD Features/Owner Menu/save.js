@@ -1,1 +1,255 @@
-const a0_0x456026=a0_0x3759;(function(_0x486078,_0x5ac561){const _0xed5868=a0_0x3759,_0x72423f=_0x486078();while(!![]){try{const _0x315a66=parseInt(_0xed5868(0x1c6))/0x1*(-parseInt(_0xed5868(0x1a7))/0x2)+parseInt(_0xed5868(0x1cd))/0x3*(parseInt(_0xed5868(0x1d0))/0x4)+-parseInt(_0xed5868(0x1d8))/0x5+parseInt(_0xed5868(0x1ec))/0x6+parseInt(_0xed5868(0x1a3))/0x7+parseInt(_0xed5868(0x1a2))/0x8*(parseInt(_0xed5868(0x190))/0x9)+-parseInt(_0xed5868(0x1e3))/0xa;if(_0x315a66===_0x5ac561)break;else _0x72423f['push'](_0x72423f['shift']());}catch(_0x56f2a0){_0x72423f['push'](_0x72423f['shift']());}}}(a0_0x35a9,0xc6bfd));import{downloadContentFromMessage,getContentType}from'@whiskeysockets/baileys';import{listGroupStatuses,listChannelPosts,pickMediaFields}from'../../libraries/groupStatusStore.js';function a0_0x3759(_0x429e17,_0xc4b70b){_0x429e17=_0x429e17-0x18b;const _0x35a90d=a0_0x35a9();let _0x37596e=_0x35a90d[_0x429e17];return _0x37596e;}const fmt=_0x24eff4=>a0_0x456026(0x19d)+_0x24eff4+a0_0x456026(0x1b1),typeMap={'imageMessage':a0_0x456026(0x1da),'videoMessage':a0_0x456026(0x1a1),'stickerMessage':a0_0x456026(0x1ba),'audioMessage':a0_0x456026(0x1c4),'pttMessage':'audio','documentMessage':a0_0x456026(0x1ea)},WRAPPERS=[a0_0x456026(0x1f0),a0_0x456026(0x1a9),a0_0x456026(0x1c1),a0_0x456026(0x1bb),'viewOnceMessageV2',a0_0x456026(0x1c5),a0_0x456026(0x1dc),a0_0x456026(0x1a6)],MEDIA_KEYS=['imageMessage',a0_0x456026(0x1a5),a0_0x456026(0x1a4),a0_0x456026(0x1e6),'stickerMessage'];function _unwrapContent(_0x47b088){const _0x4650bd=a0_0x456026;let _0x5d08a2=_0x47b088;for(let _0x3ef787=0x0;_0x3ef787<0x8&&_0x5d08a2&&typeof _0x5d08a2==='object';_0x3ef787++){let _0x24205f=null;for(const _0x4ec2d3 of WRAPPERS){if(_0x5d08a2[_0x4ec2d3]?.['message']){_0x24205f=_0x5d08a2[_0x4ec2d3][_0x4650bd(0x1c9)];break;}}if(!_0x24205f)break;_0x5d08a2=_0x24205f;}return _0x5d08a2;}function _extractStatusContent(_0x341d79){const _0x303995=a0_0x456026,_0x39a916=_unwrapContent(_0x341d79);if(!_0x39a916||typeof _0x39a916!==_0x303995(0x1b8))return null;for(const _0x458f8e of MEDIA_KEYS){if(_0x39a916[_0x458f8e])return{'type':_0x458f8e[_0x303995(0x1f1)](_0x303995(0x1d9),'')[_0x303995(0x199)](),'media':pickMediaFields(_0x39a916[_0x458f8e]),'text':_0x39a916[_0x458f8e][_0x303995(0x1a8)]||''};}if(_0x39a916[_0x303995(0x1c8)]?.['text'])return{'type':'text','media':null,'text':_0x39a916['extendedTextMessage'][_0x303995(0x1df)]};if(_0x39a916['conversation'])return{'type':_0x303995(0x1df),'media':null,'text':_0x39a916[_0x303995(0x1c7)]};return null;}function _isDownloadable(_0x41d6d3){const _0x1e8f44=a0_0x456026;if(!_0x41d6d3)return![];if(_0x41d6d3['type']===_0x1e8f44(0x1df))return!!_0x41d6d3[_0x1e8f44(0x1df)];return!!(_0x41d6d3['type']&&_0x41d6d3[_0x1e8f44(0x18f)]);}async function _forwardQuoted(_0x323aea,_0x2d7141,_0x51e3e8,_0xee4fbf){const _0x4da7d3=a0_0x456026,_0x139d86={'key':{'remoteJid':_0x51e3e8[_0x4da7d3(0x19a)]||'','id':_0x51e3e8['id']||'','fromMe':!!_0x51e3e8['fromMe'],..._0x51e3e8['sender']?{'participant':_0x51e3e8['sender']}:{}},'message':_0xee4fbf};await _0x323aea[_0x4da7d3(0x18c)](_0x2d7141,{'forward':_0x139d86,'force':!![]});}async function _dlFromWAMessage(_0x13791b,_0x2d8001,_0x2dd7dc){const _0x3f0098=a0_0x456026;try{const _0x4b4913=await downloadContentFromMessage(_0x2d8001,_0x2dd7dc),_0x46f07c=[];for await(const _0x25503b of _0x4b4913)_0x46f07c[_0x3f0098(0x1dd)](_0x25503b);const _0x5070fd=Buffer[_0x3f0098(0x18b)](_0x46f07c);return _0x5070fd[_0x3f0098(0x1b7)]>0x0?_0x5070fd:null;}catch{try{return await _0x13791b['downloadMediaMessage'](_0x2d8001);}catch{return null;}}}async function _sendEntry(_0x31d467,_0x206f73,_0x575307,_0x4b1700){const _0x480055=a0_0x456026,_0x21ffa3=_0x575307['type']||'';if(_0x21ffa3===_0x480055(0x1df)||!_0x575307[_0x480055(0x18f)]){if(_0x575307[_0x480055(0x1df)])return await _0x31d467[_0x480055(0x18c)](_0x206f73,{'text':_0x575307[_0x480055(0x1df)]}),!![];return![];}const _0x22f02c=_0x21ffa3+_0x480055(0x1d9),_0x590763=typeMap[_0x22f02c];if(!_0x590763)return![];const _0x574925={'key':{'remoteJid':_0x4b1700,'id':_0x575307['id'],'participant':_0x575307['participant']||'','fromMe':!!_0x575307[_0x480055(0x1be)]},'message':{[_0x22f02c]:_0x575307[_0x480055(0x18f)]}};let _0x2a41c0=null;try{const _0x4ed0dd=await downloadContentFromMessage(_0x575307[_0x480055(0x18f)],_0x590763),_0x9a2ae9=[];for await(const _0x529eb2 of _0x4ed0dd)_0x9a2ae9[_0x480055(0x1dd)](_0x529eb2);const _0x4188b7=Buffer[_0x480055(0x18b)](_0x9a2ae9);if(_0x4188b7[_0x480055(0x1b7)]>0x0)_0x2a41c0=_0x4188b7;}catch{}if(!_0x2a41c0)_0x2a41c0=await _dlFromWAMessage(_0x31d467,_0x574925,_0x590763);if(!_0x2a41c0)return![];const _0x4a58a6=_0x575307['text']||_0x575307['media'][_0x480055(0x1a8)]||'',_0x566a65=_0x575307[_0x480055(0x18f)][_0x480055(0x1cb)]||'';if(_0x21ffa3===_0x480055(0x1da))await _0x31d467['sendMessage'](_0x206f73,{'image':_0x2a41c0,'caption':_0x4a58a6});else{if(_0x21ffa3===_0x480055(0x1a1))await _0x31d467[_0x480055(0x18c)](_0x206f73,{'video':_0x2a41c0,'caption':_0x4a58a6});else{if(_0x21ffa3===_0x480055(0x1ba))await _0x31d467[_0x480055(0x18c)](_0x206f73,{'sticker':_0x2a41c0});else{if(_0x21ffa3===_0x480055(0x1c4))await _0x31d467[_0x480055(0x18c)](_0x206f73,{'audio':_0x2a41c0,'mimetype':_0x566a65||'audio/ogg;\x20codecs=opus','ptt':!!_0x575307['media'][_0x480055(0x1c0)]});else _0x21ffa3===_0x480055(0x1ea)&&await _0x31d467[_0x480055(0x18c)](_0x206f73,{'document':_0x2a41c0,'mimetype':_0x566a65||_0x480055(0x1c2),'fileName':_0x575307['media']['fileName']||_0x480055(0x1b2)});}}}return!![];}function _time(_0x344b96){const _0x18ebf4=a0_0x456026;try{return new Date(_0x344b96)[_0x18ebf4(0x1ca)](_0x18ebf4(0x19c),{'timeZone':_0x18ebf4(0x1db),'day':_0x18ebf4(0x1ee),'month':_0x18ebf4(0x1ef),'hour':'2-digit','minute':_0x18ebf4(0x1ee)});}catch{return'';}}function _listBody(_0x33f973,_0x33e43e){const _0x131016=a0_0x456026,_0x409a14=[..._0x33f973][_0x131016(0x1bc)]()[_0x131016(0x18e)](0x0,0xa),_0x1aa2ad=[_0x33e43e+'\x20('+_0x33f973[_0x131016(0x1b7)]+_0x131016(0x1c3),'│\x20'];return _0x409a14[_0x131016(0x196)]((_0x4641b9,_0x49a748)=>{const _0x1eda2b=_0x131016,_0x5ac892=_0x4641b9[_0x1eda2b(0x1cc)]||(_0x4641b9[_0x1eda2b(0x1cf)]||'')[_0x1eda2b(0x1b0)]('@')[0x0]['split'](':')[0x0]||_0x1eda2b(0x1ed),_0x1b7b41=(_0x4641b9['text']||'')[_0x1eda2b(0x1f1)](/\s+/g,'\x20')[_0x1eda2b(0x18e)](0x0,0x28);_0x1aa2ad['push']('│\x20'+(_0x49a748+0x1)+'.\x20'+(_0x4641b9['type']||_0x1eda2b(0x1de))+_0x1eda2b(0x1d3)+_0x5ac892+'\x20—\x20'+_time(_0x4641b9['ts']));if(_0x1b7b41)_0x1aa2ad[_0x1eda2b(0x1dd)]('│\x20\x20\x20\x20'+_0x1b7b41);}),_0x1aa2ad[_0x131016(0x1dd)]('│\x20',_0x131016(0x194)),_0x1aa2ad['join']('\x0a');}function a0_0x35a9(){const _0x2eca8e=['document','Could\x20not\x20download\x20that\x20status\x20anymore.\x0a│\x20It\x20may\x20have\x20expired\x20from\x20WhatsApp.','9240558jphyxB','Unknown','2-digit','short','groupStatusMessageV2','replace','concat','sendMessage','includes','slice','media','13536PcdywP','audio/ogg;\x20codecs=opus','pttMessage','\x20on\x20record.\x0a│\x20Try\x20.save\x20list\x20to\x20see\x20them.','│\x20Use\x20.save\x20<number>\x20to\x20save\x20one\x20of\x20these.','This\x20group\x20only\x20has\x20','forEach','\x20status','@newsletter','toLowerCase','chat','No\x20group\x20statuses\x20on\x20record\x20for\x20this\x20group\x20yet.\x0a│\x20I\x20only\x20see\x20statuses\x20posted\x20while\x20I\x20am\x20online.','en-KE','╭─❏\x20「\x20SAVE\x20」\x0a│\x20','quoted','That\x20channel\x20only\x20has\x20','Saves\x20a\x20message,\x20group\x20status\x20or\x20channel\x20post\x20to\x20your\x20DM.\x20Reply\x20to\x20a\x20message,\x20or\x20run\x20.save\x20in\x20a\x20group\x20for\x20the\x20latest\x20group\x20status.','video','2320FfanlA','8549219xDHFVO','documentMessage','videoMessage','documentWithCaptionMessage','1563544yVBHGD','caption','groupStatusMessage','@s.whatsapp.net','save\x20list\x20<channel\x20id>\x20—\x20lists\x20posts\x20from\x20that\x20channel','save\x20<channel\x20id>\x20—\x20saves\x20the\x20latest\x20post\x20from\x20that\x20channel\x0a','mtype','Reply\x20to\x20a\x20message\x20you\x20want\x20to\x20save,\x20or\x20use\x20it\x20like\x20this:\x0a','save\x20—\x20saves\x20the\x20latest\x20group\x20status\x20here\x0a','split','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','file','Channel\x20posts','msg','catch','quotedMessage','length','object','download\x20failed','sticker','viewOnceMessage','reverse','imageMessage','fromMe','test','ptt','ephemeralMessage','application/octet-stream','\x20on\x20record):','audio','viewOnceMessageV2Extension','2PGWtNr','conversation','extendedTextMessage','message','toLocaleString','mimetype','sender','7521vmuYHd','\x20on\x20record.\x0a│\x20Try\x20.save\x20','participant','732UDXAgt','reactKey','save\x20list\x20—\x20shows\x20the\x20group\x20statuses\x20I\x20have\x20saved\x20up\x0a','\x20—\x20','endsWith','type','No\x20posts\x20on\x20record\x20for\x20that\x20channel\x20yet.\x0a│\x20I\x20only\x20see\x20posts\x20made\x20while\x20I\x20am\x20online.','trim','4522075vAyNCH','Message','image','Africa/Nairobi','deviceSentMessage','push','status','text','log','\x20list\x20to\x20see\x20them.','stickerMessage','3743150gfldOT','@g.us','save','audioMessage','Group\x20statuses','filter','❌\x20[SAVE]:'];a0_0x35a9=function(){return _0x2eca8e;};return a0_0x35a9();}export default{'name':a0_0x456026(0x1e5),'aliases':['sv'],'description':a0_0x456026(0x1a0),'run':async _0x14b8c2=>{const _0xc05660=a0_0x456026,{client:_0x1f0dc4,m:_0x23820d,args:_0x154dd6,prefix:_0x4ef80e}=_0x14b8c2;await _0x1f0dc4[_0xc05660(0x18c)](_0x23820d['chat'],{'react':{'text':'⌛','key':_0x23820d[_0xc05660(0x1d1)]}});const _0x31b752=_0x23820d[_0xc05660(0x1cc)]['split']('@')[0x0][_0xc05660(0x1b0)](':')[0x0],_0x4d284e=_0x31b752+_0xc05660(0x1aa),_0x58d545=fmt(_0xc05660(0x1ae)+('│\x20'+_0x4ef80e+_0xc05660(0x1af))+('│\x20'+_0x4ef80e+'save\x202\x20—\x20saves\x20the\x202nd\x20latest\x20group\x20status\x0a')+('│\x20'+_0x4ef80e+_0xc05660(0x1d2))+('│\x20'+_0x4ef80e+_0xc05660(0x1ac))+('│\x20'+_0x4ef80e+_0xc05660(0x1ab))),_0x25551d=async()=>{const _0x4af9ef=_0xc05660;await _0x1f0dc4[_0x4af9ef(0x18c)](_0x23820d[_0x4af9ef(0x19a)],{'react':{'text':'✅','key':_0x23820d['reactKey']}});},_0x32aeea=async _0x2c2ae7=>{const _0x2e6db0=_0xc05660;return await _0x1f0dc4[_0x2e6db0(0x18c)](_0x23820d['chat'],{'react':{'text':'❌','key':_0x23820d['reactKey']}})[_0x2e6db0(0x1b5)](()=>{}),_0x1f0dc4['sendMessage'](_0x23820d[_0x2e6db0(0x19a)],{'text':fmt(_0x2c2ae7)});};try{if(_0x23820d[_0xc05660(0x19e)]){const _0x122a69=_0x23820d['quoted'][_0xc05660(0x1ad)]||'';await _0x1f0dc4[_0xc05660(0x18c)](_0x23820d['chat'],{'react':{'text':'💾','key':_0x23820d['reactKey']}});const _0x29796f=_0x23820d[_0xc05660(0x1b4)]?.['contextInfo']?.[_0xc05660(0x1b6)]||null;if(_0x29796f&&(_0x29796f[_0xc05660(0x1f0)]||_0x29796f[_0xc05660(0x1a9)])){const _0x2c046e=_extractStatusContent(_0x29796f);if(_0x2c046e&&(_0x2c046e['text']||_0x2c046e[_0xc05660(0x18f)])){const _0x38ba9b=await _sendEntry(_0x1f0dc4,_0x4d284e,{'id':_0x23820d[_0xc05660(0x19e)]['id']||'','participant':_0x23820d[_0xc05660(0x19e)]['sender']||'','fromMe':!!_0x23820d[_0xc05660(0x19e)][_0xc05660(0x1be)],'type':_0x2c046e[_0xc05660(0x1d5)],'media':_0x2c046e[_0xc05660(0x18f)],'text':_0x2c046e['text']},_0x23820d['chat']);if(!_0x38ba9b)return _0x32aeea(_0xc05660(0x1eb));return _0x25551d();}}const _0x3688b0=_0x23820d[_0xc05660(0x19e)]['text']||_0x23820d[_0xc05660(0x19e)][_0xc05660(0x1a8)]||'',_0x3dc499=_0x23820d[_0xc05660(0x19e)][_0xc05660(0x1cb)]||'',_0x7b9ea8=[_0xc05660(0x1bd),_0xc05660(0x1a5),_0xc05660(0x1e2),_0xc05660(0x1e6),'pttMessage',_0xc05660(0x1a4)];if(_0x7b9ea8[_0xc05660(0x18d)](_0x122a69)){const _0x58cc4c=typeMap[_0x122a69],_0x347f07=await _dlFromWAMessage(_0x1f0dc4,_0x23820d['quoted'],_0x58cc4c);if(!_0x347f07)throw new Error(_0xc05660(0x1b9));if(_0x122a69===_0xc05660(0x1bd))await _0x1f0dc4[_0xc05660(0x18c)](_0x4d284e,{'image':_0x347f07,'caption':_0x3688b0});else{if(_0x122a69===_0xc05660(0x1a5))await _0x1f0dc4[_0xc05660(0x18c)](_0x4d284e,{'video':_0x347f07,'caption':_0x3688b0});else{if(_0x122a69===_0xc05660(0x1e2))await _0x1f0dc4[_0xc05660(0x18c)](_0x4d284e,{'sticker':_0x347f07});else{if(_0x122a69===_0xc05660(0x1e6)||_0x122a69===_0xc05660(0x192))await _0x1f0dc4['sendMessage'](_0x4d284e,{'audio':_0x347f07,'mimetype':_0x3dc499||_0xc05660(0x191),'ptt':_0x122a69===_0xc05660(0x192)});else _0x122a69===_0xc05660(0x1a4)&&await _0x1f0dc4[_0xc05660(0x18c)](_0x4d284e,{'document':_0x347f07,'mimetype':_0x3dc499||_0xc05660(0x1c2),'fileName':_0x23820d[_0xc05660(0x19e)]['fileName']||_0xc05660(0x1b2)});}}}}else{const _0xfd3626=_0x23820d['quoted'][_0xc05660(0x1df)]||_0x23820d[_0xc05660(0x19e)][_0xc05660(0x1a8)]||'';if(_0xfd3626)await _0x1f0dc4['sendMessage'](_0x4d284e,{'text':_0xfd3626});else try{await _forwardQuoted(_0x1f0dc4,_0x4d284e,_0x23820d[_0xc05660(0x19e)],_0x29796f||{[_0x23820d[_0xc05660(0x19e)][_0xc05660(0x1ad)]]:_0x23820d[_0xc05660(0x19e)]});}catch{return _0x32aeea('I\x20could\x20not\x20save\x20that\x20kind\x20of\x20message\x20yet.\x0a│\x20Try\x20saving\x20it\x20as\x20text\x20or\x20media\x20instead.');}}return _0x25551d();}const _0x5402a5=(_0x154dd6[0x0]||'')[_0xc05660(0x1d7)](),_0x555f8b=(_0x154dd6[0x1]||'')[_0xc05660(0x1d7)](),_0x5032c3=_0x383558=>/^\d+@newsletter$/[_0xc05660(0x1bf)](_0x383558)||/^\d{15,20}$/[_0xc05660(0x1bf)](_0x383558),_0x2308bc=_0x2e1eaf=>_0x2e1eaf[_0xc05660(0x1d4)](_0xc05660(0x198))?_0x2e1eaf:_0x2e1eaf+_0xc05660(0x198);if(_0x5402a5[_0xc05660(0x199)]()==='list'){if(_0x555f8b&&_0x5032c3(_0x555f8b)){const _0x4826f5=_0x2308bc(_0x555f8b),_0x9a86ad=listChannelPosts(_0x4826f5);if(!_0x9a86ad[_0xc05660(0x1b7)])return _0x32aeea(_0xc05660(0x1d6));return _0x1f0dc4[_0xc05660(0x18c)](_0x23820d['chat'],{'text':fmt(_listBody(_0x9a86ad,_0xc05660(0x1b3)))});}if(!_0x23820d[_0xc05660(0x19a)]?.[_0xc05660(0x1d4)](_0xc05660(0x1e4)))return _0x1f0dc4[_0xc05660(0x18c)](_0x23820d[_0xc05660(0x19a)],{'text':_0x58d545});const _0x256bd9=listGroupStatuses(_0x23820d['chat']);if(!_0x256bd9[_0xc05660(0x1b7)])return _0x32aeea(_0xc05660(0x19b));return _0x1f0dc4[_0xc05660(0x18c)](_0x23820d['chat'],{'text':fmt(_listBody(_0x256bd9,_0xc05660(0x1e7)))});}if(_0x5402a5&&_0x5032c3(_0x5402a5)){const _0x130f51=_0x2308bc(_0x5402a5),_0x189b2d=listChannelPosts(_0x130f51)[_0xc05660(0x1e8)](_isDownloadable);if(!_0x189b2d[_0xc05660(0x1b7)])return _0x32aeea(_0xc05660(0x1d6));const _0x4ac3cb=/^\d+$/[_0xc05660(0x1bf)](_0x555f8b)?Number(_0x555f8b):0x1;if(_0x4ac3cb<0x1||_0x4ac3cb>_0x189b2d[_0xc05660(0x1b7)])return _0x32aeea(_0xc05660(0x19f)+_0x189b2d['length']+'\x20post'+(_0x189b2d[_0xc05660(0x1b7)]===0x1?'':'s')+_0xc05660(0x1ce)+_0x5402a5+_0xc05660(0x1e1));const _0x3ab102=_0x189b2d[_0x189b2d[_0xc05660(0x1b7)]-_0x4ac3cb],_0x55dbca=await _sendEntry(_0x1f0dc4,_0x4d284e,_0x3ab102,_0x130f51);if(!_0x55dbca)return _0x32aeea('Could\x20not\x20download\x20that\x20post\x20anymore.\x0a│\x20It\x20may\x20have\x20expired\x20from\x20WhatsApp.');return _0x25551d();}if(!_0x23820d['chat']?.[_0xc05660(0x1d4)](_0xc05660(0x1e4)))return _0x1f0dc4['sendMessage'](_0x23820d[_0xc05660(0x19a)],{'text':_0x58d545});const _0x2db963=listGroupStatuses(_0x23820d['chat'])['filter'](_isDownloadable);if(!_0x2db963['length'])return _0x32aeea('No\x20group\x20statuses\x20on\x20record\x20for\x20this\x20group\x20yet.\x0a│\x20I\x20only\x20see\x20statuses\x20posted\x20while\x20I\x20am\x20online.');const _0x213efc=_0x5402a5&&/^\d+$/[_0xc05660(0x1bf)](_0x5402a5)?Number(_0x5402a5):0x1;if(_0x213efc<0x1||_0x213efc>_0x2db963[_0xc05660(0x1b7)])return _0x32aeea(_0xc05660(0x195)+_0x2db963[_0xc05660(0x1b7)]+_0xc05660(0x197)+(_0x2db963['length']===0x1?'':'es')+_0xc05660(0x193));const _0xa63a49=_0x2db963[_0x2db963['length']-_0x213efc],_0x3d76e9=await _sendEntry(_0x1f0dc4,_0x4d284e,_0xa63a49,_0x23820d[_0xc05660(0x19a)]);if(!_0x3d76e9)return _0x32aeea(_0xc05660(0x1eb));return _0x25551d();}catch(_0x17c2e7){console[_0xc05660(0x1e0)](_0xc05660(0x1e9),_0x17c2e7?.['message']||_0x17c2e7),await _0x1f0dc4[_0xc05660(0x18c)](_0x23820d['chat'],{'react':{'text':'❌','key':_0x23820d[_0xc05660(0x1d1)]}})[_0xc05660(0x1b5)](()=>{});}}};
+import { downloadContentFromMessage, getContentType } from '@whiskeysockets/baileys';
+import { listGroupStatuses, listChannelPosts, pickMediaFields } from '../../libraries/groupStatusStore.js';
+
+const fmt = (msg) => `╭─❏ 「 SAVE 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const typeMap = {
+    imageMessage: 'image',
+    videoMessage: 'video',
+    stickerMessage: 'sticker',
+    audioMessage: 'audio',
+    pttMessage: 'audio',
+    documentMessage: 'document'
+};
+
+const WRAPPERS = ['groupStatusMessageV2', 'groupStatusMessage', 'ephemeralMessage', 'viewOnceMessage', 'viewOnceMessageV2', 'viewOnceMessageV2Extension', 'deviceSentMessage', 'documentWithCaptionMessage'];
+const MEDIA_KEYS = ['imageMessage', 'videoMessage', 'documentMessage', 'audioMessage', 'stickerMessage'];
+
+function _unwrapContent(msg) {
+    let cur = msg;
+    for (let i = 0; i < 8 && cur && typeof cur === 'object'; i++) {
+        let inner = null;
+        for (const w of WRAPPERS) {
+            if (cur[w]?.message) { inner = cur[w].message; break; }
+        }
+        if (!inner) break;
+        cur = inner;
+    }
+    return cur;
+}
+
+function _extractStatusContent(rawQuoted) {
+    const inner = _unwrapContent(rawQuoted);
+    if (!inner || typeof inner !== 'object') return null;
+    for (const k of MEDIA_KEYS) {
+        if (inner[k]) {
+            return { type: k.replace('Message', '').toLowerCase(), media: pickMediaFields(inner[k]), text: inner[k].caption || '' };
+        }
+    }
+    if (inner.extendedTextMessage?.text) return { type: 'text', media: null, text: inner.extendedTextMessage.text };
+    if (inner.conversation) return { type: 'text', media: null, text: inner.conversation };
+    return null;
+}
+
+function _isDownloadable(entry) {
+    if (!entry) return false;
+    if (entry.type === 'text') return !!entry.text;
+    return !!(entry.type && entry.media);
+}
+
+async function _forwardQuoted(client, targetJid, quoted, rawQuoted) {
+    const fullQuoted = {
+        key: {
+            remoteJid: quoted.chat || '',
+            id: quoted.id || '',
+            fromMe: !!quoted.fromMe,
+            ...(quoted.sender ? { participant: quoted.sender } : {})
+        },
+        message: rawQuoted
+    };
+    await client.sendMessage(targetJid, { forward: fullQuoted, force: true });
+}
+
+async function _dlFromWAMessage(client, waMsg, mediaType) {
+    try {
+        const stream = await downloadContentFromMessage(waMsg, mediaType);
+        const chunks = [];
+        for await (const chunk of stream) chunks.push(chunk);
+        const buf = Buffer.concat(chunks);
+        return buf.length > 0 ? buf : null;
+    } catch {
+        try { return await client.downloadMediaMessage(waMsg); } catch { return null; }
+    }
+}
+
+async function _sendEntry(client, targetJid, entry, jid) {
+    const type = entry.type || '';
+    if (type === 'text' || !entry.media) {
+        if (entry.text) {
+            await client.sendMessage(targetJid, { text: entry.text });
+            return true;
+        }
+        return false;
+    }
+    const mtype = type + 'Message';
+    const mediaType = typeMap[mtype];
+    if (!mediaType) return false;
+    const waMsg = {
+        key: { remoteJid: jid, id: entry.id, participant: entry.participant || '', fromMe: !!entry.fromMe },
+        message: { [mtype]: entry.media }
+    };
+    let buf = null;
+    try {
+        const stream = await downloadContentFromMessage(entry.media, mediaType);
+        const chunks = [];
+        for await (const chunk of stream) chunks.push(chunk);
+        const raw = Buffer.concat(chunks);
+        if (raw.length > 0) buf = raw;
+    } catch {}
+    if (!buf) buf = await _dlFromWAMessage(client, waMsg, mediaType);
+    if (!buf) return false;
+    const caption = entry.text || entry.media.caption || '';
+    const mime = entry.media.mimetype || '';
+    if (type === 'image') {
+        await client.sendMessage(targetJid, { image: buf, caption });
+    } else if (type === 'video') {
+        await client.sendMessage(targetJid, { video: buf, caption });
+    } else if (type === 'sticker') {
+        await client.sendMessage(targetJid, { sticker: buf });
+    } else if (type === 'audio') {
+        await client.sendMessage(targetJid, { audio: buf, mimetype: mime || 'audio/ogg; codecs=opus', ptt: !!entry.media.ptt });
+    } else if (type === 'document') {
+        await client.sendMessage(targetJid, { document: buf, mimetype: mime || 'application/octet-stream', fileName: entry.media.fileName || 'file' });
+    }
+    return true;
+}
+
+function _time(ts) {
+    try {
+        return new Date(ts).toLocaleString('en-KE', { timeZone: 'Africa/Nairobi', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+    } catch { return ''; }
+}
+
+function _listBody(entries, label) {
+    const items = [...entries].reverse().slice(0, 10);
+    const lines = [`${label} (${entries.length} on record):`, '│ '];
+    items.forEach((e, i) => {
+        const who = e.sender || (e.participant || '').split('@')[0].split(':')[0] || 'Unknown';
+        const preview = (e.text || '').replace(/\s+/g, ' ').slice(0, 40);
+        lines.push(`│ ${i + 1}. ${e.type || 'status'} — ${who} — ${_time(e.ts)}`);
+        if (preview) lines.push(`│    ${preview}`);
+    });
+    lines.push('│ ', `│ Use .save <number> to save one of these.`);
+    return lines.join('\n');
+}
+
+export default {
+    name: 'save',
+    aliases: ['sv'],
+    description: 'Saves a message, group status or channel post to your DM. Reply to a message, or run .save in a group for the latest group status.',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const senderNum = m.sender.split('@')[0].split(':')[0];
+        const targetJid = senderNum + '@s.whatsapp.net';
+        const help = fmt(
+            'Reply to a message you want to save, or use it like this:\n' +
+            `│ ${prefix}save — saves the latest group status here\n` +
+            `│ ${prefix}save 2 — saves the 2nd latest group status\n` +
+            `│ ${prefix}save list — shows the group statuses I have saved up\n` +
+            `│ ${prefix}save <channel id> — saves the latest post from that channel\n` +
+            `│ ${prefix}save list <channel id> — lists posts from that channel`
+        );
+
+        const done = async () => {
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        };
+        const fail = async (text) => {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return client.sendMessage(m.chat, { text: fmt(text) });
+        };
+
+        try {
+            if (m.quoted) {
+                const mtype = m.quoted.mtype || '';
+                await client.sendMessage(m.chat, { react: { text: '💾', key: m.reactKey } });
+                const rawQuoted = m.msg?.contextInfo?.quotedMessage || null;
+                if (rawQuoted && (rawQuoted.groupStatusMessageV2 || rawQuoted.groupStatusMessage)) {
+                    const status = _extractStatusContent(rawQuoted);
+                    if (status && (status.text || status.media)) {
+                        const ok = await _sendEntry(client, targetJid, { id: m.quoted.id || '', participant: m.quoted.sender || '', fromMe: !!m.quoted.fromMe, type: status.type, media: status.media, text: status.text }, m.chat);
+                        if (!ok) return fail('Could not download that status anymore.\n│ It may have expired from WhatsApp.');
+                        return done();
+                    }
+                }
+                const caption = m.quoted.text || m.quoted.caption || '';
+                const mime = m.quoted.mimetype || '';
+                const mediaTypes = ['imageMessage', 'videoMessage', 'stickerMessage', 'audioMessage', 'pttMessage', 'documentMessage'];
+
+                if (mediaTypes.includes(mtype)) {
+                    const mediaType = typeMap[mtype];
+                    const buf = await _dlFromWAMessage(client, m.quoted, mediaType);
+                    if (!buf) throw new Error('download failed');
+                    if (mtype === 'imageMessage') {
+                        await client.sendMessage(targetJid, { image: buf, caption });
+                    } else if (mtype === 'videoMessage') {
+                        await client.sendMessage(targetJid, { video: buf, caption });
+                    } else if (mtype === 'stickerMessage') {
+                        await client.sendMessage(targetJid, { sticker: buf });
+                    } else if (mtype === 'audioMessage' || mtype === 'pttMessage') {
+                        await client.sendMessage(targetJid, { audio: buf, mimetype: mime || 'audio/ogg; codecs=opus', ptt: mtype === 'pttMessage' });
+                    } else if (mtype === 'documentMessage') {
+                        await client.sendMessage(targetJid, { document: buf, mimetype: mime || 'application/octet-stream', fileName: m.quoted.fileName || 'file' });
+                    }
+                } else {
+                    const txt = m.quoted.text || m.quoted.caption || '';
+                    if (txt) {
+                        await client.sendMessage(targetJid, { text: txt });
+                    } else {
+                        try {
+                            await _forwardQuoted(client, targetJid, m.quoted, rawQuoted || { [m.quoted.mtype]: m.quoted });
+                        } catch {
+                            return fail('I could not save that kind of message yet.\n│ Try saving it as text or media instead.');
+                        }
+                    }
+                }
+                return done();
+            }
+
+            const first = (args[0] || '').trim();
+            const second = (args[1] || '').trim();
+            const isChannelArg = (v) => /^\d+@newsletter$/.test(v) || /^\d{15,20}$/.test(v);
+            const toChannelJid = (v) => v.endsWith('@newsletter') ? v : v + '@newsletter';
+
+            if (first.toLowerCase() === 'list') {
+                if (second && isChannelArg(second)) {
+                    const chanJid = toChannelJid(second);
+                    const posts = listChannelPosts(chanJid);
+                    if (!posts.length) return fail('No posts on record for that channel yet.\n│ I only see posts made while I am online.');
+                    return client.sendMessage(m.chat, { text: fmt(_listBody(posts, 'Channel posts')) });
+                }
+                if (!m.chat?.endsWith('@g.us')) return client.sendMessage(m.chat, { text: help });
+                const entries = listGroupStatuses(m.chat);
+                if (!entries.length) return fail('No group statuses on record for this group yet.\n│ I only see statuses posted while I am online.');
+                return client.sendMessage(m.chat, { text: fmt(_listBody(entries, 'Group statuses')) });
+            }
+
+            if (first && isChannelArg(first)) {
+                const chanJid = toChannelJid(first);
+                const posts = listChannelPosts(chanJid).filter(_isDownloadable);
+                if (!posts.length) return fail('No posts on record for that channel yet.\n│ I only see posts made while I am online.');
+                const idx = /^\d+$/.test(second) ? Number(second) : 1;
+                if (idx < 1 || idx > posts.length) return fail(`That channel only has ${posts.length} post${posts.length === 1 ? '' : 's'} on record.\n│ Try .save ${first} list to see them.`);
+                const entry = posts[posts.length - idx];
+                const ok = await _sendEntry(client, targetJid, entry, chanJid);
+                if (!ok) return fail('Could not download that post anymore.\n│ It may have expired from WhatsApp.');
+                return done();
+            }
+
+            if (!m.chat?.endsWith('@g.us')) return client.sendMessage(m.chat, { text: help });
+
+            const entries = listGroupStatuses(m.chat).filter(_isDownloadable);
+            if (!entries.length) return fail('No group statuses on record for this group yet.\n│ I only see statuses posted while I am online.');
+            const idx = first && /^\d+$/.test(first) ? Number(first) : 1;
+            if (idx < 1 || idx > entries.length) return fail(`This group only has ${entries.length} status${entries.length === 1 ? '' : 'es'} on record.\n│ Try .save list to see them.`);
+            const entry = entries[entries.length - idx];
+            const ok = await _sendEntry(client, targetJid, entry, m.chat);
+            if (!ok) return fail('Could not download that status anymore.\n│ It may have expired from WhatsApp.');
+            return done();
+        } catch (err) {
+            console.log('❌ [SAVE]:', err?.message || err);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        }
+    }
+};

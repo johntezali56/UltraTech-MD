@@ -1,1 +1,104 @@
-function a0_0x462e(){const _0x21e801=['Mozilla/5.0','.webm','reactKey','12OZlEyd','𝐱𝐡_𝐜𝐥𝐢𝐧𝐭𝐨𝐧','64ThyXLJ','length','18iUbFTf','API\x20request\x20failed:\x20','status','61736807LItMgS','https://api.nexray.eu.cc/tools/telegram-sticker?url=','https://t.me/addstickers/','endsWith','title','╭─❏\x20「\x20Tᴇʟᴇɢʀᴀᴍ\x20Sᴛɪᴄᴋᴇʀ」\x0a│\x20Success:\x20','emoji','t.me/addstickers/','\x0a│\x20Total:\x20','unlink','.tgs','╭─❏\x20「\x20Tᴇʟᴇɢʀᴀᴍ\x20Sᴛɪᴄᴋᴇʀ」\x0a│\x20Give\x20me\x20a\x20Telegram\x20sticker\x20pack\x20name\x20or\x20link!\x0a│\x20\x0a│\x20Example:\x20','webp','1094947DFLDct','4142136sisNnR','CROPPED','27tutDfz','result','chat','sticker','11458vyuDeX','catch','includes','╭─❏\x20「\x20Tᴇʟᴇɢʀᴀᴍ\x20Sᴛɪᴄᴋᴇʀ」\x0a│\x20Pack:\x20','249DoRemQ','toBuffer','GET','join','ts\x20itzel39\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x20stickers\x0a│\x20Failed:\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','14458160NOgTOS','1411837oKuXfC','arrayBuffer','77215dkhAAY','sendMessage','from','/tmp','writeFile'];a0_0x462e=function(){return _0x21e801;};return a0_0x462e();}(function(_0x64cd74,_0x439b49){const _0xc2f3fc=a0_0x31d1,_0x397707=_0x64cd74();while(!![]){try{const _0x2ce21a=-parseInt(_0xc2f3fc(0x1b9))/0x1+parseInt(_0xc2f3fc(0x1de))/0x2*(parseInt(_0xc2f3fc(0x1b1))/0x3)+parseInt(_0xc2f3fc(0x1c5))/0x4*(-parseInt(_0xc2f3fc(0x1bb))/0x5)+-parseInt(_0xc2f3fc(0x1c7))/0x6*(parseInt(_0xc2f3fc(0x1d7))/0x7)+parseInt(_0xc2f3fc(0x1d8))/0x8*(-parseInt(_0xc2f3fc(0x1da))/0x9)+-parseInt(_0xc2f3fc(0x1b8))/0xa+parseInt(_0xc2f3fc(0x1ca))/0xb*(parseInt(_0xc2f3fc(0x1c3))/0xc);if(_0x2ce21a===_0x439b49)break;else _0x397707['push'](_0x397707['shift']());}catch(_0x4fd513){_0x397707['push'](_0x397707['shift']());}}}(a0_0x462e,0xea87f));import a0_0x2d475c from'node-fetch';import{Sticker,StickerTypes}from'wa-sticker-formatter';import{promises as a0_0x3568c7}from'fs';import a0_0x4a75b3 from'path';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x31d1(_0x4199da,_0x3845d2){_0x4199da=_0x4199da-0x1b0;const _0x462e69=a0_0x462e();let _0x31d187=_0x462e69[_0x4199da];return _0x31d187;}export default async _0x2a7846=>{const _0x24ab9f=a0_0x31d1,{client:_0x4fa503,m:_0x414230,text:_0x4fd1b7,prefix:_0x4c77fd,packname:_0x1a4b7b,author:_0x423b1e}=_0x2a7846;await _0x4fa503['sendMessage'](_0x414230[_0x24ab9f(0x1dc)],{'react':{'text':'⌛','key':_0x414230[_0x24ab9f(0x1c2)]}});try{if(!_0x4fd1b7)return await _0x4fa503['sendMessage'](_0x414230['chat'],{'react':{'text':'❌','key':_0x414230['reactKey']}})['catch'](()=>{}),sendInteractive(_0x4fa503,_0x414230,_0x24ab9f(0x1d5)+_0x4c77fd+_0x24ab9f(0x1b5));let _0x397030=_0x4fd1b7['trim']();if(_0x397030[_0x24ab9f(0x1e0)](_0x24ab9f(0x1d1))){const _0x3230f9=_0x397030['match'](/t\.me\/addstickers\/([a-zA-Z0-9_]+)/);if(_0x3230f9)_0x397030=_0x3230f9[0x1];}const _0x2604aa=_0x24ab9f(0x1cc)+_0x397030,_0x40b221=encodeURIComponent(_0x2604aa),_0x4357e8=_0x24ab9f(0x1cb)+_0x40b221,_0x94db2d=await a0_0x2d475c(_0x4357e8,{'method':_0x24ab9f(0x1b3),'headers':{'User-Agent':_0x24ab9f(0x1c0)}});if(!_0x94db2d['ok'])throw new Error(_0x24ab9f(0x1c8)+_0x94db2d[_0x24ab9f(0x1c9)]);const _0x1e4d74=await _0x94db2d['json']();if(!_0x1e4d74?.['status']||!_0x1e4d74?.[_0x24ab9f(0x1db)]?.[_0x24ab9f(0x1dd)]||_0x1e4d74[_0x24ab9f(0x1db)][_0x24ab9f(0x1dd)]['length']===0x0)return await _0x4fa503[_0x24ab9f(0x1bc)](_0x414230['chat'],{'react':{'text':'❌','key':_0x414230['reactKey']}})[_0x24ab9f(0x1df)](()=>{}),sendInteractive(_0x4fa503,_0x414230,'╭─❏\x20「\x20Tᴇʟᴇɢʀᴀᴍ\x20Sᴛɪᴄᴋᴇʀ」\x0a│\x20That\x20sticker\x20pack\x20doesn\x27t\x20exist\x20or\x0a│\x20your\x20internet\x20is\x20worse\x20than\x20your\x20face.\x0a│\x20\x0a│\x20Pack:\x20'+_0x397030+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x1d7f20=_0x1e4d74[_0x24ab9f(0x1db)][_0x24ab9f(0x1dd)],_0xf4995b=_0x1e4d74[_0x24ab9f(0x1db)][_0x24ab9f(0x1ce)]||_0x397030,_0x3d6ec6=_0x1a4b7b||'Telegram\x20Sticker',_0x4e7128=_0x423b1e||_0x24ab9f(0x1c4);await _0x4fa503['sendMessage'](_0x414230[_0x24ab9f(0x1dc)],{'react':{'text':'🔃','key':_0x414230[_0x24ab9f(0x1c2)]}}),await sendInteractive(_0x4fa503,_0x414230,_0x24ab9f(0x1b0)+_0xf4995b+_0x24ab9f(0x1d2)+_0x1d7f20[_0x24ab9f(0x1c6)]+'\x20stickers\x0a│\x20Converting\x20to\x20WhatsApp\x20stickers...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');let _0x150854=0x0,_0x59664c=0x0,_0x31b6bf=0x0;for(let _0x3feb7e=0x0;_0x3feb7e<_0x1d7f20['length'];_0x3feb7e++){let _0x26e13a=null;try{const _0x2221b8=_0x1d7f20[_0x3feb7e],_0x2199cf=_0x2221b8['url'];if(_0x2199cf[_0x24ab9f(0x1cd)](_0x24ab9f(0x1d4))){_0x31b6bf++;continue;}const _0x17f7ae=_0x2199cf[_0x24ab9f(0x1cd)](_0x24ab9f(0x1c1)),_0x11b849=_0x17f7ae?'webm':_0x24ab9f(0x1d6);_0x26e13a=a0_0x4a75b3[_0x24ab9f(0x1b4)](_0x24ab9f(0x1be),'ts-'+Date['now']()+'-'+_0x3feb7e+'.'+_0x11b849);const _0x5a41ec=await a0_0x2d475c(_0x2199cf);if(!_0x5a41ec['ok'])throw new Error('Download\x20failed:\x20'+_0x5a41ec[_0x24ab9f(0x1c9)]);const _0x461225=Buffer[_0x24ab9f(0x1bd)](await _0x5a41ec[_0x24ab9f(0x1ba)]());await a0_0x3568c7[_0x24ab9f(0x1bf)](_0x26e13a,_0x461225);const _0x54f058=new Sticker(_0x26e13a,{'pack':_0x3d6ec6,'author':_0x4e7128,'type':_0x17f7ae?StickerTypes[_0x24ab9f(0x1d9)]:StickerTypes['FULL'],'categories':_0x2221b8[_0x24ab9f(0x1d0)]?[_0x2221b8[_0x24ab9f(0x1d0)]]:['🤔'],'quality':0x32}),_0x2a2dc2=await _0x54f058[_0x24ab9f(0x1b2)]();await _0x4fa503['sendMessage'](_0x414230[_0x24ab9f(0x1dc)],{'sticker':_0x2a2dc2}),_0x150854++;if((_0x3feb7e+0x1)%0x3===0x0)await new Promise(_0x4c93f8=>setTimeout(_0x4c93f8,0x320));}catch{_0x59664c++;}finally{if(_0x26e13a)await a0_0x3568c7[_0x24ab9f(0x1d3)](_0x26e13a)[_0x24ab9f(0x1df)](()=>{});}}await _0x4fa503[_0x24ab9f(0x1bc)](_0x414230[_0x24ab9f(0x1dc)],{'react':{'text':'✅','key':_0x414230['reactKey']}});const _0x50a521=_0x31b6bf>0x0?'\x0a│\x20Skipped\x20'+_0x31b6bf+'\x20.tgs\x20(Lottie,\x20unsupported)':'';await sendInteractive(_0x4fa503,_0x414230,_0x24ab9f(0x1cf)+_0x150854+_0x24ab9f(0x1b6)+_0x59664c+'\x20stickers'+_0x50a521+'\x0a│\x20Pack:\x20'+_0xf4995b+_0x24ab9f(0x1b7));}catch(_0x445ce7){await _0x4fa503['sendMessage'](_0x414230[_0x24ab9f(0x1dc)],{'react':{'text':'❌','key':_0x414230['reactKey']}})[_0x24ab9f(0x1df)](()=>{}),await sendInteractive(_0x4fa503,_0x414230,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Something\x20broke!\x0a│\x20Either\x20the\x20API\x20is\x20dead\x20or\x0a│\x20your\x20sticker\x20pack\x20name\x20is\x20trash.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import fetch from 'node-fetch';
+import { Sticker, StickerTypes } from 'wa-sticker-formatter';
+import { promises as fs } from 'fs';
+import path from 'path';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    const { client, m, text, prefix, packname, author } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+        if (!text) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Tᴇʟᴇɢʀᴀᴍ Sᴛɪᴄᴋᴇʀ」
+│ Give me a Telegram sticker pack name or link!\n│ \n│ Example: ${prefix}ts itzel39\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        let packName = text.trim();
+        if (packName.includes('t.me/addstickers/')) {
+            const match = packName.match(/t\.me\/addstickers\/([a-zA-Z0-9_]+)/);
+            if (match) packName = match[1];
+        }
+
+        const apiUrl = `https://t.me/addstickers/${packName}`;
+        const encodedUrl = encodeURIComponent(apiUrl);
+        const apiEndpoint = `https://api.nexray.eu.cc/tools/telegram-sticker?url=${encodedUrl}`;
+
+        const response = await fetch(apiEndpoint, {
+            method: 'GET',
+            headers: { 'User-Agent': 'Mozilla/5.0' }
+        });
+
+        if (!response.ok) throw new Error(`API request failed: ${response.status}`);
+
+        const data = await response.json();
+
+        if (!data?.status || !data?.result?.sticker || data.result.sticker.length === 0) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Tᴇʟᴇɢʀᴀᴍ Sᴛɪᴄᴋᴇʀ」
+│ That sticker pack doesn't exist or\n│ your internet is worse than your face.\n│ \n│ Pack: ${packName}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const stickers = data.result.sticker;
+        const packTitle = data.result.title || packName;
+        const stickerPack = packname || 'Telegram Sticker';
+        const stickerAuthor = author || '𝐱𝐡_𝐜𝐥𝐢𝐧𝐭𝐨𝐧';
+
+        await client.sendMessage(m.chat, { react: { text: '🔃', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 Tᴇʟᴇɢʀᴀᴍ Sᴛɪᴄᴋᴇʀ」
+│ Pack: ${packTitle}\n│ Total: ${stickers.length} stickers\n│ Converting to WhatsApp stickers...\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        let sentCount = 0;
+        let failedCount = 0;
+        let tgsSkipped = 0;
+
+        for (let i = 0; i < stickers.length; i++) {
+            let tempFile = null;
+            try {
+                const sticker = stickers[i];
+                const stickerUrl = sticker.url;
+
+                if (stickerUrl.endsWith('.tgs')) { tgsSkipped++; continue; }
+
+                const isVideo = stickerUrl.endsWith('.webm');
+                const ext = isVideo ? 'webm' : 'webp';
+                tempFile = path.join('/tmp', `ts-${Date.now()}-${i}.${ext}`);
+
+                const stickerResponse = await fetch(stickerUrl);
+                if (!stickerResponse.ok) throw new Error(`Download failed: ${stickerResponse.status}`);
+
+                const stickerBuffer = Buffer.from(await stickerResponse.arrayBuffer());
+                await fs.writeFile(tempFile, stickerBuffer);
+
+                const waSticker = new Sticker(tempFile, {
+                    pack: stickerPack,
+                    author: stickerAuthor,
+                    type: isVideo ? StickerTypes.CROPPED : StickerTypes.FULL,
+                    categories: sticker.emoji ? [sticker.emoji] : ['🤔'],
+                    quality: 50 });
+
+                const stickerBufferFinal = await waSticker.toBuffer();
+                await client.sendMessage(m.chat, { sticker: stickerBufferFinal });
+                sentCount++;
+
+                if ((i + 1) % 3 === 0) await new Promise(r => setTimeout(r, 800));
+
+            } catch { failedCount++; }
+            finally {
+                if (tempFile) await fs.unlink(tempFile).catch(() => {});
+            }
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        const extraNote = tgsSkipped > 0 ? `\n│ Skipped ${tgsSkipped} .tgs (Lottie, unsupported)` : '';
+        await sendInteractive(client, m, `╭─❏ 「 Tᴇʟᴇɢʀᴀᴍ Sᴛɪᴄᴋᴇʀ」
+│ Success: ${sentCount} stickers\n│ Failed: ${failedCount} stickers${extraNote}\n│ Pack: ${packTitle}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+    } catch (error) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Something broke!\n│ Either the API is dead or\n│ your sticker pack name is trash.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

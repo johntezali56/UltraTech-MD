@@ -1,1 +1,48 @@
-const a0_0x55e575=a0_0x1311;(function(_0xc1027e,_0x429a6d){const _0x5edc4c=a0_0x1311,_0x13ff82=_0xc1027e();while(!![]){try{const _0x2ff315=-parseInt(_0x5edc4c(0x1b8))/0x1+-parseInt(_0x5edc4c(0x1b4))/0x2*(parseInt(_0x5edc4c(0x1aa))/0x3)+-parseInt(_0x5edc4c(0x1b5))/0x4*(parseInt(_0x5edc4c(0x1bd))/0x5)+parseInt(_0x5edc4c(0x1ba))/0x6*(parseInt(_0x5edc4c(0x1be))/0x7)+parseInt(_0x5edc4c(0x1b3))/0x8+parseInt(_0x5edc4c(0x1af))/0x9+parseInt(_0x5edc4c(0x1a6))/0xa;if(_0x2ff315===_0x429a6d)break;else _0x13ff82['push'](_0x13ff82['shift']());}catch(_0x6f5e70){_0x13ff82['push'](_0x13ff82['shift']());}}}(a0_0x4668,0x71dc5));import{sendSubMenu}from'../../libraries/menuImage.js';function a0_0x4668(){const _0x34437d=['catch','toFormat','1585SNFtgU','4690JFqFOD','sendMessage','reactKey','9936490jKEARB','logolist','chat','length','14757kOEBnp','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','toLowerCase','split','6213717bqVodj','isArray','\x0a│\x20\x0a','name','705568YRCWCM','332GROtCI','1684UwxHry','╭─❏\x20「\x20EFFECTS\x20&\x20LOGO\x20MENU」\x0a│\x20Prefix:\x20','now','770604eivbIo','prefix','3714XBtrHf'];a0_0x4668=function(){return _0x34437d;};return a0_0x4668();}import{DateTime}from'luxon';import{getSettings}from'../../libraries/fastSettings.js';import a0_0x201233 from'../editing/effects.js';function a0_0x1311(_0x4d7060,_0x4d8317){_0x4d7060=_0x4d7060-0x1a4;const _0x46680e=a0_0x4668();let _0x1311a9=_0x46680e[_0x4d7060];return _0x1311a9;}export default{'name':'logomenu','aliases':['effectslist',a0_0x55e575(0x1a7)],'description':'Displays\x20all\x20available\x20logo\x20&\x20effects\x20commands','run':async _0x77989c=>{const _0x53fbae=a0_0x55e575,{client:_0x2958ea,m:_0x1234cc}=_0x77989c;await _0x2958ea[_0x53fbae(0x1a4)](_0x1234cc[_0x53fbae(0x1a8)],{'react':{'text':'⌛','key':_0x1234cc[_0x53fbae(0x1a5)]}});const _0x54b9eb=await getSettings(),_0x2e6bb8=_0x54b9eb['prefix']||'',_0x276f21=_0xcbc8fe=>{const _0x3c191b=_0x53fbae,_0x48507e={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return _0xcbc8fe[_0x3c191b(0x1ad)]()[_0x3c191b(0x1ae)]('')['map'](_0x4028b7=>_0x48507e[_0x4028b7]||_0x4028b7)[_0x3c191b(0x1ac)]('');};let _0x5a8d95=[];try{const _0x418f2b=Array[_0x53fbae(0x1b0)](a0_0x201233)?a0_0x201233:[];for(const _0x318af2 of _0x418f2b){if(_0x318af2&&_0x318af2[_0x53fbae(0x1b2)])_0x5a8d95['push'](_0x318af2[_0x53fbae(0x1b2)]);}}catch(_0x2e1621){}const _0x24b8b0=DateTime[_0x53fbae(0x1b7)]();let _0x27c6f6=_0x53fbae(0x1b6)+(_0x2e6bb8||'None')+'\x0a│\x20Total:\x20'+_0x5a8d95[_0x53fbae(0x1a9)]+'\x20effects\x0a│\x20Time:\x20'+_0x24b8b0[_0x53fbae(0x1bc)]('HH:mm')+_0x53fbae(0x1b1);for(const _0x228e88 of _0x5a8d95){_0x27c6f6+='│\x20*'+_0x276f21(_0x228e88)+'*\x0a';}_0x27c6f6+=_0x53fbae(0x1ab),await sendSubMenu(_0x2958ea,_0x1234cc,_0x27c6f6,'Media',_0x77989c[_0x53fbae(0x1b9)]||'.'),await _0x2958ea['sendMessage'](_0x1234cc[_0x53fbae(0x1a8)],{'react':{'text':'✅','key':_0x1234cc[_0x53fbae(0x1a5)]}})[_0x53fbae(0x1bb)](()=>{});}};
+import { sendSubMenu } from '../../libraries/menuImage.js';
+import { DateTime } from 'luxon';
+import { getSettings } from '../../libraries/fastSettings.js';
+import effectsMod from '../editing/effects.js';
+
+export default {
+    name: 'logomenu',
+    aliases: ['effectslist', 'logolist'],
+    description: 'Displays all available logo & effects commands',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const settings = await getSettings();
+        const effectivePrefix = settings.prefix || '';
+
+        const toFancyFont = (text) => {
+            const fonts = {
+                'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+                'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+                'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+                'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+            };
+            return text.toLowerCase().split('').map(c => fonts[c] || c).join('');
+        };
+
+        let effectCommands = [];
+        try {
+            const list = Array.isArray(effectsMod) ? effectsMod : [];
+            for (const cmd of list) {
+                if (cmd && cmd.name) effectCommands.push(cmd.name);
+            }
+        } catch (e) {}
+
+        const dt = DateTime.now();
+        let menuText = `╭─❏ 「 EFFECTS & LOGO MENU」
+│ Prefix: ${effectivePrefix || 'None'}\n│ Total: ${effectCommands.length} effects\n│ Time: ${dt.toFormat('HH:mm')}\n│ \n`;
+
+        for (const name of effectCommands) {
+            menuText += `│ *${toFancyFont(name)}*\n`;
+        }
+
+        menuText += `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        await sendSubMenu(client, m, menuText, 'Media', context.prefix || '.');
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    }
+};

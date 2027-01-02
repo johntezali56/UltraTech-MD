@@ -1,1 +1,30 @@
-const a0_0x38877d=a0_0x18ed;(function(_0x180172,_0x4ccd0c){const _0x205b50=a0_0x18ed,_0x4220c1=_0x180172();while(!![]){try{const _0x5a6543=parseInt(_0x205b50(0xfd))/0x1+parseInt(_0x205b50(0xf8))/0x2*(parseInt(_0x205b50(0xf6))/0x3)+-parseInt(_0x205b50(0x106))/0x4*(parseInt(_0x205b50(0x102))/0x5)+-parseInt(_0x205b50(0xf1))/0x6*(parseInt(_0x205b50(0xfa))/0x7)+parseInt(_0x205b50(0xec))/0x8*(parseInt(_0x205b50(0xfe))/0x9)+-parseInt(_0x205b50(0x108))/0xa+-parseInt(_0x205b50(0x100))/0xb*(parseInt(_0x205b50(0xee))/0xc);if(_0x5a6543===_0x4ccd0c)break;else _0x4220c1['push'](_0x4220c1['shift']());}catch(_0x16f13a){_0x4220c1['push'](_0x4220c1['shift']());}}}(a0_0x2fa0,0x52642));import a0_0x1fbd65 from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x38877d(0xff),'aliases':['techupdates',a0_0x38877d(0xf3)],'description':a0_0x38877d(0x104),'run':async _0x428c80=>{const _0x2b4458=a0_0x38877d,{client:_0x59f0ea,m:_0x40d139}=_0x428c80;try{await _0x59f0ea[_0x2b4458(0xfb)](_0x40d139[_0x2b4458(0xf9)],{'react':{'text':'⌛','key':_0x40d139['reactKey']}});const _0x5ae9e6=await a0_0x1fbd65[_0x2b4458(0xef)](_0x2b4458(0xf5),{'timeout':0x2710}),_0x4ba835=_0x5ae9e6['data']||[];if(!_0x4ba835[_0x2b4458(0xed)])throw new Error('No\x20articles');const _0x3784b5=_0x4ba835[_0x2b4458(0xf2)]((_0x514ea8,_0x3eb01b)=>_0x2b4458(0xf0)+(_0x3eb01b+0x1)+']\x20'+(_0x514ea8[_0x2b4458(0x109)]?.[_0x2b4458(0xfc)]||'')['replace'](/&amp;/g,'&')[_0x2b4458(0xf4)](/&#8217;/g,'\x27')['replace'](/&#8216;/g,'\x27')+'\x0a│\x20\x20\x20\x20\x20🔗\x20'+(_0x514ea8[_0x2b4458(0x107)]||''))['join'](_0x2b4458(0x105));return await _0x59f0ea['sendMessage'](_0x40d139[_0x2b4458(0xf9)],{'react':{'text':'✅','key':_0x40d139[_0x2b4458(0xf7)]}}),sendInteractive(_0x59f0ea,_0x40d139,_0x2b4458(0x101)+_0x3784b5+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch{return await _0x59f0ea[_0x2b4458(0xfb)](_0x40d139[_0x2b4458(0xf9)],{'react':{'text':'❌','key':_0x40d139[_0x2b4458(0xf7)]}}),sendInteractive(_0x59f0ea,_0x40d139,_0x2b4458(0x103));}}};function a0_0x18ed(_0x472900,_0x2ffd22){_0x472900=_0x472900-0xec;const _0x2fa087=a0_0x2fa0();let _0x18eda7=_0x2fa087[_0x472900];return _0x18eda7;}function a0_0x2fa0(){const _0x7e8e89=['map','latestnews','replace','https://techcrunch.com/wp-json/wp/v2/posts?per_page=5&_fields=title,link,date','143781gIXWnN','reactKey','26oFNSSK','chat','9317vDFqDK','sendMessage','rendered','612129ikzjfB','9ALMhPy','technews','1650EOoVfX','╭─❏\x20「\x20Tᴇᴄʜ\x20Nᴇᴡs」\x0a│\x0a','434065OKbluu','╭─❏\x20「\x20Tᴇᴄʜ\x20Nᴇᴡs」\x0a│\x0a│\x20Tech\x20world\x20went\x20offline.\x20How\x20ironic.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Get\x20latest\x20tech\x20news\x20headlines','\x0a│\x0a','4QOlDBZ','link','3827230zldmut','title','3721656gCnLHD','length','37716lAYdCY','get','│\x20[','1902FXJzlw'];a0_0x2fa0=function(){return _0x7e8e89;};return a0_0x2fa0();}
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'technews',
+    aliases: ['techupdates', 'latestnews'],
+    description: 'Get latest tech news headlines',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const res = await axios.get('https://techcrunch.com/wp-json/wp/v2/posts?per_page=5&_fields=title,link,date', { timeout: 10000 });
+            const articles = res.data || [];
+            if (!articles.length) throw new Error('No articles');
+            const headlines = articles.map((a, i) =>
+                `│ [${i+1}] ${(a.title?.rendered||'').replace(/&amp;/g,'&').replace(/&#8217;/g,"'").replace(/&#8216;/g,"'")}\n│     🔗 ${a.link||''}`
+            ).join(`\n│
+`);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Tᴇᴄʜ Nᴇᴡs」
+│
+${headlines}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Tᴇᴄʜ Nᴇᴡs」
+│
+│ Tech world went offline. How ironic.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

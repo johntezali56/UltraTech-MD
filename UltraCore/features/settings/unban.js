@@ -1,1 +1,38 @@
-function a0_0x32ff(){const _0x94fc2d=['sendMessage','1505796TzgQvs','3hhYBzF','quoted','\x20has\x20been\x20unbanned.\x0a│\x20They\x20better\x20not\x20mess\x20up\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','249654aoDAWl','reactKey','1qWZeFh','22dyivCV','2338690xxBgHd','4103722lfGbKs','mentionedJid','468402PmHDOy','catch','1124836yudrla','│\x20Provide\x20a\x20valid\x20number\x20or\x20quote\x20a\x20user.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','length','144hiGVWL','420237lciKMU','includes','chat','55RsHpPy'];a0_0x32ff=function(){return _0x94fc2d;};return a0_0x32ff();}(function(_0x465884,_0x315743){const _0x91c630=a0_0x31f7,_0x1dc9be=_0x465884();while(!![]){try{const _0x22285a=-parseInt(_0x91c630(0x189))/0x1*(-parseInt(_0x91c630(0x187))/0x2)+parseInt(_0x91c630(0x19a))/0x3*(-parseInt(_0x91c630(0x190))/0x4)+-parseInt(_0x91c630(0x197))/0x5*(-parseInt(_0x91c630(0x18e))/0x6)+parseInt(_0x91c630(0x18c))/0x7+-parseInt(_0x91c630(0x193))/0x8*(parseInt(_0x91c630(0x194))/0x9)+-parseInt(_0x91c630(0x18b))/0xa+parseInt(_0x91c630(0x18a))/0xb*(parseInt(_0x91c630(0x199))/0xc);if(_0x22285a===_0x315743)break;else _0x1dc9be['push'](_0x1dc9be['shift']());}catch(_0x3fc27){_0x1dc9be['push'](_0x1dc9be['shift']());}}}(a0_0x32ff,0x71948));import a0_0x15f515 from'../../utilities/botUtil/ownerAccess.js';import{getBannedUsers,unbanUser}from'../../database/config.js';import{resolvePhoneNumber}from'../../libraries/lidResolver.js';function a0_0x31f7(_0x4deb4f,_0x1f2f13){_0x4deb4f=_0x4deb4f-0x186;const _0x32ffca=a0_0x32ff();let _0x31f703=_0x32ffca[_0x4deb4f];return _0x31f703;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0xa81e33=>{await a0_0x15f515(_0xa81e33,async()=>{const _0xe96f9d=a0_0x31f7,{client:_0x56bd4e,m:_0x41ea87,args:_0x2440a1,participants:_0x39400f}=_0xa81e33;await _0x56bd4e[_0xe96f9d(0x198)](_0x41ea87[_0xe96f9d(0x196)],{'react':{'text':'⌛','key':_0x41ea87[_0xe96f9d(0x188)]}});let _0x244596;if(_0x41ea87[_0xe96f9d(0x19b)])_0x244596=resolvePhoneNumber(_0x41ea87['quoted']['sender'],_0x39400f);else _0x41ea87['mentionedJid']&&_0x41ea87['mentionedJid'][_0xe96f9d(0x192)]>0x0?_0x244596=resolvePhoneNumber(_0x41ea87[_0xe96f9d(0x18d)][0x0],_0x39400f):_0x244596=(_0x2440a1[0x0]||'')['replace'](/[^0-9]/g,'');if(!_0x244596)return await _0x56bd4e[_0xe96f9d(0x198)](_0x41ea87[_0xe96f9d(0x196)],{'react':{'text':'❌','key':_0x41ea87['reactKey']}})[_0xe96f9d(0x18f)](()=>{}),await sendInteractive(_0x56bd4e,_0x41ea87,_0xe96f9d(0x191));const _0x4b0ce5=await getBannedUsers();if(!_0x4b0ce5[_0xe96f9d(0x195)](_0x244596))return await _0x56bd4e[_0xe96f9d(0x198)](_0x41ea87[_0xe96f9d(0x196)],{'react':{'text':'❌','key':_0x41ea87[_0xe96f9d(0x188)]}})[_0xe96f9d(0x18f)](()=>{}),await sendInteractive(_0x56bd4e,_0x41ea87,'│\x20This\x20user\x20wasn\x27t\x20even\x20banned.\x20What\x20are\x20you\x20doing?\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await unbanUser(_0x244596),await _0x56bd4e[_0xe96f9d(0x198)](_0x41ea87['chat'],{'react':{'text':'✅','key':_0x41ea87['reactKey']}}),await sendInteractive(_0x56bd4e,_0x41ea87,'╭─❏\x20「\x20UNBAN」\x0a│\x20'+_0x244596+_0xe96f9d(0x186));});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getBannedUsers, unbanUser } from '../../database/config.js';
+import { resolvePhoneNumber } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, participants } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let numberToUnban;
+
+        if (m.quoted) {
+            numberToUnban = resolvePhoneNumber(m.quoted.sender, participants);
+        } else if (m.mentionedJid && m.mentionedJid.length > 0) {
+            numberToUnban = resolvePhoneNumber(m.mentionedJid[0], participants);
+        } else {
+            numberToUnban = (args[0] || '').replace(/[^0-9]/g, '');
+        }
+
+        if (!numberToUnban) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `│ Provide a valid number or quote a user.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const bannedUsers = await getBannedUsers();
+
+        if (!bannedUsers.includes(numberToUnban)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `│ This user wasn't even banned. What are you doing?\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await unbanUser(numberToUnban);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 UNBAN」
+│ ${numberToUnban} has been unbanned.\n│ They better not mess up again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    });
+};

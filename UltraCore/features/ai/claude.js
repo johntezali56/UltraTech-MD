@@ -1,1 +1,34 @@
-function a0_0xc01e(_0x3e96ca,_0x21ec3c){_0x3e96ca=_0x3e96ca-0x12b;const _0x16b091=a0_0x16b0();let _0xc01e3f=_0x16b091[_0x3e96ca];return _0xc01e3f;}const a0_0x348d65=a0_0xc01e;(function(_0x2027d8,_0x2cb287){const _0x32e9de=a0_0xc01e,_0x3ba153=_0x2027d8();while(!![]){try{const _0x279711=parseInt(_0x32e9de(0x142))/0x1*(parseInt(_0x32e9de(0x13a))/0x2)+parseInt(_0x32e9de(0x139))/0x3+parseInt(_0x32e9de(0x134))/0x4*(parseInt(_0x32e9de(0x12b))/0x5)+-parseInt(_0x32e9de(0x13d))/0x6+parseInt(_0x32e9de(0x145))/0x7*(-parseInt(_0x32e9de(0x137))/0x8)+parseInt(_0x32e9de(0x140))/0x9*(-parseInt(_0x32e9de(0x136))/0xa)+-parseInt(_0x32e9de(0x132))/0xb*(-parseInt(_0x32e9de(0x148))/0xc);if(_0x279711===_0x2cb287)break;else _0x3ba153['push'](_0x3ba153['shift']());}catch(_0x225dbd){_0x3ba153['push'](_0x3ba153['shift']());}}}(a0_0x16b0,0xa8560));import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x1980e9,_0x4e96f9)=>a0_0x348d65(0x12f)+_0x1980e9+'」\x0a│\x20'+_0x4e96f9+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';function a0_0x16b0(){const _0x4c375c=['catch','4yHxlSH','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36','150hSggTP','8QRnLMR','sendMessage','2711724KDHpzn','606vgOFka','Claude\x20AI\x20chat','status','1521240DCaiGQ','Failed:\x20','message','129699RACRgX','https://api.nexray.eu.cc/ai/claude?text=','738KzsooH','Ask\x20me\x20anything.\x0a│\x20Example:\x20.claude\x20explain\x20black\x20holes\x20simply','claude','8256549jYPYbq','CLAUDE\x20AI','claudeai','11551740EkHoKN','1242745QCLjhj','error','reactKey','result','╭─❏\x20「\x20','chat','json','11JdufCu'];a0_0x16b0=function(){return _0x4c375c;};return a0_0x16b0();}export default{'name':a0_0x348d65(0x144),'aliases':[a0_0x348d65(0x147)],'description':a0_0x348d65(0x13b),'run':async _0x22af0e=>{const _0x155bb1=a0_0x348d65,{client:_0x272a03,m:_0x5c9ac2,text:_0x1d2b3f}=_0x22af0e;await _0x272a03[_0x155bb1(0x138)](_0x5c9ac2[_0x155bb1(0x130)],{'react':{'text':'⌛','key':_0x5c9ac2[_0x155bb1(0x12d)]}})[_0x155bb1(0x133)](()=>{});if(!_0x1d2b3f)return await _0x272a03['sendMessage'](_0x5c9ac2['chat'],{'react':{'text':'❌','key':_0x5c9ac2[_0x155bb1(0x12d)]}})[_0x155bb1(0x133)](()=>{}),sendInteractive(_0x272a03,_0x5c9ac2,box('CLAUDE\x20AI',_0x155bb1(0x143)));try{const _0x5d86c6=await fetch(_0x155bb1(0x141)+encodeURIComponent(_0x1d2b3f),{'headers':{'User-Agent':_0x155bb1(0x135)},'signal':AbortSignal['timeout'](0x15f90)}),_0x4ad79c=await _0x5d86c6[_0x155bb1(0x131)]();if(!_0x4ad79c?.[_0x155bb1(0x13c)]||!_0x4ad79c?.[_0x155bb1(0x12e)])throw new Error(_0x4ad79c?.[_0x155bb1(0x12c)]||'No\x20response\x20from\x20Claude');return await _0x272a03[_0x155bb1(0x138)](_0x5c9ac2[_0x155bb1(0x130)],{'react':{'text':'✅','key':_0x5c9ac2['reactKey']}})[_0x155bb1(0x133)](()=>{}),sendInteractive(_0x272a03,_0x5c9ac2,box(_0x155bb1(0x146),_0x4ad79c[_0x155bb1(0x12e)]));}catch(_0x22dcb2){return console['error']('claude\x20error:',_0x22dcb2),await _0x272a03[_0x155bb1(0x138)](_0x5c9ac2[_0x155bb1(0x130)],{'react':{'text':'❌','key':_0x5c9ac2[_0x155bb1(0x12d)]}})['catch'](()=>{}),sendInteractive(_0x272a03,_0x5c9ac2,box('CLAUDE\x20AI',_0x155bb1(0x13e)+(_0x22dcb2[_0x155bb1(0x13f)]||_0x22dcb2)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'claude',
+  aliases: ['claudeai'],
+  description: 'Claude AI chat',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('CLAUDE AI', 'Ask me anything.\n│ Example: .claude explain black holes simply'));
+    }
+
+    try {
+      const res = await fetch(`https://api.nexray.eu.cc/ai/claude?text=${encodeURIComponent(text)}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(90000)
+      });
+      const data = await res.json();
+      if (!data?.status || !data?.result) throw new Error(data?.error || 'No response from Claude');
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('CLAUDE AI', data.result));
+    } catch (e) {
+      console.error('claude error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('CLAUDE AI', `Failed: ${e.message || e}`));
+    }
+  }
+};

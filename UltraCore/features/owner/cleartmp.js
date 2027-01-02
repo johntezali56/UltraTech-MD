@@ -1,1 +1,37 @@
-const a0_0x16146f=a0_0x6b11;(function(_0x465d89,_0x3266ff){const _0x4e0cd7=a0_0x6b11,_0x3e4de7=_0x465d89();while(!![]){try{const _0x1d6a90=-parseInt(_0x4e0cd7(0x168))/0x1+parseInt(_0x4e0cd7(0x170))/0x2+-parseInt(_0x4e0cd7(0x163))/0x3+-parseInt(_0x4e0cd7(0x169))/0x4*(-parseInt(_0x4e0cd7(0x16b))/0x5)+-parseInt(_0x4e0cd7(0x16f))/0x6+parseInt(_0x4e0cd7(0x164))/0x7+-parseInt(_0x4e0cd7(0x165))/0x8;if(_0x1d6a90===_0x3266ff)break;else _0x3e4de7['push'](_0x3e4de7['shift']());}catch(_0x8da288){_0x3e4de7['push'](_0x3e4de7['shift']());}}}(a0_0x1ac0,0xa1196));function a0_0x6b11(_0x276ffa,_0x18b6d9){_0x276ffa=_0x276ffa-0x160;const _0x1ac011=a0_0x1ac0();let _0x6b119=_0x1ac011[_0x276ffa];return _0x6b119;}import{readdirSync,statSync,unlinkSync,existsSync}from'fs';import{join}from'path';import a0_0x435117 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x16146f(0x16e),'alias':['clearcache',a0_0x16146f(0x161)],'description':a0_0x16146f(0x16d),'run':async _0x375e7e=>{await a0_0x435117(_0x375e7e,async()=>{const _0x3098a7=a0_0x6b11,{client:_0x31357a,m:_0x4a305d}=_0x375e7e;await _0x31357a['sendMessage'](_0x4a305d[_0x3098a7(0x162)],{'react':{'text':'⌛','key':_0x4a305d[_0x3098a7(0x167)]}});const _0xfb2ba9=['./tmp',_0x3098a7(0x16c)][_0x3098a7(0x16a)](_0x3bd809=>existsSync(_0x3bd809));if(!_0xfb2ba9['length'])return await _0x31357a['sendMessage'](_0x4a305d[_0x3098a7(0x162)],{'react':{'text':'❌','key':_0x4a305d[_0x3098a7(0x167)]}})['catch'](()=>{}),sendInteractive(_0x31357a,_0x4a305d,'╭─❏\x20「\x20CLEARTMP」\x0a│\x20No\x20tmp\x20directories\x20found.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');let _0x543954=0x0,_0x24bf55=0x0;for(const _0x11b204 of _0xfb2ba9){for(const _0x530d5b of readdirSync(_0x11b204)){const _0x40047f=join(_0x11b204,_0x530d5b);try{statSync(_0x40047f)[_0x3098a7(0x166)]()?(unlinkSync(_0x40047f),_0x543954++):_0x24bf55++;}catch{_0x24bf55++;}}}return await _0x31357a['sendMessage'](_0x4a305d[_0x3098a7(0x162)],{'react':{'text':'✅','key':_0x4a305d['reactKey']}}),sendInteractive(_0x31357a,_0x4a305d,_0x3098a7(0x160)+_0x543954+_0x3098a7(0x172)+_0x24bf55+_0x3098a7(0x171));});}};function a0_0x1ac0(){const _0x1d9c47=['4749192xsvBBA','isFile','reactKey','492703MgCuvq','536lEldGS','filter','47465NpMMCl','./temp','Delete\x20all\x20temporary\x20files\x20(Owner\x20only)','cleartmp','1299528cwAjyq','236838CdwtZR','\x20item(s)\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x20file(s)\x0a│\x20⏩\x20Skipped:\x20','╭─❏\x20「\x20TMP\x20CLEANED」\x0a│\x20✅\x20Deleted:\x20','clrtmp','chat','738222IXzByl','5728765THluKi'];a0_0x1ac0=function(){return _0x1d9c47;};return a0_0x1ac0();}
+import { readdirSync, statSync, unlinkSync, existsSync } from 'fs';
+import { join } from 'path';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'cleartmp',
+    alias: ['clearcache', 'clrtmp'],
+    description: 'Delete all temporary files (Owner only)',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const tmpDirs = ['./tmp', './temp'].filter(d => existsSync(d));
+            if (!tmpDirs.length) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 CLEARTMP」\n│ No tmp directories found.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            let deleted = 0;
+            let skipped = 0;
+            for (const dir of tmpDirs) {
+                for (const file of readdirSync(dir)) {
+                    const fp = join(dir, file);
+                    try {
+                        if (statSync(fp).isFile()) { unlinkSync(fp); deleted++; }
+                        else { skipped++; }
+                    } catch { skipped++; }
+                }
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 TMP CLEANED」\n│ ✅ Deleted: ${deleted} file(s)\n│ ⏩ Skipped: ${skipped} item(s)\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        });
+    }
+};

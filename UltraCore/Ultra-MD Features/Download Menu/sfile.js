@@ -1,1 +1,27 @@
-(function(_0x543673,_0x1381ff){const _0x202b31=a0_0xb0d7,_0x3d8f34=_0x543673();while(!![]){try{const _0xaeffb0=-parseInt(_0x202b31(0x14f))/0x1+-parseInt(_0x202b31(0x14d))/0x2*(-parseInt(_0x202b31(0x14e))/0x3)+-parseInt(_0x202b31(0x146))/0x4+-parseInt(_0x202b31(0x147))/0x5*(parseInt(_0x202b31(0x157))/0x6)+parseInt(_0x202b31(0x140))/0x7*(parseInt(_0x202b31(0x15a))/0x8)+parseInt(_0x202b31(0x15d))/0x9*(-parseInt(_0x202b31(0x145))/0xa)+parseInt(_0x202b31(0x153))/0xb*(parseInt(_0x202b31(0x149))/0xc);if(_0xaeffb0===_0x1381ff)break;else _0x3d8f34['push'](_0x3d8f34['shift']());}catch(_0x5e078f){_0x3d8f34['push'](_0x3d8f34['shift']());}}}(a0_0x4951,0xd6df8));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0xb0d7(_0x5608ec,_0x15e454){_0x5608ec=_0x5608ec-0x13f;const _0x49510a=a0_0x4951();let _0xb0d795=_0x49510a[_0x5608ec];return _0xb0d795;}function a0_0x4951(){const _0x17e1f6=['╭─❏\x20「\x20SFILE」\x0a│\x20','4394509YDxcfp','size','name','sfile','includes','10msNKFL','2418440odaFFa','5FfFamG','file_name','12yGeQWk','filename','chat','Failed:\x20','2QubFNr','712236oleZoR','356411CdNNrb','sfile\x20error:','sendMessage','reactKey','11805937aVuDNu','catch','trim','slice','4131768orQGyt','sfile\x20https://sfile.mobi/xxxxx','application/octet-stream','16wkUmzl','raw','\x0a│\x20Size:\x20','328356JDUcGu','title'];a0_0x4951=function(){return _0x17e1f6;};return a0_0x4951();}import{resolveNexrayDownload,mediaBuffer}from'../../libraries/downloaderChain.js';export default async _0x5220a4=>{const _0x7f6c=a0_0xb0d7,{client:_0x5241f6,m:_0x2f12f1,text:_0x20594f,prefix:_0x38540e}=_0x5220a4;await _0x5241f6['sendMessage'](_0x2f12f1[_0x7f6c(0x14b)],{'react':{'text':'⌛','key':_0x2f12f1[_0x7f6c(0x152)]}})[_0x7f6c(0x154)](()=>{});const _0x225093=_0x9d0150=>_0x7f6c(0x13f)+_0x9d0150+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x20594f)return await _0x5241f6[_0x7f6c(0x151)](_0x2f12f1[_0x7f6c(0x14b)],{'react':{'text':'❌','key':_0x2f12f1['reactKey']}})[_0x7f6c(0x154)](()=>{}),sendInteractive(_0x5241f6,_0x2f12f1,_0x225093('Example:\x20'+_0x38540e+_0x7f6c(0x158)));if(!_0x20594f[_0x7f6c(0x144)](_0x7f6c(0x143)))return await _0x5241f6[_0x7f6c(0x151)](_0x2f12f1['chat'],{'react':{'text':'❌','key':_0x2f12f1[_0x7f6c(0x152)]}})[_0x7f6c(0x154)](()=>{}),sendInteractive(_0x5241f6,_0x2f12f1,_0x225093('That\x27s\x20not\x20an\x20Sfile\x20link.'));try{const _0x140bd0=await resolveNexrayDownload('/downloader/sfile',_0x20594f[_0x7f6c(0x155)]()),_0x24c100=await mediaBuffer(_0x140bd0),_0x4a50ac=(_0x140bd0[_0x7f6c(0x15b)]?.[_0x7f6c(0x148)]||_0x140bd0['raw']?.[_0x7f6c(0x142)]||_0x140bd0[_0x7f6c(0x15b)]?.[_0x7f6c(0x14a)]||_0x140bd0[_0x7f6c(0x15e)]||_0x7f6c(0x143))[_0x7f6c(0x156)](0x0,0x50);await _0x5241f6['sendMessage'](_0x2f12f1[_0x7f6c(0x14b)],{'document':_0x24c100,'fileName':_0x4a50ac,'mimetype':_0x7f6c(0x159),'caption':_0x225093(''+_0x4a50ac+(_0x140bd0['raw']?.[_0x7f6c(0x141)]?_0x7f6c(0x15c)+_0x140bd0[_0x7f6c(0x15b)]['size']:''))}),await _0x5241f6[_0x7f6c(0x151)](_0x2f12f1[_0x7f6c(0x14b)],{'react':{'text':'✅','key':_0x2f12f1[_0x7f6c(0x152)]}})[_0x7f6c(0x154)](()=>{});}catch(_0x2ce37d){console['error'](_0x7f6c(0x150),_0x2ce37d),await _0x5241f6['sendMessage'](_0x2f12f1[_0x7f6c(0x14b)],{'react':{'text':'❌','key':_0x2f12f1['reactKey']}})[_0x7f6c(0x154)](()=>{}),sendInteractive(_0x5241f6,_0x2f12f1,_0x225093(_0x7f6c(0x14c)+_0x2ce37d['message']));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveNexrayDownload, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 SFILE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}sfile https://sfile.mobi/xxxxx`));
+  }
+  if (!text.includes('sfile')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not an Sfile link."));
+  }
+  try {
+    const media = await resolveNexrayDownload('/downloader/sfile', text.trim());
+    const buf = await mediaBuffer(media);
+    const name = (media.raw?.file_name || media.raw?.name || media.raw?.filename || media.title || 'sfile').slice(0, 80);
+    await client.sendMessage(m.chat, { document: buf, fileName: name, mimetype: 'application/octet-stream', caption: fmt(`${name}${media.raw?.size ? `\n│ Size: ${media.raw.size}` : ''}`) });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('sfile error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

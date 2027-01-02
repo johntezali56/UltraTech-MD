@@ -1,1 +1,32 @@
-const a0_0x25e3a6=a0_0xc89b;(function(_0x4be0ea,_0xe17a8a){const _0x29098f=a0_0xc89b,_0x10ca3d=_0x4be0ea();while(!![]){try{const _0x7b744e=-parseInt(_0x29098f(0x1e0))/0x1+-parseInt(_0x29098f(0x1d1))/0x2+-parseInt(_0x29098f(0x1d5))/0x3+-parseInt(_0x29098f(0x1ce))/0x4*(parseInt(_0x29098f(0x1cf))/0x5)+-parseInt(_0x29098f(0x1e1))/0x6+-parseInt(_0x29098f(0x1d7))/0x7*(-parseInt(_0x29098f(0x1d6))/0x8)+parseInt(_0x29098f(0x1d9))/0x9;if(_0x7b744e===_0xe17a8a)break;else _0x10ca3d['push'](_0x10ca3d['shift']());}catch(_0x198bef){_0x10ca3d['push'](_0x10ca3d['shift']());}}}(a0_0x1713,0x369cf));function a0_0xc89b(_0x2acc1a,_0x56e904){_0x2acc1a=_0x2acc1a-0x1ce;const _0x1713a0=a0_0x1713();let _0xc89b7e=_0x1713a0[_0x2acc1a];return _0xc89b7e;}function a0_0x1713(){const _0x32ff29=['Provider\x20returned\x20no\x20image\x20URL','image','error','join','trim','\x20|\x20','278831bNWyIi','2106bAsQfL','data','message','application/json','No\x20NSFW\x20image\x20provider\x20returned\x20a\x20result','find','6704vSAaOT','830lTdmqs','result','830028tuLUpD','https://nekobot.xyz/api/image?type=','HTTP\x20','test','344430dhkegV','24784VLAKwS','259mDZVXs','slice','10766619XAYPRJ'];a0_0x1713=function(){return _0x32ff29;};return a0_0x1713();}import a0_0x361e6d from'node-fetch';const isHttpUrl=_0x34aeb5=>typeof _0x34aeb5==='string'&&/^https?:\/\//i[a0_0x25e3a6(0x1d4)](_0x34aeb5[a0_0x25e3a6(0x1de)]());function extractImageUrl(_0xab964c){const _0x45510a=a0_0x25e3a6,_0x45f7c3=[_0xab964c?.[_0x45510a(0x1e3)],_0xab964c?.['url'],_0xab964c?.[_0x45510a(0x1db)],_0xab964c?.['imageUrl'],_0xab964c?.['image_url'],_0xab964c?.['data']?.['url'],_0xab964c?.['data']?.[_0x45510a(0x1db)],_0xab964c?.[_0x45510a(0x1e2)]?.[_0x45510a(0x1e3)],_0xab964c?.[_0x45510a(0x1d0)]?.['url'],_0xab964c?.[_0x45510a(0x1d0)]?.[_0x45510a(0x1db)],_0xab964c?.[_0x45510a(0x1d0)]?.['message']];return _0x45f7c3[_0x45510a(0x1e6)](isHttpUrl)?.[_0x45510a(0x1de)]()||'';}export async function fetchRandomNsfwImage(_0x3d2b17){const _0x1dccd7=a0_0x25e3a6,_0x25f278=[];for(const _0x204a7e of _0x3d2b17){try{const _0x4893ee=await a0_0x361e6d(_0x1dccd7(0x1d2)+encodeURIComponent(_0x204a7e),{'headers':{'accept':_0x1dccd7(0x1e4),'user-agent':'UltraTech-MD/1.4'},'timeout':0x4e20});if(!_0x4893ee['ok'])throw new Error(_0x1dccd7(0x1d3)+_0x4893ee['status']);const _0x4fe39a=await _0x4893ee['json'](),_0x3fbfac=extractImageUrl(_0x4fe39a);if(_0x3fbfac&&_0x4fe39a?.['success']!==![])return{'image':_0x3fbfac,'type':_0x204a7e};throw new Error(String(_0x4fe39a?.[_0x1dccd7(0x1e3)]||_0x4fe39a?.[_0x1dccd7(0x1dc)]||_0x1dccd7(0x1da))[_0x1dccd7(0x1d8)](0x0,0x64));}catch(_0x264726){_0x25f278['push'](_0x204a7e+':\x20'+(_0x264726[_0x1dccd7(0x1e3)]||_0x264726));}}throw new Error(_0x25f278[_0x1dccd7(0x1dd)](_0x1dccd7(0x1df))||_0x1dccd7(0x1e5));}
+import fetch from 'node-fetch';
+
+const isHttpUrl = value => typeof value === 'string' && /^https?:\/\//i.test(value.trim());
+
+function extractImageUrl(payload) {
+  const candidates = [
+    payload?.message, payload?.url, payload?.image, payload?.imageUrl, payload?.image_url,
+    payload?.data?.url, payload?.data?.image, payload?.data?.message,
+    payload?.result?.url, payload?.result?.image, payload?.result?.message
+  ];
+  return candidates.find(isHttpUrl)?.trim() || '';
+}
+
+export async function fetchRandomNsfwImage(types) {
+  const errors = [];
+  for (const type of types) {
+    try {
+      const response = await fetch(`https://nekobot.xyz/api/image?type=${encodeURIComponent(type)}`, {
+        headers: { accept: 'application/json', 'user-agent': 'UltraTech-MD/1.4' },
+        timeout: 20000
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const payload = await response.json();
+      const image = extractImageUrl(payload);
+      if (image && payload?.success !== false) return { image, type };
+      throw new Error(String(payload?.message || payload?.error || 'Provider returned no image URL').slice(0, 100));
+    } catch (error) {
+      errors.push(`${type}: ${error.message || error}`);
+    }
+  }
+  throw new Error(errors.join(' | ') || 'No NSFW image provider returned a result');
+}

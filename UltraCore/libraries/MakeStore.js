@@ -1,1 +1,118 @@
-const a0_0x4e9323=a0_0x5bc6;(function(_0x58c0c9,_0x141742){const _0x5a5b3d=a0_0x5bc6,_0x68a87d=_0x58c0c9();while(!![]){try{const _0x3e4e9e=parseInt(_0x5a5b3d(0x209))/0x1*(-parseInt(_0x5a5b3d(0x203))/0x2)+parseInt(_0x5a5b3d(0x208))/0x3+parseInt(_0x5a5b3d(0x20a))/0x4*(parseInt(_0x5a5b3d(0x1ff))/0x5)+-parseInt(_0x5a5b3d(0x20b))/0x6+-parseInt(_0x5a5b3d(0x1f6))/0x7+parseInt(_0x5a5b3d(0x1f3))/0x8*(parseInt(_0x5a5b3d(0x1f2))/0x9)+parseInt(_0x5a5b3d(0x1fa))/0xa*(parseInt(_0x5a5b3d(0x1f9))/0xb);if(_0x3e4e9e===_0x141742)break;else _0x68a87d['push'](_0x68a87d['shift']());}catch(_0x53f5b7){_0x68a87d['push'](_0x68a87d['shift']());}}}(a0_0x23fe,0x8be26));function a0_0x5bc6(_0x2b9c91,_0x1ebf5c){_0x2b9c91=_0x2b9c91-0x1f2;const _0x23fe88=a0_0x23fe();let _0x5bc66a=_0x23fe88[_0x2b9c91];return _0x5bc66a;}function a0_0x23fe(){const _0x3e46a5=['messages.upsert','remoteJid','key','8enDBnz','floor','contacts.update','isArray','keys','3412536OPfyhn','142861VSGofY','24hPOqeu','2729682oJymja','37773oEEQVs','712jXwpbe','length','create','8012683iAhsnq','undefined','contacts.upsert','12657997mkFMek','10mNMboy','messaging-history.set','MESSAGE_CACHE_LIMIT','push','slice','68545AeBkLn'];a0_0x23fe=function(){return _0x3e46a5;};return a0_0x23fe();}const MAX_CONTACTS=0xfa0,TRIM_TO=0x9c4,MAX_MSGS_PER_CHAT=0x1f4,MAX_MAP_ENTRIES=typeof global!==a0_0x4e9323(0x1f7)&&global[a0_0x4e9323(0x1fc)]?global[a0_0x4e9323(0x1fc)]:0xc350;let messageInserts=0x0;const makeStore=()=>{const _0x5eda25=a0_0x4e9323,_0x5849df={},_0x3799dc=Object[_0x5eda25(0x1f5)](null),_0xa86f12=Object[_0x5eda25(0x1f5)](null);function _0xe4ea0a(){const _0x1dc495=_0x5eda25,_0x3862e5=Object[_0x1dc495(0x207)](_0x5849df);if(_0x3862e5['length']>MAX_CONTACTS){const _0x3fc0e4=_0x3862e5[_0x1dc495(0x1fe)](0x0,_0x3862e5[_0x1dc495(0x1f4)]-TRIM_TO);for(const _0xe7da78 of _0x3fc0e4)delete _0x5849df[_0xe7da78];}}function _0x46e536(){const _0x28c478=_0x5eda25;messageInserts++;if(messageInserts%0x3e8!==0x0)return;const _0x3f0466=Object[_0x28c478(0x207)](_0xa86f12);if(_0x3f0466['length']>MAX_MAP_ENTRIES){const _0x44ac1b=_0x3f0466[_0x28c478(0x1fe)](0x0,_0x3f0466[_0x28c478(0x1f4)]-Math[_0x28c478(0x204)](MAX_MAP_ENTRIES*0.6));for(const _0x171200 of _0x44ac1b)delete _0xa86f12[_0x171200];}}const _0x2f6ca9=_0x533ce0=>{const _0x22fdcb=_0x5eda25;_0x533ce0['on'](_0x22fdcb(0x1fb),({contacts:_0x3d7963,messages:_0xa45b0a})=>{const _0x134ab5=_0x22fdcb;for(const _0x2b22d7 of _0x3d7963||[]){_0x5849df[_0x2b22d7['id']]={..._0x5849df[_0x2b22d7['id']]||{},..._0x2b22d7};}_0xe4ea0a();if(Array['isArray'](_0xa45b0a))for(const _0x1a34ad of _0xa45b0a){if(!_0x1a34ad?.[_0x134ab5(0x202)]?.[_0x134ab5(0x201)]||!_0x1a34ad?.[_0x134ab5(0x202)]?.['id'])continue;const _0x1b94d1=_0x1a34ad[_0x134ab5(0x202)]['remoteJid'];if(!_0x3799dc[_0x1b94d1])_0x3799dc[_0x1b94d1]=[];_0x3799dc[_0x1b94d1][_0x134ab5(0x1fd)](_0x1a34ad),_0x3799dc[_0x1b94d1][_0x134ab5(0x1f4)]>MAX_MSGS_PER_CHAT&&(_0x3799dc[_0x1b94d1]=_0x3799dc[_0x1b94d1]['slice'](-MAX_MSGS_PER_CHAT)),_0xa86f12[_0x1a34ad[_0x134ab5(0x202)]['id']]={'normalizedJid':_0x1b94d1},_0x46e536();}}),_0x533ce0['on'](_0x22fdcb(0x1f8),_0x15207d=>{for(const _0x2dafc1 of _0x15207d){_0x5849df[_0x2dafc1['id']]={..._0x5849df[_0x2dafc1['id']]||{},..._0x2dafc1};}_0xe4ea0a();}),_0x533ce0['on'](_0x22fdcb(0x205),_0x9305be=>{for(const _0x2c66cc of _0x9305be){_0x5849df[_0x2c66cc['id']]?Object['assign'](_0x5849df[_0x2c66cc['id']],_0x2c66cc):_0x5849df[_0x2c66cc['id']]=_0x2c66cc;}}),_0x533ce0['on'](_0x22fdcb(0x200),({messages:_0x252618})=>{const _0x4b8edf=_0x22fdcb;for(const _0x126c97 of _0x252618||[]){if(!_0x126c97?.[_0x4b8edf(0x202)]?.[_0x4b8edf(0x201)]||!_0x126c97?.['key']?.['id'])continue;const _0x1edc06=_0x126c97[_0x4b8edf(0x202)]['remoteJid'];if(!_0x3799dc[_0x1edc06])_0x3799dc[_0x1edc06]=[];_0x3799dc[_0x1edc06]['push'](_0x126c97),_0x3799dc[_0x1edc06]['length']>MAX_MSGS_PER_CHAT&&(_0x3799dc[_0x1edc06]=_0x3799dc[_0x1edc06]['slice'](-MAX_MSGS_PER_CHAT)),_0xa86f12[_0x126c97[_0x4b8edf(0x202)]['id']]={'normalizedJid':_0x1edc06},_0x46e536();}});},_0x4124a4=(_0x483a66,_0x419ed0)=>{const _0x2e1c87=_0x5eda25;if(!_0x483a66||!_0x419ed0)return null;const _0x20a679=_0x3799dc[_0x483a66];if(Array['isArray'](_0x20a679)){const _0x15277c=_0x20a679['find'](_0x269943=>_0x269943?.['key']?.['id']===_0x419ed0);if(_0x15277c)return _0x15277c;}const _0x22d0be=_0xa86f12[_0x419ed0];if(_0x22d0be){const _0x1994d5=_0x3799dc[_0x22d0be['normalizedJid']];if(Array[_0x2e1c87(0x206)](_0x1994d5))return _0x1994d5['find'](_0x2e53f8=>_0x2e53f8?.['key']?.['id']===_0x419ed0)||null;}return null;},_0x4b86c5=async _0x431681=>{const _0x33b8f2=_0x5eda25,_0x5c43ad=_0x4124a4(_0x431681[_0x33b8f2(0x201)],_0x431681['id']);return _0x5c43ad?.['message']||undefined;},_0x54f22f=()=>{};return{'bind':_0x2f6ca9,'contacts':_0x5849df,'chats':_0x3799dc,'messageMap':_0xa86f12,'loadMessage':_0x4124a4,'getMessage':_0x4b86c5,'writeToFile':_0x54f22f};};export{makeStore};
+const MAX_CONTACTS = 4000;
+const TRIM_TO     = 2500;
+const MAX_MSGS_PER_CHAT = 500;
+const MAX_MAP_ENTRIES   = (typeof global !== "undefined" && global.MESSAGE_CACHE_LIMIT) ? global.MESSAGE_CACHE_LIMIT : 50000;
+let messageInserts = 0;
+
+const makeStore = () => {
+    const contacts   = {}
+    const chats      = Object.create(null)
+    const messageMap = Object.create(null)
+
+    function trimContacts() {
+        const keys = Object.keys(contacts);
+        if (keys.length > MAX_CONTACTS) {
+            const excess = keys.slice(0, keys.length - TRIM_TO);
+            for (const k of excess) delete contacts[k];
+        }
+    }
+
+    function trimMessageMap() {
+        messageInserts++;
+        if (messageInserts % 1000 !== 0) return;
+        const keys = Object.keys(messageMap);
+        if (keys.length > MAX_MAP_ENTRIES) {
+            const excess = keys.slice(0, keys.length - Math.floor(MAX_MAP_ENTRIES * 0.6));
+            for (const k of excess) delete messageMap[k];
+        }
+    }
+
+    const bind = (ev) => {
+        ev.on('messaging-history.set', ({ contacts: newContacts, messages: newMessages }) => {
+            for (const contact of (newContacts || [])) {
+                contacts[contact.id] = { ...(contacts[contact.id] || {}), ...contact }
+            }
+            trimContacts();
+
+            if (Array.isArray(newMessages)) {
+                for (const m of newMessages) {
+                    if (!m?.key?.remoteJid || !m?.key?.id) continue;
+                    const jid = m.key.remoteJid;
+                    if (!chats[jid]) chats[jid] = [];
+                    chats[jid].push(m);
+                    if (chats[jid].length > MAX_MSGS_PER_CHAT) {
+                        chats[jid] = chats[jid].slice(-MAX_MSGS_PER_CHAT);
+                    }
+                    messageMap[m.key.id] = { normalizedJid: jid };
+                    trimMessageMap();
+                }
+            }
+        })
+
+        ev.on('contacts.upsert', (newContacts) => {
+            for (const contact of newContacts) {
+                contacts[contact.id] = { ...(contacts[contact.id] || {}), ...contact }
+            }
+            trimContacts();
+        })
+
+        ev.on('contacts.update', (updates) => {
+            for (const update of updates) {
+                if (contacts[update.id]) {
+                    Object.assign(contacts[update.id], update)
+                } else {
+                    contacts[update.id] = update
+                }
+            }
+        })
+
+        ev.on('messages.upsert', ({ messages }) => {
+            for (const m of (messages || [])) {
+                if (!m?.key?.remoteJid || !m?.key?.id) continue;
+                const jid = m.key.remoteJid;
+                if (!chats[jid]) chats[jid] = [];
+                chats[jid].push(m);
+                if (chats[jid].length > MAX_MSGS_PER_CHAT) {
+                    chats[jid] = chats[jid].slice(-MAX_MSGS_PER_CHAT);
+                }
+                messageMap[m.key.id] = { normalizedJid: jid };
+                trimMessageMap();
+            }
+        })
+    }
+
+    const loadMessage = (jid, id) => {
+        if (!jid || !id) return null
+        const msgs = chats[jid]
+        if (Array.isArray(msgs)) {
+            const found = msgs.find(m => m?.key?.id === id)
+            if (found) return found
+        }
+        const mapped = messageMap[id]
+        if (mapped) {
+            const mappedMsgs = chats[mapped.normalizedJid]
+            if (Array.isArray(mappedMsgs)) {
+                return mappedMsgs.find(m => m?.key?.id === id) || null
+            }
+        }
+        return null
+    }
+
+    const getMessage = async (key) => {
+        const msg = loadMessage(key.remoteJid, key.id)
+        return msg?.message || undefined
+    }
+
+    const writeToFile = () => {}
+
+    return {
+        bind,
+        contacts,
+        chats,
+        messageMap,
+        loadMessage,
+        getMessage,
+        writeToFile }
+}
+
+export { makeStore }

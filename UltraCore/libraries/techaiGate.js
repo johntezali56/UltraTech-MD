@@ -1,1 +1,11 @@
-(function(_0x1d8d79,_0xd4b414){var _0x17cb4b=a0_0x1e3c,_0x5058a5=_0x1d8d79();while(!![]){try{var _0x38bb1c=-parseInt(_0x17cb4b(0x1d5))/0x1*(parseInt(_0x17cb4b(0x1d1))/0x2)+-parseInt(_0x17cb4b(0x1da))/0x3*(-parseInt(_0x17cb4b(0x1d7))/0x4)+-parseInt(_0x17cb4b(0x1df))/0x5*(parseInt(_0x17cb4b(0x1db))/0x6)+-parseInt(_0x17cb4b(0x1de))/0x7+parseInt(_0x17cb4b(0x1dd))/0x8+parseInt(_0x17cb4b(0x1d6))/0x9*(parseInt(_0x17cb4b(0x1d9))/0xa)+parseInt(_0x17cb4b(0x1d8))/0xb;if(_0x38bb1c===_0xd4b414)break;else _0x5058a5['push'](_0x5058a5['shift']());}catch(_0x36bd95){_0x5058a5['push'](_0x5058a5['shift']());}}}(a0_0x4c42,0x75629));function a0_0x1e3c(_0x9266a5,_0xb07bf4){_0x9266a5=_0x9266a5-0x1d1;var _0x4c4205=a0_0x4c42();var _0x1e3cdb=_0x4c4205[_0x9266a5];return _0x1e3cdb;}export function isTechAIEnabled(_0xfbc32a){var _0x744190=a0_0x1e3c;if(!_0xfbc32a||typeof _0xfbc32a!==_0x744190(0x1dc))return!![];if(_0xfbc32a[_0x744190(0x1d3)]===![]||_0xfbc32a['techai']===_0x744190(0x1d4))return![];if(_0xfbc32a[_0x744190(0x1d3)]===!![]||_0xfbc32a['techai']===_0x744190(0x1e0))return!![];if(_0xfbc32a['ultratechagent']===![]||_0xfbc32a[_0x744190(0x1d2)]==='false')return![];return!![];}function a0_0x4c42(){var _0x428163=['4245576rUsbAp','641319IAGZnY','13255IowQIe','true','968kaKEWO','ultratechagent','techai','false','921XfCIuL','9351kssNwF','116344nTBOBl','7278788ivKHRB','570VJtcOE','6eJAtEv','660jHuzbH','object'];a0_0x4c42=function(){return _0x428163;};return a0_0x4c42();}
+/**
+ * Mirrors the TechAI enablement rules used by the main message router.
+ * The legacy ultratechagent key is accepted only when techai is unset.
+ */
+export function isTechAIEnabled(settings) {
+  if (!settings || typeof settings !== 'object') return false;
+  if (settings.techai === true || settings.techai === 'true') return true;
+  return settings.techai == null && (
+    settings.ultratechagent === true || settings.ultratechagent === 'true'
+  );
+}

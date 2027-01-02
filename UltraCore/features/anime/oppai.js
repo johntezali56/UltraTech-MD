@@ -1,1 +1,25 @@
-const a0_0x7935ff=a0_0x4949;(function(_0x4f0a00,_0x5b76bd){const _0x53f150=a0_0x4949,_0x4a72ca=_0x4f0a00();while(!![]){try{const _0x57bab2=-parseInt(_0x53f150(0x7a))/0x1+parseInt(_0x53f150(0x74))/0x2+parseInt(_0x53f150(0x6e))/0x3+-parseInt(_0x53f150(0x79))/0x4*(parseInt(_0x53f150(0x6f))/0x5)+parseInt(_0x53f150(0x75))/0x6+-parseInt(_0x53f150(0x70))/0x7*(-parseInt(_0x53f150(0x6b))/0x8)+-parseInt(_0x53f150(0x78))/0x9;if(_0x57bab2===_0x5b76bd)break;else _0x4a72ca['push'](_0x4a72ca['shift']());}catch(_0x1be113){_0x4a72ca['push'](_0x4a72ca['shift']());}}}(a0_0x5c57,0xbae67));import{getAnime}from'../../libraries/ultratechApi.js';function a0_0x5c57(){const _0x25e4a9=['animefan','1296658BQZzHp','3317976ZcuBvM','sendMessage','oppai','11128167zKPtOp','1009252vVSiUX','32704ohWWSz','8fHYVOT','chat','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Try\x20again\x20later!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','253116CLCitd','5KjzNTu','7009282xBLgjo','reactKey','animedance'];a0_0x5c57=function(){return _0x25e4a9;};return a0_0x5c57();}function a0_0x4949(_0x16dcdd,_0x2a9836){_0x16dcdd=_0x16dcdd-0x6b;const _0x5c57f2=a0_0x5c57();let _0x494969=_0x5c57f2[_0x16dcdd];return _0x494969;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x7935ff(0x77),'aliases':[a0_0x7935ff(0x72),a0_0x7935ff(0x73)],'description':'Get\x20a\x20random\x20oppai\x20anime\x20image','run':async _0x4fee77=>{const _0x29a1ad=a0_0x7935ff,{client:_0x5a89c1,m:_0x149c64}=_0x4fee77;try{await _0x5a89c1[_0x29a1ad(0x76)](_0x149c64['chat'],{'react':{'text':'⌛','key':_0x149c64[_0x29a1ad(0x71)]}});const _0x295bc6=await getAnime('oppai');await _0x5a89c1['sendMessage'](_0x149c64['chat'],{'react':{'text':'✅','key':_0x149c64[_0x29a1ad(0x71)]}}),await _0x5a89c1['sendMessage'](_0x149c64[_0x29a1ad(0x6c)],{'image':{'url':_0x295bc6},'caption':'╭─❏\x20「\x20Aɴɪᴍᴇ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x79fa19){await _0x5a89c1['sendMessage'](_0x149c64['chat'],{'react':{'text':'❌','key':_0x149c64[_0x29a1ad(0x71)]}}),await sendInteractive(_0x5a89c1,_0x149c64,_0x29a1ad(0x6d));}}};
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'oppai',
+    aliases: ['animedance', 'animefan'],
+    description: 'Get a random oppai anime image',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('oppai');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Aɴɪᴍᴇ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Try again later!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

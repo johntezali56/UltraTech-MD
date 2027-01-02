@@ -1,1 +1,33 @@
-const a0_0x15bb7b=a0_0x56f4;(function(_0x31a5dc,_0x4d8687){const _0x1d7cab=a0_0x56f4,_0x394eab=_0x31a5dc();while(!![]){try{const _0x5cac73=parseInt(_0x1d7cab(0x1ee))/0x1+-parseInt(_0x1d7cab(0x1ec))/0x2*(parseInt(_0x1d7cab(0x1f3))/0x3)+-parseInt(_0x1d7cab(0x1ef))/0x4*(parseInt(_0x1d7cab(0x1f0))/0x5)+-parseInt(_0x1d7cab(0x1f7))/0x6*(parseInt(_0x1d7cab(0x1e7))/0x7)+-parseInt(_0x1d7cab(0x1e9))/0x8*(-parseInt(_0x1d7cab(0x1f2))/0x9)+-parseInt(_0x1d7cab(0x1fb))/0xa*(-parseInt(_0x1d7cab(0x1eb))/0xb)+parseInt(_0x1d7cab(0x1ea))/0xc;if(_0x5cac73===_0x4d8687)break;else _0x394eab['push'](_0x394eab['shift']());}catch(_0x3905bb){_0x394eab['push'](_0x394eab['shift']());}}}(a0_0x102f,0x8ba3f));function a0_0x56f4(_0xf701a,_0x4221f8){_0xf701a=_0xf701a-0x1e7;const _0x102f8c=a0_0x102f();let _0x56f4c1=_0x102f8c[_0xf701a];return _0x56f4c1;}function a0_0x102f(){const _0x4ca19c=['message','190034NLRXVN','2115172TKYziv','10fKCAgF','chat','899397rUhLJd','117gdoTtJ','sendMessage','Mini-app\x20could\x20not\x20render\x20on\x20this\x20client.','sock','21090dfLWVm','catch','error','pairs','90JvjsAQ','119XSnugI','Play\x20a\x20card\x20matching\x20mini-app','32MUkdKD','11032812vdatxt','1109251ozrjPg','37304FamaAd'];a0_0x102f=function(){return _0x4ca19c;};return a0_0x102f();}const HTML_APP='<html><head><meta\x20name=\x22viewport\x22\x20content=\x22width=device-width,initial-scale=1\x22><style>\x0abody{margin:0;padding:12px;background:transparent;font-family:sans-serif;overflow:hidden}\x0a.card{max-width:300px;margin:auto;padding:12px;border-radius:16px;background:#0b1224;color:#e8f6ff;text-align:center}\x0ah1{font-size:15px;color:#23f7ff;margin:0\x200\x204px}#s{font-size:12px;margin-bottom:8px}\x0a#g{display:grid;gap:4px;touch-action:none}\x0a#g\x20div{aspect-ratio:1;border-radius:5px;background:#16233f;display:flex;align-items:center;justify-content:center;font-weight:700}\x0abutton{margin:8px\x203px\x200;padding:8px\x2014px;border:0;border-radius:16px;background:#16233f;color:#bfefff}\x0a</style></head><body><div\x20class=\x22card\x22><h1>MEMORY\x20MATCH</h1><div\x20id=\x22s\x22></div><div\x20id=\x22g\x22></div><div\x20id=\x22b\x22></div></div>\x0a<script>(function(){\x0avar\x20G=document.getElementById(\x27g\x27),S=document.getElementById(\x27s\x27),B=document.getElementById(\x27b\x27),c=[];\x0afunction\x20grid(w,n,tap){G.style.gridTemplateColumns=\x27repeat(\x27+w+\x27,1fr)\x27;G.innerHTML=\x27\x27;c=[];for(var\x20i=0;i<n;i++){var\x20d=document.createElement(\x27div\x27);d.onclick=tap.bind(null,i);G.appendChild(d);c.push(d)}}\x0afunction\x20btn(t,f){var\x20x=document.createElement(\x27button\x27);x.textContent=t;x.onclick=f;B.appendChild(x)}\x0a\x0avar\x20v,open,done,moves,lock,run=0;\x0afunction\x20draw(){c.forEach(function(d,i){var\x20up=done[i]||open.indexOf(i)>=0;d.textContent=up?v[i]:\x27?\x27});S.textContent=done.filter(Boolean).length===16?\x27Solved\x20in\x20\x27+moves+\x27\x20moves\x27:\x27Moves\x20\x27+moves}\x0afunction\x20tap(i){if(lock||done[i]||open.indexOf(i)>=0)return;open.push(i);if(open.length===2){moves++;var\x20a=open[0],b=open[1];if(v[a]===v[b]){done[a]=done[b]=true;open=[]}else{lock=true;var\x20r=run;setTimeout(function(){if(r!==run)return;open=[];lock=false;draw()},700)}}draw()}\x0afunction\x20start(){run++;v=\x27AABBCCDDEEFFGGHH\x27.split(\x27\x27).sort(function(){return\x20Math.random()-.5});open=[];done=[];moves=0;lock=false;draw()}\x0agrid(4,16,tap);btn(\x27New\x27,start);start();\x0a})();</script></body></html>';export default{'name':a0_0x15bb7b(0x1fa),'description':a0_0x15bb7b(0x1e8),'run':async({client:_0x55c216,m:_0x39fe3b})=>{const _0x288c99=a0_0x15bb7b;try{const {sendHtmlView:_0x289bce}=await import('../../libraries/WABuilder.js');await _0x289bce(_0x55c216[_0x288c99(0x1f6)]||_0x55c216,_0x39fe3b[_0x288c99(0x1f1)],HTML_APP,{'quoted':_0x39fe3b});}catch(_0x5603e0){console[_0x288c99(0x1f9)]('MEMORY\x20MATCH\x20failed:\x20'+_0x5603e0[_0x288c99(0x1ed)]),await _0x55c216[_0x288c99(0x1f4)](_0x39fe3b[_0x288c99(0x1f1)],{'text':_0x288c99(0x1f5)})[_0x288c99(0x1f8)](()=>{});}}};
+const HTML_APP = `<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+body{margin:0;padding:12px;background:transparent;font-family:sans-serif;overflow:hidden}
+.card{max-width:300px;margin:auto;padding:12px;border-radius:16px;background:#0b1224;color:#e8f6ff;text-align:center}
+h1{font-size:15px;color:#23f7ff;margin:0 0 4px}#s{font-size:12px;margin-bottom:8px}
+#g{display:grid;gap:4px;touch-action:none}
+#g div{aspect-ratio:1;border-radius:5px;background:#16233f;display:flex;align-items:center;justify-content:center;font-weight:700}
+button{margin:8px 3px 0;padding:8px 14px;border:0;border-radius:16px;background:#16233f;color:#bfefff}
+</style></head><body><div class="card"><h1>MEMORY MATCH</h1><div id="s"></div><div id="g"></div><div id="b"></div></div>
+<script>(function(){
+var G=document.getElementById('g'),S=document.getElementById('s'),B=document.getElementById('b'),c=[];
+function grid(w,n,tap){G.style.gridTemplateColumns='repeat('+w+',1fr)';G.innerHTML='';c=[];for(var i=0;i<n;i++){var d=document.createElement('div');d.onclick=tap.bind(null,i);G.appendChild(d);c.push(d)}}
+function btn(t,f){var x=document.createElement('button');x.textContent=t;x.onclick=f;B.appendChild(x)}
+
+var v,open,done,moves,lock,run=0;
+function draw(){c.forEach(function(d,i){var up=done[i]||open.indexOf(i)>=0;d.textContent=up?v[i]:'?'});S.textContent=done.filter(Boolean).length===16?'Solved in '+moves+' moves':'Moves '+moves}
+function tap(i){if(lock||done[i]||open.indexOf(i)>=0)return;open.push(i);if(open.length===2){moves++;var a=open[0],b=open[1];if(v[a]===v[b]){done[a]=done[b]=true;open=[]}else{lock=true;var r=run;setTimeout(function(){if(r!==run)return;open=[];lock=false;draw()},700)}}draw()}
+function start(){run++;v='AABBCCDDEEFFGGHH'.split('').sort(function(){return Math.random()-.5});open=[];done=[];moves=0;lock=false;draw()}
+grid(4,16,tap);btn('New',start);start();
+})();</script></body></html>`;
+
+export default {
+  name: 'pairs',
+  description: 'Play a card matching mini-app',
+  run: async ({ client, m }) => {
+    try {
+      const { sendHtmlView } = await import('../../libraries/WABuilder.js');
+      await sendHtmlView(client.sock || client, m.chat, HTML_APP, { quoted: m });
+    } catch (error) {
+      console.error(`MEMORY MATCH failed: ${error.message}`);
+      await client.sendMessage(m.chat, { text: 'Mini-app could not render on this client.' }).catch(() => {});
+    }
+  }
+};

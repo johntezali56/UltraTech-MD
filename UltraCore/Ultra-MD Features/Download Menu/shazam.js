@@ -1,1 +1,58 @@
-function a0_0x4382(){const _0x56bbdb=['19112856WlGoHC','catch','download','╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Title:\x20','╭─❏\x20「\x20SHAZAM\x20ERROR」\x0a│\x20Music\x20recognition\x20failed.\x20Your\x20audio\x20is\x20garbage.\x0a│\x20','╭─❏\x20「\x20SHAZAM\x20」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','identify-ap-southeast-1.acrcloud.com','join','quoted','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','code','26afd4eec96b0f5e5ab16a7e6e05ab37','3xtMkYX','4jeKzYn','╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Quote\x20an\x20audio/video\x20message,\x20you\x20deaf\x20imbecile.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4085176QzcCai','chat','270NBwpIa','name','╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Artists:\x20','╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Song\x20not\x20recognized.\x0a│\x20Your\x20audio\x20is\x20as\x20indecipherable\x20as\x20your\x20life\x20choices.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Music\x20recognition\x20error:','13527xAOUuu','music','105654GjlWxS','90hPBGDa','5297677BhYmOF','171160jExgHa','620752bYDyvH','message','sendMessage','map','wXOZIqdMNZmaHJP1YDWVyeQLg579uK2CfY6hWMN8','385QBsZeL','╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Release:\x20','reactKey'];a0_0x4382=function(){return _0x56bbdb;};return a0_0x4382();}function a0_0x128f(_0xe66a39,_0x47ed66){_0xe66a39=_0xe66a39-0x101;const _0x438278=a0_0x4382();let _0x128f12=_0x438278[_0xe66a39];return _0x128f12;}(function(_0xaa01e8,_0x1efd1c){const _0x594e42=a0_0x128f,_0x5486f6=_0xaa01e8();while(!![]){try{const _0x50206f=parseInt(_0x594e42(0x113))/0x1*(parseInt(_0x594e42(0x122))/0x2)+parseInt(_0x594e42(0x112))/0x3*(-parseInt(_0x594e42(0x115))/0x4)+parseInt(_0x594e42(0x11f))/0x5*(-parseInt(_0x594e42(0x11e))/0x6)+parseInt(_0x594e42(0x103))/0x7*(-parseInt(_0x594e42(0x121))/0x8)+parseInt(_0x594e42(0x11c))/0x9*(-parseInt(_0x594e42(0x117))/0xa)+parseInt(_0x594e42(0x120))/0xb+parseInt(_0x594e42(0x106))/0xc;if(_0x50206f===_0x1efd1c)break;else _0x5486f6['push'](_0x5486f6['shift']());}catch(_0x274356){_0x5486f6['push'](_0x5486f6['shift']());}}}(a0_0x4382,0xb99df));import a0_0x466881 from'acrcloud';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x488c22=>{const _0x51063d=a0_0x128f,{client:_0x7e50c5,m:_0x222f04}=_0x488c22;await _0x7e50c5[_0x51063d(0x124)](_0x222f04[_0x51063d(0x116)],{'react':{'text':'⌛','key':_0x222f04['reactKey']}});try{const _0x4d5ce4=new a0_0x466881({'host':_0x51063d(0x10c),'access_key':_0x51063d(0x111),'access_secret':_0x51063d(0x102)});await _0x7e50c5[_0x51063d(0x124)](_0x222f04[_0x51063d(0x116)],{'react':{'text':'⌛','key':_0x222f04[_0x51063d(0x105)]}});if(!_0x222f04['quoted'])return await _0x7e50c5['sendMessage'](_0x222f04[_0x51063d(0x116)],{'react':{'text':'❌','key':_0x222f04['reactKey']}})[_0x51063d(0x107)](()=>{}),sendInteractive(_0x7e50c5,_0x222f04,_0x51063d(0x114));const _0x1d5b2d=_0x222f04[_0x51063d(0x10e)]?_0x222f04[_0x51063d(0x10e)]:_0x222f04,_0x4f531c=await _0x1d5b2d[_0x51063d(0x108)](),{status:_0xfb8cba,metadata:_0x3d482d}=await _0x4d5ce4['identify'](_0x4f531c);if(_0xfb8cba[_0x51063d(0x110)]!==0x0)return await _0x7e50c5[_0x51063d(0x124)](_0x222f04[_0x51063d(0x116)],{'react':{'text':'❌','key':_0x222f04[_0x51063d(0x105)]}}),sendInteractive(_0x7e50c5,_0x222f04,_0x51063d(0x11a));const {title:_0x55ea40,artists:_0x17fb87,album:_0x231cc5,genres:_0x3d63a8,release_date:_0x6694ca}=_0x3d482d[_0x51063d(0x11d)][0x0];let _0x353306='╭─❏\x20「\x20SHAZAM」\x0a';_0x353306+=_0x51063d(0x109)+_0x55ea40+'\x0a';if(_0x17fb87)_0x353306+=_0x51063d(0x119)+_0x17fb87[_0x51063d(0x101)](_0x64c3cb=>_0x64c3cb[_0x51063d(0x118)])[_0x51063d(0x10d)](',\x20')+'\x0a';if(_0x231cc5)_0x353306+='╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Album:\x20'+_0x231cc5[_0x51063d(0x118)]+'\x0a';if(_0x3d63a8)_0x353306+='╭─❏\x20「\x20SHAZAM\x20」\x0a│\x20Genres:\x20'+_0x3d63a8[_0x51063d(0x101)](_0x2a6a4d=>_0x2a6a4d[_0x51063d(0x118)])['join'](',\x20')+'\x0a';if(_0x6694ca)_0x353306+=_0x51063d(0x104)+_0x6694ca+'\x0a';_0x353306+=_0x51063d(0x10b),await _0x7e50c5['sendMessage'](_0x222f04['chat'],{'react':{'text':'✅','key':_0x222f04['reactKey']}}),await sendInteractive(_0x7e50c5,_0x222f04,_0x353306);}catch(_0x366b2a){console['error'](_0x51063d(0x11b),_0x366b2a),await _0x7e50c5[_0x51063d(0x124)](_0x222f04[_0x51063d(0x116)],{'react':{'text':'❌','key':_0x222f04[_0x51063d(0x105)]}}),await sendInteractive(_0x7e50c5,_0x222f04,_0x51063d(0x10a)+_0x366b2a[_0x51063d(0x123)]+_0x51063d(0x10f));}};
+import acrcloud from 'acrcloud';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+        const acr = new acrcloud({
+            host: 'identify-ap-southeast-1.acrcloud.com',
+            access_key: '26afd4eec96b0f5e5ab16a7e6e05ab37',
+            access_secret: 'wXOZIqdMNZmaHJP1YDWVyeQLg579uK2CfY6hWMN8'
+        });
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.quoted) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 SHAZAM 」
+│ Quote an audio/video message, you deaf imbecile.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const p = m.quoted ? m.quoted : m;
+        const buffer = await p.download();
+
+        const { status, metadata } = await acr.identify(buffer);
+        if (status.code !== 0) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 SHAZAM 」
+│ Song not recognized.\n│ Your audio is as indecipherable as your life choices.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const { title, artists, album, genres, release_date } = metadata.music[0];
+        let txt = `╭─❏ 「 SHAZAM」
+`;
+        txt += `╭─❏ 「 SHAZAM 」
+│ Title: ${title}\n`;
+        if (artists) txt += `╭─❏ 「 SHAZAM 」
+│ Artists: ${artists.map(v => v.name).join(', ')}\n`;
+        if (album) txt += `╭─❏ 「 SHAZAM 」
+│ Album: ${album.name}\n`;
+        if (genres) txt += `╭─❏ 「 SHAZAM 」
+│ Genres: ${genres.map(v => v.name).join(', ')}\n`;
+        if (release_date) txt += `╭─❏ 「 SHAZAM 」
+│ Release: ${release_date}\n`;
+        txt += `╭─❏ 「 SHAZAM 」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await sendInteractive(client, m, txt);
+
+    } catch (error) {
+        console.error('Music recognition error:', error);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 SHAZAM ERROR」
+│ Music recognition failed. Your audio is garbage.\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

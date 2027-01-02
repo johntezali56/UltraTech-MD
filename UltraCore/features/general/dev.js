@@ -1,1 +1,92 @@
-function a0_0x3079(){const _0x2068c5=['relayMessage','owner','𝐌𝐨𝐫𝐞\x20𝐎𝐰𝐧𝐞𝐫𝐈𝐧𝐟𝐨','34880664oXLcNB','\x0a*◦\x20💻\x20Repo\x20\x20:*\x20\x20johntezali56/UltraTech-MD\x0a*◦\x20⚡\x20Status\x20\x20:*\x20\x20_Owner_\x0a*◦\x20Country\x20\x20:*\x20\x20Kenya\x0a','booking_confirmation','stringify','\x0a*◦\x20📞\x20Number\x20\x20:*\x20\x20+','BEGIN:VCARD\x0aVERSION:3.0\x0aFN:','creator','*乂\x20\x20𝗢\x20𝗪\x20𝗡\x20𝗘\x20𝗥\x20\x20\x20\x20\x20◦\x20\x20\x20\x20\x20𝗜\x20𝗡\x20𝗙\x20𝗢*\x0a✧\x20Tag\x20:\x20\x0a\x20\x20\x20\x20\x20\x20◦\x20@','々\x20\x20\x20P\x20R\x20O\x20F\x20I\x20L\x20E\x20\x20\x20\x20\x20◦\x20\x20\x20\x20\x20I\x20N\x20F\x20O\x20\x20\x20々','\x0a│\x20📞\x20Contact:\x20+','413UAHolv','╭─❏\x20「\x20OWNER\x20INFO」\x0a│\x20👤\x20Name:\x20','105162tonvBi','Kenya','\x0a│\x20🔗\x20Repo:\x20','ownerinfo','\x0aEND:VCARD','2026-06-10T10:47:10.967Z','\x20|\x20UltraTech-MD','3125800vDwISs','READ\x20MORE','𝐈𝐧𝐟𝐨','contact','4554480OAVuMw','catch','*◦\x20👤\x20Name\x20\x20:*\x20\x20','\x0aORG:','💻\x20𝐆𝐢𝐭𝐇𝐮𝐛','Shows\x20owner\x20info\x20with\x20interactive\x20contact\x20card','reactKey','default','695105XRXGWw','sendMessage','ownerNumber','https://github.com/johntezali56/UltraTech-MD','421209cLgHSB','O\x20W\x20N\x20E\x20R\x20\x20\x20\x20\x20◦\x20\x20\x20\x20\x20C\x20O\x20U\x20N\x20T\x20R\x20Y','@s.whatsapp.net','chat','cta_url','2405242JHGqXI'];a0_0x3079=function(){return _0x2068c5;};return a0_0x3079();}const a0_0x56faa3=a0_0x4612;(function(_0x35bb81,_0x369292){const _0x4185c6=a0_0x4612,_0x4c991d=_0x35bb81();while(!![]){try{const _0x2ce4cd=parseInt(_0x4185c6(0x123))/0x1+-parseInt(_0x4185c6(0x100))/0x2+-parseInt(_0x4185c6(0xfb))/0x3+-parseInt(_0x4185c6(0x11b))/0x4+-parseInt(_0x4185c6(0x117))/0x5+-parseInt(_0x4185c6(0x110))/0x6*(parseInt(_0x4185c6(0x10e))/0x7)+parseInt(_0x4185c6(0x104))/0x8;if(_0x2ce4cd===_0x369292)break;else _0x4c991d['push'](_0x4c991d['shift']());}catch(_0x2250bd){_0x4c991d['push'](_0x4c991d['shift']());}}}(a0_0x3079,0xdf373));import{sendInteractive}from'../../libraries/sendInteractive.js';import{config}from'../../configuration/settings.js';function a0_0x4612(_0x5ee461,_0x4c78b0){_0x5ee461=_0x5ee461-0xf8;const _0x3079bd=a0_0x3079();let _0x461248=_0x3079bd[_0x5ee461];return _0x461248;}export default{'name':a0_0x56faa3(0x113),'aliases':[a0_0x56faa3(0x11a),a0_0x56faa3(0x102),a0_0x56faa3(0x10a),'devcontact'],'description':a0_0x56faa3(0x120),'run':async _0x42450d=>{const _0x1008f7=a0_0x56faa3,{client:_0x1ce603,m:_0x32f25d}=_0x42450d;_0x1ce603[_0x1008f7(0xf8)](_0x32f25d[_0x1008f7(0xfe)],{'react':{'text':'⌛','key':_0x32f25d[_0x1008f7(0x121)]}})[_0x1008f7(0x11c)](()=>{});const _0x4a6836=config[_0x1008f7(0xf9)],_0x275fc5=config['ownerName']+_0x1008f7(0x116),_0x3c0b7e='UltraTech-MD\x20Bot',_0x4eb9ce=_0x1008f7(0xfa),_0x532489='https://wa.me/'+_0x4a6836;try{await _0x1ce603[_0x1008f7(0x101)](_0x32f25d[_0x1008f7(0xfe)],{'interactiveMessage':{'header':{'title':'𝗢\x20𝗪\x20𝗡\x20𝗘\x20𝗥\x20\x20\x20◦\x20\x20\x20𝗗\x20𝗘\x20𝗧\x20𝗔\x20𝗜\x20𝗟\x20𝗦','hasMediaAttachment':![]},'body':{'text':_0x1008f7(0x10b)+_0x4a6836+'\x20🇰🇪\x0a\x0a✧\x20Rules\x20:\x20\x0a\x20\x20\x20\x20\x20\x20◦\x20_Don\x27t\x20call\x20owner\x27s\x20number_\x0a\x20\x20\x20\x20\x20\x20◦\x20_Don\x27t\x20talk\x20shit_\x0a\x20\x20\x20\x20\x20\x20◦\x20_Don\x27t\x20spam_'},'footer':{'text':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},'nativeFlowMessage':{'buttons':[{'name':_0x1008f7(0x106),'buttonParamsJson':JSON[_0x1008f7(0x107)]({'icon':_0x1008f7(0x122),'start_datetime':'2026-06-10T10:37:10.967Z','end_datetime':_0x1008f7(0x115),'location':_0x1008f7(0x111),'booking_url':_0x4eb9ce,'phone_number':'+'+_0x4a6836,'booking_management_url':_0x4eb9ce,'description':_0x1008f7(0x11d)+config['ownerName']+_0x1008f7(0x108)+_0x4a6836+_0x1008f7(0x105),'display_text':_0x1008f7(0x103),'display_content':{'display_language':'en','display_meeting_type':_0x1008f7(0x119),'display_bottom_sheet_header':_0x1008f7(0x10c),'display_add_to_calendar_cta_text':'GITHUB','display_view_on_maps_cta_text':_0x1008f7(0xfc),'display_manage_booking_cta_text':_0x1008f7(0x11f),'display_manage_booking_not_supported_text':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','display_read_more':_0x1008f7(0x118)}})},{'name':_0x1008f7(0xff),'buttonParamsJson':JSON[_0x1008f7(0x107)]({'display_text':'🟩\x20𝐎𝐰𝐧𝐞𝐫\x20𝐍𝐮𝐦𝐛𝐞𝐫','url':_0x532489})}],'messageParamsJson':''},'contextInfo':{'mentionedJid':[_0x4a6836+_0x1008f7(0xfd)]}}},{});const _0x39d8c1=_0x1008f7(0x109)+_0x275fc5+_0x1008f7(0x11e)+_0x3c0b7e+';\x0aTEL;type=CELL;type=VOICE;waid='+_0x4a6836+':+'+_0x4a6836+'\x0aEND:VCARD';await _0x1ce603[_0x1008f7(0xf8)](_0x32f25d[_0x1008f7(0xfe)],{'contacts':{'displayName':_0x275fc5,'contacts':[{'vcard':_0x39d8c1}]}}),_0x1ce603[_0x1008f7(0xf8)](_0x32f25d[_0x1008f7(0xfe)],{'react':{'text':'✅','key':_0x32f25d[_0x1008f7(0x121)]}})[_0x1008f7(0x11c)](()=>{});}catch(_0x37581e){_0x1ce603[_0x1008f7(0xf8)](_0x32f25d[_0x1008f7(0xfe)],{'react':{'text':'❌','key':_0x32f25d['reactKey']}})['catch'](()=>{});const _0x510594=_0x1008f7(0x109)+_0x275fc5+_0x1008f7(0x11e)+_0x3c0b7e+';\x0aTEL;type=CELL;type=VOICE;waid='+_0x4a6836+':+'+_0x4a6836+_0x1008f7(0x114),_0xe9f2cd=_0x1008f7(0x10f)+_0x275fc5+'\x0a│\x20🏢\x20Project:\x20'+_0x3c0b7e+_0x1008f7(0x10d)+_0x4a6836+_0x1008f7(0x112)+_0x4eb9ce+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';await sendInteractive(_0x1ce603,_0x32f25d,_0xe9f2cd),await _0x1ce603['sendMessage'](_0x32f25d[_0x1008f7(0xfe)],{'contacts':{'displayName':_0x275fc5,'contacts':[{'vcard':_0x510594}]}});}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { config } from '../../configuration/settings.js';
+
+export default {
+  name: 'ownerinfo',
+  aliases: ['contact', 'owner', 'creator', 'devcontact'],
+  description: 'Shows owner info with interactive contact card',
+  run: async (context) => {
+    const { client, m } = context;
+    client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    const devPhone = config.ownerNumber;
+    const devName = `${config.ownerName} | UltraTech-MD`;
+    const devOrg = 'UltraTech-MD Bot';
+    const githubUrl = 'https://github.com/johntezali56/UltraTech-MD';
+    const waUrl = `https://wa.me/${devPhone}`;
+
+    try {
+      await client.relayMessage(m.chat, {
+        interactiveMessage: {
+          header: {
+            title: "𝗢 𝗪 𝗡 𝗘 𝗥   ◦   𝗗 𝗘 𝗧 𝗔 𝗜 𝗟 𝗦",
+            hasMediaAttachment: false
+          },
+          body: {
+            text: `*乂  𝗢 𝗪 𝗡 𝗘 𝗥     ◦     𝗜 𝗡 𝗙 𝗢*\n✧ Tag : \n      ◦ @${devPhone} 🇰🇪\n\n✧ Rules : \n      ◦ _Don't call owner's number_\n      ◦ _Don't talk shit_\n      ◦ _Don't spam_`
+          },
+          footer: {
+            text: "𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃"
+          },
+          nativeFlowMessage: {
+            buttons: [
+              {
+                name: "booking_confirmation",
+                buttonParamsJson: JSON.stringify({
+                  icon: "default",
+                  start_datetime: "2026-06-10T10:37:10.967Z",
+                  end_datetime: "2026-06-10T10:47:10.967Z",
+                  location: "Kenya",
+                  booking_url: githubUrl,
+                  phone_number: `+${devPhone}`,
+                  booking_management_url: githubUrl,
+                  description: `*◦ 👤 Name  :*  ${config.ownerName}\n*◦ 📞 Number  :*  +${devPhone}\n*◦ 💻 Repo  :*  johntezali56/UltraTech-MD\n*◦ ⚡ Status  :*  _Owner_\n*◦ Country  :*  Kenya\n`,
+                  display_text: "𝐌𝐨𝐫𝐞 𝐎𝐰𝐧𝐞𝐫𝐈𝐧𝐟𝐨",
+                  display_content: {
+                    display_language: "en",
+                    display_meeting_type: "𝐈𝐧𝐟𝐨",
+                    display_bottom_sheet_header: "々   P R O F I L E     ◦     I N F O   々",
+                    display_add_to_calendar_cta_text: "GITHUB",
+                    display_view_on_maps_cta_text: "O W N E R     ◦     C O U N T R Y",
+                    display_manage_booking_cta_text: "💻 𝐆𝐢𝐭𝐇𝐮𝐛",
+                    display_manage_booking_not_supported_text: "𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃",
+                    display_read_more: "READ MORE"
+                  }
+                })
+              },
+              {
+                name: "cta_url",
+                buttonParamsJson: JSON.stringify({
+                  display_text: "🟩 𝐎𝐰𝐧𝐞𝐫 𝐍𝐮𝐦𝐛𝐞𝐫",
+                  url: waUrl
+                })
+              }
+            ],
+            messageParamsJson: ""
+          },
+          contextInfo: {
+            mentionedJid: [
+              `${devPhone}@s.whatsapp.net`
+            ]
+          }
+        }
+      }, {});
+
+      const vcard = `BEGIN:VCARD\nVERSION:3.0\nFN:${devName}\nORG:${devOrg};\nTEL;type=CELL;type=VOICE;waid=${devPhone}:+${devPhone}\nEND:VCARD`;
+      await client.sendMessage(m.chat, {
+        contacts: {
+          displayName: devName,
+          contacts: [{ vcard }]
+        }
+      });
+
+      client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    } catch (error) {
+      client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      const vcard = `BEGIN:VCARD\nVERSION:3.0\nFN:${devName}\nORG:${devOrg};\nTEL;type=CELL;type=VOICE;waid=${devPhone}:+${devPhone}\nEND:VCARD`;
+      const fallbackText = `╭─❏ 「 OWNER INFO」\n│ 👤 Name: ${devName}\n│ 🏢 Project: ${devOrg}\n│ 📞 Contact: +${devPhone}\n│ 🔗 Repo: ${githubUrl}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+      await sendInteractive(client, m, fallbackText);
+      await client.sendMessage(m.chat, { contacts: { displayName: devName, contacts: [{ vcard }] } });
+    }
+  }
+};

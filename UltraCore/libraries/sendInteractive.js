@@ -1,1 +1,20 @@
-function a0_0x2bdd(_0x404ba8,_0x5c39df){_0x404ba8=_0x404ba8-0x100;const _0x4242de=a0_0x4242();let _0x2bdd1e=_0x4242de[_0x404ba8];return _0x2bdd1e;}(function(_0x49b081,_0x31bae6){const _0x127d67=a0_0x2bdd,_0x3c7aef=_0x49b081();while(!![]){try{const _0xefa8e1=-parseInt(_0x127d67(0x109))/0x1*(-parseInt(_0x127d67(0x106))/0x2)+-parseInt(_0x127d67(0x103))/0x3+-parseInt(_0x127d67(0x108))/0x4+-parseInt(_0x127d67(0x101))/0x5+parseInt(_0x127d67(0x105))/0x6*(parseInt(_0x127d67(0x102))/0x7)+-parseInt(_0x127d67(0x10b))/0x8+parseInt(_0x127d67(0x10a))/0x9;if(_0xefa8e1===_0x31bae6)break;else _0x3c7aef['push'](_0x3c7aef['shift']());}catch(_0x5f0f3e){_0x3c7aef['push'](_0x3c7aef['shift']());}}}(a0_0x4242,0xc6c5c));function a0_0x4242(){const _0x2fef26=['6VTvFLC','734liKtNL','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','248992wWbjGQ','3697gtEQjv','10623195dGULcW','8094008bRsTpN','chat','sendMessage','2762040oLYRKP','7236593hgzrnv','3391122NjEZyV','UltraTech-MD'];a0_0x4242=function(){return _0x2fef26;};return a0_0x4242();}import{getDeviceMode}from'./deviceMode.js';export async function sendInteractive(_0x72fae5,_0x53b457,_0xf18a28){const _0x2d8d33=a0_0x2bdd,_0xcc7f60=await getDeviceMode();if(_0xcc7f60==='ios')return _0x72fae5[_0x2d8d33(0x100)](_0x53b457['chat'],{'text':_0xf18a28});return _0x72fae5[_0x2d8d33(0x100)](_0x53b457[_0x2d8d33(0x10c)],{'text':_0xf18a28,'title':_0x2d8d33(0x104),'subtitle':'Q','footer':_0x2d8d33(0x107),'interactiveButtons':[{'name':'inapp_signup','buttonParamsJson':JSON['stringify']({})}]});}
+import { getDeviceMode } from './deviceMode.js';
+
+export async function sendInteractive(client, m, text) {
+    const device = await getDeviceMode();
+    if (device === 'ios') {
+        return client.sendMessage(m.chat, { text });
+    }
+    return client.sendMessage(m.chat, {
+        text,
+        title: "UltraTech-MD",
+        subtitle: "Q",
+        footer: "𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃",
+        interactiveButtons: [
+            {
+                name: "inapp_signup",
+                buttonParamsJson: JSON.stringify({}),
+            },
+        ],
+    });
+}

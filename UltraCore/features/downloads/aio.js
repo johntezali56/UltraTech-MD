@@ -1,1 +1,59 @@
-const a0_0x38a99e=a0_0x3bd9;function a0_0x3bd9(_0x4492bd,_0x1ac754){_0x4492bd=_0x4492bd-0x1a3;const _0x2af943=a0_0x2af9();let _0x3bd9a5=_0x2af943[_0x4492bd];return _0x3bd9a5;}(function(_0x116a8b,_0x1b687a){const _0x4ea7c2=a0_0x3bd9,_0x382935=_0x116a8b();while(!![]){try{const _0x460b2d=-parseInt(_0x4ea7c2(0x1ab))/0x1+parseInt(_0x4ea7c2(0x1ca))/0x2*(parseInt(_0x4ea7c2(0x1c8))/0x3)+parseInt(_0x4ea7c2(0x1b0))/0x4+-parseInt(_0x4ea7c2(0x1b9))/0x5*(parseInt(_0x4ea7c2(0x1aa))/0x6)+parseInt(_0x4ea7c2(0x1bc))/0x7+-parseInt(_0x4ea7c2(0x1ac))/0x8*(parseInt(_0x4ea7c2(0x1b2))/0x9)+-parseInt(_0x4ea7c2(0x1a8))/0xa*(-parseInt(_0x4ea7c2(0x1a6))/0xb);if(_0x460b2d===_0x1b687a)break;else _0x382935['push'](_0x382935['shift']());}catch(_0xc5e24){_0x382935['push'](_0x382935['shift']());}}}(a0_0x2af9,0xe0892));import{sendInteractive}from'../../libraries/sendInteractive.js';import{dlFetchJson,pickDownload,mediaBuffer,verifyLink}from'../../libraries/downloaderChain.js';const box=(_0x12bbba,_0x195835)=>a0_0x38a99e(0x1b7)+_0x12bbba+'」\x0a│\x20'+_0x195835+a0_0x38a99e(0x1c5),sleep=_0x322d3=>new Promise(_0x45de35=>setTimeout(_0x45de35,_0x322d3));async function faaAio(_0x6b560d){const _0x510e57=a0_0x38a99e;for(let _0x1400d4=0x0;_0x1400d4<0x4;_0x1400d4++){const _0x7bacce=await fetch('https://api-faa.my.id/faa/aio?url='+encodeURIComponent(_0x6b560d),{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36'},'signal':AbortSignal[_0x510e57(0x1cb)](0xea60)}),_0x2dd73c=await _0x7bacce[_0x510e57(0x1a9)]()['catch'](()=>null);if(_0x7bacce[_0x510e57(0x1a3)]===0x1ad||_0x2dd73c?.[_0x510e57(0x1c3)]){await sleep(((_0x2dd73c?.[_0x510e57(0x1c3)]||0x1)+0x1)*0x3e8);continue;}if(!_0x2dd73c?.[_0x510e57(0x1a3)])throw new Error(_0x2dd73c?.[_0x510e57(0x1b1)]||_0x2dd73c?.[_0x510e57(0x1bf)]||'aio\x20HTTP\x20'+_0x7bacce[_0x510e57(0x1a3)]);return _0x2dd73c['result']||_0x2dd73c[_0x510e57(0x1c6)]||{};}throw new Error(_0x510e57(0x1a5));}export default{'name':a0_0x38a99e(0x1b5),'aliases':['aio2',a0_0x38a99e(0x1af)],'description':a0_0x38a99e(0x1ba),'run':async _0x462b98=>{const _0x1f7cf1=a0_0x38a99e,{client:_0x5c8fea,m:_0x143038,text:_0xaa8490}=_0x462b98;await _0x5c8fea[_0x1f7cf1(0x1c0)](_0x143038['chat'],{'react':{'text':'⌛','key':_0x143038[_0x1f7cf1(0x1ad)]}})[_0x1f7cf1(0x1a7)](()=>{});if(!_0xaa8490||!/^https?:\/\//i['test'](_0xaa8490['trim']()))return await _0x5c8fea[_0x1f7cf1(0x1c0)](_0x143038[_0x1f7cf1(0x1a4)],{'react':{'text':'❌','key':_0x143038[_0x1f7cf1(0x1ad)]}})['catch'](()=>{}),sendInteractive(_0x5c8fea,_0x143038,box(_0x1f7cf1(0x1b8),_0x1f7cf1(0x1c2)));try{const _0x27a233=await faaAio(_0xaa8490[_0x1f7cf1(0x1b3)]()),_0x55f58e=pickDownload(_0x27a233,_0x1f7cf1(0x1b4))||pickDownload(_0x27a233,'audio');if(!_0x55f58e)throw new Error(_0x1f7cf1(0x1be));await verifyLink(_0x55f58e);const _0x7f98e=await mediaBuffer({'link':_0x55f58e}),_0x3021be=/\.mp4|video/i[_0x1f7cf1(0x1bb)](_0x55f58e)||_0x27a233['type']==='video',_0x38c39f=_0x27a233[_0x1f7cf1(0x1ae)]||_0x27a233[_0x1f7cf1(0x1c4)]||_0x1f7cf1(0x1c9);await _0x5c8fea[_0x1f7cf1(0x1c0)](_0x143038[_0x1f7cf1(0x1a4)],{'react':{'text':'✅','key':_0x143038[_0x1f7cf1(0x1ad)]}})[_0x1f7cf1(0x1a7)](()=>{}),_0x3021be?await _0x5c8fea[_0x1f7cf1(0x1c0)](_0x143038['chat'],{'video':_0x7f98e,'mimetype':_0x1f7cf1(0x1c1),'caption':box('ALL\x20IN\x20ONE',String(_0x38c39f)[_0x1f7cf1(0x1bd)](0x0,0x64))}):await _0x5c8fea[_0x1f7cf1(0x1c0)](_0x143038[_0x1f7cf1(0x1a4)],{'image':_0x7f98e,'caption':box(_0x1f7cf1(0x1b8),String(_0x38c39f)[_0x1f7cf1(0x1bd)](0x0,0x64))});}catch(_0x5844f9){return console[_0x1f7cf1(0x1b1)](_0x1f7cf1(0x1c7),_0x5844f9),await _0x5c8fea[_0x1f7cf1(0x1c0)](_0x143038[_0x1f7cf1(0x1a4)],{'react':{'text':'❌','key':_0x143038[_0x1f7cf1(0x1ad)]}})[_0x1f7cf1(0x1a7)](()=>{}),sendInteractive(_0x5c8fea,_0x143038,box('ALL\x20IN\x20ONE',_0x1f7cf1(0x1b6)+(_0x5844f9[_0x1f7cf1(0x1bf)]||_0x5844f9)));}}};function a0_0x2af9(){const _0x5caecc=['video/mp4','Give\x20me\x20any\x20media\x20link\x20(TikTok,\x20IG,\x20FB,\x20X,\x20YouTube...).\x0a│\x20Example:\x20.aio\x20https://vt.tiktok.com/xxxx/','retryAfter','caption','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','data','aio\x20error:','6PyudfG','All\x20In\x20One','128652BOHIfg','timeout','status','chat','aio\x20rate\x20limited,\x20try\x20again\x20in\x20a\x20bit','2783xOVBRR','catch','86090hgxaAb','json','138mSabSr','1491515UpNACp','56UJzcwo','reactKey','title','allinone','4011880qgBeVN','error','1218177HxWMBU','trim','video','aio','Failed:\x20','╭─❏\x20「\x20','ALL\x20IN\x20ONE','8685iagNEj','All-in-one\x20downloader\x20for\x20any\x20supported\x20link','test','622552rVqqvU','slice','No\x20downloadable\x20media\x20found\x20for\x20that\x20link','message','sendMessage'];a0_0x2af9=function(){return _0x5caecc;};return a0_0x2af9();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { dlFetchJson, pickDownload, mediaBuffer, verifyLink } from '../../libraries/downloaderChain.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+async function faaAio(url) {
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const res = await fetch(`https://api-faa.my.id/faa/aio?url=${encodeURIComponent(url)}`, {
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+      signal: AbortSignal.timeout(60000)
+    });
+    const data = await res.json().catch(() => null);
+    if (res.status === 429 || data?.retryAfter) {
+      await sleep(((data?.retryAfter || 1) + 1) * 1000);
+      continue;
+    }
+    if (!data?.status) throw new Error(data?.error || data?.message || `aio HTTP ${res.status}`);
+    return data.result || data.data || {};
+  }
+  throw new Error('aio rate limited, try again in a bit');
+}
+
+export default {
+  name: 'aio',
+  aliases: ['aio2', 'allinone'],
+  description: 'All-in-one downloader for any supported link',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text || !/^https?:\/\//i.test(text.trim())) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('ALL IN ONE', 'Give me any media link (TikTok, IG, FB, X, YouTube...).\n│ Example: .aio https://vt.tiktok.com/xxxx/'));
+    }
+
+    try {
+      const r = await faaAio(text.trim());
+      const link = pickDownload(r, 'video') || pickDownload(r, 'audio');
+      if (!link) throw new Error('No downloadable media found for that link');
+      await verifyLink(link);
+
+      const buf = await mediaBuffer({ link });
+      const isVideo = /\.mp4|video/i.test(link) || r.type === 'video';
+      const title = r.title || r.caption || 'All In One';
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      if (isVideo) {
+        await client.sendMessage(m.chat, { video: buf, mimetype: 'video/mp4', caption: box('ALL IN ONE', String(title).slice(0, 100)) });
+      } else {
+        await client.sendMessage(m.chat, { image: buf, caption: box('ALL IN ONE', String(title).slice(0, 100)) });
+      }
+    } catch (e) {
+      console.error('aio error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('ALL IN ONE', `Failed: ${e.message || e}`));
+    }
+  }
+};

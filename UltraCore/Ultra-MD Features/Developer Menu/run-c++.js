@@ -1,1 +1,34 @@
-(function(_0x523467,_0x266c14){const _0x555758=a0_0x549a,_0x5f433e=_0x523467();while(!![]){try{const _0x1795f9=parseInt(_0x555758(0x17c))/0x1+parseInt(_0x555758(0x172))/0x2*(-parseInt(_0x555758(0x184))/0x3)+parseInt(_0x555758(0x177))/0x4*(parseInt(_0x555758(0x182))/0x5)+parseInt(_0x555758(0x175))/0x6*(parseInt(_0x555758(0x181))/0x7)+parseInt(_0x555758(0x17a))/0x8+parseInt(_0x555758(0x174))/0x9+-parseInt(_0x555758(0x178))/0xa;if(_0x1795f9===_0x266c14)break;else _0x5f433e['push'](_0x5f433e['shift']());}catch(_0x11a5c2){_0x5f433e['push'](_0x5f433e['shift']());}}}(a0_0x3b10,0x99ae0));import{c,cpp,node,python,java}from'compile-run';function a0_0x3b10(){const _0x35f300=['reactKey','runSource','No\x20output','1736caznLm','1050rLhntN','chat','57JAhdaV','log','╭─❏\x20「\x20C++\x20OUTPUT」\x0a│\x20','121556xfWRDx','quoted','9797445KduIYf','18678hCvdWv','stdout','22804PDuIPz','24651760MchGcS','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','7228528NbsDYR','stderr','288025KLqcQs','message'];a0_0x3b10=function(){return _0x35f300;};return a0_0x3b10();}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x549a(_0x2d7fd4,_0x2c2a78){_0x2d7fd4=_0x2d7fd4-0x170;const _0x3b1028=a0_0x3b10();let _0x549a97=_0x3b1028[_0x2d7fd4];return _0x549a97;}export default async _0x262b2a=>{const _0x21d490=a0_0x549a,{m:_0x377da2}=_0x262b2a;await client['sendMessage'](_0x377da2[_0x21d490(0x183)],{'react':{'text':'⌛','key':_0x377da2['reactKey']}});if(_0x377da2['quoted']&&_0x377da2['quoted']['text']){const _0x1fe13d=_0x377da2[_0x21d490(0x173)]['text'];async function _0x1800ed(){const _0x344faa=_0x21d490;try{let _0x4b0cfb=await cpp[_0x344faa(0x17f)](_0x1fe13d);console['log'](_0x4b0cfb),sendInteractive(client,_0x377da2,_0x344faa(0x171)+(_0x4b0cfb[_0x344faa(0x176)]||_0x344faa(0x180))+'\x0a'+(_0x4b0cfb['stderr']?'│\x20stderr:\x20'+_0x4b0cfb[_0x344faa(0x17b)]+'\x0a':'')+'╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x4b85fe){await client['sendMessage'](_0x377da2['chat'],{'react':{'text':'❌','key':_0x377da2[_0x344faa(0x17e)]}})['catch'](()=>{}),console[_0x344faa(0x170)](_0x4b85fe),sendInteractive(client,_0x377da2,'╭─❏\x20「\x20C++\x20ERROR」\x0a│\x20'+(_0x4b85fe[_0x344faa(0x17b)]||_0x4b85fe[_0x344faa(0x17d)])+_0x344faa(0x179));}}_0x1800ed();}else sendInteractive(client,_0x377da2,'╭─❏\x20「\x20C++\x20COMPILER」\x0a│\x20Quote\x20a\x20valid\x20and\x20short\x20C++\x20code\x0a│\x20to\x20compile,\x20you\x20absolute\x20walnut.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');};
+import { c, cpp, node, python, java } from 'compile-run';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+export default async (context) => {
+    const { m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+
+    if (m.quoted && m.quoted.text) {
+        const code = m.quoted.text;
+
+async function runCode() {
+  try {
+    let result = await cpp.runSource(code);
+    console.log(result);
+    sendInteractive(client, m, `╭─❏ 「 C++ OUTPUT」
+│ ${result.stdout || 'No output'}\n${result.stderr ? '│ stderr: ' + result.stderr + '\n' : ''}╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  } catch (err) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    console.log(err);
+    sendInteractive(client, m, `╭─❏ 「 C++ ERROR」
+│ ${err.stderr || err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+}
+
+runCode();
+
+} else { 
+
+sendInteractive(client, m, `╭─❏ 「 C++ COMPILER」
+│ Quote a valid and short C++ code\n│ to compile, you absolute walnut.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+
+}
+
+}

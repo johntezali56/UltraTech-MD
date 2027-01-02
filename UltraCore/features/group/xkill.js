@@ -1,1 +1,70 @@
-(function(_0x15be5c,_0x32856c){const _0x10ab44=a0_0xb7db,_0x30b899=_0x15be5c();while(!![]){try{const _0x1582c7=-parseInt(_0x10ab44(0x183))/0x1+parseInt(_0x10ab44(0x17f))/0x2*(parseInt(_0x10ab44(0x177))/0x3)+-parseInt(_0x10ab44(0x15f))/0x4*(-parseInt(_0x10ab44(0x169))/0x5)+-parseInt(_0x10ab44(0x15b))/0x6*(parseInt(_0x10ab44(0x172))/0x7)+-parseInt(_0x10ab44(0x17c))/0x8*(-parseInt(_0x10ab44(0x17d))/0x9)+-parseInt(_0x10ab44(0x16c))/0xa+parseInt(_0x10ab44(0x16a))/0xb;if(_0x1582c7===_0x32856c)break;else _0x30b899['push'](_0x30b899['shift']());}catch(_0x1fdbdd){_0x30b899['push'](_0x30b899['shift']());}}}(a0_0xeb71,0x754cc));function a0_0xeb71(){const _0x2eb7e7=['remove','filter','user','4OfibmA','reactKey','groupParticipantsUpdate','split','replace','endsWith','resolvePhoneFromLid','groupRevokeInvite','get','@s.whatsapp.net','522710ULubTe','22223982UmOtDX','sender','8200960zKmCrA','@lid','chat','isGroup','groupMetadata','participants','7UcvRGz','Proven\x20Useless🦄🚮','groupSettingUpdate','length','catch','3Rnyplp','groupUpdateDescription','Terminated\x20by\x20Tσxιƈ-ɱԃȥ\x0a\x0aA\x20collection\x20of\x20digital\x20disappointments.\x20Your\x20contributions\x20were\x20as\x20valuable\x20as\x20your\x20existence—negligible.','╭─❏\x20「\x20TERMINATION」\x0a│\x20GROUP\x20TERMINATION\x20INITIATED\x0a│\x20Removing\x20','╭─❏\x20「\x20XKILL」\x0a│\x20This\x20command\x20is\x20meant\x20for\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','10768KLXjMj','5517UObEyh','groupUpdateSubject','386142mkEWIt','lidPhoneCache','sendMessage','╭─❏\x20「\x20COMPLETE」\x0a│\x20TERMINATION\x20COMPLETE\x0a│\x20All\x20participants\x20removed.\x0a│\x20Group\x20secured.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','894014kPifDa','5691018KfpbZz'];a0_0xeb71=function(){return _0x2eb7e7;};return a0_0xeb71();}import a0_0x464bc2 from'../../utilities/botUtil/groupAdminAccess.js';function a0_0xb7db(_0x84bb5f,_0x5139ed){_0x84bb5f=_0x84bb5f-0x15b;const _0xeb7193=a0_0xeb71();let _0xb7db93=_0xeb7193[_0x84bb5f];return _0xb7db93;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x9048b7=>{await a0_0x464bc2(_0x9048b7,async()=>{const _0x1f184f=a0_0xb7db,{client:_0x18e62c,m:_0x1ff689,isBotAdmin:_0x5a48f9}=_0x9048b7;await _0x18e62c['sendMessage'](_0x1ff689['chat'],{'react':{'text':'⌛','key':_0x1ff689[_0x1f184f(0x160)]}});if(!_0x1ff689[_0x1f184f(0x16f)])return await _0x18e62c[_0x1f184f(0x181)](_0x1ff689[_0x1f184f(0x16e)],{'react':{'text':'❌','key':_0x1ff689[_0x1f184f(0x160)]}})['catch'](()=>{}),sendInteractive(_0x18e62c,_0x1ff689,_0x1f184f(0x17b));if(!_0x5a48f9)return await _0x18e62c['sendMessage'](_0x1ff689[_0x1f184f(0x16e)],{'react':{'text':'❌','key':_0x1ff689[_0x1f184f(0x160)]}})[_0x1f184f(0x176)](()=>{}),sendInteractive(_0x18e62c,_0x1ff689,'╭─❏\x20「\x20XKILL」\x0a│\x20I\x20need\x20admin\x20privileges.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x5721f9=_0x286be3=>{const _0x57deca=_0x1f184f;if(!_0x286be3)return'';return _0x286be3['split']('@')[0x0]['split'](':')[0x0][_0x57deca(0x163)](/\D/g,'')+'@s.whatsapp.net';},_0x5cae8f=_0x40593c=>{const _0x203e53=_0x1f184f;if(_0x40593c['pn'])return String(_0x40593c['pn'])['replace'](/\D/g,'')+'@s.whatsapp.net';const _0x546265=_0x40593c['jid']||_0x40593c['id']||'';if(_0x546265&&!_0x546265[_0x203e53(0x164)](_0x203e53(0x16d)))return _0x5721f9(_0x546265);if(globalThis['resolvePhoneFromLid']){const _0x508d6e=globalThis[_0x203e53(0x165)](_0x546265);if(_0x508d6e&&!_0x508d6e['endsWith']('@lid'))return _0x5721f9(_0x508d6e);}if(globalThis['lidPhoneCache']){const _0x45231e=_0x546265[_0x203e53(0x162)]('@')[0x0]['split'](':')[0x0][_0x203e53(0x163)](/\D/g,''),_0x23069b=globalThis[_0x203e53(0x180)][_0x203e53(0x167)](_0x45231e);if(_0x23069b)return String(_0x23069b)[_0x203e53(0x163)](/\D/g,'')+_0x203e53(0x168);}return _0x5721f9(_0x546265);},_0x1039df=await _0x18e62c[_0x1f184f(0x170)](_0x1ff689['chat']),_0x3a8e1d=_0x1039df[_0x1f184f(0x171)],_0x1a5740=_0x5721f9(_0x18e62c[_0x1f184f(0x15e)]['id']),_0x31405e=_0x5721f9(_0x1ff689[_0x1f184f(0x16b)]),_0x3b3a37=_0x3a8e1d[_0x1f184f(0x15d)](_0x22b172=>{const _0x1e9fcc=_0x5cae8f(_0x22b172);return _0x1e9fcc!==_0x1a5740&&_0x1e9fcc!==_0x31405e;});await _0x18e62c[_0x1f184f(0x181)](_0x1ff689['chat'],{'react':{'text':'⚠️','key':_0x1ff689[_0x1f184f(0x160)]}}),await sendInteractive(_0x18e62c,_0x1ff689,_0x1f184f(0x17a)+_0x3b3a37[_0x1f184f(0x175)]+'\x20participants.\x0a│\x20The\x20group\x20will\x20be\x20renamed.\x0a│\x20THIS\x20PROCESS\x20CANNOT\x20BE\x20STOPPED.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{await _0x18e62c[_0x1f184f(0x17e)](_0x1ff689[_0x1f184f(0x16e)],_0x1f184f(0x173));}catch(_0x347346){}try{await _0x18e62c[_0x1f184f(0x178)](_0x1ff689[_0x1f184f(0x16e)],_0x1f184f(0x179));}catch(_0x39de32){}try{await _0x18e62c[_0x1f184f(0x166)](_0x1ff689[_0x1f184f(0x16e)]);}catch(_0x1913db){}try{await _0x18e62c[_0x1f184f(0x174)](_0x1ff689[_0x1f184f(0x16e)],'announcement');}catch(_0x230399){}for(const _0x16ed5c of _0x3b3a37){try{const _0x2b4276=_0x5cae8f(_0x16ed5c);await _0x18e62c[_0x1f184f(0x161)](_0x1ff689['chat'],[_0x2b4276],_0x1f184f(0x15c)),await new Promise(_0x371425=>setTimeout(_0x371425,0x1f4));}catch(_0x43a5f2){}}await _0x18e62c[_0x1f184f(0x181)](_0x1ff689['chat'],{'react':{'text':'✅','key':_0x1ff689[_0x1f184f(0x160)]}}),await sendInteractive(_0x18e62c,_0x1ff689,_0x1f184f(0x182));});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, isBotAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 XKILL」\n│ This command is meant for groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        if (!isBotAdmin) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 XKILL」\n│ I need admin privileges.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const normalizeJid = (jid) => {
+            if (!jid) return '';
+            return jid.split('@')[0].split(':')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+        };
+
+        const resolveParticipantJid = (p) => {
+            if (p.pn) return String(p.pn).replace(/\D/g, '') + '@s.whatsapp.net';
+            const base = p.jid || p.id || '';
+            if (base && !base.endsWith('@lid')) return normalizeJid(base);
+            if (globalThis.resolvePhoneFromLid) {
+                const phone = globalThis.resolvePhoneFromLid(base);
+                if (phone && !phone.endsWith('@lid')) return normalizeJid(phone);
+            }
+            if (globalThis.lidPhoneCache) {
+                const lidNum = base.split('@')[0].split(':')[0].replace(/\D/g, '');
+                const cached = globalThis.lidPhoneCache.get(lidNum);
+                if (cached) return String(cached).replace(/\D/g, '') + '@s.whatsapp.net';
+            }
+            return normalizeJid(base);
+        };
+
+        const groupMetadata = await client.groupMetadata(m.chat);
+        const participants = groupMetadata.participants;
+        const botJid = normalizeJid(client.user.id);
+        const senderJid = normalizeJid(m.sender);
+
+        const usersToKick = participants.filter(p => {
+            const pJid = resolveParticipantJid(p);
+            return pJid !== botJid && pJid !== senderJid;
+        });
+
+        await client.sendMessage(m.chat, { react: { text: '⚠️', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 TERMINATION」
+│ GROUP TERMINATION INITIATED\n│ Removing ${usersToKick.length} participants.\n│ The group will be renamed.\n│ THIS PROCESS CANNOT BE STOPPED.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        try { await client.groupUpdateSubject(m.chat, "Proven Useless🦄🚮"); } catch (e) {}
+        try { await client.groupUpdateDescription(m.chat, "Terminated by Tσxιƈ-ɱԃȥ\n\nA collection of digital disappointments. Your contributions were as valuable as your existence—negligible."); } catch (e) {}
+        try { await client.groupRevokeInvite(m.chat); } catch (e) {}
+        try { await client.groupSettingUpdate(m.chat, 'announcement'); } catch (e) {}
+
+        for (const p of usersToKick) {
+            try {
+                const jid = resolveParticipantJid(p);
+                await client.groupParticipantsUpdate(m.chat, [jid], 'remove');
+                await new Promise(res => setTimeout(res, 500));
+            } catch (e) {}
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 COMPLETE」
+│ TERMINATION COMPLETE\n│ All participants removed.\n│ Group secured.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    });
+};

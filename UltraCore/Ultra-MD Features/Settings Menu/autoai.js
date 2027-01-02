@@ -1,1 +1,55 @@
-const a0_0x294ac8=a0_0x238d;(function(_0x528d31,_0x2e1d3b){const _0x39552d=a0_0x238d,_0x5ec44e=_0x528d31();while(!![]){try{const _0x1e10c7=-parseInt(_0x39552d(0x8c))/0x1+parseInt(_0x39552d(0x79))/0x2+-parseInt(_0x39552d(0x78))/0x3*(-parseInt(_0x39552d(0x71))/0x4)+-parseInt(_0x39552d(0x7f))/0x5+parseInt(_0x39552d(0x90))/0x6*(-parseInt(_0x39552d(0x80))/0x7)+parseInt(_0x39552d(0x7e))/0x8*(parseInt(_0x39552d(0x7d))/0x9)+parseInt(_0x39552d(0x73))/0xa*(parseInt(_0x39552d(0x83))/0xb);if(_0x1e10c7===_0x2e1d3b)break;else _0x5ec44e['push'](_0x5ec44e['shift']());}catch(_0x2340a3){_0x5ec44e['push'](_0x5ec44e['shift']());}}}(a0_0x49cc,0xf1790));function a0_0x49cc(){const _0x19f4e3=['aibot','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','OFF\x20❌','groqai','toLowerCase','yes','1474213krkOTt','already\x20','true','chat','9939120xLcsDk','disable','stop','enabled','Status:\x20❌\x20OFF','reactKey','4aXtArN','autoai','114490CRmYHT','join','AUTO\x20AI','Silent\x20mode.\x20Finally.','╭─❏\x20「\x20','1232337bsMFeF','1233532alYYLl','Replies\x20to\x20all\x20DMs\x20+\x20@mentions\x20in\x20groups.','autoai\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Toggle\x20Auto\x20AI\x20replies\x20—\x20responds\x20to\x20all\x20DMs\x20and\x20when\x20mentioned\x20or\x20replied\x20to\x20in\x20groups','4895892sxHfyz','16ctEqgS','7896265sRgSWU','7TnnvMF','disabled','ON\x20✅','3443frXgyF','God\x20help\x20them\x20😒','sendMessage'];a0_0x49cc=function(){return _0x19f4e3;};return a0_0x49cc();}import{generateWAMessageFromContent}from'@whiskeysockets/baileys';function a0_0x238d(_0x3160a8,_0x29faf9){_0x3160a8=_0x3160a8-0x6e;const _0x49cce5=a0_0x49cc();let _0x238d75=_0x49cce5[_0x3160a8];return _0x238d75;}import{getSettings,updateSetting}from'../../database/config.js';import a0_0x2099ef from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'autoai','aliases':[a0_0x294ac8(0x89),a0_0x294ac8(0x86),'autogpt'],'description':a0_0x294ac8(0x7c),'run':async _0xc3c626=>{await a0_0x2099ef(_0xc3c626,async()=>{const _0x312f69=a0_0x238d,{client:_0x10bc86,m:_0x25f209,args:_0x58d24d,prefix:_0x382d4c}=_0xc3c626;await _0x10bc86[_0x312f69(0x85)](_0x25f209['chat'],{'react':{'text':'⌛','key':_0x25f209[_0x312f69(0x70)]}});const _0x283931=(_0xea62e,_0x4b409a)=>{const _0x376621=_0x312f69,_0x159656=(Array['isArray'](_0x4b409a)?_0x4b409a:[_0x4b409a])['map'](_0x5428d3=>'│\x20'+_0x5428d3)[_0x376621(0x74)]('\x0a');return _0x376621(0x77)+_0xea62e+'」\x0a│\x0a'+_0x159656+_0x376621(0x87);};try{const _0x53ccf3=await getSettings(),_0x1a164f=(_0x58d24d[0x0]||'')[_0x312f69(0x8a)](),_0x4a8ced=new Set(['on','enable',_0x312f69(0x6e),'activate','activated','true','1',_0x312f69(0x8b),'start']),_0x238007=new Set(['off',_0x312f69(0x91),_0x312f69(0x81),'deactivate','deactivated','false','0','no',_0x312f69(0x92)]);if(_0x4a8ced['has'](_0x1a164f)||_0x238007['has'](_0x1a164f)){const _0x17c64f=_0x1a164f==='on';if(_0x53ccf3[_0x312f69(0x72)]===_0x17c64f)return await _0x10bc86[_0x312f69(0x85)](_0x25f209[_0x312f69(0x8f)],{'react':{'text':'❌','key':_0x25f209[_0x312f69(0x70)]}}),_0x10bc86[_0x312f69(0x85)](_0x25f209['chat'],{'text':_0x283931('AUTO\x20AI',_0x312f69(0x8d)+_0x1a164f['toUpperCase']()+'\x20🙄\x20stop\x20pressing\x20buttons')});return await updateSetting('autoai',_0x17c64f),await _0x10bc86[_0x312f69(0x85)](_0x25f209['chat'],{'react':{'text':'✅','key':_0x25f209['reactKey']}}),_0x10bc86[_0x312f69(0x85)](_0x25f209['chat'],{'text':_0x283931('AUTO\x20AI',_0x17c64f?['Status:\x20✅\x20ON',_0x312f69(0x7a),_0x312f69(0x84)]:[_0x312f69(0x6f),_0x312f69(0x76)])});}const _0x1e95d4=_0x53ccf3['autoai']===!![]||_0x53ccf3[_0x312f69(0x72)]===_0x312f69(0x8e);await _0x10bc86['sendMessage'](_0x25f209['chat'],{'react':{'text':'📋','key':_0x25f209['reactKey']}}),await sendInteractive(_0x10bc86,_0x25f209,'╭─❏\x20「\x20AUTOAI」\x0a│\x20Status:\x20'+(_0x53ccf3['autoai']?_0x312f69(0x82):_0x312f69(0x88))+'\x0a│\x20\x0a│\x20Options:\x0a│\x20'+_0x382d4c+'autoai\x20on\x0a│\x20'+_0x382d4c+_0x312f69(0x7b));}catch{_0x10bc86[_0x312f69(0x85)](_0x25f209[_0x312f69(0x8f)],{'text':_0x283931(_0x312f69(0x75),'something\x20broke.\x20try\x20again.')});}});}};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+  name: 'autoai',
+  aliases: ['groqai', 'aibot', 'autogpt'],
+  description: 'Toggle Auto AI replies — responds to all DMs and when mentioned or replied to in groups',
+  run: async (context) => {
+    await ownerGuard(context, async () => {
+      const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+      const fmt = (title, lines) => {
+        const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+        return `╭─❏ 「 ${title}」
+│
+${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+      };
+
+      try {
+        const settings = await getSettings();
+        const value = (args[0] || '').toLowerCase();
+
+        const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+          const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+        if (_ON.has(value) || _OFF.has(value)) {
+          const newState = value === 'on';
+          if (settings.autoai === newState) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return client.sendMessage(m.chat, { text: fmt('AUTO AI', `already ${value.toUpperCase()} 🙄 stop pressing buttons`) });
+          }
+          await updateSetting('autoai', newState);
+          await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+          return client.sendMessage(m.chat, {
+            text: fmt('AUTO AI', newState
+              ? ['Status: ✅ ON', 'Replies to all DMs + @mentions in groups.', 'God help them 😒']
+              : ['Status: ❌ OFF', 'Silent mode. Finally.'])
+          });
+        }
+
+        const isOn = settings.autoai === true || settings.autoai === 'true';
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 AUTOAI」
+│ Status: ${settings.autoai ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}autoai on\n│ ${prefix}autoai off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+      } catch {
+        client.sendMessage(m.chat, { text: fmt('AUTO AI', 'something broke. try again.') });
+      }
+    });
+  }
+};

@@ -1,1 +1,53 @@
-function a0_0x2b99(){const _0xc8c432=['fileToUpload','╭─❏\x20「\x20TO\x20FIGURE」\x0a│\x20Here.\x20It\x20is\x20now\x20a\x20\x22figure\x22.\x0a│\x20You\x20are\x20welcome.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Took\x20too\x20long.\x20Your\x20image\x20may\x20be\x20too\x20large.','35TBonZg','Upload\x20Refused','fileupload','2Siphnw','includes','getHeaders','The\x20API\x20vomited\x20nonsense\x20back\x20at\x20me.','152286NpvQcb','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','252QuLBbL','data','https://catbox.moe/user/api.php','╭─❏\x20「\x20FAILED」\x0a│\x20Your\x20image\x20is\x20too\x20large.\x2010MB\x20MAX,\x0a│\x20you\x20digital\x20hoarder.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','from','104136ActZwE','sendMessage','https://api.fikmydomainsz.xyz/imagecreator/tofigur?url=','257280cEvYlt','The\x20art\x20service\x20rejected\x20your\x20image.','get','70710RmmXxh','tofigur\x20error:','369ymlESU','795273XkPUGf','Network\x20error.\x20Please\x20check\x20your\x20connection\x20and\x20try\x20again.','8629152ncaMIE','result','reactKey','length','11XIOcLV','╭─❏\x20「\x20FAILED」\x0a│\x20','1898964YFEDqq','catch','quoted','╭─❏\x20「\x20TO\x20FIGURE」\x0a│\x20That\x20is\x20not\x20an\x20image.\x20Are\x20your\x20eyes\x0a│\x20broken?\x20Quote\x20a\x20real\x20image,\x20you\x20imbecile.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','It\x20failed.\x20Please\x20try\x20again.','append','chat','error'];a0_0x2b99=function(){return _0xc8c432;};return a0_0x2b99();}(function(_0x3da558,_0x5ab398){const _0x5991c2=a0_0xdf19,_0x59bacb=_0x3da558();while(!![]){try{const _0x33fbbf=parseInt(_0x5991c2(0x177))/0x1+parseInt(_0x5991c2(0x168))/0x2*(parseInt(_0x5991c2(0x17d))/0x3)+-parseInt(_0x5991c2(0x15a))/0x4+parseInt(_0x5991c2(0x165))/0x5*(parseInt(_0x5991c2(0x16c))/0x6)+-parseInt(_0x5991c2(0x16e))/0x7*(-parseInt(_0x5991c2(0x174))/0x8)+parseInt(_0x5991c2(0x17c))/0x9*(parseInt(_0x5991c2(0x17a))/0xa)+parseInt(_0x5991c2(0x158))/0xb*(-parseInt(_0x5991c2(0x17f))/0xc);if(_0x33fbbf===_0x5ab398)break;else _0x59bacb['push'](_0x59bacb['shift']());}catch(_0x13dbda){_0x59bacb['push'](_0x59bacb['shift']());}}}(a0_0x2b99,0x40a14));import a0_0x800425 from'axios';import a0_0x496fa9 from'form-data';import{sendInteractive}from'../../libraries/sendInteractive.js';async function uploadToCatbox(_0x371c00){const _0x36bd73=a0_0xdf19,_0x4e628c=new a0_0x496fa9();_0x4e628c['append']('reqtype',_0x36bd73(0x167)),_0x4e628c[_0x36bd73(0x15f)](_0x36bd73(0x162),_0x371c00,{'filename':'image.png'});const _0x1ad556=await a0_0x800425['post'](_0x36bd73(0x170),_0x4e628c,{'headers':_0x4e628c[_0x36bd73(0x16a)]()});if(!_0x1ad556['data']||!_0x1ad556[_0x36bd73(0x16f)]['includes']('catbox'))throw new Error(_0x36bd73(0x166));return _0x1ad556['data'];}function a0_0xdf19(_0x48c7ec,_0x42077b){_0x48c7ec=_0x48c7ec-0x155;const _0x2b99a8=a0_0x2b99();let _0xdf1952=_0x2b99a8[_0x48c7ec];return _0xdf1952;}export default async _0x437494=>{const _0xaa8b4a=a0_0xdf19,{client:_0x72feb8,m:_0x3905b7}=_0x437494;try{await _0x72feb8[_0xaa8b4a(0x175)](_0x3905b7['chat'],{'react':{'text':'⌛','key':_0x3905b7[_0xaa8b4a(0x156)]}});const _0x131f22=_0x3905b7[_0xaa8b4a(0x15c)]?_0x3905b7[_0xaa8b4a(0x15c)]:_0x3905b7,_0x361dec=_0x131f22['mimetype']||'';if(!/image/['test'](_0x361dec))return sendInteractive(_0x72feb8,_0x3905b7,_0xaa8b4a(0x15d));const _0x3634d7=await _0x131f22['download']();if(!_0x3634d7)return await _0x72feb8[_0xaa8b4a(0x175)](_0x3905b7[_0xaa8b4a(0x160)],{'react':{'text':'❌','key':_0x3905b7[_0xaa8b4a(0x156)]}})[_0xaa8b4a(0x15b)](()=>{}),sendInteractive(_0x72feb8,_0x3905b7,'╭─❏\x20「\x20FAILED」\x0a│\x20Failed\x20to\x20download\x20your\x20worthless\x20image.\x0a│\x20Try\x20sending\x20something\x20that\x20actually\x20exists.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(_0x3634d7[_0xaa8b4a(0x157)]>0xa*0x400*0x400)return await _0x72feb8['sendMessage'](_0x3905b7[_0xaa8b4a(0x160)],{'react':{'text':'❌','key':_0x3905b7['reactKey']}})[_0xaa8b4a(0x15b)](()=>{}),sendInteractive(_0x72feb8,_0x3905b7,_0xaa8b4a(0x171));const _0x141794=await uploadToCatbox(_0x3634d7),_0x582f84=_0xaa8b4a(0x176)+encodeURIComponent(_0x141794),_0xcf3bd=await a0_0x800425[_0xaa8b4a(0x179)](_0x582f84);if(!_0xcf3bd[_0xaa8b4a(0x16f)]||!_0xcf3bd[_0xaa8b4a(0x16f)]['status']||!_0xcf3bd['data'][_0xaa8b4a(0x155)])throw new Error(_0xaa8b4a(0x16b));const _0x28e20f=_0xcf3bd['data'][_0xaa8b4a(0x155)],_0x26ff2a=(await a0_0x800425['get'](_0x28e20f,{'responseType':'arraybuffer'}))[_0xaa8b4a(0x16f)];await _0x72feb8['sendMessage'](_0x3905b7[_0xaa8b4a(0x160)],{'react':{'text':'✅','key':_0x3905b7[_0xaa8b4a(0x156)]}}),await _0x72feb8[_0xaa8b4a(0x175)](_0x3905b7[_0xaa8b4a(0x160)],{'image':Buffer[_0xaa8b4a(0x173)](_0x26ff2a),'caption':_0xaa8b4a(0x163)});}catch(_0x3ddfdb){console[_0xaa8b4a(0x161)](_0xaa8b4a(0x17b),_0x3ddfdb),await _0x72feb8[_0xaa8b4a(0x175)](_0x3905b7['chat'],{'react':{'text':'❌','key':_0x3905b7[_0xaa8b4a(0x156)]}});let _0x218e97=_0xaa8b4a(0x15e);if(_0x3ddfdb['message'][_0xaa8b4a(0x169)]('timeout'))_0x218e97=_0xaa8b4a(0x164);if(_0x3ddfdb[_0xaa8b4a(0x172)]['includes']('Network\x20Error'))_0x218e97=_0xaa8b4a(0x17e);if(_0x3ddfdb['message']['includes'](_0xaa8b4a(0x166)))_0x218e97='Couldn\x27t\x20upload\x20your\x20image.\x20Please\x20try\x20again.';if(_0x3ddfdb['message']['includes']('API\x20vomited'))_0x218e97=_0xaa8b4a(0x178);await sendInteractive(_0x72feb8,_0x3905b7,_0xaa8b4a(0x159)+_0x218e97+_0xaa8b4a(0x16d));}};
+import axios from 'axios';
+import FormData from 'form-data';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+async function uploadToCatbox(buffer) {
+    const form = new FormData();
+    form.append('reqtype', 'fileupload');
+    form.append('fileToUpload', buffer, { filename: 'image.png' });
+    const response = await axios.post('https://catbox.moe/user/api.php', form, { headers: form.getHeaders() });
+    if (!response.data || !response.data.includes('catbox')) throw new Error('Upload Refused');
+    return response.data;
+}
+
+export default async (context) => {
+    const { client, m } = context;
+    try {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const quoted = m.quoted ? m.quoted : m;
+        const quotedMime = quoted.mimetype || '';
+        if (!/image/.test(quotedMime)) return sendInteractive(client, m, `╭─❏ 「 TO FIGURE」
+│ That is not an image. Are your eyes\n│ broken? Quote a real image, you imbecile.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        const media = await quoted.download();
+        if (!media) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ Failed to download your worthless image.\n│ Try sending something that actually exists.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        if (media.length > 10 * 1024 * 1024) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ Your image is too large. 10MB MAX,\n│ you digital hoarder.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        const imageUrl = await uploadToCatbox(media);
+        const apiURL = `https://api.fikmydomainsz.xyz/imagecreator/tofigur?url=${encodeURIComponent(imageUrl)}`;
+        const response = await axios.get(apiURL);
+        if (!response.data || !response.data.status || !response.data.result) throw new Error('The API vomited nonsense back at me.');
+        const resultUrl = response.data.result;
+        const figureBuffer = (await axios.get(resultUrl, { responseType: 'arraybuffer' })).data;
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await client.sendMessage(m.chat, { image: Buffer.from(figureBuffer), caption: `╭─❏ 「 TO FIGURE」
+│ Here. It is now a "figure".\n│ You are welcome.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` });
+    } catch (err) {
+        console.error('tofigur error:', err);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        let userMessage = 'It failed. Please try again.';
+        if (err.message.includes('timeout')) userMessage = 'Took too long. Your image may be too large.';
+        if (err.message.includes('Network Error')) userMessage = 'Network error. Please check your connection and try again.';
+        if (err.message.includes('Upload Refused')) userMessage = "Couldn't upload your image. Please try again.";
+        if (err.message.includes('API vomited')) userMessage = 'The art service rejected your image.';
+        await sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ ${userMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

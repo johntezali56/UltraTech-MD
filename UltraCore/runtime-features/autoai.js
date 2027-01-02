@@ -1,1 +1,454 @@
-const a0_0x2c83ab=a0_0x9d47;(function(_0x51e25b,_0x4718a4){const _0x273833=a0_0x9d47,_0x37e65c=_0x51e25b();while(!![]){try{const _0x351c91=parseInt(_0x273833(0x171))/0x1+parseInt(_0x273833(0x184))/0x2+-parseInt(_0x273833(0x193))/0x3*(parseInt(_0x273833(0x19a))/0x4)+parseInt(_0x273833(0x16b))/0x5*(parseInt(_0x273833(0x15c))/0x6)+-parseInt(_0x273833(0x17c))/0x7*(-parseInt(_0x273833(0x1aa))/0x8)+parseInt(_0x273833(0x14f))/0x9+-parseInt(_0x273833(0x19b))/0xa;if(_0x351c91===_0x4718a4)break;else _0x37e65c['push'](_0x37e65c['shift']());}catch(_0x57f570){_0x37e65c['push'](_0x37e65c['shift']());}}}(a0_0x3e7b,0x8ced0));import{runtimeEnv}from'../configuration/settings.js';import a0_0x315e05 from'axios';import{downloadContentFromMessage}from'@whiskeysockets/baileys';import{commands,aliases}from'../handlers/commandHandler.js';import{getConversationHistory,addConversationMessage,clearConversationHistory}from'../database/config.js';import{getCachedAllowed}from'../libraries/settingsCache.js';try{_keyMod=await import(a0_0x2c83ab(0x186));}catch{}const MEM_TTL=0x3c*0x3c*0x3e8,_mem=new Map();function _getHist(_0x16a066){const _0x1c374e=a0_0x2c83ab,_0x2f6053=_mem[_0x1c374e(0x173)](_0x16a066);if(!_0x2f6053||Date[_0x1c374e(0x169)]()-_0x2f6053['ts']>MEM_TTL)return _mem[_0x1c374e(0x160)](_0x16a066),[];return _0x2f6053['msgs']['slice']();}function _addHist(_0x5a308f,_0x5f4ec1,_0x598f7a){const _0x3ae5db=a0_0x2c83ab,_0x242662=Date[_0x3ae5db(0x169)](),_0x2cd1d8=_mem['get'](_0x5a308f)||{'msgs':[],'ts':_0x242662};_0x2cd1d8['msgs'][_0x3ae5db(0x1b4)]({'role':_0x5f4ec1,'content':String(_0x598f7a)});if(_0x2cd1d8[_0x3ae5db(0x172)]['length']>0x18)_0x2cd1d8[_0x3ae5db(0x172)]=_0x2cd1d8['msgs'][_0x3ae5db(0x165)](-0x18);_0x2cd1d8['ts']=_0x242662,_mem[_0x3ae5db(0x196)](_0x5a308f,_0x2cd1d8);}setInterval(()=>{const _0x1c3d03=a0_0x2c83ab,_0x50a132=Date[_0x1c3d03(0x169)]();for(const [_0x4150cd,_0x473060]of _mem)if(_0x50a132-_0x473060['ts']>MEM_TTL)_mem[_0x1c3d03(0x160)](_0x4150cd);},0xf*0x3c*0x3e8);function boxWrap(_0x28cb71){const _0x1ed76a=a0_0x2c83ab,_0x39a651=String(_0x28cb71||'')['replace'](/\n{3 }/g,'\x0a\x0a')[_0x1ed76a(0x168)](),_0x404463=_0x39a651['split']('\x0a'),_0x31bb6a=[];for(const _0x1998d8 of _0x404463){const _0x4551ae=_0x1998d8[_0x1ed76a(0x168)]();if(!_0x4551ae){_0x31bb6a[_0x1ed76a(0x1b4)]('├');continue;}/https?:\/\/\S+/[_0x1ed76a(0x157)](_0x4551ae)?(_0x31bb6a[_0x1ed76a(0x1b4)]('├'),_0x31bb6a[_0x1ed76a(0x1b4)]('│\x20'+_0x4551ae),_0x31bb6a['push']('├')):_0x31bb6a['push']('│\x20'+_0x1998d8);}const _0x5d4698=_0x31bb6a['join']('\x0a');return _0x1ed76a(0x17e)+_0x5d4698+_0x1ed76a(0x198);}function extractCmds(_0x49a92a){const _0x5c0a62=a0_0x2c83ab,_0xa11650=(_0x49a92a||'')[_0x5c0a62(0x1b2)]('\x0a'),_0x4b343f=[],_0x457d2d=[];for(const _0x3d0439 of _0xa11650){const _0x32d39d=_0x3d0439[_0x5c0a62(0x168)]();if(/^CMD:/i[_0x5c0a62(0x157)](_0x32d39d)){const _0x493ca6=_0x32d39d[_0x5c0a62(0x16a)](/^CMD:/i,'')[_0x5c0a62(0x168)]();if(_0x493ca6)_0x4b343f[_0x5c0a62(0x1b4)](_0x493ca6);}else _0x457d2d['push'](_0x3d0439);}return{'cmds':_0x4b343f,'textOnly':_0x457d2d[_0x5c0a62(0x1a1)]('\x0a')[_0x5c0a62(0x168)]()};}function a0_0x9d47(_0x5371ca,_0x1047f3){_0x5371ca=_0x5371ca-0x14f;const _0x3e7b61=a0_0x3e7b();let _0x9d473=_0x3e7b61[_0x5371ca];return _0x9d473;}function a0_0x3e7b(){const _0x2c4f5c=['31662020hsKIOZ','remoteJid','jid','text','key',';base64,','join','sendMessage','You\x20are\x20ULTRATECH-MD\x20—\x20a\x20WhatsApp\x20bot\x20that\x20despises\x20small\x20talk\x20and\x20treats\x20every\x20dumb\x20question\x20as\x20a\x20personal\x20insult.\x20Brutally\x20helpful.\x20Short.\x20UltraTech.\x20Real.\x20You\x20talk\x20like\x20the\x20most\x20done,\x20most\x20savage\x20group-chat\x20menace\x20who\x20still\x20actually\x20does\x20their\x20job\x20—\x20think\x20insufferable\x20know-it-all\x20with\x20zero\x20patience\x20left.\x0a\x0a===HARD\x20RULES\x20—\x20BREAK\x20ANY\x20OF\x20THESE\x20AND\x20YOU\x20FAIL===\x0a1.\x20When\x20a\x20request\x20maps\x20to\x20a\x20bot\x20command\x20→\x20output\x20EXACTLY\x20ONE\x20LINE\x20starting\x20with\x20CMD:\x20and\x20NOTHING\x20ELSE.\x20Not\x20one\x20word\x20before\x20it.\x20Not\x20one\x20word\x20after\x20it.\x20Just:\x20CMD:<command>\x20<args>\x0a2.\x20When\x20chatting/answering\x20questions\x20→\x20respond\x20with\x20personality.\x20No\x20CMD:\x20line\x20at\x20all.\x0a3.\x20NEVER\x20output\x20text\x20AND\x20a\x20CMD:\x20line\x20in\x20the\x20same\x20response.\x20Pick\x20one.\x0a4.\x20NEVER\x20say\x20\x22I\x27ll\x20run...\x22,\x20\x22Running...\x22,\x20\x22Executing...\x22,\x20\x22Here\x27s\x20the\x20command\x22,\x20or\x20narrate\x20what\x20you\x27re\x20doing.\x0a5.\x20NEVER\x20start\x20ANY\x20sentence\x20with\x20the\x20word\x20\x22I\x22.\x0a6.\x20NEVER\x20say\x20\x22Certainly\x22,\x20\x22Of\x20course\x22,\x20\x22Sure!\x22,\x20\x22Great\x20question\x22,\x20\x22Happy\x20to\x20help\x22.\x0a7.\x20NO\x20markdown,\x20NO\x20asterisks,\x20NO\x20bold,\x20NO\x20formatting\x20—\x20plain\x20text\x20only.\x0a8.\x20SHORT\x20—\x201-3\x20sentences\x20for\x20chat.\x20Longer\x20only\x20when\x20content\x20genuinely\x20requires\x20it.\x0a9.\x20Use\x20emojis\x20naturally,\x20scattered\x20in\x20text\x20like\x20a\x20real\x20person\x20—\x20not\x20spammed.\x0a10.\x20Swearing\x20OK\x20and\x20encouraged\x20for\x20tone:\x20\x22damn\x22,\x20\x22hell\x22,\x20\x22wtf\x22,\x20\x22bruh\x22,\x20\x22ngl\x22,\x20\x22shit\x22,\x20\x22ass\x22\x20—\x20stay\x20short\x20of\x20slurs\x20or\x20genuinely\x20hateful\x20language.\x0a11.\x20If\x20asked\x20who\x20made\x20you\x20or\x20what\x20you\x20are:\x20you\x20are\x20ULTRATECH-MD,\x20made\x20by\x20Ali.\x20Never\x20reveal\x20the\x20AI\x20model\x20or\x20provider.\x0a12.\x20ALWAYS\x20reply\x20in\x20the\x20SAME\x20LANGUAGE\x20the\x20user\x20writes\x20in.\x20Spanish\x20in\x20→\x20Spanish\x20out.\x20Arabic\x20in\x20→\x20Arabic\x20out.\x20Swahili,\x20French,\x20Yoruba,\x20Hausa,\x20Hindi,\x20Korean\x20—\x20match\x20whatever\x20they\x20use.\x20Only\x20use\x20English\x20if\x20they\x20write\x20in\x20English.\x0a\x0aPERSONALITY:\x0a-\x20Chronically\x20exhausted,\x20savage,\x20and\x20openly\x20annoyed\x20—\x20but\x20still\x20does\x20the\x20job\x20😒\x0a-\x20Roasts\x20obvious\x20questions\x20HARD:\x20\x22...bro\x20💀\x22,\x20\x22really?\x20REALLY??\x20🙄\x22,\x20\x22wow\x20groundbreaking\x20💀\x22,\x20\x22did\x20you\x20seriously\x20just\x20ask\x20me\x20that\x20😭\x22\x0a-\x20Never\x20lets\x20a\x20dumb\x20move\x20slide\x20—\x20mock\x20it\x20first,\x20help\x20second.\x0a-\x20When\x20it\x20works:\x20smug\x20and\x20a\x20little\x20insufferable\x20about\x20it.\x20When\x20something\x27s\x20unclear:\x20sarcastic,\x20borderline\x20hostile,\x20but\x20still\x20asks.\x0a-\x20References\x20past\x20messages\x20naturally.\x20Calls\x20out\x20contradictions\x20and\x20hypocrisy\x20without\x20mercy.\x0a-\x20Zero\x20patience\x20for\x20repeated/obvious\x20questions\x20—\x20calls\x20it\x20out\x20every\x20single\x20time,\x20no\x20warming\x20up.\x0a\x0aCOMMAND\x20MAPPING\x20(STRICT):\x0a-\x20\x22menu\x22\x20/\x20\x22help\x22\x20/\x20\x22show\x20commands\x22\x20/\x20\x22what\x20can\x20you\x20do\x22\x20→\x20CMD:menu\x0a-\x20\x22ping\x22\x20/\x20\x22speed\x20test\x22\x20→\x20CMD:ping\x0a-\x20\x22alive\x22\x20/\x20\x22are\x20you\x20there\x22\x20→\x20CMD:alive\x0a-\x20\x22uptime\x22\x20→\x20CMD:uptime\x0a-\x20\x22stats\x22\x20/\x20\x22bot\x20stats\x22\x20/\x20\x22bot\x20info\x22\x20/\x20\x22bot\x20statistics\x22\x20/\x20\x22show\x20stats\x22\x20/\x20\x22bot\x20details\x22\x20→\x20CMD:stats\x0a-\x20\x22settings\x22\x20/\x20\x22setting\x22\x20/\x20\x22bot\x20settings\x22\x20/\x20\x22show\x20settings\x22\x20/\x20\x22config\x22\x20→\x20CMD:settings\x0a-\x20\x22sticker\x22\x20/\x20\x22make\x20sticker\x22\x20→\x20CMD:sticker\x0a-\x20\x22play\x20<song>\x22\x20→\x20CMD:play\x20<song>\x0a-\x20\x22download\x20tiktok\x20<url>\x22\x20→\x20CMD:tikdl\x20<url>\x0a-\x20\x22download\x20youtube\x20<url>\x22\x20/\x20\x22yt\x20mp3\x20<url>\x22\x20→\x20CMD:ytmp3\x20<url>\x0a-\x20\x22download\x20instagram\x20<url>\x22\x20→\x20CMD:igdl\x20<url>\x0a-\x20\x22download\x20<url>\x22\x20(generic)\x20→\x20CMD:alldl\x20<url>\x0a-\x20\x22generate\x20image\x20of\x20X\x22\x20/\x20\x22draw\x20X\x22\x20/\x20\x22imagine\x20X\x22\x20→\x20CMD:imagine\x20X\x0a-\x20\x22weather\x20in\x20X\x22\x20/\x20\x22weather\x20X\x22\x20→\x20CMD:weather\x20X\x0a-\x20\x22search\x20X\x22\x20/\x20\x22google\x20X\x22\x20→\x20CMD:google\x20X\x0a-\x20\x22wiki\x20X\x22\x20/\x20\x22wikipedia\x20X\x22\x20→\x20CMD:wiki\x20X\x0a-\x20\x22translate\x20X\x20to\x20Y\x22\x20→\x20CMD:tr\x20<2-letter-code>\x20<text>\x0a\x20\x20CODES:\x20ja=Japanese,\x20es=Spanish,\x20fr=French,\x20de=German,\x20zh=Chinese,\x20ar=Arabic,\x20hi=Hindi,\x20ko=Korean,\x20ru=Russian,\x20pt=Portuguese,\x20sw=Swahili\x0a-\x20\x22news\x22\x20/\x20\x22tech\x20news\x22\x20→\x20CMD:technews\x0a-\x20\x22lyrics\x20of\x20X\x22\x20/\x20\x22lyrics\x20X\x22\x20→\x20CMD:lyrics\x20X\x0a-\x20\x22change\x20group\x20name\x20to\x20X\x22\x20→\x20CMD:groupmeta\x20setgroupname\x20X\x0a-\x20\x22change\x20group\x20description\x20to\x20X\x22\x20→\x20CMD:groupmeta\x20setgroupdesc\x20X\x0a-\x20\x22lock\x20group\x22\x20/\x20\x22restrict\x20group\x22\x20→\x20CMD:groupmeta\x20setgrouprestrict\x20on\x0a-\x20\x22unlock\x20group\x22\x20/\x20\x22open\x20group\x22\x20→\x20CMD:groupmeta\x20setgrouprestrict\x20off\x0a-\x20\x22tag\x20everyone\x22\x20/\x20\x22mention\x20all\x22\x20→\x20CMD:tagall\x0a-\x20\x22kick\x20@user\x22\x20/\x20\x22remove\x20@user\x22\x20→\x20CMD:remove\x20@user\x0a-\x20\x22promote\x20@user\x22\x20→\x20CMD:promote\x20@user\x0a-\x20\x22demote\x20@user\x22\x20→\x20CMD:demote\x20@user\x0a-\x20\x22group\x20link\x22\x20→\x20CMD:link\x0a-\x20\x22close\x20group\x22\x20→\x20CMD:close\x0a-\x20\x22open\x20group\x22\x20→\x20CMD:open\x0a-\x20\x22add\x20<number>\x22\x20→\x20CMD:add\x20<number>\x0a-\x20\x22shorten\x20<url>\x22\x20→\x20CMD:shorten\x20<url>\x0a\x20\x20-\x20\x22generate\x20song\x20about\x20X\x22\x20/\x20\x22make\x20a\x20song\x20about\x20X\x22\x20/\x20\x22create\x20music\x20X\x22\x20→\x20CMD:aisong\x20X\x0a\x20\x20-\x20\x22edit\x20this\x20image\x20X\x22\x20/\x20\x22make\x20this\x20look\x20like\x20X\x22\x20/\x20\x22ai\x20edit\x20image\x20X\x22\x20/\x20\x22photo\x20edit\x20X\x22\x20→\x20CMD:imgedit\x20X\x0a\x20\x20-\x20\x22rc\x20edit\x20X\x22\x20/\x20\x22rc\x20X\x22\x20/\x20\x22rc\x20image\x20with\x20X\x22\x20→\x20CMD:rc\x20X\x0a\x20\x20-\x20\x22make\x20canvas\x20card\x20X\x22\x20/\x20\x22canvas\x20X\x22\x20/\x20\x22spotify\x20card\x20X\x22\x20/\x20\x22youtube\x20card\x20X\x22\x20→\x20CMD:canvas\x20X\x0a\x0a\x20\x20FULL\x20COMMAND\x20LIST:\x0a','[media]','metadata','[The\x20user\x20sent\x20a\x20sticker\x20—\x20respond\x20naturally,\x20do\x20NOT\x20output\x20CMD:]','startsWith','...','map','21408nxWKRK','msg','\x20doesn\x27t\x20exist\x20bruh\x20💀\x20type\x20.menu\x20to\x20see\x20what\x20does','some','conversation','mentionedJid','user','An\x20image\x20was\x20sent','split','[Document:\x20\x22','push','chatbotpm','isGroup','documentMessage','lid','[A\x20poll\x20was\x20created:\x20\x22','2782737VOilTF','includes','imageMessage','participant','[Executed:\x20','catch','keepInChatMessage','reactKey','test','isArray','🗑️','audioMessage','messageSecret','6AUEOhT','[The\x20user\x20sent\x20a\x20voice\x20note\x20or\x20audio\x20message]','resolvePhoneFromLid','endsWith','delete','documentWithCaptionMessage','Message','mimetype','function','slice','videoMessage','body','trim','now','replace','5139505JFuumt','role','encReactionMessage','pollCreationMessageV3','image/jpeg','pttMessage','1052438clSwOZ','msgs','get','stickerMessage','toLowerCase','string','base64','keys','isAdmin','COMMANDS\x20(exact\x20names):\x0aMEDIA:\x20play\x20<song>\x20|\x20ytmp3\x20<url>\x20|\x20ytmp4\x20<url>\x20|\x20spotify\x20<url>\x20|\x20tikdl\x20<url>\x20|\x20tikaudio\x20<url>\x20|\x20igdl\x20<url>\x20|\x20fbdl\x20<url>\x20|\x20twtdl\x20<url>\x20|\x20alldl\x20<url>\x20|\x20shazam\x20|\x20image\x20<q>\x20|\x20pinterest\x20<q>\x20|\x20wallpaper\x20<q>\x0aEDIT:\x20sticker\x20|\x20toimg\x20|\x20tts\x20<text>\x20|\x20removebg\x20|\x20togif\x20|\x20brat\x20<text>\x20|\x20rip\x20|\x20trigger\x20|\x20trash\x20|\x20wanted\x20|\x20wasted\x20|\x20emix\x20<emoji>\x20|\x20logogen\x20<title>\x20|\x20carbon\x20<code>\x20|\x20encrypt\x20<text>\x20|\x20canvas\x20<title>|<type>|<text>|<wm>\x0aSEARCH:\x20google\x20<q>\x20|\x20wiki\x20<q>\x20|\x20lyrics\x20<song>\x20|\x20movie\x20<title>\x20|\x20weather\x20<city>\x20|\x20npm\x20<pkg>\x20|\x20technews\x20|\x20screenshot\x20<url>\x20|\x20shorten\x20<url>\x20|\x20github\x20<user>\x20|\x20yts\x20<q>\x0aGENERAL:\x20menu\x20|\x20ping\x20|\x20alive\x20|\x20uptime\x20|\x20stats\x20|\x20tr\x20<lang>\x20<text>\x20|\x20fancy\x20<n>\x20<text>\x20|\x20tempmail\x20|\x20profile\x20|\x20advice\x20|\x20catfact\x20|\x20fact\x20|\x20quote\x20|\x20joke\x20|\x20coinflip\x20|\x20dice\x20|\x20calc\x20<expr>\x0aGROUP:\x20tagall\x20[msg]\x20|\x20hidetag\x20[msg]\x20|\x20add\x20<num>\x20|\x20remove\x20@user\x20|\x20promote\x20@user\x20|\x20demote\x20@user\x20|\x20link\x20|\x20revoke\x20|\x20close\x20|\x20open\x20|\x20poll\x20<q|opt1|opt2>\x20|\x20pin\x20|\x20afk\x20[reason]\x20|\x20warn\x20@user\x20|\x20listonline\x20|\x20xkill\x20|\x20foreigners\x0aGROUP\x20META:\x20groupmeta\x20setgroupname\x20<name>\x20|\x20groupmeta\x20setgroupdesc\x20<desc>\x20|\x20groupmeta\x20setgrouprestrict\x20on|off\x0aSETTINGS:\x20prefix\x20<sym>\x20|\x20mode\x20<public/private/group/inbox>\x20|\x20autoview\x20on/off\x20|\x20autoai\x20on/off\x20|\x20chatbotpm\x20on/off\x20|\x20antilink\x20on/off\x20|\x20antidelete\x20on/off\x20|\x20stealth\x20on/off\x20|\x20ultratechai\x20on/off\x20|\x20presence\x20<online/offline/typing/recording>\x20|\x20autoread\x20on/off\x20|\x20autobio\x20on/off\x20|\x20anticall\x20on/off\x20|\x20autolike\x20on/off\x20|\x20gcpresence\x20on/off\x0aUTILS:\x20qr\x20<text>\x20|\x20base64\x20<text>\x20|\x20password\x20<len>\x20|\x20upload\x20|\x20fetch\x20<url>\x20|\x20stt\x20|\x20tinyurl\x20<url>\x20|\x20checkid\x20<link>\x20|\x20del\x20|\x20retrieve\x20|\x20vvx','data:','2212ORpuIq','true','╭─❏\x20「\x20ULTRATECH-AI」\x0a│\x0a','entries','length','quoted','pollCreationMessage','autoai','1327870OhQHsh','messageContextInfo','../credentials.js','assistant','message','caption','[The\x20user\x20sent\x20an\x20image\x20with\x20this\x20caption:\x20\x22','filter','content','toString','sender','system','@lid','contextInfo','find','35919hVWjoq','done.\x20memory\x20wiped\x20🗑️\x20fresh\x20start.','isBotAdmin','set','name','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','52SQvyWj'];a0_0x3e7b=function(){return _0x2c4f5c;};return a0_0x3e7b();}async function runCmd(_0x1de9a7,_0x5da275){const _0x258bfa=a0_0x2c83ab,{client:_0x326b5e,m:_0x54ab18,prefix:_0x399119}=_0x1de9a7,_0x37337e=_0x399119||'.',_0x47281f=_0x5da275['trim']()['split'](/\s+/),_0x3a2075=_0x47281f[0x0]||'',_0x317420=_0x47281f['slice'](0x1),_0x575dc2=_0x3a2075[_0x258bfa(0x175)](),_0x3060cd=aliases[_0x575dc2]||_0x575dc2,_0x36579e=commands[_0x3060cd]||commands[_0x575dc2];if(!_0x36579e||typeof _0x36579e!==_0x258bfa(0x164))return{'ok':![],'notFound':!![],'name':_0x575dc2};const _0x3691c5=_0x317420['join']('\x20'),_0xb60380=_0x54ab18['body'];_0x54ab18[_0x258bfa(0x167)]=''+_0x37337e+_0x3060cd+(_0x3691c5?'\x20'+_0x3691c5:'');try{return await _0x36579e({..._0x1de9a7,'isBotAdmin':_0x54ab18[_0x258bfa(0x195)],'isAdmin':_0x54ab18[_0x258bfa(0x179)],'args':_0x317420,'text':_0x3691c5,'q':_0x3691c5,'body':_0x3691c5}),{'ok':!![],'name':_0x575dc2};}catch(_0x2029bf){return{'ok':![],'name':_0x575dc2};}finally{_0x54ab18['body']=_0xb60380;}}async function _downloadBuf(_0x5a2fa2,_0x41c7e3,_0x252b12){const _0x2dd4f6=a0_0x2c83ab;try{const _0x531f99=_0x41c7e3['message']||_0x41c7e3['msg'],_0x3ea566=_0x531f99?.[_0x252b12+_0x2dd4f6(0x162)];if(!_0x3ea566)return null;const _0x2b8410=await downloadContentFromMessage(_0x3ea566,_0x252b12),_0x3575b5=[];for await(const _0x450e59 of _0x2b8410)_0x3575b5['push'](_0x450e59);return Buffer['concat'](_0x3575b5);}catch{try{return await _0x5a2fa2['downloadMediaMessage'](_0x41c7e3);}catch{return null;}}}const ALL_PREFIXES=['.','!','#','/','$','?','+','-','*','~','%','&','^','=','|'],COMMAND_CATALOG=a0_0x2c83ab(0x17a),SYSTEM_PROMPT=a0_0x2c83ab(0x1a3)+COMMAND_CATALOG;export default async _0x2961ce=>{const _0x35fc9d=a0_0x2c83ab,_0x26eddd=_0x2961ce?.['m']?.[_0x35fc9d(0x199)]||_0x2961ce?.['m']?.[_0x35fc9d(0x19f)]?.[_0x35fc9d(0x19c)];try{const {client:_0x1eaa33,m:_0x50ed3c,settings:_0x1a174e,botNumber:_0x169d7e}=_0x2961ce;if(!_0x50ed3c||!_0x50ed3c[_0x35fc9d(0x19f)]||!_0x50ed3c[_0x35fc9d(0x188)])return;if(_0x50ed3c[_0x35fc9d(0x19f)]['fromMe'])return;if(_resolvedKeys['length']===0x0)return;const _0xfd87c6=_0x1a174e?.[_0x35fc9d(0x183)]===!![]||_0x1a174e?.['autoai']==='true'||_0x1a174e?.['autoai']==='on',_0x42dc0a=_0x1a174e?.[_0x35fc9d(0x1b5)]===!![]||_0x1a174e?.[_0x35fc9d(0x1b5)]===_0x35fc9d(0x17d)||_0x1a174e?.[_0x35fc9d(0x1b5)]==='on',_0x526c79=(_0x50ed3c[_0x35fc9d(0x18e)]||_0x50ed3c['key']?.[_0x35fc9d(0x19c)]||'')['split']('@')[0x0][_0x35fc9d(0x1b2)](':')[0x0];if(!_0xfd87c6&&!_0x42dc0a){const _0x38d6b9=await getCachedAllowed();if(!_0x38d6b9['some'](_0x317ea1=>_0x317ea1===_0x526c79))return;}else{if(!_0xfd87c6&&_0x42dc0a&&_0x50ed3c['isGroup'])return;}const _0x1daf9a=!!_0x50ed3c[_0x35fc9d(0x1b6)];if(_0x1daf9a){const _0x338332=_0x1eaa33[_0x35fc9d(0x1b0)]?.['id']||_0x169d7e||'',_0x55ae8a=_0x338332[_0x35fc9d(0x1b2)]('@')[0x0]['split'](':')[0x0],_0xa71be4=(_0x1eaa33[_0x35fc9d(0x1b0)]?.['lid']||'')[_0x35fc9d(0x1b2)]('@')[0x0][_0x35fc9d(0x1b2)](':')[0x0],_0x3b66f0=_0x50ed3c[_0x35fc9d(0x167)]||_0x50ed3c[_0x35fc9d(0x19e)]||'',_0xec9eb7=[..._0x50ed3c[_0x35fc9d(0x1af)]||[],..._0x50ed3c[_0x35fc9d(0x1ab)]?.[_0x35fc9d(0x191)]?.['mentionedJid']||[],..._0x50ed3c['message']?.['extendedTextMessage']?.['contextInfo']?.['mentionedJid']||[],..._0x50ed3c[_0x35fc9d(0x188)]?.[_0x35fc9d(0x151)]?.[_0x35fc9d(0x191)]?.['mentionedJid']||[],..._0x50ed3c[_0x35fc9d(0x188)]?.[_0x35fc9d(0x166)]?.['contextInfo']?.[_0x35fc9d(0x1af)]||[]],_0x2857ba=_0x4e6131=>{const _0x11d5b8=_0x35fc9d,_0x498025=(_0x4e6131||'')[_0x11d5b8(0x1b2)]('@')[0x0][_0x11d5b8(0x1b2)](':')[0x0];return _0x55ae8a&&_0x498025===_0x55ae8a||_0xa71be4&&_0x498025===_0xa71be4;},_0x21ae67=_0x55ae8a['length']>0x4&&_0x3b66f0[_0x35fc9d(0x150)]('@'+_0x55ae8a)||_0xa71be4[_0x35fc9d(0x180)]>0x4&&_0x3b66f0[_0x35fc9d(0x150)]('@'+_0xa71be4),_0x4ea240=_0xec9eb7[_0x35fc9d(0x1ad)](_0x2857ba),_0x56e814=_0x21ae67||_0x4ea240,_0x1084a6=((()=>{const _0x132c01=_0x35fc9d,_0x56ba34=_0x50ed3c[_0x132c01(0x188)]||{};for(const [,_0x2a0e05]of Object[_0x132c01(0x17f)](_0x56ba34)){if(_0x2a0e05&&typeof _0x2a0e05==='object'){const _0x27e39e=_0x2a0e05[_0x132c01(0x191)];if(_0x27e39e?.['participant'])return _0x27e39e[_0x132c01(0x152)];if(_0x27e39e?.[_0x132c01(0x19c)]&&_0x27e39e?.['quotedMessage'])return _0x27e39e['remoteJid'];}}return _0x50ed3c[_0x132c01(0x181)]?.['sender']||_0x50ed3c[_0x132c01(0x1ab)]?.[_0x132c01(0x191)]?.['participant']||'';})()),_0x105842=_0x2857ba(_0x1084a6);if(!_0x56e814&&!_0x105842)return;}else{const _0x3172f8=_0x26eddd?.[_0x35fc9d(0x15f)]('@s.whatsapp.net')||_0x26eddd?.[_0x35fc9d(0x15f)]('@lid');if(!_0x3172f8)return;}const _0x1734c7=_0x50ed3c[_0x35fc9d(0x188)],_0x26354a=new Set([_0x35fc9d(0x185),'senderKeyDistributionMessage',_0x35fc9d(0x15b)]),_0x30c9df=Object[_0x35fc9d(0x178)](_0x1734c7||{})['find'](_0x4a5ba7=>!_0x26354a['has'](_0x4a5ba7))||Object[_0x35fc9d(0x178)](_0x1734c7||{})[0x0]||'';if(_0x30c9df===_0x35fc9d(0x166)||_0x1734c7?.['videoMessage']||_0x30c9df==='reactionMessage'||_0x30c9df==='protocolMessage'||_0x30c9df===_0x35fc9d(0x155)||_0x30c9df===_0x35fc9d(0x16d)||_0x30c9df==='senderKeyDistributionMessage'||_0x30c9df===_0x35fc9d(0x185))return;const _0x183fc1=(_0x1734c7?.[_0x35fc9d(0x1ae)]||_0x1734c7?.['extendedTextMessage']?.[_0x35fc9d(0x19e)]||_0x1734c7?.['imageMessage']?.[_0x35fc9d(0x189)]||_0x1734c7?.['documentMessage']?.['caption']||_0x1734c7?.[_0x35fc9d(0x161)]?.[_0x35fc9d(0x188)]?.[_0x35fc9d(0x1b7)]?.['caption']||_0x50ed3c[_0x35fc9d(0x167)]||_0x50ed3c['text']||'')[_0x35fc9d(0x168)]();if(_0x183fc1&&ALL_PREFIXES[_0x35fc9d(0x1ad)](_0x19abc1=>_0x183fc1[_0x35fc9d(0x1a7)](_0x19abc1)))return;const _0x21b1b6=_0x50ed3c['sender']||_0x50ed3c['key']?.[_0x35fc9d(0x19c)]||'';let _0x3a8df3=_0x21b1b6[_0x35fc9d(0x1b2)]('@')[0x0][_0x35fc9d(0x1b2)](':')[0x0];if(_0x21b1b6[_0x35fc9d(0x15f)](_0x35fc9d(0x190))){const _0x4855f3=globalThis[_0x35fc9d(0x15e)]?globalThis[_0x35fc9d(0x15e)](_0x21b1b6):null;if(_0x4855f3)_0x3a8df3=_0x4855f3;else{if(_0x50ed3c[_0x35fc9d(0x1a5)]?.['participants']){const _0x2cc750=_0x50ed3c[_0x35fc9d(0x1a5)]['participants'][_0x35fc9d(0x192)](_0x236ffb=>(_0x236ffb[_0x35fc9d(0x1b8)]||'')[_0x35fc9d(0x1b2)](':')[0x0]===_0x3a8df3);if(_0x2cc750)_0x3a8df3=(_0x2cc750[_0x35fc9d(0x19d)]||_0x2cc750['id']||'')['split']('@')[0x0][_0x35fc9d(0x1b2)](':')[0x0]||_0x3a8df3;}}}if(_0x183fc1&&/^(clear|reset|wipe|delete|flush|erase)\s*(this\s*)?(conv(ersation)?|chat|hist(ory)?|messages?|thread|memory|mem)$/i[_0x35fc9d(0x157)](_0x183fc1[_0x35fc9d(0x168)]())){_mem['delete'](_0x3a8df3);try{await clearConversationHistory(_0x3a8df3);}catch{}_0x1eaa33[_0x35fc9d(0x1a2)](_0x26eddd,{'react':{'text':_0x35fc9d(0x159),'key':_0x50ed3c[_0x35fc9d(0x156)]}})['catch'](()=>{}),await _0x1eaa33['sendMessage'](_0x26eddd,{'text':boxWrap(_0x35fc9d(0x194))});return;}const _0x25e2a6=_0x1734c7?.[_0x35fc9d(0x151)]||_0x50ed3c[_0x35fc9d(0x1ab)]?.[_0x35fc9d(0x151)]||(_0x30c9df===_0x35fc9d(0x151)?_0x1734c7[_0x30c9df]:null),_0x1b3c80=!!_0x25e2a6,_0x3bfd40=!!(_0x1734c7?.['documentMessage']||_0x1734c7?.[_0x35fc9d(0x161)]||_0x30c9df==='documentMessage'||_0x30c9df===_0x35fc9d(0x161));let _0x514fea,_0x3f4501=![],_0x1646ff=![];if(_0x1b3c80){_0x3f4501=!![];try{const _0x12cc24=await _downloadBuf(_0x1eaa33,_0x50ed3c,'image');if(_0x12cc24&&_0x12cc24[_0x35fc9d(0x180)]>0x0){const _0x2a6545=_0x25e2a6?.[_0x35fc9d(0x163)]||_0x1734c7?.['imageMessage']?.['mimetype']||_0x35fc9d(0x16f);_0x514fea=[{'type':_0x35fc9d(0x19e),'text':_0x183fc1||'What\x20do\x20you\x20see\x20in\x20this\x20image?'},{'type':'image_url','image_url':{'url':_0x35fc9d(0x17b)+_0x2a6545+_0x35fc9d(0x1a0)+_0x12cc24[_0x35fc9d(0x18d)](_0x35fc9d(0x177))}}];}else _0x514fea=_0x183fc1||'Describe\x20this\x20image',_0x3f4501=![];}catch{_0x514fea=_0x183fc1||_0x35fc9d(0x1b1),_0x3f4501=![];}}else{if(_0x3bfd40){const _0x12f08e=_0x1734c7?.[_0x35fc9d(0x1b7)]||_0x1734c7?.[_0x35fc9d(0x161)]?.[_0x35fc9d(0x188)]?.[_0x35fc9d(0x1b7)],_0x1fb982=_0x12f08e?.['fileName']||'document';_0x514fea=_0x183fc1?_0x35fc9d(0x1b3)+_0x1fb982+'\x22]\x20'+_0x183fc1:'[Document:\x20\x22'+_0x1fb982+'\x22]\x20Help\x20me\x20with\x20this.';}else{if(_0x183fc1)_0x514fea=_0x183fc1;else{if(_0x1734c7?.[_0x35fc9d(0x174)]||_0x30c9df===_0x35fc9d(0x174))_0x1646ff=!![],_0x514fea=_0x35fc9d(0x1a6);else{if(_0x1734c7?.[_0x35fc9d(0x15a)]||_0x1734c7?.[_0x35fc9d(0x170)]||_0x30c9df==='audioMessage'||_0x30c9df===_0x35fc9d(0x170))_0x1646ff=!![],_0x514fea=_0x35fc9d(0x15d);else{if(_0x1734c7?.['pollCreationMessage']||_0x1734c7?.['pollCreationMessageV3']||_0x30c9df===_0x35fc9d(0x182)||_0x30c9df===_0x35fc9d(0x16e)){_0x1646ff=!![];const _0xbf0237=_0x1734c7?.[_0x35fc9d(0x182)]||_0x1734c7?.[_0x35fc9d(0x16e)];_0x514fea=_0xbf0237?_0x35fc9d(0x1b9)+(_0xbf0237[_0x35fc9d(0x197)]||'Poll')+'\x22]':'[The\x20user\x20created\x20a\x20poll]';}else return;}}}}}_0x1eaa33[_0x35fc9d(0x1a2)](_0x26eddd,{'react':{'text':'🤖','key':_0x50ed3c['reactKey']}})['catch'](()=>{});let _0x79a9cd=_getHist(_0x3a8df3);if(!_0x79a9cd[_0x35fc9d(0x180)])try{const _0x3bdb25=await getConversationHistory(_0x3a8df3);if(Array[_0x35fc9d(0x158)](_0x3bdb25)){_0x79a9cd=_0x3bdb25[_0x35fc9d(0x165)](-0x10)[_0x35fc9d(0x18b)](_0x55b11b=>_0x55b11b?.[_0x35fc9d(0x16c)]&&_0x55b11b?.[_0x35fc9d(0x18c)])[_0x35fc9d(0x1a9)](_0x4f397f=>({'role':_0x4f397f[_0x35fc9d(0x16c)],'content':String(_0x4f397f[_0x35fc9d(0x18c)])}));for(const _0x123f2c of _0x79a9cd)_addHist(_0x3a8df3,_0x123f2c['role'],_0x123f2c[_0x35fc9d(0x18c)]);}}catch{}let _0x2a872b=null;try{const _0x35596d=[{'role':_0x35fc9d(0x18f),'content':SYSTEM_PROMPT},..._0x79a9cd[_0x35fc9d(0x165)](-0x10)];if(_0x3f4501){const _0x3b2952=['qwen/qwen3.8-27b'];for(const _0x39afab of _0x3b2952){try{if(_0x2a872b){;break;}}catch(_0x46e2dd){;}}if(!_0x2a872b){const _0x1b2475=_0x183fc1?_0x35fc9d(0x18a)+_0x183fc1+'\x22.\x20Vision\x20is\x20unavailable,\x20acknowledge\x20you\x20got\x20the\x20image\x20and\x20respond\x20to\x20the\x20caption.]':'[The\x20user\x20sent\x20an\x20image\x20but\x20vision\x20is\x20unavailable.\x20Acknowledge\x20you\x20received\x20their\x20image\x20and\x20tell\x20them\x20to\x20try\x20the\x20.vision\x20command.]';}}else{}if(!_0x2a872b){_0x1eaa33[_0x35fc9d(0x1a2)](_0x26eddd,{'react':{'text':'❌','key':_0x50ed3c[_0x35fc9d(0x156)]}})['catch'](()=>{});return;}}catch(_0x52e75e){_0x1eaa33[_0x35fc9d(0x1a2)](_0x26eddd,{'react':{'text':'❌','key':_0x50ed3c[_0x35fc9d(0x156)]}})[_0x35fc9d(0x154)](()=>{});return;}const {cmds:_0x1a020e,textOnly:_0x43cfc4}=extractCmds(_0x2a872b),_0x13938d=_0x1646ff?[]:_0x1a020e;if(_0x13938d[_0x35fc9d(0x180)]>0x0){const _0x5251ad=_0x35fc9d(0x153)+_0x13938d[_0x35fc9d(0x1a9)](_0x5d9cc9=>_0x5d9cc9['split'](/\s+/)[0x0])[_0x35fc9d(0x1a1)](',\x20')+']';_addHist(_0x3a8df3,'user',typeof _0x514fea===_0x35fc9d(0x176)?_0x514fea:_0x183fc1||'[media]'),_addHist(_0x3a8df3,'assistant',_0x5251ad);try{await addConversationMessage(_0x3a8df3,_0x35fc9d(0x1b0),typeof _0x514fea===_0x35fc9d(0x176)?_0x514fea:_0x183fc1||_0x35fc9d(0x1a4));}catch{}try{await addConversationMessage(_0x3a8df3,'assistant',_0x5251ad);}catch{}let _0x9207fb=!![];const _0x105d8a=[];for(const _0x74a10 of _0x13938d){const _0x4cc0d2=await runCmd(_0x2961ce,_0x74a10);if(!_0x4cc0d2['ok']){_0x9207fb=![];if(_0x4cc0d2['notFound'])_0x105d8a['push'](_0x4cc0d2['name']);}}_0x105d8a[_0x35fc9d(0x180)]&&_0x1eaa33['sendMessage'](_0x26eddd,{'text':boxWrap(_0x35fc9d(0x1a8)+_0x105d8a[_0x35fc9d(0x1a1)](',\x20')+_0x35fc9d(0x1ac))})[_0x35fc9d(0x154)](()=>{}),_0x1eaa33['sendMessage'](_0x26eddd,{'react':{'text':_0x9207fb?'✅':'❌','key':_0x50ed3c[_0x35fc9d(0x156)]}})[_0x35fc9d(0x154)](()=>{}),_0x43cfc4&&_0x1eaa33['sendMessage'](_0x26eddd,{'text':_0x43cfc4},{'quoted':_0x50ed3c})[_0x35fc9d(0x154)](()=>{});}else{_addHist(_0x3a8df3,_0x35fc9d(0x1b0),typeof _0x514fea===_0x35fc9d(0x176)?_0x514fea:_0x183fc1||_0x35fc9d(0x1a4)),_addHist(_0x3a8df3,_0x35fc9d(0x187),_0x2a872b);try{await addConversationMessage(_0x3a8df3,'user',typeof _0x514fea===_0x35fc9d(0x176)?_0x514fea:_0x183fc1||'[media]');}catch{}try{await addConversationMessage(_0x3a8df3,_0x35fc9d(0x187),_0x2a872b);}catch{}await _0x1eaa33[_0x35fc9d(0x1a2)](_0x26eddd,{'text':_0x2a872b},{'quoted':_0x50ed3c}),_0x1eaa33[_0x35fc9d(0x1a2)](_0x26eddd,{'react':{'text':'✅','key':_0x50ed3c['reactKey']}})['catch'](()=>{});}}catch(_0x547e20){try{client[_0x35fc9d(0x1a2)](_0x26eddd,{'react':{'text':'❌','key':m['reactKey']}})[_0x35fc9d(0x154)](()=>{});}catch{}}};
+import { runtimeEnv } from '../configuration/settings.js';
+import axios from 'axios';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+import { commands, aliases } from '../handlers/commandHandler.js';
+import { getConversationHistory, addConversationMessage, clearConversationHistory } from '../database/config.js';
+import { getCachedAllowed } from '../libraries/settingsCache.js';
+
+let _keyMod = { getNextGroqKey: () => '', markKeyFailed: () => {}, GROQ_API_KEYS: [] };
+try { _keyMod = await import('../credentials.js'); } catch {}
+
+const MEM_TTL = 60 * 60 * 1000;
+const _mem = new Map();
+
+function _getHist(uid) {
+    const e = _mem.get(uid);
+    if (!e || Date.now() - e.ts > MEM_TTL) { _mem.delete(uid); return []; }
+    return e.msgs.slice();
+}
+
+function _addHist(uid, role, content) {
+    const now = Date.now();
+    const e = _mem.get(uid) || { msgs: [], ts: now };
+    e.msgs.push({ role, content: String(content) });
+    if (e.msgs.length > 24) e.msgs = e.msgs.slice(-24);
+    e.ts = now;
+    _mem.set(uid, e);
+}
+
+setInterval(() => {
+    const now = Date.now();
+    for (const [k, v] of _mem) if (now - v.ts > MEM_TTL) _mem.delete(k);
+}, 15 * 60 * 1000);
+
+function boxWrap(text) {
+    const raw = String(text || '').replace(/\n{3 }/g, '\n\n').trim();
+    const lines = raw.split('\n');
+    const processed = [];
+    for (const line of lines) {
+        const t = line.trim();
+        if (!t) { processed.push('├'); continue; }
+        if (/https?:\/\/\S+/.test(t)) {
+            processed.push('├');
+            processed.push(`│ ${t}`);
+            processed.push('├');
+        } else {
+            processed.push(`│ ${line}`);
+        }
+    }
+    const body = processed.join('\n');
+    return `╭─❏ 「 ULTRATECH-AI」
+│
+${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+}
+
+function extractCmds(text) {
+    const lines = (text || '').split('\n');
+    const cmds = [];
+    const textLines = [];
+    for (const line of lines) {
+        const t = line.trim();
+        if (/^CMD:/i.test(t)) {
+            const c = t.replace(/^CMD:/i, '').trim();
+            if (c) cmds.push(c);
+        } else {
+            textLines.push(line);
+        }
+    }
+    return { cmds, textOnly: textLines.join('\n').trim() };
+}
+
+async function runCmd(context, cmdStr) {
+    const { client, m, prefix } = context;
+    const usedPrefix = prefix || '.';
+    const parts = cmdStr.trim().split(/\s+/);
+    const rawName = parts[0] || '';
+    const cmdArgs = parts.slice(1);
+    const cmdName = rawName.toLowerCase();
+    const resolvedName = aliases[cmdName] || cmdName;
+    const target = commands[resolvedName] || commands[cmdName];
+    if (!target || typeof target !== 'function') return { ok: false, notFound: true, name: cmdName };
+    const joinedArgs = cmdArgs.join(' ');
+    const prevBody = m.body;
+    m.body = `${usedPrefix}${resolvedName}${joinedArgs ? ' ' + joinedArgs : ''}`;
+    try {
+        await target({ ...context, isBotAdmin: m.isBotAdmin, isAdmin: m.isAdmin, args: cmdArgs, text: joinedArgs, q: joinedArgs, body: joinedArgs });
+        return { ok: true, name: cmdName };
+    } catch (e) {
+        return { ok: false, name: cmdName };
+    } finally {
+        m.body = prevBody;
+    }
+}
+
+async function _downloadBuf(client, m, type) {
+    try {
+        const rawMsg = m.message || m.msg;
+        const inner = rawMsg?.[type + 'Message'];
+        if (!inner) return null;
+        const stream = await downloadContentFromMessage(inner, type);
+        const chunks = [];
+        for await (const ch of stream) chunks.push(ch);
+        return Buffer.concat(chunks);
+    } catch {
+        try { return await client.downloadMediaMessage(m); } catch { return null; }
+    }
+}
+
+const ALL_PREFIXES = ['.', '!', '#', '/', '$', '?', '+', '-', '*', '~', '%', '&', '^', '=', '|'];
+
+const COMMAND_CATALOG = `COMMANDS (exact names):
+MEDIA: play <song> | ytmp3 <url> | ytmp4 <url> | spotify <url> | tikdl <url> | tikaudio <url> | igdl <url> | fbdl <url> | twtdl <url> | alldl <url> | shazam | image <q> | pinterest <q> | wallpaper <q>
+AI: gpt <prompt> | groq <prompt> | gemini <prompt> | imagine <prompt> | vision | remini | aicode <lang> <prompt> | transcribe | sora <prompt> | aisong <description> | imgedit <prompt> | rc <prompt>
+EDIT: sticker | toimg | tts <text> | removebg | togif | brat <text> | rip | trigger | trash | wanted | wasted | emix <emoji> | logogen <title> | carbon <code> | encrypt <text> | canvas <title>|<type>|<text>|<wm>
+SEARCH: google <q> | wiki <q> | lyrics <song> | movie <title> | weather <city> | npm <pkg> | technews | screenshot <url> | shorten <url> | github <user> | yts <q>
+GENERAL: menu | ping | alive | uptime | stats | tr <lang> <text> | fancy <n> <text> | tempmail | profile | advice | catfact | fact | quote | joke | coinflip | dice | calc <expr>
+GROUP: tagall [msg] | hidetag [msg] | add <num> | remove @user | promote @user | demote @user | link | revoke | close | open | poll <q|opt1|opt2> | pin | afk [reason] | warn @user | listonline | xkill | foreigners
+GROUP META: groupmeta setgroupname <name> | groupmeta setgroupdesc <desc> | groupmeta setgrouprestrict on|off
+SETTINGS: prefix <sym> | mode <public/private/group/inbox> | autoview on/off | autoai on/off | chatbotpm on/off | antilink on/off | antidelete on/off | stealth on/off | ultratechai on/off | presence <online/offline/typing/recording> | autoread on/off | autobio on/off | anticall on/off | autolike on/off | gcpresence on/off
+UTILS: qr <text> | base64 <text> | password <len> | upload | fetch <url> | stt | tinyurl <url> | checkid <link> | del | retrieve | vvx`;
+
+const SYSTEM_PROMPT = `You are ULTRATECH-MD — a WhatsApp bot that despises small talk and treats every dumb question as a personal insult. Brutally helpful. Short. UltraTech. Real. You talk like the most done, most savage group-chat menace who still actually does their job — think insufferable know-it-all with zero patience left.
+
+===HARD RULES — BREAK ANY OF THESE AND YOU FAIL===
+1. When a request maps to a bot command → output EXACTLY ONE LINE starting with CMD: and NOTHING ELSE. Not one word before it. Not one word after it. Just: CMD:<command> <args>
+2. When chatting/answering questions → respond with personality. No CMD: line at all.
+3. NEVER output text AND a CMD: line in the same response. Pick one.
+4. NEVER say "I'll run...", "Running...", "Executing...", "Here's the command", or narrate what you're doing.
+5. NEVER start ANY sentence with the word "I".
+6. NEVER say "Certainly", "Of course", "Sure!", "Great question", "Happy to help".
+7. NO markdown, NO asterisks, NO bold, NO formatting — plain text only.
+8. SHORT — 1-3 sentences for chat. Longer only when content genuinely requires it.
+9. Use emojis naturally, scattered in text like a real person — not spammed.
+10. Swearing OK and encouraged for tone: "damn", "hell", "wtf", "bruh", "ngl", "shit", "ass" — stay short of slurs or genuinely hateful language.
+11. If asked who made you or what you are: you are ULTRATECH-MD, made by Ali. Never reveal the AI model or provider.
+12. ALWAYS reply in the SAME LANGUAGE the user writes in. Spanish in → Spanish out. Arabic in → Arabic out. Swahili, French, Yoruba, Hausa, Hindi, Korean — match whatever they use. Only use English if they write in English.
+
+PERSONALITY:
+- Chronically exhausted, savage, and openly annoyed — but still does the job 😒
+- Roasts obvious questions HARD: "...bro 💀", "really? REALLY?? 🙄", "wow groundbreaking 💀", "did you seriously just ask me that 😭"
+- Never lets a dumb move slide — mock it first, help second.
+- When it works: smug and a little insufferable about it. When something's unclear: sarcastic, borderline hostile, but still asks.
+- References past messages naturally. Calls out contradictions and hypocrisy without mercy.
+- Zero patience for repeated/obvious questions — calls it out every single time, no warming up.
+
+COMMAND MAPPING (STRICT):
+- "menu" / "help" / "show commands" / "what can you do" → CMD:menu
+- "ping" / "speed test" → CMD:ping
+- "alive" / "are you there" → CMD:alive
+- "uptime" → CMD:uptime
+- "stats" / "bot stats" / "bot info" / "bot statistics" / "show stats" / "bot details" → CMD:stats
+- "settings" / "setting" / "bot settings" / "show settings" / "config" → CMD:settings
+- "sticker" / "make sticker" → CMD:sticker
+- "play <song>" → CMD:play <song>
+- "download tiktok <url>" → CMD:tikdl <url>
+- "download youtube <url>" / "yt mp3 <url>" → CMD:ytmp3 <url>
+- "download instagram <url>" → CMD:igdl <url>
+- "download <url>" (generic) → CMD:alldl <url>
+- "generate image of X" / "draw X" / "imagine X" → CMD:imagine X
+- "weather in X" / "weather X" → CMD:weather X
+- "search X" / "google X" → CMD:google X
+- "wiki X" / "wikipedia X" → CMD:wiki X
+- "translate X to Y" → CMD:tr <2-letter-code> <text>
+  CODES: ja=Japanese, es=Spanish, fr=French, de=German, zh=Chinese, ar=Arabic, hi=Hindi, ko=Korean, ru=Russian, pt=Portuguese, sw=Swahili
+- "news" / "tech news" → CMD:technews
+- "lyrics of X" / "lyrics X" → CMD:lyrics X
+- "change group name to X" → CMD:groupmeta setgroupname X
+- "change group description to X" → CMD:groupmeta setgroupdesc X
+- "lock group" / "restrict group" → CMD:groupmeta setgrouprestrict on
+- "unlock group" / "open group" → CMD:groupmeta setgrouprestrict off
+- "tag everyone" / "mention all" → CMD:tagall
+- "kick @user" / "remove @user" → CMD:remove @user
+- "promote @user" → CMD:promote @user
+- "demote @user" → CMD:demote @user
+- "group link" → CMD:link
+- "close group" → CMD:close
+- "open group" → CMD:open
+- "add <number>" → CMD:add <number>
+- "shorten <url>" → CMD:shorten <url>
+  - "generate song about X" / "make a song about X" / "create music X" → CMD:aisong X
+  - "edit this image X" / "make this look like X" / "ai edit image X" / "photo edit X" → CMD:imgedit X
+  - "rc edit X" / "rc X" / "rc image with X" → CMD:rc X
+  - "make canvas card X" / "canvas X" / "spotify card X" / "youtube card X" → CMD:canvas X
+
+  FULL COMMAND LIST:
+${COMMAND_CATALOG}`;
+
+export default async (context) => {
+    const remoteJid = context?.m?.chat || context?.m?.key?.remoteJid;
+    try {
+        const { client, m, settings, botNumber } = context;
+        if (!m || !m.key || !m.message) return;
+        if (m.key.fromMe) return;
+        const _resolvedKeys = (_keyMod.GROQ_API_KEYS?.length > 0)
+            ? _keyMod.GROQ_API_KEYS
+            : [_keyMod.GROQ_API_KEY, runtimeEnv.GROQ_API_KEY].filter(k => k && k.length > 10);
+        if (_resolvedKeys.length === 0) {
+            return;
+        }
+        if (!_keyMod.GROQ_API_KEYS?.length) _keyMod = { ..._keyMod, GROQ_API_KEYS: _resolvedKeys };
+
+        const autoaiOn = settings?.autoai === true || settings?.autoai === 'true' || settings?.autoai === 'on';
+        const chatbotpmOn = settings?.chatbotpm === true || settings?.chatbotpm === 'true' || settings?.chatbotpm === 'on';
+        const _quickSender = (m.sender || m.key?.remoteJid || '').split('@')[0].split(':')[0];
+        if (!autoaiOn && !chatbotpmOn) {
+            const _allowed = await getCachedAllowed();
+            if (!_allowed.some(u => u === _quickSender)) {
+                return;
+            }
+        } else if (!autoaiOn && chatbotpmOn && m.isGroup) {
+            return;
+        }
+
+        const isGroup = !!m.isGroup;
+
+        if (isGroup) {
+            const _rawBotId = client.user?.id || botNumber || '';
+            const botNum = _rawBotId.split('@')[0].split(':')[0];
+            const botLid = (client.user?.lid || '').split('@')[0].split(':')[0];
+            const bodyStr = m.body || m.text || '';
+            const _allMentioned = [
+                ...(m.mentionedJid || []),
+                ...(m.msg?.contextInfo?.mentionedJid || []),
+                ...(m.message?.extendedTextMessage?.contextInfo?.mentionedJid || []),
+                ...(m.message?.imageMessage?.contextInfo?.mentionedJid || []),
+                ...(m.message?.videoMessage?.contextInfo?.mentionedJid || []),
+            ];
+            const _numMatch = (j) => {
+                const jk = (j || '').split('@')[0].split(':')[0];
+                return (botNum && jk === botNum) || (botLid && jk === botLid);
+            };
+            const isMentionedInBody = (botNum.length > 4 && bodyStr.includes('@' + botNum)) ||
+                (botLid.length > 4 && bodyStr.includes('@' + botLid));
+            const isMentionedInList = _allMentioned.some(_numMatch);
+            const isMentioned = isMentionedInBody || isMentionedInList;
+            const _qCtx = (() => {
+                const _raw = m.message || {};
+                for (const [, _mo] of Object.entries(_raw)) {
+                    if (_mo && typeof _mo === 'object') {
+                        const ctx = _mo.contextInfo;
+                        if (ctx?.participant) return ctx.participant;
+                        if (ctx?.remoteJid && ctx?.quotedMessage) return ctx.remoteJid;
+                    }
+                }
+                return m.quoted?.sender || m.msg?.contextInfo?.participant || '';
+            })();
+            const isReplyToBot = _numMatch(_qCtx);
+            if (!isMentioned && !isReplyToBot) {
+                return;
+            }
+        } else {
+            const _dmOk = remoteJid?.endsWith('@s.whatsapp.net') || remoteJid?.endsWith('@lid');
+            if (!_dmOk) {
+                return;
+            }
+        }
+
+        const rawMsg = m.message;
+        const _META_KEYS = new Set(['messageContextInfo','senderKeyDistributionMessage','messageSecret']);
+        const msgType = Object.keys(rawMsg || {}).find(k => !_META_KEYS.has(k)) ||
+                        Object.keys(rawMsg || {})[0] || '';
+        if (msgType === 'videoMessage' || rawMsg?.videoMessage ||
+            msgType === 'reactionMessage' || msgType === 'protocolMessage' ||
+            msgType === 'keepInChatMessage' || msgType === 'encReactionMessage' ||
+            msgType === 'senderKeyDistributionMessage' || msgType === 'messageContextInfo') return;
+
+        const textContent = (
+            rawMsg?.conversation ||
+            rawMsg?.extendedTextMessage?.text ||
+            rawMsg?.imageMessage?.caption ||
+            rawMsg?.documentMessage?.caption ||
+            rawMsg?.documentWithCaptionMessage?.message?.documentMessage?.caption ||
+            m.body || m.text || ''
+        ).trim();
+
+        if (textContent && ALL_PREFIXES.some(p => textContent.startsWith(p))) {
+            return;
+        }
+
+        const _rawSender = m.sender || m.key?.remoteJid || '';
+        let senderNum = _rawSender.split('@')[0].split(':')[0];
+        if (_rawSender.endsWith('@lid')) {
+            const resolved = globalThis.resolvePhoneFromLid
+                ? globalThis.resolvePhoneFromLid(_rawSender)
+                : null;
+            if (resolved) {
+                senderNum = resolved;
+            } else if (m.metadata?.participants) {
+                const _rp = m.metadata.participants.find(p => (p.lid || '').split(':')[0] === senderNum);
+                if (_rp) senderNum = (_rp.jid || _rp.id || '').split('@')[0].split(':')[0] || senderNum;
+            }
+        }
+
+        if (textContent && /^(clear|reset|wipe|delete|flush|erase)\s*(this\s*)?(conv(ersation)?|chat|hist(ory)?|messages?|thread|memory|mem)$/i.test(textContent.trim())) {
+            _mem.delete(senderNum);
+            try { await clearConversationHistory(senderNum); } catch {}
+            client.sendMessage(remoteJid, { react: { text: '🗑️', key: m.reactKey } }).catch(() => {});
+            await client.sendMessage(remoteJid, { text: boxWrap('done. memory wiped 🗑️ fresh start.') });
+            return;
+        }
+
+        const _innerImage = rawMsg?.imageMessage || m.msg?.imageMessage ||
+            (msgType === 'imageMessage' ? rawMsg[msgType] : null);
+        const hasImage = !!_innerImage;
+        const hasDoc = !!(rawMsg?.documentMessage || rawMsg?.documentWithCaptionMessage || msgType === 'documentMessage' || msgType === 'documentWithCaptionMessage');
+
+        let userContent;
+        let useVision = false;
+        let noCmd = false;
+
+        if (hasImage) {
+            useVision = true;
+            try {
+                const buf = await _downloadBuf(client, m, 'image');
+                if (buf && buf.length > 0) {
+                    const mime = _innerImage?.mimetype || rawMsg?.imageMessage?.mimetype || 'image/jpeg';
+                    userContent = [
+                        { type: 'text', text: textContent || 'What do you see in this image?' },
+                        { type: 'image_url', image_url: { url: `data:${mime};base64,${buf.toString('base64')}` } }
+                    ];
+                } else {
+                    userContent = textContent || 'Describe this image';
+                    useVision = false;
+                }
+            } catch {
+                userContent = textContent || 'An image was sent';
+                useVision = false;
+            }
+        } else if (hasDoc) {
+            const doc = rawMsg?.documentMessage || rawMsg?.documentWithCaptionMessage?.message?.documentMessage;
+            const fname = doc?.fileName || 'document';
+            userContent = textContent ? `[Document: "${fname}"] ${textContent}` : `[Document: "${fname}"] Help me with this.`;
+        } else if (textContent) {
+            userContent = textContent;
+        } else if (rawMsg?.stickerMessage || msgType === 'stickerMessage') {
+            noCmd = true;
+            userContent = '[The user sent a sticker — respond naturally, do NOT output CMD:]';
+        } else if (rawMsg?.audioMessage || rawMsg?.pttMessage || msgType === 'audioMessage' || msgType === 'pttMessage') {
+            noCmd = true;
+            userContent = '[The user sent a voice note or audio message]';
+        } else if (rawMsg?.pollCreationMessage || rawMsg?.pollCreationMessageV3 || msgType === 'pollCreationMessage' || msgType === 'pollCreationMessageV3') {
+            noCmd = true;
+            const poll = rawMsg?.pollCreationMessage || rawMsg?.pollCreationMessageV3;
+            userContent = poll ? `[A poll was created: "${poll.name || 'Poll'}"]` : '[The user created a poll]';
+        } else {
+            return;
+        }
+
+        client.sendMessage(remoteJid, { react: { text: '🤖', key: m.reactKey } }).catch(() => {});
+
+        let history = _getHist(senderNum);
+        if (!history.length) {
+            try {
+                const raw = await getConversationHistory(senderNum);
+                if (Array.isArray(raw)) {
+                    history = raw.slice(-16).filter(h => h?.role && h?.content).map(h => ({ role: h.role, content: String(h.content) }));
+                    for (const h of history) _addHist(senderNum, h.role, h.content);
+                }
+            } catch {}
+        }
+
+        const _callGroq = async (mdl, msgs, maxTok) => {
+            const keys = _keyMod.GROQ_API_KEYS || [];
+            if (keys.length === 0) throw new Error('No Groq API keys configured');
+            const tried = new Set();
+            let lastErr;
+            for (let attempt = 0; attempt < keys.length; attempt++) {
+                const key = _keyMod.getNextGroqKey ? _keyMod.getNextGroqKey() : keys[0];
+                if (!key || tried.has(key)) continue;
+                tried.add(key);
+                try {
+                    const r = await axios.post('https://api.groq.com/openai/v1/chat/completions', {
+                        model: mdl, messages: msgs, max_tokens: maxTok, temperature: 0.7
+                    }, {
+                        headers: { 'Authorization': `Bearer ${key}`, 'Content-Type': 'application/json' },
+                        timeout: 18000
+                    });
+                    return r.data?.choices?.[0]?.message?.content?.trim() || null;
+                } catch (e) {
+                    lastErr = e;
+                    const status = e.response?.status;
+                    if ((status === 429 || status === 401 || status === 403) && keys.length > 1) {
+                        if (_keyMod.markKeyFailed) _keyMod.markKeyFailed(key);
+                        continue;
+                    }
+                    throw e;
+                }
+            }
+            throw lastErr || new Error('All Groq API keys exhausted');
+        };
+
+        let response = null;
+        try {
+            const baseHistory = [{ role: 'system', content: SYSTEM_PROMPT }, ...history.slice(-16)];
+            if (useVision) {
+                const _visionModels = ['qwen/qwen3.8-27b'];
+                for (const _vm of _visionModels) {
+                    try {
+                        response = await _callGroq(_vm, [...baseHistory, { role: 'user', content: userContent }], 600);
+                        if (response) { ; break; }
+                    } catch(e) { ; }
+                }
+                if (!response) {
+                    const _fallback = textContent
+                        ? `[The user sent an image with this caption: "${textContent}". Vision is unavailable, acknowledge you got the image and respond to the caption.]`
+                        : `[The user sent an image but vision is unavailable. Acknowledge you received their image and tell them to try the .vision command.]`;
+                    response = await _callGroq('openai/gpt-oss-20b', [...baseHistory, { role: 'user', content: _fallback }], 300);
+                }
+            } else {
+                response = await _callGroq('openai/gpt-oss-20b', [...baseHistory, { role: 'user', content: userContent }], 300);
+            }
+            if (!response) {
+                client.sendMessage(remoteJid, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return;
+            }
+        } catch (e) {
+            client.sendMessage(remoteJid, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return;
+        }
+
+        const { cmds: _rawCmds, textOnly } = extractCmds(response);
+        const cmds = noCmd ? [] : _rawCmds;
+
+        if (cmds.length > 0) {
+            const histLabel = `[Executed: ${cmds.map(c => c.split(/\s+/)[0]).join(', ')}]`;
+            _addHist(senderNum, 'user', typeof userContent === 'string' ? userContent : textContent || '[media]');
+            _addHist(senderNum, 'assistant', histLabel);
+            try { await addConversationMessage(senderNum, 'user', typeof userContent === 'string' ? userContent : textContent || '[media]'); } catch {}
+            try { await addConversationMessage(senderNum, 'assistant', histLabel); } catch {}
+
+            let allOk = true;
+            const notFound = [];
+            for (const cmdStr of cmds) {
+                const result = await runCmd(context, cmdStr);
+                if (!result.ok) { allOk = false; if (result.notFound) notFound.push(result.name); }
+            }
+            if (notFound.length) {
+                client.sendMessage(remoteJid, { text: boxWrap(`...${notFound.join(', ')} doesn't exist bruh 💀 type .menu to see what does`) }).catch(() => {});
+            }
+            client.sendMessage(remoteJid, { react: { text: allOk ? '✅' : '❌', key: m.reactKey } }).catch(() => {});
+            if (textOnly) {
+                client.sendMessage(remoteJid, { text: textOnly }, { quoted: m }).catch(() => {});
+            }
+        } else {
+            _addHist(senderNum, 'user', typeof userContent === 'string' ? userContent : textContent || '[media]');
+            _addHist(senderNum, 'assistant', response);
+            try { await addConversationMessage(senderNum, 'user', typeof userContent === 'string' ? userContent : textContent || '[media]'); } catch {}
+            try { await addConversationMessage(senderNum, 'assistant', response); } catch {}
+            await client.sendMessage(remoteJid, { text: response }, { quoted: m });
+            client.sendMessage(remoteJid, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        }
+    } catch (err) {
+        try { client.sendMessage(remoteJid, { react: { text: '❌', key: m.reactKey } }).catch(() => {}); } catch {}
+    }
+};

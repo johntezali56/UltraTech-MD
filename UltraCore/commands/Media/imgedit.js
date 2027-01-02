@@ -1,1 +1,9 @@
-function a0_0x3a65(){const _0x815da2=['2308VRxGTV','140285BXOjWo','map','336mbdFKn','Editing\x20Menu','40KdQUGz','1914111XFrjZU','14ryVLhM','444RyaCcM','155168DOpNsh','84KnLNIC','218985pgfzqB','691724BMovpe','149AaNWMu','7671kCrUxO'];a0_0x3a65=function(){return _0x815da2;};return a0_0x3a65();}const a0_0xc08d89=a0_0x1d0f;(function(_0x5f2dbd,_0x268d1f){const _0x4d9742=a0_0x1d0f,_0x82f1c1=_0x5f2dbd();while(!![]){try{const _0x353531=-parseInt(_0x4d9742(0x87))/0x1*(-parseInt(_0x4d9742(0x89))/0x2)+-parseInt(_0x4d9742(0x88))/0x3*(parseInt(_0x4d9742(0x7d))/0x4)+-parseInt(_0x4d9742(0x8a))/0x5*(-parseInt(_0x4d9742(0x84))/0x6)+parseInt(_0x4d9742(0x81))/0x7*(parseInt(_0x4d9742(0x83))/0x8)+parseInt(_0x4d9742(0x80))/0x9+-parseInt(_0x4d9742(0x7f))/0xa*(-parseInt(_0x4d9742(0x86))/0xb)+-parseInt(_0x4d9742(0x82))/0xc*(parseInt(_0x4d9742(0x85))/0xd);if(_0x353531===_0x268d1f)break;else _0x82f1c1['push'](_0x82f1c1['shift']());}catch(_0x4e7d39){_0x82f1c1['push'](_0x82f1c1['shift']());}}}(a0_0x3a65,0x38142));function a0_0x1d0f(_0x462b06,_0x11bae1){_0x462b06=_0x462b06-0x7d;const _0x3a653d=a0_0x3a65();let _0x1d0f8b=_0x3a653d[_0x462b06];return _0x1d0f8b;}import*as a0_0x17241d from'../../features/editing/imgedit.js';const sourcePlugin=a0_0x17241d['default']??a0_0x17241d,legacyCategory=a0_0xc08d89(0x7e),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0xc08d89(0x8b)](_0x59d55e=>_0x59d55e&&typeof _0x59d55e==='object'?{..._0x59d55e,'__legacyCategory':legacyCategory}:_0x59d55e):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/editing/imgedit.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Editing Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

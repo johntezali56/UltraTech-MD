@@ -1,1 +1,29 @@
-const a0_0x31a79c=a0_0x2cb4;function a0_0x1fb4(){const _0x4c0408=['316QWhHuZ','30BFRwRO','╭─❏\x20「\x20Jᴏᴋᴇ」\x0a│\x0a│\x20😐\x20','chat','setup','Get\x20a\x20random\x20joke','30584HOOMxW','15665WVTFxB','56FhdNvT','jokes','lol','77GoFhUL','reactKey','https://v2.jokeapi.dev/joke/Any?blacklistFlags=nsfw,racist,sexist&type=twopart','sendMessage','2998824XavPlp','850853LyBUNj','1072068ptjRMA','924HpHlvS','12021bQouCD','get','joke','data','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3452697YeBObs'];a0_0x1fb4=function(){return _0x4c0408;};return a0_0x1fb4();}(function(_0x54531c,_0x501c1f){const _0xa60246=a0_0x2cb4,_0x2d76f5=_0x54531c();while(!![]){try{const _0x287d55=-parseInt(_0xa60246(0xbd))/0x1+parseInt(_0xa60246(0xb5))/0x2*(parseInt(_0xa60246(0xc0))/0x3)+parseInt(_0xa60246(0xad))/0x4*(-parseInt(_0xa60246(0xb4))/0x5)+parseInt(_0xa60246(0xbc))/0x6+parseInt(_0xa60246(0xbf))/0x7*(-parseInt(_0xa60246(0xb3))/0x8)+-parseInt(_0xa60246(0xac))/0x9*(-parseInt(_0xa60246(0xae))/0xa)+-parseInt(_0xa60246(0xb8))/0xb*(-parseInt(_0xa60246(0xbe))/0xc);if(_0x287d55===_0x501c1f)break;else _0x2d76f5['push'](_0x2d76f5['shift']());}catch(_0x28a775){_0x2d76f5['push'](_0x2d76f5['shift']());}}}(a0_0x1fb4,0xbfb7c));import a0_0x1af365 from'axios';function a0_0x2cb4(_0x225463,_0x1ec1a9){_0x225463=_0x225463-0xac;const _0x1fb450=a0_0x1fb4();let _0x2cb476=_0x1fb450[_0x225463];return _0x2cb476;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x31a79c(0xc2),'aliases':[a0_0x31a79c(0xb6),a0_0x31a79c(0xb7),'funny'],'description':a0_0x31a79c(0xb2),'run':async _0x20a958=>{const _0x3e7e29=a0_0x31a79c,{client:_0x5525fa,m:_0x149088}=_0x20a958;await _0x5525fa[_0x3e7e29(0xbb)](_0x149088[_0x3e7e29(0xb0)],{'react':{'text':'⌛','key':_0x149088[_0x3e7e29(0xb9)]}});try{const _0x5815b7=await a0_0x1af365[_0x3e7e29(0xc1)](_0x3e7e29(0xba),{'timeout':0x1f40}),_0xe5bf99=_0x5815b7[_0x3e7e29(0xc3)],_0x1d6478=_0xe5bf99[_0x3e7e29(0xb1)]||'',_0x102cbb=_0xe5bf99['delivery']||'';if(!_0x1d6478)throw new Error('no\x20joke');return await _0x5525fa[_0x3e7e29(0xbb)](_0x149088[_0x3e7e29(0xb0)],{'react':{'text':'⌛','key':_0x149088['reactKey']}}),sendInteractive(_0x5525fa,_0x149088,_0x3e7e29(0xaf)+_0x1d6478+'\x0a│\x0a│\x20😂\x20'+_0x102cbb+_0x3e7e29(0xc4));}catch{return await _0x5525fa['sendMessage'](_0x149088['chat'],{'react':{'text':'❌','key':_0x149088[_0x3e7e29(0xb9)]}})['catch'](()=>{}),sendInteractive(_0x5525fa,_0x149088,'╭─❏\x20「\x20Jᴏᴋᴇ」\x0a│\x0a│\x20Your\x20life\x20is\x20the\x20joke,\x20I\x27m\x20too\x20tired\x20to\x20think\x20of\x20another\x20one.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'joke',
+    aliases: ['jokes', 'lol', 'funny'],
+    description: 'Get a random joke',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            const res = await axios.get('https://v2.jokeapi.dev/joke/Any?blacklistFlags=nsfw,racist,sexist&type=twopart', { timeout: 8000 });
+            const j = res.data;
+            const setup = j.setup || '';
+            const delivery = j.delivery || '';
+            if (!setup) throw new Error('no joke');
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Jᴏᴋᴇ」
+│
+│ 😐 ${setup}\n│
+│ 😂 ${delivery}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Jᴏᴋᴇ」
+│
+│ Your life is the joke, I'm too tired to think of another one.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

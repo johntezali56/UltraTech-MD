@@ -1,1 +1,34 @@
-const a0_0x32917a=a0_0x2cf6;function a0_0x2cf6(_0x4948a7,_0x2b65e0){_0x4948a7=_0x4948a7-0x11f;const _0x4dfdee=a0_0x4dfd();let _0x2cf609=_0x4dfdee[_0x4948a7];return _0x2cf609;}(function(_0x1da7fa,_0x11c8a8){const _0x18aa20=a0_0x2cf6,_0x946fa7=_0x1da7fa();while(!![]){try{const _0xa3d151=-parseInt(_0x18aa20(0x130))/0x1+-parseInt(_0x18aa20(0x12f))/0x2+-parseInt(_0x18aa20(0x136))/0x3*(-parseInt(_0x18aa20(0x125))/0x4)+-parseInt(_0x18aa20(0x12c))/0x5*(parseInt(_0x18aa20(0x121))/0x6)+-parseInt(_0x18aa20(0x12b))/0x7*(-parseInt(_0x18aa20(0x12d))/0x8)+parseInt(_0x18aa20(0x133))/0x9*(parseInt(_0x18aa20(0x132))/0xa)+parseInt(_0x18aa20(0x12e))/0xb*(parseInt(_0x18aa20(0x13b))/0xc);if(_0xa3d151===_0x11c8a8)break;else _0x946fa7['push'](_0x946fa7['shift']());}catch(_0x17ac21){_0x946fa7['push'](_0x946fa7['shift']());}}}(a0_0x4dfd,0xd1cc8));import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x1e2d56,_0x5e60fc)=>a0_0x32917a(0x11f)+_0x1e2d56+'」\x0a│\x20'+_0x5e60fc+a0_0x32917a(0x13d);function a0_0x4dfd(){const _0x281a17=['json','6125eiedNr','85rXrZft','2928QSJbQk','88CNlyxX','3054386XIZrbF','1685724inmIIQ','bardai','10kyIZEZ','1641645sCihlJ','sendMessage','result','4089HKZOgT','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36','status','Failed:\x20','message','5286864Prdvaa','chat','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20','catch','156810cIrJMI','reactKey','bard\x20error:','No\x20response\x20from\x20Bard','1436fzDGZR','Google\x20Bard\x20AI\x20chat','googlebard','error','https://api-faa.my.id/faa/bard-google?query='];a0_0x4dfd=function(){return _0x281a17;};return a0_0x4dfd();}export default{'name':'bard','aliases':[a0_0x32917a(0x131),a0_0x32917a(0x127)],'description':a0_0x32917a(0x126),'run':async _0x443145=>{const _0x5dae9e=a0_0x32917a,{client:_0x3dea64,m:_0x82ffda,text:_0x392a26}=_0x443145;await _0x3dea64['sendMessage'](_0x82ffda[_0x5dae9e(0x13c)],{'react':{'text':'⌛','key':_0x82ffda[_0x5dae9e(0x122)]}})['catch'](()=>{});if(!_0x392a26)return await _0x3dea64[_0x5dae9e(0x134)](_0x82ffda['chat'],{'react':{'text':'❌','key':_0x82ffda[_0x5dae9e(0x122)]}})[_0x5dae9e(0x120)](()=>{}),sendInteractive(_0x3dea64,_0x82ffda,box('BARD\x20AI','Ask\x20me\x20anything.\x0a│\x20Example:\x20.bard\x20who\x20won\x20the\x20world\x20cup\x20in\x202022'));try{const _0xe9ce0e=await fetch(_0x5dae9e(0x129)+encodeURIComponent(_0x392a26),{'headers':{'User-Agent':_0x5dae9e(0x137)},'signal':AbortSignal['timeout'](0x15f90)}),_0x3f69f5=await _0xe9ce0e[_0x5dae9e(0x12a)]();if(!_0x3f69f5?.[_0x5dae9e(0x138)]||!_0x3f69f5?.[_0x5dae9e(0x135)])throw new Error(_0x3f69f5?.[_0x5dae9e(0x128)]||_0x3f69f5?.[_0x5dae9e(0x13a)]||_0x5dae9e(0x124));return await _0x3dea64[_0x5dae9e(0x134)](_0x82ffda[_0x5dae9e(0x13c)],{'react':{'text':'✅','key':_0x82ffda[_0x5dae9e(0x122)]}})['catch'](()=>{}),sendInteractive(_0x3dea64,_0x82ffda,box('BARD\x20AI',_0x3f69f5['result']));}catch(_0x153c17){return console[_0x5dae9e(0x128)](_0x5dae9e(0x123),_0x153c17),await _0x3dea64['sendMessage'](_0x82ffda['chat'],{'react':{'text':'❌','key':_0x82ffda[_0x5dae9e(0x122)]}})[_0x5dae9e(0x120)](()=>{}),sendInteractive(_0x3dea64,_0x82ffda,box('BARD\x20AI',_0x5dae9e(0x139)+(_0x153c17[_0x5dae9e(0x13a)]||_0x153c17)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'bard',
+  aliases: ['bardai', 'googlebard'],
+  description: 'Google Bard AI chat',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('BARD AI', 'Ask me anything.\n│ Example: .bard who won the world cup in 2022'));
+    }
+
+    try {
+      const res = await fetch(`https://api-faa.my.id/faa/bard-google?query=${encodeURIComponent(text)}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(90000)
+      });
+      const data = await res.json();
+      if (!data?.status || !data?.result) throw new Error(data?.error || data?.message || 'No response from Bard');
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('BARD AI', data.result));
+    } catch (e) {
+      console.error('bard error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('BARD AI', `Failed: ${e.message || e}`));
+    }
+  }
+};

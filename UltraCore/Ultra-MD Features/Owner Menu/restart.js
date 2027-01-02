@@ -1,1 +1,15 @@
-(function(_0x3aec60,_0x546a25){const _0x1930da=a0_0x462c,_0x270815=_0x3aec60();while(!![]){try{const _0x4886e3=-parseInt(_0x1930da(0x184))/0x1*(-parseInt(_0x1930da(0x17d))/0x2)+-parseInt(_0x1930da(0x189))/0x3*(-parseInt(_0x1930da(0x17c))/0x4)+-parseInt(_0x1930da(0x181))/0x5*(-parseInt(_0x1930da(0x187))/0x6)+parseInt(_0x1930da(0x186))/0x7*(parseInt(_0x1930da(0x17f))/0x8)+-parseInt(_0x1930da(0x17b))/0x9+parseInt(_0x1930da(0x17e))/0xa*(-parseInt(_0x1930da(0x180))/0xb)+-parseInt(_0x1930da(0x18a))/0xc;if(_0x4886e3===_0x546a25)break;else _0x270815['push'](_0x270815['shift']());}catch(_0x5528f9){_0x270815['push'](_0x270815['shift']());}}}(a0_0x44c6,0xc2b32));import{publicRestartGuard}from'../../libraries/developerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x44c6(){const _0x47301a=['6523386UzrdsO','sendMessage','1758TIzulX','19679040MckEHT','chat','11702187eqBmnd','7892lkhOHl','2730euWHDY','47760HJztuM','31352rVCsdr','1540fZIcBZ','5RVRrCa','catch','exit','1151lPPHoQ','╭─❏\x20「\x20RESTART」\x0a│\x20Restarting\x20UltraTech-MD...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1057tZfnwe'];a0_0x44c6=function(){return _0x47301a;};return a0_0x44c6();}function a0_0x462c(_0x27d0fa,_0x31374f){_0x27d0fa=_0x27d0fa-0x17a;const _0x44c68a=a0_0x44c6();let _0x462c67=_0x44c68a[_0x27d0fa];return _0x462c67;}export default async _0x393f76=>{await publicRestartGuard(_0x393f76,async()=>{const _0x4c6cd6=a0_0x462c,{client:_0x2e752d,m:_0xcfc819}=_0x393f76;await _0x2e752d[_0x4c6cd6(0x188)](_0xcfc819[_0x4c6cd6(0x17a)],{'react':{'text':'⌛','key':_0xcfc819['reactKey']}})[_0x4c6cd6(0x182)](()=>{}),await sendInteractive(_0x2e752d,_0xcfc819,_0x4c6cd6(0x185)),await _0x2e752d[_0x4c6cd6(0x188)](_0xcfc819[_0x4c6cd6(0x17a)],{'react':{'text':'✅','key':_0xcfc819['reactKey']}})['catch'](()=>{}),setTimeout(()=>{const _0x344c8f=_0x4c6cd6;process[_0x344c8f(0x183)](0x0);},0xbb8);});};
+import { publicRestartGuard } from '../../libraries/developerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await publicRestartGuard(context, async () => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(client, m, `╭─❏ 「 RESTART」
+│ Restarting UltraTech-MD...
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        setTimeout(() => { process.exit(0); }, 3000);
+    });
+};

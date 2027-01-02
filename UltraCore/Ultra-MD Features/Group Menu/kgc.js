@@ -1,1 +1,109 @@
-const a0_0x564fc2=a0_0x3a9a;function a0_0x3a9a(_0x560350,_0x3d2e15){_0x560350=_0x560350-0xfb;const _0x5a200f=a0_0x5a20();let _0x3a9a3a=_0x5a200f[_0x560350];return _0x3a9a3a;}(function(_0x590dcc,_0x18b575){const _0x4547ef=a0_0x3a9a,_0x10fec7=_0x590dcc();while(!![]){try{const _0x15d10f=parseInt(_0x4547ef(0x10c))/0x1*(parseInt(_0x4547ef(0x117))/0x2)+-parseInt(_0x4547ef(0x128))/0x3*(-parseInt(_0x4547ef(0x10b))/0x4)+parseInt(_0x4547ef(0x115))/0x5*(-parseInt(_0x4547ef(0x120))/0x6)+parseInt(_0x4547ef(0x109))/0x7+parseInt(_0x4547ef(0xfc))/0x8*(parseInt(_0x4547ef(0x105))/0x9)+-parseInt(_0x4547ef(0x11d))/0xa+parseInt(_0x4547ef(0x119))/0xb*(-parseInt(_0x4547ef(0x11b))/0xc);if(_0x15d10f===_0x18b575)break;else _0x10fec7['push'](_0x10fec7['shift']());}catch(_0x757d23){_0x10fec7['push'](_0x10fec7['shift']());}}}(a0_0x5a20,0xa3e3c));import{config}from'../../configuration/settings.js';import{pickActionableJid,primeGroupUsernames}from'../../libraries/usernameResolver.js';const DEV_NUMBER=config[a0_0x564fc2(0xfb)],BATCH_SIZE=0x1e,BATCH_DELAY=0x258,BOX=(_0x5ae4ce,_0x222dd4)=>{const _0x50138b=a0_0x564fc2,_0x1fb2c3=(Array[_0x50138b(0x104)](_0x222dd4)?_0x222dd4:[_0x222dd4])['map'](_0x2d5baa=>'│\x20'+_0x2d5baa)['join']('\x0a');return _0x50138b(0xfd)+_0x5ae4ce+_0x50138b(0x116)+_0x1fb2c3+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';},digits=_0x3fdd7f=>String(_0x3fdd7f||'')[a0_0x564fc2(0x118)]('@')[0x0][a0_0x564fc2(0x118)](':')[0x0]['replace'](/\D/g,''),sleep=_0x3fedfa=>new Promise(_0x5d23ec=>setTimeout(_0x5d23ec,_0x3fedfa));export default{'name':a0_0x564fc2(0x112),'aliases':['kam',a0_0x564fc2(0x114)],'description':'Removes\x20every\x20member\x20from\x20a\x20group','run':async _0x385a37=>{const _0x4c126e=a0_0x564fc2,{client:_0x4ef9fe,m:_0x1b6f12,args:_0x2324db,Owner:_0x5b9f88,isBotAdmin:_0x156b12,isAdmin:_0x3f72d0}=_0x385a37,_0x31084e=(_0x2324db||[])[_0x4c126e(0xff)](_0x516cd3=>typeof _0x516cd3===_0x4c126e(0x106)&&_0x516cd3[_0x4c126e(0x100)](_0x4c126e(0x102))),_0x52ed24=!!_0x31084e,_0x32ae8a=_0x52ed24?_0x31084e:_0x1b6f12[_0x4c126e(0x10a)];if(_0x52ed24&&!_0x5b9f88)return _0x4ef9fe['sendMessage'](_0x1b6f12['chat'],{'text':BOX(_0x4c126e(0x10d),['Remote\x20purge\x20is\x20owner\x20only.'])},{'quoted':_0x1b6f12});if(!_0x52ed24){if(!_0x1b6f12[_0x4c126e(0x110)])return _0x4ef9fe[_0x4c126e(0x10f)](_0x1b6f12[_0x4c126e(0x10a)],{'text':BOX(_0x4c126e(0x10d),[_0x4c126e(0x113)])},{'quoted':_0x1b6f12});if(!_0x5b9f88&&!_0x3f72d0)return _0x4ef9fe['sendMessage'](_0x1b6f12[_0x4c126e(0x10a)],{'text':BOX('KGC',['You’re\x20not\x20the\x20owner\x20or\x20a\x20group\x20admin.\x20This\x20command\x20is\x20admins\x20only.'])},{'quoted':_0x1b6f12});if(!_0x156b12)return _0x4ef9fe['sendMessage'](_0x1b6f12['chat'],{'text':BOX(_0x4c126e(0x10d),['Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.'])},{'quoted':_0x1b6f12});}let _0x4130bd;try{_0x4130bd=await _0x4ef9fe[_0x4c126e(0x11f)](_0x32ae8a);}catch{return _0x4ef9fe[_0x4c126e(0x10f)](_0x1b6f12[_0x4c126e(0x10a)],{'text':BOX(_0x4c126e(0x10d),[_0x4c126e(0x101)])},{'quoted':_0x1b6f12});}const _0xc8f962=_0x4130bd?.['participants']||[];primeGroupUsernames(_0x4ef9fe,_0x4130bd,{'chat':_0x32ae8a})[_0x4c126e(0x10e)](()=>{});const _0xb1d4f5=digits(_0x4ef9fe[_0x4c126e(0x122)]?.['id']),_0xef1327=digits(_0x4ef9fe['user']?.['lid']),_0x3f69db=digits(_0x1b6f12[_0x4c126e(0x108)]),_0x276390=new Set([_0xb1d4f5,_0xef1327,_0x3f69db,DEV_NUMBER][_0x4c126e(0x126)](Boolean)),_0x12b5fc=[],_0x4bfc4e=new Set();for(const _0x4e6caa of _0xc8f962){const _0x14f7ca=_0x4e6caa?.['id']||_0x4e6caa?.[_0x4c126e(0x11a)]||'',_0x225c48=_0x14f7ca||pickActionableJid(_0x14f7ca,_0xc8f962);if(!_0x225c48)continue;const _0x30c0cd=digits(_0x4e6caa?.[_0x4c126e(0x125)]||_0x4e6caa?.['phone_number']||_0x4e6caa?.['pn']||'')||digits(_0x225c48);if(_0x30c0cd&&_0x276390[_0x4c126e(0x124)](_0x30c0cd))continue;if(digits(_0x14f7ca)&&_0x276390['has'](digits(_0x14f7ca)))continue;if(_0x4bfc4e[_0x4c126e(0x124)](_0x225c48))continue;_0x4bfc4e[_0x4c126e(0x103)](_0x225c48),_0x12b5fc[_0x4c126e(0x127)](_0x225c48);}if(!_0x12b5fc[_0x4c126e(0x111)]){if(_0x52ed24)return _0x4ef9fe['sendMessage'](_0x1b6f12[_0x4c126e(0x10a)],{'text':BOX(_0x4c126e(0x10d),['Nothing\x20left\x20to\x20remove\x20there.'])},{'quoted':_0x1b6f12});return;}let _0x57b396=0x0,_0x2eebe4=0x0;for(let _0x373700=0x0;_0x373700<_0x12b5fc[_0x4c126e(0x111)];_0x373700+=BATCH_SIZE){const _0x3012dd=_0x12b5fc[_0x4c126e(0x11e)](_0x373700,_0x373700+BATCH_SIZE);try{const _0x4d75ac=await _0x4ef9fe['groupParticipantsUpdate'](_0x32ae8a,_0x3012dd,'remove');if(Array['isArray'](_0x4d75ac))for(const _0x52f9f0 of _0x4d75ac){const _0x42ce3a=String(_0x52f9f0?.[_0x4c126e(0xfe)]??_0x52f9f0?.[_0x4c126e(0x107)]??'200');if(_0x42ce3a===_0x4c126e(0x121))_0x57b396++;else _0x2eebe4++;}else _0x57b396+=_0x3012dd['length'];}catch{_0x2eebe4+=_0x3012dd[_0x4c126e(0x111)];}if(_0x373700+BATCH_SIZE<_0x12b5fc[_0x4c126e(0x111)])await sleep(BATCH_DELAY);}_0x52ed24&&await _0x4ef9fe[_0x4c126e(0x10f)](_0x1b6f12[_0x4c126e(0x10a)],{'text':BOX(_0x4c126e(0x10d),[_0x4c126e(0x123)+(_0x4130bd['subject']||_0x32ae8a),'Removed:\x20'+_0x57b396,_0x4c126e(0x11c)+_0x2eebe4])},{'quoted':_0x1b6f12});}};function a0_0x5a20(){const _0x2625c7=['This\x20command\x20works\x20in\x20groups\x20only.','kgc','70aJLGxt','\x20」\x0a│\x0a','1148206XGZUCO','split','869OdGBty','jid','157956ZVJmZo','Failed:\x20','3510140iCwvWR','slice','groupMetadata','150354YEbada','200','user','Group:\x20','has','phoneNumber','filter','push','385242bCkasK','ownerNumber','16FxSeil','╭─❏\x20「\x20','status','find','endsWith','Could\x20not\x20read\x20that\x20group.','@g.us','add','isArray','2107278tDdQRI','string','code','sender','3302068VvNjyz','chat','28BdwZtA','1MIFuJx','KGC','catch','sendMessage','isGroup','length','kickall'];a0_0x5a20=function(){return _0x2625c7;};return a0_0x5a20();}
+import { config } from '../../configuration/settings.js';
+import { pickActionableJid, primeGroupUsernames } from '../../libraries/usernameResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+const BATCH_SIZE = 30;
+const BATCH_DELAY = 600;
+
+const BOX = (title, lines) => {
+    const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n│\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+const digits = (value) => String(value || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+
+export default {
+    name: 'kickall',
+    aliases: ['kam', 'kgc'],
+    description: 'Removes every member from a group',
+    run: async (context) => {
+        const { client, m, args, Owner, isBotAdmin, isAdmin } = context;
+
+        const remoteArg = (args || []).find(a => typeof a === 'string' && a.endsWith('@g.us'));
+        const isRemote = !!remoteArg;
+        const targetChat = isRemote ? remoteArg : m.chat;
+
+        if (isRemote && !Owner) {
+            return client.sendMessage(m.chat, { text: BOX('KGC', ['Remote purge is owner only.']) }, { quoted: m });
+        }
+
+        if (!isRemote) {
+            if (!m.isGroup) {
+                return client.sendMessage(m.chat, { text: BOX('KGC', ['This command works in groups only.']) }, { quoted: m });
+            }
+            if (!Owner && !isAdmin) {
+                return client.sendMessage(m.chat, { text: BOX('KGC', ['You’re not the owner or a group admin. This command is admins only.']) }, { quoted: m });
+            }
+            if (!isBotAdmin) {
+                return client.sendMessage(m.chat, { text: BOX('KGC', ['Promote the bot to admin to execute this command.']) }, { quoted: m });
+            }
+        }
+
+        let metadata;
+        try {
+            metadata = await client.groupMetadata(targetChat);
+        } catch {
+            return client.sendMessage(m.chat, { text: BOX('KGC', ['Could not read that group.']) }, { quoted: m });
+        }
+
+        const participants = metadata?.participants || [];
+        primeGroupUsernames(client, metadata, { chat: targetChat }).catch(() => {});
+
+        const botNum = digits(client.user?.id);
+        const botLid = digits(client.user?.lid);
+        const senderNum = digits(m.sender);
+        const skip = new Set([botNum, botLid, senderNum, DEV_NUMBER].filter(Boolean));
+
+        const targets = [];
+        const seen = new Set();
+        for (const p of participants) {
+            const base = p?.id || p?.jid || '';
+            const jid = base || pickActionableJid(base, participants);
+            if (!jid) continue;
+            const num = digits(p?.phoneNumber || p?.phone_number || p?.pn || '') || digits(jid);
+            if (num && skip.has(num)) continue;
+            if (digits(base) && skip.has(digits(base))) continue;
+            if (seen.has(jid)) continue;
+            seen.add(jid);
+            targets.push(jid);
+        }
+
+        if (!targets.length) {
+            if (isRemote) return client.sendMessage(m.chat, { text: BOX('KGC', ['Nothing left to remove there.']) }, { quoted: m });
+            return;
+        }
+
+        let removed = 0;
+        let failed = 0;
+        for (let i = 0; i < targets.length; i += BATCH_SIZE) {
+            const batch = targets.slice(i, i + BATCH_SIZE);
+            try {
+                const res = await client.groupParticipantsUpdate(targetChat, batch, 'remove');
+                if (Array.isArray(res)) {
+                    for (const entry of res) {
+                        const status = String(entry?.status ?? entry?.code ?? '200');
+                        if (status === '200') removed++;
+                        else failed++;
+                    }
+                } else {
+                    removed += batch.length;
+                }
+            } catch {
+                failed += batch.length;
+            }
+            if (i + BATCH_SIZE < targets.length) await sleep(BATCH_DELAY);
+        }
+
+        if (isRemote) {
+            await client.sendMessage(m.chat, {
+                text: BOX('KGC', [
+                    `Group: ${metadata.subject || targetChat}`,
+                    `Removed: ${removed}`,
+                    `Failed: ${failed}`
+                ])
+            }, { quoted: m });
+        }
+    }
+};

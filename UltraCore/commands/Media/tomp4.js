@@ -1,1 +1,9 @@
-const a0_0x4705aa=a0_0x57d2;(function(_0x58f7a4,_0x1120b3){const _0x19bd20=a0_0x57d2,_0x543f9f=_0x58f7a4();while(!![]){try{const _0x1474fe=parseInt(_0x19bd20(0x162))/0x1+parseInt(_0x19bd20(0x15d))/0x2+-parseInt(_0x19bd20(0x15a))/0x3*(parseInt(_0x19bd20(0x161))/0x4)+-parseInt(_0x19bd20(0x158))/0x5+-parseInt(_0x19bd20(0x157))/0x6+parseInt(_0x19bd20(0x15b))/0x7+parseInt(_0x19bd20(0x159))/0x8;if(_0x1474fe===_0x1120b3)break;else _0x543f9f['push'](_0x543f9f['shift']());}catch(_0x46d2da){_0x543f9f['push'](_0x543f9f['shift']());}}}(a0_0x38b9,0xa6c8e));import*as a0_0x4f8d75 from'../../features/editing/tomp4.js';function a0_0x57d2(_0x3a0d08,_0x3c0adc){_0x3a0d08=_0x3a0d08-0x157;const _0x38b909=a0_0x38b9();let _0x57d234=_0x38b909[_0x3a0d08];return _0x57d234;}const sourcePlugin=a0_0x4f8d75[a0_0x4705aa(0x160)]??a0_0x4f8d75,legacyCategory='Editing\x20Menu',wrappedPlugin=Array[a0_0x4705aa(0x15e)](sourcePlugin)?sourcePlugin[a0_0x4705aa(0x15f)](_0x470306=>_0x470306&&typeof _0x470306===a0_0x4705aa(0x15c)?{..._0x470306,'__legacyCategory':legacyCategory}:_0x470306):sourcePlugin&&typeof sourcePlugin===a0_0x4705aa(0x15c)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x38b9(){const _0x304076=['787960bUPWJF','4470468rrQNgM','1725000UNlykA','2700344NXewJt','42yBaxqe','6055427ZOayoX','object','799288nSxMwe','isArray','map','default','176280GyqOXv'];a0_0x38b9=function(){return _0x304076;};return a0_0x38b9();}
+import * as sourceModule from "../../features/editing/tomp4.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Editing Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

@@ -1,1 +1,71 @@
-const a0_0x26a86c=a0_0x4a72;function a0_0x4a72(_0x508805,_0x315d6f){_0x508805=_0x508805-0x184;const _0x53a12b=a0_0x53a1();let _0x4a72cc=_0x53a12b[_0x508805];return _0x4a72cc;}(function(_0x415584,_0x5d0912){const _0x3c33c7=a0_0x4a72,_0x4e7822=_0x415584();while(!![]){try{const _0x28a646=-parseInt(_0x3c33c7(0x196))/0x1*(-parseInt(_0x3c33c7(0x18d))/0x2)+parseInt(_0x3c33c7(0x186))/0x3*(parseInt(_0x3c33c7(0x194))/0x4)+parseInt(_0x3c33c7(0x190))/0x5+-parseInt(_0x3c33c7(0x18b))/0x6+parseInt(_0x3c33c7(0x187))/0x7*(parseInt(_0x3c33c7(0x18e))/0x8)+parseInt(_0x3c33c7(0x191))/0x9+-parseInt(_0x3c33c7(0x197))/0xa*(parseInt(_0x3c33c7(0x18f))/0xb);if(_0x28a646===_0x5d0912)break;else _0x4e7822['push'](_0x4e7822['shift']());}catch(_0x3a51ee){_0x4e7822['push'](_0x4e7822['shift']());}}}(a0_0x53a1,0x52d19));function a0_0x53a1(){const _0x58a1c8=['650123ELymwP','340baUTZP','chat','╭─❏\x20「\x20RUNNER\x20」\x0a│\x20Mini-app\x20couldn\x27t\x20render\x20on\x20this\x20client.\x0a╰───────────────','Play\x20a\x20live\x20endless\x20runner\x20mini-app','../../libraries/WABuilder.js','2029011wAXLeX','3904355aOFmTJ','run','error','<html><head><style>\x0a*{box-sizing:border-box}html,body{margin:0;width:100%;background:transparent;font-family:-apple-system,Segoe\x20UI,Roboto,Arial,sans-serif;overflow:hidden}\x0abody{padding:14px}\x0a.card{max-width:320px;margin:0\x20auto;padding:14px;border-radius:16px;background:linear-gradient(160deg,#0f2027,#203a43,#2c5364);color:#eee;box-shadow:0\x206px\x2018px\x20#0007}\x0ah1{margin:0\x200\x204px;font-size:16px;text-align:center;letter-spacing:.5px}\x0a.status{margin:0\x200\x208px;text-align:center;font-size:12px;color:#bcd;min-height:14px}\x0a#c{width:100%;display:block;border-radius:12px;background:#0b1c22;touch-action:none}\x0a.foot{display:flex;justify-content:center;margin-top:10px}\x0abutton{padding:8px\x2018px;border:0;border-radius:20px;background:#3b4252;color:#fff;font-size:13px;font-weight:600}\x0abutton:active{transform:scale(.95)}\x0a</style></head><body>\x0a<div\x20class=\x22card\x22>\x0a<h1>🏃\x20ENDLESS\x20RUNNER</h1>\x0a<div\x20class=\x22status\x22\x20id=\x22s\x22>Tap\x20the\x20board\x20to\x20jump</div>\x0a<canvas\x20id=\x22c\x22\x20width=\x22300\x22\x20height=\x22150\x22></canvas>\x0a<div\x20class=\x22foot\x22><button\x20id=\x22r\x22>Restart</button></div>\x0a</div>\x0a<script>(function(){\x0avar\x20cv=document.getElementById(\x27c\x27),x=cv.getContext(\x272d\x27),st=document.getElementById(\x27s\x27);\x0avar\x20W=300,H=150,gy=120,g=.5,running=true,score=0,best=0,speed=4,obs=[],t=0;\x0avar\x20p={x:40,y:gy,vy:0,w:18,h:22};\x0afunction\x20reset(){running=true;score=0;speed=4;obs=[];t=0;p.y=gy;p.vy=0;st.textContent=\x27Tap\x20the\x20board\x20to\x20jump\x27}\x0afunction\x20jump(){if(!running){reset();return}if(p.y>=gy){p.vy=-9}}\x0afunction\x20spawn(){var\x20h=14+Math.random()*20;obs.push({x:W+10,y:gy+p.h-h,w:14,h:h})}\x0afunction\x20step(){\x0aif(running){\x0at++;\x0ap.vy+=g;p.y+=p.vy;if(p.y>gy){p.y=gy;p.vy=0}\x0aif(t%Math.max(35,70-Math.floor(speed*3))===0)spawn();\x0aspeed+=.0025;\x0ascore+=speed*.05;\x0afor(var\x20i=obs.length-1;i>=0;i--){\x0aobs[i].x-=speed;\x0aif(obs[i].x+obs[i].w<0){obs.splice(i,1);continue}\x0aif(obs[i].x<p.x+p.w&&obs[i].x+obs[i].w>p.x&&obs[i].y<p.y+p.h&&obs[i].y+obs[i].h>p.y){\x0arunning=false;best=Math.max(best,Math.floor(score));st.textContent=\x27Game\x20over\x20—\x20score\x20\x27+Math.floor(score)+\x27\x20(best\x20\x27+best+\x27)\x20—\x20tap\x20to\x20retry\x27\x0a}\x0a}\x0a}\x0ax.clearRect(0,0,W,H);\x0ax.fillStyle=\x27#0b1c22\x27;x.fillRect(0,0,W,H);\x0ax.strokeStyle=\x27#3b5a63\x27;x.beginPath();x.moveTo(0,gy+p.h);x.lineTo(W,gy+p.h);x.stroke();\x0ax.fillStyle=\x27#5fd0ff\x27;x.fillRect(p.x,p.y,p.w,p.h);\x0ax.fillStyle=\x27#ff8a65\x27;\x0afor(var\x20i=0;i<obs.length;i++)x.fillRect(obs[i].x,obs[i].y,obs[i].w,obs[i].h);\x0ax.fillStyle=\x27#eee\x27;x.font=\x2712px\x20monospace\x27;x.fillText(\x27SCORE\x20\x27+Math.floor(score),8,16);\x0arequestAnimationFrame(step)\x0a}\x0acv.addEventListener(\x27pointerdown\x27,jump);\x0adocument.getElementById(\x27r\x27).onclick=function(){reset()};\x0arequestAnimationFrame(step);\x0a})();</script>\x0a</body></html>','126762gDEjjU','sendMessage','2StVfhd','8arAXSi','773014vMmKOb','3123295maLeFP','2167056dSXbll','catch','dino','4KjsLiD','runner'];a0_0x53a1=function(){return _0x58a1c8;};return a0_0x53a1();}const HTML_APP=a0_0x26a86c(0x18a);export default{'name':a0_0x26a86c(0x195),'aliases':[a0_0x26a86c(0x188),a0_0x26a86c(0x193)],'description':a0_0x26a86c(0x184),'run':async _0x1082d6=>{const _0x2af4ce=a0_0x26a86c,{client:_0x1d3bdb,m:_0x11e21f}=_0x1082d6,_0x12d723=_0x1d3bdb['sock']||_0x1d3bdb;try{const {sendHtmlView:_0x2db676}=await import(_0x2af4ce(0x185));await _0x2db676(_0x12d723,_0x11e21f[_0x2af4ce(0x198)],HTML_APP,{'quoted':_0x11e21f});}catch(_0x1bd3f0){console[_0x2af4ce(0x189)]('Runner\x20mini-app\x20failed:\x20'+_0x1bd3f0['message']),await _0x1d3bdb[_0x2af4ce(0x18c)](_0x11e21f['chat'],{'text':_0x2af4ce(0x199)})[_0x2af4ce(0x192)](()=>{});}}};
+const HTML_APP = `<html><head><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;background:transparent;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow:hidden}
+body{padding:14px}
+.card{max-width:320px;margin:0 auto;padding:14px;border-radius:16px;background:linear-gradient(160deg,#0f2027,#203a43,#2c5364);color:#eee;box-shadow:0 6px 18px #0007}
+h1{margin:0 0 4px;font-size:16px;text-align:center;letter-spacing:.5px}
+.status{margin:0 0 8px;text-align:center;font-size:12px;color:#bcd;min-height:14px}
+#c{width:100%;display:block;border-radius:12px;background:#0b1c22;touch-action:none}
+.foot{display:flex;justify-content:center;margin-top:10px}
+button{padding:8px 18px;border:0;border-radius:20px;background:#3b4252;color:#fff;font-size:13px;font-weight:600}
+button:active{transform:scale(.95)}
+</style></head><body>
+<div class="card">
+<h1>🏃 ENDLESS RUNNER</h1>
+<div class="status" id="s">Tap the board to jump</div>
+<canvas id="c" width="300" height="150"></canvas>
+<div class="foot"><button id="r">Restart</button></div>
+</div>
+<script>(function(){
+var cv=document.getElementById('c'),x=cv.getContext('2d'),st=document.getElementById('s');
+var W=300,H=150,gy=120,g=.5,running=true,score=0,best=0,speed=4,obs=[],t=0;
+var p={x:40,y:gy,vy:0,w:18,h:22};
+function reset(){running=true;score=0;speed=4;obs=[];t=0;p.y=gy;p.vy=0;st.textContent='Tap the board to jump'}
+function jump(){if(!running){reset();return}if(p.y>=gy){p.vy=-9}}
+function spawn(){var h=14+Math.random()*20;obs.push({x:W+10,y:gy+p.h-h,w:14,h:h})}
+function step(){
+if(running){
+t++;
+p.vy+=g;p.y+=p.vy;if(p.y>gy){p.y=gy;p.vy=0}
+if(t%Math.max(35,70-Math.floor(speed*3))===0)spawn();
+speed+=.0025;
+score+=speed*.05;
+for(var i=obs.length-1;i>=0;i--){
+obs[i].x-=speed;
+if(obs[i].x+obs[i].w<0){obs.splice(i,1);continue}
+if(obs[i].x<p.x+p.w&&obs[i].x+obs[i].w>p.x&&obs[i].y<p.y+p.h&&obs[i].y+obs[i].h>p.y){
+running=false;best=Math.max(best,Math.floor(score));st.textContent='Game over — score '+Math.floor(score)+' (best '+best+') — tap to retry'
+}
+}
+}
+x.clearRect(0,0,W,H);
+x.fillStyle='#0b1c22';x.fillRect(0,0,W,H);
+x.strokeStyle='#3b5a63';x.beginPath();x.moveTo(0,gy+p.h);x.lineTo(W,gy+p.h);x.stroke();
+x.fillStyle='#5fd0ff';x.fillRect(p.x,p.y,p.w,p.h);
+x.fillStyle='#ff8a65';
+for(var i=0;i<obs.length;i++)x.fillRect(obs[i].x,obs[i].y,obs[i].w,obs[i].h);
+x.fillStyle='#eee';x.font='12px monospace';x.fillText('SCORE '+Math.floor(score),8,16);
+requestAnimationFrame(step)
+}
+cv.addEventListener('pointerdown',jump);
+document.getElementById('r').onclick=function(){reset()};
+requestAnimationFrame(step);
+})();</script>
+</body></html>`;
+
+export default {
+  name: 'runner',
+  aliases: ['run', 'dino'],
+  description: 'Play a live endless runner mini-app',
+  run: async (context) => {
+    const { client, m } = context;
+    const sock = client.sock || client;
+
+    try {
+      const { sendHtmlView } = await import('../../libraries/WABuilder.js');
+      await sendHtmlView(sock, m.chat, HTML_APP, { quoted: m });
+    } catch (error) {
+      console.error(`Runner mini-app failed: ${error.message}`);
+      await client.sendMessage(m.chat, { text: `╭─❏ 「 RUNNER 」\n│ Mini-app couldn't render on this client.\n╰───────────────` }).catch(() => {});
+    }
+  }
+};

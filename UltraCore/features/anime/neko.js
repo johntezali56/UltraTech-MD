@@ -1,1 +1,25 @@
-const a0_0x33d32d=a0_0x3f73;(function(_0x1c4ea8,_0x54dfe3){const _0xb98618=a0_0x3f73,_0x15aa7b=_0x1c4ea8();while(!![]){try{const _0x43167a=-parseInt(_0xb98618(0x144))/0x1+parseInt(_0xb98618(0x14f))/0x2+-parseInt(_0xb98618(0x141))/0x3*(parseInt(_0xb98618(0x148))/0x4)+parseInt(_0xb98618(0x14e))/0x5+parseInt(_0xb98618(0x142))/0x6*(parseInt(_0xb98618(0x14b))/0x7)+-parseInt(_0xb98618(0x149))/0x8*(-parseInt(_0xb98618(0x14a))/0x9)+parseInt(_0xb98618(0x143))/0xa;if(_0x43167a===_0x54dfe3)break;else _0x15aa7b['push'](_0x15aa7b['shift']());}catch(_0x5df726){_0x15aa7b['push'](_0x15aa7b['shift']());}}}(a0_0x240b,0xeb8d5));function a0_0x240b(){const _0x340cf3=['1028SmPfcf','1056OvwwtS','846wQLXNS','21ySJZFP','chat','nekopic','5781285PegsJn','1699420uBLhFI','neko','5997LQiyFD','1221186sAnDWO','2374260vqicEd','1387830VprjKn','catgirl','reactKey','sendMessage'];a0_0x240b=function(){return _0x340cf3;};return a0_0x240b();}import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3f73(_0x2a879b,_0x3e1e58){_0x2a879b=_0x2a879b-0x141;const _0x240b48=a0_0x240b();let _0x3f7321=_0x240b48[_0x2a879b];return _0x3f7321;}export default{'name':a0_0x33d32d(0x150),'aliases':[a0_0x33d32d(0x145),a0_0x33d32d(0x14d)],'description':'Get\x20a\x20random\x20neko\x20image','run':async _0x4dded6=>{const _0x26df52=a0_0x33d32d,{client:_0x42460f,m:_0x12f078}=_0x4dded6;try{await _0x42460f[_0x26df52(0x147)](_0x12f078[_0x26df52(0x14c)],{'react':{'text':'⌛','key':_0x12f078[_0x26df52(0x146)]}});const _0x305558=await getAnime(_0x26df52(0x150));await _0x42460f['sendMessage'](_0x12f078['chat'],{'react':{'text':'✅','key':_0x12f078['reactKey']}}),await _0x42460f[_0x26df52(0x147)](_0x12f078[_0x26df52(0x14c)],{'image':{'url':_0x305558},'caption':'╭─❏\x20「\x20Nᴇᴋᴏ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x1dde2b){await _0x42460f[_0x26df52(0x147)](_0x12f078['chat'],{'react':{'text':'❌','key':_0x12f078[_0x26df52(0x146)]}}),await sendInteractive(_0x42460f,_0x12f078,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Neko\x20ran\x20away!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'neko',
+    aliases: ['catgirl', 'nekopic'],
+    description: 'Get a random neko image',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('neko');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Nᴇᴋᴏ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Neko ran away!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

@@ -1,1 +1,19 @@
-function a0_0x5ca6(){const _0x23a1f1=['161dykrdL','2VReqmc','13dmiJSq','sendHtml:\x20jid\x20is\x20required','55olZESJ','43562748CMtDjT','4158027EgBHJy','55848ReamMJ','sendHtml:\x20socket/client\x20is\x20required','1217610thOWLw','66igHkKt','345370SaGmSc','4GpNDdI','376991xEIGBN','2992770tvpCrZ'];a0_0x5ca6=function(){return _0x23a1f1;};return a0_0x5ca6();}(function(_0x5221dc,_0x2e5766){const _0xc0ab7d=a0_0xfcda,_0x432b49=_0x5221dc();while(!![]){try{const _0x1727a7=parseInt(_0xc0ab7d(0x1d3))/0x1*(parseInt(_0xc0ab7d(0x1d6))/0x2)+parseInt(_0xc0ab7d(0x1cc))/0x3*(-parseInt(_0xc0ab7d(0x1d2))/0x4)+parseInt(_0xc0ab7d(0x1d1))/0x5*(-parseInt(_0xc0ab7d(0x1d0))/0x6)+-parseInt(_0xc0ab7d(0x1d5))/0x7*(parseInt(_0xc0ab7d(0x1cd))/0x8)+-parseInt(_0xc0ab7d(0x1d4))/0x9+parseInt(_0xc0ab7d(0x1cf))/0xa*(-parseInt(_0xc0ab7d(0x1d9))/0xb)+-parseInt(_0xc0ab7d(0x1cb))/0xc*(-parseInt(_0xc0ab7d(0x1d7))/0xd);if(_0x1727a7===_0x2e5766)break;else _0x432b49['push'](_0x432b49['shift']());}catch(_0x3fb25d){_0x432b49['push'](_0x432b49['shift']());}}}(a0_0x5ca6,0xb96cb));function a0_0xfcda(_0x2b134e,_0x2fa757){_0x2b134e=_0x2b134e-0x1cb;const _0x5ca678=a0_0x5ca6();let _0xfcda9b=_0x5ca678[_0x2b134e];return _0xfcda9b;}import{sendHtmlView}from'./WABuilder.js';export async function sendHtml(_0x552ad9,_0x1cf95d,_0x4f119a,_0x5e09cd={}){const _0x5a38e4=a0_0xfcda;if(!_0x552ad9)throw new Error(_0x5a38e4(0x1ce));if(!_0x1cf95d)throw new Error(_0x5a38e4(0x1d8));if(_0x4f119a==null)throw new Error('sendHtml:\x20html\x20is\x20required');const _0x1e5629=_0x552ad9;return sendHtmlView(_0x1e5629,_0x1cf95d,String(_0x4f119a),_0x5e09cd);}export default sendHtml;
+import { sendHtmlView } from './WABuilder.js';
+
+/**
+ * Send an HTML mini-app bubble. Accepts any sock alias.
+ * Usage:
+ *   await sendHtml(sock, jid, html)
+ *   await sendHtml(client, jid, html)
+ *   await sendHtml(tox, jid, html, { quoted: m })
+ */
+export async function sendHtml(sockOrClient, jid, html, opts = {}) {
+    if (!sockOrClient) throw new Error('sendHtml: socket/client is required');
+    if (!jid) throw new Error('sendHtml: jid is required');
+    if (html == null) throw new Error('sendHtml: html is required');
+
+    const sock = sockOrClient;
+    return sendHtmlView(sock, jid, String(html), opts);
+}
+
+export default sendHtml;

@@ -1,1 +1,66 @@
-const a0_0xd1886c=a0_0x2113;function a0_0x25ee(){const _0x3ae4f6=['filter','length','join','\x20admin(s)...','admin','groupParticipantsUpdate','8733095GhexYO','DEMOTEALL','No\x20admins\x20to\x20demote\x20(other\x20than\x20me).','3321120jcNViu','demote','Nobody\x20special\x20anymore.\x20Back\x20to\x20being\x20regular.','participants','」\x0a│\x0a','130292ZaCqxM','replace','chat','5455332KiStdo','1695012qNCJbS','ERROR','╭─❏\x20「\x20','sendMessage','reactKey','message','slice','demoteall','user','Group\x20only\x20command.','groupMetadata','dall','546361loYfyc','map','split','5726550hZEiJF','Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.','isArray','Demotes\x20all\x20admins\x20to\x20regular\x20members\x20(keeps\x20superadmins)'];a0_0x25ee=function(){return _0x3ae4f6;};return a0_0x25ee();}(function(_0x19fa08,_0x156003){const _0xa10064=a0_0x2113,_0x38d47e=_0x19fa08();while(!![]){try{const _0x40e508=-parseInt(_0xa10064(0x112))/0x1+parseInt(_0xa10064(0x127))/0x2+-parseInt(_0xa10064(0x12b))/0x3+parseInt(_0xa10064(0x122))/0x4+parseInt(_0xa10064(0x115))/0x5+parseInt(_0xa10064(0x12a))/0x6+-parseInt(_0xa10064(0x11f))/0x7;if(_0x40e508===_0x156003)break;else _0x38d47e['push'](_0x38d47e['shift']());}catch(_0x7318d1){_0x38d47e['push'](_0x38d47e['shift']());}}}(a0_0x25ee,0x904a0));import a0_0x59a3c3 from'../../utilities/botUtil/groupAdminAccess.js';import{resolveTargetJid}from'../../libraries/lidResolver.js';function a0_0x2113(_0x4a992e,_0x4333ec){_0x4a992e=_0x4a992e-0x110;const _0x25ee50=a0_0x25ee();let _0x2113e=_0x25ee50[_0x4a992e];return _0x2113e;}const BOX=(_0x13f0fb,_0x4eddb6)=>{const _0x491ddd=a0_0x2113,_0x169c5b=(Array[_0x491ddd(0x117)](_0x4eddb6)?_0x4eddb6:[_0x4eddb6])[_0x491ddd(0x113)](_0x4799f1=>'│\x20'+_0x4799f1)[_0x491ddd(0x11b)]('\x0a');return _0x491ddd(0x12d)+_0x13f0fb+_0x491ddd(0x126)+_0x169c5b+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';},resolveP=(_0x2c6c08,_0x2ca3be)=>{const _0x2c6f10=a0_0x2113;if(_0x2c6c08['pn'])return String(_0x2c6c08['pn'])[_0x2c6f10(0x128)](/\D/g,'')+'@s.whatsapp.net';const _0x4ae8d3=_0x2c6c08['jid']||_0x2c6c08['id']||'';if(_0x4ae8d3&&!_0x4ae8d3['endsWith']('@lid'))return _0x4ae8d3[_0x2c6f10(0x114)](':')[0x0][_0x2c6f10(0x114)]('@')[0x0][_0x2c6f10(0x128)](/\D/g,'')+'@s.whatsapp.net';return resolveTargetJid(_0x4ae8d3,_0x2ca3be);};export default{'name':a0_0xd1886c(0x132),'aliases':[a0_0xd1886c(0x111)],'description':a0_0xd1886c(0x118),'run':async _0x4cd8f3=>{await a0_0x59a3c3(_0x4cd8f3,async()=>{const _0x8e572d=a0_0x2113,{client:_0xaf59d8,m:_0x40f09a,isBotAdmin:_0x27c241}=_0x4cd8f3;await _0xaf59d8[_0x8e572d(0x12e)](_0x40f09a['chat'],{'react':{'text':'⌛','key':_0x40f09a[_0x8e572d(0x12f)]}});if(!_0x40f09a['isGroup'])return _0xaf59d8[_0x8e572d(0x12e)](_0x40f09a[_0x8e572d(0x129)],{'text':BOX('ERROR',[_0x8e572d(0x134)])});if(!_0x27c241)return _0xaf59d8['sendMessage'](_0x40f09a[_0x8e572d(0x129)],{'text':BOX(_0x8e572d(0x12c),[_0x8e572d(0x116)])});await _0xaf59d8['sendMessage'](_0x40f09a[_0x8e572d(0x129)],{'react':{'text':'❌','key':_0x40f09a['reactKey']}});try{const _0x3f943d=await _0xaf59d8[_0x8e572d(0x110)](_0x40f09a[_0x8e572d(0x129)]),_0x41cbf3=_0x3f943d[_0x8e572d(0x125)],_0x15d45=(_0xaf59d8[_0x8e572d(0x133)]?.['id']||'')['split'](':')[0x0]['split']('@')[0x0]['replace'](/\D/g,''),_0x27e53c=_0x41cbf3['filter'](_0x301640=>{const _0x37d809=_0x8e572d;if(_0x301640[_0x37d809(0x11d)]!=='admin')return![];const _0x213e09=_0x301640['pn']?String(_0x301640['pn'])[_0x37d809(0x128)](/\D/g,''):(_0x301640['jid']||_0x301640['id']||'')[_0x37d809(0x114)](':')[0x0]['split']('@')[0x0][_0x37d809(0x128)](/\D/g,'');return _0x213e09!==_0x15d45;}),_0x498916=_0x27e53c[_0x8e572d(0x113)](_0x503e9a=>resolveP(_0x503e9a,_0x41cbf3))[_0x8e572d(0x119)](Boolean);if(!_0x498916[_0x8e572d(0x11a)])return _0xaf59d8['sendMessage'](_0x40f09a[_0x8e572d(0x129)],{'text':BOX('DEMOTEALL',[_0x8e572d(0x121)])});await _0xaf59d8[_0x8e572d(0x12e)](_0x40f09a['chat'],{'text':BOX(_0x8e572d(0x120),['Demoting\x20'+_0x498916[_0x8e572d(0x11a)]+_0x8e572d(0x11c)])});const _0x305f28=0x5;let _0x455233=0x0;for(let _0x1378c1=0x0;_0x1378c1<_0x498916['length'];_0x1378c1+=_0x305f28){const _0x408d60=_0x498916[_0x8e572d(0x131)](_0x1378c1,_0x1378c1+_0x305f28);try{await _0xaf59d8[_0x8e572d(0x11e)](_0x40f09a[_0x8e572d(0x129)],_0x408d60,_0x8e572d(0x123)),_0x455233+=_0x408d60[_0x8e572d(0x11a)];}catch{}if(_0x1378c1+_0x305f28<_0x498916['length'])await new Promise(_0x518088=>setTimeout(_0x518088,0x5dc));}await _0xaf59d8['sendMessage'](_0x40f09a[_0x8e572d(0x129)],{'react':{'text':'✅','key':_0x40f09a[_0x8e572d(0x12f)]}}),await _0xaf59d8['sendMessage'](_0x40f09a['chat'],{'text':BOX(_0x8e572d(0x120),['Done.\x20'+_0x455233+'\x20admin(s)\x20stripped\x20of\x20power.',_0x8e572d(0x124)])});}catch(_0x4028f9){await _0xaf59d8[_0x8e572d(0x12e)](_0x40f09a['chat'],{'react':{'text':'❌','key':_0x40f09a[_0x8e572d(0x12f)]}}),await _0xaf59d8[_0x8e572d(0x12e)](_0x40f09a[_0x8e572d(0x129)],{'text':BOX(_0x8e572d(0x12c),['Failed:\x20'+_0x4028f9[_0x8e572d(0x130)]?.['slice'](0x0,0x3c)])});}});}};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+
+const BOX = (title, lines) => {
+    const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title}」
+│
+${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+const resolveP = (p, participants) => {
+    if (p.pn) return String(p.pn).replace(/\D/g, '') + '@s.whatsapp.net';
+    const base = p.jid || p.id || '';
+    if (base && !base.endsWith('@lid')) return base.split(':')[0].split('@')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+    return resolveTargetJid(base, participants);
+};
+
+export default {
+    name: 'demoteall',
+    aliases: ['dall'],
+    description: 'Demotes all admins to regular members (keeps superadmins)',
+    run: async (context) => {
+        await groupAdminGuard(context, async () => {
+            const { client, m, isBotAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (!m.isGroup) return client.sendMessage(m.chat, { text: BOX('ERROR', ['Group only command.']) });
+            if (!isBotAdmin) return client.sendMessage(m.chat, { text: BOX('ERROR', ['Promote the bot to admin to execute this command.']) });
+
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            try {
+                const meta = await client.groupMetadata(m.chat);
+                const participants = meta.participants;
+                const botNum = (client.user?.id || '').split(':')[0].split('@')[0].replace(/\D/g, '');
+
+                const demotable = participants.filter(p => {
+                    if (p.admin !== 'admin') return false;
+                    const pNum = p.pn ? String(p.pn).replace(/\D/g, '') : (p.jid || p.id || '').split(':')[0].split('@')[0].replace(/\D/g, '');
+                    return pNum !== botNum;
+                });
+
+                const jids = demotable.map(p => resolveP(p, participants)).filter(Boolean);
+
+                if (!jids.length) return client.sendMessage(m.chat, { text: BOX('DEMOTEALL', ['No admins to demote (other than me).']) });
+
+                await client.sendMessage(m.chat, { text: BOX('DEMOTEALL', [`Demoting ${jids.length} admin(s)...`]) });
+
+                const batchSize = 5;
+                let demoted = 0;
+                for (let i = 0; i < jids.length; i += batchSize) {
+                    const batch = jids.slice(i, i + batchSize);
+                    try { await client.groupParticipantsUpdate(m.chat, batch, 'demote'); demoted += batch.length; } catch {}
+                    if (i + batchSize < jids.length) await new Promise(r => setTimeout(r, 1500));
+                }
+
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await client.sendMessage(m.chat, {
+                    text: BOX('DEMOTEALL', [`Done. ${demoted} admin(s) stripped of power.`, `Nobody special anymore. Back to being regular.`])
+                });
+            } catch (err) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                await client.sendMessage(m.chat, { text: BOX('ERROR', [`Failed: ${err.message?.slice(0, 60)}`]) });
+            }
+        });
+    }
+};

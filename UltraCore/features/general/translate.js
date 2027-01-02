@@ -1,1 +1,51 @@
-function a0_0x255b(_0x1fdf94,_0xd1acb8){_0x1fdf94=_0x1fdf94-0x1e3;const _0x4675bf=a0_0x4675();let _0x255bdd=_0x4675bf[_0x1fdf94];return _0x255bdd;}function a0_0x4675(){const _0x5e6a7a=['12VkwEyS','968128wSajqk','187943YXzjeV','Invalid\x20target\x20language','╭─❏\x20「\x20Tʀᴀɴsʟᴀᴛɪᴏɴ」\x0a│\x20','1013742NpErfV','message','93064iXIkeD','87316hbZSod','738qndqOt','text','1357892amxnlK','quoted','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20','tr\x20ja\x20Hello\x0a│\x20','╭─❏\x20「\x20Tʀᴀɴsʟᴀᴛᴇ」\x0a│\x20Usage:\x0a│\x20','1456730jJwhlB','chat','tr\x20en\x0a│\x20\x0a│\x20Codes:\x20ja\x20es\x20fr\x20de\x20zh\x20ar\x20hi\x20sw\x20ko\x20ru\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','^[^a-zA-Z]*(translate|tr|trans)\x5cs*','Invalid\x20language\x20code\x20\x22','reactKey','slice','\x22.\x20Use:\x20ja,\x20es,\x20fr,\x20de,\x20zh,\x20ar,\x20hi,\x20ko,\x20ru,\x20etc.','replace','tr\x20es\x20How\x20are\x20you?\x0a│\x20Or\x20reply\x20to\x20msg:\x20','length','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','join'];a0_0x4675=function(){return _0x5e6a7a;};return a0_0x4675();}(function(_0x56308b,_0x112219){const _0x39f4e8=a0_0x255b,_0x41b2d8=_0x56308b();while(!![]){try{const _0x175920=-parseInt(_0x39f4e8(0x1f6))/0x1+parseInt(_0x39f4e8(0x1fc))/0x2+parseInt(_0x39f4e8(0x1f9))/0x3+-parseInt(_0x39f4e8(0x1ff))/0x4+parseInt(_0x39f4e8(0x1e6))/0x5*(-parseInt(_0x39f4e8(0x1f4))/0x6)+parseInt(_0x39f4e8(0x1f5))/0x7+parseInt(_0x39f4e8(0x1fb))/0x8*(parseInt(_0x39f4e8(0x1fd))/0x9);if(_0x175920===_0x112219)break;else _0x41b2d8['push'](_0x41b2d8['shift']());}catch(_0x4b48ce){_0x41b2d8['push'](_0x41b2d8['shift']());}}}(a0_0x4675,0x58c9a));import{translate}from'@vitalets/google-translate-api';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'translate','aliases':['tr','trans'],'description':'Translates\x20text\x20to\x20different\x20languages','run':async _0x3c2bd0=>{const _0x59e3ff=a0_0x255b,{client:_0x3c347e,m:_0x12a46d,prefix:_0x3df83f}=_0x3c2bd0;await _0x3c347e[_0x59e3ff(0x1f2)](_0x12a46d[_0x59e3ff(0x1e7)],{'react':{'text':'⌛','key':_0x12a46d[_0x59e3ff(0x1eb)]}});const _0x50feb9=_0x12a46d['body'][_0x59e3ff(0x1ee)](new RegExp(_0x59e3ff(0x1e9),'i'),'')['trim']();if(!_0x50feb9&&!_0x12a46d['quoted']?.[_0x59e3ff(0x1fe)])return sendInteractive(_0x3c347e,_0x12a46d,_0x59e3ff(0x1e5)+_0x3df83f+_0x59e3ff(0x1e4)+_0x3df83f+_0x59e3ff(0x1ef)+_0x3df83f+_0x59e3ff(0x1e8));let _0xe12b60,_0x4000e2;if(_0x12a46d[_0x59e3ff(0x200)]?.['text'])_0xe12b60=_0x50feb9||'en',_0x4000e2=_0x12a46d[_0x59e3ff(0x200)]['text'];else{const _0xddf77b=_0x50feb9['split']('\x20');_0xddf77b[_0x59e3ff(0x1f0)]>=0x2&&_0xddf77b[0x0][_0x59e3ff(0x1f0)]<=0x3&&/^[a-z]{2,3}$/['test'](_0xddf77b[0x0])?(_0xe12b60=_0xddf77b[0x0],_0x4000e2=_0xddf77b[_0x59e3ff(0x1ec)](0x1)[_0x59e3ff(0x1f3)]('\x20')):(_0xe12b60='en',_0x4000e2=_0x50feb9);}try{await _0x3c347e[_0x59e3ff(0x1f2)](_0x12a46d[_0x59e3ff(0x1e7)],{'react':{'text':'⌛','key':_0x12a46d['reactKey']}});const _0x7eda5d=await translate(_0x4000e2,{'to':_0xe12b60});await _0x3c347e[_0x59e3ff(0x1f2)](_0x12a46d[_0x59e3ff(0x1e7)],{'react':{'text':'✅','key':_0x12a46d[_0x59e3ff(0x1eb)]}}),await sendInteractive(_0x3c347e,_0x12a46d,_0x59e3ff(0x1f8)+_0x7eda5d['text']+_0x59e3ff(0x1f1));}catch(_0x368f9c){await _0x3c347e[_0x59e3ff(0x1f2)](_0x12a46d[_0x59e3ff(0x1e7)],{'react':{'text':'❌','key':_0x12a46d[_0x59e3ff(0x1eb)]}});let _0x3e536f='Translation\x20failed.\x20Try\x20again.';return _0x368f9c[_0x59e3ff(0x1fa)]&&_0x368f9c[_0x59e3ff(0x1fa)]['includes'](_0x59e3ff(0x1f7))&&(_0x3e536f=_0x59e3ff(0x1ea)+_0xe12b60+_0x59e3ff(0x1ed)),sendInteractive(_0x3c347e,_0x12a46d,_0x59e3ff(0x1e3)+_0x3e536f+_0x59e3ff(0x1f1));}}};
+import { translate } from '@vitalets/google-translate-api';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'translate',
+    aliases: ['tr', 'trans'],
+    description: 'Translates text to different languages',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fullText = m.body.replace(new RegExp(`^[^a-zA-Z]*(translate|tr|trans)\\s*`, 'i'), '').trim();
+
+        if (!fullText && !m.quoted?.text) {
+            return sendInteractive(client, m, `╭─❏ 「 Tʀᴀɴsʟᴀᴛᴇ」
+│ Usage:\n│ ${prefix}tr ja Hello\n│ ${prefix}tr es How are you?\n│ Or reply to msg: ${prefix}tr en\n│ \n│ Codes: ja es fr de zh ar hi sw ko ru\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        let lang, text;
+
+        if (m.quoted?.text) {
+            lang = fullText || 'en';
+            text = m.quoted.text;
+        } else {
+            const parts = fullText.split(' ');
+            if (parts.length >= 2 && parts[0].length <= 3 && /^[a-z]{2,3}$/.test(parts[0])) {
+                lang = parts[0];
+                text = parts.slice(1).join(' ');
+            } else {
+                lang = 'en';
+                text = fullText;
+            }
+        }
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const result = await translate(text, { to: lang });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Tʀᴀɴsʟᴀᴛɪᴏɴ」
+│ ${result.text}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            let errorMessage = 'Translation failed. Try again.';
+            if (error.message && error.message.includes('Invalid target language')) {
+                errorMessage = `Invalid language code "${lang}". Use: ja, es, fr, de, zh, ar, hi, ko, ru, etc.`;
+            }
+            return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ ${errorMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

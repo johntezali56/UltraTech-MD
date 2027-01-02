@@ -1,1 +1,53 @@
-const a0_0x53e868=a0_0x5646;function a0_0x4b80(){const _0x2f6a46=['291912zlUFXB','repository','source','Shows\x20the\x20developer\x20profile\x20and\x20official\x20UltraTech-MD\x20project\x20links','https://github.com/johntezali56/UltraTech-MD.git','├──────────────────','1082560nRHyKJ','┃\x20\x20A\x20whole\x20new\x20level\x20of\x20automation,','repo','resolve','ultramd.jpg','┃\x20\x20Founder\x20&\x20Lead\x20Developer','existsSync','┃\x20\x20discovered.\x20You\x20haven\x27t\x20seen\x20it\x20all\x20yet.','429792DalWZA','┃\x20📦\x20REPOSITORY','>\x20𝐔𝐋𝐓𝐑𝐀𝐓𝐄𝐂𝐇-𝐌𝐃','┃\x20\x20and\x20a\x20few\x20surprises\x20waiting\x20to\x20be','chat','2fqBRCD','UltraCore','https://github.com/johntezali56/UltraTech-MD','472OHfPjP','21XkazRD','351102ISUsfO','41211AthSGB','135376yMwiJT','sendMessage','┃\x20\x20ALI\x20\x20|\x20\x20ULTRATECH','169340ZBiKPu','╭─〔\x20PROJECT\x20LINKS\x20〕','┃\x20\x20More\x20than\x20just\x20a\x20WhatsApp\x20bot.','90TEnphd'];a0_0x4b80=function(){return _0x2f6a46;};return a0_0x4b80();}(function(_0x3c938a,_0x2dff7e){const _0xeb4cae=a0_0x5646,_0x5e5795=_0x3c938a();while(!![]){try{const _0x4164b0=parseInt(_0xeb4cae(0x159))/0x1*(-parseInt(_0xeb4cae(0x13f))/0x2)+-parseInt(_0xeb4cae(0x146))/0x3+parseInt(_0xeb4cae(0x14c))/0x4+parseInt(_0xeb4cae(0x142))/0x5+-parseInt(_0xeb4cae(0x15e))/0x6*(-parseInt(_0xeb4cae(0x15d))/0x7)+parseInt(_0xeb4cae(0x15c))/0x8*(parseInt(_0xeb4cae(0x15f))/0x9)+parseInt(_0xeb4cae(0x145))/0xa*(-parseInt(_0xeb4cae(0x154))/0xb);if(_0x4164b0===_0x2dff7e)break;else _0x5e5795['push'](_0x5e5795['shift']());}catch(_0x2b8dce){_0x5e5795['push'](_0x5e5795['shift']());}}}(a0_0x4b80,0x28804));import a0_0x58ab93 from'fs';function a0_0x5646(_0x3023ed,_0x4dfc83){_0x3023ed=_0x3023ed-0x13f;const _0x4b80ac=a0_0x4b80();let _0x56460f=_0x4b80ac[_0x3023ed];return _0x56460f;}import a0_0x4c9fe3 from'path';const PROFILE_URL='https://github.com/johntezali56',REPO_URL=a0_0x53e868(0x15b),CLONE_URL=a0_0x53e868(0x14a);export default{'name':a0_0x53e868(0x14e),'aliases':[a0_0x53e868(0x147),a0_0x53e868(0x148)],'description':a0_0x53e868(0x149),'run':async({client:_0x185666,m:_0x3ddf10})=>{const _0x3b4c84=a0_0x53e868,_0x364267=a0_0x4c9fe3[_0x3b4c84(0x14f)](process['cwd'](),_0x3b4c84(0x15a),_0x3b4c84(0x150)),_0x1a2319=['╭━━━〔\x20DEVELOPER\x20PROFILE\x20〕━━━','┃',_0x3b4c84(0x141),_0x3b4c84(0x151),'┃\x20\x20GitHub:\x20@johntezali56','┃\x20\x20'+PROFILE_URL,'┃','╰━━━━━━━━━━━━━━━━━━━━━━','','╭━━━〔\x20ULTRATECH-MD\x20〕━━━','┃\x20\x20ADVANCED\x20WHATSAPP\x20AUTOMATION','┃',_0x3b4c84(0x144),_0x3b4c84(0x14d),'┃\x20\x20packed\x20with\x20tools,\x20smart\x20features',_0x3b4c84(0x157),_0x3b4c84(0x153),'┃',_0x3b4c84(0x143),'',_0x3b4c84(0x155),'┃\x20'+REPO_URL,_0x3b4c84(0x14b),'','┃\x20📥\x20CLONE','┃\x20'+CLONE_URL,'','╰──────────────────','','BUILT\x20WITH\x20PURPOSE.\x20POWERED\x20BY\x20INNOVATION.',_0x3b4c84(0x156)]['join']('\x0a');if(a0_0x58ab93[_0x3b4c84(0x152)](_0x364267))return _0x185666['sendMessage'](_0x3ddf10[_0x3b4c84(0x158)],{'image':a0_0x58ab93['readFileSync'](_0x364267),'caption':_0x1a2319});return _0x185666[_0x3b4c84(0x140)](_0x3ddf10[_0x3b4c84(0x158)],{'text':_0x1a2319});}};
+import fs from 'fs';
+import path from 'path';
+
+const PROFILE_URL = 'https://github.com/johntezali56';
+const REPO_URL = 'https://github.com/johntezali56/UltraTech-MD';
+const CLONE_URL = 'https://github.com/johntezali56/UltraTech-MD.git';
+
+export default {
+  name: 'repo',
+  aliases: ['repository', 'source'],
+  description: 'Shows the developer profile and official UltraTech-MD project links',
+  run: async ({ client, m }) => {
+    const imagePath = path.resolve(process.cwd(), 'UltraCore', 'ultramd.jpg');
+    const caption = [
+      '╭━━━〔 DEVELOPER PROFILE 〕━━━',
+      '┃',
+      '┃  ALI  |  ULTRATECH',
+      '┃  Founder & Lead Developer',
+      '┃  GitHub: @johntezali56',
+      '┃  ' + PROFILE_URL,
+      '┃',
+      '╰━━━━━━━━━━━━━━━━━━━━━━',
+      '',
+      '╭━━━〔 ULTRATECH-MD 〕━━━',
+      '┃  ADVANCED WHATSAPP AUTOMATION',
+      '┃',
+      '┃  More than just a WhatsApp bot.',
+      '┃  A whole new level of automation,',
+      '┃  packed with tools, smart features',
+      '┃  and a few surprises waiting to be',
+      '┃  discovered. You haven\'t seen it all yet.',
+      '┃',
+      '╭─〔 PROJECT LINKS 〕',
+      '',
+      '┃ 📦 REPOSITORY',
+      '┃ ' + REPO_URL,
+      '├──────────────────',
+      '',
+      '┃ 📥 CLONE',
+      '┃ ' + CLONE_URL,
+      '',
+      '╰──────────────────',
+      '',
+      'BUILT WITH PURPOSE. POWERED BY INNOVATION.',
+      '> 𝐔𝐋𝐓𝐑𝐀𝐓𝐄𝐂𝐇-𝐌𝐃'
+    ].join('\n');
+
+    if (fs.existsSync(imagePath)) {
+      return client.sendMessage(m.chat, { image: fs.readFileSync(imagePath), caption });
+    }
+    return client.sendMessage(m.chat, { text: caption });
+  }
+};

@@ -1,1 +1,25 @@
-function a0_0x199b(_0x233c5e,_0xb2286f){_0x233c5e=_0x233c5e-0x1d9;const _0x1923c7=a0_0x1923();let _0x199be9=_0x1923c7[_0x233c5e];return _0x199be9;}const a0_0x30b998=a0_0x199b;(function(_0x5cf909,_0x115d14){const _0x52ab54=a0_0x199b,_0x592ed6=_0x5cf909();while(!![]){try{const _0x414a79=-parseInt(_0x52ab54(0x1ed))/0x1+parseInt(_0x52ab54(0x1e8))/0x2*(parseInt(_0x52ab54(0x1e3))/0x3)+-parseInt(_0x52ab54(0x1e7))/0x4*(parseInt(_0x52ab54(0x1e0))/0x5)+parseInt(_0x52ab54(0x1df))/0x6*(parseInt(_0x52ab54(0x1dc))/0x7)+parseInt(_0x52ab54(0x1dd))/0x8*(-parseInt(_0x52ab54(0x1e5))/0x9)+parseInt(_0x52ab54(0x1e2))/0xa+parseInt(_0x52ab54(0x1d9))/0xb*(parseInt(_0x52ab54(0x1e1))/0xc);if(_0x414a79===_0x115d14)break;else _0x592ed6['push'](_0x592ed6['shift']());}catch(_0x4bf0ce){_0x592ed6['push'](_0x592ed6['shift']());}}}(a0_0x1923,0xcedfe));import a0_0x1314ce from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1923(){const _0x11d003=['1863BgJkrG','meowfact','2634656vLQhqO','406LFcivq','https://catfact.ninja/fact','sendMessage','Cats\x20are\x20superior.\x20That\x27s\x20the\x20only\x20fact.','chat','790284WGQjew','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','88TPLxGy','╭─❏\x20「\x20Cᴀᴛ\x20Fᴀᴄᴛ」\x0a│\x0a│\x20🐱\x20','catfact','36939xEYyWt','39968IQNOOf','reactKey','1308TlQESk','5MBieDd','391356bXDLmM','8495810mIqVUX','15807TxcWJx','data'];a0_0x1923=function(){return _0x11d003;};return a0_0x1923();}export default{'name':a0_0x30b998(0x1db),'aliases':['catfacts',a0_0x30b998(0x1e6)],'description':'Get\x20a\x20random\x20cat\x20fact','run':async _0x295576=>{const _0x501f36=a0_0x30b998,{client:_0x243f0e,m:_0x272385}=_0x295576;await _0x243f0e[_0x501f36(0x1ea)](_0x272385[_0x501f36(0x1ec)],{'react':{'text':'⌛','key':_0x272385[_0x501f36(0x1de)]}});try{const _0x141a3d=await a0_0x1314ce['get'](_0x501f36(0x1e9),{'timeout':0x1f40}),_0x5b3e9a=_0x141a3d[_0x501f36(0x1e4)]?.['fact']||_0x501f36(0x1eb);return await _0x243f0e[_0x501f36(0x1ea)](_0x272385[_0x501f36(0x1ec)],{'react':{'text':'⌛','key':_0x272385['reactKey']}}),sendInteractive(_0x243f0e,_0x272385,_0x501f36(0x1da)+_0x5b3e9a+_0x501f36(0x1ee));}catch{return await _0x243f0e['sendMessage'](_0x272385[_0x501f36(0x1ec)],{'react':{'text':'❌','key':_0x272385[_0x501f36(0x1de)]}})['catch'](()=>{}),sendInteractive(_0x243f0e,_0x272385,'╭─❏\x20「\x20Cᴀᴛ\x20Fᴀᴄᴛ」\x0a│\x0a│\x20Even\x20the\x20cats\x20won\x27t\x20talk\x20to\x20me\x20right\x20now.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'catfact',
+    aliases: ['catfacts', 'meowfact'],
+    description: 'Get a random cat fact',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            const res = await axios.get('https://catfact.ninja/fact', { timeout: 8000 });
+            const f = res.data?.fact || 'Cats are superior. That\'s the only fact.';
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Cᴀᴛ Fᴀᴄᴛ」
+│
+│ 🐱 ${f}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Cᴀᴛ Fᴀᴄᴛ」
+│
+│ Even the cats won't talk to me right now.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

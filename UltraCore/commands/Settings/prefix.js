@@ -1,1 +1,9 @@
-const a0_0x1af150=a0_0xf612;function a0_0xf612(_0x2d31f3,_0x59ff45){_0x2d31f3=_0x2d31f3-0x112;const _0x142e9e=a0_0x142e();let _0xf6121a=_0x142e9e[_0x2d31f3];return _0xf6121a;}(function(_0x340798,_0x136c98){const _0x8e2e3d=a0_0xf612,_0x291e33=_0x340798();while(!![]){try{const _0x217839=-parseInt(_0x8e2e3d(0x11f))/0x1*(parseInt(_0x8e2e3d(0x11c))/0x2)+parseInt(_0x8e2e3d(0x112))/0x3*(-parseInt(_0x8e2e3d(0x116))/0x4)+-parseInt(_0x8e2e3d(0x11b))/0x5+parseInt(_0x8e2e3d(0x11d))/0x6+parseInt(_0x8e2e3d(0x117))/0x7+parseInt(_0x8e2e3d(0x115))/0x8*(-parseInt(_0x8e2e3d(0x119))/0x9)+parseInt(_0x8e2e3d(0x118))/0xa;if(_0x217839===_0x136c98)break;else _0x291e33['push'](_0x291e33['shift']());}catch(_0x4f40e3){_0x291e33['push'](_0x291e33['shift']());}}}(a0_0x142e,0x2f53e));import*as a0_0x225740 from'../../features/settings/prefix.js';function a0_0x142e(){const _0x365753=['178iiEDJn','78048kZOoxV','object','1038CIDEYY','444468ybPzDl','default','Settings\x20Menu','16unJKuM','4wXDDFD','1283898WzHzIz','5747820MpsZlz','1418031vYHEuE','map','108470YvCpnU'];a0_0x142e=function(){return _0x365753;};return a0_0x142e();}const sourcePlugin=a0_0x225740[a0_0x1af150(0x113)]??a0_0x225740,legacyCategory=a0_0x1af150(0x114),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x1af150(0x11a)](_0x22c59a=>_0x22c59a&&typeof _0x22c59a===a0_0x1af150(0x11e)?{..._0x22c59a,'__legacyCategory':legacyCategory}:_0x22c59a):sourcePlugin&&typeof sourcePlugin===a0_0x1af150(0x11e)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/settings/prefix.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

@@ -1,1 +1,9 @@
-const a0_0x55c6a3=a0_0x24ad;(function(_0x136400,_0xf484d9){const _0x1ec805=a0_0x24ad,_0x36cd6c=_0x136400();while(!![]){try{const _0x23752a=-parseInt(_0x1ec805(0xe5))/0x1+-parseInt(_0x1ec805(0xe3))/0x2*(parseInt(_0x1ec805(0xe2))/0x3)+parseInt(_0x1ec805(0xe8))/0x4*(-parseInt(_0x1ec805(0xe4))/0x5)+parseInt(_0x1ec805(0xe7))/0x6+-parseInt(_0x1ec805(0xe0))/0x7*(parseInt(_0x1ec805(0xee))/0x8)+parseInt(_0x1ec805(0xe9))/0x9+-parseInt(_0x1ec805(0xeb))/0xa*(-parseInt(_0x1ec805(0xec))/0xb);if(_0x23752a===_0xf484d9)break;else _0x36cd6c['push'](_0x36cd6c['shift']());}catch(_0x18e51b){_0x36cd6c['push'](_0x36cd6c['shift']());}}}(a0_0x49f3,0xea48b));import*as a0_0x128d1e from'../../features/developer/run-c.js';function a0_0x24ad(_0x17ba43,_0x4a4667){_0x17ba43=_0x17ba43-0xe0;const _0x49f346=a0_0x49f3();let _0x24ad8c=_0x49f346[_0x17ba43];return _0x24ad8c;}const sourcePlugin=a0_0x128d1e['default']??a0_0x128d1e,legacyCategory=a0_0x55c6a3(0xe1),wrappedPlugin=Array[a0_0x55c6a3(0xea)](sourcePlugin)?sourcePlugin[a0_0x55c6a3(0xe6)](_0x5c5bd8=>_0x5c5bd8&&typeof _0x5c5bd8===a0_0x55c6a3(0xed)?{..._0x5c5bd8,'__legacyCategory':legacyCategory}:_0x5c5bd8):sourcePlugin&&typeof sourcePlugin===a0_0x55c6a3(0xed)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x49f3(){const _0x3e1ffb=['1064991gUIiAM','map','10001358rgXAaw','4kAsMNJ','10400652JqgQdD','isArray','10jVhmtb','38176754XDIivt','object','64xaPUfc','624323gfbLnC','Developer\x20Menu','4967979zrbSQV','2jDBWMB','9495060gEUWvz'];a0_0x49f3=function(){return _0x3e1ffb;};return a0_0x49f3();}
+import * as sourceModule from "../../features/developer/run-c.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Developer Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

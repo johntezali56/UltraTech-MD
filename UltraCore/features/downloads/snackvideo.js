@@ -1,1 +1,26 @@
-(function(_0x34e050,_0x1d959c){const _0x35feec=a0_0x178c,_0x59d0ca=_0x34e050();while(!![]){try{const _0x3ce756=-parseInt(_0x35feec(0x1ec))/0x1*(parseInt(_0x35feec(0x1f7))/0x2)+parseInt(_0x35feec(0x1e6))/0x3*(parseInt(_0x35feec(0x1eb))/0x4)+-parseInt(_0x35feec(0x1fe))/0x5+parseInt(_0x35feec(0x1f1))/0x6+parseInt(_0x35feec(0x1e9))/0x7+parseInt(_0x35feec(0x1fb))/0x8+-parseInt(_0x35feec(0x1fa))/0x9;if(_0x3ce756===_0x1d959c)break;else _0x59d0ca['push'](_0x59d0ca['shift']());}catch(_0x1d19f3){_0x59d0ca['push'](_0x59d0ca['shift']());}}}(a0_0x5c7b,0x19c50));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x5c7b(){const _0x5b2635=['chat','1940400kIzkOo','776152qwBQvX','snackvideo.com','snackvideo\x20error:','363290fPhBtz','video/mp4','6IthQSP','Example:\x20','message','1407161DVtzyC','SnackVideo','395324yHvaej','446DDeEaP','sck.io','reactKey','catch','That\x27s\x20not\x20a\x20SnackVideo\x20link.','266364hYgdlz','error','includes','╭─❏\x20「\x20SNACKVIDEO」\x0a│\x20','sendMessage','Failed:\x20','656RtgnWE','title'];a0_0x5c7b=function(){return _0x5b2635;};return a0_0x5c7b();}import{resolveNexrayDownload,mediaBuffer}from'../../libraries/downloaderChain.js';function a0_0x178c(_0x3be520,_0x8c1205){_0x3be520=_0x3be520-0x1e5;const _0x5c7b10=a0_0x5c7b();let _0x178c1b=_0x5c7b10[_0x3be520];return _0x178c1b;}export default async _0x5a5426=>{const _0x3a2c4e=a0_0x178c,{client:_0x5d76d7,m:_0x348abd,text:_0x4daf15,prefix:_0x11a827}=_0x5a5426;await _0x5d76d7[_0x3a2c4e(0x1f5)](_0x348abd['chat'],{'react':{'text':'⌛','key':_0x348abd[_0x3a2c4e(0x1ee)]}})[_0x3a2c4e(0x1ef)](()=>{});const _0x4af180=_0x1273f8=>_0x3a2c4e(0x1f4)+_0x1273f8+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x4daf15)return await _0x5d76d7[_0x3a2c4e(0x1f5)](_0x348abd[_0x3a2c4e(0x1f9)],{'react':{'text':'❌','key':_0x348abd['reactKey']}})['catch'](()=>{}),sendInteractive(_0x5d76d7,_0x348abd,_0x4af180(_0x3a2c4e(0x1e7)+_0x11a827+'snackvideo\x20https://sck.io/xxxxx'));if(!_0x4daf15[_0x3a2c4e(0x1f3)](_0x3a2c4e(0x1ed))&&!_0x4daf15['includes'](_0x3a2c4e(0x1fc)))return await _0x5d76d7[_0x3a2c4e(0x1f5)](_0x348abd[_0x3a2c4e(0x1f9)],{'react':{'text':'❌','key':_0x348abd['reactKey']}})[_0x3a2c4e(0x1ef)](()=>{}),sendInteractive(_0x5d76d7,_0x348abd,_0x4af180(_0x3a2c4e(0x1f0)));try{const _0x991044=await resolveNexrayDownload('/downloader/snackvideo',_0x4daf15['trim']()),_0x56b7b9=await mediaBuffer(_0x991044);await _0x5d76d7['sendMessage'](_0x348abd[_0x3a2c4e(0x1f9)],{'video':_0x56b7b9,'caption':_0x4af180('🎬\x20'+(_0x991044[_0x3a2c4e(0x1f8)]||_0x3a2c4e(0x1ea))['slice'](0x0,0x64)),'mimetype':_0x3a2c4e(0x1e5)}),await _0x5d76d7['sendMessage'](_0x348abd[_0x3a2c4e(0x1f9)],{'react':{'text':'✅','key':_0x348abd[_0x3a2c4e(0x1ee)]}})['catch'](()=>{});}catch(_0x4e8c3b){console[_0x3a2c4e(0x1f2)](_0x3a2c4e(0x1fd),_0x4e8c3b),await _0x5d76d7[_0x3a2c4e(0x1f5)](_0x348abd[_0x3a2c4e(0x1f9)],{'react':{'text':'❌','key':_0x348abd[_0x3a2c4e(0x1ee)]}})[_0x3a2c4e(0x1ef)](()=>{}),sendInteractive(_0x5d76d7,_0x348abd,_0x4af180(_0x3a2c4e(0x1f6)+_0x4e8c3b[_0x3a2c4e(0x1e8)]));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveNexrayDownload, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 SNACKVIDEO」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}snackvideo https://sck.io/xxxxx`));
+  }
+  if (!text.includes('sck.io') && !text.includes('snackvideo.com')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not a SnackVideo link."));
+  }
+  try {
+    const media = await resolveNexrayDownload('/downloader/snackvideo', text.trim());
+    const buf = await mediaBuffer(media);
+    await client.sendMessage(m.chat, { video: buf, caption: fmt(`🎬 ${(media.title || 'SnackVideo').slice(0, 100)}`), mimetype: 'video/mp4' });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('snackvideo error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

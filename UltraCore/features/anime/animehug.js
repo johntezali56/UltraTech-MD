@@ -1,1 +1,25 @@
-const a0_0x45d13c=a0_0x37f3;(function(_0x1312d2,_0x1052aa){const _0x46b8af=a0_0x37f3,_0x29859f=_0x1312d2();while(!![]){try{const _0x33668f=-parseInt(_0x46b8af(0x1b9))/0x1+-parseInt(_0x46b8af(0x1ba))/0x2*(parseInt(_0x46b8af(0x1c0))/0x3)+-parseInt(_0x46b8af(0x1b4))/0x4+-parseInt(_0x46b8af(0x1bc))/0x5+parseInt(_0x46b8af(0x1bb))/0x6*(-parseInt(_0x46b8af(0x1c1))/0x7)+-parseInt(_0x46b8af(0x1b8))/0x8+parseInt(_0x46b8af(0x1b5))/0x9;if(_0x33668f===_0x1052aa)break;else _0x29859f['push'](_0x29859f['shift']());}catch(_0x44f792){_0x29859f['push'](_0x29859f['shift']());}}}(a0_0x2751,0x22271));function a0_0x37f3(_0xed894d,_0x5121a1){_0xed894d=_0xed894d-0x1b1;const _0x275112=a0_0x2751();let _0x37f3b1=_0x275112[_0xed894d];return _0x37f3b1;}import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x45d13c(0x1b2),'aliases':['glomp'],'description':a0_0x45d13c(0x1b7),'run':async _0x2d388b=>{const _0x2fc1c7=a0_0x45d13c,{client:_0x40ecc7,m:_0x133d85}=_0x2d388b;try{await _0x40ecc7[_0x2fc1c7(0x1bf)](_0x133d85[_0x2fc1c7(0x1b6)],{'react':{'text':'⌛','key':_0x133d85[_0x2fc1c7(0x1bd)]}});const _0x355d14=await getAnime(_0x2fc1c7(0x1b3));await _0x40ecc7['sendMessage'](_0x133d85[_0x2fc1c7(0x1b6)],{'react':{'text':'✅','key':_0x133d85[_0x2fc1c7(0x1bd)]}}),await _0x40ecc7[_0x2fc1c7(0x1bf)](_0x133d85[_0x2fc1c7(0x1b6)],{'image':{'url':_0x355d14},'caption':_0x2fc1c7(0x1be)});}catch(_0x44367e){await _0x40ecc7[_0x2fc1c7(0x1bf)](_0x133d85[_0x2fc1c7(0x1b6)],{'react':{'text':'❌','key':_0x133d85[_0x2fc1c7(0x1bd)]}}),await sendInteractive(_0x40ecc7,_0x133d85,_0x2fc1c7(0x1b1));}}};function a0_0x2751(){const _0x4940f4=['5693634VXYpLo','chat','Send\x20a\x20hug\x20anime\x20gif','49000ckBidf','98672KsMMeg','1854axqzqb','6ETMCto','227280PlYgxz','reactKey','╭─❏\x20「\x20Hᴜɢ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','471rvJyIr','503097sSlXIO','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20No\x20hugs\x20available!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','animehug','hug','500296nksguO'];a0_0x2751=function(){return _0x4940f4;};return a0_0x2751();}
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'animehug',
+    aliases: ['glomp'],
+    description: 'Send a hug anime gif',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('hug');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Hᴜɢ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ No hugs available!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

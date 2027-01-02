@@ -1,1 +1,5 @@
-async function autolike(_0x302ba1,_0x4b2bb9){return;}export default autolike;
+async function autolike(client, message) {
+  return;
+}
+
+export default autolike;

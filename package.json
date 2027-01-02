@@ -1,13 +1,14 @@
 {
   "name": "ultratech-md",
-  "version": "1.4.5",
+  "version": "1.4.6",
   "description": "UltraTech-MD WhatsApp multi-device bot built on Node.js and Baileys.",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "start": "node index.js",
     "start:bot": "node UltraCore/engine.js",
-    "check": "node scripts/project.js"
+    "check": "node scripts/project.js",
+    "postinstall": "node scripts/clean-after-install.js"
   },
   "engines": {
     "node": ">=22.5.0"
@@ -27,7 +28,6 @@
     "form-data": "4.0.6",
     "google-tts-api": "^2.0.2",
     "human-readable": "^0.2.1",
-    "jimp": "1.6.1",
     "jimp-legacy": "npm:jimp@0.16.3",
     "jszip": "^3.10.1",
     "luxon": "^3.6.0",
@@ -52,9 +52,7 @@
     "ffmpeg-static": "^5.2.0",
     "async": "^3.2.6",
     "undici": "^6.21.3",
-    "@rodrigogs/xvideos": "3.2.2",
-    "mongodb": "^6.12.0",
-    "edge-tts-universal": "^1.0.0"
+    "@rodrigogs/xvideos": "3.2.2"
   },
   "optionalDependencies": {
     "bufferutil": "^4.0.8",

@@ -1,1 +1,82 @@
-function a0_0x4349(_0x5e36e3,_0x2c1c04){_0x5e36e3=_0x5e36e3-0xc8;const _0x14c9b5=a0_0x14c9();let _0x43498c=_0x14c9b5[_0x5e36e3];return _0x43498c;}const a0_0x4f1724=a0_0x4349;(function(_0x5e7ad0,_0xba09b1){const _0x598fb9=a0_0x4349,_0x3667f5=_0x5e7ad0();while(!![]){try{const _0x2a756f=parseInt(_0x598fb9(0xce))/0x1*(-parseInt(_0x598fb9(0xf3))/0x2)+-parseInt(_0x598fb9(0xd8))/0x3+-parseInt(_0x598fb9(0xe7))/0x4+-parseInt(_0x598fb9(0xe3))/0x5+-parseInt(_0x598fb9(0xe2))/0x6*(parseInt(_0x598fb9(0xec))/0x7)+parseInt(_0x598fb9(0xc9))/0x8+parseInt(_0x598fb9(0xf4))/0x9;if(_0x2a756f===_0xba09b1)break;else _0x3667f5['push'](_0x3667f5['shift']());}catch(_0x387133){_0x3667f5['push'](_0x3667f5['shift']());}}}(a0_0x14c9,0x91017));function a0_0x14c9(){const _0x394f2c=['sender','packId','\x22.\x0a│\x20Try\x20a\x20different\x20search\x20term.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',')\x20to\x20send\x20that\x20pack.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','ALL','https://sticker.ly/s/','sendMessage','114297NwYwQe','│\x0a│\x20Reply\x20with\x20a\x20number\x20(1-','shareUrl','\x0a│\x20\x20\x20\x20Author:\x20','stickers','application/json','map','message','╭─❏\x20「\x20STICKERSEARCH\x20」\x0a│\x0a│\x20Give\x20me\x20a\x20search\x20term.\x0a│\x20Example:\x20.stickersearch\x20patrick\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','stickerlySession','241062wOgNiO','959815wWesud','reactKey','catch','Stickerly\x20Search\x20Error:','660004qrLdmo','https://api.sticker.ly/v4/stickerPack/smartSearch','forEach','length','author','175PsqwxO','stickerly','now','chat','slice','isAnimated','stickersearch','2bIbiyj','12388419glrzvI','name','authorName','resourceFiles','╭─❏\x20「\x20STICKERSEARCH\x20」\x0a│\x0a','8711832qUtjUk','resourceUrlPrefix','stick','count','log','472039AmRpIt','stickerPacks','Unknown'];a0_0x14c9=function(){return _0x394f2c;};return a0_0x14c9();}import a0_0x428cc4 from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';if(!globalThis[a0_0x4f1724(0xe1)])globalThis[a0_0x4f1724(0xe1)]={};async function searchStickerly(_0x59aa06){const _0x1911db=a0_0x4f1724;try{const {data:_0x51a041}=await a0_0x428cc4['post'](_0x1911db(0xe8),{'keyword':_0x59aa06,'enabledKeywordSearch':!![],'filter':{'extendSearchResult':![],'sortBy':'RECOMMENDED','languages':[_0x1911db(0xd5)],'minStickerCount':0x5,'searchBy':_0x1911db(0xd5),'stickerType':'ALL'}},{'headers':{'User-Agent':'androidapp.stickerly/3.31.0\x20(M2006C3LG;\x20U;\x20Android\x2029;\x20in-ID;\x20id;)','Content-Type':_0x1911db(0xdd)},'timeout':0x4e20}),_0x270ca2=_0x51a041?.['result']?.[_0x1911db(0xcf)]||_0x51a041?.['stickerPacks']||_0x51a041?.['data']||[];return _0x270ca2[_0x1911db(0xde)](_0x1c6af0=>({'id':_0x1c6af0[_0x1911db(0xd2)],'name':_0x1c6af0[_0x1911db(0xf5)],'author':_0x1c6af0[_0x1911db(0xf6)]||_0x1911db(0xd0),'count':_0x1c6af0['resourceFiles']?.['length']||0x0,'animated':_0x1c6af0[_0x1911db(0xf1)],'prefix':_0x1c6af0[_0x1911db(0xca)],'files':_0x1c6af0[_0x1911db(0xf7)]||[],'url':_0x1c6af0[_0x1911db(0xda)]||_0x1911db(0xd6)+_0x1c6af0[_0x1911db(0xd2)]}));}catch(_0x68b32e){return console[_0x1911db(0xcd)](_0x1911db(0xe6),_0x68b32e[_0x1911db(0xdf)]),[];}}export default{'name':a0_0x4f1724(0xf2),'aliases':[a0_0x4f1724(0xcb),a0_0x4f1724(0xdc),a0_0x4f1724(0xed)],'description':'Search\x20Sticker.ly\x20packs\x20and\x20send\x20one\x20as\x20a\x20native\x20WhatsApp\x20sticker\x20pack','run':async _0x159139=>{const _0x509a57=a0_0x4f1724,{client:_0x2a9153,m:_0x4b765e,text:_0x5e902e}=_0x159139;if(!_0x5e902e)return await _0x2a9153[_0x509a57(0xd7)](_0x4b765e['chat'],{'react':{'text':'❌','key':_0x4b765e['reactKey']}})[_0x509a57(0xe5)](()=>{}),sendInteractive(_0x2a9153,_0x4b765e,_0x509a57(0xe0));await _0x2a9153[_0x509a57(0xd7)](_0x4b765e[_0x509a57(0xef)],{'react':{'text':'⌛','key':_0x4b765e[_0x509a57(0xe4)]}});const _0xcee568=await searchStickerly(_0x5e902e);if(!_0xcee568[_0x509a57(0xea)])return await _0x2a9153[_0x509a57(0xd7)](_0x4b765e['chat'],{'react':{'text':'❌','key':_0x4b765e['reactKey']}})['catch'](()=>{}),sendInteractive(_0x2a9153,_0x4b765e,'╭─❏\x20「\x20STICKERSEARCH\x20」\x0a│\x0a│\x20No\x20sticker\x20packs\x20found\x20for\x20\x22'+_0x5e902e+_0x509a57(0xd3));const _0x336488=_0xcee568[_0x509a57(0xf0)](0x0,0xa);globalThis['stickerlySession'][_0x4b765e[_0x509a57(0xd1)]]={'chat':_0x4b765e[_0x509a57(0xef)],'packs':_0x336488,'expiresAt':Date[_0x509a57(0xee)]()+0x5*0x3c*0x3e8};let _0x2857ab=_0x509a57(0xc8);_0x336488[_0x509a57(0xe9)]((_0x4fb8c3,_0x3b9fab)=>{const _0x2adefc=_0x509a57;_0x2857ab+='│\x20'+(_0x3b9fab+0x1)+'.\x20'+_0x4fb8c3[_0x2adefc(0xf5)]+_0x2adefc(0xdb)+_0x4fb8c3[_0x2adefc(0xeb)]+'\x20•\x20Stickers:\x20'+_0x4fb8c3[_0x2adefc(0xcc)]+'\x0a';}),_0x2857ab+=_0x509a57(0xd9)+_0x336488[_0x509a57(0xea)]+_0x509a57(0xd4),await _0x2a9153[_0x509a57(0xd7)](_0x4b765e[_0x509a57(0xef)],{'react':{'text':'✅','key':_0x4b765e[_0x509a57(0xe4)]}}),await sendInteractive(_0x2a9153,_0x4b765e,_0x2857ab);}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+if (!globalThis.stickerlySession) globalThis.stickerlySession = {};
+
+async function searchStickerly(keyword) {
+  try {
+    const { data } = await axios.post(
+      'https://api.sticker.ly/v4/stickerPack/smartSearch',
+      {
+        keyword,
+        enabledKeywordSearch: true,
+        filter: {
+          extendSearchResult: false,
+          sortBy: 'RECOMMENDED',
+          languages: ['ALL'],
+          minStickerCount: 5,
+          searchBy: 'ALL',
+          stickerType: 'ALL'
+        }
+      },
+      {
+        headers: {
+          'User-Agent': 'androidapp.stickerly/3.31.0 (M2006C3LG; U; Android 29; in-ID; id;)',
+          'Content-Type': 'application/json'
+        },
+        timeout: 20000
+      }
+    );
+
+    const packs = data?.result?.stickerPacks || data?.stickerPacks || data?.data || [];
+    return packs.map(v => ({
+      id: v.packId,
+      name: v.name,
+      author: v.authorName || 'Unknown',
+      count: v.resourceFiles?.length || 0,
+      animated: v.isAnimated,
+      prefix: v.resourceUrlPrefix,
+      files: v.resourceFiles || [],
+      url: v.shareUrl || `https://sticker.ly/s/${v.packId}`
+    }));
+  } catch (e) {
+    console.log('Stickerly Search Error:', e.message);
+    return [];
+  }
+}
+
+export default {
+  name: 'stickersearch',
+  aliases: ['stick', 'stickers', 'stickerly'],
+  description: 'Search Sticker.ly packs and send one as a native WhatsApp sticker pack',
+  run: async (context) => {
+    const { client, m, text } = context;
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 STICKERSEARCH 」
+│\n│ Give me a search term.\n│ Example: .stickersearch patrick\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const packs = await searchStickerly(text);
+    if (!packs.length) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 STICKERSEARCH 」
+│\n│ No sticker packs found for "${text}".\n│ Try a different search term.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    const top = packs.slice(0, 10);
+    globalThis.stickerlySession[m.sender] = { chat: m.chat, packs: top, expiresAt: Date.now() + 5 * 60 * 1000 };
+
+    let list = `╭─❏ 「 STICKERSEARCH 」\n│\n`;
+    top.forEach((v, i) => {
+      list += `│ ${i + 1}. ${v.name}\n│    Author: ${v.author} • Stickers: ${v.count}\n`;
+    });
+    list += `│\n│ Reply with a number (1-${top.length}) to send that pack.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    await sendInteractive(client, m, list);
+  }
+};

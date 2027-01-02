@@ -1,1 +1,69 @@
-const a0_0x1e500d=a0_0x4af4;(function(_0x53ab97,_0x4a10b2){const _0x2e44be=a0_0x4af4,_0x2b83d8=_0x53ab97();while(!![]){try{const _0x38c94e=parseInt(_0x2e44be(0x11f))/0x1+parseInt(_0x2e44be(0x13c))/0x2*(parseInt(_0x2e44be(0x128))/0x3)+parseInt(_0x2e44be(0x129))/0x4*(parseInt(_0x2e44be(0x12f))/0x5)+parseInt(_0x2e44be(0x12c))/0x6+parseInt(_0x2e44be(0x118))/0x7*(parseInt(_0x2e44be(0x11b))/0x8)+-parseInt(_0x2e44be(0x12a))/0x9*(parseInt(_0x2e44be(0x11e))/0xa)+parseInt(_0x2e44be(0x119))/0xb*(-parseInt(_0x2e44be(0x12d))/0xc);if(_0x38c94e===_0x4a10b2)break;else _0x2b83d8['push'](_0x2b83d8['shift']());}catch(_0x434948){_0x2b83d8['push'](_0x2b83d8['shift']());}}}(a0_0x1e83,0x1c5b3));function a0_0x1e83(){const _0xa4f668=['\x20into\x20next\x20week.\x20👋','252792qzZLvF','3749868flzUzh','length','15cgerVZ','╭─❏\x20「\x20SLAP\x20」\x0a│\x20','sendMessage','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','lidPhoneCache','smack','chat','get','sender','\x20slapped\x20@','slap','includes','4006PRAywn','@s.whatsapp.net','13895jnyOOr','11zYrQKH','Slap\x20a\x20tagged\x20or\x20quoted\x20user','8yOxBrj','mentionedJid','floor','10AOiUPL','178505VXoSuy','split','reactKey','\x20gave\x20@','quoted','endsWith','\x20a\x20slap\x20that\x20echoed\x20through\x20the\x20whole\x20chat.\x20😤','resolvePhoneFromLid','hit','225LOllSd','90196xomQcP','106722IEPbkB'];a0_0x1e83=function(){return _0xa4f668;};return a0_0x1e83();}import{getBuffer}from'../../libraries/botFunctions.js';function a0_0x4af4(_0x2372a7,_0x55aa1f){_0x2372a7=_0x2372a7-0x117;const _0x1e83ae=a0_0x1e83();let _0x4af456=_0x1e83ae[_0x2372a7];return _0x4af456;}import a0_0x58051a from'./links.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const getTarget=_0x12c192=>{const _0x305244=a0_0x4af4,_0x4ebbe0=_0x12c192[_0x305244(0x11c)]&&_0x12c192[_0x305244(0x11c)][0x0]||_0x12c192[_0x305244(0x123)]&&_0x12c192[_0x305244(0x123)]['sender']||null;if(!_0x4ebbe0)return null;if(!_0x4ebbe0[_0x305244(0x13b)]('@s.whatsapp.net')&&!_0x4ebbe0[_0x305244(0x13b)]('@lid'))return null;return _0x4ebbe0;};function resolveDisplayJid(_0x391d69){const _0x4168af=a0_0x4af4;if(!_0x391d69)return _0x391d69;if(!_0x391d69[_0x4168af(0x124)]('@lid'))return _0x391d69;if(globalThis[_0x4168af(0x126)]){const _0x3ac10e=globalThis[_0x4168af(0x126)](_0x391d69);if(_0x3ac10e)return _0x3ac10e+'@s.whatsapp.net';}if(globalThis[_0x4168af(0x134)]){const _0x357f63=_0x391d69['split']('@')[0x0]['split'](':')[0x0],_0x478aba=globalThis[_0x4168af(0x134)][_0x4168af(0x137)](_0x357f63);if(_0x478aba)return _0x478aba+_0x4168af(0x117);}return _0x391d69;}export default{'name':'slap','aliases':[a0_0x1e500d(0x135),a0_0x1e500d(0x127)],'description':a0_0x1e500d(0x11a),'run':async _0x68f2e2=>{const _0x5823bb=a0_0x1e500d,{client:_0x157da,m:_0x37b672}=_0x68f2e2;await _0x157da[_0x5823bb(0x131)](_0x37b672[_0x5823bb(0x136)],{'react':{'text':'⌛','key':_0x37b672[_0x5823bb(0x121)]}}),await _0x157da['sendMessage'](_0x37b672[_0x5823bb(0x136)],{'react':{'text':'👋','key':_0x37b672['reactKey']}});try{const _0x4cf4f2=getTarget(_0x37b672);await _0x157da[_0x5823bb(0x131)](_0x37b672[_0x5823bb(0x136)],{'react':{'text':'⌛','key':_0x37b672['reactKey']}});if(!_0x4cf4f2)return await _0x157da['sendMessage'](_0x37b672[_0x5823bb(0x136)],{'react':{'text':'❌','key':_0x37b672['reactKey']}})[_0x5823bb(0x133)](()=>{}),sendInteractive(_0x157da,_0x37b672,'╭─❏\x20「\x20SLAP\x20」\x0a│\x20Tag\x20or\x20quote\x20someone\x20to\x20slap.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x202223=resolveDisplayJid(_0x4cf4f2),_0x97aafb=_0x202223[_0x5823bb(0x120)]('@')[0x0],_0x11242b=resolveDisplayJid(_0x37b672[_0x5823bb(0x138)])[_0x5823bb(0x120)]('@')[0x0];if(a0_0x58051a['slap'])try{const _0x592975=await getBuffer(a0_0x58051a[_0x5823bb(0x13a)]);await _0x157da[_0x5823bb(0x131)](_0x37b672[_0x5823bb(0x136)],{'sticker':_0x592975}),await _0x157da[_0x5823bb(0x131)](_0x37b672[_0x5823bb(0x136)],{'text':'@'+_0x11242b+_0x5823bb(0x139)+_0x97aafb+'\x20💥','mentions':[_0x37b672[_0x5823bb(0x138)],_0x202223]});return;}catch{}const _0x567bfe=['@'+_0x11242b+_0x5823bb(0x139)+_0x97aafb+'\x20so\x20hard\x20their\x20Wi-Fi\x20disconnected.\x20💥','@'+_0x11242b+_0x5823bb(0x139)+_0x97aafb+_0x5823bb(0x12b),'@'+_0x11242b+_0x5823bb(0x122)+_0x97aafb+_0x5823bb(0x125)];await _0x157da[_0x5823bb(0x131)](_0x37b672[_0x5823bb(0x136)],{'text':_0x5823bb(0x130)+_0x567bfe[Math[_0x5823bb(0x11d)](Math['random']()*_0x567bfe[_0x5823bb(0x12e)])]+_0x5823bb(0x132),'mentions':[_0x37b672[_0x5823bb(0x138)],_0x202223]});}catch{await sendInteractive(_0x157da,_0x37b672,'╭─❏\x20「\x20SLAP\x20」\x0a│\x20Slap\x20failed.\x20Try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { getBuffer } from '../../libraries/botFunctions.js';
+import links from './links.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const getTarget = (m) => {
+    const jid = (m.mentionedJid && m.mentionedJid[0]) || (m.quoted && m.quoted.sender) || null;
+    if (!jid) return null;
+    if (!jid.includes('@s.whatsapp.net') && !jid.includes('@lid')) return null;
+    return jid;
+};
+
+function resolveDisplayJid(jid) {
+    if (!jid) return jid;
+    if (!jid.endsWith('@lid')) return jid;
+    if (globalThis.resolvePhoneFromLid) {
+        const phone = globalThis.resolvePhoneFromLid(jid);
+        if (phone) return phone + '@s.whatsapp.net';
+    }
+    if (globalThis.lidPhoneCache) {
+        const lid = jid.split('@')[0].split(':')[0];
+        const phone = globalThis.lidPhoneCache.get(lid);
+        if (phone) return phone + '@s.whatsapp.net';
+    }
+    return jid;
+}
+
+export default {
+    name: 'slap',
+    aliases: ['smack', 'hit'],
+    description: 'Slap a tagged or quoted user',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '👋', key: m.reactKey } });
+        try {
+            const target = getTarget(m);
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            if (!target) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 SLAP 」
+│ Tag or quote someone to slap.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            const resolvedTarget = resolveDisplayJid(target);
+            const tNum = resolvedTarget.split('@')[0];
+            const sNum = resolveDisplayJid(m.sender).split('@')[0];
+            if (links.slap) {
+                try {
+                    const buf = await getBuffer(links.slap);
+                    await client.sendMessage(m.chat, { sticker: buf });
+                    await client.sendMessage(m.chat, { text: `@${sNum} slapped @${tNum} 💥`, mentions: [m.sender, resolvedTarget] });
+                    return;
+                } catch {}
+            }
+            const lines = [
+                `@${sNum} slapped @${tNum} so hard their Wi-Fi disconnected. 💥`,
+                `@${sNum} slapped @${tNum} into next week. 👋`,
+                `@${sNum} gave @${tNum} a slap that echoed through the whole chat. 😤`,
+            ];
+            await client.sendMessage(m.chat, {
+                text: `╭─❏ 「 SLAP 」
+│ ${lines[Math.floor(Math.random() * lines.length)]}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                mentions: [m.sender, resolvedTarget]
+            });
+        } catch {
+            await sendInteractive(client, m, `╭─❏ 「 SLAP 」
+│ Slap failed. Try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

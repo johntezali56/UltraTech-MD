@@ -1,1 +1,98 @@
-const a0_0x3ed0a5=a0_0x3a0b;function a0_0x3a0b(_0x4d3a0,_0x6b8094){_0x4d3a0=_0x4d3a0-0x79;const _0x13cad5=a0_0x13ca();let _0x3a0b66=_0x13cad5[_0x4d3a0];return _0x3a0b66;}(function(_0x2032b1,_0x5bc2eb){const _0x4fb570=a0_0x3a0b,_0x15ce1c=_0x2032b1();while(!![]){try{const _0x48db22=-parseInt(_0x4fb570(0xa5))/0x1*(-parseInt(_0x4fb570(0x91))/0x2)+parseInt(_0x4fb570(0x94))/0x3*(parseInt(_0x4fb570(0x9b))/0x4)+parseInt(_0x4fb570(0x98))/0x5*(-parseInt(_0x4fb570(0x93))/0x6)+-parseInt(_0x4fb570(0x90))/0x7+-parseInt(_0x4fb570(0x9d))/0x8+-parseInt(_0x4fb570(0x81))/0x9*(parseInt(_0x4fb570(0xa4))/0xa)+parseInt(_0x4fb570(0x83))/0xb;if(_0x48db22===_0x5bc2eb)break;else _0x15ce1c['push'](_0x15ce1c['shift']());}catch(_0x432748){_0x15ce1c['push'](_0x15ce1c['shift']());}}}(a0_0x13ca,0x9cc28));import a0_0x7a16e8 from'axios';import a0_0x2833ed from'form-data';import{sendInteractive}from'../../libraries/sendInteractive.js';async function uploadToCatbox(_0x41aee4){const _0x6f18e7=a0_0x3a0b,_0x8442c3=new a0_0x2833ed();_0x8442c3['append']('reqtype','fileupload'),_0x8442c3['append'](_0x6f18e7(0x7c),_0x41aee4,{'filename':'image.png'});const _0x58a5b6=await a0_0x7a16e8[_0x6f18e7(0x80)](_0x6f18e7(0xa3),_0x8442c3,{'headers':_0x8442c3[_0x6f18e7(0xa0)](),'timeout':0x7530});if(!_0x58a5b6['data']||!_0x58a5b6[_0x6f18e7(0x92)][_0x6f18e7(0x7e)](_0x6f18e7(0x7d)))throw new Error('UPLOAD\x20FAILED');return _0x58a5b6[_0x6f18e7(0x92)];}export default{'name':'tonude','aliases':[a0_0x3ed0a5(0x9e),a0_0x3ed0a5(0x86),'tobugil'],'description':a0_0x3ed0a5(0x9f),'run':async _0x28efa7=>{const _0x417c8c=a0_0x3ed0a5,{client:_0x19a490,m:_0x23d611}=_0x28efa7;await _0x19a490[_0x417c8c(0xa2)](_0x23d611[_0x417c8c(0x8b)],{'react':{'text':'⌛','key':_0x23d611[_0x417c8c(0x8c)]}});if(!_0x23d611[_0x417c8c(0x7b)])return sendInteractive(_0x19a490,_0x23d611,_0x417c8c(0x88));const _0x528a07=_0x23d611['quoted']||_0x23d611,_0xe75c55=(_0x528a07[_0x417c8c(0xa1)]||_0x528a07)['mimetype']||'';if(!_0xe75c55[_0x417c8c(0x97)](_0x417c8c(0x9c)))return sendInteractive(_0x19a490,_0x23d611,_0x417c8c(0x89));try{await _0x19a490['sendMessage'](_0x23d611[_0x417c8c(0x8b)],{'react':{'text':'⌛','key':_0x23d611[_0x417c8c(0x8c)]}});const _0xa809e8=await _0x528a07['download'](),_0x38cfb0=await uploadToCatbox(_0xa809e8),_0x20b807=encodeURIComponent(_0x38cfb0),_0x1de92c='https://api.baguss.xyz/api/edits/tobugil?image='+_0x20b807,_0x19e2f6=await a0_0x7a16e8['get'](_0x1de92c,{'timeout':0x1d4c0,'headers':{'User-Agent':_0x417c8c(0x84),'Accept':_0x417c8c(0x7a)}});if(!_0x19e2f6[_0x417c8c(0x92)]?.[_0x417c8c(0x9a)]||!_0x19e2f6['data']?.['url'])throw new Error('API\x20returned\x20invalid\x20response');const _0x1c6666=_0x19e2f6[_0x417c8c(0x92)][_0x417c8c(0x8d)];await _0x19a490[_0x417c8c(0xa2)](_0x23d611[_0x417c8c(0x8b)],{'react':{'text':'✅','key':_0x23d611[_0x417c8c(0x8c)]}}),await _0x19a490[_0x417c8c(0xa2)](_0x23d611[_0x417c8c(0x8b)],{'image':{'url':_0x1c6666},'caption':_0x417c8c(0x8a)});}catch(_0x5e612b){console['error'](_0x417c8c(0x8e),_0x5e612b),await _0x19a490[_0x417c8c(0xa2)](_0x23d611[_0x417c8c(0x8b)],{'react':{'text':'❌','key':_0x23d611[_0x417c8c(0x8c)]}});let _0x14792d=_0x417c8c(0x79);if(_0x5e612b['message']['includes']('UPLOAD\x20FAILED'))_0x14792d+=_0x417c8c(0x85);else{if(_0x5e612b[_0x417c8c(0x95)]['includes']('timeout'))_0x14792d+=_0x417c8c(0x8f);else{if(_0x5e612b[_0x417c8c(0x95)][_0x417c8c(0x7e)](_0x417c8c(0x96)))_0x14792d+=_0x417c8c(0x82);else _0x5e612b['message'][_0x417c8c(0x7e)](_0x417c8c(0x87))?_0x14792d+='Network\x20issue,\x20check\x20your\x20connection.':_0x14792d+=_0x417c8c(0x99);}}await sendInteractive(_0x19a490,_0x23d611,_0x417c8c(0x7f)+_0x14792d+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};function a0_0x13ca(){const _0x1c567d=['startsWith','5FBJTrm','Try\x20again\x20later.','success','20DWQvVy','image/','1480896sMoNZw','nudeedit','Apply\x20the\x20nude\x20filter\x20to\x20images','getHeaders','msg','sendMessage','https://catbox.moe/user/api.php','1429420eCDiCk','247733rllPeb','Failed\x20to\x20process\x20image,\x20API\x20probably\x20hates\x20your\x20ugly\x20picture.\x20','application/json','quoted','fileToUpload','catbox','includes','╭─❏\x20「\x20FAILED」\x0a│\x20','post','45YOelUf','API\x20returned\x20garbage.','15674648dQOGaS','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36','Catbox\x20upload\x20failed.','nude','Network\x20Error','╭─❏\x20「\x20TOBUGIL」\x0a│\x20Quote\x20an\x20image\x20first.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20TOBUGIL」\x0a│\x20That\x27s\x20not\x20an\x20image.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20TOBUGIL」\x0a│\x20Wkwk.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','reactKey','url','Tobugil\x20error:','Processing\x20took\x20too\x20long,\x20your\x20image\x20is\x20trash.','2366413rJpPGI','2elyYZe','data','1401672glXPxP','264528nlwnWJ','message','Invalid\x20response'];a0_0x13ca=function(){return _0x1c567d;};return a0_0x13ca();}
+import axios from 'axios';
+
+    import FormData from 'form-data';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+async function uploadToCatbox(buffer) {
+    const form = new FormData();
+    form.append('reqtype', 'fileupload');
+    form.append('fileToUpload', buffer, { filename: 'image.png' });
+
+    const response = await axios.post('https://catbox.moe/user/api.php', form, {
+        headers: form.getHeaders(),
+        timeout: 30000
+    });
+
+    if (!response.data || !response.data.includes('catbox')) {
+        throw new Error('UPLOAD FAILED');
+    }
+
+    return response.data;
+}
+
+export default {
+    name: 'tonude',
+    aliases: ['nudeedit', 'nude', 'tobugil'],
+    description: 'Apply the nude filter to images',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.quoted) {
+            return sendInteractive(client, m, `╭─❏ 「 TOBUGIL」
+│ Quote an image first.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const q = m.quoted || m;
+        const mime = (q.msg || q).mimetype || "";
+
+        if (!mime.startsWith("image/")) {
+            return sendInteractive(client, m, `╭─❏ 「 TOBUGIL」
+│ That's not an image.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const mediaBuffer = await q.download();
+            const uploadedURL = await uploadToCatbox(mediaBuffer);
+            
+            const encodedImageUrl = encodeURIComponent(uploadedURL);
+            const apiUrl = `https://api.baguss.xyz/api/edits/tobugil?image=${encodedImageUrl}`;
+
+            const response = await axios.get(apiUrl, {
+                timeout: 120000,
+                headers: {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+                    'Accept': 'application/json'
+                }
+            });
+
+            if (!response.data?.success || !response.data?.url) {
+                throw new Error('API returned invalid response');
+            }
+
+            const resultUrl = response.data.url;
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.sendMessage(
+                m.chat,
+                {
+                    image: { url: resultUrl },
+                    caption: `╭─❏ 「 TOBUGIL」
+│ Wkwk.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                }
+            );
+
+        } catch (error) {
+            console.error('Tobugil error:', error);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+
+            let errorMessage = "Failed to process image, API probably hates your ugly picture. ";
+            
+            if (error.message.includes('UPLOAD FAILED')) {
+                errorMessage += "Catbox upload failed.";
+            } else if (error.message.includes('timeout')) {
+                errorMessage += "Processing took too long, your image is trash.";
+            } else if (error.message.includes('Invalid response')) {
+                errorMessage += "API returned garbage.";
+            } else if (error.message.includes('Network Error')) {
+                errorMessage += "Network issue, check your connection.";
+            } else {
+                errorMessage += "Try again later.";
+            }
+
+            await sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ ${errorMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    } };

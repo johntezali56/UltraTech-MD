@@ -1,1 +1,27 @@
-const a0_0xf1e60d=a0_0x32ef;function a0_0x32ef(_0x345728,_0x287b4d){_0x345728=_0x345728-0xa1;const _0x2d8ab0=a0_0x2d8a();let _0x32ef54=_0x2d8ab0[_0x345728];return _0x32ef54;}(function(_0x5c8607,_0x21ef68){const _0x2e7059=a0_0x32ef,_0x4f3bc4=_0x5c8607();while(!![]){try{const _0x4478e7=-parseInt(_0x2e7059(0xa4))/0x1*(-parseInt(_0x2e7059(0xab))/0x2)+-parseInt(_0x2e7059(0xa9))/0x3+parseInt(_0x2e7059(0xa2))/0x4*(-parseInt(_0x2e7059(0xa6))/0x5)+parseInt(_0x2e7059(0xa8))/0x6+parseInt(_0x2e7059(0xad))/0x7*(parseInt(_0x2e7059(0xae))/0x8)+parseInt(_0x2e7059(0xa7))/0x9+-parseInt(_0x2e7059(0xa5))/0xa;if(_0x4478e7===_0x21ef68)break;else _0x4f3bc4['push'](_0x4f3bc4['shift']());}catch(_0x4b1823){_0x4f3bc4['push'](_0x4f3bc4['shift']());}}}(a0_0x2d8a,0x90e68));import a0_0x1afc5b from'axios';const BASE_URL=a0_0xf1e60d(0xa3);export async function sendAmLink(_0x43c53a){const _0x4628b5=a0_0xf1e60d,{data:_0x5087eb}=await a0_0x1afc5b[_0x4628b5(0xaa)](BASE_URL+'/api/send-link',{'email':_0x43c53a},{'headers':{'Content-Type':_0x4628b5(0xac)},'timeout':0x4e20});return _0x5087eb;}export async function verifyAmAccount(_0x144503,_0x36ab52){const _0x4b34b8=a0_0xf1e60d,{data:_0x904f2a}=await a0_0x1afc5b[_0x4b34b8(0xaa)](BASE_URL+_0x4b34b8(0xa1),{'email':_0x144503,'link':_0x36ab52},{'headers':{'Content-Type':_0x4b34b8(0xac)},'timeout':0x61a8});return _0x904f2a;}function a0_0x2d8a(){const _0x4860b6=['20pBpLdf','6252129oeFUhf','3085044XuowvJ','2232054oPwXWx','post','30122YkhnBD','application/json','21wqtTZA','1974512aJKTaB','/api/verify','1028176HdWBge','https://am.kyzzz.xyz','62puIvXt','5173730nPQkWp'];a0_0x2d8a=function(){return _0x4860b6;};return a0_0x2d8a();}
+import axios from 'axios';
+
+const BASE_URL = 'https://am.kyzzz.xyz';
+
+export async function sendAmLink(email) {
+  const { data } = await axios.post(
+    `${BASE_URL}/api/send-link`,
+    { email },
+    {
+      headers: { 'Content-Type': 'application/json' },
+      timeout: 20000
+    }
+  );
+  return data;
+}
+
+export async function verifyAmAccount(email, link) {
+  const { data } = await axios.post(
+    `${BASE_URL}/api/verify`,
+    { email, link },
+    {
+      headers: { 'Content-Type': 'application/json' },
+      timeout: 25000
+    }
+  );
+  return data;
+}

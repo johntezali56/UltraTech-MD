@@ -1,1 +1,56 @@
-(function(_0x375346,_0x129ff2){const _0x41239b=a0_0x59d9,_0x5f4456=_0x375346();while(!![]){try{const _0x31848a=-parseInt(_0x41239b(0x1bf))/0x1+parseInt(_0x41239b(0x1b4))/0x2*(-parseInt(_0x41239b(0x1a3))/0x3)+parseInt(_0x41239b(0x1a4))/0x4+parseInt(_0x41239b(0x1c2))/0x5*(parseInt(_0x41239b(0x1b7))/0x6)+-parseInt(_0x41239b(0x1ba))/0x7+parseInt(_0x41239b(0x1a8))/0x8+parseInt(_0x41239b(0x1aa))/0x9*(-parseInt(_0x41239b(0x1c3))/0xa);if(_0x31848a===_0x129ff2)break;else _0x5f4456['push'](_0x5f4456['shift']());}catch(_0x424e02){_0x5f4456['push'](_0x5f4456['shift']());}}}(a0_0x1256,0xde1cb));function a0_0x59d9(_0x123aa0,_0x577283){_0x123aa0=_0x123aa0-0x19f;const _0x12568e=a0_0x1256();let _0x59d946=_0x12568e[_0x123aa0];return _0x59d946;}import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getSettings,updateSetting}from'../../database/config.js';import a0_0x1fb992 from'../../utilities/botUtil/ownerAccess.js';function a0_0x1256(){const _0x259b13=['Random\x20emojis','8487234IJtGJI','toUpperCase','autolike','catch','enabled','157515SiIDRg','sendMessage','OFF\x20❌','784970CqSzlp','15490sjGvGE','random','toLowerCase','autolikeemoji','\x0a│\x20\x0a│\x20Options:\x0a│\x20','enable','true','141ZuABnO','1695364SUxTXo','Autolike\x20is\x20already\x20','autolike\x20on\x0a│\x20','reactKey','11170040FHasYz','autolike\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','369JlMJDP','start','ON\x20✅','ON\x20(','has','OFF','╭─❏\x20「\x20AUTOLIKE」\x0a│\x20Status:\x20','disabled','chat','Autolike\x20command\x20error:','24502ncxutH','off','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','42iIxtDQ','Failed\x20to\x20update\x20autolike.\x20Database\x20might\x20be\x20drunk.'];a0_0x1256=function(){return _0x259b13;};return a0_0x1256();}import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x12a62f=>{await a0_0x1fb992(_0x12a62f,async()=>{const _0x4fc866=a0_0x59d9,{client:_0x16d732,m:_0x11e232,args:_0x27ac1d,prefix:_0x529c40}=_0x12a62f;await _0x16d732['sendMessage'](_0x11e232['chat'],{'react':{'text':'⌛','key':_0x11e232['reactKey']}});const _0x508e3c=_0x390bba=>'╭─❏\x20「\x20AUTOLIKE」\x0a│\x20'+_0x390bba+_0x4fc866(0x1b6);try{const _0x1d7160=await getSettings(),_0x23b8f2=_0x27ac1d[0x0]?.[_0x4fc866(0x1c5)](),_0x415c04=new Set(['on',_0x4fc866(0x1a1),_0x4fc866(0x1be),'activate','activated',_0x4fc866(0x1a2),'1','yes',_0x4fc866(0x1ab)]),_0x1c2dd2=new Set([_0x4fc866(0x1b5),'disable',_0x4fc866(0x1b1),'deactivate','deactivated','false','0','no','stop']);if(_0x415c04['has'](_0x23b8f2)||_0x1c2dd2['has'](_0x23b8f2)){const _0x1dd3fa=_0x415c04[_0x4fc866(0x1ae)](_0x23b8f2);if(_0x1d7160[_0x4fc866(0x1bc)]===_0x1dd3fa)return await _0x16d732['sendMessage'](_0x11e232[_0x4fc866(0x1b2)],{'react':{'text':'❌','key':_0x11e232['reactKey']}}),await _0x16d732[_0x4fc866(0x1c0)](_0x11e232['chat'],{'react':{'text':'❌','key':_0x11e232['reactKey']}})[_0x4fc866(0x1bd)](()=>{}),await _0x16d732[_0x4fc866(0x1c0)](_0x11e232[_0x4fc866(0x1b2)],{'text':_0x508e3c(_0x4fc866(0x1a5)+_0x23b8f2[_0x4fc866(0x1bb)]()+'.')});return await updateSetting('autolike',_0x1dd3fa),await _0x16d732['sendMessage'](_0x11e232[_0x4fc866(0x1b2)],{'react':{'text':'✅','key':_0x11e232[_0x4fc866(0x1a7)]}}),await _0x16d732[_0x4fc866(0x1c0)](_0x11e232[_0x4fc866(0x1b2)],{'text':_0x508e3c('Autolike\x20'+(_0x1dd3fa?'ON':'OFF')+'!\x20'+(_0x1dd3fa?'Bot\x20will\x20now\x20like\x20statuses!':'Bot\x20will\x20ignore\x20statuses\x20like\x20they\x20ignore\x20you.'))});}const _0x55ff6c=_0x1d7160['autolike']===!![],_0x5bc6a9=_0x1d7160[_0x4fc866(0x19f)]||_0x4fc866(0x1c4),_0x3198ce=_0x55ff6c?_0x4fc866(0x1ad)+(_0x5bc6a9==='random'?_0x4fc866(0x1b9):_0x5bc6a9+'\x20emoji')+')':_0x4fc866(0x1af);await _0x16d732[_0x4fc866(0x1c0)](_0x11e232[_0x4fc866(0x1b2)],{'react':{'text':'📋','key':_0x11e232[_0x4fc866(0x1a7)]}}),await sendInteractive(_0x16d732,_0x11e232,_0x4fc866(0x1b0)+(_0x1d7160[_0x4fc866(0x1bc)]?_0x4fc866(0x1ac):_0x4fc866(0x1c1))+_0x4fc866(0x1a0)+_0x529c40+_0x4fc866(0x1a6)+_0x529c40+_0x4fc866(0x1a9));}catch(_0x4fca8f){await _0x16d732[_0x4fc866(0x1c0)](_0x11e232[_0x4fc866(0x1b2)],{'react':{'text':'❌','key':_0x11e232[_0x4fc866(0x1a7)]}})[_0x4fc866(0x1bd)](()=>{}),console['error'](_0x4fc866(0x1b3),_0x4fca8f),await _0x16d732[_0x4fc866(0x1c0)](_0x11e232[_0x4fc866(0x1b2)],{'text':_0x508e3c(_0x4fc866(0x1b8))});}});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const fmtMsg = (msg) =>
+      `╭─❏ 「 AUTOLIKE」
+│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    try {
+      const settings = await getSettings();
+      const value = args[0]?.toLowerCase();
+
+      const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+          const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+        if (_ON.has(value) || _OFF.has(value)) {
+        const newValue = _ON.has(value);
+
+        if (settings.autolike === newValue) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return await client.sendMessage(m.chat, { text: fmtMsg(`Autolike is already ${value.toUpperCase()}.`) });
+        }
+
+        await updateSetting('autolike', newValue);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return await client.sendMessage(m.chat, {
+          text: fmtMsg(`Autolike ${newValue ? 'ON' : 'OFF'}! ${newValue ? 'Bot will now like statuses!' : 'Bot will ignore statuses like they ignore you.'}`)
+        });
+      }
+
+      const isAutolikeOn = settings.autolike === true;
+      const currentEmoji = settings.autolikeemoji || 'random';
+      const statusText = isAutolikeOn
+        ? `ON (${currentEmoji === 'random' ? 'Random emojis' : currentEmoji + ' emoji'})`
+        : 'OFF';
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 AUTOLIKE」
+│ Status: ${settings.autolike ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}autolike on\n│ ${prefix}autolike off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error('Autolike command error:', error);
+      await client.sendMessage(m.chat, {
+        text: fmtMsg('Failed to update autolike. Database might be drunk.')
+      });
+    }
+  });
+};

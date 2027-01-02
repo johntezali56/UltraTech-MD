@@ -1,1 +1,20 @@
-const a0_0x45831c=a0_0x3a72;(function(_0xf7b0a4,_0x45f72b){const _0x1a6805=a0_0x3a72,_0x565030=_0xf7b0a4();while(!![]){try{const _0x69d129=-parseInt(_0x1a6805(0x1c5))/0x1*(-parseInt(_0x1a6805(0x1ce))/0x2)+parseInt(_0x1a6805(0x1d5))/0x3+-parseInt(_0x1a6805(0x1dd))/0x4*(-parseInt(_0x1a6805(0x1d7))/0x5)+parseInt(_0x1a6805(0x1da))/0x6*(parseInt(_0x1a6805(0x1c9))/0x7)+parseInt(_0x1a6805(0x1db))/0x8*(-parseInt(_0x1a6805(0x1cb))/0x9)+parseInt(_0x1a6805(0x1d4))/0xa*(parseInt(_0x1a6805(0x1c7))/0xb)+-parseInt(_0x1a6805(0x1c6))/0xc;if(_0x69d129===_0x45f72b)break;else _0x565030['push'](_0x565030['shift']());}catch(_0xd66741){_0x565030['push'](_0x565030['shift']());}}}(a0_0x374b,0xa6ef1));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3a72(_0x4b6515,_0x5826b1){_0x4b6515=_0x4b6515-0x1c5;const _0x374b85=a0_0x374b();let _0x3a72e1=_0x374b85[_0x4b6515];return _0x3a72e1;}export default{'name':a0_0x45831c(0x1df),'aliases':[a0_0x45831c(0x1d6),a0_0x45831c(0x1cd),'d6'],'description':'Roll\x20one\x20or\x20more\x20dice','run':async _0x1a908d=>{const _0x17b705=a0_0x45831c,{client:_0x231284,m:_0x69ee75,text:_0x5eb3e2}=_0x1a908d;await _0x231284['sendMessage'](_0x69ee75[_0x17b705(0x1dc)],{'react':{'text':'⌛','key':_0x69ee75['reactKey']}});const _0x180487=Math[_0x17b705(0x1c8)](parseInt(_0x5eb3e2||'1')||0x1,0xa),_0x5af443=Array[_0x17b705(0x1cf)]({'length':_0x180487},()=>Math[_0x17b705(0x1d9)](Math[_0x17b705(0x1cc)]()*0x6)+0x1),_0x24c094=_0x5af443[_0x17b705(0x1ca)]((_0x474ee6,_0x5ab475)=>_0x474ee6+_0x5ab475,0x0),_0x3ea4c8=_0x5af443[_0x17b705(0x1d3)](_0x20c266=>['⚀','⚁','⚂','⚃','⚄','⚅'][_0x20c266-0x1])[_0x17b705(0x1de)]('\x20');return await _0x231284[_0x17b705(0x1d2)](_0x69ee75['chat'],{'react':{'text':'⌛','key':_0x69ee75[_0x17b705(0x1d0)]}}),sendInteractive(_0x231284,_0x69ee75,'╭─❏\x20「\x20Dɪᴄᴇ\x20Rᴏʟʟ」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x0a│\x20🎲\x20'+_0x3ea4c8+_0x17b705(0x1d8)+_0x5af443[_0x17b705(0x1de)](',\x20')+_0x17b705(0x1d1)+_0x24c094+_0x17b705(0x1e0));}};function a0_0x374b(){const _0x552caf=['roll','4392410rVTZRK','\x0a│\x20🔢\x20Rolls:\x20[','floor','6pPvwdJ','8ivZhJg','chat','4vjFmEf','join','dice','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','239oDChno','26510388iCQEIg','649mZKRIG','min','688261sYXbtE','reduce','10476405HIYQVB','random','rolldice','6942lWOhCb','from','reactKey',']\x0a│\x20➕\x20Total:\x20','sendMessage','map','181330oFRDRb','3542352XbvJMt'];a0_0x374b=function(){return _0x552caf;};return a0_0x374b();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'dice',
+    aliases: ['roll', 'rolldice', 'd6'],
+    description: 'Roll one or more dice',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const count = Math.min(parseInt(text || '1') || 1, 10);
+        const rolls = Array.from({ length: count }, () => Math.floor(Math.random() * 6) + 1);
+        const total = rolls.reduce((a, b) => a + b, 0);
+        const diceDisplay = rolls.map(r => ['⚀','⚁','⚂','⚃','⚄','⚅'][r-1]).join(' ');
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        return sendInteractive(client, m, `╭─❏ 「 Dɪᴄᴇ Rᴏʟʟ」
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│
+│ 🎲 ${diceDisplay}\n│ 🔢 Rolls: [${rolls.join(', ')}]\n│ ➕ Total: ${total}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

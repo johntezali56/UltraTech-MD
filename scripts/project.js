@@ -1,1 +1,122 @@
-const a0_0x24d01c=a0_0x2eef;(function(_0x4817a8,_0x2ab07e){const _0x4b8ad7=a0_0x2eef,_0x51e4d3=_0x4817a8();while(!![]){try{const _0x298c9b=parseInt(_0x4b8ad7(0xf1))/0x1+-parseInt(_0x4b8ad7(0xd6))/0x2*(-parseInt(_0x4b8ad7(0x10a))/0x3)+parseInt(_0x4b8ad7(0xde))/0x4+-parseInt(_0x4b8ad7(0xbb))/0x5+parseInt(_0x4b8ad7(0x10e))/0x6*(parseInt(_0x4b8ad7(0x113))/0x7)+-parseInt(_0x4b8ad7(0xfb))/0x8+-parseInt(_0x4b8ad7(0xc9))/0x9*(parseInt(_0x4b8ad7(0xbf))/0xa);if(_0x298c9b===_0x2ab07e)break;else _0x51e4d3['push'](_0x51e4d3['shift']());}catch(_0x947a15){_0x51e4d3['push'](_0x51e4d3['shift']());}}}(a0_0x2759,0xf2300));import a0_0x32c9ba from'node:fs';import a0_0x11ce7c from'node:path';import{fileURLToPath}from'node:url';const root=a0_0x11ce7c[a0_0x24d01c(0xd1)](a0_0x11ce7c[a0_0x24d01c(0xc1)](fileURLToPath(import.meta.url)),'..'),errors=[],warnings=[],check=(_0x4a17b1,_0x3afb38)=>_0x4a17b1?null:errors[a0_0x24d01c(0xf6)](_0x3afb38),pkg=JSON[a0_0x24d01c(0x100)](a0_0x32c9ba[a0_0x24d01c(0xe8)](a0_0x11ce7c['join'](root,a0_0x24d01c(0x111)),a0_0x24d01c(0xb9)));check(pkg[a0_0x24d01c(0xe7)]===a0_0x24d01c(0xe9),'Expected\x20package\x20version\x201.4.3,\x20found\x20'+pkg[a0_0x24d01c(0xe7)]),check(String(pkg['engines']?.[a0_0x24d01c(0xdf)]||'')['includes'](a0_0x24d01c(0x10f)),a0_0x24d01c(0x112));for(const file of[a0_0x24d01c(0xcf),a0_0x24d01c(0x10d),a0_0x24d01c(0xaf)]){check(a0_0x32c9ba[a0_0x24d01c(0xd4)](a0_0x11ce7c[a0_0x24d01c(0xb2)](root,file)),'Missing\x20startup\x20file:\x20'+file);}const commandRoot=a0_0x11ce7c[a0_0x24d01c(0xb2)](root,'UltraCore','commands'),requiredDirs=['Community',a0_0x24d01c(0xf3),'Admin/owner','Admin/dev',a0_0x24d01c(0xd8),'Cognitive',a0_0x24d01c(0x102),a0_0x24d01c(0x105),a0_0x24d01c(0x10c),a0_0x24d01c(0xba),'Developer','Media',a0_0x24d01c(0x110),'Automation','Adult'];for(const dir of requiredDirs)check(a0_0x32c9ba[a0_0x24d01c(0xd4)](a0_0x11ce7c[a0_0x24d01c(0xb2)](commandRoot,dir)),a0_0x24d01c(0x104)+dir);for(const file of[a0_0x24d01c(0x10b),a0_0x24d01c(0xb7),a0_0x24d01c(0xef),a0_0x24d01c(0xb4)]){check(a0_0x32c9ba[a0_0x24d01c(0xd4)](a0_0x11ce7c[a0_0x24d01c(0xb2)](commandRoot,a0_0x24d01c(0xe2),file)),a0_0x24d01c(0xe1)+file);}const wrapperFiles=[];function walk(_0x182108){const _0x1e87f7=a0_0x24d01c;for(const _0x4d1bd7 of a0_0x32c9ba['readdirSync'](_0x182108,{'withFileTypes':!![]})){const _0x1ecf71=a0_0x11ce7c[_0x1e87f7(0xb2)](_0x182108,_0x4d1bd7[_0x1e87f7(0xcb)]);if(_0x4d1bd7['isDirectory']())walk(_0x1ecf71);else{if(_0x4d1bd7[_0x1e87f7(0xdc)]()&&_0x4d1bd7[_0x1e87f7(0xcb)]['endsWith']('.js'))wrapperFiles[_0x1e87f7(0xf6)](_0x1ecf71);}}}walk(commandRoot),check(wrapperFiles[a0_0x24d01c(0x106)]>0x0,a0_0x24d01c(0xea));const orderPath=a0_0x11ce7c[a0_0x24d01c(0xb2)](root,a0_0x24d01c(0xd0),'commands-order.json');let order=[];try{order=JSON[a0_0x24d01c(0x100)](a0_0x32c9ba[a0_0x24d01c(0xe8)](orderPath,a0_0x24d01c(0xb9)));}catch{errors[a0_0x24d01c(0xf6)](a0_0x24d01c(0xd5));}check(order['length']===wrapperFiles['length'],'Command\x20order\x20manifest\x20has\x20'+order['length']+a0_0x24d01c(0xf7)+wrapperFiles[a0_0x24d01c(0x106)]+'\x20wrappers.');for(const wrapper of wrapperFiles){const source=a0_0x32c9ba['readFileSync'](wrapper,a0_0x24d01c(0xb9)),match=source[a0_0x24d01c(0x101)](/from\s+["']((?:\.{1,2}\/)[^"']+)["']/);if(!match){check(/export\s+default\s+(?:\{|async\b|function\b)/[a0_0x24d01c(0xcc)](source),a0_0x24d01c(0xc3)+a0_0x11ce7c[a0_0x24d01c(0xdb)](root,wrapper));const directRelative=a0_0x11ce7c[a0_0x24d01c(0xdb)](commandRoot,wrapper)[a0_0x24d01c(0x109)](a0_0x11ce7c[a0_0x24d01c(0xe0)])[a0_0x24d01c(0xb2)]('/');check(order[a0_0x24d01c(0xec)](directRelative),a0_0x24d01c(0xfc)+directRelative);continue;}const target=a0_0x11ce7c[a0_0x24d01c(0xd1)](a0_0x11ce7c['dirname'](wrapper),match[0x1]);check(a0_0x32c9ba[a0_0x24d01c(0xd4)](target),a0_0x24d01c(0xe5)+a0_0x11ce7c[a0_0x24d01c(0xdb)](root,wrapper)+a0_0x24d01c(0xee)+match[0x1]);const relative=a0_0x11ce7c[a0_0x24d01c(0xdb)](commandRoot,wrapper)[a0_0x24d01c(0x109)](a0_0x11ce7c[a0_0x24d01c(0xe0)])[a0_0x24d01c(0xb2)]('/');check(order[a0_0x24d01c(0xec)](relative),a0_0x24d01c(0xfd)+relative);}const jsFiles=[];function walkJs(_0x8d2083){const _0x5c06f8=a0_0x24d01c;for(const _0x2f9e0a of a0_0x32c9ba[_0x5c06f8(0xbc)](_0x8d2083,{'withFileTypes':!![]})){const _0x344cb6=a0_0x11ce7c['join'](_0x8d2083,_0x2f9e0a[_0x5c06f8(0xcb)]);if(_0x2f9e0a[_0x5c06f8(0xf5)]())walkJs(_0x344cb6);else{if(_0x2f9e0a[_0x5c06f8(0xdc)]()&&_0x2f9e0a[_0x5c06f8(0xcb)][_0x5c06f8(0x108)](_0x5c06f8(0xd2)))jsFiles[_0x5c06f8(0xf6)](_0x344cb6);}}}walkJs(a0_0x11ce7c[a0_0x24d01c(0xb2)](root,'UltraCore'));const importPatterns=[/(?:from\s*|import\s*)["'](\.{1,2}\/[^"']+)["']/g,/import\s*\(\s*["'](\.{1,2}\/[^"']+)["']\s*\)/g];function resolves(_0x174bd8,_0x20646e){const _0x419f39=a0_0x24d01c,_0x17851b=a0_0x11ce7c[_0x419f39(0xd1)](_0x20646e,_0x174bd8);return[_0x17851b,_0x17851b+_0x419f39(0xd2),_0x17851b+_0x419f39(0xf0),a0_0x11ce7c[_0x419f39(0xb2)](_0x17851b,'index.js')][_0x419f39(0xff)](_0x5b3d53=>a0_0x32c9ba['existsSync'](_0x5b3d53));}for(const file of jsFiles){const content=a0_0x32c9ba[a0_0x24d01c(0xe8)](file,a0_0x24d01c(0xb9));for(const pattern of importPatterns){pattern[a0_0x24d01c(0xbd)]=0x0;let match;while(match=pattern[a0_0x24d01c(0xd3)](content)){!resolves(match[0x1],a0_0x11ce7c[a0_0x24d01c(0xc1)](file))&&errors[a0_0x24d01c(0xf6)]('Unresolved\x20relative\x20import\x20in\x20'+a0_0x11ce7c[a0_0x24d01c(0xdb)](root,file)+':\x20'+match[0x1]);}}}for(const image of[a0_0x24d01c(0xb1),a0_0x24d01c(0xc5)]){const imagePath=a0_0x11ce7c['join'](root,a0_0x24d01c(0xd0),image);if(!a0_0x32c9ba[a0_0x24d01c(0xd4)](imagePath)){errors[a0_0x24d01c(0xf6)](a0_0x24d01c(0xb8)+image);continue;}try{const fd=a0_0x32c9ba[a0_0x24d01c(0xce)](imagePath,'r'),header=Buffer['alloc'](0x3);a0_0x32c9ba['readSync'](fd,header,0x0,0x3,0x0),a0_0x32c9ba[a0_0x24d01c(0xb5)](fd);if(header[0x0]!==0xff||header[0x1]!==0xd8||header[0x2]!==0xff)errors[a0_0x24d01c(0xf6)]('Invalid\x20JPEG\x20header:\x20UltraCore/'+image);}catch(a0_0x4bf0c3){errors[a0_0x24d01c(0xf6)](a0_0x24d01c(0xe6)+image+':\x20'+a0_0x4bf0c3[a0_0x24d01c(0xf2)]);}}const handler=a0_0x32c9ba[a0_0x24d01c(0xe8)](a0_0x11ce7c[a0_0x24d01c(0xb2)](root,a0_0x24d01c(0xd0),a0_0x24d01c(0xfa),a0_0x24d01c(0xf4)),a0_0x24d01c(0xb9));check(handler[a0_0x24d01c(0xec)](a0_0x24d01c(0xc2)),'Command\x20loader\x20is\x20not\x20pointed\x20at\x20UltraCore/commands.'),check(handler['includes']('function\x20collectFiles(directory)'),a0_0x24d01c(0xd7)),check(handler['includes'](a0_0x24d01c(0xc0)),a0_0x24d01c(0x103));const updateFeature=a0_0x32c9ba[a0_0x24d01c(0xe8)](a0_0x11ce7c['join'](root,a0_0x24d01c(0xd0),a0_0x24d01c(0xd9),a0_0x24d01c(0xae),'update.js'),'utf8');function a0_0x2eef(_0x38bcdb,_0x1d4906){_0x38bcdb=_0x38bcdb-0xae;const _0x2759bb=a0_0x2759();let _0x2eef34=_0x2759bb[_0x38bcdb];return _0x2eef34;}check(updateFeature[a0_0x24d01c(0xec)](a0_0x24d01c(0xb6))&&updateFeature[a0_0x24d01c(0xec)](a0_0x24d01c(0x107)),a0_0x24d01c(0xc6));const aliveFeature=a0_0x32c9ba[a0_0x24d01c(0xe8)](a0_0x11ce7c['join'](root,a0_0x24d01c(0xd0),'features',a0_0x24d01c(0xf9),a0_0x24d01c(0xed)),'utf8');function a0_0x2759(){const _0x506cf0=['Unreadable\x20image\x20asset\x20','version','readFileSync','1.4.3','No\x20active\x20command\x20wrappers\x20found.','FAIL:\x20','includes','alive.js','\x20->\x20','eval.js','.json','1829120WAFtJY','message','Admin/bot','commandHandler.js','isDirectory','push','\x20entries\x20for\x20','menuStyle\x20||\x2012','general','handlers','10515416pvHQbI','Command\x20module\x20missing\x20from\x20order\x20manifest:\x20','Command\x20wrapper\x20missing\x20from\x20order\x20manifest:\x20','Engine\x20still\x20deletes\x20the\x20complete\x20Session\x20directory.','some','parse','match','Internet','Command\x20loader\x20does\x20not\x20additively\x20register\x20feature-folder\x20commands.','Missing\x20command\x20category:\x20','System','length','buttons.setThumbnail(image)','endsWith','split','12009ZZlfvd','dev.js','Toolkit','bootstrap.js','10351278CQlsbN','22.5','Games','package.json','Node\x20engine\x20must\x20require\x2022.5+\x20for\x20the\x20built-in\x20SQLite\x20auth\x20store.','7CbkxpM','owner','UltraCore/engine.js','log','ultramd.jpg','join','migrateFromFolder:\x20sessionName','devpanel.js','closeSync','path.join(process.cwd(),\x20\x27UltraCore\x27,\x20\x27ultramd.jpg\x27)','shell.js','Missing\x20image\x20asset:\x20UltraCore/','utf8','Vault','43835gxFrqG','readdirSync','lastIndex','Command\x20wrappers:\x20','1538060GCgZBZ','const\x20featureCategories\x20=','dirname','path.join(__dirname,\x20\x27..\x27,\x20\x27commands\x27)','Command\x20module\x20has\x20no\x20default\x20export:\x20','Errors:\x20','ultratech.jpg','Update\x20buttons\x20do\x20not\x20use\x20the\x20branded\x20UltraTech\x20thumbnail.','Image\x20assets\x20checked:\x202','commands','144MYdUtd','Source\x20JavaScript\x20files\x20inspected:\x20','name','test','createAliveApp','openSync','index.js','UltraCore','resolve','.js','exec','existsSync','commands-order.json\x20is\x20missing\x20or\x20invalid\x20JSON.','382TyFlpD','Command\x20loader\x20does\x20not\x20recursively\x20discover\x20nested\x20categories.','Settings','features','.menustyle\x20must\x20not\x20alias\x20.menutheme.','relative','isFile','SQLite\x20one-time\x20migration\x20gate\x20is\x20missing.','1828736chEHbO','node','sep','Missing\x20Admin/dev/','Admin/dev','menustyle.js','fs.rmSync(sessionName,\x20{\x20recursive:\x20true,\x20force:\x20true\x20})','Broken\x20command\x20wrapper\x20target:\x20'];a0_0x2759=function(){return _0x506cf0;};return a0_0x2759();}check(aliveFeature[a0_0x24d01c(0xec)](a0_0x24d01c(0xcd))&&aliveFeature['includes']('sendHtmlView(sock,\x20m.chat,\x20html'),'.alive\x20does\x20not\x20send\x20the\x20interactive\x20HTML\x20mini-app.');const style=a0_0x32c9ba[a0_0x24d01c(0xe8)](a0_0x11ce7c[a0_0x24d01c(0xb2)](root,a0_0x24d01c(0xd0),'features',a0_0x24d01c(0xf9),a0_0x24d01c(0xe3)),a0_0x24d01c(0xb9));check(!/aliases:\s*\[[^\]]*menutheme/i[a0_0x24d01c(0xcc)](style),a0_0x24d01c(0xda)),check(style[a0_0x24d01c(0xec)](a0_0x24d01c(0xf8)),'Emerald\x20Frame\x20must\x20be\x20the\x20default\x20menu\x20layout.'),check(a0_0x32c9ba['existsSync'](a0_0x11ce7c['join'](root,'UltraCore',a0_0x24d01c(0xc8),'System','menutheme.js')),'Independent\x20.menutheme\x20command\x20is\x20not\x20active.');const engine=a0_0x32c9ba[a0_0x24d01c(0xe8)](a0_0x11ce7c['join'](root,a0_0x24d01c(0xd0),'engine.js'),a0_0x24d01c(0xb9));check(engine['includes']('sqliteDatabaseExists')&&engine['includes'](a0_0x24d01c(0xb3)),a0_0x24d01c(0xdd)),check(!engine['includes'](a0_0x24d01c(0xe4)),a0_0x24d01c(0xfe)),console['log']('UltraTech-MD\x20'+pkg[a0_0x24d01c(0xe7)]+'\x20project\x20validation'),console[a0_0x24d01c(0xb0)](a0_0x24d01c(0xbe)+wrapperFiles['length']),console[a0_0x24d01c(0xb0)](a0_0x24d01c(0xca)+jsFiles[a0_0x24d01c(0x106)]),console[a0_0x24d01c(0xb0)](a0_0x24d01c(0xc7)),console['log'](a0_0x24d01c(0xc4)+errors[a0_0x24d01c(0x106)]);if(warnings[a0_0x24d01c(0x106)])console['log']('Warnings:\x20'+warnings[a0_0x24d01c(0x106)]);for(const error of errors)console['error'](a0_0x24d01c(0xeb)+error);if(errors['length'])process['exitCode']=0x1;else console[a0_0x24d01c(0xb0)]('PASS:\x20structural,\x20relative-import,\x20command-loader,\x20menu\x20separation,\x20and\x20image\x20checks\x20passed.');
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const errors = [];
+const warnings = [];
+const check = (condition, message) => condition ? null : errors.push(message);
+
+const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+check(pkg.version === '1.4.6', `Expected package version 1.4.6, found ${pkg.version}`);
+check(String(pkg.engines?.node || '').includes('22.5'), 'Node engine must require 22.5+ for the built-in SQLite auth store.');
+for (const file of ['index.js', 'bootstrap.js', 'UltraCore/engine.js']) {
+  check(fs.existsSync(path.join(root, file)), `Missing startup file: ${file}`);
+}
+
+const commandRoot = path.join(root, 'UltraCore', 'commands');
+const requiredDirs = [
+  'Community', 'Admin/bot', 'Admin/owner', 'Admin/dev', 'Settings', 'Cognitive',
+  'Internet', 'System', 'Toolkit', 'Vault', 'Developer', 'Media', 'Games', 'Automation', 'Adult'
+];
+for (const dir of requiredDirs) check(fs.existsSync(path.join(commandRoot, dir)), `Missing command category: ${dir}`);
+for (const file of ['dev.js', 'shell.js', 'eval.js', 'devpanel.js']) {
+  check(fs.existsSync(path.join(commandRoot, 'Admin/dev', file)), `Missing Admin/dev/${file}`);
+}
+
+const wrapperFiles = [];
+function walk(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full);
+    else if (entry.isFile() && entry.name.endsWith('.js')) wrapperFiles.push(full);
+  }
+}
+walk(commandRoot);
+check(wrapperFiles.length > 0, 'No active command wrappers found.');
+const orderPath = path.join(root, 'UltraCore', 'commands-order.json');
+let order = [];
+try { order = JSON.parse(fs.readFileSync(orderPath, 'utf8')); }
+catch { errors.push('commands-order.json is missing or invalid JSON.'); }
+check(order.length === wrapperFiles.length, `Command order manifest has ${order.length} entries for ${wrapperFiles.length} wrappers.`);
+
+for (const wrapper of wrapperFiles) {
+  const source = fs.readFileSync(wrapper, 'utf8');
+  const match = source.match(/from\s+["']((?:\.{1,2}\/)[^"']+)["']/);
+  if (!match) {
+    check(/export\s+default\s+(?:\{|async\b|function\b)/.test(source), `Command module has no default export: ${path.relative(root, wrapper)}`);
+    const directRelative = path.relative(commandRoot, wrapper).split(path.sep).join('/');
+    check(order.includes(directRelative), `Command module missing from order manifest: ${directRelative}`);
+    continue;
+  }
+  const target = path.resolve(path.dirname(wrapper), match[1]);
+  check(fs.existsSync(target), `Broken command wrapper target: ${path.relative(root, wrapper)} -> ${match[1]}`);
+  const relative = path.relative(commandRoot, wrapper).split(path.sep).join('/');
+  check(order.includes(relative), `Command wrapper missing from order manifest: ${relative}`);
+}
+
+// Validate relative imports throughout the source tree, including dynamically imported modules.
+const jsFiles = [];
+function walkJs(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkJs(full);
+    else if (entry.isFile() && entry.name.endsWith('.js')) jsFiles.push(full);
+  }
+}
+walkJs(path.join(root, 'UltraCore'));
+const importPatterns = [/(?:from\s*|import\s*)["'](\.{1,2}\/[^"']+)["']/g, /import\s*\(\s*["'](\.{1,2}\/[^"']+)["']\s*\)/g];
+function resolves(specifier, base) {
+  const candidate = path.resolve(base, specifier);
+  return [candidate, `${candidate}.js`, `${candidate}.json`, path.join(candidate, 'index.js')].some(p => fs.existsSync(p));
+}
+for (const file of jsFiles) {
+  const content = fs.readFileSync(file, 'utf8');
+  for (const pattern of importPatterns) {
+    pattern.lastIndex = 0;
+    let match;
+    while ((match = pattern.exec(content))) {
+      if (!resolves(match[1], path.dirname(file))) {
+        errors.push(`Unresolved relative import in ${path.relative(root, file)}: ${match[1]}`);
+      }
+    }
+  }
+}
+
+for (const image of ['ultramd.jpg', 'ultratech.jpg']) {
+  const imagePath = path.join(root, 'UltraCore', image);
+  if (!fs.existsSync(imagePath)) { errors.push(`Missing image asset: UltraCore/${image}`); continue; }
+  try {
+    const fd = fs.openSync(imagePath, 'r');
+    const header = Buffer.alloc(3);
+    fs.readSync(fd, header, 0, 3, 0);
+    fs.closeSync(fd);
+    if (header[0] !== 0xff || header[1] !== 0xd8 || header[2] !== 0xff) errors.push(`Invalid JPEG header: UltraCore/${image}`);
+  } catch (error) { errors.push(`Unreadable image asset ${image}: ${error.message}`); }
+}
+
+const handler = fs.readFileSync(path.join(root, 'UltraCore', 'handlers', 'commandHandler.js'), 'utf8');
+check(handler.includes("path.join(__dirname, '..', 'commands')"), 'Command loader is not pointed at UltraCore/commands.');
+check(handler.includes('function collectFiles(directory)'), 'Command loader does not recursively discover nested categories.');
+check(handler.includes('const featureCategories ='), 'Command loader does not additively register feature-folder commands.');
+const updateFeature = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'owner', 'update.js'), 'utf8');
+check(updateFeature.includes("path.join(process.cwd(), 'UltraCore', 'ultramd.jpg')") && updateFeature.includes('buttons.setThumbnail(image)'), 'Update buttons do not use the branded UltraTech thumbnail.');
+const aliveFeature = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'general', 'alive.js'), 'utf8');
+check(aliveFeature.includes('createAliveApp') && aliveFeature.includes('sendHtmlView(sock, m.chat, html'), '.alive does not send the interactive HTML mini-app.');
+const style = fs.readFileSync(path.join(root, 'UltraCore', 'features', 'general', 'menustyle.js'), 'utf8');
+check(!/aliases:\s*\[[^\]]*menutheme/i.test(style), '.menustyle must not alias .menutheme.');
+check(style.includes('menuStyle || 12'), 'Emerald Frame must be the default menu layout.');
+check(fs.existsSync(path.join(root, 'UltraCore', 'commands', 'System', 'menutheme.js')), 'Independent .menutheme command is not active.');
+const engine = fs.readFileSync(path.join(root, 'UltraCore', 'engine.js'), 'utf8');
+check(engine.includes('sqliteDatabaseExists') && engine.includes('migrateFromFolder: sessionName'), 'SQLite one-time migration gate is missing.');
+check(!engine.includes('fs.rmSync(sessionName, { recursive: true, force: true })'), 'Engine still deletes the complete Session directory.');
+
+console.log(`UltraTech-MD ${pkg.version} project validation`);
+console.log(`Command wrappers: ${wrapperFiles.length}`);
+console.log(`Source JavaScript files inspected: ${jsFiles.length}`);
+console.log(`Image assets checked: 2`);
+console.log(`Errors: ${errors.length}`);
+if (warnings.length) console.log(`Warnings: ${warnings.length}`);
+for (const error of errors) console.error(`FAIL: ${error}`);
+if (errors.length) process.exitCode = 1;
+else console.log('PASS: structural, relative-import, command-loader, menu separation, and image checks passed.');

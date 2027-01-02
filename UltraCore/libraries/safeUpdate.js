@@ -1,1 +1,76 @@
-const a0_0x938d7d=a0_0x5240;(function(_0x212e9d,_0x581bac){const _0x46a901=a0_0x5240,_0x5ed3e5=_0x212e9d();while(!![]){try{const _0x64d937=-parseInt(_0x46a901(0x174))/0x1+-parseInt(_0x46a901(0x170))/0x2+-parseInt(_0x46a901(0x144))/0x3+-parseInt(_0x46a901(0x150))/0x4*(parseInt(_0x46a901(0x13b))/0x5)+parseInt(_0x46a901(0x157))/0x6*(-parseInt(_0x46a901(0x152))/0x7)+parseInt(_0x46a901(0x141))/0x8*(parseInt(_0x46a901(0x15b))/0x9)+parseInt(_0x46a901(0x147))/0xa;if(_0x64d937===_0x581bac)break;else _0x5ed3e5['push'](_0x5ed3e5['shift']());}catch(_0x3ac89b){_0x5ed3e5['push'](_0x5ed3e5['shift']());}}}(a0_0x46b6,0x73a92));import a0_0x1a273a from'node:fs';import a0_0xc61ef0 from'node:path';function a0_0x5240(_0x56015e,_0x483454){_0x56015e=_0x56015e-0x137;const _0x46b6e5=a0_0x46b6();let _0x524088=_0x46b6e5[_0x56015e];return _0x524088;}const PRESERVED_NAMES=new Set([a0_0x938d7d(0x151),'config.env',a0_0x938d7d(0x14f),a0_0x938d7d(0x167),a0_0x938d7d(0x162),a0_0x938d7d(0x148),a0_0x938d7d(0x14d)]),PRESERVED_DIRS=new Set([a0_0x938d7d(0x149),'node_modules',a0_0x938d7d(0x172),a0_0x938d7d(0x16d),a0_0x938d7d(0x171),a0_0x938d7d(0x168),a0_0x938d7d(0x16e),a0_0x938d7d(0x14b),a0_0x938d7d(0x137),'logs',a0_0x938d7d(0x140),'cache',a0_0x938d7d(0x15f),a0_0x938d7d(0x139),'runtime']),PRESERVED_EXTENSIONS=new Set([a0_0x938d7d(0x14e),a0_0x938d7d(0x165),a0_0x938d7d(0x16c),'.sqlite',a0_0x938d7d(0x13c),a0_0x938d7d(0x146),a0_0x938d7d(0x156)]);export function isRuntimePath(_0x2c9813){const _0x23c8af=a0_0x938d7d,_0x5f182d=String(_0x2c9813||'')[_0x23c8af(0x164)](/\\/g,'/')[_0x23c8af(0x164)](/^\.\//,'');if(!_0x5f182d||_0x5f182d==='.')return![];const _0x18d8a9=_0x5f182d[_0x23c8af(0x143)]('/')['filter'](Boolean),_0x99e681=_0x18d8a9[_0x23c8af(0x13d)](_0x1cfbb4=>_0x1cfbb4[_0x23c8af(0x15d)]());if(_0x99e681[_0x23c8af(0x159)](_0x3af68d=>PRESERVED_NAMES['has'](_0x3af68d)))return!![];if(_0x99e681['some'](_0x2be973=>PRESERVED_DIRS['has'](_0x2be973)))return!![];if(_0x99e681[_0x23c8af(0x159)](_0x4a8faa=>_0x4a8faa[_0x23c8af(0x142)](_0x23c8af(0x166))&&_0x4a8faa['includes'](_0x23c8af(0x14b))))return!![];if(_0x99e681[_0x23c8af(0x159)](_0x190921=>_0x190921==='session'||_0x190921==='sessions'))return!![];const _0x1b56a7=_0x99e681[_0x99e681[_0x23c8af(0x14a)]-0x1]||'',_0x1dee5c=a0_0xc61ef0[_0x23c8af(0x16f)][_0x23c8af(0x145)](_0x1b56a7);if(PRESERVED_EXTENSIONS['has'](_0x1dee5c))return!![];if(_0x99e681[_0x23c8af(0x142)](_0x23c8af(0x155))&&['.json',_0x23c8af(0x16c),_0x23c8af(0x169),'.sqlite3']['includes'](_0x1dee5c))return!![];if(_0x99e681['includes'](_0x23c8af(0x15e))&&[_0x23c8af(0x16c),_0x23c8af(0x169),_0x23c8af(0x13c),_0x23c8af(0x146),'.shm'][_0x23c8af(0x142)](_0x1dee5c))return!![];return![];}function a0_0x46b6(){const _0x108b63=['temporary','isFile','.cache','relative','3585GSjGzv','.sqlite3','map','readdirSync','isSymbolicLink','log','90904rGFahd','includes','split','862539eGKnWx','extname','.wal','24575690cOfvoA','store.json','.git','length','temp','statSync','toxicai_memory.json','.log','keys.js','4312QTArrE','.env','7MJJfmH','Unsafe\x20update\x20source/target\x20paths.','join','database','.shm','1515804zcRPMw','mkdirSync','some','name','423AnNTEH','Downloaded\x20update\x20folder\x20is\x20missing.','toLowerCase','data','caches','resolve','isDirectory','creds.json','copyFileSync','replace','.session','annie','session.json','tmp','.sqlite','startsWith','dirname','.db','sessions','.tmp','posix','651510BRAqSy','session-data','session','sep','879056bqmFdd'];a0_0x46b6=function(){return _0x108b63;};return a0_0x46b6();}export function copyUpdateTree(_0x241f84,_0x331613){const _0x3cd986=a0_0x938d7d,_0x5cbe29=a0_0xc61ef0[_0x3cd986(0x160)](_0x241f84),_0x439cf5=a0_0xc61ef0[_0x3cd986(0x160)](_0x331613);if(!a0_0x1a273a['existsSync'](_0x5cbe29)||!a0_0x1a273a[_0x3cd986(0x14c)](_0x5cbe29)[_0x3cd986(0x161)]())throw new Error(_0x3cd986(0x15c));if(_0x5cbe29===_0x439cf5||_0x439cf5[_0x3cd986(0x16a)](_0x5cbe29+a0_0xc61ef0[_0x3cd986(0x173)]))throw new Error(_0x3cd986(0x153));let _0x1b8139=0x0,_0x53c7c2=0x0;const _0xd0b16c=_0x808303=>{const _0x3466cd=_0x3cd986;for(const _0x13033c of a0_0x1a273a[_0x3466cd(0x13e)](_0x808303,{'withFileTypes':!![]})){const _0x236826=a0_0xc61ef0['join'](_0x808303,_0x13033c[_0x3466cd(0x15a)]),_0x2a9c43=a0_0xc61ef0[_0x3466cd(0x13a)](_0x5cbe29,_0x236826)[_0x3466cd(0x143)](a0_0xc61ef0[_0x3466cd(0x173)])[_0x3466cd(0x154)]('/');if(isRuntimePath(_0x2a9c43)){_0x53c7c2++;continue;}const _0xa1a0a5=a0_0xc61ef0['join'](_0x439cf5,..._0x2a9c43['split']('/'));if(_0x13033c[_0x3466cd(0x13f)]())continue;if(_0x13033c[_0x3466cd(0x161)]())a0_0x1a273a['mkdirSync'](_0xa1a0a5,{'recursive':!![]}),_0xd0b16c(_0x236826);else{if(_0x13033c[_0x3466cd(0x138)]()){a0_0x1a273a[_0x3466cd(0x158)](a0_0xc61ef0[_0x3466cd(0x16b)](_0xa1a0a5),{'recursive':!![]}),a0_0x1a273a[_0x3466cd(0x163)](_0x236826,_0xa1a0a5);try{a0_0x1a273a['chmodSync'](_0xa1a0a5,a0_0x1a273a[_0x3466cd(0x14c)](_0x236826)['mode']);}catch{}_0x1b8139++;}}}};return _0xd0b16c(_0x5cbe29),{'copied':_0x1b8139,'preserved':_0x53c7c2};}
+import fs from 'node:fs';
+import path from 'node:path';
+
+const PRESERVED_NAMES = new Set([
+  '.env', 'config.env', 'keys.js', 'session.json', 'creds.json',
+  'store.json', 'toxicai_memory.json'
+]);
+const PRESERVED_DIRS = new Set([
+  '.git', 'node_modules', 'session', 'sessions', 'session-data',
+  'tmp', '.tmp', 'temp', 'temporary', 'logs', 'log',
+  'cache', 'caches', '.cache', 'runtime'
+]);
+const PRESERVED_EXTENSIONS = new Set([
+  '.log', '.session', '.db', '.sqlite', '.sqlite3', '.wal', '.shm'
+]);
+
+export function isRuntimePath(relativePath) {
+  const normalized = String(relativePath || '').replace(/\\/g, '/').replace(/^\.\//, '');
+  if (!normalized || normalized === '.') return false;
+  const parts = normalized.split('/').filter(Boolean);
+  const lower = parts.map(part => part.toLowerCase());
+
+  if (lower.some(part => PRESERVED_NAMES.has(part))) return true;
+  if (lower.some(part => PRESERVED_DIRS.has(part))) return true;
+  if (lower.some(part => part.includes('annie') && part.includes('temp'))) return true;
+  if (lower.some(part => part === 'session' || part === 'sessions')) return true;
+
+  const base = lower[lower.length - 1] || '';
+  const extension = path.posix.extname(base);
+  if (PRESERVED_EXTENSIONS.has(extension)) return true;
+  if (lower.includes('database') && ['.json', '.db', '.sqlite', '.sqlite3'].includes(extension)) return true;
+  if (lower.includes('data') && ['.db', '.sqlite', '.sqlite3', '.wal', '.shm'].includes(extension)) return true;
+  return false;
+}
+
+/**
+ * Copy a downloaded repository tree without replacing local credentials,
+ * WhatsApp sessions, Annie's temporary data, logs, caches, or runtime stores.
+ * Existing files absent from the new release are deliberately not deleted.
+ */
+export function copyUpdateTree(sourceRoot, targetRoot) {
+  const source = path.resolve(sourceRoot);
+  const target = path.resolve(targetRoot);
+  if (!fs.existsSync(source) || !fs.statSync(source).isDirectory()) {
+    throw new Error('Downloaded update folder is missing.');
+  }
+  if (source === target || target.startsWith(source + path.sep)) {
+    throw new Error('Unsafe update source/target paths.');
+  }
+
+  let copied = 0;
+  let preserved = 0;
+  const walk = (directory) => {
+    for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+      const from = path.join(directory, entry.name);
+      const rel = path.relative(source, from).split(path.sep).join('/');
+      if (isRuntimePath(rel)) {
+        preserved++;
+        continue;
+      }
+      const to = path.join(target, ...rel.split('/'));
+      if (entry.isSymbolicLink()) continue;
+      if (entry.isDirectory()) {
+        fs.mkdirSync(to, { recursive: true });
+        walk(from);
+      } else if (entry.isFile()) {
+        fs.mkdirSync(path.dirname(to), { recursive: true });
+        fs.copyFileSync(from, to);
+        try { fs.chmodSync(to, fs.statSync(from).mode); } catch {}
+        copied++;
+      }
+    }
+  };
+  walk(source);
+  return { copied, preserved };
+}

@@ -1,1 +1,121 @@
-const a0_0x100ffb=a0_0x2c33;(function(_0x59869d,_0x2f9e7f){const _0x294d5a=a0_0x2c33,_0x3bcb49=_0x59869d();while(!![]){try{const _0x3fcf7f=parseInt(_0x294d5a(0xd7))/0x1+-parseInt(_0x294d5a(0xd3))/0x2*(-parseInt(_0x294d5a(0xda))/0x3)+parseInt(_0x294d5a(0xbc))/0x4+-parseInt(_0x294d5a(0xc6))/0x5+parseInt(_0x294d5a(0xe3))/0x6+parseInt(_0x294d5a(0xdf))/0x7*(parseInt(_0x294d5a(0xbf))/0x8)+-parseInt(_0x294d5a(0xb7))/0x9;if(_0x3fcf7f===_0x2f9e7f)break;else _0x3bcb49['push'](_0x3bcb49['shift']());}catch(_0xe58e31){_0x3bcb49['push'](_0x3bcb49['shift']());}}}(a0_0x17d8,0x24b31));import{describeTarget,resolveTarget}from'../../libraries/usernameResolver.js';function a0_0x2c33(_0x434461,_0x3f3c3a){_0x434461=_0x434461-0xb4;const _0x17d8c4=a0_0x17d8();let _0x2c3373=_0x17d8c4[_0x434461];return _0x2c3373;}import{sendInteractive}from'../../libraries/sendInteractive.js';const digits=_0x5c9542=>(_0x5c9542||'')[a0_0x100ffb(0xb8)]('@')[0x0][a0_0x100ffb(0xb8)](':')[0x0]['replace'](/\D/g,''),looksLikeNumber=_0x4abb3f=>!_0x4abb3f||/^\+?[\d\s\-()]+$/[a0_0x100ffb(0xb6)](String(_0x4abb3f)[a0_0x100ffb(0xe4)]());export default{'name':a0_0x100ffb(0xc9),'aliases':['stalk',a0_0x100ffb(0xb4)],'description':a0_0x100ffb(0xd9),'run':async _0x2e2e37=>{const _0x57b191=a0_0x100ffb,{client:_0x5a733e,m:_0x40f15e,store:_0x21a2e2}=_0x2e2e37;try{await _0x5a733e[_0x57b191(0xe5)](_0x40f15e[_0x57b191(0xd4)],{'react':{'text':'⌛','key':_0x40f15e[_0x57b191(0xd6)]}});let _0x44d9ee=[];if(_0x40f15e[_0x57b191(0xc8)])try{const _0x50de58=await _0x5a733e['groupMetadata'](_0x40f15e['chat']);_0x44d9ee=_0x50de58?.[_0x57b191(0xe0)]||[];}catch{}const _0x13e540=await resolveTarget(_0x5a733e,_0x2e2e37,{'participants':_0x44d9ee})['catch'](()=>null);let _0x455ef6=_0x13e540?.[_0x57b191(0xc4)]||null;if(!_0x455ef6&&_0x40f15e[_0x57b191(0xcb)]?.[_0x57b191(0xc7)])_0x455ef6=_0x40f15e[_0x57b191(0xcb)]['sender'];if(!_0x455ef6&&_0x40f15e[_0x57b191(0xd2)]?.['length'])_0x455ef6=_0x40f15e['mentionedJid'][0x0];if(!_0x455ef6)_0x455ef6=_0x40f15e[_0x57b191(0xc7)];const _0x4207ec=_0x13e540?.[_0x57b191(0xc4)]===_0x455ef6?_0x13e540:await describeTarget(_0x5a733e,_0x455ef6,_0x44d9ee)[_0x57b191(0xde)](()=>null),_0x1061e1=_0x4207ec?.['phone']||(_0x455ef6['endsWith']('@lid')?'':digits(_0x455ef6)),_0x582f4e=_0x4207ec?.[_0x57b191(0xd8)]||null,_0x22d41b=_0x16265a=>{const _0x2a485c=_0x57b191;if(!_0x16265a)return'';const _0x161521=String(_0x16265a),_0x4f9452=_0x161521['indexOf']('@');return _0x4f9452===-0x1?_0x161521:_0x161521[_0x2a485c(0xd1)](0x0,_0x4f9452)[_0x2a485c(0xb8)](':')[0x0]+_0x161521[_0x2a485c(0xd1)](_0x4f9452);};let _0x293413='',_0x5b7730='';try{const _0x238561=_0x5a733e[_0x57b191(0xc0)]?.[_0x57b191(0xd0)];if(_0x455ef6['endsWith']('@lid')){_0x293413=_0x22d41b(_0x455ef6);const _0x2ee3e0=_0x238561?await _0x238561[_0x57b191(0xcd)](_0x455ef6):null;if(_0x2ee3e0)_0x5b7730=_0x22d41b(_0x2ee3e0);}else{_0x5b7730=_0x22d41b(_0x455ef6);const _0x3653a1=_0x238561?await _0x238561['getLIDForPN'](_0x455ef6):null;if(_0x3653a1)_0x293413=_0x22d41b(_0x3653a1);}}catch{}if(!_0x5b7730&&_0x1061e1)_0x5b7730=_0x1061e1+'@s.whatsapp.net';if(!_0x293413&&_0x455ef6['endsWith']('@lid'))_0x293413=_0x22d41b(_0x455ef6);let _0x153501='';const _0xf75036=(_0x27feee,_0x31e0e4)=>{if(!_0x27feee||!_0x31e0e4)return![];const _0x221823=digits(_0x27feee),_0x12e930=digits(_0x31e0e4);return _0x221823&&_0x12e930&&_0x221823===_0x12e930;},_0xc7e167=[_0x455ef6,_0x5b7730,_0x293413][_0x57b191(0xc3)](Boolean),_0x3d2811=_0xc7e167['some'](_0x38755d=>_0xf75036(_0x38755d,_0x40f15e[_0x57b191(0xc7)])||_0xf75036(_0x38755d,_0x40f15e[_0x57b191(0xd5)]?.[_0x57b191(0xbb)])||_0xf75036(_0x38755d,_0x40f15e['key']?.[_0x57b191(0xce)]));if(_0x3d2811&&_0x40f15e[_0x57b191(0xdb)])_0x153501=_0x40f15e[_0x57b191(0xdb)];if(!_0x153501&&_0x40f15e['quoted']&&_0xc7e167['some'](_0x5db500=>_0xf75036(_0x5db500,_0x40f15e[_0x57b191(0xcb)][_0x57b191(0xc7)])))try{const _0x524283=await _0x40f15e[_0x57b191(0xc2)]();if(_0x524283?.[_0x57b191(0xdb)])_0x153501=_0x524283['pushName'];}catch{}if(!_0x153501&&_0x21a2e2?.[_0x57b191(0xc1)])for(const _0x4fd68a of[_0x5b7730,_0x293413,_0x455ef6]){const _0x3456bd=_0x4fd68a&&_0x21a2e2['contacts'][_0x4fd68a],_0x3372ef=_0x3456bd?.[_0x57b191(0xb5)]||_0x3456bd?.['notify']||_0x3456bd?.[_0x57b191(0xba)]||_0x3456bd?.[_0x57b191(0xdb)]||'';if(_0x3372ef&&!looksLikeNumber(_0x3372ef)){_0x153501=_0x3372ef;break;}}if(!_0x153501&&_0x4207ec?.['participant']){const _0x366e56=_0x4207ec['participant'][_0x57b191(0xb5)]||_0x4207ec[_0x57b191(0xbb)][_0x57b191(0xe2)]||'';if(_0x366e56&&!looksLikeNumber(_0x366e56))_0x153501=_0x366e56;}if(!_0x153501)try{const _0x191135=await _0x5a733e['getName'](_0x5b7730||_0x455ef6);if(_0x191135&&!looksLikeNumber(_0x191135))_0x153501=_0x191135;}catch{}if(!_0x153501)_0x153501=_0x582f4e||_0x57b191(0xc5);const _0x93960b=_0x293413?digits(_0x293413):'',_0xc08269=_0x4207ec?.[_0x57b191(0xbb)]?.['id']||_0x4207ec?.[_0x57b191(0xbb)]?.['jid']||'',_0x2c8f7a=_0xc08269[_0x57b191(0xca)](_0x57b191(0xbd))&&_0x93960b,_0x2b4f59=_0x2c8f7a?_0x93960b:_0x1061e1||_0x93960b,_0x1c1461=_0x2c8f7a?_0x293413:_0x5b7730||_0x293413,_0x569a87=['╭─❏\x20「\x20LOOKUP\x20」','│\x20\x20*Lookup\x20For\x20-\x20〔\x20@'+_0x2b4f59+'\x20〕*','│',_0x57b191(0xb9)+(_0x582f4e?'@'+_0x582f4e:_0x57b191(0xe1)),_0x57b191(0xcc)+_0x153501,_0x57b191(0xdc)+(_0x93960b||'Unknown'),_0x57b191(0xdd)+(_0x5b7730||_0x57b191(0xc5)),'│\x20\x20*LID\x20JID:*\x20'+(_0x293413||_0x57b191(0xc5)),_0x57b191(0xbe)+(_0x1061e1?'+'+_0x1061e1:_0x57b191(0xc5)),'╰───────────────',_0x57b191(0xcf)],_0x5c7472=[_0x1c1461][_0x57b191(0xc3)](Boolean);await _0x5a733e[_0x57b191(0xe5)](_0x40f15e['chat'],{'text':_0x569a87[_0x57b191(0xe6)]('\x0a'),'mentions':_0x5c7472}),await _0x5a733e[_0x57b191(0xe5)](_0x40f15e[_0x57b191(0xd4)],{'react':{'text':'✅','key':_0x40f15e[_0x57b191(0xd6)]}});}catch(_0xfebc41){console['error']('Lookup\x20error:',_0xfebc41['message']),await _0x5a733e[_0x57b191(0xe5)](_0x40f15e['chat'],{'react':{'text':'❌','key':_0x40f15e[_0x57b191(0xd6)]}})['catch'](()=>{}),await sendInteractive(_0x5a733e,_0x40f15e,'╭─❏\x20「\x20LOOKUP\x20」\x0a│\x20Couldn\x27t\x20look\x20that\x20user\x20up.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};function a0_0x17d8(){const _0x4e2284=['filter','jid','Unknown','1135305DUrhwZ','sender','isGroup','lookup','endsWith','quoted','│\x20\x20*Name:*\x20','getPNForLID','participantAlt','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','lidMapping','slice','mentionedJid','389876emLcCz','chat','key','reactKey','248638QXQBOE','username','Look\x20up\x20a\x20user\x20by\x20reply,\x20tag\x20or\x20number:\x20username,\x20name,\x20LID,\x20JID\x20and\x20phone.','3ZRLlKQ','pushName','│\x20\x20*LID:*\x20','│\x20\x20*JID:*\x20','catch','973BkRXwe','participants','Not\x20set','notify','386832jvAdSO','trim','sendMessage','join','userinfo','name','test','3326013TcEtJv','split','│\x20\x20*Username:*\x20','verifiedName','participant','604728ksEXNs','@lid','│\x20\x20*PhoneNum\x20(PN):*\x20','5048rnNQlm','signalRepository','contacts','getQuotedObj'];a0_0x17d8=function(){return _0x4e2284;};return a0_0x17d8();}
+import { describeTarget, resolveTarget } from '../../libraries/usernameResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const digits = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const looksLikeNumber = (s) => !s || /^\+?[\d\s\-()]+$/.test(String(s).trim());
+
+export default {
+    name: 'lookup',
+    aliases: ['stalk', 'userinfo'],
+    description: 'Look up a user by reply, tag or number: username, name, LID, JID and phone.',
+    run: async (context) => {
+        const { client, m, store } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            let participants = [];
+            if (m.isGroup) {
+                try {
+                    const meta = await client.groupMetadata(m.chat);
+                    participants = meta?.participants || [];
+                } catch {}
+            }
+
+            const resolved = await resolveTarget(client, context, { participants }).catch(() => null);
+            let target = resolved?.jid || null;
+            if (!target && m.quoted?.sender) target = m.quoted.sender;
+            if (!target && m.mentionedJid?.length) target = m.mentionedJid[0];
+            if (!target) target = m.sender;
+
+            const info = resolved?.jid === target ? resolved : await describeTarget(client, target, participants).catch(() => null);
+            const phone = info?.phone || (target.endsWith('@lid') ? '' : digits(target));
+            const username = info?.username || null;
+
+            const normJid = (j) => {
+                if (!j) return '';
+                const str = String(j);
+                const at = str.indexOf('@');
+                return at === -1 ? str : str.slice(0, at).split(':')[0] + str.slice(at);
+            };
+
+            let lidJid = '';
+            let pnJid = '';
+            try {
+                const lm = client.signalRepository?.lidMapping;
+                if (target.endsWith('@lid')) {
+                    lidJid = normJid(target);
+                    const pn = lm ? await lm.getPNForLID(target) : null;
+                    if (pn) pnJid = normJid(pn);
+                } else {
+                    pnJid = normJid(target);
+                    const lid = lm ? await lm.getLIDForPN(target) : null;
+                    if (lid) lidJid = normJid(lid);
+                }
+            } catch {}
+            if (!pnJid && phone) pnJid = `${phone}@s.whatsapp.net`;
+            if (!lidJid && target.endsWith('@lid')) lidJid = normJid(target);
+
+            let name = '';
+            const sameUser = (a, b) => {
+                if (!a || !b) return false;
+                const da = digits(a), db = digits(b);
+                return da && db && da === db;
+            };
+            const targetForms = [target, pnJid, lidJid].filter(Boolean);
+            const isSelf = targetForms.some(j => sameUser(j, m.sender) || sameUser(j, m.key?.participant) || sameUser(j, m.key?.participantAlt));
+            if (isSelf && m.pushName) name = m.pushName;
+            if (!name && m.quoted && targetForms.some(j => sameUser(j, m.quoted.sender))) {
+                try {
+                    const q = await m.getQuotedObj();
+                    if (q?.pushName) name = q.pushName;
+                } catch {}
+            }
+            if (!name && store?.contacts) {
+                for (const j of [pnJid, lidJid, target]) {
+                    const c = j && store.contacts[j];
+                    const cand = c?.name || c?.notify || c?.verifiedName || c?.pushName || '';
+                    if (cand && !looksLikeNumber(cand)) { name = cand; break; }
+                }
+            }
+            if (!name && info?.participant) {
+                const cand = info.participant.name || info.participant.notify || '';
+                if (cand && !looksLikeNumber(cand)) name = cand;
+            }
+            if (!name) {
+                try {
+                    const cand = await client.getName(pnJid || target);
+                    if (cand && !looksLikeNumber(cand)) name = cand;
+                } catch {}
+            }
+            if (!name) name = username || 'Unknown';
+
+            const lidNum = lidJid ? digits(lidJid) : '';
+            const participantId = info?.participant?.id || info?.participant?.jid || '';
+            const useLidMention = participantId.endsWith('@lid') && lidNum;
+            const mentionDigits = useLidMention ? lidNum : (phone || lidNum);
+            const mentionJid = useLidMention ? lidJid : (pnJid || lidJid);
+            const lines = [
+                '╭─❏ 「 LOOKUP 」',
+                `│  *Lookup For - 〔 @${mentionDigits} 〕*`,
+                '│',
+                `│  *Username:* ${username ? '@' + username : 'Not set'}`,
+                `│  *Name:* ${name}`,
+                `│  *LID:* ${lidNum || 'Unknown'}`,
+                `│  *JID:* ${pnJid || 'Unknown'}`,
+                `│  *LID JID:* ${lidJid || 'Unknown'}`,
+                `│  *PhoneNum (PN):* ${phone ? '+' + phone : 'Unknown'}`,
+                '╰───────────────',
+                '> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
+            ];
+
+            const mentions = [mentionJid].filter(Boolean);
+            await client.sendMessage(m.chat, { text: lines.join('\n'), mentions });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch (error) {
+            console.error('Lookup error:', error.message);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 LOOKUP 」\n│ Couldn't look that user up.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

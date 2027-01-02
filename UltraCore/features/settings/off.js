@@ -1,1 +1,114 @@
-const a0_0x278de3=a0_0xf15f;function a0_0x4874(){const _0x38005b=['string','split','@g.us','Anti-Sticker','9585436XLqzUg','sudo_users','replace','3668142hZxMfs','Start\x20Message','6677945UcyXbm','Goodbye\x20Message','*\x20has\x20been\x20*DISABLED*\x20❌','map','label','reactKey','catch','off*\x20to\x20see\x20all\x20toggleable\x20settings.','isBotAdmin','Auto\x20Status\x20Like','Anti-Promote','1648oapXMR','Welcome\x20Message','Anti-Group\x20Status','Chatbot\x20PM','isAdmin','turnoff','Anti-Delete\x20(Group)','off','\x0a│\x20\x0a│\x20🔷\x20*Group\x20Settings*\x0a','Anti-Call','Anti-Spam','join','sender','includes','*\x0aType\x20*','Anti-Bad\x20Word','slice','disable','Auto\x20Read','6lziWaH','Anti-Delete','Auto\x20AI\x20Reply','4793261SVaIhI','ownerNumber','off\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','40342BCIOxR','trim','Auto\x20View\x20Status','chat','toLowerCase','764961jVjJya','8lSManR','Unknown\x20setting:\x20*','62811DhjPfC','entries','🔷\x20*Bot\x20Settings*\x0a','10WtdYJh','Group\x20Presence','╭─❏\x20「\x20DISABLE」\x0a│\x20','Anti-Link','Only\x20the\x20bot\x20owner\x20can\x20change\x20bot\x20settings.','sendMessage','│\x20•\x20*','endsWith'];a0_0x4874=function(){return _0x38005b;};return a0_0x4874();}(function(_0x59c2c8,_0x4c7991){const _0x4e38ec=a0_0xf15f,_0x2dc393=_0x59c2c8();while(!![]){try{const _0x1e84f4=parseInt(_0x4e38ec(0x1aa))/0x1*(-parseInt(_0x4e38ec(0x1a3))/0x2)+parseInt(_0x4e38ec(0x1af))/0x3*(parseInt(_0x4e38ec(0x1b0))/0x4)+-parseInt(_0x4e38ec(0x1c6))/0x5+-parseInt(_0x4e38ec(0x1c4))/0x6+parseInt(_0x4e38ec(0x1c1))/0x7+parseInt(_0x4e38ec(0x190))/0x8*(parseInt(_0x4e38ec(0x1b2))/0x9)+parseInt(_0x4e38ec(0x1b5))/0xa*(-parseInt(_0x4e38ec(0x1a6))/0xb);if(_0x1e84f4===_0x4c7991)break;else _0x2dc393['push'](_0x2dc393['shift']());}catch(_0x1f28db){_0x2dc393['push'](_0x2dc393['shift']());}}}(a0_0x4874,0xc68d9));import{config}from'../../configuration/settings.js';import{getSettings,updateSetting,getGroupSettings,updateGroupSetting}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x27e6df=>a0_0x278de3(0x1b7)+_0x27e6df+a0_0x278de3(0x1a9),BOT={'autolike':a0_0x278de3(0x18e),'autoread':a0_0x278de3(0x1a2),'autoview':a0_0x278de3(0x1ac),'anticall':a0_0x278de3(0x199),'antidelete':a0_0x278de3(0x1a4),'antiedit':'Anti-Edit','antiviewonce':'Anti-View\x20Once','autoreact':'Auto-React','chatbotpm':a0_0x278de3(0x193),'autoai':a0_0x278de3(0x1a5),'stealth':'Stealth\x20Mode','startmessage':a0_0x278de3(0x1c5)},GROUP={'welcome':a0_0x278de3(0x191),'goodbye':a0_0x278de3(0x1c7),'antisticker':a0_0x278de3(0x1c0),'antispam':a0_0x278de3(0x19a),'antibot':'Anti-Bot','antiforeign':'Anti-Foreign','antidemote':'Anti-Demote','antipromote':a0_0x278de3(0x18f),'gcpresence':a0_0x278de3(0x1b6),'events':'Group\x20Events','antidelete':a0_0x278de3(0x196),'antitag':'Anti-Tag\x20(Group)'},GROUP_MODE={'antilink':{'label':a0_0x278de3(0x1b8)},'antistatusmention':{'label':'Anti-Status\x20Mention'},'antibadword':{'label':a0_0x278de3(0x19f)},'antigroupstatus':{'label':a0_0x278de3(0x192)}},_isOwner=(_0x1001b5,_0x48d84f)=>{const _0x23a6c1=a0_0x278de3,_0x120276=config[_0x23a6c1(0x1a7)],_0x56e7da=(_0x1001b5[_0x23a6c1(0x19c)]||'')[_0x23a6c1(0x1be)]('@')[0x0][_0x23a6c1(0x1be)](':')[0x0][_0x23a6c1(0x1c3)](/\D/g,''),_0x596384=config[_0x23a6c1(0x1a7)],_0x2b62d5=(_0x48d84f[_0x23a6c1(0x1c2)]||[])[_0x23a6c1(0x1c9)](_0x2f5a4c=>String(_0x2f5a4c)[_0x23a6c1(0x1c3)](/\D/g,'')[_0x23a6c1(0x1a0)](-0xc));return _0x56e7da===_0x120276||_0x56e7da===_0x596384||_0x2b62d5[_0x23a6c1(0x19d)](_0x56e7da['slice'](-0xc));},isGroupAdmin=_0x2db2f1=>_0x2db2f1[a0_0x278de3(0x194)]||_0x2db2f1[a0_0x278de3(0x18d)]||![];function a0_0xf15f(_0x51429b,_0x4ad044){_0x51429b=_0x51429b-0x189;const _0x4874de=a0_0x4874();let _0xf15fa3=_0x4874de[_0x51429b];return _0xf15fa3;}export default{'name':a0_0x278de3(0x197),'aliases':[a0_0x278de3(0x1a1),'deactivate',a0_0x278de3(0x195),'turn_off'],'description':'Disable\x20a\x20setting.\x20Usage:\x20.off\x20<setting>\x20|\x20.off\x20alone\x20shows\x20all\x20settings','run':async _0x4498f6=>{const _0x3ad722=a0_0x278de3,{client:_0x1a237c,m:_0x411e74,args:_0x2bd7e3,prefix:_0x4b9e6d}=_0x4498f6;await _0x1a237c['sendMessage'](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'⌛','key':_0x411e74[_0x3ad722(0x18a)]}});const _0x351bdf=(_0x2bd7e3[0x0]||'')[_0x3ad722(0x1ae)]()[_0x3ad722(0x1ab)](),_0x5c495f=_0x411e74['chat']?.[_0x3ad722(0x1bc)](_0x3ad722(0x1bf));if(!_0x351bdf){const _0x196e63=Object[_0x3ad722(0x1b3)](BOT)[_0x3ad722(0x1c9)](([_0x1af976,_0x4ff9c])=>_0x3ad722(0x1bb)+_0x4b9e6d+_0x3ad722(0x1a8)+_0x1af976+'*')[_0x3ad722(0x19b)]('\x0a'),_0x2edf0c=_0x5c495f?_0x3ad722(0x198)+[...Object[_0x3ad722(0x1b3)](GROUP),...Object[_0x3ad722(0x1b3)](GROUP_MODE)][_0x3ad722(0x1c9)](([_0x44e3ed,_0x4328d6])=>_0x3ad722(0x1bb)+_0x4b9e6d+_0x3ad722(0x1a8)+_0x44e3ed+'*\x20\x20('+(typeof _0x4328d6===_0x3ad722(0x1bd)?_0x4328d6:_0x4328d6[_0x3ad722(0x189)])+')')[_0x3ad722(0x19b)]('\x0a'):'';return await _0x1a237c['sendMessage'](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'📋','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt(_0x3ad722(0x1b4)+_0x196e63+_0x2edf0c));}const _0x4af891=await getSettings();if(BOT[_0x351bdf]!==undefined){if(!_isOwner(_0x411e74,_0x4af891))return await _0x1a237c['sendMessage'](_0x411e74['chat'],{'react':{'text':'❌','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt(_0x3ad722(0x1b9)));return await updateSetting(_0x351bdf,![]),await _0x1a237c['sendMessage'](_0x411e74['chat'],{'react':{'text':'✅','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt('*'+BOT[_0x351bdf]+'*\x20has\x20been\x20*DISABLED*\x20❌'));}if(!_0x5c495f)return await _0x1a237c[_0x3ad722(0x1ba)](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'❌','key':_0x411e74['reactKey']}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt('*'+_0x351bdf+'*\x20is\x20a\x20group\x20setting\x20—\x20use\x20this\x20command\x20inside\x20a\x20group.'));if(GROUP[_0x351bdf]!==undefined){if(!isGroupAdmin(_0x411e74)&&!_isOwner(_0x411e74,_0x4af891))return await _0x1a237c['sendMessage'](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'❌','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt('Only\x20group\x20admins\x20can\x20change\x20group\x20settings.'));return await updateGroupSetting(_0x411e74['chat'],_0x351bdf,![]),await _0x1a237c['sendMessage'](_0x411e74['chat'],{'react':{'text':'✅','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt('*'+GROUP[_0x351bdf]+'*\x20has\x20been\x20*DISABLED*\x20❌'));}if(GROUP_MODE[_0x351bdf]){if(!isGroupAdmin(_0x411e74)&&!_isOwner(_0x411e74,_0x4af891))return await _0x1a237c[_0x3ad722(0x1ba)](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'❌','key':_0x411e74['reactKey']}})['catch'](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt('Only\x20group\x20admins\x20can\x20change\x20group\x20settings.'));return await updateGroupSetting(_0x411e74[_0x3ad722(0x1ad)],_0x351bdf,_0x3ad722(0x197)),await _0x1a237c['sendMessage'](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'✅','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt('*'+GROUP_MODE[_0x351bdf][_0x3ad722(0x189)]+_0x3ad722(0x1c8)));}return await _0x1a237c['sendMessage'](_0x411e74[_0x3ad722(0x1ad)],{'react':{'text':'❌','key':_0x411e74[_0x3ad722(0x18a)]}})[_0x3ad722(0x18b)](()=>{}),sendInteractive(_0x1a237c,_0x411e74,fmt(_0x3ad722(0x1b1)+_0x351bdf+_0x3ad722(0x19e)+_0x4b9e6d+_0x3ad722(0x18c)));}};
+import { config } from '../../configuration/settings.js';
+import { getSettings, updateSetting, getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 DISABLE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const BOT = {
+    autolike: 'Auto Status Like',
+    autoread: 'Auto Read',
+    autoview: 'Auto View Status',
+    anticall: 'Anti-Call',
+    antidelete: 'Anti-Delete',
+    antiedit: 'Anti-Edit',
+    antiviewonce: 'Anti-View Once',
+    autoreact: 'Auto-React',
+    chatbotpm: 'Chatbot PM',
+    autoai: 'Auto AI Reply',
+    stealth: 'Stealth Mode',
+    startmessage: 'Start Message',
+};
+
+const GROUP = {
+    welcome: 'Welcome Message',
+    goodbye: 'Goodbye Message',
+    antisticker: 'Anti-Sticker',
+    antispam: 'Anti-Spam',
+    antibot: 'Anti-Bot',
+    antiforeign: 'Anti-Foreign',
+    antidemote: 'Anti-Demote',
+    antipromote: 'Anti-Promote',
+    gcpresence: 'Group Presence',
+    events: 'Group Events',
+    antidelete: 'Anti-Delete (Group)',
+    antitag: 'Anti-Tag (Group)',
+};
+
+const GROUP_MODE = {
+    antilink: { label: 'Anti-Link' },
+    antistatusmention: { label: 'Anti-Status Mention' },
+    antibadword: { label: 'Anti-Bad Word' },
+    antigroupstatus: { label: 'Anti-Group Status' },
+};
+
+const _isOwner = (m, settings) => {
+    const ownerEnv = config.ownerNumber;
+    const senderNum = (m.sender || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+    const devNum = config.ownerNumber;
+    const sudoNums = (settings.sudo_users || []).map(n => String(n).replace(/\D/g, '').slice(-12));
+    return senderNum === ownerEnv || senderNum === devNum || sudoNums.includes(senderNum.slice(-12));
+};
+
+const isGroupAdmin = (m) => m.isAdmin || m.isBotAdmin || false;
+
+export default {
+    name: 'off',
+    aliases: ['disable', 'deactivate', 'turnoff', 'turn_off'],
+    description: 'Disable a setting. Usage: .off <setting> | .off alone shows all settings',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const key = (args[0] || '').toLowerCase().trim();
+        const isGroup = m.chat?.endsWith('@g.us');
+
+        if (!key) {
+            const botLines = Object.entries(BOT).map(([k, l]) => `│ • *${prefix}off ${k}*`).join('\n');
+            const grpLines = isGroup
+                ? '\n│ \n│ 🔷 *Group Settings*\n' + [...Object.entries(GROUP), ...Object.entries(GROUP_MODE)].map(([k, v]) => `│ • *${prefix}off ${k}*  (${typeof v === 'string' ? v : v.label})`).join('\n')
+                : '';
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`🔷 *Bot Settings*\n${botLines}${grpLines}`));
+        }
+
+        const settings = await getSettings();
+
+        if (BOT[key] !== undefined) {
+            if (!_isOwner(m, settings)) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Only the bot owner can change bot settings.'));
+            }
+            await updateSetting(key, false);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`*${BOT[key]}* has been *DISABLED* ❌`));
+        }
+
+        if (!isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`*${key}* is a group setting — use this command inside a group.`));
+        }
+
+        if (GROUP[key] !== undefined) {
+            if (!isGroupAdmin(m) && !_isOwner(m, settings)) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Only group admins can change group settings.'));
+            }
+            await updateGroupSetting(m.chat, key, false);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`*${GROUP[key]}* has been *DISABLED* ❌`));
+        }
+
+        if (GROUP_MODE[key]) {
+            if (!isGroupAdmin(m) && !_isOwner(m, settings)) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Only group admins can change group settings.'));
+            }
+            await updateGroupSetting(m.chat, key, 'off');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`*${GROUP_MODE[key].label}* has been *DISABLED* ❌`));
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(`Unknown setting: *${key}*\nType *${prefix}off* to see all toggleable settings.`));
+    }
+};

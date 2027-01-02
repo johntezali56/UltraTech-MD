@@ -1,1 +1,51 @@
-function a0_0x5320(){const _0x14e4cf=['1860324klretK','sendMessage','90spiFhd','Group\x20contacts.vcf','length','1WdeRZL','catch','./contacts.vcf','\x0aEND:VCARD','3947515RbnNMJ',']\x20+','readFileSync','78768PExuaw','chat','╭─❏\x20「\x20VCF」\x0a│\x20A\x20moment,\x20UltraTech-MD\x20is\x20compiling\x0a│\x20','promises','map','╭─❏\x20「\x20VCF」\x0a│\x20VCF\x20for\x20','reactKey','VCF\x20error:\x20','╭─❏\x20「\x20VCF」\x0a│\x20Import\x20this\x20VCF\x20in\x20a\x20separate\x0a│\x20email\x20account\x20to\x20avoid\x20messing\x0a│\x20with\x20your\x20contacts...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a│\x20','join','participants','\x0aTEL;type=CELL;type=VOICE;waid=','\x20contacts\x20into\x20a\x20VCF...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','824397UiIEgm','BEGIN:VCARD\x0aVERSION:3.0\x0aFN:[','9guygFP','2401086EKvvwH','5462085DVKOmR','text/vcard','3520904DfNJeB','60FtnXLU','writeFile'];a0_0x5320=function(){return _0x14e4cf;};return a0_0x5320();}(function(_0xa5089e,_0x22b016){const _0x55bdb4=a0_0x41ea,_0x27fc94=_0xa5089e();while(!![]){try{const _0x4122a6=parseInt(_0x55bdb4(0x147))/0x1*(parseInt(_0x55bdb4(0x142))/0x2)+-parseInt(_0x55bdb4(0x13c))/0x3+parseInt(_0x55bdb4(0x14e))/0x4+-parseInt(_0x55bdb4(0x13d))/0x5+-parseInt(_0x55bdb4(0x140))/0x6*(parseInt(_0x55bdb4(0x139))/0x7)+parseInt(_0x55bdb4(0x13f))/0x8*(-parseInt(_0x55bdb4(0x13b))/0x9)+parseInt(_0x55bdb4(0x144))/0xa*(parseInt(_0x55bdb4(0x14b))/0xb);if(_0x4122a6===_0x22b016)break;else _0x27fc94['push'](_0x27fc94['shift']());}catch(_0x4e277a){_0x27fc94['push'](_0x27fc94['shift']());}}}(a0_0x5320,0xa356d));function a0_0x41ea(_0x2d0bdf,_0x3393a6){_0x2d0bdf=_0x2d0bdf-0x135;const _0x5320d0=a0_0x5320();let _0x41ea8b=_0x5320d0[_0x2d0bdf];return _0x41ea8b;}import a0_0x2645b6 from'fs';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x315a36=>{const _0x5ac153=a0_0x41ea,{client:_0x3b11a3,m:_0x553c91,participants:_0xa67745}=_0x315a36;if(!_0x553c91['isGroup'])return await _0x3b11a3[_0x5ac153(0x143)](_0x553c91[_0x5ac153(0x14f)],{'react':{'text':'⌛','key':_0x553c91[_0x5ac153(0x154)]}}),await _0x3b11a3[_0x5ac153(0x143)](_0x553c91[_0x5ac153(0x14f)],{'react':{'text':'❌','key':_0x553c91['reactKey']}})[_0x5ac153(0x148)](()=>{}),sendInteractive(_0x3b11a3,_0x553c91,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Command\x20meant\x20for\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{const _0x5abbd6=await _0x3b11a3['groupMetadata'](_0x553c91[_0x5ac153(0x14f)]),_0x5e1364=_0x5abbd6[_0x5ac153(0x136)][_0x5ac153(0x152)]((_0x497304,_0x2247ff)=>{const _0x224798=_0x5ac153,_0x3ac9e8=_0x497304['id']['split']('@')[0x0];return _0x224798(0x13a)+_0x2247ff+_0x224798(0x14c)+_0x3ac9e8+_0x224798(0x137)+_0x3ac9e8+':+'+_0x3ac9e8+_0x224798(0x14a);})[_0x5ac153(0x135)]('\x0a'),_0xd93a47=_0x5ac153(0x149);await sendInteractive(_0x3b11a3,_0x553c91,_0x5ac153(0x150)+_0x5abbd6['participants']['length']+_0x5ac153(0x138)),await a0_0x2645b6[_0x5ac153(0x151)][_0x5ac153(0x141)](_0xd93a47,_0x5e1364),await sendInteractive(_0x3b11a3,_0x553c91,_0x5ac153(0x156)),await _0x3b11a3[_0x5ac153(0x143)](_0x553c91[_0x5ac153(0x14f)],{'document':a0_0x2645b6[_0x5ac153(0x14d)](_0xd93a47),'mimetype':_0x5ac153(0x13e),'fileName':_0x5ac153(0x145),'caption':_0x5ac153(0x153)+_0x5abbd6['subject']+_0x5ac153(0x157)+_0x5abbd6[_0x5ac153(0x136)][_0x5ac153(0x146)]+'\x20contacts\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},{'ephemeralExpiration':0x15180}),await a0_0x2645b6[_0x5ac153(0x151)]['unlink'](_0xd93a47);}catch(_0x53d7c2){await _0x3b11a3[_0x5ac153(0x143)](_0x553c91['chat'],{'react':{'text':'❌','key':_0x553c91[_0x5ac153(0x154)]}})['catch'](()=>{}),console['error'](_0x5ac153(0x155)+_0x53d7c2['message']),await sendInteractive(_0x3b11a3,_0x553c91,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Failed\x20to\x20generate\x20VCF.\x0a│\x20Try\x20again\x20later.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import fs from 'fs';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    const { client, m, participants } = context;
+
+    if (!m.isGroup) {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Command meant for groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    try {
+        const gcdata = await client.groupMetadata(m.chat);
+        const vcard = gcdata.participants
+            .map((a, i) => {
+                const number = a.id.split('@')[0];
+                return `BEGIN:VCARD\nVERSION:3.0\nFN:[${i}] +${number}\nTEL;type=CELL;type=VOICE;waid=${number}:+${number}\nEND:VCARD`;
+            })
+            .join('\n');
+
+        const cont = './contacts.vcf';
+
+        await sendInteractive(client, m, `╭─❏ 「 VCF」
+│ A moment, UltraTech-MD is compiling\n│ ${gcdata.participants.length} contacts into a VCF...\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        await fs.promises.writeFile(cont, vcard);
+        await sendInteractive(client, m, `╭─❏ 「 VCF」
+│ Import this VCF in a separate\n│ email account to avoid messing\n│ with your contacts...\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        await client.sendMessage(
+            m.chat,
+            {
+                document: fs.readFileSync(cont),
+                mimetype: 'text/vcard',
+                fileName: 'Group contacts.vcf',
+                caption: `╭─❏ 「 VCF」
+│ VCF for ${gcdata.subject}\n│ ${gcdata.participants.length} contacts\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            },
+            { ephemeralExpiration: 86400 }
+        );
+
+        await fs.promises.unlink(cont);
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        console.error(`VCF error: ${error.message}`);
+        await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Failed to generate VCF.\n│ Try again later.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

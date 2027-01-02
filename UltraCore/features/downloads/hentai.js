@@ -1,1 +1,90 @@
-(function(_0x2bc360,_0x35d4f3){const _0x576162=a0_0xa738,_0x197347=_0x2bc360();while(!![]){try{const _0x2f7027=parseInt(_0x576162(0xc2))/0x1+-parseInt(_0x576162(0xc4))/0x2*(-parseInt(_0x576162(0xc6))/0x3)+parseInt(_0x576162(0x9e))/0x4*(-parseInt(_0x576162(0xbb))/0x5)+-parseInt(_0x576162(0xac))/0x6+parseInt(_0x576162(0xb1))/0x7*(-parseInt(_0x576162(0xb8))/0x8)+parseInt(_0x576162(0xaa))/0x9+parseInt(_0x576162(0xc8))/0xa*(parseInt(_0x576162(0xc3))/0xb);if(_0x2f7027===_0x35d4f3)break;else _0x197347['push'](_0x197347['shift']());}catch(_0x17e02e){_0x197347['push'](_0x197347['shift']());}}}(a0_0x994d,0x387d5));import a0_0x9a3216 from'node-fetch';function a0_0xa738(_0x28abf9,_0x507bdc){_0x28abf9=_0x28abf9-0x9e;const _0x994d9e=a0_0x994d();let _0xa738c3=_0x994d9e[_0x28abf9];return _0xa738c3;}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x994d(){const _0x59d173=['https://api.privatezia.biz.id/api/anime/thehentai-search?query=','╭─❏\x20「\x20HENTAI\x20」\x0a│\x20','chat','status','24xmCJdI','Attempt\x20','No\x20title\x20available','65DztDCA','Hentai\x20fetch\x20error:','description','\x0a🖼️\x20*Image:*\x20','posts','length','🎨\x20Hentai\x20Content\x0a\x0a📌\x20*Title:*\x20','10877UsPxGt','1687367rgZsff','2SGHNsJ','imgSrc','338568eeVmkm','ms...','30FEcDrK','message','13636VpDoje','alt','sendMessage','No\x20results\x20found\x20for\x20your\x20query,\x20fam!\x20😢\x20Try\x20a\x20different\x20search\x20term.','catch','date','\x0a👀\x20*Views:*\x20','No\x20description\x20available','\x0a📝\x20*Description:*\x20','gallery','Yo,\x20drop\x20a\x20search\x20query,\x20fam!\x20🔍\x20Ex:\x20.hentai\x20hinata','Something\x20went\x20wrong.\x20Check\x20your\x20query\x20and\x20try\x20again!\x20😎','1532907bqftLP','request-timeout','1434840pTiITp','application/json','title','json','error','558621wDKRzG','data','reactKey'];a0_0x994d=function(){return _0x59d173;};return a0_0x994d();}export default async _0x5dce54=>{const _0x47f3ba=a0_0xa738,{client:_0x590e54,m:_0x324443,text:_0x1f921d,botname:_0x4aeca8}=_0x5dce54;await _0x590e54[_0x47f3ba(0xa0)](_0x324443[_0x47f3ba(0xb6)],{'react':{'text':'⌛','key':_0x324443['reactKey']}});const _0x18d902=_0x1c1915=>{const _0x54b424=_0x47f3ba;return _0x54b424(0xb5)+_0x1c1915+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';},_0x50f3a1=async(_0x3d775b,_0x36301a,_0x384727=0x3,_0x4d8409=0x3e8)=>{const _0x3f5215=_0x47f3ba;for(let _0x5030cd=0x1;_0x5030cd<=_0x384727;_0x5030cd++){try{const _0x5bdedf=await a0_0x9a3216(_0x3d775b,_0x36301a);if(!_0x5bdedf['ok'])throw new Error('API\x20failed\x20with\x20status\x20'+_0x5bdedf[_0x3f5215(0xb7)]);return _0x5bdedf;}catch(_0x528164){if(_0x5030cd===_0x384727||_0x528164['type']!==_0x3f5215(0xab))throw _0x528164;console['error'](_0x3f5215(0xb9)+_0x5030cd+'\x20failed:\x20'+_0x528164[_0x3f5215(0xc9)]+'.\x20Retrying\x20in\x20'+_0x4d8409+_0x3f5215(0xc7)),await new Promise(_0x2f21d3=>setTimeout(_0x2f21d3,_0x4d8409));}}};if(!_0x1f921d)return await _0x590e54['sendMessage'](_0x324443['chat'],{'react':{'text':'❌','key':_0x324443['reactKey']}})['catch'](()=>{}),sendInteractive(_0x590e54,_0x324443,_0x18d902(_0x47f3ba(0xa8)));await _0x590e54[_0x47f3ba(0xa0)](_0x324443['chat'],{'react':{'text':'⌛','key':_0x324443[_0x47f3ba(0xb3)]}});try{const _0xd4a5de=encodeURIComponent(_0x1f921d),_0x27b0f5=await _0x50f3a1(_0x47f3ba(0xb4)+_0xd4a5de,{'headers':{'Accept':_0x47f3ba(0xad)},'timeout':0x3a98}),_0x4e97b1=await _0x27b0f5[_0x47f3ba(0xaf)]();if(!_0x4e97b1||!_0x4e97b1['status']||!_0x4e97b1[_0x47f3ba(0xb2)]||!_0x4e97b1[_0x47f3ba(0xb2)][_0x47f3ba(0xbf)]||_0x4e97b1[_0x47f3ba(0xb2)][_0x47f3ba(0xbf)][_0x47f3ba(0xc0)]===0x0)return await _0x590e54[_0x47f3ba(0xa0)](_0x324443[_0x47f3ba(0xb6)],{'react':{'text':'❌','key':_0x324443['reactKey']}})[_0x47f3ba(0xa2)](()=>{}),sendInteractive(_0x590e54,_0x324443,_0x18d902(_0x47f3ba(0xa1)));const _0x279a4c=_0x4e97b1[_0x47f3ba(0xb2)][_0x47f3ba(0xbf)][0x0],_0x4a73d7=_0x279a4c['url'],_0x2463ff=_0x279a4c[_0x47f3ba(0xae)]||_0x47f3ba(0xba),_0x2c9d7d=_0x279a4c[_0x47f3ba(0xc5)]||null,_0x3b5ac5=_0x279a4c['views']||'Unknown',_0x1945f7=_0x279a4c[_0x47f3ba(0xa3)]||'Unknown',_0x11a16c=encodeURIComponent(_0x4a73d7),_0x3b9cdd=await _0x50f3a1('https://api.privatezia.biz.id/api/anime/thehentai-download?url='+_0x11a16c,{'headers':{'Accept':_0x47f3ba(0xad)},'timeout':0x3a98}),_0x40f178=await _0x3b9cdd[_0x47f3ba(0xaf)]();if(!_0x40f178||!_0x40f178[_0x47f3ba(0xb7)]||!_0x40f178['data']||!_0x40f178['data']['gallery']||_0x40f178['data'][_0x47f3ba(0xa7)]['length']===0x0)return await _0x590e54[_0x47f3ba(0xa0)](_0x324443[_0x47f3ba(0xb6)],{'react':{'text':'❌','key':_0x324443[_0x47f3ba(0xb3)]}})['catch'](()=>{}),sendInteractive(_0x590e54,_0x324443,_0x18d902('Couldn’t\x20fetch\x20the\x20gallery\x20for\x20this\x20content,\x20fam!\x20😢\x20Try\x20again\x20later.'));const _0x34fd3e=_0x40f178[_0x47f3ba(0xb2)][_0x47f3ba(0xa7)],_0x160030=_0x40f178['data'][_0x47f3ba(0xbd)]||_0x47f3ba(0xa5);for(const _0x5dfed0 of _0x34fd3e){await _0x590e54[_0x47f3ba(0xa0)](_0x324443[_0x47f3ba(0xb6)],{'image':{'url':_0x5dfed0[_0x47f3ba(0xc5)]},'caption':_0x18d902(_0x47f3ba(0xc1)+_0x2463ff+_0x47f3ba(0xa6)+_0x160030+_0x47f3ba(0xa4)+_0x3b5ac5+'\x0a📅\x20*Date:*\x20'+_0x1945f7+_0x47f3ba(0xbe)+_0x5dfed0[_0x47f3ba(0x9f)])});}}catch(_0x4040c7){await _0x590e54[_0x47f3ba(0xa0)](_0x324443[_0x47f3ba(0xb6)],{'react':{'text':'❌','key':_0x324443[_0x47f3ba(0xb3)]}})[_0x47f3ba(0xa2)](()=>{}),console[_0x47f3ba(0xb0)](_0x47f3ba(0xbc),_0x4040c7),sendInteractive(_0x590e54,_0x324443,_0x18d902(_0x47f3ba(0xa9)));}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    const { client, m, text, botname } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const formatStylishReply = (message) => {
+        return `╭─❏ 「 HENTAI 」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    const fetchWithRetry = async (url, options, retries = 3, delay = 1000) => {
+        for (let attempt = 1; attempt <= retries; attempt++) {
+            try {
+                const response = await fetch(url, options);
+                if (!response.ok) {
+                    throw new Error(`API failed with status ${response.status}`);
+                }
+                return response;
+            } catch (error) {
+                if (attempt === retries || error.type !== "request-timeout") {
+                    throw error;
+                }
+                console.error(`Attempt ${attempt} failed: ${error.message}. Retrying in ${delay}ms...`);
+                await new Promise(resolve => setTimeout(resolve, delay));
+            }
+        }
+    };
+
+    if (!text) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, formatStylishReply("Yo, drop a search query, fam! 🔍 Ex: .hentai hinata"));
+    }
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    try {
+        const encodedQuery = encodeURIComponent(text);
+        const searchResponse = await fetchWithRetry(
+            `https://api.privatezia.biz.id/api/anime/thehentai-search?query=${encodedQuery}`,
+            { headers: { Accept: "application/json" }, timeout: 15000 }
+        );
+
+        const searchData = await searchResponse.json();
+
+        if (!searchData || !searchData.status || !searchData.data || !searchData.data.posts || searchData.data.posts.length === 0) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, formatStylishReply("No results found for your query, fam! 😢 Try a different search term."));
+        }
+
+        const firstResult = searchData.data.posts[0];
+        const contentUrl = firstResult.url;
+        const title = firstResult.title || "No title available";
+        const thumbnail = firstResult.imgSrc || null;
+        const views = firstResult.views || "Unknown";
+        const date = firstResult.date || "Unknown";
+
+        const encodedContentUrl = encodeURIComponent(contentUrl);
+        const downloadResponse = await fetchWithRetry(
+            `https://api.privatezia.biz.id/api/anime/thehentai-download?url=${encodedContentUrl}`,
+            { headers: { Accept: "application/json" }, timeout: 15000 }
+        );
+
+        const downloadData = await downloadResponse.json();
+
+        if (!downloadData || !downloadData.status || !downloadData.data || !downloadData.data.gallery || downloadData.data.gallery.length === 0) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, formatStylishReply("Couldn’t fetch the gallery for this content, fam! 😢 Try again later."));
+        }
+
+        const gallery = downloadData.data.gallery;
+        const description = downloadData.data.description || "No description available";
+
+        for (const image of gallery) {
+            await client.sendMessage(
+                m.chat,
+                {
+                    image: { url: image.imgSrc },
+                    caption: formatStylishReply(
+                        `🎨 Hentai Content\n\n📌 *Title:* ${title}\n📝 *Description:* ${description}\n👀 *Views:* ${views}\n📅 *Date:* ${date}\n🖼️ *Image:* ${image.alt}`
+                    ) }
+            );
+        }
+
+    } catch (e) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        console.error("Hentai fetch error:", e);
+        sendInteractive(client, m, formatStylishReply('Something went wrong. Check your query and try again! 😎'));
+    }
+};

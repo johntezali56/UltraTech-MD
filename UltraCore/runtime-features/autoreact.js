@@ -1,1 +1,42 @@
-(function(_0x593638,_0x49e251){const _0x540108=a0_0x518b,_0xcc3c4=_0x593638();while(!![]){try{const _0x1a6e59=-parseInt(_0x540108(0x1d0))/0x1*(-parseInt(_0x540108(0x1dd))/0x2)+parseInt(_0x540108(0x1d2))/0x3+-parseInt(_0x540108(0x1da))/0x4*(parseInt(_0x540108(0x1c5))/0x5)+-parseInt(_0x540108(0x1de))/0x6*(parseInt(_0x540108(0x1e4))/0x7)+-parseInt(_0x540108(0x1c1))/0x8*(-parseInt(_0x540108(0x1be))/0x9)+-parseInt(_0x540108(0x1d6))/0xa+parseInt(_0x540108(0x1ba))/0xb;if(_0x1a6e59===_0x49e251)break;else _0xcc3c4['push'](_0xcc3c4['shift']());}catch(_0x355796){_0xcc3c4['push'](_0xcc3c4['shift']());}}}(a0_0x3c3e,0x530dc));import{getCachedSettingsSync}from'../libraries/settingsCache.js';function a0_0x518b(_0x17d56b,_0x1e1298){_0x17d56b=_0x17d56b-0x1ba;const _0x3c3ef0=a0_0x3c3e();let _0x518b95=_0x3c3ef0[_0x17d56b];return _0x518b95;}const EMOJIS=['❤️','🔥','😂','😮','😢','🙏','👍','🎉','😍','🤔','😎','💯','✨','🌟','👏','🥰','😅','😭','🤩','🫡','😁','🥳','😱','🤗','👀','💪','🙌','😴','🤣','😘','😉','🥺','😆','🤝','👌','🫶','😌','🤯','🥲','😜'];let _lastEmoji='';function normalizeMode(_0x38970b){const _0x3cf761=a0_0x518b;if(_0x38970b===!![]||_0x38970b===0x1)return _0x3cf761(0x1bc);if(typeof _0x38970b===_0x3cf761(0x1bf)){const _0x4750a6=_0x38970b[_0x3cf761(0x1d5)]()[_0x3cf761(0x1db)]();if(_0x4750a6==='true'||_0x4750a6==='1'||_0x4750a6==='on'||_0x4750a6==='all'||_0x4750a6==='everywhere')return _0x3cf761(0x1bc);if(_0x4750a6==='dm'||_0x4750a6===_0x3cf761(0x1e3)||_0x4750a6===_0x3cf761(0x1e5)||_0x4750a6==='pm')return'dm';if(_0x4750a6==='gc'||_0x4750a6===_0x3cf761(0x1d4)||_0x4750a6===_0x3cf761(0x1cc))return'gc';}return'off';}export default async(_0x5811f8,_0x9dfd50)=>{const _0x22b41d=a0_0x518b;try{if(!_0x9dfd50?.[_0x22b41d(0x1e1)]?.['id']||_0x9dfd50[_0x22b41d(0x1e1)]?.[_0x22b41d(0x1d9)])return;const _0x5098c1=_0x9dfd50[_0x22b41d(0x1e1)]?.[_0x22b41d(0x1c4)]||_0x9dfd50[_0x22b41d(0x1cf)]||'';if(_0x5098c1['includes']('@broadcast')||_0x5098c1['includes'](_0x22b41d(0x1df)))return;const _0x572852=getCachedSettingsSync(),_0xaf8e8d=String(_0x9dfd50[_0x22b41d(0x1cb)]||_0x9dfd50[_0x22b41d(0x1d1)]||'')[_0x22b41d(0x1db)](),_0x638d0=String(_0x572852?.[_0x22b41d(0x1ce)]||'.'),_0x34f91d=_0xaf8e8d['startsWith'](_0x638d0)?_0xaf8e8d[_0x22b41d(0x1c9)](_0x638d0[_0x22b41d(0x1bb)])['trim']():_0xaf8e8d,[_0x14ee3b,_0x341348]=_0x34f91d['toLowerCase']()['split']('\x20')[_0x22b41d(0x1d7)](Boolean)['slice'](0x0,0x2);if(_0x14ee3b==='autoreact'&&['off',_0x22b41d(0x1e0),_0x22b41d(0x1e2),'deactivate',_0x22b41d(0x1c8),'false','0','no','stop'][_0x22b41d(0x1d3)](_0x341348))return;const _0x3e13b2=normalizeMode(_0x572852?.[_0x22b41d(0x1d8)]);if(_0x3e13b2===_0x22b41d(0x1e6))return;const _0x52963d=_0x9dfd50[_0x22b41d(0x1c2)]===!![]||String(_0x9dfd50['chat']||'')[_0x22b41d(0x1ca)](_0x22b41d(0x1c0));if(_0x3e13b2==='dm'&&_0x52963d)return;if(_0x3e13b2==='gc'&&!_0x52963d)return;let _0x45d873=EMOJIS[Math[_0x22b41d(0x1cd)](Math[_0x22b41d(0x1e7)]()*EMOJIS['length'])];if(_0x45d873===_lastEmoji)_0x45d873=EMOJIS[(EMOJIS[_0x22b41d(0x1bd)](_0x45d873)+0x1)%EMOJIS[_0x22b41d(0x1bb)]];_lastEmoji=_0x45d873,await _0x5811f8[_0x22b41d(0x1dc)](_0x9dfd50[_0x22b41d(0x1cf)],{'react':{'text':_0x45d873,'key':_0x9dfd50[_0x22b41d(0x1e1)]}});}catch(_0xa244a){console[_0x22b41d(0x1c6)](_0x22b41d(0x1c7),_0xa244a?.[_0x22b41d(0x1c3)]||_0xa244a);}};function a0_0x3c3e(){const _0x462498=['72PJEphW','isGroup','message','remoteJid','80tSxaFu','log','❌\x20[AUTOREACT]:','deactivated','slice','endsWith','body','groups','floor','prefix','chat','4AAziPk','text','1270587cAeeaR','includes','group','toLowerCase','740720kzuOzm','filter','autoreact','fromMe','10084gozEHe','trim','sendMessage','50174nbBqTu','69378ezwuWc','@newsletter','disable','key','disabled','dms','406upqbxk','private','off','random','5663218PRTWne','length','all','indexOf','86535uyqzRZ','string','@g.us'];a0_0x3c3e=function(){return _0x462498;};return a0_0x3c3e();}
+import { getCachedSettingsSync } from '../libraries/settingsCache.js';
+
+const EMOJIS = ['❤️', '🔥', '😂', '😮', '😢', '🙏', '👍', '🎉', '😍', '🤔', '😎', '💯', '✨', '🌟', '👏', '🥰', '😅', '😭', '🤩', '🫡', '😁', '🥳', '😱', '🤗', '👀', '💪', '🙌', '😴', '🤣', '😘', '😉', '🥺', '😆', '🤝', '👌', '🫶', '😌', '🤯', '🥲', '😜'];
+
+let _lastEmoji = '';
+
+function normalizeMode(val) {
+    if (val === true || val === 1) return 'all';
+    if (typeof val === 'string') {
+        const v = val.toLowerCase().trim();
+        if (v === 'true' || v === '1' || v === 'on' || v === 'all' || v === 'everywhere') return 'all';
+        if (v === 'dm' || v === 'dms' || v === 'private' || v === 'pm') return 'dm';
+        if (v === 'gc' || v === 'group' || v === 'groups') return 'gc';
+    }
+    return 'off';
+}
+
+export default async (client, m) => {
+    try {
+        if (!m?.key?.id || m.key?.fromMe) return;
+        const remoteJid = m.key?.remoteJid || m.chat || '';
+        if (remoteJid.includes('@broadcast') || remoteJid.includes('@newsletter')) return;
+        const settings = getCachedSettingsSync();
+        const body = String(m.body || m.text || '').trim();
+        const prefix = String(settings?.prefix || '.');
+        const commandText = body.startsWith(prefix) ? body.slice(prefix.length).trim() : body;
+        const [commandName, commandArg] = commandText.toLowerCase().split(' ').filter(Boolean).slice(0, 2);
+        // Do not react to the command that disables autoreact itself.
+        if (commandName === 'autoreact' && ['off', 'disable', 'disabled', 'deactivate', 'deactivated', 'false', '0', 'no', 'stop'].includes(commandArg)) return;
+        const mode = normalizeMode(settings?.autoreact);
+        if (mode === 'off') return;
+        const isGroup = m.isGroup === true || String(m.chat || '').endsWith('@g.us');
+        if (mode === 'dm' && isGroup) return;
+        if (mode === 'gc' && !isGroup) return;
+        let emoji = EMOJIS[Math.floor(Math.random() * EMOJIS.length)];
+        if (emoji === _lastEmoji) emoji = EMOJIS[(EMOJIS.indexOf(emoji) + 1) % EMOJIS.length];
+        _lastEmoji = emoji;
+        await client.sendMessage(m.chat, { react: { text: emoji, key: m.key } });
+    } catch (e) {
+        console.log('❌ [AUTOREACT]:', e?.message || e);
+    }
+};

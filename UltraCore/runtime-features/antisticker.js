@@ -1,1 +1,104 @@
-const a0_0x2a340a=a0_0x258d;function a0_0x4d62(){const _0x29775f=['⚠️\x20@','sendMessage','\x20more\x20and\x20you\x27re\x20out.\x20😈','admin','ownerNumber','31135910cqgEJp','filter','@g.us','\x20sent\x20a\x20sticker.\x0aMake\x20me\x20admin\x20to\x20enforce\x20anti-sticker.\x20😤','phoneNumber','sender','add','\x20KICKED!\x0a│\x20Reason:\x20stickers\x20are\x20not\x20allowed\x20here.\x0a│\x20Stickers\x20are\x20banned\x20here!\x20😈','8849160HfwwVu','off','decodeJid','split','\x0a│\x20','lid','45860feOQgM','key','has','210ckIgib','participantAlt','delete','stickerMessage','\x20—\x20DONE.\x20😈','9068049kTDYgI','groupMetadata','participants','5253875tlPhdU','990062NSvVzH','chat','user','antisticker','participant','jid','some','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','superadmin','endsWith','🚨\x20@','groupParticipantsUpdate','message','49609stSFcR','2zxosky','remove','1168BgVqSU'];a0_0x4d62=function(){return _0x29775f;};return a0_0x4d62();}(function(_0xf373ed,_0x57f6cd){const _0x1f4b73=a0_0x258d,_0x4a2461=_0xf373ed();while(!![]){try{const _0x20ba3e=-parseInt(_0x1f4b73(0x127))/0x1*(-parseInt(_0x1f4b73(0x105))/0x2)+parseInt(_0x1f4b73(0x11e))/0x3*(-parseInt(_0x1f4b73(0x11b))/0x4)+-parseInt(_0x1f4b73(0x126))/0x5+-parseInt(_0x1f4b73(0x115))/0x6+-parseInt(_0x1f4b73(0x104))/0x7*(-parseInt(_0x1f4b73(0x107))/0x8)+-parseInt(_0x1f4b73(0x123))/0x9+parseInt(_0x1f4b73(0x10d))/0xa;if(_0x20ba3e===_0x57f6cd)break;else _0x4a2461['push'](_0x4a2461['shift']());}catch(_0x5eb140){_0x4a2461['push'](_0x4a2461['shift']());}}}(a0_0x4d62,0xc3f31));function a0_0x258d(_0x180004,_0xff6b8b){_0x180004=_0x180004-0xff;const _0x4d62dd=a0_0x4d62();let _0x258d3c=_0x4d62dd[_0x180004];return _0x258d3c;}import{config}from'../configuration/settings.js';import{getGroupSettings,addWarn,resetWarn,getWarnLimit}from'../database/config.js';import{resolveTargetJid}from'../libraries/lidResolver.js';const DEV_NUMBER=config[a0_0x2a340a(0x10c)],_num=_0x1f4f9e=>(_0x1f4f9e||'')['split']('@')[0x0][a0_0x2a340a(0x118)](':')[0x0]['replace'](/\D/g,''),_idSet=_0x37c0c9=>{const _0x5b84ba=a0_0x2a340a,_0x5aa0dd=new Set();for(const _0x44fe8a of[_0x37c0c9[_0x5b84ba(0x111)],_0x37c0c9['phone_number'],_0x37c0c9['pn'],_0x37c0c9['id'],_0x37c0c9[_0x5b84ba(0x12c)],_0x37c0c9['lid']]){const _0x200dad=_num(_0x44fe8a||'');if(_0x200dad)_0x5aa0dd[_0x5b84ba(0x113)](_0x200dad);}return _0x5aa0dd;},fmt=_0xac698a=>'╭─❏\x20「\x20ANTISTICKER\x20」\x0a│\x20'+_0xac698a+a0_0x2a340a(0x12e);export default async(_0x16994d,_0x1bccb2)=>{const _0x47b4e8=a0_0x2a340a;try{if(!_0x1bccb2||!_0x1bccb2[_0x47b4e8(0x128)]||!_0x1bccb2[_0x47b4e8(0x128)][_0x47b4e8(0x100)](_0x47b4e8(0x10f)))return;if(_0x1bccb2[_0x47b4e8(0x11c)]?.['fromMe'])return;if(_num(_0x1bccb2['sender'])===DEV_NUMBER)return;const _0x1898fa=_0x1bccb2[_0x47b4e8(0x103)]||{},_0x21e8fa=_0x1bccb2['mtype']===_0x47b4e8(0x121)||!!_0x1898fa[_0x47b4e8(0x121)];if(!_0x21e8fa)return;const _0x462d12=await getGroupSettings(_0x1bccb2['chat']),_0x2e1cd0=_0x462d12?.[_0x47b4e8(0x12a)]||_0x47b4e8(0x116);if(_0x2e1cd0===_0x47b4e8(0x116))return;const _0x27384c=await _0x16994d[_0x47b4e8(0x124)](_0x1bccb2[_0x47b4e8(0x128)]),_0x32a549=resolveTargetJid(_0x1bccb2[_0x47b4e8(0x112)],_0x27384c['participants'])||_0x1bccb2['sender'],_0x5ba3c3=_num(_0x32a549),_0x111c40=_0x16994d[_0x47b4e8(0x117)]?_0x16994d['decodeJid'](_0x16994d[_0x47b4e8(0x129)]['id']):_0x16994d[_0x47b4e8(0x129)]?.['id']||'',_0x515b94=_num(_0x111c40),_0x9b04f2=new Set([_0x5ba3c3,_num(_0x1bccb2['sender']),_num(_0x1bccb2[_0x47b4e8(0x11c)]?.['participant']),_num(_0x1bccb2['key']?.[_0x47b4e8(0x11f)])]['filter'](Boolean)),_0x4d6bed=new Set([_0x515b94,_num(_0x16994d[_0x47b4e8(0x129)]?.[_0x47b4e8(0x11a)])][_0x47b4e8(0x10e)](Boolean)),_0x38186c=_0x27384c['participants'][_0x47b4e8(0x12d)](_0x442bfe=>{const _0x160460=_0x47b4e8;if(_0x442bfe[_0x160460(0x10b)]!=='admin'&&_0x442bfe['admin']!==_0x160460(0xff))return![];const _0xc70b2f=_idSet(_0x442bfe);return[..._0x9b04f2]['some'](_0x4caf13=>_0xc70b2f[_0x160460(0x11d)](_0x4caf13));}),_0x1db213=_0x27384c[_0x47b4e8(0x125)]['some'](_0x56481=>{const _0x1cd0a9=_0x47b4e8;if(_0x56481[_0x1cd0a9(0x10b)]!==_0x1cd0a9(0x10b)&&_0x56481[_0x1cd0a9(0x10b)]!==_0x1cd0a9(0xff))return![];const _0x15601f=_idSet(_0x56481);return[..._0x4d6bed]['some'](_0x272021=>_0x15601f['has'](_0x272021));});if(_0x38186c)return;if(!_0x1db213)return _0x16994d['sendMessage'](_0x1bccb2['chat'],{'text':fmt('@'+_0x5ba3c3+_0x47b4e8(0x110)),'mentions':[_0x32a549]});const _0x12a1f8={'remoteJid':_0x1bccb2[_0x47b4e8(0x128)],'fromMe':![],'id':_0x1bccb2[_0x47b4e8(0x11c)]['id'],'participant':_0x1bccb2[_0x47b4e8(0x12b)]||_0x1bccb2[_0x47b4e8(0x112)]};try{await _0x16994d['sendMessage'](_0x1bccb2[_0x47b4e8(0x128)],{'delete':_0x12a1f8});}catch(_0x3dfff2){}if(_0x2e1cd0===_0x47b4e8(0x120)||_0x2e1cd0==='on')return _0x16994d[_0x47b4e8(0x109)](_0x1bccb2['chat'],{'text':fmt('🚫\x20@'+_0x5ba3c3+',\x20stickers\x20are\x20not\x20allowed\x20here.\x0a│\x20Sticker\x20deleted.'),'mentions':[_0x32a549]});if(_0x2e1cd0==='kick'){try{await _0x16994d[_0x47b4e8(0x102)](_0x1bccb2[_0x47b4e8(0x128)],[_0x32a549],_0x47b4e8(0x106));}catch(_0x122428){}return _0x16994d['sendMessage'](_0x1bccb2[_0x47b4e8(0x128)],{'text':fmt(_0x47b4e8(0x101)+_0x5ba3c3+_0x47b4e8(0x114)),'mentions':[_0x32a549]});}const _0xa4c50b=await getWarnLimit(_0x1bccb2[_0x47b4e8(0x128)]),_0x33b4db=await addWarn(_0x1bccb2[_0x47b4e8(0x128)],_0x5ba3c3),_0x1c86b9=_0xa4c50b-_0x33b4db;if(_0x33b4db>=_0xa4c50b){await resetWarn(_0x1bccb2[_0x47b4e8(0x128)],_0x5ba3c3);try{await _0x16994d[_0x47b4e8(0x102)](_0x1bccb2['chat'],[_0x32a549],'remove');}catch(_0xa50743){}return _0x16994d['sendMessage'](_0x1bccb2[_0x47b4e8(0x128)],{'text':fmt(_0x47b4e8(0x101)+_0x5ba3c3+'\x20KICKED!\x0a│\x20Reason:\x20stickers\x20are\x20not\x20allowed\x20here\x0a│\x20Warns:\x20'+_0x33b4db+'/'+_0xa4c50b+_0x47b4e8(0x122)),'mentions':[_0x32a549]});}return _0x16994d[_0x47b4e8(0x109)](_0x1bccb2['chat'],{'text':fmt(_0x47b4e8(0x108)+_0x5ba3c3+',\x20warned!\x0a│\x20Reason:\x20stickers\x20are\x20not\x20allowed\x20here\x0a│\x20Sticker\x20deleted.\x0a│\x20Warns:\x20'+_0x33b4db+'/'+_0xa4c50b+_0x47b4e8(0x119)+_0x1c86b9+_0x47b4e8(0x10a)),'mentions':[_0x32a549]});}catch(_0x15e466){}};
+import { config } from '../configuration/settings.js';
+import { getGroupSettings, addWarn, resetWarn, getWarnLimit } from '../database/config.js';
+import { resolveTargetJid } from '../libraries/lidResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+const _idSet = (p) => {
+    const ids = new Set();
+    for (const v of [p.phoneNumber, p.phone_number, p.pn, p.id, p.jid, p.lid]) {
+        const n = _num(v || '');
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+
+const fmt = (msg) => `╭─❏ 「 ANTISTICKER 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default async (client, m) => {
+    try {
+        if (!m || !m.chat || !m.chat.endsWith('@g.us')) return;
+        if (m.key?.fromMe) return;
+        if (_num(m.sender) === DEV_NUMBER) return;
+
+        const msg = m.message || {};
+        const isSticker = m.mtype === 'stickerMessage' || !!msg.stickerMessage;
+
+        if (!isSticker) return;
+
+        const gs = await getGroupSettings(m.chat);
+        const mode = gs?.antisticker || 'off';
+        if (mode === 'off') return;
+
+        const meta = await client.groupMetadata(m.chat);
+        const sender = resolveTargetJid(m.sender, meta.participants) || m.sender;
+
+        const sNum = _num(sender);
+        const botRaw = client.decodeJid ? client.decodeJid(client.user.id) : (client.user?.id || '');
+        const botNum = _num(botRaw);
+
+        const senderIds = new Set([sNum, _num(m.sender), _num(m.key?.participant), _num(m.key?.participantAlt)].filter(Boolean));
+        const botIds = new Set([botNum, _num(client.user?.lid)].filter(Boolean));
+        const isAdmin = meta.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...senderIds].some(n => ids.has(n));
+        });
+        const isBotAdmin = meta.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...botIds].some(n => ids.has(n));
+        });
+
+        if (isAdmin) return;
+        if (!isBotAdmin) {
+            return client.sendMessage(m.chat, {
+                text: fmt(`@${sNum} sent a sticker.\nMake me admin to enforce anti-sticker. 😤`),
+                mentions: [sender]
+            });
+        }
+
+        const deleteKey = {
+            remoteJid: m.chat,
+            fromMe: false,
+            id: m.key.id,
+            participant: m.participant || m.sender
+        };
+
+        try {
+            await client.sendMessage(m.chat, { delete: deleteKey });
+        } catch (delErr) {}
+
+        if (mode === 'delete' || mode === 'on') {
+            return client.sendMessage(m.chat, {
+                text: fmt(`🚫 @${sNum}, stickers are not allowed here.\n│ Sticker deleted.`),
+                mentions: [sender]
+            });
+        }
+
+        if (mode === 'kick') {
+            try { await client.groupParticipantsUpdate(m.chat, [sender], 'remove'); } catch (kErr) {}
+            return client.sendMessage(m.chat, {
+                text: fmt(`🚨 @${sNum} KICKED!\n│ Reason: stickers are not allowed here.\n│ Stickers are banned here! 😈`),
+                mentions: [sender]
+            });
+        }
+
+        const MAX_WARNS = await getWarnLimit(m.chat);
+        const count = await addWarn(m.chat, sNum);
+        const remaining = MAX_WARNS - count;
+
+        if (count >= MAX_WARNS) {
+            await resetWarn(m.chat, sNum);
+            try { await client.groupParticipantsUpdate(m.chat, [sender], 'remove'); } catch (kErr) {}
+            return client.sendMessage(m.chat, {
+                text: fmt(`🚨 @${sNum} KICKED!\n│ Reason: stickers are not allowed here\n│ Warns: ${count}/${MAX_WARNS} — DONE. 😈`),
+                mentions: [sender]
+            });
+        }
+        return client.sendMessage(m.chat, {
+            text: fmt(`⚠️ @${sNum}, warned!\n│ Reason: stickers are not allowed here\n│ Sticker deleted.\n│ Warns: ${count}/${MAX_WARNS}\n│ ${remaining} more and you're out. 😈`),
+            mentions: [sender]
+        });
+    } catch (e) {}
+};

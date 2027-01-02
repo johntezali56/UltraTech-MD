@@ -1,1 +1,111 @@
-const a0_0x24f034=a0_0x48ce;function a0_0x48ce(_0x2fc95a,_0x5e8cb2){_0x2fc95a=_0x2fc95a-0xc7;const _0x28833a=a0_0x2883();let _0x48cef3=_0x28833a[_0x2fc95a];return _0x48cef3;}(function(_0x2fcf57,_0x126b0d){const _0x30ab61=a0_0x48ce,_0x4af574=_0x2fcf57();while(!![]){try{const _0x6d87c0=-parseInt(_0x30ab61(0xe4))/0x1+-parseInt(_0x30ab61(0xe0))/0x2*(-parseInt(_0x30ab61(0xe8))/0x3)+parseInt(_0x30ab61(0xc8))/0x4+parseInt(_0x30ab61(0xd1))/0x5*(parseInt(_0x30ab61(0xea))/0x6)+-parseInt(_0x30ab61(0xd8))/0x7+-parseInt(_0x30ab61(0xcf))/0x8*(parseInt(_0x30ab61(0xd5))/0x9)+parseInt(_0x30ab61(0xd9))/0xa;if(_0x6d87c0===_0x126b0d)break;else _0x4af574['push'](_0x4af574['shift']());}catch(_0x3fa95f){_0x4af574['push'](_0x4af574['shift']());}}}(a0_0x2883,0xd144c));import a0_0x5a33fd from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{downloadContentFromMessage,downloadMediaMessage}from'@whiskeysockets/baileys';import a0_0x7224e2 from'jimp-legacy';const fmt=(_0x104498,_0x9c6f99)=>'╭─❏\x20「\x20'+_0x104498+a0_0x24f034(0xc7)+_0x9c6f99+a0_0x24f034(0xe3),streamToBuffer=async _0x4455d2=>{const _0x64aa62=a0_0x24f034,_0x32cc0e=[];for await(const _0x255847 of _0x4455d2)_0x32cc0e[_0x64aa62(0xcb)](_0x255847);return Buffer['concat'](_0x32cc0e);},grabImage=async(_0x5df000,_0x39b433)=>{const _0x37a58c=a0_0x24f034,_0x10c461=_0x39b433[_0x37a58c(0xd6)],_0x5046b3=_0x10c461&&(_0x10c461[_0x37a58c(0xcc)]==='imageMessage'||_0x10c461['msg']?.['mimetype']?.['startsWith']('image/'));if(_0x5046b3){if(typeof _0x10c461['download']===_0x37a58c(0xe1))try{const _0x4e9b8e=await _0x10c461['download']();if(_0x4e9b8e?.[_0x37a58c(0xd2)])return _0x4e9b8e;}catch{}const _0x25e96a=_0x10c461['fakeObj']||_0x10c461['message']||_0x10c461;try{const _0x491c7d=await downloadMediaMessage(_0x25e96a,_0x37a58c(0xdc),{},{'reuploadRequest':_0x5df000[_0x37a58c(0xd7)]});if(_0x491c7d?.['length'])return _0x491c7d;}catch{}try{const _0x3a5628=await streamToBuffer(await downloadContentFromMessage(_0x10c461[_0x37a58c(0xd4)]||_0x10c461,'image'));if(_0x3a5628?.[_0x37a58c(0xd2)])return _0x3a5628;}catch{}}if(_0x39b433[_0x37a58c(0xde)]?.['imageMessage']){try{const _0x188cd9=await downloadMediaMessage(_0x39b433,_0x37a58c(0xdc),{},{'reuploadRequest':_0x5df000['updateMediaMessage']});if(_0x188cd9?.[_0x37a58c(0xd2)])return _0x188cd9;}catch{}try{const _0x327465=await streamToBuffer(await downloadContentFromMessage(_0x39b433['message'][_0x37a58c(0xe9)],_0x37a58c(0xe7)));if(_0x327465?.[_0x37a58c(0xd2)])return _0x327465;}catch{}}return null;},buildFullImage=async _0x442a69=>{const _0x324a07=a0_0x24f034,_0xd9cdc9=await a0_0x7224e2['read'](_0x442a69);return _0xd9cdc9[_0x324a07(0xe2)](0x2d0,0x2d0),await _0xd9cdc9[_0x324a07(0xca)](a0_0x7224e2['MIME_JPEG']);},applyPicture=async(_0x2a6eb6,_0x54681c)=>{const _0x2ad517=a0_0x24f034;try{return await _0x2a6eb6[_0x2ad517(0xcd)]({'tag':'iq','attrs':{'to':_0x2ad517(0xdb),'type':'set','xmlns':'w:profile:picture'},'content':[{'tag':'picture','attrs':{'type':'image'},'content':_0x54681c}]}),!![];}catch{return await _0x2a6eb6['updateProfilePicture'](_0x2a6eb6['user']['id'],_0x54681c),!![];}};export default{'name':'fullpp','aliases':['pp',a0_0x24f034(0xda),a0_0x24f034(0xd0),'setbotpp',a0_0x24f034(0xce),'botpfp'],'description':'Update\x20the\x20bot\x27s\x20profile\x20picture\x20without\x20cropping','run':async _0x592391=>{await a0_0x5a33fd(_0x592391,async()=>{const _0x718bce=a0_0x48ce,{client:_0x5e9f70,m:_0xd69d72}=_0x592391;_0x5e9f70[_0x718bce(0xc9)](_0xd69d72[_0x718bce(0xe5)],{'react':{'text':'⌛','key':_0xd69d72['reactKey']}})[_0x718bce(0xd3)](()=>{});try{const _0x584555=await grabImage(_0x5e9f70,_0xd69d72);if(!_0x584555?.[_0x718bce(0xd2)])return _0x5e9f70[_0x718bce(0xc9)](_0xd69d72['chat'],{'react':{'text':'❌','key':_0xd69d72[_0x718bce(0xe6)]}})[_0x718bce(0xd3)](()=>{}),sendInteractive(_0x5e9f70,_0xd69d72,fmt('FULLPP',_0x718bce(0xdf)));const _0x12aefc=await buildFullImage(_0x584555);await applyPicture(_0x5e9f70,_0x12aefc),_0x5e9f70[_0x718bce(0xc9)](_0xd69d72[_0x718bce(0xe5)],{'react':{'text':'✅','key':_0xd69d72[_0x718bce(0xe6)]}})[_0x718bce(0xd3)](()=>{}),await sendInteractive(_0x5e9f70,_0xd69d72,fmt('FULLPP','Profile\x20picture\x20updated\x20—\x20full\x20image,\x20no\x20cropping.'));}catch(_0x569467){_0x5e9f70[_0x718bce(0xc9)](_0xd69d72[_0x718bce(0xe5)],{'react':{'text':'❌','key':_0xd69d72['reactKey']}})[_0x718bce(0xd3)](()=>{}),await sendInteractive(_0x5e9f70,_0xd69d72,fmt('FULLPP',_0x718bce(0xdd)+_0x569467[_0x718bce(0xde)]));}});}};function a0_0x2883(){const _0x51e9d7=['50zqusqv','length','catch','msg','57627MFzHck','quoted','updateMediaMessage','5560737aZdsKK','8956470vJTHFG','setpp','s.whatsapp.net','buffer','Failed:\x20','message','Reply\x20to\x20an\x20image\x20or\x20send\x20one\x20with\x20the\x20command.','777234fHLWXb','function','scaleToFit','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','39211gsFixP','chat','reactKey','image','6eDiSwE','imageMessage','222864JyWGOo','」\x0a│\x20','4450928UVpVzZ','sendMessage','getBufferAsync','push','mtype','query','profilepic','1832PanqJJ','setprofile'];a0_0x2883=function(){return _0x51e9d7;};return a0_0x2883();}
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { downloadContentFromMessage, downloadMediaMessage } from '@whiskeysockets/baileys';
+import Jimp from 'jimp-legacy';
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const streamToBuffer = async (stream) => {
+    const chunks = [];
+    for await (const chunk of stream) chunks.push(chunk);
+    return Buffer.concat(chunks);
+};
+
+const grabImage = async (client, m) => {
+    const quoted = m.quoted;
+    const isQuotedImage = quoted && (quoted.mtype === 'imageMessage' || quoted.msg?.mimetype?.startsWith('image/'));
+
+    if (isQuotedImage) {
+        if (typeof quoted.download === 'function') {
+            try {
+                const buf = await quoted.download();
+                if (buf?.length) return buf;
+            } catch {}
+        }
+        const target = quoted.fakeObj || quoted.message || quoted;
+        try {
+            const buf = await downloadMediaMessage(target, 'buffer', {}, {
+                reuploadRequest: client.updateMediaMessage
+            });
+            if (buf?.length) return buf;
+        } catch {}
+        try {
+            const buf = await streamToBuffer(await downloadContentFromMessage(quoted.msg || quoted, 'image'));
+            if (buf?.length) return buf;
+        } catch {}
+    }
+
+    if (m.message?.imageMessage) {
+        try {
+            const buf = await downloadMediaMessage(m, 'buffer', {}, {
+                reuploadRequest: client.updateMediaMessage
+            });
+            if (buf?.length) return buf;
+        } catch {}
+        try {
+            const buf = await streamToBuffer(await downloadContentFromMessage(m.message.imageMessage, 'image'));
+            if (buf?.length) return buf;
+        } catch {}
+    }
+
+    return null;
+};
+
+const buildFullImage = async (buffer) => {
+    const image = await Jimp.read(buffer);
+    image.scaleToFit(720, 720);
+    return await image.getBufferAsync(Jimp.MIME_JPEG);
+};
+
+const applyPicture = async (client, imageBuffer) => {
+    try {
+        await client.query({
+            tag: 'iq',
+            attrs: {
+                to: 's.whatsapp.net',
+                type: 'set',
+                xmlns: 'w:profile:picture'
+            },
+            content: [
+                {
+                    tag: 'picture',
+                    attrs: { type: 'image' },
+                    content: imageBuffer
+                }
+            ]
+        });
+        return true;
+    } catch {
+        await client.updateProfilePicture(client.user.id, imageBuffer);
+        return true;
+    }
+};
+
+export default {
+    name: 'fullpp',
+    aliases: ['pp', 'setpp', 'setprofile', 'setbotpp', 'profilepic', 'botpfp'],
+    description: "Update the bot's profile picture without cropping",
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m } = context;
+            client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+            try {
+                const raw = await grabImage(client, m);
+                if (!raw?.length) {
+                    client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt('FULLPP', 'Reply to an image or send one with the command.'));
+                }
+
+                const imageBuffer = await buildFullImage(raw);
+                await applyPicture(client, imageBuffer);
+
+                client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                await sendInteractive(client, m, fmt('FULLPP', 'Profile picture updated — full image, no cropping.'));
+            } catch (error) {
+                client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                await sendInteractive(client, m, fmt('FULLPP', `Failed: ${error.message}`));
+            }
+        });
+    }
+};

@@ -1,1 +1,89 @@
-const a0_0x583385=a0_0x2d2b;function a0_0x2d2b(_0x132f88,_0x5cb030){_0x132f88=_0x132f88-0x1d2;const _0xb78551=a0_0xb785();let _0x2d2b40=_0xb78551[_0x132f88];return _0x2d2b40;}(function(_0x594c5d,_0x3d7ad3){const _0x44dac9=a0_0x2d2b,_0x30ccb4=_0x594c5d();while(!![]){try{const _0x4c81c3=parseInt(_0x44dac9(0x1d6))/0x1*(-parseInt(_0x44dac9(0x1d9))/0x2)+-parseInt(_0x44dac9(0x1e4))/0x3+parseInt(_0x44dac9(0x1fa))/0x4+parseInt(_0x44dac9(0x1fc))/0x5*(parseInt(_0x44dac9(0x1f0))/0x6)+-parseInt(_0x44dac9(0x1dc))/0x7*(parseInt(_0x44dac9(0x1f1))/0x8)+-parseInt(_0x44dac9(0x1d5))/0x9*(-parseInt(_0x44dac9(0x1f7))/0xa)+parseInt(_0x44dac9(0x1db))/0xb;if(_0x4c81c3===_0x3d7ad3)break;else _0x30ccb4['push'](_0x30ccb4['shift']());}catch(_0x566a57){_0x30ccb4['push'](_0x30ccb4['shift']());}}}(a0_0xb785,0x94123));function a0_0xb785(){const _0x1e592b=['catbox','catboxupload','566856VYwipu','Reply\x20to\x20a\x20media\x20message\x20to\x20upload\x20it\x20to\x20Catbox.','22535rjXUup','UltraTechMD/1.0','POST','ultratech_','Upload\x20failed:\x20','fileupload','✅\x20Upload\x20complete!\x0a│\x20\x0a│\x20🔗\x20URL:\x20','Uploading\x20','mimetype','replace','266985CYhziB','27317uumflu','0\x20B','now','82llWAyI','catch','30737113IHtcmR','1127VNsUaI','Catbox\x20error:\x20','bin','log','append','download','startsWith','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2256249TgLWdZ','╭─❏\x20「\x20CATBOX」\x0a│\x20','quoted','chat','length','jpg','floor','toFixed','reactKey','sendMessage','Permanent\x20link\x20—\x20never\x20expires!','https://catbox.moe/user/api.php','120wYhJgI','33104trhcHD','text','reqtype','https://files.catbox.moe/','trim','Upload\x20media\x20to\x20catbox.moe\x20and\x20get\x20a\x20permanent\x20link','40OYFVQm'];a0_0xb785=function(){return _0x1e592b;};return a0_0xb785();}import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x53eba1=>a0_0x583385(0x1e5)+_0x53eba1+a0_0x583385(0x1e3);function fmtSize(_0x45783d){const _0x3aa760=a0_0x583385;if(!_0x45783d)return _0x3aa760(0x1d7);const _0x13e1ef=['B','KB','MB','GB'],_0x2e839b=Math[_0x3aa760(0x1ea)](Math['log'](_0x45783d)/Math[_0x3aa760(0x1df)](0x400));return(_0x45783d/Math['pow'](0x400,_0x2e839b))[_0x3aa760(0x1eb)](0x2)+'\x20'+_0x13e1ef[_0x2e839b];}export default{'name':a0_0x583385(0x1f8),'aliases':['cb',a0_0x583385(0x1f9),'uploadcatbox','catboxmoe','cbupload'],'description':a0_0x583385(0x1f6),'run':async _0x36eddd=>{const _0x5ba1e3=a0_0x583385,{client:_0x36929b,m:_0x7bf199}=_0x36eddd;await _0x36929b[_0x5ba1e3(0x1ed)](_0x7bf199['chat'],{'react':{'text':'⌛','key':_0x7bf199[_0x5ba1e3(0x1ec)]}});try{const _0x1753de=_0x7bf199[_0x5ba1e3(0x1e6)]?_0x7bf199['quoted']:_0x7bf199;if(!_0x1753de['mimetype'])return await _0x36929b[_0x5ba1e3(0x1ed)](_0x7bf199[_0x5ba1e3(0x1e7)],{'react':{'text':'❌','key':_0x7bf199['reactKey']}})['catch'](()=>{}),sendInteractive(_0x36929b,_0x7bf199,fmt(_0x5ba1e3(0x1fb)));const _0x53e54b=await _0x1753de[_0x5ba1e3(0x1e1)](),_0x2705de=_0x1753de[_0x5ba1e3(0x1d3)]||'application/octet-stream',_0x3da802=_0x2705de['split']('/')[0x1]?.['split'](';')[0x0]?.[_0x5ba1e3(0x1d4)]('jpeg',_0x5ba1e3(0x1e9))||_0x5ba1e3(0x1de),_0x30acdd=_0x5ba1e3(0x1ff)+Date[_0x5ba1e3(0x1d8)]()+'.'+_0x3da802,_0x13c604=fmtSize(_0x53e54b[_0x5ba1e3(0x1e8)]);await sendInteractive(_0x36929b,_0x7bf199,fmt(_0x5ba1e3(0x1d2)+_0x30acdd+'\x20('+_0x13c604+')\x20to\x20Catbox...'));let _0x30a187=null,_0x5aaa79=!![];try{const _0x3c06f5=new FormData();_0x3c06f5['append'](_0x5ba1e3(0x1f3),'fileupload'),_0x3c06f5[_0x5ba1e3(0x1e0)]('fileToUpload',new Blob([_0x53e54b],{'type':_0x2705de}),_0x30acdd);const _0x556189=await fetch(_0x5ba1e3(0x1ef),{'method':_0x5ba1e3(0x1fe),'body':_0x3c06f5,'headers':{'User-Agent':_0x5ba1e3(0x1fd)}}),_0x321dd3=(await _0x556189['text']())['trim']();if(_0x321dd3[_0x5ba1e3(0x1e2)](_0x5ba1e3(0x1f4)))_0x30a187=_0x321dd3;else throw new Error(_0x5ba1e3(0x1dd)+_0x321dd3);}catch(_0x420e67){try{const _0x59f1ad=new FormData();_0x59f1ad[_0x5ba1e3(0x1e0)]('reqtype',_0x5ba1e3(0x201)),_0x59f1ad[_0x5ba1e3(0x1e0)]('time','72h'),_0x59f1ad[_0x5ba1e3(0x1e0)]('fileToUpload',new Blob([_0x53e54b],{'type':_0x2705de}),_0x30acdd);const _0x1f44ff=await fetch('https://litterbox.catbox.moe/resources/internals/api.php',{'method':_0x5ba1e3(0x1fe),'body':_0x59f1ad,'headers':{'User-Agent':_0x5ba1e3(0x1fd)}}),_0x20d354=(await _0x1f44ff[_0x5ba1e3(0x1f2)]())[_0x5ba1e3(0x1f5)]();if(_0x20d354['startsWith']('https://litter.catbox.moe/'))_0x30a187=_0x20d354,_0x5aaa79=![];else throw new Error('Litterbox\x20error:\x20'+_0x20d354);}catch(_0x5b80fa){throw _0x420e67;}}await _0x36929b['sendMessage'](_0x7bf199[_0x5ba1e3(0x1e7)],{'text':fmt(_0x5ba1e3(0x202)+_0x30a187+'\x0a│\x20💾\x20Size:\x20'+_0x13c604+'\x0a│\x20\x0a│\x20'+(_0x5aaa79?_0x5ba1e3(0x1ee):'Temporary\x20link\x20—\x20expires\x20in\x2072\x20hours\x20(Catbox\x20blocked\x20this\x20upload,\x20used\x20fallback\x20host).'))},{'quoted':_0x7bf199}),await _0x36929b[_0x5ba1e3(0x1ed)](_0x7bf199['chat'],{'react':{'text':'✅','key':_0x7bf199[_0x5ba1e3(0x1ec)]}});}catch(_0x345242){await _0x36929b[_0x5ba1e3(0x1ed)](_0x7bf199[_0x5ba1e3(0x1e7)],{'react':{'text':'❌','key':_0x7bf199[_0x5ba1e3(0x1ec)]}})[_0x5ba1e3(0x1da)](()=>{}),await sendInteractive(_0x36929b,_0x7bf199,fmt(_0x5ba1e3(0x200)+(_0x345242['message']||_0x345242)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 CATBOX」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+function fmtSize(bytes) {
+    if (!bytes) return '0 B';
+    const s = ['B','KB','MB','GB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(1024));
+    return `${(bytes / Math.pow(1024, i)).toFixed(2)} ${s[i]}`;
+}
+
+export default {
+    name: 'catbox',
+    aliases: ['cb', 'catboxupload', 'uploadcatbox', 'catboxmoe', 'cbupload'],
+    description: 'Upload media to catbox.moe and get a permanent link',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const q = m.quoted ? m.quoted : m;
+            if (!q.mimetype) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Reply to a media message to upload it to Catbox.'));
+            }
+
+            const buff = await q.download();
+            const mime = q.mimetype || 'application/octet-stream';
+            const ext = mime.split('/')[1]?.split(';')[0]?.replace('jpeg','jpg') || 'bin';
+            const filename = `ultratech_${Date.now()}.${ext}`;
+            const size = fmtSize(buff.length);
+
+            await sendInteractive(client, m, fmt(`Uploading ${filename} (${size}) to Catbox...`));
+
+            let url = null;
+            let permanent = true;
+
+            try {
+                const form = new FormData();
+                form.append('reqtype', 'fileupload');
+                form.append('fileToUpload', new Blob([buff], { type: mime }), filename);
+
+                const res = await fetch('https://catbox.moe/user/api.php', {
+                    method: 'POST',
+                    body: form,
+                    headers: { 'User-Agent': 'UltraTechMD/1.0' }
+                });
+
+                const text = (await res.text()).trim();
+                if (text.startsWith('https://files.catbox.moe/')) {
+                    url = text;
+                } else {
+                    throw new Error(`Catbox error: ${text}`);
+                }
+            } catch (primaryErr) {
+                try {
+                    const fallbackForm = new FormData();
+                    fallbackForm.append('reqtype', 'fileupload');
+                    fallbackForm.append('time', '72h');
+                    fallbackForm.append('fileToUpload', new Blob([buff], { type: mime }), filename);
+
+                    const fallbackRes = await fetch('https://litterbox.catbox.moe/resources/internals/api.php', {
+                        method: 'POST',
+                        body: fallbackForm,
+                        headers: { 'User-Agent': 'UltraTechMD/1.0' }
+                    });
+
+                    const fallbackText = (await fallbackRes.text()).trim();
+                    if (fallbackText.startsWith('https://litter.catbox.moe/')) {
+                        url = fallbackText;
+                        permanent = false;
+                    } else {
+                        throw new Error(`Litterbox error: ${fallbackText}`);
+                    }
+                } catch (fallbackErr) {
+                    throw primaryErr;
+                }
+            }
+
+            await client.sendMessage(m.chat, {
+                text: fmt(`✅ Upload complete!\n│ \n│ 🔗 URL: ${url}\n│ 💾 Size: ${size}\n│ \n│ ${permanent ? 'Permanent link — never expires!' : 'Temporary link — expires in 72 hours (Catbox blocked this upload, used fallback host).'}`)
+            }, { quoted: m });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch (err) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt(`Upload failed: ${err.message || err}`));
+        }
+    }
+};

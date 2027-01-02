@@ -1,1 +1,22 @@
-const a0_0x5124c3=a0_0x3c58;function a0_0x2290(){const _0x40f622=['209fSCTGW','997220TwgQGR','5VvsnpG','Ping','ping','chat','706554sTzmjw','171907hTqTnN','360876NlbNES','38570XpgUBH','menu','1367946mvgdDN','Alive','Open\x20the\x20main\x20menu','8ofOPit','4gLCXlC','1140kNzCzt','Open\x20List','14jYpuIX','sendMessage','Bot\x20Commands','29042pOgMgO','Confirm\x20bot\x20is\x20running','Send\x20a\x20single\x20select\x20list\x20(iOS\x20and\x20Android)'];a0_0x2290=function(){return _0x40f622;};return a0_0x2290();}(function(_0x438532,_0x8847cc){const _0x397db4=a0_0x3c58,_0x388636=_0x438532();while(!![]){try{const _0x4f490d=parseInt(_0x397db4(0x15d))/0x1*(parseInt(_0x397db4(0x14d))/0x2)+-parseInt(_0x397db4(0x15c))/0x3+parseInt(_0x397db4(0x157))/0x4*(-parseInt(_0x397db4(0x158))/0x5)+parseInt(_0x397db4(0x15e))/0x6*(-parseInt(_0x397db4(0x150))/0x7)+-parseInt(_0x397db4(0x164))/0x8*(-parseInt(_0x397db4(0x161))/0x9)+parseInt(_0x397db4(0x15f))/0xa*(parseInt(_0x397db4(0x156))/0xb)+parseInt(_0x397db4(0x14e))/0xc*(parseInt(_0x397db4(0x153))/0xd);if(_0x4f490d===_0x8847cc)break;else _0x388636['push'](_0x388636['shift']());}catch(_0x2d5309){_0x388636['push'](_0x388636['shift']());}}}(a0_0x2290,0x2b04e));function a0_0x3c58(_0x3622be,_0xf0efe2){_0x3622be=_0x3622be-0x14d;const _0x22903a=a0_0x2290();let _0x3c5840=_0x22903a[_0x3622be];return _0x3c5840;}export default{'name':'testbutton','aliases':['tb'],'description':a0_0x5124c3(0x155),'run':async _0x85493d=>{const _0x218864=a0_0x5124c3,{client:_0x8b263c,m:_0x3e04c6,prefix:_0x37e6f3}=_0x85493d;await _0x8b263c[_0x218864(0x151)](_0x3e04c6[_0x218864(0x15b)],{'text':'Pick\x20a\x20command\x20to\x20run:','footer':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','buttonText':_0x218864(0x14f),'sections':[{'title':_0x218864(0x152),'rows':[{'title':_0x218864(0x159),'description':'Check\x20bot\x20response\x20time','rowId':_0x37e6f3+_0x218864(0x15a)},{'title':_0x218864(0x162),'description':_0x218864(0x154),'rowId':_0x37e6f3+'alive'},{'title':'Menu','description':_0x218864(0x163),'rowId':_0x37e6f3+_0x218864(0x160)}]}]});}};
+export default {
+    name: 'testbutton',
+    aliases: ['tb'],
+    description: 'Send a single select list (iOS and Android)',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+
+        await client.sendMessage(m.chat, {
+            text: 'Pick a command to run:',
+            footer: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',
+            buttonText: 'Open List',
+            sections: [{
+                title: 'Bot Commands',
+                rows: [
+                    { title: 'Ping', description: 'Check bot response time', rowId: `${prefix}ping` },
+                    { title: 'Alive', description: 'Confirm bot is running', rowId: `${prefix}alive` },
+                    { title: 'Menu', description: 'Open the main menu', rowId: `${prefix}menu` }
+                ]
+            }]
+        });
+    }
+};

@@ -1,1 +1,54 @@
-const a0_0x477172=a0_0x40a8;function a0_0x40a8(_0x33023b,_0x396c23){_0x33023b=_0x33023b-0xa4;const _0x2e8740=a0_0x2e87();let _0x40a859=_0x2e8740[_0x33023b];return _0x40a859;}(function(_0x33ff75,_0xed592b){const _0x25268a=a0_0x40a8,_0x262aae=_0x33ff75();while(!![]){try{const _0x540c43=-parseInt(_0x25268a(0xaa))/0x1+parseInt(_0x25268a(0xa7))/0x2*(-parseInt(_0x25268a(0xb2))/0x3)+-parseInt(_0x25268a(0xb1))/0x4+parseInt(_0x25268a(0xc3))/0x5+-parseInt(_0x25268a(0xa6))/0x6*(parseInt(_0x25268a(0xc2))/0x7)+-parseInt(_0x25268a(0xbc))/0x8*(-parseInt(_0x25268a(0xb8))/0x9)+parseInt(_0x25268a(0xb0))/0xa;if(_0x540c43===_0xed592b)break;else _0x262aae['push'](_0x262aae['shift']());}catch(_0x355202){_0x262aae['push'](_0x262aae['shift']());}}}(a0_0x2e87,0xa168b));import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2e87(){const _0x23f66f=['Message','text','encode64','736DTUVpp','key','length','toString','cta_copy','chat','2044ANtuJP','332815BvGHre','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','conversation','tobase64','slice','Encodes\x20text\x20to\x20Base64.\x20Reply\x20to\x20text\x20or\x20provide\x20it\x20after\x20the\x20command.','7008wVMepR','88jckUSr','body','sendMessage','71444XAetyj','quoted','trim','...','stringify','📋\x20Copy\x20Encoded','6908420slFgpQ','511640SOJzAr','18294ZcuUor','fromObject','base64','reactKey','extendedTextMessage','from','69696xQfeUy'];a0_0x2e87=function(){return _0x23f66f;};return a0_0x2e87();}export default{'name':'base64','aliases':[a0_0x477172(0xc6),'b64encode',a0_0x477172(0xbb)],'description':a0_0x477172(0xa5),'run':async _0x4f2b06=>{const _0x5ab126=a0_0x477172,{client:_0xe25b34,m:_0x2083bc,text:_0x3102de}=_0x4f2b06;await _0xe25b34[_0x5ab126(0xa9)](_0x2083bc['chat'],{'react':{'text':'⌛','key':_0x2083bc[_0x5ab126(0xb5)]}});let _0x283b2a=(_0x3102de||'')[_0x5ab126(0xac)]();!_0x283b2a&&_0x2083bc[_0x5ab126(0xab)]&&(_0x283b2a=(_0x2083bc[_0x5ab126(0xab)]['text']||_0x2083bc['quoted'][_0x5ab126(0xa8)]||_0x2083bc[_0x5ab126(0xab)]['message']?.[_0x5ab126(0xc5)]||_0x2083bc[_0x5ab126(0xab)]['message']?.[_0x5ab126(0xb6)]?.[_0x5ab126(0xba)]||'')['trim']());if(!_0x283b2a)return await _0xe25b34[_0x5ab126(0xa9)](_0x2083bc[_0x5ab126(0xc1)],{'react':{'text':'❌','key':_0x2083bc['reactKey']}}),sendInteractive(_0xe25b34,_0x2083bc,'╭─❏\x20「\x20Bᴀsᴇ64\x20Eɴᴄᴏᴅᴇ」\x0a│\x20You\x20gave\x20me\x20nothing.\x20Brilliant.\x0a│\x20Usage:\x20.base64\x20Hello\x20World\x0a│\x20\x20\x20\x20\x20\x20\x20\x20.tobase64\x20[reply\x20to\x20text]\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x54536d=Buffer[_0x5ab126(0xb7)](_0x283b2a,'utf8')[_0x5ab126(0xbf)](_0x5ab126(0xb4));await _0xe25b34['sendMessage'](_0x2083bc['chat'],{'react':{'text':'✅','key':_0x2083bc[_0x5ab126(0xb5)]}});const _0x435300='╭─❏\x20「\x20Bᴀsᴇ64\x20Eɴᴄᴏᴅᴇ」\x0a│\x20📥\x20Input:\x0a│\x20'+_0x283b2a[_0x5ab126(0xa4)](0x0,0x50)+(_0x283b2a[_0x5ab126(0xbe)]>0x50?_0x5ab126(0xad):'')+'\x0a│\x20\x0a│\x20📤\x20Encoded:\x0a│\x20\x0a'+_0x54536d+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';try{const _0x57aafa=await generateWAMessageFromContent(_0x2083bc[_0x5ab126(0xc1)],proto[_0x5ab126(0xb9)][_0x5ab126(0xb3)]({'interactiveMessage':{'body':{'text':_0x435300},'footer':{'text':_0x5ab126(0xc4)},'nativeFlowMessage':{'buttons':[{'name':_0x5ab126(0xc0),'buttonParamsJson':JSON[_0x5ab126(0xae)]({'display_text':_0x5ab126(0xaf),'copy_code':_0x54536d})}],'messageParamsJson':''}}}),{'userJid':_0xe25b34['user']['id']});await _0xe25b34[_0x5ab126(0xa9)](_0x2083bc['chat'],{'react':{'text':'✅','key':_0x2083bc[_0x5ab126(0xb5)]}}),await _0xe25b34['relayMessage'](_0x2083bc['chat'],_0x57aafa['message'],{'messageId':_0x57aafa[_0x5ab126(0xbd)]['id']});}catch{await sendInteractive(_0xe25b34,_0x2083bc,_0x435300);}}};
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'base64',
+    aliases: ['tobase64', 'b64encode', 'encode64'],
+    description: 'Encodes text to Base64. Reply to text or provide it after the command.',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let input = (text || '').trim();
+        if (!input && m.quoted) {
+            input = (
+                m.quoted.text || m.quoted.body ||
+                m.quoted.message?.conversation ||
+                m.quoted.message?.extendedTextMessage?.text || ''
+            ).trim();
+        }
+
+        if (!input) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Bᴀsᴇ64 Eɴᴄᴏᴅᴇ」
+│ You gave me nothing. Brilliant.\n│ Usage: .base64 Hello World\n│        .tobase64 [reply to text]\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const encoded = Buffer.from(input, 'utf8').toString('base64');
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        const resultText = `╭─❏ 「 Bᴀsᴇ64 Eɴᴄᴏᴅᴇ」
+│ 📥 Input:\n│ ${input.slice(0, 80)}${input.length > 80 ? '...' : ''}\n│ \n│ 📤 Encoded:\n│ \n${encoded}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            const msg = await generateWAMessageFromContent(m.chat, proto.Message.fromObject({
+                interactiveMessage: {
+                    body: { text: resultText },
+                    footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                    nativeFlowMessage: {
+                        buttons: [{
+                            name: 'cta_copy',
+                            buttonParamsJson: JSON.stringify({ display_text: '📋 Copy Encoded', copy_code: encoded })
+                        }],
+                        messageParamsJson: ''
+                    }
+                }
+            }), { userJid: client.user.id });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+        } catch {
+            await sendInteractive(client, m, resultText);
+        }
+    }
+};

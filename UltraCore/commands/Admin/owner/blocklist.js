@@ -1,1 +1,9 @@
-const a0_0x572e2e=a0_0x2cc2;(function(_0x1dd66,_0x11d1f5){const _0x1c21fc=a0_0x2cc2,_0x2ca9b3=_0x1dd66();while(!![]){try{const _0x543b9e=-parseInt(_0x1c21fc(0x136))/0x1*(-parseInt(_0x1c21fc(0x13a))/0x2)+-parseInt(_0x1c21fc(0x134))/0x3+-parseInt(_0x1c21fc(0x137))/0x4*(-parseInt(_0x1c21fc(0x132))/0x5)+parseInt(_0x1c21fc(0x13b))/0x6+-parseInt(_0x1c21fc(0x139))/0x7+-parseInt(_0x1c21fc(0x138))/0x8*(-parseInt(_0x1c21fc(0x135))/0x9)+-parseInt(_0x1c21fc(0x13c))/0xa;if(_0x543b9e===_0x11d1f5)break;else _0x2ca9b3['push'](_0x2ca9b3['shift']());}catch(_0xf7d053){_0x2ca9b3['push'](_0x2ca9b3['shift']());}}}(a0_0x499d,0x5e69f));import*as a0_0x40eb66 from'../../../features/owner/blocklist.js';const sourcePlugin=a0_0x40eb66[a0_0x572e2e(0x133)]??a0_0x40eb66,legacyCategory='Owner\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x45c374=>_0x45c374&&typeof _0x45c374==='object'?{..._0x45c374,'__legacyCategory':legacyCategory}:_0x45c374):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x499d(){const _0x2f14f0=['2043CmuUOV','54451HMUtyJ','188gvLeYc','12984VMOXUQ','706762DCcbyV','6yehDRm','3643386bTjJqu','5487220OmZubB','3305OxfHiM','default','400995tfwsyF'];a0_0x499d=function(){return _0x2f14f0;};return a0_0x499d();}function a0_0x2cc2(_0x38b827,_0x4cdbe6){_0x38b827=_0x38b827-0x132;const _0x499d5a=a0_0x499d();let _0x2cc228=_0x499d5a[_0x38b827];return _0x2cc228;}export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/blocklist.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

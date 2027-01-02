@@ -1,1 +1,9 @@
-const a0_0x4a7427=a0_0x51cc;(function(_0x32af5d,_0x2c3010){const _0x17a03d=a0_0x51cc,_0x21c277=_0x32af5d();while(!![]){try{const _0x4553e1=-parseInt(_0x17a03d(0xc3))/0x1+parseInt(_0x17a03d(0xc0))/0x2+parseInt(_0x17a03d(0xc7))/0x3+-parseInt(_0x17a03d(0xc6))/0x4*(-parseInt(_0x17a03d(0xbf))/0x5)+parseInt(_0x17a03d(0xc9))/0x6+-parseInt(_0x17a03d(0xbe))/0x7*(parseInt(_0x17a03d(0xc5))/0x8)+-parseInt(_0x17a03d(0xc2))/0x9*(-parseInt(_0x17a03d(0xcb))/0xa);if(_0x4553e1===_0x2c3010)break;else _0x21c277['push'](_0x21c277['shift']());}catch(_0x5e164c){_0x21c277['push'](_0x21c277['shift']());}}}(a0_0x3b5d,0xf112f));import*as a0_0x5f7c96 from'../../features/ai/blackbox.js';const sourcePlugin=a0_0x5f7c96[a0_0x4a7427(0xc1)]??a0_0x5f7c96,legacyCategory=a0_0x4a7427(0xca),wrappedPlugin=Array[a0_0x4a7427(0xc8)](sourcePlugin)?sourcePlugin[a0_0x4a7427(0xc4)](_0x5439b0=>_0x5439b0&&typeof _0x5439b0==='object'?{..._0x5439b0,'__legacyCategory':legacyCategory}:_0x5439b0):sourcePlugin&&typeof sourcePlugin===a0_0x4a7427(0xcc)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x51cc(_0x3e11e7,_0x5181b6){_0x3e11e7=_0x3e11e7-0xbe;const _0x3b5dbe=a0_0x3b5d();let _0x51cc32=_0x3b5dbe[_0x3e11e7];return _0x51cc32;}export default wrappedPlugin;function a0_0x3b5d(){const _0x210b04=['object','4669644HDpUNZ','30yyYegN','1603110wbQYfA','default','98595BMzfgx','476637KtwhlK','map','8GJddYE','152948PMQVfZ','1106292gfUHpf','isArray','2350932sJiRxB','AI\x20Menu','310hjLpfW'];a0_0x3b5d=function(){return _0x210b04;};return a0_0x3b5d();}
+import * as sourceModule from "../../features/ai/blackbox.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "AI Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

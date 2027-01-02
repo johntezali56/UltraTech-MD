@@ -1,1 +1,31 @@
-function a0_0x3a17(_0x2181a7,_0x4e5dd6){_0x2181a7=_0x2181a7-0xdb;const _0x1020a3=a0_0x1020();let _0x3a17c9=_0x1020a3[_0x2181a7];return _0x3a17c9;}function a0_0x1020(){const _0x6d5dbf=['470734CMvBWv','groupRevokeInvite','reactKey','1CYQPMl','96339Eiwiay','╭─❏\x20「\x20NEW\x20LINK」\x0a│\x20','chat','sender','╭─❏\x20「\x20REVOKED」\x0a│\x20Group\x20link\x20revoked!\x0a│\x20New\x20link:\x20','string','19020ynjwoP','238KYqULw','298017KsYhuJ','735wCJbxo','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','groupInviteCode','https://chat.whatsapp.com/','@s.whatsapp.net','2640980nJIqAn','catch','4604KIXVNU','4767156MdWzyY','16InHdeh','sendMessage','13sgzJEy','╭─❏\x20「\x20REVOKED」\x0a│\x20Group\x20link\x20revoked!\x0a│\x20New\x20link\x20sent\x20to\x20your\x20DM.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','11AxUgST','subject'];a0_0x1020=function(){return _0x6d5dbf;};return a0_0x1020();}(function(_0x1f3785,_0x1c12ff){const _0x535a41=a0_0x3a17,_0xd9077a=_0x1f3785();while(!![]){try{const _0x183818=parseInt(_0x535a41(0xe5))/0x1*(parseInt(_0x535a41(0xe2))/0x2)+parseInt(_0x535a41(0xe6))/0x3+parseInt(_0x535a41(0xf6))/0x4*(-parseInt(_0x535a41(0xef))/0x5)+parseInt(_0x535a41(0xec))/0x6*(parseInt(_0x535a41(0xed))/0x7)+parseInt(_0x535a41(0xdc))/0x8*(parseInt(_0x535a41(0xee))/0x9)+-parseInt(_0x535a41(0xf4))/0xa*(-parseInt(_0x535a41(0xe0))/0xb)+-parseInt(_0x535a41(0xdb))/0xc*(parseInt(_0x535a41(0xde))/0xd);if(_0x183818===_0x1c12ff)break;else _0xd9077a['push'](_0xd9077a['shift']());}catch(_0x37807a){_0xd9077a['push'](_0xd9077a['shift']());}}}(a0_0x1020,0x21f74));import a0_0x48fab0 from'../../utilities/botUtil/groupAdminAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x254c3a=>{await a0_0x48fab0(_0x254c3a,async()=>{const _0x4f47b8=a0_0x3a17,{client:_0x459bb2,m:_0x1310ba,groupMetadata:_0x1f9c60}=_0x254c3a;await _0x459bb2['sendMessage'](_0x1310ba['chat'],{'react':{'text':'⌛','key':_0x1310ba[_0x4f47b8(0xe4)]}});try{await _0x459bb2[_0x4f47b8(0xe3)](_0x1310ba[_0x4f47b8(0xe8)]);const _0x36d5e4=await _0x459bb2[_0x4f47b8(0xf1)](_0x1310ba[_0x4f47b8(0xe8)]),_0x2f211d=_0x4f47b8(0xf2)+_0x36d5e4,_0x2670d7=typeof _0x1310ba[_0x4f47b8(0xe9)]===_0x4f47b8(0xeb)&&_0x1310ba[_0x4f47b8(0xe9)]['endsWith'](_0x4f47b8(0xf3))?_0x1310ba['sender']:null;await _0x459bb2[_0x4f47b8(0xdd)](_0x1310ba['chat'],{'react':{'text':'✅','key':_0x1310ba[_0x4f47b8(0xe4)]}}),_0x2670d7?(await sendInteractive(_0x459bb2,_0x1310ba,_0x4f47b8(0xdf)),await _0x459bb2[_0x4f47b8(0xdd)](_0x2670d7,{'text':_0x4f47b8(0xe7)+_0x2f211d+'\x0a│\x20\x0a│\x20New\x20group\x20link\x20for\x20'+(_0x1f9c60?.[_0x4f47b8(0xe1)]||_0x1310ba[_0x4f47b8(0xe8)])+_0x4f47b8(0xf0)})):await sendInteractive(_0x459bb2,_0x1310ba,_0x4f47b8(0xea)+_0x2f211d+_0x4f47b8(0xf0));}catch(_0x27e0ef){await _0x459bb2[_0x4f47b8(0xdd)](_0x1310ba['chat'],{'react':{'text':'❌','key':_0x1310ba[_0x4f47b8(0xe4)]}})[_0x4f47b8(0xf5)](()=>{}),await sendInteractive(_0x459bb2,_0x1310ba,'│\x20Failed\x20to\x20revoke\x20link:\x20'+_0x27e0ef['message']?.['slice'](0x0,0x3c)+_0x4f47b8(0xf0));}});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, groupMetadata } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            await client.groupRevokeInvite(m.chat);
+            const newCode = await client.groupInviteCode(m.chat);
+            const newLink = `https://chat.whatsapp.com/${newCode}`;
+            const dmJid = typeof m.sender === 'string' && m.sender.endsWith('@s.whatsapp.net') ? m.sender : null;
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            if (dmJid) {
+                await sendInteractive(client, m, `╭─❏ 「 REVOKED」
+│ Group link revoked!\n│ New link sent to your DM.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                await client.sendMessage(dmJid, {
+                    text: `╭─❏ 「 NEW LINK」
+│ ${newLink}\n│ \n│ New group link for ${groupMetadata?.subject || m.chat}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                });
+            } else {
+                await sendInteractive(client, m, `╭─❏ 「 REVOKED」
+│ Group link revoked!\n│ New link: ${newLink}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `│ Failed to revoke link: ${e.message?.slice(0, 60)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

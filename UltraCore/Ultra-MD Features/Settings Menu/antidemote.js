@@ -1,1 +1,49 @@
-(function(_0x5a4908,_0x46abca){const _0x5ec2f4=a0_0x3251,_0x1b3cb9=_0x5a4908();while(!![]){try{const _0x2cdb96=-parseInt(_0x5ec2f4(0x1ec))/0x1*(parseInt(_0x5ec2f4(0x1cd))/0x2)+-parseInt(_0x5ec2f4(0x1ce))/0x3+parseInt(_0x5ec2f4(0x1ed))/0x4*(parseInt(_0x5ec2f4(0x1d4))/0x5)+parseInt(_0x5ec2f4(0x1cb))/0x6+-parseInt(_0x5ec2f4(0x1d7))/0x7+parseInt(_0x5ec2f4(0x1e0))/0x8*(parseInt(_0x5ec2f4(0x1dd))/0x9)+parseInt(_0x5ec2f4(0x1e2))/0xa*(-parseInt(_0x5ec2f4(0x1ca))/0xb);if(_0x2cdb96===_0x46abca)break;else _0x1b3cb9['push'](_0x1b3cb9['shift']());}catch(_0x339df1){_0x1b3cb9['push'](_0x1b3cb9['shift']());}}}(a0_0x4aeb,0x2448e));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';function a0_0x4aeb(){const _0x44f996=['10VUdAtB','toUpperCase','This\x20command\x20is\x20for\x20groups\x20only.','antidemote\x20on\x0a│\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Antidemote\x20is\x20already\x20','╭─❏\x20「\x20ANTIDEMOTE」\x0a│\x20Status:\x20','reactKey','antidemote\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','2qftAaR','24PnSuWM','534765geQuLI','791514SluWPQ','Antidemote\x20','215516cFpoPl','460095mwKkjy','!\x0a│\x20Demotions\x20are\x20under\x20my\x20watch,\x20king!\x0a│\x20\x0a│\x20📌\x20Usage:\x20','OFF\x20❌','antidemote','chat','╭─❏\x20「\x20','238800fgyqAH','toLowerCase','sendMessage','664636yWUiIw','antidemote\x20on\x20|\x20','.\x0a│\x20\x0a│\x20📌\x20Usage:\x20','prefix','off','\x0a│\x20\x0a│\x20Options:\x0a│\x20','5949yhhddz','antidemote\x20off','」\x0a│\x20','2936ptcVfd','ANTIDEMOTE'];a0_0x4aeb=function(){return _0x44f996;};return a0_0x4aeb();}import{getSettings,getGroupSettings,updateGroupSetting}from'../../database/config.js';import a0_0x1049cc from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3251(_0xd9e230,_0x26b45a){_0xd9e230=_0xd9e230-0x1ca;const _0x4aebc9=a0_0x4aeb();let _0x32516e=_0x4aebc9[_0xd9e230];return _0x32516e;}export default async _0x3b088f=>{await a0_0x1049cc(_0x3b088f,async()=>{const _0xc268b3=a0_0x3251,{client:_0x150d4a,m:_0x8306b4,args:_0x18a167}=_0x3b088f;await _0x150d4a['sendMessage'](_0x8306b4[_0xc268b3(0x1d2)],{'react':{'text':'⌛','key':_0x8306b4[_0xc268b3(0x1e9)]}});const _0x5cc644=_0x18a167[0x0]?.[_0xc268b3(0x1d5)](),_0x3023f8=_0x8306b4[_0xc268b3(0x1d2)],_0x1c8223=(_0x5c702d,_0x4f7bde)=>{const _0x5c53be=_0xc268b3;return _0x5c53be(0x1d3)+_0x5c702d+_0x5c53be(0x1df)+_0x4f7bde+_0x5c53be(0x1e6);};if(!_0x3023f8['endsWith']('@g.us'))return await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4['chat'],{'react':{'text':'❌','key':_0x8306b4[_0xc268b3(0x1e9)]}}),await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4[_0xc268b3(0x1d2)],{'react':{'text':'❌','key':_0x8306b4['reactKey']}})[_0xc268b3(0x1eb)](()=>{}),await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4[_0xc268b3(0x1d2)],{'text':_0x1c8223(_0xc268b3(0x1e1),_0xc268b3(0x1e4))});const _0xbc92b7=await getSettings(),_0x381b68=_0xbc92b7[_0xc268b3(0x1da)];let _0x19f7f9=await getGroupSettings(_0x3023f8),_0x3e7616=_0x19f7f9?.['antidemote']===!![];if(_0x5cc644==='on'||_0x5cc644===_0xc268b3(0x1db)){const _0x2778ce=_0x5cc644==='on';if(_0x3e7616===_0x2778ce)return await _0x150d4a['sendMessage'](_0x8306b4['chat'],{'react':{'text':'❌','key':_0x8306b4['reactKey']}})[_0xc268b3(0x1eb)](()=>{}),await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4[_0xc268b3(0x1d2)],{'text':_0x1c8223(_0xc268b3(0x1e1),_0xc268b3(0x1e7)+_0x5cc644['toUpperCase']()+_0xc268b3(0x1d9)+_0x381b68+_0xc268b3(0x1d8)+_0x381b68+_0xc268b3(0x1de))});return await updateGroupSetting(_0x3023f8,'antidemote',_0x2778ce),await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4['chat'],{'react':{'text':'✅','key':_0x8306b4[_0xc268b3(0x1e9)]}}),await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4['chat'],{'text':_0x1c8223(_0xc268b3(0x1e1),_0xc268b3(0x1cc)+_0x5cc644[_0xc268b3(0x1e3)]()+_0xc268b3(0x1cf)+_0x381b68+'antidemote\x20on\x20|\x20'+_0x381b68+_0xc268b3(0x1de))});}await _0x150d4a[_0xc268b3(0x1d6)](_0x8306b4['chat'],{'react':{'text':'📋','key':_0x8306b4['reactKey']}}),await sendInteractive(_0x150d4a,_0x8306b4,_0xc268b3(0x1e8)+(_0xbc92b7[_0xc268b3(0x1d1)]?'ON\x20✅':_0xc268b3(0x1d0))+_0xc268b3(0x1dc)+_0x381b68+_0xc268b3(0x1e5)+_0x381b68+_0xc268b3(0x1ea));});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const value = args[0]?.toLowerCase();
+    const jid = m.chat;
+
+    const formatStylishReply = (title, message) => {
+      return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    if (!jid.endsWith('@g.us')) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return await client.sendMessage(m.chat, { text: formatStylishReply("ANTIDEMOTE", "This command is for groups only.") });
+    }
+
+    const settings = await getSettings();
+    const prefix = settings.prefix;
+
+    let groupSettings = await getGroupSettings(jid);
+    let isEnabled = groupSettings?.antidemote === true;
+
+    if (value === 'on' || value === 'off') {
+      const action = value === 'on';
+
+      if (isEnabled === action) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await client.sendMessage(m.chat, { text: formatStylishReply("ANTIDEMOTE", `Antidemote is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}antidemote on | ${prefix}antidemote off`) });
+      }
+
+      await updateGroupSetting(jid, 'antidemote', action);
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      return await client.sendMessage(m.chat, { text: formatStylishReply("ANTIDEMOTE", `Antidemote ${value.toUpperCase()}!\n│ Demotions are under my watch, king!\n│ \n│ 📌 Usage: ${prefix}antidemote on | ${prefix}antidemote off`) });
+    }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ANTIDEMOTE」
+│ Status: ${settings.antidemote ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}antidemote on\n│ ${prefix}antidemote off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+  });
+};

@@ -1,1 +1,25 @@
-const a0_0x594ae6=a0_0x3f13;(function(_0x9992e3,_0x1912a4){const _0x23fc3c=a0_0x3f13,_0x508654=_0x9992e3();while(!![]){try{const _0x22a936=parseInt(_0x23fc3c(0x1f0))/0x1*(parseInt(_0x23fc3c(0x1e0))/0x2)+parseInt(_0x23fc3c(0x1ee))/0x3+-parseInt(_0x23fc3c(0x1eb))/0x4*(-parseInt(_0x23fc3c(0x1e1))/0x5)+-parseInt(_0x23fc3c(0x1e3))/0x6+parseInt(_0x23fc3c(0x1e8))/0x7*(parseInt(_0x23fc3c(0x1e4))/0x8)+-parseInt(_0x23fc3c(0x1e6))/0x9*(-parseInt(_0x23fc3c(0x1f1))/0xa)+-parseInt(_0x23fc3c(0x1e2))/0xb*(parseInt(_0x23fc3c(0x1f2))/0xc);if(_0x22a936===_0x1912a4)break;else _0x508654['push'](_0x508654['shift']());}catch(_0x4b910b){_0x508654['push'](_0x508654['shift']());}}}(a0_0xc18e,0xcfad1));import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3f13(_0x42683f,_0x4a9e0f){_0x42683f=_0x42683f-0x1df;const _0xc18eb4=a0_0xc18e();let _0x3f13af=_0xc18eb4[_0x42683f];return _0x3f13af;}function a0_0xc18e(){const _0x145e4e=['sendMessage','135NiTZuq','shinobukocho','21490eePxuC','Get\x20a\x20random\x20Shinobu\x20anime\x20image','reactKey','4tkuyYV','demonslayergirl','╭─❏\x20「\x20Sʜɪɴᴏʙᴜ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2984016bnPKNB','chat','1346593KEvxTI','113270ojhShL','33180PBnbNq','shinobu','2FbhCoK','1175035rcDsMx','8481XkTQjf','1345326KIygvq','1200KRgaXU'];a0_0xc18e=function(){return _0x145e4e;};return a0_0xc18e();}export default{'name':'shinobu','aliases':[a0_0x594ae6(0x1e7),a0_0x594ae6(0x1ec)],'description':a0_0x594ae6(0x1e9),'run':async _0x2964f0=>{const _0x24ebbd=a0_0x594ae6,{client:_0x30ad10,m:_0x37d8a7}=_0x2964f0;try{await _0x30ad10['sendMessage'](_0x37d8a7['chat'],{'react':{'text':'⌛','key':_0x37d8a7['reactKey']}});const _0xbc9a5d=await getAnime(_0x24ebbd(0x1df));await _0x30ad10['sendMessage'](_0x37d8a7['chat'],{'react':{'text':'✅','key':_0x37d8a7['reactKey']}}),await _0x30ad10[_0x24ebbd(0x1e5)](_0x37d8a7[_0x24ebbd(0x1ef)],{'image':{'url':_0xbc9a5d},'caption':_0x24ebbd(0x1ed)});}catch(_0x265b1f){await _0x30ad10['sendMessage'](_0x37d8a7[_0x24ebbd(0x1ef)],{'react':{'text':'❌','key':_0x37d8a7[_0x24ebbd(0x1ea)]}}),await sendInteractive(_0x30ad10,_0x37d8a7,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Shinobu\x20vanished!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'shinobu',
+    aliases: ['shinobukocho', 'demonslayergirl'],
+    description: 'Get a random Shinobu anime image',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('shinobu');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Sʜɪɴᴏʙᴜ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Shinobu vanished!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

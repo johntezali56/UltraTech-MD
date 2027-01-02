@@ -1,1 +1,109 @@
-function a0_0x1f57(){const _0x23c931=['reactKey','get','pinm','chat','744kGNqYD','1148238EuULnk','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','pinm.','📌\x20Message\x20pinned!\x0aDuration:\x20','331810QvHxif','⏱️\x2024\x20Hours','sender','match','pinmessage','1156323gFAaPl','Pin\x20a\x20replied-to\x20message\x20in\x20a\x20group\x20Reply\x20to\x20message,\x20then\x20pick\x20duration.','╭─❏\x20「\x20PIN\x20MESSAGE」\x0a│\x20','send','2632368eIkyEv','🗓️\x2030\x20Days','55587LGvUmk','delete','message','pinmsg','pinm\x207d\x20/\x20','fromMe','catch','quoted','addButton','pinm\x2030d','pinm\x2024h','775430RjAjVL','_ultratechPinPending','2966088MVmAVN','Groups\x20only.','set'];a0_0x1f57=function(){return _0x23c931;};return a0_0x1f57();}const a0_0x2ef7c1=a0_0x3555;(function(_0x50071a,_0x5ad925){const _0x2dee60=a0_0x3555,_0x1c837a=_0x50071a();while(!![]){try{const _0x591e84=parseInt(_0x2dee60(0x1ae))/0x1+parseInt(_0x2dee60(0x1a9))/0x2+parseInt(_0x2dee60(0x1b3))/0x3+-parseInt(_0x2dee60(0x1c6))/0x4+parseInt(_0x2dee60(0x1c4))/0x5+parseInt(_0x2dee60(0x1b7))/0x6+parseInt(_0x2dee60(0x1b9))/0x7*(-parseInt(_0x2dee60(0x1cd))/0x8);if(_0x591e84===_0x5ad925)break;else _0x1c837a['push'](_0x1c837a['shift']());}catch(_0x1016f0){_0x1c837a['push'](_0x1c837a['shift']());}}}(a0_0x1f57,0x62e9d));import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{ButtonV2}from'@whiskeysockets/baileys';if(!global['_ultratechPinPending'])global['_ultratechPinPending']=new Map();const parseDuration=_0x742eb8=>{const _0x46f6c3=a0_0x3555,_0x170662=String(_0x742eb8)['toLowerCase']()[_0x46f6c3(0x1b1)](/^(\d+)\s*(s|m|h|d)$/);if(_0x170662){const _0x24f50d=parseInt(_0x170662[0x1],0xa);if(_0x170662[0x2]==='s')return _0x24f50d;if(_0x170662[0x2]==='m')return _0x24f50d*0x3c;if(_0x170662[0x2]==='h')return _0x24f50d*0xe10;if(_0x170662[0x2]==='d')return _0x24f50d*0x15180;}if(/^\d+$/['test'](_0x742eb8))return parseInt(_0x742eb8,0xa);return null;},durationLabel=_0x4f2d24=>{if(_0x4f2d24>=0x15180&&_0x4f2d24%0x15180===0x0)return _0x4f2d24/0x15180+'d';if(_0x4f2d24>=0xe10&&_0x4f2d24%0xe10===0x0)return _0x4f2d24/0xe10+'h';if(_0x4f2d24>=0x3c&&_0x4f2d24%0x3c===0x0)return _0x4f2d24/0x3c+'m';return _0x4f2d24+'s';},fmt=_0x4eb255=>a0_0x2ef7c1(0x1b5)+_0x4eb255+a0_0x2ef7c1(0x1aa);function a0_0x3555(_0x4bf9f4,_0x571a73){_0x4bf9f4=_0x4bf9f4-0x1a9;const _0x1f57a4=a0_0x1f57();let _0x3555b0=_0x1f57a4[_0x4bf9f4];return _0x3555b0;}async function sendPinButtons(_0xb978b3,_0xb3068c,_0x2218d2){const _0x2cec35=a0_0x2ef7c1,_0x3856b5=_0x2218d2||'.',_0x5bdb44=fmt('How\x20long\x20should\x20it\x20stay\x20pinned?\x0a\x0a│\x20Use:\x20'+_0x3856b5+'pinm\x2024h\x20/\x20'+_0x3856b5+_0x2cec35(0x1bd)+_0x3856b5+_0x2cec35(0x1c2)),_0x2dbbbc=await getDeviceMode();if(_0x2dbbbc==='ios')return sendInteractive(_0xb978b3,_0xb3068c,_0x5bdb44);try{const _0x4fe689=new ButtonV2(_0xb978b3);_0x4fe689['setBody'](_0x5bdb44)[_0x2cec35(0x1c1)](_0x2cec35(0x1af),_0x3856b5+_0x2cec35(0x1c3))[_0x2cec35(0x1c1)]('📅\x207\x20Days',_0x3856b5+'pinm\x207d')['addButton'](_0x2cec35(0x1b8),_0x3856b5+_0x2cec35(0x1c2)),await _0x4fe689[_0x2cec35(0x1b6)](_0xb3068c[_0x2cec35(0x1cc)],{'userJid':_0xb978b3['user']?.['id']||''});}catch{await sendInteractive(_0xb978b3,_0xb3068c,_0x5bdb44);}}export default{'name':a0_0x2ef7c1(0x1cb),'aliases':[a0_0x2ef7c1(0x1b2),a0_0x2ef7c1(0x1bc)],'description':a0_0x2ef7c1(0x1b4),'run':async _0x305fbb=>{const _0x59557b=a0_0x2ef7c1,{client:_0x348862,m:_0x57e078,prefix:_0x15004a,IsGroup:_0x55e28e,args:_0x1b67f7}=_0x305fbb;if(!_0x55e28e)return await _0x348862['sendMessage'](_0x57e078[_0x59557b(0x1cc)],{'react':{'text':'❌','key':_0x57e078[_0x59557b(0x1c9)]}})[_0x59557b(0x1bf)](()=>{}),sendInteractive(_0x348862,_0x57e078,fmt(_0x59557b(0x1c7)));const _0x55612a=_0x1b67f7[0x0]||'',_0x50d594=_0x55612a?parseDuration(_0x55612a):null;if(_0x57e078['quoted']){const _0xcf9d93={'remoteJid':_0x57e078[_0x59557b(0x1cc)],'id':_0x57e078[_0x59557b(0x1c0)]['id'],'fromMe':_0x57e078[_0x59557b(0x1c0)][_0x59557b(0x1be)]||![],'participant':_0x57e078['quoted'][_0x59557b(0x1b0)]};global[_0x59557b(0x1c5)][_0x59557b(0x1c8)](_0x57e078[_0x59557b(0x1cc)],{'key':_0xcf9d93,'ts':Date['now']()}),setTimeout(()=>{const _0x23dfc2=_0x59557b,_0x194f68=global[_0x23dfc2(0x1c5)]['get'](_0x57e078['chat']);if(_0x194f68&&Date['now']()-_0x194f68['ts']>0x5*0x3c*0x3e8)global[_0x23dfc2(0x1c5)][_0x23dfc2(0x1ba)](_0x57e078['chat']);},0x5*0x3c*0x3e8);if(!_0x50d594)return await _0x348862[_0x59557b(0x1ab)](_0x57e078[_0x59557b(0x1cc)],{'react':{'text':'📌','key':_0x57e078[_0x59557b(0x1c9)]}}),sendPinButtons(_0x348862,_0x57e078,_0x15004a);}const _0x5ae26b=global[_0x59557b(0x1c5)][_0x59557b(0x1ca)](_0x57e078[_0x59557b(0x1cc)]),_0xc9a9e=_0x5ae26b?.['key']||(_0x57e078[_0x59557b(0x1c0)]?{'remoteJid':_0x57e078[_0x59557b(0x1cc)],'id':_0x57e078['quoted']['id'],'fromMe':_0x57e078[_0x59557b(0x1c0)][_0x59557b(0x1be)]||![],'participant':_0x57e078[_0x59557b(0x1c0)][_0x59557b(0x1b0)]}:null);if(!_0xc9a9e)return await _0x348862['sendMessage'](_0x57e078[_0x59557b(0x1cc)],{'react':{'text':'❌','key':_0x57e078['reactKey']}})[_0x59557b(0x1bf)](()=>{}),sendInteractive(_0x348862,_0x57e078,fmt('Reply\x20to\x20a\x20message\x20first,\x20then\x20use\x20'+_0x15004a+_0x59557b(0x1ac)));const _0x134c5a=_0x50d594||0x15180;await _0x348862[_0x59557b(0x1ab)](_0x57e078[_0x59557b(0x1cc)],{'react':{'text':'⌛','key':_0x57e078[_0x59557b(0x1c9)]}});try{await _0x348862['sendMessage'](_0x57e078[_0x59557b(0x1cc)],{'pin':_0xc9a9e,'type':0x1,'time':_0x134c5a}),global[_0x59557b(0x1c5)][_0x59557b(0x1ba)](_0x57e078[_0x59557b(0x1cc)]),await _0x348862['sendMessage'](_0x57e078[_0x59557b(0x1cc)],{'react':{'text':'✅','key':_0x57e078['reactKey']}}),await sendInteractive(_0x348862,_0x57e078,fmt(_0x59557b(0x1ad)+durationLabel(_0x134c5a)));}catch(_0x11003b){await _0x348862[_0x59557b(0x1ab)](_0x57e078[_0x59557b(0x1cc)],{'react':{'text':'❌','key':_0x57e078['reactKey']}})[_0x59557b(0x1bf)](()=>{}),await sendInteractive(_0x348862,_0x57e078,fmt('❌\x20Failed\x20to\x20pin:\x20'+_0x11003b[_0x59557b(0x1bb)]));}}};
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+if (!global._ultratechPinPending) global._ultratechPinPending = new Map();
+
+const parseDuration = (input) => {
+    const m = String(input).toLowerCase().match(/^(\d+)\s*(s|m|h|d)$/);
+    if (m) {
+        const n = parseInt(m[1], 10);
+        if (m[2] === 's') return n;
+        if (m[2] === 'm') return n * 60;
+        if (m[2] === 'h') return n * 3600;
+        if (m[2] === 'd') return n * 86400;
+    }
+    if (/^\d+$/.test(input)) return parseInt(input, 10);
+    return null;
+};
+
+const durationLabel = (secs) => {
+    if (secs >= 86400 && secs % 86400 === 0) return `${secs / 86400}d`;
+    if (secs >= 3600 && secs % 3600 === 0) return `${secs / 3600}h`;
+    if (secs >= 60 && secs % 60 === 0) return `${secs / 60}m`;
+    return `${secs}s`;
+};
+
+const fmt = (msg) => `╭─❏ 「 PIN MESSAGE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+async function sendPinButtons(client, m, prefix) {
+    const p = prefix || '.';
+    const bodyText = fmt(`How long should it stay pinned?\n\n│ Use: ${p}pinm 24h / ${p}pinm 7d / ${p}pinm 30d`);
+    const _dev = await getDeviceMode();
+    if (_dev === 'ios') {
+        return sendInteractive(client, m, bodyText);
+    }
+    try {
+        const btnV2 = new ButtonV2(client);
+        btnV2.setBody(bodyText)
+
+            .addButton('⏱️ 24 Hours', `${p}pinm 24h`)
+            .addButton('📅 7 Days', `${p}pinm 7d`)
+            .addButton('🗓️ 30 Days', `${p}pinm 30d`);
+        await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+    } catch {
+        await sendInteractive(client, m, bodyText);
+    }
+}
+
+export default {
+    name: 'pinm',
+    aliases: ['pinmessage', 'pinmsg'],
+    description: 'Pin a replied-to message in a group Reply to message, then pick duration.',
+    run: async (context) => {
+        const { client, m, prefix, IsGroup, args } = context;
+
+        if (!IsGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Groups only.'));
+        }
+
+        const rawInput = args[0] || '';
+        const time = rawInput ? parseDuration(rawInput) : null;
+
+        if (m.quoted) {
+            const pendingKey = {
+                remoteJid: m.chat,
+                id: m.quoted.id,
+                fromMe: m.quoted.fromMe || false,
+                participant: m.quoted.sender
+            };
+            global._ultratechPinPending.set(m.chat, { key: pendingKey, ts: Date.now() });
+            setTimeout(() => {
+                const p = global._ultratechPinPending.get(m.chat);
+                if (p && Date.now() - p.ts > 5 * 60 * 1000) global._ultratechPinPending.delete(m.chat);
+            }, 5 * 60 * 1000);
+
+            if (!time) {
+                await client.sendMessage(m.chat, { react: { text: '📌', key: m.reactKey } });
+                return sendPinButtons(client, m, prefix);
+            }
+        }
+
+        const pending = global._ultratechPinPending.get(m.chat);
+        const messageKey = pending?.key || (m.quoted ? {
+            remoteJid: m.chat,
+            id: m.quoted.id,
+            fromMe: m.quoted.fromMe || false,
+            participant: m.quoted.sender
+        } : null);
+
+        if (!messageKey) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Reply to a message first, then use ${prefix}pinm.`));
+        }
+
+        const pinTime = time || 86400;
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            await client.sendMessage(m.chat, { pin: messageKey, type: 1, time: pinTime });
+            global._ultratechPinPending.delete(m.chat);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await sendInteractive(client, m, fmt(`📌 Message pinned!\nDuration: ${durationLabel(pinTime)}`));
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt(`❌ Failed to pin: ${error.message}`));
+        }
+    }
+};

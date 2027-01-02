@@ -1,1 +1,52 @@
-const a0_0x455062=a0_0x41c5;(function(_0x11c72a,_0x2f7dc2){const _0x131a30=a0_0x41c5,_0xb7bd3a=_0x11c72a();while(!![]){try{const _0x3fa0e0=-parseInt(_0x131a30(0x129))/0x1+-parseInt(_0x131a30(0x121))/0x2*(parseInt(_0x131a30(0x12b))/0x3)+parseInt(_0x131a30(0x128))/0x4*(parseInt(_0x131a30(0x126))/0x5)+-parseInt(_0x131a30(0x11a))/0x6+parseInt(_0x131a30(0x11f))/0x7+-parseInt(_0x131a30(0x12a))/0x8+parseInt(_0x131a30(0x123))/0x9*(parseInt(_0x131a30(0x11e))/0xa);if(_0x3fa0e0===_0x2f7dc2)break;else _0xb7bd3a['push'](_0xb7bd3a['shift']());}catch(_0x3a3437){_0xb7bd3a['push'](_0xb7bd3a['shift']());}}}(a0_0x2c92,0x2552b));import a0_0x10c88f from'fs';import a0_0x88cf26 from'path';function a0_0x2c92(){const _0x136f01=['resolve','mkdirSync','writeFileSync','parse','1111998jXTWQF','now','stringify','join','30GfgHXs','1790691hZIXqM','existsSync','4kSXtSo','length','778581cyTotK','mtimeMs','.json','655555nAOTjr','readdirSync','8iPgemD','68498baEBDk','1438304WaQuab','286602twhrTw'];a0_0x2c92=function(){return _0x136f01;};return a0_0x2c92();}import{fileURLToPath}from'url';import{dirname}from'path';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename),baseDir=a0_0x88cf26[a0_0x455062(0x12c)](__dirname,'../message_data');if(!a0_0x10c88f[a0_0x455062(0x120)](baseDir))try{a0_0x10c88f[a0_0x455062(0x12d)](baseDir,{'recursive':!![]});}catch(a0_0x1530d7){}function loadChatData(_0x41eeb0,_0x1a0fe4){const _0x312750=a0_0x455062;try{return JSON[_0x312750(0x12f)](a0_0x10c88f['readFileSync'](a0_0x88cf26[_0x312750(0x11d)](baseDir,_0x41eeb0,_0x1a0fe4+'.json'),'utf8'))||[];}catch(_0x15d621){return[];}}function saveChatData(_0x38054c,_0x28d99e,_0x5c93a8){const _0x36f010=a0_0x455062,_0xf36904=a0_0x88cf26['join'](baseDir,_0x38054c);if(!a0_0x10c88f[_0x36f010(0x120)](_0xf36904))try{a0_0x10c88f[_0x36f010(0x12d)](_0xf36904,{'recursive':!![]});}catch(_0x219ae2){return;}try{a0_0x10c88f[_0x36f010(0x12e)](a0_0x88cf26[_0x36f010(0x11d)](_0xf36904,_0x28d99e+_0x36f010(0x125)),JSON[_0x36f010(0x11c)](_0x5c93a8));}catch(_0x3224d2){}}function a0_0x41c5(_0x4dee8d,_0x6ca046){_0x4dee8d=_0x4dee8d-0x11a;const _0x2c924c=a0_0x2c92();let _0x41c509=_0x2c924c[_0x4dee8d];return _0x41c509;}function cleanupOldMessages(_0x57f0eb=0xc*0x3c*0x3c*0x3e8){const _0x3527da=a0_0x455062;try{if(!a0_0x10c88f[_0x3527da(0x120)](baseDir))return;const _0x578ea5=Date[_0x3527da(0x11b)]();for(const _0x340c9e of a0_0x10c88f[_0x3527da(0x127)](baseDir)){const _0x56a3a9=a0_0x88cf26[_0x3527da(0x11d)](baseDir,_0x340c9e);if(!a0_0x10c88f['lstatSync'](_0x56a3a9)['isDirectory']())continue;for(const _0x278875 of a0_0x10c88f[_0x3527da(0x127)](_0x56a3a9)){try{const _0x51c6a9=a0_0x88cf26['join'](_0x56a3a9,_0x278875);if(_0x578ea5-a0_0x10c88f['statSync'](_0x51c6a9)[_0x3527da(0x124)]>_0x57f0eb)a0_0x10c88f['unlinkSync'](_0x51c6a9);}catch(_0x539b28){}}try{if(a0_0x10c88f[_0x3527da(0x127)](_0x56a3a9)[_0x3527da(0x122)]===0x0)a0_0x10c88f['rmdirSync'](_0x56a3a9);}catch(_0x4db5a5){}}}catch(_0x4b05dd){}}export{loadChatData,saveChatData,cleanupOldMessages};
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+const baseDir = path.resolve(__dirname, '../message_data');
+
+if (!fs.existsSync(baseDir)) {
+    try {
+        fs.mkdirSync(baseDir, { recursive: true });
+    } catch (e) {}
+}
+
+function loadChatData(remoteJid, messageId) {
+    try {
+        return JSON.parse(fs.readFileSync(path.join(baseDir, remoteJid, `${messageId}.json`), 'utf8')) || [];
+    } catch (error) {
+        return [];
+    }
+}
+
+function saveChatData(remoteJid, messageId, chatData) {
+    const chatDir = path.join(baseDir, remoteJid);
+    if (!fs.existsSync(chatDir)) {
+        try { fs.mkdirSync(chatDir, { recursive: true }); } catch (e) { return; }
+    }
+    try {
+        fs.writeFileSync(path.join(chatDir, `${messageId}.json`), JSON.stringify(chatData));
+    } catch (error) {}
+}
+
+function cleanupOldMessages(maxAgeMs = 12 * 60 * 60 * 1000) {
+    try {
+        if (!fs.existsSync(baseDir)) return;
+        const now = Date.now();
+        for (const remoteJid of fs.readdirSync(baseDir)) {
+            const chatDir = path.join(baseDir, remoteJid);
+            if (!fs.lstatSync(chatDir).isDirectory()) continue;
+            for (const file of fs.readdirSync(chatDir)) {
+                try {
+                    const filePath = path.join(chatDir, file);
+                    if (now - fs.statSync(filePath).mtimeMs > maxAgeMs) fs.unlinkSync(filePath);
+                } catch (err) {}
+            }
+            try { if (fs.readdirSync(chatDir).length === 0) fs.rmdirSync(chatDir); } catch (e) {}
+        }
+    } catch (err) {}
+}
+
+export { loadChatData, saveChatData, cleanupOldMessages };

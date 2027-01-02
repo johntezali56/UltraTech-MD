@@ -1,1 +1,45 @@
-function a0_0x354e(){const _0x180f36=['ping','22520oIvbaR','18HBoKWZ','3xWNNZx','╭─❏\x20「\x20Mᴇɴᴜ」\x0a│\x20Tap\x20a\x20button\x20below:\x0a╰───────────────','fromObject','buttonz','⚡\x20Ping','chat','reactKey','catch','5816041volimw','error','groups','display_text','owner','1421132mrAIHo','👑\x20Owner','1170ThrbyZ','btn','intelligence','user','stack','1166094ZBJVZb','6cFpqzG','312824lGRcwu','botsettings','relayMessage','message','sendMessage','Displays\x20a\x20quick-tap\x20button\x20menu','237127PeCHcN','1122064tdeDBW'];a0_0x354e=function(){return _0x180f36;};return a0_0x354e();}const a0_0xe72b2e=a0_0x4fce;function a0_0x4fce(_0x18a51d,_0x15f106){_0x18a51d=_0x18a51d-0x1a9;const _0x354e01=a0_0x354e();let _0x4fcee4=_0x354e01[_0x18a51d];return _0x4fcee4;}(function(_0x333bd0,_0x1e8121){const _0x537572=a0_0x4fce,_0x165a38=_0x333bd0();while(!![]){try{const _0xf1f4d0=parseInt(_0x537572(0x1c2))/0x1*(-parseInt(_0x537572(0x1b7))/0x2)+parseInt(_0x537572(0x1b6))/0x3*(-parseInt(_0x537572(0x1ae))/0x4)+parseInt(_0x537572(0x1c0))/0x5+parseInt(_0x537572(0x1b5))/0x6+-parseInt(_0x537572(0x1a9))/0x7+parseInt(_0x537572(0x1be))/0x8*(-parseInt(_0x537572(0x1c1))/0x9)+-parseInt(_0x537572(0x1b0))/0xa*(-parseInt(_0x537572(0x1bd))/0xb);if(_0xf1f4d0===_0x1e8121)break;else _0x165a38['push'](_0x165a38['shift']());}catch(_0x4d1c05){_0x165a38['push'](_0x165a38['shift']());}}}(a0_0x354e,0x68f11));import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';export default{'name':a0_0xe72b2e(0x1c5),'aliases':[a0_0xe72b2e(0x1b1)],'description':a0_0xe72b2e(0x1bc),'run':async _0x10f0f7=>{const _0x5f45ab=a0_0xe72b2e,{client:_0x270544,m:_0x4ccb8c,botname:_0x5b4511,prefix:prefix='.'}=_0x10f0f7;try{_0x270544[_0x5f45ab(0x1bb)](_0x4ccb8c[_0x5f45ab(0x1c7)],{'react':{'text':'⌛','key':_0x4ccb8c[_0x5f45ab(0x1c8)]}})[_0x5f45ab(0x1c9)](()=>{});const _0xc30466=[{'display_text':'📜\x20Command\x20Catalog','id':prefix+'commandlist'},{'display_text':_0x5f45ab(0x1c6),'id':prefix+_0x5f45ab(0x1bf)},{'display_text':_0x5f45ab(0x1af),'id':prefix+_0x5f45ab(0x1ad)},{'display_text':'⚙️\x20Settings','id':prefix+_0x5f45ab(0x1b8)},{'display_text':'🧠\x20Intelligence','id':prefix+_0x5f45ab(0x1b2)},{'display_text':'👥\x20Groups','id':prefix+_0x5f45ab(0x1ab)}],_0x200729=generateWAMessageFromContent(_0x4ccb8c[_0x5f45ab(0x1c7)],proto['Message'][_0x5f45ab(0x1c4)]({'interactiveMessage':{'body':{'text':_0x5f45ab(0x1c3)},'footer':{'text':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},'header':{'hasMediaAttachment':![]},'nativeFlowMessage':{'messageVersion':0x1,'buttons':_0xc30466['map'](_0x47151b=>({'name':'quick_reply','buttonParamsJson':JSON['stringify']({'display_text':_0x47151b[_0x5f45ab(0x1ac)],'id':_0x47151b['id']})}))}}}),{'userJid':_0x270544[_0x5f45ab(0x1b3)]['id']});await _0x270544[_0x5f45ab(0x1b9)](_0x4ccb8c[_0x5f45ab(0x1c7)],_0x200729[_0x5f45ab(0x1ba)],{'messageId':_0x200729['key']['id']});}catch(_0x3ce3bf){_0x270544[_0x5f45ab(0x1bb)](_0x4ccb8c[_0x5f45ab(0x1c7)],{'react':{'text':'❌','key':_0x4ccb8c[_0x5f45ab(0x1c8)]}})[_0x5f45ab(0x1c9)](()=>{}),console[_0x5f45ab(0x1aa)]('Menu\x20command\x20error:\x20'+_0x3ce3bf[_0x5f45ab(0x1b4)]);}}};
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+
+export default {
+  name: 'buttonz',
+  aliases: ['btn'],
+  description: 'Displays a quick-tap button menu',
+  run: async (context) => {
+    const { client, m, botname, prefix = '.' } = context;
+
+    try {
+      client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+      const buttons = [
+        { display_text: '📜 Command Catalog', id: `${prefix}commandlist` },
+        { display_text: '⚡ Ping', id: `${prefix}ping` },
+        { display_text: '👑 Owner', id: `${prefix}owner` },
+        { display_text: '⚙️ Settings', id: `${prefix}botsettings` },
+        { display_text: '🧠 Intelligence', id: `${prefix}intelligence` },
+        { display_text: '👥 Groups', id: `${prefix}groups` }
+      ];
+
+      const msg = generateWAMessageFromContent(m.chat, proto.Message.fromObject({
+        interactiveMessage: {
+          body: { text: `╭─❏ 「 Mᴇɴᴜ」\n│ Tap a button below:\n╰───────────────` },
+          footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+          header: { hasMediaAttachment: false },
+          nativeFlowMessage: {
+            messageVersion: 1,
+            buttons: buttons.map(b => ({
+              name: 'quick_reply',
+              buttonParamsJson: JSON.stringify({
+                display_text: b.display_text,
+                id: b.id
+              })
+            }))
+          }
+        }
+      }), { userJid: client.user.id });
+
+      await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+    } catch (error) {
+      client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error(`Menu command error: ${error.stack}`);
+    }
+  }
+};

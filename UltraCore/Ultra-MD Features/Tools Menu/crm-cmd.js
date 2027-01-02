@@ -1,1 +1,106 @@
-function a0_0x593b(){const _0x501f0b=['base64','utf8','stringify','Buffer','crmstore','message','data','Long','object','slice','low','loadMessageById','1168556LarWfx','12GoEjdW','\x20\x20\x20\x20const\x20{\x20client,\x20m\x20}\x20=\x20context;\x0a','.js','isArray','\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20revive(capture.message),\x20{\x20quoted:\x20m\x20});\x0a','Converted\x20successfully.\x0a│\x20Reply\x20with\x20/addcmd\x20<name>\x0a│\x20to\x20install\x20it','sendMessage','length','fakeObj','from','4170762NmfWcO','map','reactKey','application/javascript','name','export\x20default\x20async\x20(context)\x20=>\x20{\x0a','Reply\x20to\x20a\x20msg😠','7FiyScw','type','documentWithCaptionMessage','messageContextInfo','4924670bbUdDA','const\x20capture\x20=\x20','viewOnceMessageV2','quotedMessage','viewOnceMessage','quoted','};\x0a','futureProofMessage','entries','loadMessage','toNumber','740243tAMgNB','Failed\x20to\x20convert:\x20','Could\x20not\x20read\x20that\x20message.\x20Reply\x20directly\x20to\x20it\x20and\x20try\x20again.','toString','chat','2618649wTFwzX','botForwardedMessage','ephemeralMessage','contextInfo','571384copfkS','817176ZpFiOG','constructor'];a0_0x593b=function(){return _0x501f0b;};return a0_0x593b();}const a0_0x312421=a0_0x562e;function a0_0x562e(_0x33ff98,_0xffaf83){_0x33ff98=_0x33ff98-0x1e9;const _0x593b54=a0_0x593b();let _0x562e38=_0x593b54[_0x33ff98];return _0x562e38;}(function(_0x4556dd,_0xf42e23){const _0x1d9c59=a0_0x562e,_0x321241=_0x4556dd();while(!![]){try{const _0x286cdf=parseInt(_0x1d9c59(0x215))/0x1+-parseInt(_0x1d9c59(0x21e))/0x2*(parseInt(_0x1d9c59(0x1f5))/0x3)+parseInt(_0x1d9c59(0x1f4))/0x4+parseInt(_0x1d9c59(0x20a))/0x5+parseInt(_0x1d9c59(0x1ff))/0x6*(-parseInt(_0x1d9c59(0x206))/0x7)+parseInt(_0x1d9c59(0x21f))/0x8+parseInt(_0x1d9c59(0x21a))/0x9;if(_0x286cdf===_0xf42e23)break;else _0x321241['push'](_0x321241['shift']());}catch(_0x27372f){_0x321241['push'](_0x321241['shift']());}}}(a0_0x593b,0x8bc71));import a0_0x11c5f6 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const STRUCT_KEYS=[a0_0x312421(0x21c),a0_0x312421(0x20e),a0_0x312421(0x20c),'viewOnceMessageV2Extension',a0_0x312421(0x208),'editedMessage','deviceSentMessage',a0_0x312421(0x211),'commentMessage','botInvokeMessage',a0_0x312421(0x21b),'associatedChildMessage'],unwrap=_0x4d6578=>{let _0x4fee79=_0x4d6578,_0x3649ae=0x0;while(_0x4fee79&&_0x3649ae<0x19){const _0x1f0ed3=STRUCT_KEYS['find'](_0x2262d9=>_0x4fee79[_0x2262d9]);if(!_0x1f0ed3)break;_0x4fee79=_0x4fee79[_0x1f0ed3]['message']||_0x4fee79[_0x1f0ed3],_0x3649ae++;}return _0x4fee79;},encode=_0x2a35b8=>{const _0x14ecf1=a0_0x312421;if(_0x2a35b8===null||_0x2a35b8===undefined)return _0x2a35b8;if(Buffer['isBuffer'](_0x2a35b8))return{'__b64__':_0x2a35b8[_0x14ecf1(0x218)](_0x14ecf1(0x221))};if(_0x2a35b8 instanceof Uint8Array)return{'__b64__':Buffer[_0x14ecf1(0x1fe)](_0x2a35b8)['toString']('base64')};if(Array[_0x14ecf1(0x1f8)](_0x2a35b8))return _0x2a35b8[_0x14ecf1(0x200)](encode);if(typeof _0x2a35b8==='object'){if(_0x2a35b8[_0x14ecf1(0x207)]===_0x14ecf1(0x1eb)&&Array[_0x14ecf1(0x1f8)](_0x2a35b8[_0x14ecf1(0x1ee)]))return{'__b64__':Buffer[_0x14ecf1(0x1fe)](_0x2a35b8[_0x14ecf1(0x1ee)])[_0x14ecf1(0x218)](_0x14ecf1(0x221))};if(_0x2a35b8[_0x14ecf1(0x220)]?.[_0x14ecf1(0x203)]===_0x14ecf1(0x1ef))return _0x2a35b8[_0x14ecf1(0x214)]?.()??_0x2a35b8[_0x14ecf1(0x1f2)]??0x0;const _0x594292={};for(const [_0x2ef7d0,_0x1f1af2]of Object[_0x14ecf1(0x212)](_0x2a35b8))_0x594292[_0x2ef7d0]=encode(_0x1f1af2);return _0x594292;}return _0x2a35b8;};export default async _0x28d36f=>{await a0_0x11c5f6(_0x28d36f,async()=>{const _0x370095=a0_0x562e,{client:_0x1edb5e,m:_0x58a97d,store:_0x456ab8}=_0x28d36f;await _0x1edb5e['sendMessage'](_0x58a97d['chat'],{'react':{'text':'⌛','key':_0x58a97d['reactKey']}});const _0x52fd33=_0x420202=>'╭─❏\x20「\x20CRM-CMD」\x0a│\x20'+_0x420202+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x58a97d[_0x370095(0x20f)])return await _0x1edb5e[_0x370095(0x1fb)](_0x58a97d[_0x370095(0x219)],{'react':{'text':'❌','key':_0x58a97d[_0x370095(0x201)]}})['catch'](()=>{}),sendInteractive(_0x1edb5e,_0x58a97d,_0x52fd33(_0x370095(0x205)));try{const _0x583532=[()=>_0x58a97d[_0x370095(0x20f)]?.[_0x370095(0x1fd)]?.[_0x370095(0x1ed)],()=>_0x58a97d['msg']?.[_0x370095(0x21d)]?.[_0x370095(0x20d)],()=>_0x58a97d[_0x370095(0x20f)]?.[_0x370095(0x1ed)],()=>{const _0x4778f2=_0x370095;try{if(global[_0x4778f2(0x1ec)]&&_0x58a97d[_0x4778f2(0x20f)]?.['id']){const _0x376601=global[_0x4778f2(0x1ec)][_0x4778f2(0x213)](_0x58a97d['quoted']['id'],_0x58a97d[_0x4778f2(0x219)]);if(_0x376601?.[_0x4778f2(0x1ed)])return _0x376601[_0x4778f2(0x1ed)];const _0x29ff18=global[_0x4778f2(0x1ec)][_0x4778f2(0x1f3)](_0x58a97d['quoted']['id']);if(_0x29ff18?.['message'])return _0x29ff18['message'];}}catch{}return null;},()=>_0x58a97d[_0x370095(0x20f)]?.[_0x370095(0x1fd)]];let _0x35a3f2=null;for(const _0x161aed of _0x583532){try{const _0x144042=_0x161aed();if(_0x144042&&typeof _0x144042===_0x370095(0x1f0)&&Object['keys'](_0x144042)[_0x370095(0x1fc)]>0x0){_0x35a3f2=_0x144042;break;}}catch{}}if(!_0x35a3f2)return await _0x1edb5e[_0x370095(0x1fb)](_0x58a97d['chat'],{'react':{'text':'❌','key':_0x58a97d[_0x370095(0x201)]}})['catch'](()=>{}),sendInteractive(_0x1edb5e,_0x58a97d,_0x52fd33(_0x370095(0x217)));const _0x12ba19=unwrap(_0x35a3f2)||_0x35a3f2,_0x11e17e=_0x58a97d['msg']?.[_0x370095(0x21d)]||_0x58a97d[_0x370095(0x20f)]?.[_0x370095(0x21d)]||null,_0x427475=_0x35a3f2?.[_0x370095(0x209)]||_0x58a97d[_0x370095(0x20f)]?.['fakeObj']?.[_0x370095(0x209)]||null,_0x39493a={'message':encode(_0x12ba19),..._0x11e17e?{'capturedContextInfo':encode(_0x11e17e)}:{},..._0x427475?{'messageContextInfo':encode(_0x427475)}:{}},_0x5c7671=JSON[_0x370095(0x1ea)](_0x39493a,null,0x2),_0x49378d=_0x370095(0x20b)+_0x5c7671+';\x0a'+'const\x20revive\x20=\x20(x)\x20=>\x20{\x20if\x20(x\x20===\x20null\x20||\x20x\x20===\x20undefined)\x20return\x20x;\x20if\x20(Array.isArray(x))\x20return\x20x.map(revive);\x20if\x20(typeof\x20x\x20===\x20\x22object\x22)\x20{\x20if\x20(typeof\x20x.__b64__\x20===\x20\x22string\x22)\x20return\x20Buffer.from(x.__b64__,\x20\x22base64\x22);\x20if\x20(typeof\x20x.b64\x20===\x20\x22string\x22)\x20return\x20Buffer.from(x.b64,\x20\x22base64\x22);\x20return\x20Object.fromEntries(Object.entries(x).map(([k,\x20v])\x20=>\x20[k,\x20revive(v)]));\x20}\x20return\x20x;\x20};\x0a'+_0x370095(0x204)+_0x370095(0x1f6)+_0x370095(0x1f9)+_0x370095(0x210),_0x4f7934=(_0x58a97d['quoted']?.['id']||Date['now']()[_0x370095(0x218)](0x24))['toString']()[_0x370095(0x1f1)](-0x8);await _0x1edb5e[_0x370095(0x1fb)](_0x58a97d[_0x370095(0x219)],{'document':Buffer['from'](_0x49378d,_0x370095(0x1e9)),'fileName':'cmd_'+_0x4f7934+_0x370095(0x1f7),'mimetype':_0x370095(0x202),'caption':_0x52fd33(_0x370095(0x1fa))}),await _0x1edb5e['sendMessage'](_0x58a97d['chat'],{'react':{'text':'✅','key':_0x58a97d['reactKey']}});}catch(_0x189884){await _0x1edb5e['sendMessage'](_0x58a97d['chat'],{'react':{'text':'❌','key':_0x58a97d[_0x370095(0x201)]}})['catch'](()=>{}),await sendInteractive(_0x1edb5e,_0x58a97d,_0x52fd33(_0x370095(0x216)+(_0x189884?.[_0x370095(0x1ed)]||_0x189884)));}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const STRUCT_KEYS = ['ephemeralMessage', 'viewOnceMessage', 'viewOnceMessageV2', 'viewOnceMessageV2Extension', 'documentWithCaptionMessage', 'editedMessage', 'deviceSentMessage', 'futureProofMessage', 'commentMessage', 'botInvokeMessage', 'botForwardedMessage', 'associatedChildMessage'];
+
+const unwrap = (msg) => {
+    let cur = msg;
+    let guard = 0;
+    while (cur && guard < 25) {
+        const k = STRUCT_KEYS.find((key) => cur[key]);
+        if (!k) break;
+        cur = cur[k].message || cur[k];
+        guard++;
+    }
+    return cur;
+};
+
+const encode = (val) => {
+    if (val === null || val === undefined) return val;
+    if (Buffer.isBuffer(val)) return { __b64__: val.toString('base64') };
+    if (val instanceof Uint8Array) return { __b64__: Buffer.from(val).toString('base64') };
+    if (Array.isArray(val)) return val.map(encode);
+    if (typeof val === 'object') {
+        if (val.type === 'Buffer' && Array.isArray(val.data)) return { __b64__: Buffer.from(val.data).toString('base64') };
+        if (val.constructor?.name === 'Long') return val.toNumber?.() ?? val.low ?? 0;
+        const out = {};
+        for (const [k, v] of Object.entries(val)) out[k] = encode(v);
+        return out;
+    }
+    return val;
+};
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, store } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 CRM-CMD」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        if (!m.quoted) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Reply to a msg😠'));
+        }
+
+        try {
+            const sources = [
+                () => m.quoted?.fakeObj?.message,
+                () => m.msg?.contextInfo?.quotedMessage,
+                () => m.quoted?.message,
+                () => {
+                    try {
+                        if (global.crmstore && m.quoted?.id) {
+                            const loaded = global.crmstore.loadMessage(m.quoted.id, m.chat);
+                            if (loaded?.message) return loaded.message;
+                            const byId = global.crmstore.loadMessageById(m.quoted.id);
+                            if (byId?.message) return byId.message;
+                        }
+                    } catch {}
+                    return null;
+                },
+                () => m.quoted?.fakeObj,
+            ];
+            let raw = null;
+            for (const fn of sources) {
+                try { const r = fn(); if (r && typeof r === 'object' && Object.keys(r).length > 0) { raw = r; break; } } catch {}
+            }
+
+            if (!raw) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Could not read that message. Reply directly to it and try again.'));
+            }
+
+            const core = unwrap(raw) || raw;
+            const contextInfo = m.msg?.contextInfo || m.quoted?.contextInfo || null;
+            const messageContextInfo = raw?.messageContextInfo || m.quoted?.fakeObj?.messageContextInfo || null;
+
+            const capture = {
+                message: encode(core),
+                ...(contextInfo ? { capturedContextInfo: encode(contextInfo) } : {}),
+                ...(messageContextInfo ? { messageContextInfo: encode(messageContextInfo) } : {}),
+            };
+
+            const payload = JSON.stringify(capture, null, 2);
+
+            const fileBody =
+                'const capture = ' + payload + ';\n' +
+                'const revive = (x) => { if (x === null || x === undefined) return x; if (Array.isArray(x)) return x.map(revive); if (typeof x === "object") { if (typeof x.__b64__ === "string") return Buffer.from(x.__b64__, "base64"); if (typeof x.b64 === "string") return Buffer.from(x.b64, "base64"); return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, revive(v)])); } return x; };\n' +
+                'export default async (context) => {\n' +
+                '    const { client, m } = context;\n' +
+                '    await client.sendMessage(m.chat, revive(capture.message), { quoted: m });\n' +
+                '};\n';
+
+            const id = (m.quoted?.id || Date.now().toString(36)).toString().slice(-8);
+            await client.sendMessage(m.chat, {
+                document: Buffer.from(fileBody, 'utf8'),
+                fileName: 'cmd_' + id + '.js',
+                mimetype: 'application/javascript',
+                caption: fmt('Converted successfully.\n│ Reply with /addcmd <name>\n│ to install it')
+            });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt('Failed to convert: ' + (e?.message || e)));
+        }
+    });
+};

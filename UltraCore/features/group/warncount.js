@@ -1,1 +1,55 @@
-function a0_0x59c8(){const _0x7e0e9b=['quoted','mentionedJid','248Tfdnff','catch','575965eRpuWK','sendMessage','replace','@s.whatsapp.net','Couldn\x27t\x20find\x20that\x20person\x20in\x20this\x20group.\x20🙄','That\x20person\x20isn\x27t\x20even\x20in\x20this\x20group.\x20Are\x20you\x20seeing\x20ghosts?\x20👻','chat','One\x20more\x20and\x20they\x27re\x20OUT.\x20💀','65616AUZMLc','Tag\x20someone\x20or\x20reply\x20to\x20their\x20message.','4622784icuMDF','╭─❏\x20「\x20WARN\x20COUNT」\x0a│\x20','1590938gvdleQ','4046244aHDmvs','split','74989xhwIHj','14wqwznJ','reactKey','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a│\x20Warns:\x20*','15099237dTmnPr','participants','jid','╭─❏\x20「\x20WARN\x20COUNT」\x0a│\x20📊\x20@'];a0_0x59c8=function(){return _0x7e0e9b;};return a0_0x59c8();}(function(_0x365f00,_0x1e3054){const _0x3f183a=a0_0x556c,_0x3d6caa=_0x365f00();while(!![]){try{const _0x144941=-parseInt(_0x3f183a(0xa0))/0x1+-parseInt(_0x3f183a(0x9d))/0x2+-parseInt(_0x3f183a(0x99))/0x3*(-parseInt(_0x3f183a(0x8f))/0x4)+parseInt(_0x3f183a(0x91))/0x5+parseInt(_0x3f183a(0x9e))/0x6+parseInt(_0x3f183a(0xa1))/0x7*(parseInt(_0x3f183a(0x9b))/0x8)+-parseInt(_0x3f183a(0xa5))/0x9;if(_0x144941===_0x1e3054)break;else _0x3d6caa['push'](_0x3d6caa['shift']());}catch(_0x47fde1){_0x3d6caa['push'](_0x3d6caa['shift']());}}}(a0_0x59c8,0xb7e18));import{getWarnCount,getWarnLimit}from'../../database/config.js';import a0_0x55b273 from'../../utilities/botUtil/groupAdminAccess.js';import{resolveTargetJid}from'../../libraries/lidResolver.js';function a0_0x556c(_0x135b5d,_0x3728b9){_0x135b5d=_0x135b5d-0x8c;const _0x59c883=a0_0x59c8();let _0x556c2a=_0x59c883[_0x135b5d];return _0x556c2a;}export default async _0x58485d=>{await a0_0x55b273(_0x58485d,async()=>{const _0x2c01da=a0_0x556c,{client:_0x2026ae,m:_0x314bee,args:_0x1824b5}=_0x58485d;await _0x2026ae[_0x2c01da(0x92)](_0x314bee[_0x2c01da(0x97)],{'react':{'text':'⌛','key':_0x314bee[_0x2c01da(0xa2)]}});const _0x3137fb=_0x342962=>_0x2c01da(0x9c)+_0x342962+_0x2c01da(0xa3),_0x25bc4b=await _0x2026ae['groupMetadata'](_0x314bee['chat']),_0x507693=_0x25bc4b[_0x2c01da(0xa6)];let _0x5e557b=null;if(_0x314bee[_0x2c01da(0x8d)]&&_0x314bee['quoted']['sender'])_0x5e557b=_0x314bee['quoted']['sender'];else _0x314bee[_0x2c01da(0x8e)]&&_0x314bee[_0x2c01da(0x8e)]['length']>0x0&&(_0x5e557b=_0x314bee[_0x2c01da(0x8e)][0x0]);if(!_0x5e557b&&_0x1824b5[0x0])_0x5e557b=_0x1824b5[0x0]['replace'](/[^0-9]/g,'')+_0x2c01da(0x94);if(!_0x5e557b)return await _0x2026ae[_0x2c01da(0x92)](_0x314bee['chat'],{'react':{'text':'❌','key':_0x314bee[_0x2c01da(0xa2)]}})['catch'](()=>{}),await _0x2026ae[_0x2c01da(0x92)](_0x314bee[_0x2c01da(0x97)],{'text':_0x3137fb(_0x2c01da(0x9a))});const _0x38527a=resolveTargetJid(_0x5e557b,_0x507693);if(!_0x38527a)return await _0x2026ae[_0x2c01da(0x92)](_0x314bee['chat'],{'react':{'text':'❌','key':_0x314bee[_0x2c01da(0xa2)]}})[_0x2c01da(0x90)](()=>{}),await _0x2026ae['sendMessage'](_0x314bee['chat'],{'text':_0x3137fb(_0x2c01da(0x95))});const _0x2e5024=_0x507693['find'](_0x3dcc62=>{const _0x5386ba=_0x2c01da,_0x4dafbd=(_0x3dcc62[_0x5386ba(0xa7)]||_0x3dcc62['id']||'')['split'](':')[0x0][_0x5386ba(0x9f)]('@')[0x0][_0x5386ba(0x93)](/\D/g,'');return _0x4dafbd===_0x38527a[_0x5386ba(0x9f)]('@')[0x0];});if(!_0x2e5024)return await _0x2026ae[_0x2c01da(0x92)](_0x314bee['chat'],{'react':{'text':'❌','key':_0x314bee['reactKey']}})[_0x2c01da(0x90)](()=>{}),await _0x2026ae[_0x2c01da(0x92)](_0x314bee[_0x2c01da(0x97)],{'text':_0x3137fb(_0x2c01da(0x96))});const _0x23aa56=_0x38527a[_0x2c01da(0x9f)]('@')[0x0],_0x1c1c58=await getWarnCount(_0x314bee['chat'],_0x38527a),_0x35cc69=await getWarnLimit(_0x314bee[_0x2c01da(0x97)]),_0x1dc3f1=_0x35cc69-_0x1c1c58;await _0x2026ae[_0x2c01da(0x92)](_0x314bee[_0x2c01da(0x97)],{'text':_0x2c01da(0x8c)+_0x23aa56+_0x2c01da(0xa4)+_0x1c1c58+'/'+_0x35cc69+'*\x0a│\x20Remaining:\x20*'+_0x1dc3f1+'*\x0a│\x20'+(_0x1c1c58===0x0?'Clean\x20record.\x20For\x20now.\x20😏':_0x1dc3f1<=0x1?_0x2c01da(0x98):'Walking\x20on\x20thin\x20ice.\x20⚠️')+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentions':[_0x38527a]});});};
+import { getWarnCount, getWarnLimit } from '../../database/config.js';
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, args } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 WARN COUNT」
+│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        const groupMetadata = await client.groupMetadata(m.chat);
+        const participants = groupMetadata.participants;
+
+        let rawJid = null;
+        if (m.quoted && m.quoted.sender) {
+            rawJid = m.quoted.sender;
+        } else if (m.mentionedJid && m.mentionedJid.length > 0) {
+            rawJid = m.mentionedJid[0];
+        }
+        if (!rawJid && args[0]) rawJid = args[0].replace(/[^0-9]/g, '') + '@s.whatsapp.net';
+
+        if (!rawJid) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: fmt("Tag someone or reply to their message.") });
+        }
+
+        const target = resolveTargetJid(rawJid, participants);
+        if (!target) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: fmt("Couldn't find that person in this group. 🙄") });
+        }
+
+        const targetInGroup = participants.find(p => {
+            const pid = (p.jid || p.id || '').split(':')[0].split('@')[0].replace(/\D/g, '');
+            return pid === target.split('@')[0];
+        });
+        if (!targetInGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: fmt("That person isn't even in this group. Are you seeing ghosts? 👻") });
+        }
+
+        const username = target.split('@')[0];
+        const count = await getWarnCount(m.chat, target);
+        const limit = await getWarnLimit(m.chat);
+        const remaining = limit - count;
+
+        await client.sendMessage(m.chat, {
+            text: `╭─❏ 「 WARN COUNT」
+│ 📊 @${username}\n│ Warns: *${count}/${limit}*\n│ Remaining: *${remaining}*\n│ ${count === 0 ? 'Clean record. For now. 😏' : remaining <= 1 ? "One more and they're OUT. 💀" : 'Walking on thin ice. ⚠️'}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+            mentions: [target]
+        });
+    });
+};

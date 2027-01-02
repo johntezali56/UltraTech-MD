@@ -1,1 +1,30 @@
-(function(_0x37558a,_0x499efb){const _0x3cf7c4=a0_0x5a41,_0x26b1fa=_0x37558a();while(!![]){try{const _0x9a343e=-parseInt(_0x3cf7c4(0x9e))/0x1+-parseInt(_0x3cf7c4(0x97))/0x2+-parseInt(_0x3cf7c4(0xa1))/0x3*(parseInt(_0x3cf7c4(0x8c))/0x4)+parseInt(_0x3cf7c4(0xa7))/0x5+-parseInt(_0x3cf7c4(0x88))/0x6*(-parseInt(_0x3cf7c4(0xa6))/0x7)+parseInt(_0x3cf7c4(0x91))/0x8*(-parseInt(_0x3cf7c4(0x8d))/0x9)+-parseInt(_0x3cf7c4(0x89))/0xa*(-parseInt(_0x3cf7c4(0x9a))/0xb);if(_0x9a343e===_0x499efb)break;else _0x26b1fa['push'](_0x26b1fa['shift']());}catch(_0x5b8565){_0x26b1fa['push'](_0x26b1fa['shift']());}}}(a0_0x1749,0x4ee49));import{sendInteractive}from'../../libraries/sendInteractive.js';import{nexrayGet}from'../../libraries/downloaderChain.js';function a0_0x5a41(_0x5dd5de,_0x20c5a3){_0x5dd5de=_0x5dd5de-0x87;const _0x174902=a0_0x1749();let _0x5a4185=_0x174902[_0x5dd5de];return _0x5a4185;}export default async _0x585933=>{const _0x3eec15=a0_0x5a41,{client:_0x3dcfb0,m:_0x39e676,text:_0x527f9d,prefix:_0x20f511}=_0x585933;await _0x3dcfb0['sendMessage'](_0x39e676[_0x3eec15(0x8a)],{'react':{'text':'⌛','key':_0x39e676[_0x3eec15(0xa3)]}})['catch'](()=>{});const _0x476097=_0x4971d9=>_0x3eec15(0x9c)+_0x4971d9+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x527f9d)return await _0x3dcfb0[_0x3eec15(0xa4)](_0x39e676[_0x3eec15(0x8a)],{'react':{'text':'❌','key':_0x39e676[_0x3eec15(0xa3)]}})['catch'](()=>{}),sendInteractive(_0x3dcfb0,_0x39e676,_0x476097(_0x3eec15(0xa2)+_0x20f511+_0x3eec15(0xa8)));try{const _0x56f0f4=await nexrayGet('/search/8font',{'q':_0x527f9d['trim'](),'page':0x1},0xea60),_0x353bc0=Array[_0x3eec15(0x94)](_0x56f0f4)?_0x56f0f4:[];if(!_0x353bc0['length'])throw new Error(_0x3eec15(0x9d));const _0x626e38=[_0x3eec15(0x87)+_0x527f9d[_0x3eec15(0xa0)](),_0x3eec15(0x90)+_0x353bc0['length']];_0x353bc0[_0x3eec15(0x8e)](0x0,0xa)[_0x3eec15(0x96)]((_0x484011,_0x1842c8)=>{const _0x1d8205=_0x3eec15;_0x626e38[_0x1d8205(0x8f)]('│\x20'+(_0x1842c8+0x1)+'.\x20'+(_0x484011[_0x1d8205(0x95)]||'-'));const _0x1db00e=Array['isArray'](_0x484011[_0x1d8205(0xa9)])?_0x484011[_0x1d8205(0xa9)]['join'](',\x20'):_0x484011['categories'];if(_0x1db00e)_0x626e38[_0x1d8205(0x8f)](_0x1d8205(0x93)+_0x1db00e);if(_0x484011['link']&&_0x484011[_0x1d8205(0x92)]!=='-')_0x626e38['push'](_0x1d8205(0x99)+_0x484011[_0x1d8205(0x92)]);}),await sendInteractive(_0x3dcfb0,_0x39e676,_0x476097(_0x626e38[_0x3eec15(0x9b)]('\x0a'))),await _0x3dcfb0[_0x3eec15(0xa4)](_0x39e676[_0x3eec15(0x8a)],{'react':{'text':'✅','key':_0x39e676[_0x3eec15(0xa3)]}})[_0x3eec15(0x98)](()=>{});}catch(_0x1f77dd){console[_0x3eec15(0xaa)](_0x3eec15(0x9f),_0x1f77dd),await _0x3dcfb0['sendMessage'](_0x39e676['chat'],{'react':{'text':'❌','key':_0x39e676[_0x3eec15(0xa3)]}})[_0x3eec15(0x98)](()=>{}),sendInteractive(_0x3dcfb0,_0x39e676,_0x476097(_0x3eec15(0xa5)+_0x1f77dd[_0x3eec15(0x8b)]));}};function a0_0x1749(){const _0x4a2d1a=['catch','│\x20\x20\x20\x20Link:\x20','563926NjwITS','join','╭─❏\x20「\x20FONT\x20SEARCH」\x0a│\x20','no\x20fonts\x20found','116656aYzQaG','fontsearch\x20error:','trim','595509PXlrmf','Example:\x20','reactKey','sendMessage','Failed:\x20','1528366tJGgLG','2103485GhuoKH','fontsearch\x20anime','categories','error','🔤\x20Query:\x20','6NBSrad','230VViAKT','chat','message','12CyOmre','27VCcZxo','slice','push','│\x20Results:\x20','1631880kupaxD','link','│\x20\x20\x20\x20Category:\x20','isArray','title','forEach','341776FIzsnA'];a0_0x1749=function(){return _0x4a2d1a;};return a0_0x1749();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { nexrayGet } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 FONT SEARCH」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}fontsearch anime`));
+  }
+  try {
+    const d = await nexrayGet('/search/8font', { q: text.trim(), page: 1 }, 60000);
+    const list = Array.isArray(d) ? d : [];
+    if (!list.length) throw new Error('no fonts found');
+    const lines = [`🔤 Query: ${text.trim()}`, `│ Results: ${list.length}`];
+    list.slice(0, 10).forEach((item, i) => {
+      lines.push(`│ ${i + 1}. ${item.title || '-'}`);
+      const cats = Array.isArray(item.categories) ? item.categories.join(', ') : item.categories;
+      if (cats) lines.push(`│    Category: ${cats}`);
+      if (item.link && item.link !== '-') lines.push(`│    Link: ${item.link}`);
+    });
+    await sendInteractive(client, m, fmt(lines.join('\n')));
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('fontsearch error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

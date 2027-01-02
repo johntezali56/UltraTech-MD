@@ -1,1 +1,25 @@
-(function(_0x3a7f65,_0xa6d1b8){const _0xe5fc8d=a0_0x53db,_0x24375=_0x3a7f65();while(!![]){try{const _0x4b7c48=-parseInt(_0xe5fc8d(0x8f))/0x1*(-parseInt(_0xe5fc8d(0x94))/0x2)+parseInt(_0xe5fc8d(0x8d))/0x3+-parseInt(_0xe5fc8d(0x93))/0x4+-parseInt(_0xe5fc8d(0x89))/0x5*(parseInt(_0xe5fc8d(0x87))/0x6)+parseInt(_0xe5fc8d(0x95))/0x7+parseInt(_0xe5fc8d(0x8a))/0x8+parseInt(_0xe5fc8d(0x88))/0x9;if(_0x4b7c48===_0xa6d1b8)break;else _0x24375['push'](_0x24375['shift']());}catch(_0x547d7a){_0x24375['push'](_0x24375['shift']());}}}(a0_0x39a4,0xc3d29));function a0_0x53db(_0x39193a,_0x4bff48){_0x39193a=_0x39193a-0x85;const _0x39a4fa=a0_0x39a4();let _0x53dbf0=_0x39a4fa[_0x39193a];return _0x53dbf0;}import a0_0x4be161 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x132a7f=>{await a0_0x4be161(_0x132a7f,async()=>{const _0x24dc06=a0_0x53db,{client:_0x3b7a8f,m:_0x4cab61,Owner:_0x5f0f8f,isBotAdmin:_0x15439f}=_0x132a7f;await _0x3b7a8f['sendMessage'](_0x4cab61[_0x24dc06(0x85)],{'react':{'text':'⌛','key':_0x4cab61['reactKey']}});if(!_0x4cab61[_0x24dc06(0x8b)])return await _0x3b7a8f['sendMessage'](_0x4cab61[_0x24dc06(0x85)],{'react':{'text':'❌','key':_0x4cab61[_0x24dc06(0x8c)]}})[_0x24dc06(0x92)](()=>{}),sendInteractive(_0x3b7a8f,_0x4cab61,'╭─❏\x20「\x20OADMIN\x20」\x0a│\x20\x0a│\x20This\x20command\x20is\x20meant\x20for\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(!_0x15439f)return await _0x3b7a8f['sendMessage'](_0x4cab61[_0x24dc06(0x85)],{'react':{'text':'❌','key':_0x4cab61[_0x24dc06(0x8c)]}})['catch'](()=>{}),sendInteractive(_0x3b7a8f,_0x4cab61,_0x24dc06(0x91));await _0x3b7a8f['groupParticipantsUpdate'](_0x4cab61[_0x24dc06(0x85)],[_0x4cab61[_0x24dc06(0x90)]],_0x24dc06(0x8e)),sendInteractive(_0x3b7a8f,_0x4cab61,_0x24dc06(0x86));});};function a0_0x39a4(){const _0x44876f=['sender','╭─❏\x20「\x20OADMIN\x20」\x0a│\x20\x0a│\x20I\x20need\x20admin\x20privileges.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','3272952hvPxBA','974XyLmco','2358426pBXUTm','chat','╭─❏\x20「\x20PROMOTED」\x0a│\x20Promoted.\x20Now\x20you\x20have\x20power.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','29334HJkjzi','7136280SKfsSN','245qNMXbu','4919800cQxdaa','isGroup','reactKey','256104INqFFB','promote','61AjvyKg'];a0_0x39a4=function(){return _0x44876f;};return a0_0x39a4();}
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js'; 
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, Owner, isBotAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+                 if (!m.isGroup) {
+                     await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                     return sendInteractive(client, m, `╭─❏ 「 OADMIN 」
+│ \n│ This command is meant for groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                 }
+         if (!isBotAdmin) {
+             await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+             return sendInteractive(client, m, `╭─❏ 「 OADMIN 」
+│ \n│ I need admin privileges.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`); 
+         }
+
+                 await client.groupParticipantsUpdate(m.chat,  [m.sender], 'promote'); 
+ sendInteractive(client, m, `╭─❏ 「 PROMOTED」
+│ Promoted. Now you have power.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`); 
+          })
+
+}

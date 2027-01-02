@@ -1,1 +1,39 @@
-const a0_0x304e5e=a0_0x3b5c;(function(_0x288946,_0x58c9c0){const _0x3720f4=a0_0x3b5c,_0x39cf0f=_0x288946();while(!![]){try{const _0x5f5bb9=parseInt(_0x3720f4(0x1ac))/0x1+-parseInt(_0x3720f4(0x1c5))/0x2*(-parseInt(_0x3720f4(0x1aa))/0x3)+parseInt(_0x3720f4(0x1bf))/0x4+-parseInt(_0x3720f4(0x1b8))/0x5*(parseInt(_0x3720f4(0x1ab))/0x6)+parseInt(_0x3720f4(0x1a9))/0x7*(parseInt(_0x3720f4(0x1a5))/0x8)+-parseInt(_0x3720f4(0x1b3))/0x9+parseInt(_0x3720f4(0x1ae))/0xa*(-parseInt(_0x3720f4(0x1c4))/0xb);if(_0x5f5bb9===_0x58c9c0)break;else _0x39cf0f['push'](_0x39cf0f['shift']());}catch(_0x4ff52a){_0x39cf0f['push'](_0x39cf0f['shift']());}}}(a0_0x105e,0x7508b));function a0_0x3b5c(_0x1e2754,_0x24b8fa){_0x1e2754=_0x1e2754-0x1a5;const _0x105e8b=a0_0x105e();let _0x3b5c4c=_0x105e8b[_0x1e2754];return _0x3b5c4c;}function a0_0x105e(){const _0xf8aa7a=['350640VtNugX','symbol','80mTaxDh','catch','sendMessage','readqr','scanqr','2434086YIoywW','READ\x20QR','download','Decode\x20a\x20QR\x20code\x20from\x20an\x20image','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4735irmoRX','readqr\x20error:','mimetype','Failed:\x20','json','timeout','」\x0a│\x20','227236mcCQwc','https://api.qrserver.com/v1/read-qr-code/?fileurl=','qrdecode','message','data','322333NzCYKq','745976EXbLWB','test','1634936KWZUFC','quoted','chat','reactKey','28NQFari','3TqAjnT','3888fcZoYj'];a0_0x105e=function(){return _0xf8aa7a;};return a0_0x105e();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{uploadToUrl}from'../../libraries/toUrl.js';const box=(_0x105e05,_0x52cb12)=>'╭─❏\x20「\x20'+_0x105e05+a0_0x304e5e(0x1be)+_0x52cb12+a0_0x304e5e(0x1b7);export default{'name':a0_0x304e5e(0x1b1),'aliases':[a0_0x304e5e(0x1c1),a0_0x304e5e(0x1b2)],'description':a0_0x304e5e(0x1b6),'run':async _0x45f75d=>{const _0x140a8b=a0_0x304e5e,{client:_0x803d8b,m:_0x4491f1}=_0x45f75d;await _0x803d8b[_0x140a8b(0x1b0)](_0x4491f1[_0x140a8b(0x1a7)],{'react':{'text':'⌛','key':_0x4491f1['reactKey']}})['catch'](()=>{});const _0x2404a1=_0x4491f1[_0x140a8b(0x1a6)]?_0x4491f1['quoted']:_0x4491f1,_0x3b4660=_0x2404a1[_0x140a8b(0x1ba)]||_0x4491f1['mimetype']||'';if(!/image/[_0x140a8b(0x1c6)](_0x3b4660))return await _0x803d8b['sendMessage'](_0x4491f1[_0x140a8b(0x1a7)],{'react':{'text':'❌','key':_0x4491f1[_0x140a8b(0x1a8)]}})['catch'](()=>{}),sendInteractive(_0x803d8b,_0x4491f1,box(_0x140a8b(0x1b4),'Reply\x20to\x20an\x20image\x20containing\x20a\x20QR\x20code.'));try{const _0x57c61d=await _0x2404a1[_0x140a8b(0x1b5)](),_0x38996c=await uploadToUrl(_0x57c61d),_0x2ac3b6=await fetch(_0x140a8b(0x1c0)+encodeURIComponent(_0x38996c),{'signal':AbortSignal[_0x140a8b(0x1bd)](0x7530)}),_0x47e79a=await _0x2ac3b6[_0x140a8b(0x1bc)](),_0x1ad631=_0x47e79a?.[0x0]?.[_0x140a8b(0x1ad)]?.[0x0]?.[_0x140a8b(0x1c3)];if(!_0x1ad631)throw new Error('No\x20QR\x20code\x20found\x20in\x20that\x20image');return await _0x803d8b['sendMessage'](_0x4491f1['chat'],{'react':{'text':'✅','key':_0x4491f1['reactKey']}})[_0x140a8b(0x1af)](()=>{}),sendInteractive(_0x803d8b,_0x4491f1,box(_0x140a8b(0x1b4),'Decoded:\x0a│\x20'+_0x1ad631));}catch(_0x3aec60){return console['error'](_0x140a8b(0x1b9),_0x3aec60),await _0x803d8b['sendMessage'](_0x4491f1[_0x140a8b(0x1a7)],{'react':{'text':'❌','key':_0x4491f1['reactKey']}})['catch'](()=>{}),sendInteractive(_0x803d8b,_0x4491f1,box('READ\x20QR',_0x140a8b(0x1bb)+(_0x3aec60[_0x140a8b(0x1c2)]||_0x3aec60)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { uploadToUrl } from '../../libraries/toUrl.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'readqr',
+  aliases: ['qrdecode', 'scanqr'],
+  description: 'Decode a QR code from an image',
+  run: async (context) => {
+    const { client, m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    const quoted = m.quoted ? m.quoted : m;
+    const mime = quoted.mimetype || m.mimetype || '';
+    if (!/image/.test(mime)) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('READ QR', 'Reply to an image containing a QR code.'));
+    }
+
+    try {
+      const media = await quoted.download();
+      const imgUrl = await uploadToUrl(media);
+      const res = await fetch(`https://api.qrserver.com/v1/read-qr-code/?fileurl=${encodeURIComponent(imgUrl)}`, {
+        signal: AbortSignal.timeout(30000)
+      });
+      const data = await res.json();
+      const decoded = data?.[0]?.symbol?.[0]?.data;
+      if (!decoded) throw new Error('No QR code found in that image');
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('READ QR', `Decoded:\n│ ${decoded}`));
+    } catch (e) {
+      console.error('readqr error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('READ QR', `Failed: ${e.message || e}`));
+    }
+  }
+};

@@ -1,1 +1,187 @@
-const a0_0x790fb6=a0_0x50ca;(function(_0x559ed2,_0x354a0c){const _0x4dbd57=a0_0x50ca,_0x2bb336=_0x559ed2();while(!![]){try{const _0x3d055e=-parseInt(_0x4dbd57(0x183))/0x1*(-parseInt(_0x4dbd57(0x17a))/0x2)+parseInt(_0x4dbd57(0x19d))/0x3+parseInt(_0x4dbd57(0x16d))/0x4+parseInt(_0x4dbd57(0x19e))/0x5+-parseInt(_0x4dbd57(0x1ab))/0x6+-parseInt(_0x4dbd57(0x16f))/0x7+parseInt(_0x4dbd57(0x18a))/0x8*(-parseInt(_0x4dbd57(0x19f))/0x9);if(_0x3d055e===_0x354a0c)break;else _0x2bb336['push'](_0x2bb336['shift']());}catch(_0x1e84ff){_0x2bb336['push'](_0x2bb336['shift']());}}}(a0_0x1b49,0x3fa3b));import{config}from'../configuration/settings.js';import{getGroupSettings,addWarn,resetWarn,getWarnLimit,banUser}from'../database/config.js';import{resolveTargetJid}from'../libraries/lidResolver.js';function a0_0x50ca(_0x5205e3,_0x2fe181){_0x5205e3=_0x5205e3-0x169;const _0x1b49cd=a0_0x1b49();let _0x50ca9d=_0x1b49cd[_0x5205e3];return _0x50ca9d;}const DEV_NUMBER=config[a0_0x790fb6(0x179)],_num=_0x4859c9=>(_0x4859c9||'')[a0_0x790fb6(0x175)]('@')[0x0][a0_0x790fb6(0x175)](':')[0x0][a0_0x790fb6(0x19b)](/\D/g,''),_idSet=_0x2897e7=>{const _0xd953a5=a0_0x790fb6,_0xd0f033=new Set();for(const _0x30552c of[_0x2897e7[_0xd953a5(0x17d)],_0x2897e7['phone_number'],_0x2897e7['pn'],_0x2897e7['id'],_0x2897e7[_0xd953a5(0x18b)],_0x2897e7[_0xd953a5(0x194)]]){const _0x5d2050=_num(_0x30552c||'');if(_0x5d2050)_0xd0f033['add'](_0x5d2050);}return _0xd0f033;},fmt=_0x4d178f=>'╭─❏\x20「\x20ANTISPAM\x20」\x0a│\x20'+_0x4d178f+a0_0x790fb6(0x16b),FLOOD_THRESHOLD=0x8,FLOOD_WINDOW_MS=0x1770,REPEAT_THRESHOLD=0x4,REPEAT_WINDOW_MS=0x4e20,MINUTE_THRESHOLD=0x12,MINUTE_WINDOW_MS=0xea60,_msgLog=new Map(),_textLog=new Map(),_minuteLog=new Map(),_cooldown=new Map();function a0_0x1b49(){const _0x112bec=['\x20KICKED!\x0a│\x20Reason:\x20','length','slice','size','videoMessage','admin','lid','\x0a│\x20Warns:\x20','decodeJid','groupParticipantsUpdate','push','keys','participants','replace','sender','1286337OBJFAL','2054270oqtxux','11403dQAhyY','antispam',',\x20stop\x20spamming!\x0a│\x20Reason:\x20','groupMetadata','caption','get','conversation','has','extendedTextMessage','off','delete','now','202674drMzbj','next','sendMessage','\x0a│\x20Bot\x20access\x20revoked.','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','+\x20msgs\x20/\x20','57948ZFExDl','set','3280858cdheEP','flooding\x20(','participant','message','🚨\x20@','message\x20flood\x20(','split','text','chat','filter','ownerNumber','433558jlHpnB','body','hard','phoneNumber','user','value','spamming','false','repeating\x20the\x20same\x20message\x20(','2cgCLXg','\x0a│\x20Banned\x20from\x20bot.','catch','trim','some','\x20removed\x20&\x20banned!\x0a│\x20Reason:\x20','+\x20/\x20min)','3312qkEwDs','jid','fromMe','key'];a0_0x1b49=function(){return _0x112bec;};return a0_0x1b49();}function pruneMap(_0x30bed5,_0x1e0d6e=0xfa0){const _0x4002b8=a0_0x790fb6;if(_0x30bed5[_0x4002b8(0x191)]>_0x1e0d6e){const _0x23ffe5=_0x30bed5[_0x4002b8(0x199)]()[_0x4002b8(0x1ac)]()[_0x4002b8(0x17f)];_0x30bed5[_0x4002b8(0x1a9)](_0x23ffe5);}}function trackTimestamps(_0x4870d1,_0xe65d89,_0xcd102c){const _0x2f5598=a0_0x790fb6,_0x36cb0d=Date[_0x2f5598(0x1aa)]();if(!_0x4870d1['has'](_0xe65d89))_0x4870d1[_0x2f5598(0x16e)](_0xe65d89,[]);const _0x432554=_0x4870d1[_0x2f5598(0x1a4)](_0xe65d89)[_0x2f5598(0x178)](_0x2db455=>_0x36cb0d-_0x2db455<_0xcd102c);return _0x432554[_0x2f5598(0x198)](_0x36cb0d),_0x4870d1[_0x2f5598(0x16e)](_0xe65d89,_0x432554),pruneMap(_0x4870d1),_0x432554[_0x2f5598(0x18f)];}function trackRepeat(_0x31b285,_0xd24fe,_0x4fddc5){const _0x15f450=a0_0x790fb6,_0x4aa0d4=Date[_0x15f450(0x1aa)](),_0x41dd17=String(_0xd24fe||'')[_0x15f450(0x186)]()['toLowerCase']()[_0x15f450(0x190)](0x0,0xc8);if(!_0x41dd17||_0x41dd17['length']<0x2)return 0x0;if(!_textLog[_0x15f450(0x1a6)](_0x31b285))_textLog[_0x15f450(0x16e)](_0x31b285,[]);const _0x38576c=_textLog[_0x15f450(0x1a4)](_0x31b285)['filter'](_0x51e643=>_0x4aa0d4-_0x51e643['t']<_0x4fddc5);return _0x38576c[_0x15f450(0x198)]({'t':_0x4aa0d4,'text':_0x41dd17}),_textLog['set'](_0x31b285,_0x38576c),pruneMap(_textLog),_0x38576c['filter'](_0x47f505=>_0x47f505[_0x15f450(0x176)]===_0x41dd17)[_0x15f450(0x18f)];}function extractBody(_0x1cbf13){const _0x33b504=a0_0x790fb6;try{if(_0x1cbf13[_0x33b504(0x17b)])return String(_0x1cbf13[_0x33b504(0x17b)]);if(_0x1cbf13[_0x33b504(0x176)])return String(_0x1cbf13['text']);if(_0x1cbf13['message']?.[_0x33b504(0x1a5)])return String(_0x1cbf13[_0x33b504(0x172)][_0x33b504(0x1a5)]);if(_0x1cbf13['message']?.[_0x33b504(0x1a7)]?.['text'])return String(_0x1cbf13[_0x33b504(0x172)]['extendedTextMessage'][_0x33b504(0x176)]);if(_0x1cbf13['message']?.['imageMessage']?.[_0x33b504(0x1a3)])return String(_0x1cbf13[_0x33b504(0x172)]['imageMessage']['caption']);if(_0x1cbf13[_0x33b504(0x172)]?.[_0x33b504(0x192)]?.[_0x33b504(0x1a3)])return String(_0x1cbf13[_0x33b504(0x172)][_0x33b504(0x192)][_0x33b504(0x1a3)]);}catch{}return'';}export default async(_0x2215da,_0xe5e81a)=>{const _0x3a5c24=a0_0x790fb6;try{if(!_0xe5e81a||!_0xe5e81a[_0x3a5c24(0x177)]||!_0xe5e81a[_0x3a5c24(0x177)]['endsWith']('@g.us'))return;if(_0xe5e81a[_0x3a5c24(0x18d)]?.[_0x3a5c24(0x18c)])return;if(_num(_0xe5e81a[_0x3a5c24(0x19c)])===DEV_NUMBER)return;const _0x58ac5b=await getGroupSettings(_0xe5e81a[_0x3a5c24(0x177)]),_0x2820f5=_0x58ac5b?.[_0x3a5c24(0x1a0)]||_0x3a5c24(0x1a8);if(_0x2820f5===_0x3a5c24(0x1a8)||_0x2820f5===![]||_0x2820f5===_0x3a5c24(0x181))return;const _0x3f6f4e=_num(_0xe5e81a['sender']);if(!_0x3f6f4e)return;const _0x2a76e8=_0xe5e81a[_0x3a5c24(0x177)]+':'+_0x3f6f4e;if(_cooldown[_0x3a5c24(0x1a6)](_0x2a76e8)&&Date[_0x3a5c24(0x1aa)]()-_cooldown[_0x3a5c24(0x1a4)](_0x2a76e8)<0x3a98)return;const _0x385dfb=_0x2a76e8,_0x555cbd=extractBody(_0xe5e81a),_0x98f277=trackTimestamps(_msgLog,_0x385dfb,FLOOD_WINDOW_MS),_0x4b2382=trackTimestamps(_minuteLog,_0x385dfb,MINUTE_WINDOW_MS),_0x48cfa4=trackRepeat(_0x385dfb,_0x555cbd,REPEAT_WINDOW_MS),_0x258970=_0x98f277>=FLOOD_THRESHOLD,_0x904aba=_0x48cfa4>=REPEAT_THRESHOLD,_0x4ae494=_0x4b2382>=MINUTE_THRESHOLD;if(!_0x258970&&!_0x904aba&&!_0x4ae494)return;_msgLog['delete'](_0x385dfb),_textLog[_0x3a5c24(0x1a9)](_0x385dfb),_minuteLog[_0x3a5c24(0x1a9)](_0x385dfb),_cooldown[_0x3a5c24(0x16e)](_0x2a76e8,Date['now']());let _0x12b8eb=_0x3a5c24(0x180);if(_0x904aba)_0x12b8eb=_0x3a5c24(0x182)+_0x48cfa4+'x)';else{if(_0x258970)_0x12b8eb=_0x3a5c24(0x170)+_0x98f277+_0x3a5c24(0x16c)+FLOOD_WINDOW_MS/0x3e8+'s)';else{if(_0x4ae494)_0x12b8eb=_0x3a5c24(0x174)+_0x4b2382+_0x3a5c24(0x189);}}const _0x51a385=await _0x2215da[_0x3a5c24(0x1a2)](_0xe5e81a[_0x3a5c24(0x177)])[_0x3a5c24(0x185)](()=>null);if(!_0x51a385)return;const _0x3993e3=resolveTargetJid(_0xe5e81a['sender'],_0x51a385[_0x3a5c24(0x19a)])||_0xe5e81a['sender'];if(!_0x3993e3)return;const _0x5a4b1=_num(_0x3993e3)||_0x3f6f4e,_0x1de8a7=_0x2215da['decodeJid']?_0x2215da[_0x3a5c24(0x196)](_0x2215da['user']['id']):_0x2215da['user']?.['id']||'',_0x5e240a=_num(_0x1de8a7),_0x17e452=new Set([_0x5a4b1,_num(_0xe5e81a[_0x3a5c24(0x19c)]),_num(_0xe5e81a[_0x3a5c24(0x18d)]?.[_0x3a5c24(0x171)]),_num(_0xe5e81a[_0x3a5c24(0x18d)]?.['participantAlt'])][_0x3a5c24(0x178)](Boolean)),_0x596105=new Set([_0x5e240a,_num(_0x2215da[_0x3a5c24(0x17e)]?.['lid'])][_0x3a5c24(0x178)](Boolean)),_0x2db4a0=_0x51a385['participants'][_0x3a5c24(0x187)](_0x4eaf86=>{const _0x459111=_0x3a5c24;if(_0x4eaf86[_0x459111(0x193)]!==_0x459111(0x193)&&_0x4eaf86['admin']!=='superadmin')return![];const _0x506b49=_idSet(_0x4eaf86);return[..._0x17e452]['some'](_0x5afd74=>_0x506b49[_0x459111(0x1a6)](_0x5afd74));}),_0x2ee907=_0x51a385['participants'][_0x3a5c24(0x187)](_0x13eae0=>{const _0x5eb4b8=_0x3a5c24;if(_0x13eae0['admin']!=='admin'&&_0x13eae0['admin']!=='superadmin')return![];const _0xb291a0=_idSet(_0x13eae0);return[..._0x596105][_0x5eb4b8(0x187)](_0x57a392=>_0xb291a0[_0x5eb4b8(0x1a6)](_0x57a392));});if(_0x2db4a0)return;if(_0x596105['has'](_0x5a4b1)||_0x5a4b1===DEV_NUMBER)return;try{_0x5a4b1&&_0x5a4b1[_0x3a5c24(0x18f)]>=0x7&&_0x5a4b1[_0x3a5c24(0x18f)]<=0xf&&await banUser(_0x5a4b1);}catch{}try{if(_0xe5e81a[_0x3a5c24(0x18d)])await _0x2215da[_0x3a5c24(0x169)](_0xe5e81a[_0x3a5c24(0x177)],{'delete':_0xe5e81a[_0x3a5c24(0x18d)]})[_0x3a5c24(0x185)](()=>{});}catch{}const _0x27d715=_0x2820f5==='kick'||_0x2820f5===_0x3a5c24(0x17c)||_0x2820f5==='strict'||_0x2820f5==='ban';if(_0x27d715&&_0x2ee907){try{await _0x2215da[_0x3a5c24(0x197)](_0xe5e81a[_0x3a5c24(0x177)],[_0x3993e3],'remove');}catch{}return _0x2215da[_0x3a5c24(0x169)](_0xe5e81a['chat'],{'text':fmt(_0x3a5c24(0x173)+_0x5a4b1+_0x3a5c24(0x188)+_0x12b8eb+_0x3a5c24(0x16a)),'mentions':[_0x3993e3]});}let _0x1c3866=0x0,_0x2d981c=0x3;try{_0x2d981c=await getWarnLimit(_0xe5e81a[_0x3a5c24(0x177)])[_0x3a5c24(0x185)](()=>0x3)||0x3,_0x1c3866=await addWarn(_0xe5e81a['chat'],_0x5a4b1)[_0x3a5c24(0x185)](()=>0x0)||0x0;}catch{}if(_0x1c3866>=_0x2d981c&&_0x2ee907){try{await resetWarn(_0xe5e81a[_0x3a5c24(0x177)],_0x5a4b1);}catch{}try{await _0x2215da['groupParticipantsUpdate'](_0xe5e81a['chat'],[_0x3993e3],'remove');}catch{}return _0x2215da['sendMessage'](_0xe5e81a['chat'],{'text':fmt(_0x3a5c24(0x173)+_0x5a4b1+_0x3a5c24(0x18e)+_0x12b8eb+_0x3a5c24(0x195)+_0x1c3866+'/'+_0x2d981c+_0x3a5c24(0x184)),'mentions':[_0x3993e3]});}return _0x2215da['sendMessage'](_0xe5e81a[_0x3a5c24(0x177)],{'text':fmt('⚠️\x20@'+_0x5a4b1+_0x3a5c24(0x1a1)+_0x12b8eb+_0x3a5c24(0x195)+_0x1c3866+'/'+_0x2d981c+'\x0a│\x20Banned\x20from\x20using\x20the\x20bot.\x0a│\x20Keep\x20it\x20up\x20and\x20you\x27re\x20gone.'),'mentions':[_0x3993e3]});}catch(_0x158f6c){}};
+import { config } from '../configuration/settings.js';
+import { getGroupSettings, addWarn, resetWarn, getWarnLimit, banUser } from '../database/config.js';
+import { resolveTargetJid } from '../libraries/lidResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+const _idSet = (p) => {
+    const ids = new Set();
+    for (const v of [p.phoneNumber, p.phone_number, p.pn, p.id, p.jid, p.lid]) {
+        const n = _num(v || '');
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+
+const fmt = (msg) => `╭─❏ 「 ANTISPAM 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+// Flood: too many messages in a short window (not aggressive)
+const FLOOD_THRESHOLD = 8;
+const FLOOD_WINDOW_MS = 6000;
+
+// Same-text spam: identical body repeated
+const REPEAT_THRESHOLD = 4;
+const REPEAT_WINDOW_MS = 20000;
+
+// Soft rate: many msgs in one minute (backup)
+const MINUTE_THRESHOLD = 18;
+const MINUTE_WINDOW_MS = 60000;
+
+const _msgLog = new Map();
+const _textLog = new Map();
+const _minuteLog = new Map();
+const _cooldown = new Map();
+
+function pruneMap(map, max = 4000) {
+    if (map.size > max) {
+        const first = map.keys().next().value;
+        map.delete(first);
+    }
+}
+
+function trackTimestamps(map, key, windowMs) {
+    const now = Date.now();
+    if (!map.has(key)) map.set(key, []);
+    const list = map.get(key).filter(t => now - t < windowMs);
+    list.push(now);
+    map.set(key, list);
+    pruneMap(map);
+    return list.length;
+}
+
+function trackRepeat(key, text, windowMs) {
+    const now = Date.now();
+    const normalized = String(text || '').trim().toLowerCase().slice(0, 200);
+    if (!normalized || normalized.length < 2) return 0;
+    if (!_textLog.has(key)) _textLog.set(key, []);
+    const list = _textLog.get(key).filter(e => now - e.t < windowMs);
+    list.push({ t: now, text: normalized });
+    _textLog.set(key, list);
+    pruneMap(_textLog);
+    return list.filter(e => e.text === normalized).length;
+}
+
+function extractBody(m) {
+    try {
+        if (m.body) return String(m.body);
+        if (m.text) return String(m.text);
+        if (m.message?.conversation) return String(m.message.conversation);
+        if (m.message?.extendedTextMessage?.text) return String(m.message.extendedTextMessage.text);
+        if (m.message?.imageMessage?.caption) return String(m.message.imageMessage.caption);
+        if (m.message?.videoMessage?.caption) return String(m.message.videoMessage.caption);
+    } catch {}
+    return '';
+}
+
+export default async (client, m) => {
+    try {
+        if (!m || !m.chat || !m.chat.endsWith('@g.us')) return;
+        if (m.key?.fromMe) return;
+        if (_num(m.sender) === DEV_NUMBER) return;
+
+        const gs = await getGroupSettings(m.chat);
+        const mode = gs?.antispam || 'off';
+        if (mode === 'off' || mode === false || mode === 'false') return;
+
+        const senderNum = _num(m.sender);
+        if (!senderNum) return;
+
+        // cooldown after action (avoid double-kick spam)
+        const cdKey = m.chat + ':' + senderNum;
+        if (_cooldown.has(cdKey) && Date.now() - _cooldown.get(cdKey) < 15000) return;
+
+        const trackKey = cdKey;
+        const body = extractBody(m);
+
+        const floodCount = trackTimestamps(_msgLog, trackKey, FLOOD_WINDOW_MS);
+        const minuteCount = trackTimestamps(_minuteLog, trackKey, MINUTE_WINDOW_MS);
+        const repeatCount = trackRepeat(trackKey, body, REPEAT_WINDOW_MS);
+
+        const isFlood = floodCount >= FLOOD_THRESHOLD;
+        const isRepeat = repeatCount >= REPEAT_THRESHOLD;
+        const isMinute = minuteCount >= MINUTE_THRESHOLD;
+
+        if (!isFlood && !isRepeat && !isMinute) return;
+
+        _msgLog.delete(trackKey);
+        _textLog.delete(trackKey);
+        _minuteLog.delete(trackKey);
+        _cooldown.set(cdKey, Date.now());
+
+        let reason = 'spamming';
+        if (isRepeat) reason = `repeating the same message (${repeatCount}x)`;
+        else if (isFlood) reason = `flooding (${floodCount}+ msgs / ${FLOOD_WINDOW_MS / 1000}s)`;
+        else if (isMinute) reason = `message flood (${minuteCount}+ / min)`;
+
+        const meta = await client.groupMetadata(m.chat).catch(() => null);
+        if (!meta) return;
+        const sender = resolveTargetJid(m.sender, meta.participants) || m.sender;
+        if (!sender) return;
+
+        const sNum = _num(sender) || senderNum;
+        const botRaw = client.decodeJid ? client.decodeJid(client.user.id) : (client.user?.id || '');
+        const botNum = _num(botRaw);
+
+        const senderIds = new Set([sNum, _num(m.sender), _num(m.key?.participant), _num(m.key?.participantAlt)].filter(Boolean));
+        const botIds = new Set([botNum, _num(client.user?.lid)].filter(Boolean));
+        const isAdmin = meta.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...senderIds].some(n => ids.has(n));
+        });
+        const isBotAdmin = meta.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...botIds].some(n => ids.has(n));
+        });
+
+        if (isAdmin) return;
+        if (botIds.has(sNum) || sNum === DEV_NUMBER) return;
+
+        // Always ban from bot when spam detected (while antispam is on)
+        try {
+            if (sNum && sNum.length >= 7 && sNum.length <= 15) {
+                await banUser(sNum);
+            }
+        } catch {}
+
+        // Try delete the spam message
+        try {
+            if (m.key) await client.sendMessage(m.chat, { delete: m.key }).catch(() => {});
+        } catch {}
+
+        const kickMode = mode === 'kick' || mode === 'hard' || mode === 'strict' || mode === 'ban';
+
+        if (kickMode && isBotAdmin) {
+            try { await client.groupParticipantsUpdate(m.chat, [sender], 'remove'); } catch {}
+            return client.sendMessage(m.chat, {
+                text: fmt(`🚨 @${sNum} removed & banned!\n│ Reason: ${reason}\n│ Bot access revoked.`),
+                mentions: [sender]
+            });
+        }
+
+        // warn mode (or kick failed / bot not admin)
+        let warnCount = 0;
+        let MAX_WARNS = 3;
+        try {
+            MAX_WARNS = await getWarnLimit(m.chat).catch(() => 3) || 3;
+            warnCount = await addWarn(m.chat, sNum).catch(() => 0) || 0;
+        } catch {}
+
+        if (warnCount >= MAX_WARNS && isBotAdmin) {
+            try { await resetWarn(m.chat, sNum); } catch {}
+            try { await client.groupParticipantsUpdate(m.chat, [sender], 'remove'); } catch {}
+            return client.sendMessage(m.chat, {
+                text: fmt(`🚨 @${sNum} KICKED!\n│ Reason: ${reason}\n│ Warns: ${warnCount}/${MAX_WARNS}\n│ Banned from bot.`),
+                mentions: [sender]
+            });
+        }
+
+        return client.sendMessage(m.chat, {
+            text: fmt(`⚠️ @${sNum}, stop spamming!\n│ Reason: ${reason}\n│ Warns: ${warnCount}/${MAX_WARNS}\n│ Banned from using the bot.\n│ Keep it up and you're gone.`),
+            mentions: [sender]
+        });
+    } catch (e) {
+        // silent
+    }
+};

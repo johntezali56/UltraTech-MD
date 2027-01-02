@@ -1,1 +1,9 @@
-function a0_0x595c(){const _0x395981=['1312518qhlaJe','402101JEvfpw','isArray','929790HNxFzP','819nouMTW','Bot\x20Menu','2135600HVJHFM','default','object','1xFEula','1958328jDYEGa','58472NcgvRv','66rmfYAw','852270eYuNRS'];a0_0x595c=function(){return _0x395981;};return a0_0x595c();}const a0_0x1106b1=a0_0xf852;(function(_0x10dc17,_0x1deaa1){const _0x514a1a=a0_0xf852,_0x2baaad=_0x10dc17();while(!![]){try{const _0x407cda=-parseInt(_0x514a1a(0x1ae))/0x1*(-parseInt(_0x514a1a(0x1b2))/0x2)+parseInt(_0x514a1a(0x1b3))/0x3+-parseInt(_0x514a1a(0x1af))/0x4+parseInt(_0x514a1a(0x1b6))/0x5+parseInt(_0x514a1a(0x1b1))/0x6*(-parseInt(_0x514a1a(0x1b4))/0x7)+-parseInt(_0x514a1a(0x1b0))/0x8*(-parseInt(_0x514a1a(0x1b7))/0x9)+-parseInt(_0x514a1a(0x1b9))/0xa;if(_0x407cda===_0x1deaa1)break;else _0x2baaad['push'](_0x2baaad['shift']());}catch(_0x11be03){_0x2baaad['push'](_0x2baaad['shift']());}}}(a0_0x595c,0x5cb37));import*as a0_0x556edc from'../../../features/general/status.js';function a0_0xf852(_0x1c55e3,_0x23ed18){_0x1c55e3=_0x1c55e3-0x1ae;const _0x595cbf=a0_0x595c();let _0xf85283=_0x595cbf[_0x1c55e3];return _0xf85283;}const sourcePlugin=a0_0x556edc[a0_0x1106b1(0x1ba)]??a0_0x556edc,legacyCategory=a0_0x1106b1(0x1b8),wrappedPlugin=Array[a0_0x1106b1(0x1b5)](sourcePlugin)?sourcePlugin['map'](_0x3135de=>_0x3135de&&typeof _0x3135de===a0_0x1106b1(0x1bb)?{..._0x3135de,'__legacyCategory':legacyCategory}:_0x3135de):sourcePlugin&&typeof sourcePlugin===a0_0x1106b1(0x1bb)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../../features/general/status.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Bot Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

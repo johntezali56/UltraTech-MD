@@ -1,1 +1,56 @@
-function a0_0x2522(){const _0x1fb0de=['chat','antiedit','antiedit\x20off\x0a╰───────────────','Shit\x20broke,\x20couldn\x27t\x20mess\x20with\x20antiedit.\x20Try\x20later.','catch','\x20activated!\x20','27732166jMVFKG','125836EyUfyV','672431YocPvB','toLowerCase','ON\x20✅','Antiedit\x20is\x20already\x20','toUpperCase','ANTIEDIT','39fWXrwp','antiedit\x20on\x0a│\x20','2071720eUJBjv','8352906uzaByJ','reactKey','1594557RdURLo','\x0a│\x20\x0a│\x20Options:\x0a│\x20','╭─❏\x20「\x20','sendMessage','4xMhiNv','8456620AYuGEq','antiedit\x20on\x20|\x20','antiedit\x20off','72FuiEyz','\x0a│\x20\x0a│\x20📌\x20Usage:\x20','7VgnXkx','Edits\x20fly\x20under\x20the\x20radar.\x20Your\x20loss.','Every\x20sneaky\x20edit\x20gets\x20caught\x20now.\x20No\x20hiding.','.\x0a│\x20\x0a│\x20📌\x20Usage:\x20'];a0_0x2522=function(){return _0x1fb0de;};return a0_0x2522();}(function(_0x3fc021,_0x357fd6){const _0xc30a00=a0_0x48a4,_0x4d0917=_0x3fc021();while(!![]){try{const _0x2601a8=-parseInt(_0xc30a00(0x75))/0x1*(-parseInt(_0xc30a00(0x84))/0x2)+-parseInt(_0xc30a00(0x7b))/0x3*(parseInt(_0xc30a00(0x74))/0x4)+-parseInt(_0xc30a00(0x7d))/0x5+-parseInt(_0xc30a00(0x7e))/0x6*(parseInt(_0xc30a00(0x69))/0x7)+parseInt(_0xc30a00(0x67))/0x8*(-parseInt(_0xc30a00(0x80))/0x9)+parseInt(_0xc30a00(0x64))/0xa+parseInt(_0xc30a00(0x73))/0xb;if(_0x2601a8===_0x357fd6)break;else _0x4d0917['push'](_0x4d0917['shift']());}catch(_0x36d0d6){_0x4d0917['push'](_0x4d0917['shift']());}}}(a0_0x2522,0xdc1eb));function a0_0x48a4(_0x34c5b1,_0x338f20){_0x34c5b1=_0x34c5b1-0x64;const _0x252261=a0_0x2522();let _0x48a468=_0x252261[_0x34c5b1];return _0x48a468;}import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getSettings,updateSetting}from'../../database/config.js';import a0_0x58c5d4 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x342292=>{await a0_0x58c5d4(_0x342292,async()=>{const _0x11a85a=a0_0x48a4,{client:_0x37271e,m:_0x11b2be,args:_0x55cd0f,prefix:_0x54555d}=_0x342292;await _0x37271e['sendMessage'](_0x11b2be['chat'],{'react':{'text':'⌛','key':_0x11b2be[_0x11a85a(0x7f)]}});const _0x4466bc=(_0x2a0c11,_0x477428)=>{const _0x23896a=_0x11a85a;return _0x23896a(0x82)+_0x2a0c11+'」\x0a│\x20'+_0x477428+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';};try{const _0x29eaa4=await getSettings(),_0x5cd574=_0x55cd0f['join']('\x20')[_0x11a85a(0x76)]();if(_0x5cd574==='on'||_0x5cd574==='off'){const _0x33a250=_0x5cd574==='on';if(_0x29eaa4['antiedit']===_0x33a250)return await _0x37271e[_0x11a85a(0x83)](_0x11b2be[_0x11a85a(0x6d)],{'react':{'text':'❌','key':_0x11b2be[_0x11a85a(0x7f)]}})['catch'](()=>{}),await _0x37271e['sendMessage'](_0x11b2be['chat'],{'text':_0x4466bc(_0x11a85a(0x7a),_0x11a85a(0x78)+_0x5cd574[_0x11a85a(0x79)]()+_0x11a85a(0x6c)+_0x54555d+'antiedit\x20on\x20|\x20'+_0x54555d+'antiedit\x20off')},{'ad':!![]});return await updateSetting(_0x11a85a(0x6e),_0x33a250),await _0x37271e['sendMessage'](_0x11b2be[_0x11a85a(0x6d)],{'react':{'text':'✅','key':_0x11b2be[_0x11a85a(0x7f)]}}),await _0x37271e['sendMessage'](_0x11b2be[_0x11a85a(0x6d)],{'text':_0x4466bc(_0x11a85a(0x7a),'Antiedit\x20'+_0x5cd574[_0x11a85a(0x79)]()+_0x11a85a(0x72)+(_0x33a250?_0x11a85a(0x6b):_0x11a85a(0x6a))+_0x11a85a(0x68)+_0x54555d+_0x11a85a(0x65)+_0x54555d+_0x11a85a(0x66))},{'ad':!![]});}await _0x37271e[_0x11a85a(0x83)](_0x11b2be[_0x11a85a(0x6d)],{'react':{'text':'📋','key':_0x11b2be[_0x11a85a(0x7f)]}}),await sendInteractive(_0x37271e,_0x11b2be,'╭─❏\x20「\x20ANTIEDIT」\x0a│\x20Status:\x20'+(_0x29eaa4['antiedit']?_0x11a85a(0x77):'OFF\x20❌')+_0x11a85a(0x81)+_0x54555d+_0x11a85a(0x7c)+_0x54555d+_0x11a85a(0x6f));}catch(_0x2cbbdb){await _0x37271e[_0x11a85a(0x83)](_0x11b2be['chat'],{'react':{'text':'❌','key':_0x11b2be[_0x11a85a(0x7f)]}})[_0x11a85a(0x71)](()=>{}),await _0x37271e['sendMessage'](_0x11b2be[_0x11a85a(0x6d)],{'text':_0x4466bc('ANTIEDIT',_0x11a85a(0x70))},{'ad':!![]});}});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const formatStylishReply = (title, message) => {
+      return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    try {
+      const settings = await getSettings();
+
+      const value = args.join(" ").toLowerCase();
+
+      if (value === 'on' || value === 'off') {
+        const action = value === 'on';
+        if (settings.antiedit === action) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+          return await client.sendMessage(
+            m.chat,
+            { text: formatStylishReply("ANTIEDIT", `Antiedit is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}antiedit on | ${prefix}antiedit off`) },
+            { ad: true }
+          );
+        }
+
+        await updateSetting('antiedit', action);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return await client.sendMessage(
+          m.chat,
+          { text: formatStylishReply("ANTIEDIT", `Antiedit ${value.toUpperCase()} activated! ${action ? 'Every sneaky edit gets caught now. No hiding.' : 'Edits fly under the radar. Your loss.'}\n│ \n│ 📌 Usage: ${prefix}antiedit on | ${prefix}antiedit off`) },
+          { ad: true }
+        );
+      }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ANTIEDIT」
+│ Status: ${settings.antiedit ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}antiedit on\n│ ${prefix}antiedit off\n╰───────────────`);
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await client.sendMessage(
+        m.chat,
+        { text: formatStylishReply("ANTIEDIT", "Shit broke, couldn't mess with antiedit. Try later.") },
+        { ad: true }
+      );
+    }
+  });
+};

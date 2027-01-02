@@ -1,1 +1,180 @@
-function a0_0x7950(){const _0x2da562=['extendedTextMessage','add','handler','messages','7156OijbOX','menu3','contextInfo','trim','24NCcLIM','48UWZGCa','649685rejEGa','Hi\x20','lidMapping','get','\x0a╰───────────────\x0a','map','message','147111EZjuWd','@s.whatsapp.net','deviceSentMessage','name','2291823RFaNky','│\x20\x0a',',\x20@','│\x20Reply\x20with\x20a\x20number:\x0a','│\x20*','287CvmBNK','pushName','getPNForLID','join','getLIDForPN','remoteJid','1261234hzhzYc','sendMessage','0@s.whatsapp.net','delete','off','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','34ZsiGsu','45176sxyyuY','has','set','chat','│\x20Prefix:\x20','User','viewOnceMessage','╰───────────────\x0a','text','participant','key','@lid','messages.upsert','length','viewOnceMessageV2Extension','sender','viewOnceMessageV2','11LHgPAq','2924180NoZkxZ','ephemeralMessage','endsWith','6GjtbEP','╭─❏\x20「\x20'];a0_0x7950=function(){return _0x2da562;};return a0_0x7950();}const a0_0x2934a9=a0_0x1841;(function(_0x45b705,_0x21d242){const _0x516308=a0_0x1841,_0x2842b3=_0x45b705();while(!![]){try{const _0x1e515a=parseInt(_0x516308(0x1ed))/0x1*(-parseInt(_0x516308(0x209))/0x2)+parseInt(_0x516308(0x1d8))/0x3*(parseInt(_0x516308(0x20d))/0x4)+parseInt(_0x516308(0x20f))/0x5*(-parseInt(_0x516308(0x203))/0x6)+parseInt(_0x516308(0x1e1))/0x7*(-parseInt(_0x516308(0x1ee))/0x8)+parseInt(_0x516308(0x1dc))/0x9+-parseInt(_0x516308(0x200))/0xa*(parseInt(_0x516308(0x1ff))/0xb)+parseInt(_0x516308(0x20e))/0xc*(parseInt(_0x516308(0x1e7))/0xd);if(_0x1e515a===_0x21d242)break;else _0x2842b3['push'](_0x2842b3['shift']());}catch(_0x2e7d7b){_0x2842b3['push'](_0x2842b3['shift']());}}}(a0_0x7950,0x2767f));import{getCommandCategories}from'../../libraries/menuCommands.js';function a0_0x1841(_0x2ccb3a,_0x105964){_0x2ccb3a=_0x2ccb3a-0x1d2;const _0x79509e=a0_0x7950();let _0x184128=_0x79509e[_0x2ccb3a];return _0x184128;}import{getGreeting}from'../../libraries/language.js';const activeMenus=new Map(),locationQuoted=_0x10f726=>({'key':{'participant':a0_0x2934a9(0x1e9),'remoteJid':'status@broadcast'},'message':{'locationMessage':{'name':a0_0x2934a9(0x1d2)+(_0x10f726||a0_0x2934a9(0x1f3)),'jpegThumbnail':''}}}),getCategoryText=_0x37fce8=>{const _0x349cf8=a0_0x2934a9,_0x3f0329=_0x37fce8['commands']||[];return _0x349cf8(0x204)+_0x37fce8['name']+'」\x0a'+_0x3f0329['map'](_0x5a540c=>_0x349cf8(0x1e0)+_0x5a540c+'*')[_0x349cf8(0x1e4)]('\x0a')+_0x349cf8(0x1d5)+_0x349cf8(0x1ec);};export default{'name':a0_0x2934a9(0x20a),'description':'Interactive\x20category-based\x20menu\x20(reply\x20with\x20number)','run':async _0x3c78cc=>{const _0x6d3107=a0_0x2934a9,{client:_0x4b5f19,m:_0x333223,pict:_0x431289,botname:_0x3362bc,prefix:_0x4b6cc7,mode:_0x2229ea}=_0x3c78cc,_0x160c44=_0x333223[_0x6d3107(0x1fd)];await _0x4b5f19[_0x6d3107(0x1e8)](_0x333223[_0x6d3107(0x1f1)],{'react':{'text':'🤖','key':_0x333223[_0x6d3107(0x1f8)]}});if(activeMenus[_0x6d3107(0x1ef)](_0x160c44)){const {handler:_0x175524}=activeMenus[_0x6d3107(0x1d4)](_0x160c44);_0x4b5f19['ev'][_0x6d3107(0x1eb)]('messages.upsert',_0x175524),activeMenus[_0x6d3107(0x1ea)](_0x160c44);}const {categories:_0x489b7c,total:_0x10131b}=await getCommandCategories();let _0x46080b='Hello';try{_0x46080b=getGreeting();}catch{}const _0x1f14ed='╭─❏\x20「\x20Mᴇɴᴜ」\x0a'+_0x6d3107(0x1dd)+('│\x20'+_0x46080b+_0x6d3107(0x1de)+_0x333223[_0x6d3107(0x1fd)]['split']('@')[0x0]['split'](':')[0x0]+'\x0a')+'│\x20\x0a'+'│\x20Bot:\x20ULTRATECH-MD\x0a'+(_0x6d3107(0x1f2)+_0x4b6cc7+'\x0a')+('│\x20Mode:\x20'+_0x2229ea+'\x0a')+('│\x20Total\x20Commands:\x20'+_0x10131b+'\x0a')+'│\x20\x0a'+_0x6d3107(0x1df)+_0x489b7c[_0x6d3107(0x1d6)]((_0x3fb196,_0x4c9a9e)=>'│\x20'+(_0x4c9a9e+0x1)+'.\x20'+_0x3fb196[_0x6d3107(0x1db)])[_0x6d3107(0x1e4)]('\x0a')+'\x0a'+_0x6d3107(0x1f5)+_0x6d3107(0x1ec),_0x21c56c=locationQuoted(_0x333223[_0x6d3107(0x1e2)]),_0x1263dc=await _0x4b5f19['sendMessage'](_0x333223['chat'],{'image':_0x431289,'caption':_0x1f14ed,'mentions':[_0x333223['sender']],'contextInfo':{'quotedMessage':_0x21c56c['message'],'participant':_0x21c56c[_0x6d3107(0x1f8)][_0x6d3107(0x1f7)],'stanzaId':'status@broadcast'}}),_0x9e7870=_0x2a48a6=>{const _0x48809d=_0x6d3107;let _0x216cd8=_0x2a48a6?.['message'];while(_0x216cd8){if(_0x216cd8[_0x48809d(0x1da)]?.['message']){_0x216cd8=_0x216cd8[_0x48809d(0x1da)][_0x48809d(0x1d7)];continue;}if(_0x216cd8[_0x48809d(0x201)]?.[_0x48809d(0x1d7)]){_0x216cd8=_0x216cd8[_0x48809d(0x201)][_0x48809d(0x1d7)];continue;}if(_0x216cd8[_0x48809d(0x1f4)]?.[_0x48809d(0x1d7)]){_0x216cd8=_0x216cd8[_0x48809d(0x1f4)]['message'];continue;}if(_0x216cd8['viewOnceMessageV2']?.[_0x48809d(0x1d7)]){_0x216cd8=_0x216cd8[_0x48809d(0x1fe)][_0x48809d(0x1d7)];continue;}if(_0x216cd8[_0x48809d(0x1fc)]?.[_0x48809d(0x1d7)]){_0x216cd8=_0x216cd8[_0x48809d(0x1fc)]['message'];continue;}break;}return _0x216cd8;},_0x42013f=new Set([_0x333223[_0x6d3107(0x1f1)]]);try{const _0x2ec312=_0x4b5f19['signalRepository']?.[_0x6d3107(0x1d3)];if(_0x2ec312?.[_0x6d3107(0x1e3)]&&_0x333223[_0x6d3107(0x1f1)][_0x6d3107(0x202)](_0x6d3107(0x1f9))){const _0xf4589c=await _0x2ec312[_0x6d3107(0x1e3)](_0x333223[_0x6d3107(0x1f1)]);if(_0xf4589c)_0x42013f[_0x6d3107(0x206)](_0xf4589c);}if(_0x2ec312?.['getLIDForPN']&&_0x333223[_0x6d3107(0x1f1)]['endsWith'](_0x6d3107(0x1d9))){const _0x18bda7=await _0x2ec312[_0x6d3107(0x1e5)](_0x333223['chat']);if(_0x18bda7)_0x42013f['add'](_0x18bda7);}}catch{}const _0x5ebaf3=async _0x3740e1=>{const _0x5551ca=_0x6d3107;try{const _0x529490=_0x3740e1[_0x5551ca(0x208)]?.[0x0];if(!_0x529490?.[_0x5551ca(0x1d7)]||!_0x42013f[_0x5551ca(0x1ef)](_0x529490['key'][_0x5551ca(0x1e6)]))return;const _0x2bf55a=_0x9e7870(_0x529490),_0xabb6bd=_0x2bf55a?.[_0x5551ca(0x205)]?.[_0x5551ca(0x1f6)]||_0x2bf55a?.['conversation']||'',_0x2a150a=_0x2bf55a?.[_0x5551ca(0x205)]?.[_0x5551ca(0x20b)]?.['stanzaId'],_0x15e6f2=_0x2a150a===_0x1263dc[_0x5551ca(0x1f8)]['id'],_0x294017=activeMenus['get'](_0x160c44)?.['lastCategoryMessage']===_0x529490[_0x5551ca(0x1f8)]['id'],_0x53877f=_0xabb6bd[_0x5551ca(0x20c)](),_0x4db861=!_0x2a150a&&/^\d+$/['test'](_0x53877f);if(!_0x15e6f2&&!_0x294017&&!_0x4db861)return;const _0x4cd128=parseInt(_0x53877f);if(_0x53877f==='0'){const _0x489e71=locationQuoted(_0x333223['pushName']);await _0x4b5f19['sendMessage'](_0x333223[_0x5551ca(0x1f1)],{'image':_0x431289,'caption':_0x1f14ed,'mentions':[_0x333223['sender']],'contextInfo':{'quotedMessage':_0x489e71[_0x5551ca(0x1d7)],'participant':_0x489e71[_0x5551ca(0x1f8)]['participant'],'stanzaId':'status@broadcast'}}),activeMenus['set'](_0x160c44,{'sentMessage':_0x1263dc,'handler':_0x5ebaf3,'lastCategoryMessage':null});return;}if(isNaN(_0x4cd128)||_0x4cd128<0x1||_0x4cd128>_0x489b7c[_0x5551ca(0x1fb)])return;const _0x5483fe=_0x489b7c[_0x4cd128-0x1],_0x51c29f=getCategoryText(_0x5483fe);if(!_0x51c29f)return;const _0x215602=locationQuoted(_0x333223[_0x5551ca(0x1e2)]),_0x69d840=await _0x4b5f19[_0x5551ca(0x1e8)](_0x333223[_0x5551ca(0x1f1)],{'image':_0x431289,'caption':_0x51c29f,'mentions':[_0x333223[_0x5551ca(0x1fd)]],'contextInfo':{'quotedMessage':_0x215602['message'],'participant':_0x215602[_0x5551ca(0x1f8)]['participant'],'stanzaId':'status@broadcast'}});activeMenus[_0x5551ca(0x1f0)](_0x160c44,{'sentMessage':_0x1263dc,'handler':_0x5ebaf3,'lastCategoryMessage':_0x69d840[_0x5551ca(0x1f8)]['id']});}catch(_0x53e5cb){}};_0x4b5f19['ev']['on'](_0x6d3107(0x1fa),_0x5ebaf3),activeMenus[_0x6d3107(0x1f0)](_0x160c44,{'sentMessage':_0x1263dc,'handler':_0x5ebaf3,'lastCategoryMessage':null}),setTimeout(()=>{const _0x1972b7=_0x6d3107;activeMenus[_0x1972b7(0x1ef)](_0x160c44)&&(_0x4b5f19['ev']['off']('messages.upsert',activeMenus[_0x1972b7(0x1d4)](_0x160c44)[_0x1972b7(0x207)]),activeMenus[_0x1972b7(0x1ea)](_0x160c44));},0x927c0);}};
+import { getCommandCategories } from '../../libraries/menuCommands.js';
+import { getGreeting } from '../../libraries/language.js';
+
+const activeMenus = new Map();
+
+const locationQuoted = (pushName) => ({
+    key: { participant: '0@s.whatsapp.net', remoteJid: 'status@broadcast' },
+    message: {
+        locationMessage: {
+            name: `Hi ${pushName || 'User'}`,
+            jpegThumbnail: ''
+        }
+    }
+});
+
+const getCategoryText = (category) => {
+    const cmds = category.commands || [];
+    return (
+        `╭─❏ 「 ${category.name}」\n` +
+        cmds.map(cmd => `│ *${cmd}*`).join('\n') +
+        `\n╰───────────────\n` +
+        `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+    );
+};
+
+export default {
+    name: 'menu3',
+    description: 'Interactive category-based menu (reply with number)',
+    run: async (context) => {
+        const { client, m, pict, botname, prefix, mode } = context;
+        const userId = m.sender;
+
+        await client.sendMessage(m.chat, { react: { text: '🤖', key: m.key } });
+
+        if (activeMenus.has(userId)) {
+            const { handler } = activeMenus.get(userId);
+            client.ev.off('messages.upsert', handler);
+            activeMenus.delete(userId);
+        }
+
+        const { categories, total } = await getCommandCategories();
+
+        let greeting = 'Hello';
+        try { greeting = getGreeting(); } catch {}
+
+        const menuText =
+            `╭─❏ 「 Mᴇɴᴜ」\n` +
+            `│ \n` +
+            `│ ${greeting}, @${m.sender.split('@')[0].split(':')[0]}\n` +
+            `│ \n` +
+            `│ Bot: ULTRATECH-MD\n` +
+            `│ Prefix: ${prefix}\n` +
+            `│ Mode: ${mode}\n` +
+            `│ Total Commands: ${total}\n` +
+            `│ \n` +
+            `│ Reply with a number:\n` +
+            categories.map((cat, i) => `│ ${i + 1}. ${cat.name}`).join('\n') + '\n' +
+            `╰───────────────\n` +
+            `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        const quoted = locationQuoted(m.pushName);
+
+        const sentMessage = await client.sendMessage(m.chat, {
+            image: pict,
+            caption: menuText,
+            mentions: [m.sender],
+            contextInfo: {
+                quotedMessage: quoted.message,
+                participant: quoted.key.participant,
+                stanzaId: 'status@broadcast'
+            }
+        });
+
+        const unwrap = (rawMsg) => {
+            let content = rawMsg?.message;
+            while (content) {
+                if (content.deviceSentMessage?.message) { content = content.deviceSentMessage.message; continue; }
+                if (content.ephemeralMessage?.message) { content = content.ephemeralMessage.message; continue; }
+                if (content.viewOnceMessage?.message) { content = content.viewOnceMessage.message; continue; }
+                if (content.viewOnceMessageV2?.message) { content = content.viewOnceMessageV2.message; continue; }
+                if (content.viewOnceMessageV2Extension?.message) { content = content.viewOnceMessageV2Extension.message; continue; }
+                break;
+            }
+            return content;
+        };
+
+        const chatIds = new Set([m.chat]);
+        try {
+            const lm = client.signalRepository?.lidMapping;
+            if (lm?.getPNForLID && m.chat.endsWith('@lid')) {
+                const pn = await lm.getPNForLID(m.chat);
+                if (pn) chatIds.add(pn);
+            }
+            if (lm?.getLIDForPN && m.chat.endsWith('@s.whatsapp.net')) {
+                const lid = await lm.getLIDForPN(m.chat);
+                if (lid) chatIds.add(lid);
+            }
+        } catch {}
+
+        const replyHandler = async (update) => {
+            try {
+                const message = update.messages?.[0];
+                if (!message?.message || !chatIds.has(message.key.remoteJid)) return;
+
+                const content = unwrap(message);
+                const text = content?.extendedTextMessage?.text || content?.conversation || '';
+                const stanzaId = content?.extendedTextMessage?.contextInfo?.stanzaId;
+
+                const isReplyToMenu = stanzaId === sentMessage.key.id;
+                const isReplyToCategory = activeMenus.get(userId)?.lastCategoryMessage === message.key.id;
+                const userInput = text.trim();
+                const isPlainNumber = !stanzaId && /^\d+$/.test(userInput);
+                if (!isReplyToMenu && !isReplyToCategory && !isPlainNumber) return;
+
+                const selectedNumber = parseInt(userInput);
+
+                if (userInput === '0') {
+                    const quotedMsg = locationQuoted(m.pushName);
+                    await client.sendMessage(m.chat, {
+                        image: pict,
+                        caption: menuText,
+                        mentions: [m.sender],
+                        contextInfo: {
+                            quotedMessage: quotedMsg.message,
+                            participant: quotedMsg.key.participant,
+                            stanzaId: 'status@broadcast'
+                        }
+                    });
+                    activeMenus.set(userId, {
+                        sentMessage,
+                        handler: replyHandler,
+                        lastCategoryMessage: null
+                    });
+                    return;
+                }
+
+                if (isNaN(selectedNumber) || selectedNumber < 1 || selectedNumber > categories.length) {
+                    return;
+                }
+
+                const category = categories[selectedNumber - 1];
+                const commandsText = getCategoryText(category);
+                if (!commandsText) return;
+
+                const quotedMsg = locationQuoted(m.pushName);
+                const categoryMessage = await client.sendMessage(m.chat, {
+                    image: pict,
+                    caption: commandsText,
+                    mentions: [m.sender],
+                    contextInfo: {
+                        quotedMessage: quotedMsg.message,
+                        participant: quotedMsg.key.participant,
+                        stanzaId: 'status@broadcast'
+                    }
+                });
+
+                activeMenus.set(userId, {
+                    sentMessage,
+                    handler: replyHandler,
+                    lastCategoryMessage: categoryMessage.key.id
+                });
+            } catch (e) {
+            }
+        };
+
+        client.ev.on('messages.upsert', replyHandler);
+        activeMenus.set(userId, {
+            sentMessage,
+            handler: replyHandler,
+            lastCategoryMessage: null
+        });
+
+        setTimeout(() => {
+            if (activeMenus.has(userId)) {
+                client.ev.off('messages.upsert', activeMenus.get(userId).handler);
+                activeMenus.delete(userId);
+            }
+        }, 600000);
+    }
+};

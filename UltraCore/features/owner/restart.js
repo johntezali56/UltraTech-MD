@@ -1,1 +1,15 @@
-(function(_0x22b49f,_0x3a5ba3){const _0x17040a=a0_0x8ddb,_0x3e37df=_0x22b49f();while(!![]){try{const _0x5e3fc6=parseInt(_0x17040a(0x129))/0x1*(parseInt(_0x17040a(0x11c))/0x2)+parseInt(_0x17040a(0x122))/0x3+parseInt(_0x17040a(0x128))/0x4*(-parseInt(_0x17040a(0x11e))/0x5)+-parseInt(_0x17040a(0x11f))/0x6+-parseInt(_0x17040a(0x120))/0x7*(-parseInt(_0x17040a(0x123))/0x8)+-parseInt(_0x17040a(0x12a))/0x9+-parseInt(_0x17040a(0x11d))/0xa*(-parseInt(_0x17040a(0x124))/0xb);if(_0x5e3fc6===_0x3a5ba3)break;else _0x3e37df['push'](_0x3e37df['shift']());}catch(_0x394ad0){_0x3e37df['push'](_0x3e37df['shift']());}}}(a0_0x2e31,0x482a6));import{publicRestartGuard}from'../../libraries/developerAccess.js';function a0_0x8ddb(_0x2737d2,_0x1bff92){_0x2737d2=_0x2737d2-0x11c;const _0x2e3127=a0_0x2e31();let _0x8ddbdf=_0x2e3127[_0x2737d2];return _0x8ddbdf;}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2e31(){const _0x163c76=['1323670hEFgTN','114395AdkGuD','2171862MwkCql','548401vOsUpe','chat','1079094PephyK','8HTcnOQ','55hmchpi','catch','sendMessage','╭─❏\x20「\x20RESTART」\x0a│\x20Restarting\x20UltraTech-MD...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','20PRytNv','10009CDgKMC','4392522KeWRxH','32yNoXFb'];a0_0x2e31=function(){return _0x163c76;};return a0_0x2e31();}export default async _0x148fdc=>{await publicRestartGuard(_0x148fdc,async()=>{const _0x3388d9=a0_0x8ddb,{client:_0x978182,m:_0x328b76}=_0x148fdc;await _0x978182['sendMessage'](_0x328b76[_0x3388d9(0x121)],{'react':{'text':'⌛','key':_0x328b76['reactKey']}})['catch'](()=>{}),await sendInteractive(_0x978182,_0x328b76,_0x3388d9(0x127)),await _0x978182[_0x3388d9(0x126)](_0x328b76[_0x3388d9(0x121)],{'react':{'text':'✅','key':_0x328b76['reactKey']}})[_0x3388d9(0x125)](()=>{}),setTimeout(()=>{process['exit'](0x0);},0xbb8);});};
+import { publicRestartGuard } from '../../libraries/developerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await publicRestartGuard(context, async () => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(client, m, `╭─❏ 「 RESTART」
+│ Restarting UltraTech-MD...
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        setTimeout(() => { process.exit(0); }, 3000);
+    });
+};

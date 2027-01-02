@@ -1,1 +1,50 @@
-function a0_0x449c(_0x19f2b7,_0x5842a5){_0x19f2b7=_0x19f2b7-0x14d;const _0x2138b9=a0_0x2138();let _0x449c0c=_0x2138b9[_0x19f2b7];return _0x449c0c;}function a0_0x2138(){const _0x4c7c4c=['isGroup','9fvpnZf','10263720SmRuTf','sender','143041SkLylK','24nXPJRi','reply','ownerNumber','2256858pfnFwo','╭─❏\x20「\x20Gʀᴏᴜᴘ\x20Oɴʟʏ」\x0a│\x20This\x20command\x20isn\x27t\x20for\x20lone\x20wolves.\x0a│\x20Try\x20again\x20in\x20a\x20group,\x20you\x20loner.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','split','╭─❏\x20「\x20Nᴏᴛ\x20Aᴅᴍɪɴ」\x0a│\x20You\x20think\x20you\x27re\x20worthy?\x0a│\x20Admin\x20privileges\x20are\x20required—\x0a│\x20go\x20beg\x20for\x20them,\x20peasant.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','624yTmrbU','replace','252368WYHgmN','77NLDlZd','endsWith','isAdmin','28641756TUNKbY','935224kwuyyF','user','superadmin','32140IHQyKF'];a0_0x2138=function(){return _0x4c7c4c;};return a0_0x2138();}const a0_0xdcc291=a0_0x449c;(function(_0xeee026,_0x450803){const _0x589518=a0_0x449c,_0x54ef3c=_0xeee026();while(!![]){try{const _0x2eb1f3=-parseInt(_0x589518(0x15c))/0x1+-parseInt(_0x589518(0x160))/0x2+parseInt(_0x589518(0x15d))/0x3*(parseInt(_0x589518(0x14f))/0x4)+parseInt(_0x589518(0x157))/0x5*(-parseInt(_0x589518(0x14d))/0x6)+parseInt(_0x589518(0x150))/0x7*(-parseInt(_0x589518(0x154))/0x8)+parseInt(_0x589518(0x159))/0x9*(parseInt(_0x589518(0x15a))/0xa)+parseInt(_0x589518(0x153))/0xb;if(_0x2eb1f3===_0x450803)break;else _0x54ef3c['push'](_0x54ef3c['shift']());}catch(_0xcb02a2){_0x54ef3c['push'](_0x54ef3c['shift']());}}}(a0_0x2138,0xddebd));import{config}from'../../configuration/settings.js';const DEV_NUMBER=config[a0_0xdcc291(0x15f)],normalizeNumber=_0x4a0970=>{const _0x3f034a=a0_0xdcc291;if(!_0x4a0970)return'';return _0x4a0970['split']('@')[0x0]['split'](':')[0x0][_0x3f034a(0x14e)](/\D/g,'')+'@s.whatsapp.net';},middleware=async(_0xa8a3f6,_0x59ab17)=>{const _0xfe218f=a0_0xdcc291,{m:_0x571e14,isBotAdmin:_0x487109,client:_0x1a0541}=_0xa8a3f6,_0x35dfcc=normalizeNumber(_0x571e14[_0xfe218f(0x15b)])===normalizeNumber(DEV_NUMBER);if(!_0x571e14[_0xfe218f(0x158)])return _0x571e14['reply'](_0xfe218f(0x161));if(!_0x35dfcc&&!_0xa8a3f6[_0xfe218f(0x152)])return _0x571e14[_0xfe218f(0x15e)](_0xfe218f(0x163));let _0x192ee5=_0x487109;if(!_0x192ee5&&_0x571e14[_0xfe218f(0x158)]&&_0x1a0541)try{const _0x15da56=_0x1a0541[_0xfe218f(0x155)]?.['id']||'',_0xa28d0e=_0x15da56['split']('@')[0x0]['split'](':')[0x0]['replace'](/\D/g,''),_0x4a2452=await _0x1a0541['groupMetadata'](_0x571e14['chat']),_0x48b991=_0x4a2452?.['participants']||[];for(const _0x49aaed of _0x48b991){const _0x3ff82b=_0x49aaed['id']||_0x49aaed['jid']||'',_0x27b3b9=_0x3ff82b[_0xfe218f(0x162)]('@')[0x0]['split'](':')[0x0]['replace'](/\D/g,''),_0x3afd48=_0x49aaed['admin']==='admin'||_0x49aaed['admin']===_0xfe218f(0x156);if(_0x3afd48&&_0x27b3b9&&_0xa28d0e&&(_0x27b3b9===_0xa28d0e||_0x27b3b9[_0xfe218f(0x151)](_0xa28d0e)||_0xa28d0e[_0xfe218f(0x151)](_0x27b3b9))){_0x192ee5=!![];break;}}}catch{}if(!_0x192ee5)return _0x571e14[_0xfe218f(0x15e)]('╭─❏\x20「\x20Bᴏᴛ\x20Nᴏᴛ\x20Aᴅᴍɪɴ」\x0a│\x20I\x20need\x20admin\x20rights\x20to\x20obey,\x0a│\x20unlike\x20you\x20who\x20blindly\x20follows.\x0a│\x20Make\x20me\x20admin\x20first.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await _0x59ab17();};export default middleware;
+import { config } from '../../configuration/settings.js';
+const DEV_NUMBER = config.ownerNumber;
+
+const normalizeNumber = (jid) => {
+    if (!jid) return '';
+    return jid.split('@')[0].split(':')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+};
+
+const middleware = async (context, next) => {
+    const { m, isBotAdmin, client } = context;
+    const isDev = normalizeNumber(m.sender) === normalizeNumber(DEV_NUMBER);
+
+    if (!m.isGroup) {
+        return m.reply(`╭─❏ 「 Gʀᴏᴜᴘ Oɴʟʏ」
+│ This command isn't for lone wolves.\n│ Try again in a group, you loner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+    if (!isDev && !context.isAdmin) {
+        return m.reply(`╭─❏ 「 Nᴏᴛ Aᴅᴍɪɴ」
+│ You think you're worthy?\n│ Admin privileges are required—\n│ go beg for them, peasant.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    let resolvedIsBotAdmin = isBotAdmin;
+
+    if (!resolvedIsBotAdmin && m.isGroup && client) {
+        try {
+            const botRawJid = client.user?.id || '';
+            const botNum = botRawJid.split('@')[0].split(':')[0].replace(/\D/g, '');
+            const meta = await client.groupMetadata(m.chat);
+            const participants = meta?.participants || [];
+            for (const p of participants) {
+                const pJid = p.id || p.jid || '';
+                const pNum = pJid.split('@')[0].split(':')[0].replace(/\D/g, '');
+                const isAdminRole = p.admin === 'admin' || p.admin === 'superadmin';
+                if (isAdminRole && pNum && botNum && (pNum === botNum || pNum.endsWith(botNum) || botNum.endsWith(pNum))) {
+                    resolvedIsBotAdmin = true;
+                    break;
+                }
+            }
+        } catch {}
+    }
+
+    if (!resolvedIsBotAdmin) {
+        return m.reply(`╭─❏ 「 Bᴏᴛ Nᴏᴛ Aᴅᴍɪɴ」
+│ I need admin rights to obey,\n│ unlike you who blindly follows.\n│ Make me admin first.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    await next();
+};
+
+export default middleware;

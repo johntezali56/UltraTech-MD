@@ -1,1 +1,80 @@
-const a0_0x14f404=a0_0x23ad;(function(_0x30a821,_0x23b80d){const _0x5a985f=a0_0x23ad,_0x2a1fda=_0x30a821();while(!![]){try{const _0x202427=-parseInt(_0x5a985f(0x87))/0x1+-parseInt(_0x5a985f(0x86))/0x2+parseInt(_0x5a985f(0x77))/0x3*(-parseInt(_0x5a985f(0x7a))/0x4)+parseInt(_0x5a985f(0x83))/0x5*(-parseInt(_0x5a985f(0x7f))/0x6)+parseInt(_0x5a985f(0x76))/0x7+-parseInt(_0x5a985f(0x82))/0x8+-parseInt(_0x5a985f(0x7c))/0x9*(-parseInt(_0x5a985f(0x8f))/0xa);if(_0x202427===_0x23b80d)break;else _0x2a1fda['push'](_0x2a1fda['shift']());}catch(_0x3ace6){_0x2a1fda['push'](_0x2a1fda['shift']());}}}(a0_0x1d5e,0xe8cab));import a0_0x529422 from'../../utilities/botUtil/ownerAccess.js';function a0_0x1d5e(){const _0x5f4196=['15LlqiEP','chat','toLowerCase','643052oxowff','afterread','9jhkrcL','Send\x20a\x20message\x20that\x20disappears\x20N\x20seconds\x20after\x20being\x20read','trim','279654sBjmWC','min','sendMessage','6221512mpIvYc','105oJRLAe','startsWith','now','3734730hXyvlB','965189KwyOUr','catch','match','afr','╭─❏\x20「\x20AFTERREAD」\x0a│\x20Provide\x20text.\x0a│\x20Example:\x20.afterread\x20Hello\x0a│\x20Example:\x20.afr\x2010\x20This\x20vanishes\x20after\x20read\x0a│\x20Example:\x20.afr\x202m\x20Read\x20me\x20then\x20I\x20go\x0a╰───────────────','slice','max','reactKey','58690460blYOwu','3341212VLQTHK'];a0_0x1d5e=function(){return _0x5f4196;};return a0_0x1d5e();}function a0_0x23ad(_0x3670fd,_0x73425f){_0x3670fd=_0x3670fd-0x76;const _0x1d5e8c=a0_0x1d5e();let _0x23ad82=_0x1d5e8c[_0x3670fd];return _0x23ad82;}import{sendInteractive}from'../../libraries/sendInteractive.js';function parseDurationAndText(_0x2526c5){const _0x26d64d=a0_0x23ad,_0x170524=String(_0x2526c5||'')[_0x26d64d(0x7e)]();if(!_0x170524)return{'secs':0x5,'body':''};const _0x3b6164=_0x170524[_0x26d64d(0x89)](/^(\d+)\s*(s|sec|secs|m|min|mins)?\s+([\s\S]+)$/i);if(_0x3b6164){let _0x469d25=parseInt(_0x3b6164[0x1],0xa);const _0x14ee8c=(_0x3b6164[0x2]||'s')['toLowerCase']();if(_0x14ee8c[_0x26d64d(0x84)]('m'))_0x469d25=_0x469d25*0x3c;return _0x469d25=Math['max'](0x1,Math[_0x26d64d(0x80)](0x15180,_0x469d25)),{'secs':_0x469d25,'body':_0x3b6164[0x3][_0x26d64d(0x7e)]()};}const _0x159d29=_0x170524[_0x26d64d(0x89)](/^(\d+)\s*(s|sec|secs|m|min|mins)?$/i);if(_0x159d29){let _0x16dc21=parseInt(_0x159d29[0x1],0xa);const _0x3f223b=(_0x159d29[0x2]||'s')[_0x26d64d(0x79)]();if(_0x3f223b[_0x26d64d(0x84)]('m'))_0x16dc21=_0x16dc21*0x3c;return _0x16dc21=Math[_0x26d64d(0x8d)](0x1,Math[_0x26d64d(0x80)](0x15180,_0x16dc21)),{'secs':_0x16dc21,'body':''};}return{'secs':0x5,'body':_0x170524};}export default{'name':a0_0x14f404(0x7b),'aliases':[a0_0x14f404(0x8a)],'description':a0_0x14f404(0x7d),'run':async _0x63747d=>{await a0_0x529422(_0x63747d,async()=>{const _0x348a42=a0_0x23ad,{client:_0x46bdf7,m:_0x5c7878,text:_0x50edea}=_0x63747d;await _0x46bdf7[_0x348a42(0x81)](_0x5c7878[_0x348a42(0x78)],{'react':{'text':'⌛','key':_0x5c7878[_0x348a42(0x8e)]}});const {secs:_0x2956af,body:_0x57a112}=parseDurationAndText(_0x50edea);if(!_0x57a112)return await _0x46bdf7['sendMessage'](_0x5c7878[_0x348a42(0x78)],{'react':{'text':'❌','key':_0x5c7878['reactKey']}})[_0x348a42(0x88)](()=>{}),sendInteractive(_0x46bdf7,_0x5c7878,_0x348a42(0x8b));try{await _0x46bdf7['relayMessage'](_0x5c7878[_0x348a42(0x78)],{'extendedTextMessage':{'text':_0x57a112,'previewType':0x0,'contextInfo':{'expiration':0x0,'ephemeralSettingTimestamp':Date[_0x348a42(0x85)](),'disappearingMode':{'initiator':0x0,'trigger':0x1},'afterReadDuration':_0x2956af},'inviteLinkGroupTypeV2':0x0}},{}),await _0x46bdf7[_0x348a42(0x81)](_0x5c7878[_0x348a42(0x78)],{'react':{'text':'✅','key':_0x5c7878[_0x348a42(0x8e)]}});}catch(_0x4d1a88){await _0x46bdf7['sendMessage'](_0x5c7878[_0x348a42(0x78)],{'react':{'text':'❌','key':_0x5c7878[_0x348a42(0x8e)]}})['catch'](()=>{}),await sendInteractive(_0x46bdf7,_0x5c7878,'╭─❏\x20「\x20AFTERREAD」\x0a│\x20Failed.\x0a│\x20'+String(_0x4d1a88?.['message']||_0x4d1a88)[_0x348a42(0x8c)](0x0,0xb4)+'\x0a╰───────────────');}});}};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+function parseDurationAndText(raw) {
+  const s = String(raw || '').trim();
+  if (!s) return { secs: 5, body: '' };
+
+  const lead = s.match(/^(\d+)\s*(s|sec|secs|m|min|mins)?\s+([\s\S]+)$/i);
+  if (lead) {
+    let secs = parseInt(lead[1], 10);
+    const u = (lead[2] || 's').toLowerCase();
+    if (u.startsWith('m')) secs = secs * 60;
+    secs = Math.max(1, Math.min(86400, secs));
+    return { secs, body: lead[3].trim() };
+  }
+
+  const onlyNum = s.match(/^(\d+)\s*(s|sec|secs|m|min|mins)?$/i);
+  if (onlyNum) {
+    let secs = parseInt(onlyNum[1], 10);
+    const u = (onlyNum[2] || 's').toLowerCase();
+    if (u.startsWith('m')) secs = secs * 60;
+    secs = Math.max(1, Math.min(86400, secs));
+    return { secs, body: '' };
+  }
+
+  return { secs: 5, body: s };
+}
+
+export default {
+  name: 'afterread',
+  aliases: ['afr'],
+  description: 'Send a message that disappears N seconds after being read',
+  run: async (context) => {
+    await ownerGuard(context, async () => {
+      const { client, m, text } = context;
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+      const { secs, body } = parseDurationAndText(text);
+      if (!body) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(
+          client,
+          m,
+          `╭─❏ 「 AFTERREAD」\n│ Provide text.\n│ Example: .afterread Hello\n│ Example: .afr 10 This vanishes after read\n│ Example: .afr 2m Read me then I go\n╰───────────────`
+        );
+      }
+
+      try {
+        await client.relayMessage(
+          m.chat,
+          {
+            extendedTextMessage: {
+              text: body,
+              previewType: 0,
+              contextInfo: {
+                expiration: 0,
+                ephemeralSettingTimestamp: Date.now(),
+                disappearingMode: {
+                  initiator: 0,
+                  trigger: 1
+                },
+                afterReadDuration: secs
+              },
+              inviteLinkGroupTypeV2: 0
+            }
+          },
+          {}
+        );
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      } catch (e) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(
+          client,
+          m,
+          `╭─❏ 「 AFTERREAD」\n│ Failed.\n│ ${String(e?.message || e).slice(0, 180)}\n╰───────────────`
+        );
+      }
+    });
+  }
+};

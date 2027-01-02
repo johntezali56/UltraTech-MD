@@ -1,1 +1,40 @@
-function a0_0x4032(){const _0x3be0cb=['1556rbNvDu','slice','8270IUdeSr','title','stats','│\x20Link:\x20','1053TCCuKT','👤\x20Name:\x20','videos','│\x20Videos:\x20','112vAuoXc','link','50862bYBMbs','bio','│\x20Following:\x20','│\x20Region:\x20','join','5432712uvHGts','catch','avatarUrl','name','reactKey','275OKIUhF','replace','236BWQfCZ','│\x20Likes:\x20','error','│\x20Followers:\x20','│\x20Bio:\x20','408GPksJN','844068DIxmsy','│\x20Verified:\x20','3759245HNPomH','sendMessage','region','chat','description','avatar','375jzIhgm','username','profile\x20not\x20found','╭─❏\x20「\x20TIKTOK\x20PROFILE」\x0a│\x20','trim'];a0_0x4032=function(){return _0x3be0cb;};return a0_0x4032();}function a0_0x48f2(_0x4b0dcb,_0x313d23){_0x4b0dcb=_0x4b0dcb-0x156;const _0x4032eb=a0_0x4032();let _0x48f2d9=_0x4032eb[_0x4b0dcb];return _0x48f2d9;}(function(_0x417b8d,_0x472083){const _0x5d9a2b=a0_0x48f2,_0x49e4f0=_0x417b8d();while(!![]){try{const _0x7e9d48=-parseInt(_0x5d9a2b(0x167))/0x1*(-parseInt(_0x5d9a2b(0x16c))/0x2)+parseInt(_0x5d9a2b(0x15e))/0x3*(-parseInt(_0x5d9a2b(0x159))/0x4)+-parseInt(_0x5d9a2b(0x161))/0x5+-parseInt(_0x5d9a2b(0x178))/0x6*(parseInt(_0x5d9a2b(0x176))/0x7)+-parseInt(_0x5d9a2b(0x17d))/0x8+-parseInt(_0x5d9a2b(0x172))/0x9*(parseInt(_0x5d9a2b(0x16e))/0xa)+-parseInt(_0x5d9a2b(0x157))/0xb*(-parseInt(_0x5d9a2b(0x15f))/0xc);if(_0x7e9d48===_0x472083)break;else _0x49e4f0['push'](_0x49e4f0['shift']());}catch(_0x1dd9dd){_0x49e4f0['push'](_0x49e4f0['shift']());}}}(a0_0x4032,0x5c7f8));import{sendInteractive}from'../../libraries/sendInteractive.js';import{nexrayGet}from'../../libraries/downloaderChain.js';export default async _0x5cf270=>{const _0x142bff=a0_0x48f2,{client:_0x142981,m:_0x11e130,text:_0x5a779b,prefix:_0x4e4323}=_0x5cf270;await _0x142981[_0x142bff(0x162)](_0x11e130['chat'],{'react':{'text':'⌛','key':_0x11e130['reactKey']}})[_0x142bff(0x17e)](()=>{});const _0x26599b=_0x340ba5=>_0x142bff(0x16a)+_0x340ba5+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x5a779b)return await _0x142981[_0x142bff(0x162)](_0x11e130[_0x142bff(0x164)],{'react':{'text':'❌','key':_0x11e130['reactKey']}})[_0x142bff(0x17e)](()=>{}),sendInteractive(_0x142981,_0x11e130,_0x26599b('Example:\x20'+_0x4e4323+'ttstalk\x20username'));try{const _0x4e3f26=_0x5a779b[_0x142bff(0x16b)]()[_0x142bff(0x158)](/^@/,''),_0x5b3ea1=await nexrayGet('/stalker/tiktok',{'username':_0x4e3f26});if(!_0x5b3ea1)throw new Error(_0x142bff(0x169));const _0x371578=[_0x142bff(0x173)+(_0x5b3ea1[_0x142bff(0x180)]||_0x5b3ea1[_0x142bff(0x16f)]||'-'),'│\x20@'+(_0x5b3ea1[_0x142bff(0x168)]||_0x4e3f26),_0x142bff(0x15d)+(_0x5b3ea1[_0x142bff(0x179)]||_0x5b3ea1[_0x142bff(0x165)]||'-')[_0x142bff(0x16d)](0x0,0xc8),_0x142bff(0x160)+(_0x5b3ea1['verified']?'Yes':'No'),_0x142bff(0x15c)+(_0x5b3ea1[_0x142bff(0x170)]?.['followers']??'-'),_0x142bff(0x17a)+(_0x5b3ea1['stats']?.['following']??'-'),_0x142bff(0x15a)+(_0x5b3ea1['stats']?.['likes']??'-'),_0x142bff(0x175)+(_0x5b3ea1[_0x142bff(0x170)]?.[_0x142bff(0x174)]??'-'),_0x142bff(0x17b)+(_0x5b3ea1[_0x142bff(0x163)]||'-'),_0x142bff(0x171)+(_0x5b3ea1[_0x142bff(0x177)]||'https://www.tiktok.com/@'+_0x4e3f26)][_0x142bff(0x17c)]('\x0a'),_0x243799=_0x5b3ea1[_0x142bff(0x166)]||_0x5b3ea1[_0x142bff(0x17f)]||_0x5b3ea1['thumbnail'];_0x243799?await _0x142981[_0x142bff(0x162)](_0x11e130[_0x142bff(0x164)],{'image':{'url':_0x243799},'caption':_0x26599b(_0x371578)}):await sendInteractive(_0x142981,_0x11e130,_0x26599b(_0x371578)),await _0x142981['sendMessage'](_0x11e130[_0x142bff(0x164)],{'react':{'text':'✅','key':_0x11e130[_0x142bff(0x156)]}})['catch'](()=>{});}catch(_0x5408ad){console[_0x142bff(0x15b)]('ttstalk\x20error:',_0x5408ad),await _0x142981[_0x142bff(0x162)](_0x11e130[_0x142bff(0x164)],{'react':{'text':'❌','key':_0x11e130['reactKey']}})[_0x142bff(0x17e)](()=>{}),sendInteractive(_0x142981,_0x11e130,_0x26599b('Failed:\x20'+_0x5408ad['message']));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { nexrayGet } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 TIKTOK PROFILE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}ttstalk username`));
+  }
+  try {
+    const username = text.trim().replace(/^@/, '');
+    const d = await nexrayGet('/stalker/tiktok', { username });
+    if (!d) throw new Error('profile not found');
+    const lines = [
+      `👤 Name: ${d.name || d.title || '-'}`,
+      `│ @${d.username || username}`,
+      `│ Bio: ${(d.bio || d.description || '-').slice(0, 200)}`,
+      `│ Verified: ${d.verified ? 'Yes' : 'No'}`,
+      `│ Followers: ${d.stats?.followers ?? '-'}`,
+      `│ Following: ${d.stats?.following ?? '-'}`,
+      `│ Likes: ${d.stats?.likes ?? '-'}`,
+      `│ Videos: ${d.stats?.videos ?? '-'}`,
+      `│ Region: ${d.region || '-'}`,
+      `│ Link: ${d.link || `https://www.tiktok.com/@${username}`}`
+    ].join('\n');
+    const avatar = d.avatar || d.avatarUrl || d.thumbnail;
+    if (avatar) {
+      await client.sendMessage(m.chat, { image: { url: avatar }, caption: fmt(lines) });
+    } else {
+      await sendInteractive(client, m, fmt(lines));
+    }
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('ttstalk error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

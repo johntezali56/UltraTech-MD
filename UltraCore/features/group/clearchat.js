@@ -1,1 +1,27 @@
-function a0_0x2b47(_0x13e90d,_0x559edb){_0x13e90d=_0x13e90d-0x136;const _0x2df509=a0_0x2df5();let _0x2b4786=_0x2df509[_0x13e90d];return _0x2b4786;}const a0_0x132d92=a0_0x2b47;(function(_0x5d5ed2,_0x59656f){const _0x232377=a0_0x2b47,_0x5d4bde=_0x5d5ed2();while(!![]){try{const _0x3b1deb=-parseInt(_0x232377(0x149))/0x1*(parseInt(_0x232377(0x136))/0x2)+-parseInt(_0x232377(0x144))/0x3+parseInt(_0x232377(0x139))/0x4*(parseInt(_0x232377(0x138))/0x5)+parseInt(_0x232377(0x14a))/0x6+parseInt(_0x232377(0x142))/0x7+-parseInt(_0x232377(0x146))/0x8+parseInt(_0x232377(0x143))/0x9*(parseInt(_0x232377(0x13d))/0xa);if(_0x3b1deb===_0x59656f)break;else _0x5d4bde['push'](_0x5d4bde['shift']());}catch(_0x13083e){_0x5d4bde['push'](_0x5d4bde['shift']());}}}(a0_0x2df5,0x18f7e));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2df5(){const _0x5822c8=['27CNycxF','470535TsiELG','╭─❏\x20「\x20ACCESS\x20DENIED\x20」\x0a│\x20This\x20command\x20can\x20only\x20be\x20used\x20by\x20the\x20linked\x20bot\x20account.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1298080hQeUgT','messageTimestamp','reply','1rkAwKB','239304bABDKg','Clear\x20the\x20current\x20chat\x20from\x20the\x20linked\x20bot\x20account','chat','floor','slice','wipe','208786tbPARm','catch','35ZpflGt','48732DfeBpH','fromMe','╭─❏\x20「\x20CLEAR\x20FAILED\x20」\x0a│\x20','message','755880isprpf','key','sendMessage','reactKey','clearchat','1216873NLCCpN'];a0_0x2df5=function(){return _0x5822c8;};return a0_0x2df5();}export default{'name':a0_0x132d92(0x141),'aliases':['clear',a0_0x132d92(0x14f)],'description':a0_0x132d92(0x14b),'run':async _0x45f3b5=>{const _0x3bfa9d=a0_0x132d92,{client:_0x23aa7b,m:_0x5cca71,itsMe:_0x44694f}=_0x45f3b5;if(!(_0x44694f||_0x5cca71?.['key']?.[_0x3bfa9d(0x13a)]||_0x5cca71?.[_0x3bfa9d(0x13a)])){await _0x5cca71?.[_0x3bfa9d(0x148)]?.(_0x3bfa9d(0x145));return;}await _0x23aa7b[_0x3bfa9d(0x13f)](_0x5cca71[_0x3bfa9d(0x14c)],{'react':{'text':'🧹','key':_0x5cca71[_0x3bfa9d(0x140)]}})[_0x3bfa9d(0x137)](()=>{});try{const _0x7ac6cc=_0x5cca71?.['key']?[{'key':_0x5cca71[_0x3bfa9d(0x13e)],'messageTimestamp':_0x5cca71[_0x3bfa9d(0x147)]||Math[_0x3bfa9d(0x14d)](Date['now']()/0x3e8)}]:undefined;await _0x23aa7b['chatModify']({'clear':!![],'lastMessages':_0x7ac6cc},_0x5cca71['chat']),await sendInteractive(_0x23aa7b,_0x5cca71,'╭─❏\x20「\x20CHAT\x20CLEARED\x20」\x0a│\x20This\x20chat\x20was\x20cleared\x20from\x20the\x20linked\x20bot\x20account.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x3c78bc){await _0x23aa7b[_0x3bfa9d(0x13f)](_0x5cca71[_0x3bfa9d(0x14c)],{'react':{'text':'❌','key':_0x5cca71['reactKey']}})[_0x3bfa9d(0x137)](()=>{}),await sendInteractive(_0x23aa7b,_0x5cca71,_0x3bfa9d(0x13b)+String(_0x3c78bc?.[_0x3bfa9d(0x13c)]||_0x3c78bc)[_0x3bfa9d(0x14e)](0x0,0xb4)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'clearchat',
+    aliases: ['clear', 'wipe'],
+    description: 'Clear the current chat from the linked bot account',
+    run: async (context) => {
+        const { client, m, itsMe } = context;
+        if (!(itsMe || m?.key?.fromMe || m?.fromMe)) {
+            await m?.reply?.(`╭─❏ 「 ACCESS DENIED 」\n│ This command can only be used by the linked bot account.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            return;
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '🧹', key: m.reactKey } }).catch(() => {});
+        try {
+            const lastMessages = m?.key ? [{
+                key: m.key,
+                messageTimestamp: m.messageTimestamp || Math.floor(Date.now() / 1000)
+            }] : undefined;
+            await client.chatModify({ clear: true, lastMessages }, m.chat);
+            await sendInteractive(client, m, `╭─❏ 「 CHAT CLEARED 」\n│ This chat was cleared from the linked bot account.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 CLEAR FAILED 」\n│ ${String(error?.message || error).slice(0, 180)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

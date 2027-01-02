@@ -1,1 +1,151 @@
-const a0_0x520c07=a0_0x1c49;(function(_0x2dcf61,_0x44a562){const _0x2df4a7=a0_0x1c49,_0x23bb4f=_0x2dcf61();while(!![]){try{const _0x324898=parseInt(_0x2df4a7(0x17c))/0x1+parseInt(_0x2df4a7(0x15e))/0x2+-parseInt(_0x2df4a7(0x19c))/0x3+parseInt(_0x2df4a7(0x186))/0x4+parseInt(_0x2df4a7(0x181))/0x5+-parseInt(_0x2df4a7(0x172))/0x6*(-parseInt(_0x2df4a7(0x179))/0x7)+parseInt(_0x2df4a7(0x15f))/0x8*(-parseInt(_0x2df4a7(0x19b))/0x9);if(_0x324898===_0x44a562)break;else _0x23bb4f['push'](_0x23bb4f['shift']());}catch(_0x29653f){_0x23bb4f['push'](_0x23bb4f['shift']());}}}(a0_0x12ec,0xb82e8));import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveSenderJid}from'../../libraries/lidResolver.js';function a0_0x12ec(){const _0x292255=['chat','checkbot','quoted','split','contextInfo','Baileys\x20/\x20Bot','isbot','Check\x20if\x20a\x20message\x20or\x20sender\x20is\x20from\x20a\x20bot','endsWith','key','Web','\x20⚠️\x20(LID\x20unresolved)','participant','-\x20Device\x20ID\x20:\x20','botcheck','-\x20ID\x20Length\x20:\x20','-\x20DV\x20Check\x20:\x20','2946srgxcV','sendMessage','Desktop\x20/\x20Web\x20(guessed)','Secondary','-\x20Device\x20Status\x20:\x20','catch','unknown','15001DBtsHm','length','startsWith','97636YCvLLh','3EB0','-\x20Message\x20ID\x20:\x20','-\x20Message\x20Type\x20:\x20','Desktop','6944080osKnGx','iOS\x20(Linked\x20Device,\x20guessed)','Android\x20(guessed)','*「\x20ISBOT\x20CHECKER\x20」*\x0a\x0a','N/A','1793848TUIbEc','*Target*\x0a','@lid','*Verdict*\x0a','conversation','-\x20isUseDevice\x20:\x20','FAIL','*Detection*\x0a','mtype','detectbot','BAE5','╭─❏\x20「\x20ISBOT\x20ERROR」\x0a│\x20','UNKNOWN','@bot','\x20✅\x20(LID\x20resolved)','iOS','❌\x20BOT\x20DETECTED','✅\x20HUMAN\x20DETECTED','message','iOS\x20(guessed)','reactKey','9cNcSqZ','471477xUaWqY','Unknown','sender','40730BzvxCh','16767400bKzxRV','-\x20TK\x20Check\x20:\x20'];a0_0x12ec=function(){return _0x292255;};return a0_0x12ec();}import{getDevice}from'@whiskeysockets/baileys';function a0_0x1c49(_0x649b3c,_0x456498){_0x649b3c=_0x649b3c-0x15c;const _0x12ecaa=a0_0x12ec();let _0x1c49af=_0x12ecaa[_0x649b3c];return _0x1c49af;}const _num=_0x3a54df=>(_0x3a54df||'')[a0_0x520c07(0x164)]('@')[0x0][a0_0x520c07(0x164)](':')[0x0]['replace'](/\D/g,''),getDeviceId=_0x50c3ac=>{const _0x41b7b9=a0_0x520c07,_0x31a5dd=(_0x50c3ac||'')[_0x41b7b9(0x164)]('@')[0x0];if(_0x31a5dd['includes'](':'))return parseInt(_0x31a5dd[_0x41b7b9(0x164)](':')[0x1]||'0',0xa);return 0x0;},DEVICE_LABELS={'android':'Android','ios':a0_0x520c07(0x195),'web':a0_0x520c07(0x16b),'desktop':a0_0x520c07(0x180),'unknown':a0_0x520c07(0x15c)},getPlatform=(_0xba46c5,_0x55aa3b)=>{const _0x385151=a0_0x520c07;let _0x324b88='unknown';try{_0x324b88=getDevice(_0xba46c5||'')||_0x385151(0x178);}catch{_0x324b88='unknown';}if(_0x324b88&&_0x324b88!==_0x385151(0x178)){const _0x42edce=DEVICE_LABELS[_0x324b88]||_0x324b88;return(_0x55aa3b||'')['endsWith'](_0x385151(0x188))?_0x42edce+'\x20(Linked\x20Device)':_0x42edce;}const _0x24c919=_0xba46c5||'';if(_0x24c919['startsWith'](_0x385151(0x17d)))return _0x385151(0x174);if(_0x24c919['startsWith']('3A'))return _0x385151(0x199);if((_0x55aa3b||'')[_0x385151(0x169)]('@lid'))return _0x385151(0x182);if(_0x24c919[_0x385151(0x17a)]===0x10&&_0x24c919[_0x385151(0x17b)]('BAE5'))return _0x385151(0x166);return _0x385151(0x183);},runChecks=(_0x1399e0,_0x526876,_0x49f067,_0x815a2)=>{const _0x526519=a0_0x520c07,_0x57629b=(_0x1399e0[_0x526519(0x17b)](_0x526519(0x17d))||_0x1399e0[_0x526519(0x17b)](_0x526519(0x190)))&&_0x1399e0['length']<=0x18,_0x509d75=getDeviceId(_0x526876)>0x0,_0x3273c0=_num(_0x49f067||''),_0x538a4c=_0x3273c0['length']>0xd,_0x303118=!/^[A-F0-9]{32}$/i['test'](_0x1399e0),_0x409dfb=(_0x1399e0[_0x526519(0x17b)](_0x526519(0x17d))||_0x1399e0[_0x526519(0x17b)](_0x526519(0x190)))&&_0x1399e0[_0x526519(0x17a)]<=0x18,_0x22a669=_0x3273c0[_0x526519(0x17a)]>0xd||(_0x49f067||'')[_0x526519(0x169)](_0x526519(0x193));let _0x2b752a=_0x409dfb||_0x22a669;_0x815a2===_0x526519(0x18a)&&(_0x2b752a=![]);const _0x4d5c7a=getDeviceId(_0x526876)>0x0;return{'tkFail':_0x57629b,'dvFail':_0x509d75,'pfFail':_0x538a4c,'idFail':_0x303118,'isBot':_0x2b752a,'isUseDevice':_0x4d5c7a};};export default{'name':a0_0x520c07(0x167),'aliases':[a0_0x520c07(0x16f),a0_0x520c07(0x162),a0_0x520c07(0x18f)],'description':a0_0x520c07(0x168),'run':async _0xb284be=>{const _0x297cc0=a0_0x520c07,{client:_0xbeba3d,m:_0x291777}=_0xb284be;await _0xbeba3d[_0x297cc0(0x173)](_0x291777[_0x297cc0(0x161)],{'react':{'text':'⌛','key':_0x291777[_0x297cc0(0x19a)]}});try{const _0x4be676=!!_0x291777[_0x297cc0(0x163)];let _0x1a580b,_0x5b7d64,_0x2bf492,_0x5e98b6;_0x4be676?(_0x1a580b=_0x291777['quoted']?.['id']||'',_0x5b7d64=_0x291777['msg']?.[_0x297cc0(0x165)]?.[_0x297cc0(0x16d)]||'',_0x2bf492=_0x291777['quoted']?.[_0x297cc0(0x18e)]||'',_0x5e98b6=_0x291777['quoted']?.[_0x297cc0(0x15d)]||_0x5b7d64):(_0x1a580b=_0x291777['id']||'',_0x5b7d64=_0x291777['key']?.['participant']||_0x291777['key']?.['participantAlt']||'',_0x2bf492=_0x291777['mtype']||'',_0x5e98b6=_0x291777[_0x297cc0(0x15d)]||_0x5b7d64);const _0x5c1581=(_0x5b7d64||'')['endsWith'](_0x297cc0(0x188));let _0x2e6fd7=![];if(_0x5c1581&&!(_0x5e98b6||'')['endsWith'](_0x297cc0(0x188)))_0x2e6fd7=!![];else{if(_0x5c1581)try{const _0x5996cf=await resolveSenderJid(_0x5b7d64,_0x291777[_0x297cc0(0x161)],_0xbeba3d,_0x291777[_0x297cc0(0x16a)]);_0x5996cf&&!_0x5996cf[_0x297cc0(0x169)](_0x297cc0(0x188))&&(_0x5e98b6=_0x5996cf,_0x2e6fd7=!![]);}catch{}}const _0x6ee616=_num(_0x5e98b6),_0x1c605e=getPlatform(_0x1a580b,_0x5b7d64),_0x130577=getDeviceId(_0x5b7d64)>0x0?_0x297cc0(0x175):'Primary',_0x56cb57=getDeviceId(_0x5b7d64),{tkFail:_0x38b88f,dvFail:_0x55568f,pfFail:_0x3a7f5e,idFail:_0x287139,isBot:_0x39c2de,isUseDevice:_0x124672}=runChecks(_0x1a580b,_0x5b7d64,_0x5e98b6,_0x2bf492),_0x2cbc5f=_0x365025=>_0x365025?_0x297cc0(0x18c):'OK',_0x4eb7b2=_0x39c2de?_0x297cc0(0x196):_0x297cc0(0x197);let _0x2c6aee='';if(_0x5c1581)_0x2c6aee=_0x2e6fd7?_0x297cc0(0x194):_0x297cc0(0x16c);const _0x34db70=_0x297cc0(0x184)+_0x297cc0(0x187)+('-\x20Sender\x20:\x20@'+_0x6ee616+_0x2c6aee+'\x0a')+('-\x20Platform\x20:\x20'+_0x1c605e+'\x0a')+(_0x297cc0(0x176)+_0x130577+'\x0a')+(_0x297cc0(0x16e)+_0x56cb57+'\x0a')+(_0x297cc0(0x17f)+(_0x2bf492||_0x297cc0(0x178))+'\x0a')+(_0x297cc0(0x17e)+(_0x1a580b||_0x297cc0(0x185))+'\x0a')+(_0x297cc0(0x170)+_0x1a580b['length']+'\x0a\x0a')+'*Engine*\x0a'+(_0x297cc0(0x160)+_0x2cbc5f(_0x38b88f)+'\x0a')+(_0x297cc0(0x171)+_0x2cbc5f(_0x55568f)+'\x0a')+('-\x20PF\x20Check\x20:\x20'+_0x2cbc5f(_0x3a7f5e)+'\x0a')+('-\x20ID\x20Check\x20:\x20'+_0x2cbc5f(_0x287139)+'\x0a\x0a')+_0x297cc0(0x18d)+(_0x297cc0(0x18b)+_0x124672+'\x0a')+('-\x20isBot\x20:\x20'+_0x39c2de+'\x0a\x0a')+_0x297cc0(0x189)+(_0x4eb7b2+'\x0a\x0a')+('#'+(_0x1a580b||_0x297cc0(0x192)));return await _0xbeba3d['sendMessage'](_0x291777['chat'],{'react':{'text':_0x39c2de?'🤖':'✅','key':_0x291777[_0x297cc0(0x19a)]}})[_0x297cc0(0x177)](()=>{}),sendInteractive(_0xbeba3d,_0x291777,_0x34db70);}catch(_0x4dcd61){return await _0xbeba3d['sendMessage'](_0x291777[_0x297cc0(0x161)],{'react':{'text':'❌','key':_0x291777[_0x297cc0(0x19a)]}})[_0x297cc0(0x177)](()=>{}),sendInteractive(_0xbeba3d,_0x291777,_0x297cc0(0x191)+(_0x4dcd61?.[_0x297cc0(0x198)]||_0x4dcd61)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveSenderJid } from '../../libraries/lidResolver.js';
+import { getDevice } from '@whiskeysockets/baileys';
+
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const getDeviceId = (rawJid) => {
+    const part = (rawJid || '').split('@')[0];
+    if (part.includes(':')) return parseInt(part.split(':')[1] || '0', 10);
+    return 0;
+};
+
+const DEVICE_LABELS = {
+    android: 'Android',
+    ios: 'iOS',
+    web: 'Web',
+    desktop: 'Desktop',
+    unknown: 'Unknown'
+};
+
+const getPlatform = (msgId, rawKeyJid) => {
+    // Primary: Baileys' own getDevice() decodes the message ID scheme itself
+    // (android/ios/web/desktop/unknown) — this is the accurate source, not a guess.
+    let detected = 'unknown';
+    try {
+        detected = getDevice(msgId || '') || 'unknown';
+    } catch {
+        detected = 'unknown';
+    }
+
+    if (detected && detected !== 'unknown') {
+        const label = DEVICE_LABELS[detected] || detected;
+        return (rawKeyJid || '').endsWith('@lid') ? `${label} (Linked Device)` : label;
+    }
+
+    // Fallback: only used when getDevice() can't classify the ID at all.
+    // Explicitly labeled "guessed" so it's never confused with a confirmed result.
+    const id = msgId || '';
+    if (id.startsWith('3EB0')) return 'Desktop / Web (guessed)';
+    if (id.startsWith('3A')) return 'iOS (guessed)';
+    if ((rawKeyJid || '').endsWith('@lid')) return 'iOS (Linked Device, guessed)';
+    if (id.length === 16 && id.startsWith('BAE5')) return 'Baileys / Bot';
+    return 'Android (guessed)';
+};
+
+const runChecks = (id, rawKeyJid, resolvedSender, mtype) => {
+    const tkFail = (id.startsWith('3EB0') || id.startsWith('BAE5')) && id.length <= 24;
+    const dvFail = getDeviceId(rawKeyJid) > 0;
+
+    const resolvedNum = _num(resolvedSender || '');
+    const pfFail = resolvedNum.length > 13;
+
+    const idFail = !/^[A-F0-9]{32}$/i.test(id);
+
+    const isBotId = (id.startsWith('3EB0') || id.startsWith('BAE5')) && id.length <= 24;
+    const isBotSender = resolvedNum.length > 13 || (resolvedSender || '').endsWith('@bot');
+    
+    let isBot = isBotId || isBotSender;
+    
+    if (mtype === 'conversation') {
+        isBot = false;
+    }
+    
+    const isUseDevice = getDeviceId(rawKeyJid) > 0;
+
+    return { tkFail, dvFail, pfFail, idFail, isBot, isUseDevice };
+};
+
+export default {
+    name: 'isbot',
+    aliases: ['botcheck', 'checkbot', 'detectbot'],
+    description: 'Check if a message or sender is from a bot',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const isQuoted = !!m.quoted;
+
+            let id, rawKeyJid, mtype, resolvedSender;
+
+            if (isQuoted) {
+                id = m.quoted?.id || '';
+                rawKeyJid = m.msg?.contextInfo?.participant || '';
+                mtype = m.quoted?.mtype || '';
+                resolvedSender = m.quoted?.sender || rawKeyJid;
+            } else {
+                id = m.id || '';
+                rawKeyJid = m.key?.participant || m.key?.participantAlt || '';
+                mtype = m.mtype || '';
+                resolvedSender = m.sender || rawKeyJid;
+            }
+
+            const isLid = (rawKeyJid || '').endsWith('@lid');
+            let lidResolved = false;
+
+            if (isLid && !(resolvedSender || '').endsWith('@lid')) {
+                lidResolved = true;
+            } else if (isLid) {
+                try {
+                    const r = await resolveSenderJid(rawKeyJid, m.chat, client, m.key);
+                    if (r && !r.endsWith('@lid')) {
+                        resolvedSender = r;
+                        lidResolved = true;
+                    }
+                } catch {}
+            }
+
+            const displayNum = _num(resolvedSender);
+            const platform = getPlatform(id, rawKeyJid);
+            const deviceStatus = getDeviceId(rawKeyJid) > 0 ? 'Secondary' : 'Primary';
+            const deviceId = getDeviceId(rawKeyJid);
+
+            const { tkFail, dvFail, pfFail, idFail, isBot, isUseDevice } = runChecks(id, rawKeyJid, resolvedSender, mtype);
+
+            const fmtCheck = (fail) => fail ? 'FAIL' : 'OK';
+            const verdict = isBot ? '❌ BOT DETECTED' : '✅ HUMAN DETECTED';
+
+            let lidTag = '';
+            if (isLid) lidTag = lidResolved ? ' ✅ (LID resolved)' : ' ⚠️ (LID unresolved)';
+
+            const report =
+                `*「 ISBOT CHECKER 」*\n\n` +
+                `*Target*\n` +
+                `- Sender : @${displayNum}${lidTag}\n` +
+                `- Platform : ${platform}\n` +
+                `- Device Status : ${deviceStatus}\n` +
+                `- Device ID : ${deviceId}\n` +
+                `- Message Type : ${mtype || 'unknown'}\n` +
+                `- Message ID : ${id || 'N/A'}\n` +
+                `- ID Length : ${id.length}\n\n` +
+                `*Engine*\n` +
+                `- TK Check : ${fmtCheck(tkFail)}\n` +
+                `- DV Check : ${fmtCheck(dvFail)}\n` +
+                `- PF Check : ${fmtCheck(pfFail)}\n` +
+                `- ID Check : ${fmtCheck(idFail)}\n\n` +
+                `*Detection*\n` +
+                `- isUseDevice : ${isUseDevice}\n` +
+                `- isBot : ${isBot}\n\n` +
+                `*Verdict*\n` +
+                `${verdict}\n\n` +
+                `#${id || 'UNKNOWN'}`;
+
+            await client.sendMessage(m.chat, { react: { text: isBot ? '🤖' : '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, report);
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 ISBOT ERROR」\n│ ${e?.message || e}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

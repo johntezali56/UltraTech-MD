@@ -1,1 +1,30 @@
-(function(_0x2ed28f,_0x3fdd1e){const _0x48bf9d=a0_0x2234,_0x3340ab=_0x2ed28f();while(!![]){try{const _0x466cd9=-parseInt(_0x48bf9d(0x1f8))/0x1+-parseInt(_0x48bf9d(0x1f6))/0x2*(-parseInt(_0x48bf9d(0x1ee))/0x3)+-parseInt(_0x48bf9d(0x1ec))/0x4*(-parseInt(_0x48bf9d(0x1f2))/0x5)+parseInt(_0x48bf9d(0x1ef))/0x6*(-parseInt(_0x48bf9d(0x1ff))/0x7)+parseInt(_0x48bf9d(0x1fc))/0x8+parseInt(_0x48bf9d(0x1f7))/0x9*(parseInt(_0x48bf9d(0x1fb))/0xa)+parseInt(_0x48bf9d(0x1f9))/0xb;if(_0x466cd9===_0x3fdd1e)break;else _0x3340ab['push'](_0x3340ab['shift']());}catch(_0x1f734e){_0x3340ab['push'](_0x3340ab['shift']());}}}(a0_0x2625,0xdc0ff));function a0_0x2625(){const _0x4ec393=['sendMessage','310tiXgIj','6117056BYUImg','https://nekobot.xyz/api/image?type=ass','No\x20image\x20URL\x20returned','25277jErtAZ','status','16MNmYcK','reactKey','6MZElvJ','2778DoBoSR','chat','API\x20returned\x20','1006935cjuPYj','╭─❏\x20「\x20ERROR」\x0a│\x20Failed\x20to\x20fetch\x20NSFW\x20content.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','success','message','1491626YFRKqR','92727lWLfbU','912935uiBtVn','1155044cKnNWU'];a0_0x2625=function(){return _0x4ec393;};return a0_0x2625();}import a0_0x2428c7 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2234(_0x59fd30,_0x24de1c){_0x59fd30=_0x59fd30-0x1ec;const _0x262545=a0_0x2625();let _0x223427=_0x262545[_0x59fd30];return _0x223427;}export default async _0x37f0f9=>{const _0x2bca24=a0_0x2234,{client:_0x27c7ce,m:_0x3f3391}=_0x37f0f9;try{await _0x27c7ce[_0x2bca24(0x1fa)](_0x3f3391[_0x2bca24(0x1f0)],{'react':{'text':'⌛','key':_0x3f3391['reactKey']}});const _0x1672c7=await a0_0x2428c7(_0x2bca24(0x1fd));if(!_0x1672c7['ok'])throw new Error(_0x2bca24(0x1f1)+_0x1672c7[_0x2bca24(0x200)]);const _0x338b15=await _0x1672c7['json']();if(!_0x338b15[_0x2bca24(0x1f4)]||!_0x338b15[_0x2bca24(0x1f5)])throw new Error(_0x2bca24(0x1fe));await _0x27c7ce[_0x2bca24(0x1fa)](_0x3f3391[_0x2bca24(0x1f0)],{'react':{'text':'✅','key':_0x3f3391[_0x2bca24(0x1ed)]}}),await _0x27c7ce[_0x2bca24(0x1fa)](_0x3f3391['chat'],{'image':{'url':_0x338b15[_0x2bca24(0x1f5)]},'caption':'╭─❏\x20「\x20NSFW」\x0a│\x20Type:\x20ass\x0a│\x20Here\x20you\x20go,\x20you\x20degenerate.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x4a49c2){console['error']('NSFW\x20error:',_0x4a49c2),await _0x27c7ce['sendMessage'](_0x3f3391[_0x2bca24(0x1f0)],{'react':{'text':'❌','key':_0x3f3391['reactKey']}}),await sendInteractive(_0x27c7ce,_0x3f3391,_0x2bca24(0x1f3));}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    const { client, m } = context;
+
+    try {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const res = await fetch('https://nekobot.xyz/api/image?type=ass');
+        if (!res.ok) throw new Error(`API returned ${res.status}`);
+        const data = await res.json();
+
+        if (!data.success || !data.message) throw new Error('No image URL returned');
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        await client.sendMessage(m.chat, {
+            image: { url: data.message },
+            caption: `╭─❏ 「 NSFW」
+│ Type: ass\n│ Here you go, you degenerate.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        });
+
+    } catch (error) {
+        console.error('NSFW error:', error);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Failed to fetch NSFW content.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

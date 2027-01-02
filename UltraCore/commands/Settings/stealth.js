@@ -1,1 +1,9 @@
-const a0_0xd1da34=a0_0x32b7;(function(_0x55ee2e,_0x5a520a){const _0x570eaa=a0_0x32b7,_0x1330a0=_0x55ee2e();while(!![]){try{const _0x145ea5=parseInt(_0x570eaa(0x1c1))/0x1+-parseInt(_0x570eaa(0x1c7))/0x2+parseInt(_0x570eaa(0x1bd))/0x3*(parseInt(_0x570eaa(0x1c6))/0x4)+-parseInt(_0x570eaa(0x1be))/0x5*(parseInt(_0x570eaa(0x1c2))/0x6)+parseInt(_0x570eaa(0x1c5))/0x7*(-parseInt(_0x570eaa(0x1bf))/0x8)+parseInt(_0x570eaa(0x1c8))/0x9+parseInt(_0x570eaa(0x1c0))/0xa*(parseInt(_0x570eaa(0x1c3))/0xb);if(_0x145ea5===_0x5a520a)break;else _0x1330a0['push'](_0x1330a0['shift']());}catch(_0x23c143){_0x1330a0['push'](_0x1330a0['shift']());}}}(a0_0x51fa,0xaf8c0));import*as a0_0x57f156 from'../../features/settings/stealth.js';const sourcePlugin=a0_0x57f156['default']??a0_0x57f156,legacyCategory='Settings\x20Menu',wrappedPlugin=Array[a0_0xd1da34(0x1c4)](sourcePlugin)?sourcePlugin['map'](_0x3db1dc=>_0x3db1dc&&typeof _0x3db1dc===a0_0xd1da34(0x1c9)?{..._0x3db1dc,'__legacyCategory':legacyCategory}:_0x3db1dc):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x51fa(){const _0x2e29a2=['isArray','238bQHmHg','192728naqmhf','771176ozzUJZ','4681737OnGePk','object','6KcZEkM','1529415RnbWOQ','53024GmZHZM','10aappUr','754563dqwhXF','6QjbNMf','2912173nyegpD'];a0_0x51fa=function(){return _0x2e29a2;};return a0_0x51fa();}function a0_0x32b7(_0x2fb484,_0x3d9333){_0x2fb484=_0x2fb484-0x1bd;const _0x51face=a0_0x51fa();let _0x32b731=_0x51face[_0x2fb484];return _0x32b731;}export default wrappedPlugin;
+import * as sourceModule from "../../features/settings/stealth.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

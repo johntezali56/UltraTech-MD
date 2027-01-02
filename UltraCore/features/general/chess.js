@@ -1,1 +1,131 @@
-function a0_0x4470(){const _0x1db18e=['sender','1559400REUput','5mjKTnI','╭─❏\x20「\x20𝐍𝐄𝐎𝐍\x20𝐂𝐇𝐄𝐒𝐒\x20𝐌𝐈𝐍𝐈-𝐀𝐏𝐏\x20」\x0a','sendMessage','imageMessage','stringify','9378136XwgILo','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chess','│\x20•\x20Play\x20as\x20White\x20or\x20Black\x0a','1942512jrYPJY','catch','3509008mRFjlR','./toxic.jpg','neonchess','user','./lib/toxic.jpg','./media/toxic.jpg','│\x20Challenge\x20the\x20UltraTech-MD\x20AI\x20engine\x0a','toxic.jpg','\x0a\x0a🔗\x20Play\x20here:\x20','existsSync','relayMessage','24810HAkiJG','http://51.75.118.149:20343','fromObject','menu','Launch\x20the\x20Neon\x20Chess\x20WhatsApp\x20Mini-App','\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','♟️\x20Play\x20Neon\x20Chess','Message','null\x20key','479469AjnqUi','7737156njlhXY','chat','╰───────────────','quick_reply'];a0_0x4470=function(){return _0x1db18e;};return a0_0x4470();}const a0_0x108519=a0_0x3e00;(function(_0x2e2b34,_0x5ad3f7){const _0x1e62e8=a0_0x3e00,_0x2cb7b5=_0x2e2b34();while(!![]){try{const _0x3c6568=-parseInt(_0x1e62e8(0x9f))/0x1+parseInt(_0x1e62e8(0xa5))/0x2+-parseInt(_0x1e62e8(0xaf))/0x3+parseInt(_0x1e62e8(0x8a))/0x4+-parseInt(_0x1e62e8(0xa6))/0x5*(-parseInt(_0x1e62e8(0x95))/0x6)+-parseInt(_0x1e62e8(0xa0))/0x7+parseInt(_0x1e62e8(0xab))/0x8;if(_0x3c6568===_0x5ad3f7)break;else _0x2cb7b5['push'](_0x2cb7b5['shift']());}catch(_0x309e64){_0x2cb7b5['push'](_0x2cb7b5['shift']());}}}(a0_0x4470,0x92bf1));import{generateWAMessageFromContent,prepareWAMessageMedia,proto}from'@whiskeysockets/baileys';import a0_0x4bd962 from'fs';import a0_0x3c578e from'path';function a0_0x3e00(_0x4a5cf6,_0x3b1b90){_0x4a5cf6=_0x4a5cf6-0x89;const _0x44709e=a0_0x4470();let _0x3e008e=_0x44709e[_0x4a5cf6];return _0x3e008e;}let cachedChessBanner=null;function getBannerBuffer(){const _0x3a66e4=a0_0x3e00,_0x2f3193=[a0_0x3c578e['join'](process['cwd'](),_0x3a66e4(0x91)),_0x3a66e4(0x8b),_0x3a66e4(0x8f),_0x3a66e4(0x8e),'./assets/toxic.jpg'];for(const _0x277e86 of _0x2f3193){if(a0_0x4bd962[_0x3a66e4(0x93)](_0x277e86))return a0_0x4bd962['readFileSync'](_0x277e86);}return null;}export default{'name':a0_0x108519(0xad),'aliases':['chessgame',a0_0x108519(0x8c),'miniapp','games'],'description':a0_0x108519(0x99),'run':async _0x10797b=>{const _0x171e23=a0_0x108519,{client:_0x494306,m:_0x3b5f81,prefix:_0x2975a7}=_0x10797b,_0x43a351=_0x2975a7||'.',_0xb6a2c3=process.env.MINIAPP_URL||_0x171e23(0x96);_0x494306['sendMessage'](_0x3b5f81[_0x171e23(0xa1)],{'react':{'text':'♟️','key':_0x3b5f81['key']}})[_0x171e23(0x89)](()=>{});const _0x2568ca=_0x171e23(0xa7)+'│\x20\x0a'+_0x171e23(0x90)+'│\x20in\x20a\x20live\x20Neon\x20Chess\x20match.\x0a'+'│\x20\x0a'+_0x171e23(0xae)+'│\x20•\x20Smart\x20AI\x20Opponent\x20+\x20Undo\x20&\x20Flip\x0a'+_0x171e23(0xa2),_0x41c78b=getBannerBuffer();try{let _0x2b9573={'hasMediaAttachment':![]};if(_0x41c78b){if(!cachedChessBanner){const _0x37e841=await prepareWAMessageMedia({'image':_0x41c78b},{'upload':_0x494306['waUploadToServer']});cachedChessBanner=_0x37e841[_0x171e23(0xa9)];}cachedChessBanner&&(_0x2b9573={'hasMediaAttachment':!![],'imageMessage':cachedChessBanner});}const _0x9deb4f={'interactiveMessage':{'body':{'text':_0x2568ca},'footer':{'text':_0x171e23(0xac)},'header':_0x2b9573,'contextInfo':{'mentionedJid':[_0x3b5f81[_0x171e23(0xa4)]]},'nativeFlowMessage':{'messageVersion':0x1,'buttons':[{'name':'cta_url','buttonParamsJson':JSON[_0x171e23(0xaa)]({'display_text':_0x171e23(0x9c),'url':_0xb6a2c3,'merchant_url':_0xb6a2c3})},{'name':_0x171e23(0xa3),'buttonParamsJson':JSON['stringify']({'display_text':'📜\x20Menu','id':_0x43a351+_0x171e23(0x98)})}]}}},_0x5948ce=generateWAMessageFromContent(_0x3b5f81['chat'],proto[_0x171e23(0x9d)][_0x171e23(0x97)]({'viewOnceMessage':{'message':_0x9deb4f}}),{'userJid':_0x494306[_0x171e23(0x8d)]['id']});if(!_0x5948ce?.['key']?.['id'])throw new Error(_0x171e23(0x9e));await _0x494306[_0x171e23(0x94)](_0x3b5f81[_0x171e23(0xa1)],_0x5948ce[_0x171e23(0x9b)],{'messageId':_0x5948ce['key']['id']});}catch{const _0x5d8449=_0x2568ca+_0x171e23(0x92)+_0xb6a2c3+_0x171e23(0x9a);_0x41c78b?await _0x494306['sendMessage'](_0x3b5f81[_0x171e23(0xa1)],{'image':_0x41c78b,'caption':_0x5d8449,'mentions':[_0x3b5f81['sender']]}):await _0x494306[_0x171e23(0xa8)](_0x3b5f81['chat'],{'text':_0x5d8449,'mentions':[_0x3b5f81[_0x171e23(0xa4)]]});}}};
+import { generateWAMessageFromContent, prepareWAMessageMedia, proto } from '@whiskeysockets/baileys';
+import fs from 'fs';
+import path from 'path';
+
+let cachedChessBanner = null;
+
+function getBannerBuffer() {
+    const candidates = [
+        path.join(process.cwd(), 'toxic.jpg'),
+        './toxic.jpg',
+        './media/toxic.jpg',
+        './lib/toxic.jpg',
+        './assets/toxic.jpg'
+    ];
+    for (const p of candidates) {
+        if (fs.existsSync(p)) return fs.readFileSync(p);
+    }
+    return null;
+}
+
+export default {
+    name: 'chess',
+    aliases: ['chessgame', 'neonchess', 'miniapp', 'games'],
+    description: 'Launch the Neon Chess WhatsApp Mini-App',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        const effectivePrefix = prefix || '.';
+        const appUrl = process.env.MINIAPP_URL || 'http://51.75.118.149:20343';
+
+        client.sendMessage(m.chat, { react: { text: '♟️', key: m.key } }).catch(() => {});
+
+        const caption =
+            `╭─❏ 「 𝐍𝐄𝐎𝐍 𝐂𝐇𝐄𝐒𝐒 𝐌𝐈𝐍𝐈-𝐀𝐏𝐏 」
+` +
+            `│ 
+` +
+            `│ Challenge the UltraTech-MD AI engine
+` +
+            `│ in a live Neon Chess match.
+` +
+            `│ 
+` +
+            `│ • Play as White or Black
+` +
+            `│ • Smart AI Opponent + Undo & Flip
+` +
+            `╰───────────────`;
+
+        const imgBuffer = getBannerBuffer();
+
+        try {
+            let headerObj = { hasMediaAttachment: false };
+            if (imgBuffer) {
+                if (!cachedChessBanner) {
+                    const media = await prepareWAMessageMedia(
+                        { image: imgBuffer },
+                        { upload: client.waUploadToServer }
+                    );
+                    cachedChessBanner = media.imageMessage;
+                }
+                if (cachedChessBanner) {
+                    headerObj = {
+                        hasMediaAttachment: true,
+                        imageMessage: cachedChessBanner
+                    };
+                }
+            }
+
+            const interactiveMsg = {
+                interactiveMessage: {
+                    body: { text: caption },
+                    footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                    header: headerObj,
+                    contextInfo: {
+                        mentionedJid: [m.sender]
+                    },
+                    nativeFlowMessage: {
+                        messageVersion: 1,
+                        buttons: [
+                            {
+                                name: 'cta_url',
+                                buttonParamsJson: JSON.stringify({
+                                    display_text: '♟️ Play Neon Chess',
+                                    url: appUrl,
+                                    merchant_url: appUrl
+                                })
+                            },
+                            {
+                                name: 'quick_reply',
+                                buttonParamsJson: JSON.stringify({
+                                    display_text: '📜 Menu',
+                                    id: `${effectivePrefix}menu`
+                                })
+                            }
+                        ]
+                    }
+                }
+            };
+
+            const waMsg = generateWAMessageFromContent(
+                m.chat,
+                proto.Message.fromObject({
+                    viewOnceMessage: {
+                        message: interactiveMsg
+                    }
+                }),
+                { userJid: client.user.id }
+            );
+
+            if (!waMsg?.key?.id) throw new Error('null key');
+            await client.relayMessage(m.chat, waMsg.message, { messageId: waMsg.key.id });
+        } catch {
+            const fallbackText = `${caption}
+
+🔗 Play here: ${appUrl}
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            if (imgBuffer) {
+                await client.sendMessage(m.chat, {
+                    image: imgBuffer,
+                    caption: fallbackText,
+                    mentions: [m.sender]
+                });
+            } else {
+                await client.sendMessage(m.chat, {
+                    text: fallbackText,
+                    mentions: [m.sender]
+                });
+            }
+        }
+    }
+};

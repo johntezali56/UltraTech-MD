@@ -1,1 +1,34 @@
-const a0_0x3343ad=a0_0x2102;function a0_0x2102(_0x2d5e95,_0x342c73){_0x2d5e95=_0x2d5e95-0x1ed;const _0x21b770=a0_0x21b7();let _0x210240=_0x21b770[_0x2d5e95];return _0x210240;}(function(_0x26f382,_0x34b0eb){const _0x5285eb=a0_0x2102,_0x3c74e9=_0x26f382();while(!![]){try{const _0x5c1c3a=-parseInt(_0x5285eb(0x1ed))/0x1+-parseInt(_0x5285eb(0x202))/0x2+parseInt(_0x5285eb(0x1ef))/0x3+parseInt(_0x5285eb(0x1ff))/0x4+parseInt(_0x5285eb(0x1f8))/0x5*(-parseInt(_0x5285eb(0x206))/0x6)+parseInt(_0x5285eb(0x1f5))/0x7+parseInt(_0x5285eb(0x204))/0x8;if(_0x5c1c3a===_0x34b0eb)break;else _0x3c74e9['push'](_0x3c74e9['shift']());}catch(_0x48d060){_0x3c74e9['push'](_0x3c74e9['shift']());}}}(a0_0x21b7,0x95c97));function a0_0x21b7(){const _0x58c650=['17152664BrtCTU','chat','1866cwVlTa','1120531htMjIt','Give\x20me\x20text\x20to\x20paraphrase.\x0a│\x20Example:\x20.quillbot\x20the\x20quick\x20brown\x20fox\x20jumps\x20over\x20the\x20lazy\x20dog','78399FjhDNs','catch','json','QUILLBOT','」\x0a│\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','6689326Cefduy','sendMessage','error','16010kxldgP','reactKey','╭─❏\x20「\x20','quillbot\x20error:','Failed:\x20','No\x20response\x20from\x20QuillBot','paraphrase','2218192MCkKkO','result','Paraphrase\x20/\x20rewrite\x20text\x20with\x20QuillBot','1901004OnawIK','message'];a0_0x21b7=function(){return _0x58c650;};return a0_0x21b7();}import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x14363a,_0x43e068)=>a0_0x3343ad(0x1fa)+_0x14363a+a0_0x3343ad(0x1f3)+_0x43e068+a0_0x3343ad(0x1f4);export default{'name':'quillbot','aliases':[a0_0x3343ad(0x1fe),'rewrite'],'description':a0_0x3343ad(0x201),'run':async _0x4910c9=>{const _0x3e1f6d=a0_0x3343ad,{client:_0x5767bd,m:_0x4e86df,text:_0x9b07f7}=_0x4910c9;await _0x5767bd['sendMessage'](_0x4e86df[_0x3e1f6d(0x205)],{'react':{'text':'⌛','key':_0x4e86df[_0x3e1f6d(0x1f9)]}})[_0x3e1f6d(0x1f0)](()=>{});if(!_0x9b07f7)return await _0x5767bd[_0x3e1f6d(0x1f6)](_0x4e86df['chat'],{'react':{'text':'❌','key':_0x4e86df[_0x3e1f6d(0x1f9)]}})['catch'](()=>{}),sendInteractive(_0x5767bd,_0x4e86df,box(_0x3e1f6d(0x1f2),_0x3e1f6d(0x1ee)));try{const _0x4b8ddd=await fetch('https://api-faa.my.id/faa/quillbot?text='+encodeURIComponent(_0x9b07f7),{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36'},'signal':AbortSignal['timeout'](0x15f90)}),_0x2ac80e=await _0x4b8ddd[_0x3e1f6d(0x1f1)]();if(!_0x2ac80e?.['status']||!_0x2ac80e?.[_0x3e1f6d(0x200)])throw new Error(_0x2ac80e?.[_0x3e1f6d(0x1f7)]||_0x2ac80e?.[_0x3e1f6d(0x203)]||_0x3e1f6d(0x1fd));return await _0x5767bd[_0x3e1f6d(0x1f6)](_0x4e86df['chat'],{'react':{'text':'✅','key':_0x4e86df['reactKey']}})[_0x3e1f6d(0x1f0)](()=>{}),sendInteractive(_0x5767bd,_0x4e86df,box(_0x3e1f6d(0x1f2),_0x2ac80e[_0x3e1f6d(0x200)]));}catch(_0x255ebd){return console[_0x3e1f6d(0x1f7)](_0x3e1f6d(0x1fb),_0x255ebd),await _0x5767bd['sendMessage'](_0x4e86df['chat'],{'react':{'text':'❌','key':_0x4e86df[_0x3e1f6d(0x1f9)]}})['catch'](()=>{}),sendInteractive(_0x5767bd,_0x4e86df,box('QUILLBOT',_0x3e1f6d(0x1fc)+(_0x255ebd['message']||_0x255ebd)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'quillbot',
+  aliases: ['paraphrase', 'rewrite'],
+  description: 'Paraphrase / rewrite text with QuillBot',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('QUILLBOT', 'Give me text to paraphrase.\n│ Example: .quillbot the quick brown fox jumps over the lazy dog'));
+    }
+
+    try {
+      const res = await fetch(`https://api-faa.my.id/faa/quillbot?text=${encodeURIComponent(text)}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(90000)
+      });
+      const data = await res.json();
+      if (!data?.status || !data?.result) throw new Error(data?.error || data?.message || 'No response from QuillBot');
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('QUILLBOT', data.result));
+    } catch (e) {
+      console.error('quillbot error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('QUILLBOT', `Failed: ${e.message || e}`));
+    }
+  }
+};

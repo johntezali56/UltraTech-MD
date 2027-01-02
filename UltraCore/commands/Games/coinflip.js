@@ -1,1 +1,9 @@
-function a0_0x16a1(_0x40e89a,_0x3526c9){_0x40e89a=_0x40e89a-0x126;const _0x607cbf=a0_0x607c();let _0x16a11d=_0x607cbf[_0x40e89a];return _0x16a11d;}const a0_0x361cd=a0_0x16a1;function a0_0x607c(){const _0x412e22=['default','8qnyVnz','52357760gDiZEF','7249470BnnfGp','6YCEkpD','10940139ERKdhR','isArray','2385552qwaamC','1mODAeg','2323628xyfYtp','map','5065466zSmVuv','2316970kkGpsa','object'];a0_0x607c=function(){return _0x412e22;};return a0_0x607c();}(function(_0x4d87d8,_0x65c1e7){const _0x2bdd2b=a0_0x16a1,_0x2cb7c5=_0x4d87d8();while(!![]){try{const _0x59d0f0=-parseInt(_0x2bdd2b(0x12e))/0x1*(parseInt(_0x2bdd2b(0x12d))/0x2)+-parseInt(_0x2bdd2b(0x12a))/0x3*(parseInt(_0x2bdd2b(0x12f))/0x4)+-parseInt(_0x2bdd2b(0x132))/0x5+-parseInt(_0x2bdd2b(0x129))/0x6+parseInt(_0x2bdd2b(0x131))/0x7*(parseInt(_0x2bdd2b(0x127))/0x8)+-parseInt(_0x2bdd2b(0x12b))/0x9+parseInt(_0x2bdd2b(0x128))/0xa;if(_0x59d0f0===_0x65c1e7)break;else _0x2cb7c5['push'](_0x2cb7c5['shift']());}catch(_0x5de579){_0x2cb7c5['push'](_0x2cb7c5['shift']());}}}(a0_0x607c,0xaf32e));import*as a0_0x88c0d6 from'../../features/games/coinflip.js';const sourcePlugin=a0_0x88c0d6[a0_0x361cd(0x126)]??a0_0x88c0d6,legacyCategory='Games\x20Menu',wrappedPlugin=Array[a0_0x361cd(0x12c)](sourcePlugin)?sourcePlugin[a0_0x361cd(0x130)](_0x319c1d=>_0x319c1d&&typeof _0x319c1d===a0_0x361cd(0x133)?{..._0x319c1d,'__legacyCategory':legacyCategory}:_0x319c1d):sourcePlugin&&typeof sourcePlugin===a0_0x361cd(0x133)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/games/coinflip.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Games Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

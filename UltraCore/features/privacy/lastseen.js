@@ -1,1 +1,48 @@
-(function(_0x1f5908,_0x4bc9c4){const _0x119a93=a0_0x2724,_0x5c0b98=_0x1f5908();while(!![]){try{const _0x4eb6c4=-parseInt(_0x119a93(0x14f))/0x1*(parseInt(_0x119a93(0x144))/0x2)+-parseInt(_0x119a93(0x13c))/0x3*(parseInt(_0x119a93(0x15a))/0x4)+parseInt(_0x119a93(0x138))/0x5*(parseInt(_0x119a93(0x141))/0x6)+-parseInt(_0x119a93(0x152))/0x7+-parseInt(_0x119a93(0x13d))/0x8*(parseInt(_0x119a93(0x150))/0x9)+-parseInt(_0x119a93(0x149))/0xa*(parseInt(_0x119a93(0x13f))/0xb)+parseInt(_0x119a93(0x14a))/0xc*(parseInt(_0x119a93(0x14b))/0xd);if(_0x4eb6c4===_0x4bc9c4)break;else _0x5c0b98['push'](_0x5c0b98['shift']());}catch(_0xc17523){_0x5c0b98['push'](_0x5c0b98['shift']());}}}(a0_0x54df,0xbab21));function a0_0x2724(_0x2cb415,_0x5ad514){_0x2cb415=_0x2cb415-0x138;const _0x54df7f=a0_0x54df();let _0x272496=_0x54df7f[_0x2cb415];return _0x272496;}import a0_0x3aaf28 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{ButtonV2}from'@whiskeysockets/baileys';function a0_0x54df(){const _0x642a5d=['toLowerCase','549790UhcHcG','lastseen\x20contacts\x0a│\x20','reply','message','2595PyROUQ','441272FzePBx','lastseen\x20all','590623WOoXtz','lastseen\x20contacts','66NApWpT','setBody','none','116HDCyjw','╭─❏\x20「\x20LAST\x20SEEN」\x0a│\x20','ios','chat','Contacts\x20👥','220ByzXUl','400164SbkPwe','2067jfzWYp','includes','lastseen\x20all\x0a│\x20','All\x20✅','18397nNCtla','171biZoiL','slice','7412496rfKCdy','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','lastseen\x20contact_blacklist\x0a│\x20','lastseen\x20none','addButton','updateLastSeenPrivacy','reactKey','sendMessage','6436RtwyGl','contact_blacklist'];a0_0x54df=function(){return _0x642a5d;};return a0_0x54df();}export default async _0x5014ab=>{await a0_0x3aaf28(_0x5014ab,async()=>{const _0x3dd927=a0_0x2724,{client:_0x5b8ece,m:_0x2007ac,args:_0x31e7a4,prefix:_0x47d68f}=_0x5014ab;await _0x5b8ece['sendMessage'](_0x2007ac[_0x3dd927(0x147)],{'react':{'text':'⌛','key':_0x2007ac[_0x3dd927(0x158)]}});const _0x23d3da=_0x351293=>_0x3dd927(0x145)+_0x351293+_0x3dd927(0x153),_0x33f8be=['all','contacts',_0x3dd927(0x15b),_0x3dd927(0x143)],_0x93544e=(_0x31e7a4[0x0]||'')[_0x3dd927(0x15c)]();if(_0x33f8be[_0x3dd927(0x14c)](_0x93544e))try{return await _0x5b8ece['sendMessage'](_0x2007ac['chat'],{'react':{'text':'⌛','key':_0x2007ac[_0x3dd927(0x158)]}}),await _0x5b8ece[_0x3dd927(0x157)](_0x93544e),await _0x5b8ece['sendMessage'](_0x2007ac[_0x3dd927(0x147)],{'react':{'text':'✅','key':_0x2007ac[_0x3dd927(0x158)]}}),_0x2007ac[_0x3dd927(0x13a)](_0x23d3da('Last\x20seen\x20privacy\x20updated\x20to:\x20*'+_0x93544e+'*'));}catch(_0x4cb335){return await _0x5b8ece[_0x3dd927(0x159)](_0x2007ac[_0x3dd927(0x147)],{'react':{'text':'❌','key':_0x2007ac['reactKey']}}),_0x2007ac[_0x3dd927(0x13a)](_0x23d3da('Failed:\x20'+_0x4cb335[_0x3dd927(0x13b)]?.[_0x3dd927(0x151)](0x0,0x3c)));}const _0x125a62=_0x23d3da('Who\x20can\x20see\x20your\x20last\x20seen?\x0a\x0a│\x20'+_0x47d68f+_0x3dd927(0x14d)+_0x47d68f+_0x3dd927(0x139)+_0x47d68f+_0x3dd927(0x154)+_0x47d68f+_0x3dd927(0x155)),_0x574437=await getDeviceMode();if(_0x574437===_0x3dd927(0x146))return await _0x5b8ece[_0x3dd927(0x159)](_0x2007ac[_0x3dd927(0x147)],{'react':{'text':'📋','key':_0x2007ac[_0x3dd927(0x158)]}}),await sendInteractive(_0x5b8ece,_0x2007ac,_0x125a62);try{const _0x19579c=new ButtonV2(_0x5b8ece);_0x19579c[_0x3dd927(0x142)](_0x125a62)['addButton'](_0x3dd927(0x14e),_0x47d68f+_0x3dd927(0x13e))[_0x3dd927(0x156)](_0x3dd927(0x148),_0x47d68f+_0x3dd927(0x140))[_0x3dd927(0x156)]('None\x20❌',_0x47d68f+_0x3dd927(0x155)),await _0x19579c['send'](_0x2007ac['chat'],{'userJid':_0x5b8ece['user']?.['id']||''}),await _0x5b8ece[_0x3dd927(0x159)](_0x2007ac['chat'],{'react':{'text':'✅','key':_0x2007ac[_0x3dd927(0x158)]}});}catch{await sendInteractive(_0x5b8ece,_0x2007ac,_0x125a62),await _0x5b8ece[_0x3dd927(0x159)](_0x2007ac['chat'],{'react':{'text':'✅','key':_0x2007ac[_0x3dd927(0x158)]}});}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 LAST SEEN」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        const options = ['all', 'contacts', 'contact_blacklist', 'none'];
+        const value = (args[0] || '').toLowerCase();
+
+        if (options.includes(value)) {
+            try {
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                await client.updateLastSeenPrivacy(value);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return m.reply(fmt(`Last seen privacy updated to: *${value}*`));
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                return m.reply(fmt(`Failed: ${e.message?.slice(0, 60)}`));
+            }
+        }
+
+        const bodyText = fmt(`Who can see your last seen?\n\n│ ${prefix}lastseen all\n│ ${prefix}lastseen contacts\n│ ${prefix}lastseen contact_blacklist\n│ ${prefix}lastseen none`);
+        const _devMode = await getDeviceMode();
+        if (_devMode === 'ios') {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+            return await sendInteractive(client, m, bodyText);
+        }
+
+        try {
+            const btnV2 = new ButtonV2(client);
+            btnV2.setBody(bodyText)
+
+                .addButton('All ✅', `${prefix}lastseen all`)
+                .addButton('Contacts 👥', `${prefix}lastseen contacts`)
+                .addButton('None ❌', `${prefix}lastseen none`);
+            await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch {
+            await sendInteractive(client, m, bodyText);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        }
+    });
+};

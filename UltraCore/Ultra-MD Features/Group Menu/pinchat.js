@@ -1,1 +1,44 @@
-function a0_0x23a0(_0x4d9fe8,_0x4a4a10){_0x4d9fe8=_0x4d9fe8-0x1e9;const _0x109d01=a0_0x109d();let _0x23a037=_0x109d01[_0x4d9fe8];return _0x23a037;}function a0_0x109d(){const _0x3d07b5=['pin','912228EWauFD','pinthischat','message','865575UMOQri','8FkFEle','PIN\x20CHAT','Chat\x20unpinned.','sendMessage','.unpinchat','pinchat','Couldn\x27t\x20','10572CPPZwx','PINNED','16593lhrlOY','help','error','chat','24XHeMRX','Unpin\x20this\x20chat\x20from\x20the\x20top\x20of\x20the\x20bot\x20chat\x20list','1442380lfeabF','14fFnyur','slice','200696wJTNEP','toLowerCase','unpin','unpinchat','20ucaqPY','\x20this\x20chat.\x0a│\x20','unpinthischat','reactKey','24295duwzsd','chatModify','catch','╭─❏\x20「\x20','6105VuyWbx','Chat\x20pinned\x20to\x20the\x20top.\x20📌'];a0_0x109d=function(){return _0x3d07b5;};return a0_0x109d();}const a0_0x29cea5=a0_0x23a0;(function(_0x1f02fa,_0x34c952){const _0x208d10=a0_0x23a0,_0x4c9d72=_0x1f02fa();while(!![]){try{const _0x4d8ba9=-parseInt(_0x208d10(0x20c))/0x1*(parseInt(_0x208d10(0x1ff))/0x2)+-parseInt(_0x208d10(0x1fb))/0x3*(-parseInt(_0x208d10(0x1f2))/0x4)+parseInt(_0x208d10(0x201))/0x5+-parseInt(_0x208d10(0x1ee))/0x6+parseInt(_0x208d10(0x202))/0x7*(parseInt(_0x208d10(0x204))/0x8)+parseInt(_0x208d10(0x1f1))/0x9*(-parseInt(_0x208d10(0x208))/0xa)+-parseInt(_0x208d10(0x1eb))/0xb*(-parseInt(_0x208d10(0x1f9))/0xc);if(_0x4d8ba9===_0x34c952)break;else _0x4c9d72['push'](_0x4c9d72['shift']());}catch(_0x12687b){_0x4c9d72['push'](_0x4c9d72['shift']());}}}(a0_0x109d,0x317f3));import a0_0x239aea from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x5c5650,_0x598646)=>a0_0x29cea5(0x1ea)+_0x5c5650+'\x20」\x0a│\x20\x0a│\x20'+_0x598646+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',runPinChat=_0x52fe30=>async _0x55e046=>{await a0_0x239aea(_0x55e046,async()=>{const _0x5c65d4=a0_0x23a0,{client:_0x1649d0,m:_0xca8a7c,args:_0x27b15b}=_0x55e046;if((_0x27b15b[0x0]||'')[_0x5c65d4(0x205)]()===_0x5c65d4(0x1fc))return sendInteractive(_0x1649d0,_0xca8a7c,box(_0x5c65d4(0x1f3),(_0x52fe30?'.pinchat':_0x5c65d4(0x1f6))+'\x20pins\x20this\x20chat\x20to\x20the\x20top\x20of\x20my\x20chat\x20list.\x0a│\x20\x0a│\x20Usage:\x20'+(_0x52fe30?'.pinchat':_0x5c65d4(0x1f6))+'\x0a│\x20Works\x20in\x20groups\x20and\x20DMs.'));await _0x1649d0[_0x5c65d4(0x1f5)](_0xca8a7c[_0x5c65d4(0x1fe)],{'react':{'text':'⌛','key':_0xca8a7c[_0x5c65d4(0x20b)]}});try{typeof _0x1649d0['pinChat']==='function'?await _0x1649d0['pinChat'](_0xca8a7c[_0x5c65d4(0x1fe)],_0x52fe30):await _0x1649d0[_0x5c65d4(0x20d)]({'pin':_0x52fe30},_0xca8a7c['chat']),await _0x1649d0['sendMessage'](_0xca8a7c[_0x5c65d4(0x1fe)],{'react':{'text':'📌','key':_0xca8a7c[_0x5c65d4(0x20b)]}}),await sendInteractive(_0x1649d0,_0xca8a7c,box(_0x52fe30?_0x5c65d4(0x1fa):'UNPINNED',_0x52fe30?_0x5c65d4(0x1ec):_0x5c65d4(0x1f4)));}catch(_0x1b1ae3){await _0x1649d0[_0x5c65d4(0x1f5)](_0xca8a7c['chat'],{'react':{'text':'❌','key':_0xca8a7c['reactKey']}})[_0x5c65d4(0x1e9)](()=>{}),console[_0x5c65d4(0x1fd)]('[PINCHAT\x20ERROR]',_0x1b1ae3?.['message']||_0x1b1ae3),await sendInteractive(_0x1649d0,_0xca8a7c,box('ERROR',_0x5c65d4(0x1f8)+(_0x52fe30?_0x5c65d4(0x1ed):_0x5c65d4(0x206))+_0x5c65d4(0x209)+String(_0x1b1ae3?.[_0x5c65d4(0x1f0)]||_0x1b1ae3)[_0x5c65d4(0x203)](0x0,0x50)));}});};export default[{'name':a0_0x29cea5(0x1f7),'aliases':[a0_0x29cea5(0x1ef)],'description':'Pin\x20this\x20chat\x20to\x20the\x20top\x20of\x20the\x20bot\x20chat\x20list','run':runPinChat(!![])},{'name':a0_0x29cea5(0x207),'aliases':[a0_0x29cea5(0x20a)],'description':a0_0x29cea5(0x200),'run':runPinChat(![])}];
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title} 」\n│ \n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const runPinChat = (pin) => async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args } = context;
+
+        if ((args[0] || '').toLowerCase() === 'help') {
+            return sendInteractive(client, m, box('PIN CHAT', `${pin ? '.pinchat' : '.unpinchat'} pins this chat to the top of my chat list.\n│ \n│ Usage: ${pin ? '.pinchat' : '.unpinchat'}\n│ Works in groups and DMs.`));
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            if (typeof client.pinChat === 'function') {
+                await client.pinChat(m.chat, pin);
+            } else {
+                await client.chatModify({ pin }, m.chat);
+            }
+            await client.sendMessage(m.chat, { react: { text: '📌', key: m.reactKey } });
+            await sendInteractive(client, m, box(pin ? 'PINNED' : 'UNPINNED', pin ? 'Chat pinned to the top. 📌' : 'Chat unpinned.'));
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            console.error('[PINCHAT ERROR]', error?.message || error);
+            await sendInteractive(client, m, box('ERROR', `Couldn't ${pin ? 'pin' : 'unpin'} this chat.\n│ ${String(error?.message || error).slice(0, 80)}`));
+        }
+    });
+};
+
+export default [
+    {
+        name: 'pinchat',
+        aliases: ['pinthischat'],
+        description: 'Pin this chat to the top of the bot chat list',
+        run: runPinChat(true)
+    },
+    {
+        name: 'unpinchat',
+        aliases: ['unpinthischat'],
+        description: 'Unpin this chat from the top of the bot chat list',
+        run: runPinChat(false)
+    }
+];

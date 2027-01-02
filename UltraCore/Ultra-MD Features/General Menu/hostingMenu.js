@@ -1,1 +1,56 @@
-const a0_0x3c1297=a0_0x3990;(function(_0x30614b,_0x50a81b){const _0x25ab5e=a0_0x3990,_0x1ee63e=_0x30614b();while(!![]){try{const _0x59c569=-parseInt(_0x25ab5e(0x119))/0x1+-parseInt(_0x25ab5e(0x129))/0x2*(parseInt(_0x25ab5e(0x11c))/0x3)+-parseInt(_0x25ab5e(0x11b))/0x4+-parseInt(_0x25ab5e(0x12e))/0x5+parseInt(_0x25ab5e(0x130))/0x6+-parseInt(_0x25ab5e(0x125))/0x7*(-parseInt(_0x25ab5e(0x133))/0x8)+parseInt(_0x25ab5e(0x134))/0x9;if(_0x59c569===_0x50a81b)break;else _0x1ee63e['push'](_0x1ee63e['shift']());}catch(_0x407892){_0x1ee63e['push'](_0x1ee63e['shift']());}}}(a0_0x2f2d,0x9550b));import{DateTime}from'luxon';import{getSettings}from'../../database/config.js';import{getCommandCategories,formatCommandList}from'../../libraries/menuCommands.js';function a0_0x3990(_0x4f578a,_0x538313){_0x4f578a=_0x4f578a-0x119;const _0x2f2d11=a0_0x2f2d();let _0x39905f=_0x2f2d11[_0x4f578a];return _0x39905f;}function a0_0x2f2d(){const _0x4b84cf=['Settings\x20Menu','https://github.com/johntezali56/UltraTech-MD','chat','UltraTech-MD\x20WA\x20bot','7tjspCT','herokumenu','╭─❏\x20「\x20HEROKU\x20MENU」\x0a│\x20Prefix:\x20','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2hlxtmE','Displays\x20only\x20the\x20Heroku\x20menu','sendMessage','join','split','598585dNMWVr','commands','6778032QlQHtf','heroku','map','3220744XploDm','7141257BmGcYS','67684BQfIgt','toLowerCase','4824652abGyQf','961737bVviWi','key','reactKey','prefix','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0x2f2d=function(){return _0x4b84cf;};return a0_0x2f2d();}export default{'name':a0_0x3c1297(0x126),'aliases':[a0_0x3c1297(0x131)],'description':a0_0x3c1297(0x12a),'run':async _0x57ca22=>{const _0xb6b006=a0_0x3c1297,{client:_0x265ae1,m:_0x2c53fe,pict:_0x2a8a9c}=_0x57ca22;await _0x265ae1[_0xb6b006(0x12b)](_0x2c53fe[_0xb6b006(0x123)],{'react':{'text':'⌛','key':_0x2c53fe[_0xb6b006(0x11e)]}});const _0x5631ea=_0xb6b006(0x128),_0x586260=await getSettings(),_0x55f0c7=_0x586260[_0xb6b006(0x11f)]||'',_0x49bdca=(_0x4dcd16,_0xf0100b=![])=>{const _0x5d1cfd=_0xb6b006,_0x58f65e={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0xf0100b?_0x4dcd16['toUpperCase']():_0x4dcd16[_0x5d1cfd(0x11a)]())[_0x5d1cfd(0x12d)]('')[_0x5d1cfd(0x132)](_0x39fbcd=>_0x58f65e[_0x39fbcd]||_0x39fbcd)[_0x5d1cfd(0x12c)]('');};let _0x8a10bb=_0xb6b006(0x127)+(_0x55f0c7||'None')+'\x0a│\x20\x0a';const {categories:_0x471752}=await getCommandCategories(),_0x9defbd=_0x471752['find'](_0x3f0c7b=>_0x3f0c7b[_0xb6b006(0x11d)]===_0xb6b006(0x121))?.[_0xb6b006(0x12f)]||[];_0x8a10bb+=await formatCommandList(_0x9defbd)+'\x0a',_0x8a10bb+='╰───────────────\x0a',_0x8a10bb+=_0xb6b006(0x120),await _0x265ae1[_0xb6b006(0x12b)](_0x2c53fe[_0xb6b006(0x123)],{'react':{'text':'⌛','key':_0x2c53fe[_0xb6b006(0x11e)]}}),await _0x265ae1[_0xb6b006(0x12b)](_0x2c53fe[_0xb6b006(0x123)],{'text':_0x8a10bb,'contextInfo':{'externalAdReply':{'showAdAttribution':![],'title':_0xb6b006(0x124),'body':_0xb6b006(0x128),'thumbnail':_0x2a8a9c,'sourceUrl':_0xb6b006(0x122),'mediaType':0x1,'renderLargerThumbnail':!![]}}});}};
+import { DateTime } from 'luxon';
+import { getSettings } from '../../database/config.js';
+import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'herokumenu',
+  aliases: ['heroku'],
+  description: 'Displays only the Heroku menu',
+  run: async (context) => {
+    const { client, m, pict } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const botname = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = `╭─❏ 「 HEROKU MENU」
+│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+
+    const { categories } = await getCommandCategories();
+    const commandFiles = categories.find(category => category.key === 'Settings Menu')?.commands || [];
+    menuText += (await formatCommandList(commandFiles)) + '\n';
+
+    menuText += `╰───────────────\n`;
+    menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    await client.sendMessage(m.chat, {
+      text: menuText,
+      contextInfo: {
+        externalAdReply: {
+          showAdAttribution: false,
+          title: `UltraTech-MD WA bot`,
+          body: `𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+          thumbnail: pict,
+          sourceUrl: `https://github.com/johntezali56/UltraTech-MD`,
+          mediaType: 1,
+          renderLargerThumbnail: true
+        }
+      }
+    });
+  }
+};

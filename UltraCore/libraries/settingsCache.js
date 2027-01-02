@@ -1,1 +1,113 @@
-const a0_0x2ee5d4=a0_0x1e67;(function(_0x59f085,_0x271695){const _0x205721=a0_0x1e67,_0x158c43=_0x59f085();while(!![]){try{const _0x458b68=-parseInt(_0x205721(0x119))/0x1+parseInt(_0x205721(0x116))/0x2+parseInt(_0x205721(0x11e))/0x3*(-parseInt(_0x205721(0x10d))/0x4)+-parseInt(_0x205721(0x112))/0x5*(-parseInt(_0x205721(0x10f))/0x6)+parseInt(_0x205721(0x110))/0x7*(-parseInt(_0x205721(0x120))/0x8)+-parseInt(_0x205721(0x118))/0x9*(-parseInt(_0x205721(0x113))/0xa)+-parseInt(_0x205721(0x11f))/0xb;if(_0x458b68===_0x271695)break;else _0x158c43['push'](_0x158c43['shift']());}catch(_0x41a8a6){_0x158c43['push'](_0x158c43['shift']());}}}(a0_0x37ac,0x555c0));import{config}from'../configuration/settings.js';import{getSettings,getSudoUsers,getBannedUsers,getBannedGroups,registerSettingsListener,registerSudoListener,registerBannedListener}from'../database/config.js';import{getAllowedUsers}from'../database/config.js';const TTL=0x493e0,_DEFAULTS={'techai':!![],'ultratechagent':!![],'device':config[a0_0x2ee5d4(0x114)],'prefix':config[a0_0x2ee5d4(0x11c)],'mode':config[a0_0x2ee5d4(0x11d)],'gcpresence':![],'antitag':![],'antidelete':!![],'antilink':'off','chatbotpm':![],'packname':config['packName'],'author':config['author'],'multiprefix':![],'stealth':![],'startmessage':!![],'autoview':![],'autoai':![],'ultratechagent':![],'warn_limit':0x3,'autobio':![],'presence':config[a0_0x2ee5d4(0x11b)],'autoread':![],'autolike':![],'anticall':![],'antiviewonce':![],'autoreact':![]};let _s=null,_sTime=0x0,_sP=null,_su=null,_suTime=0x0,_suP=null,_b=null,_bTime=0x0,_bP=null,_bg=null,_bgTime=0x0,_bgP=null;const _TIMEOUT_MS=0xbb8;function _withTimeout(_0x7ac9f2,_0x57a969){const _0x5a9982=a0_0x2ee5d4;return Promise[_0x5a9982(0x11a)]([_0x7ac9f2,new Promise(_0x355322=>setTimeout(()=>_0x355322(_0x57a969),_TIMEOUT_MS))]);}async function getCachedSettings(){const _0x1c99b7=a0_0x2ee5d4,_0x9bc8=Date[_0x1c99b7(0x115)]();if(_s&&_0x9bc8-_sTime<TTL)return _s;if(_sP)return _withTimeout(_sP,_DEFAULTS);return _sP=((async()=>{try{const _0x12fe5c=await _withTimeout(getSettings(),null);_0x12fe5c&&(_s=_0x12fe5c,_sTime=Date['now']());}catch{}return _sP=null,_s||_DEFAULTS;})()),_withTimeout(_sP,_DEFAULTS);}async function getCachedSudo(){const _0x52c88b=a0_0x2ee5d4,_0x5b1ad0=Date[_0x52c88b(0x115)]();if(_su&&_0x5b1ad0-_suTime<TTL)return _su;if(_suP)return _withTimeout(_suP,[]);return _suP=((async()=>{const _0x10ccb5=_0x52c88b;try{_su=await _withTimeout(getSudoUsers(),null),_suTime=Date[_0x10ccb5(0x115)]();}catch{}return _suP=null,_su||[];})()),_withTimeout(_suP,[]);}function a0_0x1e67(_0x346307,_0x295f24){_0x346307=_0x346307-0x10d;const _0x37ac8f=a0_0x37ac();let _0x1e67ac=_0x37ac8f[_0x346307];return _0x1e67ac;}async function getCachedBanned(){const _0x2cc82c=a0_0x2ee5d4,_0x3878e9=Date[_0x2cc82c(0x115)]();if(_b&&_0x3878e9-_bTime<TTL)return _b;if(_bP)return _withTimeout(_bP,[]);return _bP=((async()=>{try{_b=await _withTimeout(getBannedUsers(),null),_bTime=Date['now']();}catch{}return _bP=null,_b||[];})()),_withTimeout(_bP,[]);}let _al=null,_alTime=0x0,_alP=null;async function getCachedAllowed(){const _0x526826=a0_0x2ee5d4,_0x2b0784=Date['now']();if(_al&&_0x2b0784-_alTime<0x7530)return _al;if(_alP)return Promise['race']([_alP,new Promise(_0x1c8489=>setTimeout(()=>_0x1c8489(_al||[]),_TIMEOUT_MS))]);return _alP=((async()=>{try{_al=await _withTimeout(getAllowedUsers(),null),_alTime=Date['now']();}catch{}return _alP=null,_al||[];})()),Promise[_0x526826(0x11a)]([_alP,new Promise(_0x277fd8=>setTimeout(()=>_0x277fd8(_al||[]),_TIMEOUT_MS))]);}function invalidateAllowed(){_al=null,_alTime=0x0,_alP=null;}function invalidateSettings(){const _0x6d70f8=a0_0x2ee5d4;_sTime=0x0,_sP=null,getCachedSettings()[_0x6d70f8(0x10e)](()=>{});}function invalidateSudo(){_su=null,_suTime=0x0,_suP=null;}function invalidateBanned(){_b=null,_bTime=0x0,_bP=null;}registerSettingsListener(invalidateSettings),registerSudoListener(invalidateSudo),registerBannedListener(invalidateBanned),setInterval(()=>{const _0x5558e1=a0_0x2ee5d4;getCachedSettings()[_0x5558e1(0x10e)](()=>{}),getCachedSudo()[_0x5558e1(0x10e)](()=>{}),getCachedBanned()[_0x5558e1(0x10e)](()=>{});},0xea60);async function getCachedBannedGroups(){const _0x1d79db=a0_0x2ee5d4,_0x1f62d3=Date[_0x1d79db(0x115)]();if(_bg&&_0x1f62d3-_bgTime<0x7530)return _bg;if(_bgP)return _withTimeout(_bgP,_bg||[]);return _bgP=((async()=>{const _0x5d2845=_0x1d79db;try{const _0x254f41=await getBannedGroups();Array['isArray'](_0x254f41)&&(_bg=_0x254f41,_bgTime=Date[_0x5d2845(0x115)]());}catch{}return _bgP=null,_bg||[];})()),_withTimeout(_bgP,_bg||[]);}function invalidateBannedGroups(){_bg=null,_bgTime=0x0,_bgP=null;}function seedBannedGroups(_0x168cd5){const _0x272ed8=a0_0x2ee5d4;Array[_0x272ed8(0x111)](_0x168cd5)&&(_bg=_0x168cd5[_0x272ed8(0x117)](),_bgTime=Date[_0x272ed8(0x115)]());}function getCachedSettingsSync(){return _s||_DEFAULTS;}function getCachedSudoSync(){return _su||[];}function getCachedBannedSync(){return _b||[];}function a0_0x37ac(){const _0x264c52=['10564290XCdYHz','41744HflDRh','104756rxhRjD','catch','9030zIAZuC','364AYgLap','isArray','1610obThRE','5977300nWqcue','device','now','1287946WzNBkD','slice','9qLLrTL','92577qXjrxX','race','presence','prefix','mode','6wYUzeJ'];a0_0x37ac=function(){return _0x264c52;};return a0_0x37ac();}function getCachedBannedGroupsSync(){return _bg||[];}export{getCachedSettings,getCachedSudo,getCachedBanned,getCachedBannedGroups,getCachedAllowed,getCachedSettingsSync,getCachedSudoSync,getCachedBannedSync,getCachedBannedGroupsSync,invalidateSettings,invalidateSudo,invalidateBanned,invalidateBannedGroups,invalidateAllowed,seedBannedGroups};
+import { config } from '../configuration/settings.js';
+import { getSettings, getSudoUsers, getBannedUsers, getBannedGroups, registerSettingsListener, registerSudoListener, registerBannedListener } from '../database/config.js';
+
+import { getAllowedUsers } from '../database/config.js';
+const TTL = 300000;
+const _DEFAULTS = { device: config.device, prefix: config.prefix, mode: config.mode, gcpresence: false, antitag: false, antidelete: true, antilink: 'off', chatbotpm: false, packname: config.packName, author: config.author, multiprefix: false, stealth: false, startmessage: true, autoview: false, autoai: false, ultratechagent: false, warn_limit: 3, autobio: false, presence: config.presence, autoread: false, autolike: false, anticall: false, antiviewonce: false, autoreact: false, antidm: false };
+
+let _s = null, _sTime = 0, _sP = null;
+let _su = null, _suTime = 0, _suP = null;
+let _b = null, _bTime = 0, _bP = null;
+let _bg = null, _bgTime = 0, _bgP = null;
+
+const _TIMEOUT_MS = 3000;
+function _withTimeout(p, fallback) {
+    return Promise.race([p, new Promise(r => setTimeout(() => r(fallback), _TIMEOUT_MS))]);
+}
+
+async function getCachedSettings() {
+    const now = Date.now();
+    if (_s && (now - _sTime) < TTL) return _s;
+    if (_sP) return _withTimeout(_sP, _DEFAULTS);
+    _sP = (async () => {
+        // Keep the last known-good settings if a refresh times out or fails, so sync readers
+        // (status autolike/autoview, prefix, mode) never fall back to the all-off defaults.
+        try {
+            const fresh = await _withTimeout(getSettings(), null);
+            if (fresh) { _s = fresh; _sTime = Date.now(); }
+        } catch {}
+        _sP = null;
+        return _s || _DEFAULTS;
+    })();
+    return _withTimeout(_sP, _DEFAULTS);
+}
+
+async function getCachedSudo() {
+    const now = Date.now();
+    if (_su && (now - _suTime) < TTL) return _su;
+    if (_suP) return _withTimeout(_suP, []);
+    _suP = (async () => {
+        try { _su = await _withTimeout(getSudoUsers(), null); _suTime = Date.now(); } catch {}
+        _suP = null;
+        return _su || [];
+    })();
+    return _withTimeout(_suP, []);
+}
+
+async function getCachedBanned() {
+    const now = Date.now();
+    if (_b && (now - _bTime) < TTL) return _b;
+    if (_bP) return _withTimeout(_bP, []);
+    _bP = (async () => {
+        try { _b = await _withTimeout(getBannedUsers(), null); _bTime = Date.now(); } catch {}
+        _bP = null;
+        return _b || [];
+    })();
+    return _withTimeout(_bP, []);
+}
+
+
+  let _al = null, _alTime = 0, _alP = null;
+
+  async function getCachedAllowed() {
+      const now = Date.now();
+      if (_al && (now - _alTime) < 30000) return _al;
+      if (_alP) return Promise.race([_alP, new Promise(r => setTimeout(() => r(_al || []), _TIMEOUT_MS))]);
+      _alP = (async () => {
+          try { _al = await _withTimeout(getAllowedUsers(), null); _alTime = Date.now(); } catch {}
+          _alP = null;
+          return _al || [];
+      })();
+      return Promise.race([_alP, new Promise(r => setTimeout(() => r(_al || []), _TIMEOUT_MS))]);
+  }
+
+  function invalidateAllowed() { _al = null; _alTime = 0; _alP = null; }
+
+  // Mark settings stale and reload in the background. The old values stay readable via
+  // getCachedSettingsSync() meanwhile, instead of reverting to _DEFAULTS (autolike: false).
+  function invalidateSettings() { _sTime = 0; _sP = null; getCachedSettings().catch(() => {}); }
+function invalidateSudo() { _su = null; _suTime = 0; _suP = null; }
+function invalidateBanned() { _b = null; _bTime = 0; _bP = null; }
+
+registerSettingsListener(invalidateSettings);
+registerSudoListener(invalidateSudo);
+registerBannedListener(invalidateBanned);
+
+setInterval(() => {
+    getCachedSettings().catch(() => {});
+    getCachedSudo().catch(() => {});
+    getCachedBanned().catch(() => {});
+}, 60000);
+
+async function getCachedBannedGroups() {
+    const now = Date.now();
+    if (_bg && (now - _bgTime) < 30000) return _bg;
+    if (_bgP) return _withTimeout(_bgP, _bg || []);
+    _bgP = (async () => {
+        try { const r = await getBannedGroups(); if (Array.isArray(r)) { _bg = r; _bgTime = Date.now(); } } catch {}
+        _bgP = null;
+        return _bg || [];
+    })();
+    return _withTimeout(_bgP, _bg || []);
+}
+
+function invalidateBannedGroups() { _bg = null; _bgTime = 0; _bgP = null; }
+
+function seedBannedGroups(list) { if (Array.isArray(list)) { _bg = list.slice(); _bgTime = Date.now(); } }
+
+function getCachedSettingsSync() { return _s || _DEFAULTS; }
+function getCachedSudoSync() { return _su || []; }
+function getCachedBannedSync() { return _b || []; }
+function getCachedBannedGroupsSync() { return _bg || []; }
+
+export { getCachedSettings, getCachedSudo, getCachedBanned, getCachedBannedGroups, getCachedAllowed, getCachedSettingsSync, getCachedSudoSync, getCachedBannedSync, getCachedBannedGroupsSync, invalidateSettings, invalidateSudo, invalidateBanned, invalidateBannedGroups, invalidateAllowed, seedBannedGroups };

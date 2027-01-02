@@ -1,1 +1,24 @@
-function a0_0x6a0a(_0x28b60c,_0x200be6){_0x28b60c=_0x28b60c-0x9c;const _0x471872=a0_0x4718();let _0x6a0a21=_0x471872[_0x28b60c];return _0x6a0a21;}(function(_0x21e470,_0x4400e9){const _0x4daa02=a0_0x6a0a,_0xff3272=_0x21e470();while(!![]){try{const _0x440c7f=-parseInt(_0x4daa02(0xa0))/0x1*(parseInt(_0x4daa02(0xaa))/0x2)+-parseInt(_0x4daa02(0xa3))/0x3*(parseInt(_0x4daa02(0x9c))/0x4)+-parseInt(_0x4daa02(0xa7))/0x5+parseInt(_0x4daa02(0x9e))/0x6*(-parseInt(_0x4daa02(0x9d))/0x7)+parseInt(_0x4daa02(0xa6))/0x8+parseInt(_0x4daa02(0xa4))/0x9*(-parseInt(_0x4daa02(0xa5))/0xa)+-parseInt(_0x4daa02(0xab))/0xb*(-parseInt(_0x4daa02(0xa2))/0xc);if(_0x440c7f===_0x4400e9)break;else _0xff3272['push'](_0xff3272['shift']());}catch(_0x40c5df){_0xff3272['push'](_0xff3272['shift']());}}}(a0_0x4718,0x9d4d3));import{getCachedSettingsSync}from'../libraries/settingsCache.js';const _EMOJIS=['❤️','🔥','😂','😍','👏','🥰','💯','😭','🤣','🙏','👌','💪','🤩','😎','🥳','✨','💀','🤯','😤','💅','👀','🎉','😈','🤫','🫶'];async function autolike(_0x5bb68b,_0x278cf7){const _0x1dbb74=a0_0x6a0a;try{const {key:_0x221abf,message:_0x1ba8e8}=_0x278cf7,_0x49437e=_0x221abf['remoteJid'];if(_0x49437e!=='status@broadcast'||!_0x221abf['id']||_0x1ba8e8?.['protocolMessage'])return;const _0x436844=getCachedSettingsSync()||{},_0x3cf52e=_0x436844['autolikeemoji'];let _0x276d82;!_0x3cf52e||_0x3cf52e===_0x1dbb74(0xa9)?_0x276d82=_EMOJIS[Math[_0x1dbb74(0xa8)](Math['random']()*_EMOJIS[_0x1dbb74(0x9f)])]:_0x276d82=_0x3cf52e,await _0x5bb68b['sendMessage'](_0x49437e,{'react':{'key':_0x221abf,'text':_0x276d82}}),await _0x5bb68b[_0x1dbb74(0xa1)]([_0x221abf]);}catch{}}function a0_0x4718(){const _0x4e5937=['length','3kNZnlz','readMessages','12KnKtlP','3iXCTSA','9eRdZZK','9113140YXysJj','8521000mjoCwz','2650895vkbBRN','floor','random','687254WIEEFx','42559418YsgwNf','2333668SUoNHB','176295UdGBUN','294fUigAW'];a0_0x4718=function(){return _0x4e5937;};return a0_0x4718();}export default autolike;
+import { getCachedSettingsSync } from '../libraries/settingsCache.js';
+
+  const _EMOJIS = ['❤️','🔥','😂','😍','👏','🥰','💯','😭','🤣','🙏','👌','💪','🤩','😎','🥳','✨','💀','🤯','😤','💅','👀','🎉','😈','🤫','🫶'];
+
+  async function autolike(client, message) {
+    try {
+      const { key, message: msg } = message;
+      const remoteJid = key.remoteJid;
+      if (remoteJid !== 'status@broadcast' || !key.id || msg?.protocolMessage) return;
+      const settings = getCachedSettingsSync() || {};
+      const configuredEmoji = settings.autolikeemoji;
+      let emoji;
+      if (!configuredEmoji || configuredEmoji === 'random') {
+        emoji = _EMOJIS[Math.floor(Math.random() * _EMOJIS.length)];
+      } else {
+        emoji = configuredEmoji;
+      }
+      await client.sendMessage(remoteJid, { react: { key, text: emoji } });
+      await client.readMessages([key]);
+    } catch {}
+  }
+
+  export default autolike;
+  

@@ -1,1 +1,100 @@
-(function(_0x806d86,_0x255868){const _0x1b0d3f=a0_0x3314,_0x115ce5=_0x806d86();while(!![]){try{const _0x8e31ba=parseInt(_0x1b0d3f(0x1ef))/0x1*(-parseInt(_0x1b0d3f(0x1fc))/0x2)+parseInt(_0x1b0d3f(0x1dd))/0x3*(parseInt(_0x1b0d3f(0x1d5))/0x4)+-parseInt(_0x1b0d3f(0x1d4))/0x5*(-parseInt(_0x1b0d3f(0x1d7))/0x6)+parseInt(_0x1b0d3f(0x1db))/0x7+-parseInt(_0x1b0d3f(0x1f5))/0x8+-parseInt(_0x1b0d3f(0x1fa))/0x9+parseInt(_0x1b0d3f(0x1f3))/0xa;if(_0x8e31ba===_0x255868)break;else _0x115ce5['push'](_0x115ce5['shift']());}catch(_0x3fe92e){_0x115ce5['push'](_0x115ce5['shift']());}}}(a0_0x1f1e,0x7dcb1));import a0_0x56bff0 from'axios';function a0_0x3314(_0x539267,_0x353ad4){_0x539267=_0x539267-0x1cf;const _0x1f1eb9=a0_0x1f1e();let _0x3314a5=_0x1f1eb9[_0x539267];return _0x3314a5;}import*as a0_0x527c56 from'cheerio';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x285058=>{const _0x4083a6=a0_0x3314,{client:_0x1fdd81,m:_0xcc8438,text:_0x7b611e}=_0x285058;await _0x1fdd81[_0x4083a6(0x1e9)](_0xcc8438[_0x4083a6(0x1cf)],{'react':{'text':'⌛','key':_0xcc8438['reactKey']}});const _0xe9e4ab=(_0x7b611e||_0xcc8438['quoted']&&(_0xcc8438[_0x4083a6(0x1d1)][_0x4083a6(0x1e3)]||_0xcc8438[_0x4083a6(0x1d1)]['caption'])||'')['trim']();if(!_0xe9e4ab)return await _0x1fdd81[_0x4083a6(0x1e9)](_0xcc8438[_0x4083a6(0x1cf)],{'react':{'text':'❌','key':_0xcc8438[_0x4083a6(0x1e5)]}})[_0x4083a6(0x1da)](()=>{}),sendInteractive(_0x1fdd81,_0xcc8438,'╭─❏\x20「\x20WALLPAPER\x20」\x0a│\x20You\x20forgot\x20the\x20query.\x0a│\x20Try:\x20.wallpaper\x20anime\x20girl,\x205\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');let _0x3cf605,_0x4af641;const _0x2341d9=_0xe9e4ab['lastIndexOf'](',');if(_0x2341d9!==-0x1){const _0x14e434=_0xe9e4ab['slice'](_0x2341d9+0x1)['trim'](),_0x30fc1f=parseInt(_0x14e434);!isNaN(_0x30fc1f)?(_0x3cf605=_0xe9e4ab[_0x4083a6(0x1f0)](0x0,_0x2341d9)[_0x4083a6(0x1d8)](),_0x4af641=_0x30fc1f):(_0x3cf605=_0xe9e4ab[_0x4083a6(0x1d8)](),_0x4af641=0x5);}else _0x3cf605=_0xe9e4ab[_0x4083a6(0x1d8)](),_0x4af641=0x5;if(_0x4af641>0x14)_0x4af641=0x14;if(_0x4af641<0x1)_0x4af641=0x1;try{const _0x1f94d3=await fetchWallpapers(_0x3cf605);if(_0x1f94d3['length']===0x0)return await _0x1fdd81['sendMessage'](_0xcc8438[_0x4083a6(0x1cf)],{'react':{'text':'❌','key':_0xcc8438[_0x4083a6(0x1e5)]}}),sendInteractive(_0x1fdd81,_0xcc8438,'╭─❏\x20「\x20WALLPAPER\x20」\x0a│\x20No\x20wallpapers\x20found\x20for\x20\x22'+_0x3cf605+_0x4083a6(0x1ec));const _0xd698d2=_0x1f94d3[_0x4083a6(0x1f0)](0x0,_0x4af641);for(let _0x14bbe2=0x0;_0x14bbe2<_0xd698d2['length'];_0x14bbe2++){const _0xe3fd22=_0xd698d2[_0x14bbe2],_0xbd3ed2=_0x4083a6(0x201)+(_0x14bbe2+0x1)+'/'+_0xd698d2['length']+'」\x0a'+(_0x4083a6(0x1e7)+(_0xe3fd22['title']||_0x4083a6(0x1ff))+'\x0a')+(_0x4083a6(0x200)+(_0xe3fd22[_0x4083a6(0x1ed)]||_0x4083a6(0x1d6))+'\x0a')+(_0x4083a6(0x1e8)+(_0xe3fd22['description']||_0x4083a6(0x1df))+'\x0a')+(_0x4083a6(0x1f2)+(_0xe3fd22[_0x4083a6(0x1d0)]||_0x4083a6(0x1de))+'\x0a')+_0x4083a6(0x1fd);await _0x1fdd81['sendMessage'](_0xcc8438[_0x4083a6(0x1cf)],{'image':{'url':_0xe3fd22[_0x4083a6(0x1e4)]},'caption':_0xbd3ed2});if(_0x14bbe2<_0xd698d2['length']-0x1)await new Promise(_0xfdbad4=>setTimeout(_0xfdbad4,0x5dc));}await _0x1fdd81[_0x4083a6(0x1e9)](_0xcc8438['chat'],{'react':{'text':'✅','key':_0xcc8438['reactKey']}});}catch(_0x29d30){console[_0x4083a6(0x1e0)](_0x4083a6(0x1d9),_0x29d30),await _0x1fdd81['sendMessage'](_0xcc8438['chat'],{'react':{'text':'❌','key':_0xcc8438[_0x4083a6(0x1e5)]}}),sendInteractive(_0x1fdd81,_0xcc8438,_0x4083a6(0x1d3)+_0x29d30[_0x4083a6(0x1d2)]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};async function fetchWallpapers(_0x4be8d3){const _0x172462=a0_0x3314,_0x2391d3=_0x172462(0x1f8)+encodeURIComponent(_0x4be8d3)+_0x172462(0x1f7),{data:_0x2882b7}=await a0_0x56bff0[_0x172462(0x1dc)](_0x2391d3,{'headers':{'User-Agent':_0x172462(0x1fb)},'timeout':0x7530}),_0x4e78d8=a0_0x527c56[_0x172462(0x1f1)](_0x2882b7),_0x18a265=[];return _0x4e78d8(_0x172462(0x1ea))['each']((_0x3c3a45,_0x2cbc7e)=>{const _0x235602=_0x172462,_0x16958b=_0x4e78d8(_0x2cbc7e)[_0x235602(0x1eb)]('h2')[_0x235602(0x1e3)]()[_0x235602(0x1d8)]()||null,_0x4b3da8=_0x4e78d8(_0x2cbc7e)['find']('b')['text']()[_0x235602(0x1d8)]()||null;let _0x588837=_0x4e78d8(_0x2cbc7e)['find']('img')[_0x235602(0x1f4)](_0x235602(0x1e6))||_0x4e78d8(_0x2cbc7e)['find']('img')[_0x235602(0x1f4)](_0x235602(0x1e1));if(_0x588837&&_0x588837[_0x235602(0x1e2)]('//'))_0x588837=_0x235602(0x1fe)+_0x588837;const _0x1d8e67=_0x4e78d8(_0x2cbc7e)['find']('p')[_0x235602(0x1e3)]()['trim']()||null,_0xfc51c6=_0x4e78d8(_0x2cbc7e)[_0x235602(0x1eb)]('a')['attr']('href');_0x588837&&_0x18a265[_0x235602(0x1f9)]({'title':_0x16958b,'resolution':_0x4b3da8,'image':_0x588837,'description':_0x1d8e67,'source':_0x235602(0x1ee),'link':_0xfc51c6?_0x235602(0x1f6)+_0xfc51c6:null});}),_0x18a265;}function a0_0x1f1e(){const _0x1056d7=['│\x20Resolution:\x20','╭─❏\x20「\x20WALLPAPER\x20','chat','link','quoted','message','╭─❏\x20「\x20WALLPAPER\x20ERROR」\x0a│\x20Failed\x20to\x20fetch\x20wallpapers.\x20Site\x27s\x20probably\x20dead.\x0a│\x20','15Pvfwwx','16hzMSAL','Unknown','662268elhhpg','trim','Wallpaper\x20error:','catch','6655838FvGVwo','get','747138fyNtJJ','N/A','No\x20description','error','src','startsWith','text','image','reactKey','data-src','│\x20Title:\x20','│\x20Desc:\x20','sendMessage','.post-outer','find','\x22.\x20Your\x20taste\x20sucks.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','resolution','uhdpaper.com','1Wjozcr','slice','load','│\x20Link:\x20','813530NEKQhu','attr','7049040pZGqNX','https://www.uhdpaper.com','&by-date=true','https://www.uhdpaper.com/search?q=','push','5744583GOGbGa','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/135.0.0.0\x20Safari/537.36','649678oTWtpO','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','https:','Untitled'];a0_0x1f1e=function(){return _0x1056d7;};return a0_0x1f1e();}
+import axios from 'axios';
+import * as cheerio from 'cheerio';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  const { client, m, text } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+  const raw = (text || (m.quoted && (m.quoted.text || m.quoted.caption)) || '').trim();
+
+  if (!raw) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 WALLPAPER 」
+│ You forgot the query.\n│ Try: .wallpaper anime girl, 5\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+
+  let query, count;
+  const commaIdx = raw.lastIndexOf(',');
+  if (commaIdx !== -1) {
+    const possibleCount = raw.slice(commaIdx + 1).trim();
+    const parsed = parseInt(possibleCount);
+    if (!isNaN(parsed)) {
+      query = raw.slice(0, commaIdx).trim();
+      count = parsed;
+    } else {
+      query = raw.trim();
+      count = 5;
+    }
+  } else {
+    query = raw.trim();
+    count = 5;
+  }
+
+  if (count > 20) count = 20;
+  if (count < 1) count = 1;
+
+  try {
+    const results = await fetchWallpapers(query);
+
+    if (results.length === 0) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+      return sendInteractive(client, m, `╭─❏ 「 WALLPAPER 」
+│ No wallpapers found for "${query}". Your taste sucks.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    const toSend = results.slice(0, count);
+
+    for (let i = 0; i < toSend.length; i++) {
+      const wp = toSend[i];
+      const caption = `╭─❏ 「 WALLPAPER ${i + 1}/${toSend.length}」
+` +
+                      `│ Title: ${wp.title || 'Untitled'}\n` +
+                      `│ Resolution: ${wp.resolution || 'Unknown'}\n` +
+                      `│ Desc: ${wp.description || 'No description'}\n` +
+                      `│ Link: ${wp.link || 'N/A'}\n` +
+                      `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+      await client.sendMessage(m.chat, {
+        image: { url: wp.image },
+        caption });
+
+      if (i < toSend.length - 1) await new Promise(res => setTimeout(res, 1500));
+    }
+
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+  } catch (err) {
+    console.error('Wallpaper error:', err);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+    sendInteractive(client, m, `╭─❏ 「 WALLPAPER ERROR」
+│ Failed to fetch wallpapers. Site's probably dead.\n│ ${err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  }
+};
+
+async function fetchWallpapers(query) {
+  const searchUrl = `https://www.uhdpaper.com/search?q=${encodeURIComponent(query)}&by-date=true`;
+
+  const { data } = await axios.get(searchUrl, {
+    headers: {
+      "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+    },
+    timeout: 30000
+  });
+
+  const $ = cheerio.load(data);
+  const results = [];
+
+  $('.post-outer').each((_, el) => {
+    const title = $(el).find('h2').text().trim() || null;
+    const resolution = $(el).find('b').text().trim() || null;
+    let image = $(el).find('img').attr('data-src') || $(el).find('img').attr('src');
+    if (image && image.startsWith('//')) image = 'https:' + image;
+    const description = $(el).find('p').text().trim() || null;
+    const link = $(el).find('a').attr('href');
+    if (image) {
+      results.push({ title, resolution, image, description, source: 'uhdpaper.com', link: link ? 'https://www.uhdpaper.com' + link : null });
+    }
+  });
+
+  return results;
+}

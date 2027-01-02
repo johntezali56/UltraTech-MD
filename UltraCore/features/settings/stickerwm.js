@@ -1,1 +1,46 @@
-function a0_0x5d7e(){const _0xceb7de=['reactKey','join','prefix','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3246780lBqcQg','sendMessage','null','123UBEbmG','chat','2910290DfHiIR','╭─❏\x20「\x20STICKER\x20WM\x20」\x0a│\x20Settings\x20not\x20found.\x20Something\x27s\x20seriously\x20broken.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','18PFVUcg','5287712OxcZXq','╭─❏\x20「\x20STICKER\x20WM」\x0a│\x20Current\x20watermark:\x20','stickerwm\x20null\x27\x20to\x20remove\x0a│\x20Use\x20\x27','1771020RjwhIg','10084tiAuPo','╭─❏\x20「\x20STICKER\x20WM\x20」\x0a│\x20Watermark\x20already\x20set\x20to:\x20','27MzDJaG','packname','259308KmSVGv','catch','3351187njPgQn'];a0_0x5d7e=function(){return _0xceb7de;};return a0_0x5d7e();}(function(_0x1d9b00,_0x52fab6){const _0xad8534=a0_0x1572,_0xd18f8a=_0x1d9b00();while(!![]){try{const _0x3a5b41=parseInt(_0xad8534(0xfc))/0x1*(parseInt(_0xad8534(0x105))/0x2)+-parseInt(_0xad8534(0x100))/0x3*(-parseInt(_0xad8534(0xf2))/0x4)+parseInt(_0xad8534(0xfe))/0x5+-parseInt(_0xad8534(0xf9))/0x6+parseInt(_0xad8534(0xf4))/0x7+-parseInt(_0xad8534(0x101))/0x8+-parseInt(_0xad8534(0xf0))/0x9*(parseInt(_0xad8534(0x104))/0xa);if(_0x3a5b41===_0x52fab6)break;else _0xd18f8a['push'](_0xd18f8a['shift']());}catch(_0x3297cc){_0xd18f8a['push'](_0xd18f8a['shift']());}}}(a0_0x5d7e,0x5228f));function a0_0x1572(_0x5c6f55,_0x7da3d6){_0x5c6f55=_0x5c6f55-0xef;const _0x5d7e74=a0_0x5d7e();let _0x15723c=_0x5d7e74[_0x5c6f55];return _0x15723c;}import{getSettings,updateSetting}from'../../database/config.js';import a0_0x277a8e from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x755764=>{await a0_0x277a8e(_0x755764,async()=>{const _0x11d161=a0_0x1572,{client:_0x36461f,m:_0x4af53e,args:_0x4cc069}=_0x755764,_0x1e0a07=_0x4cc069[_0x11d161(0xf6)]('\x20')||null;let _0x1a0c7f=await getSettings();if(!_0x1a0c7f)return await _0x36461f[_0x11d161(0xfa)](_0x4af53e[_0x11d161(0xfd)],{'react':{'text':'⌛','key':_0x4af53e[_0x11d161(0xf5)]}}),await _0x36461f[_0x11d161(0xfa)](_0x4af53e['chat'],{'react':{'text':'❌','key':_0x4af53e['reactKey']}})[_0x11d161(0xf3)](()=>{}),await sendInteractive(_0x36461f,_0x4af53e,_0x11d161(0xff));if(_0x1e0a07!==null){if(_0x1e0a07===_0x11d161(0xfb)){if(!_0x1a0c7f['packname'])return await _0x36461f[_0x11d161(0xfa)](_0x4af53e['chat'],{'react':{'text':'❌','key':_0x4af53e[_0x11d161(0xf5)]}})[_0x11d161(0xf3)](()=>{}),await sendInteractive(_0x36461f,_0x4af53e,'╭─❏\x20「\x20STICKER\x20WM\x20」\x0a│\x20The\x20bot\x20already\x20has\x20no\x20sticker\x20watermark.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await updateSetting(_0x11d161(0xf1),''),await _0x36461f[_0x11d161(0xfa)](_0x4af53e['chat'],{'react':{'text':'✅','key':_0x4af53e['reactKey']}}),await sendInteractive(_0x36461f,_0x4af53e,'╭─❏\x20「\x20STICKER\x20WM\x20」\x0a│\x20Sticker\x20watermark\x20removed.\x20Happy\x20now?\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}else{if(_0x1a0c7f[_0x11d161(0xf1)]===_0x1e0a07)return await _0x36461f['sendMessage'](_0x4af53e[_0x11d161(0xfd)],{'react':{'text':'❌','key':_0x4af53e['reactKey']}})[_0x11d161(0xf3)](()=>{}),await sendInteractive(_0x36461f,_0x4af53e,_0x11d161(0xef)+_0x1e0a07+'.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await updateSetting('packname',_0x1e0a07),await _0x36461f[_0x11d161(0xfa)](_0x4af53e[_0x11d161(0xfd)],{'react':{'text':'✅','key':_0x4af53e[_0x11d161(0xf5)]}}),await sendInteractive(_0x36461f,_0x4af53e,'╭─❏\x20「\x20STICKER\x20WM」\x0a│\x20Watermark\x20updated\x20to:\x20'+_0x1e0a07+_0x11d161(0xf8));}}else await sendInteractive(_0x36461f,_0x4af53e,_0x11d161(0x102)+(_0x1a0c7f['packname']||'None\x20set')+'\x0a│\x20\x0a│\x20Use\x20\x27'+_0x1a0c7f[_0x11d161(0xf7)]+_0x11d161(0x103)+_0x1a0c7f[_0x11d161(0xf7)]+'stickerwm\x20<text>\x27\x20to\x20set\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');});};
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args } = context;
+        const newStickerWM = args.join(" ") || null;  
+
+        let settings = await getSettings();
+
+        if (!settings) {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 STICKER WM 」
+│ Settings not found. Something's seriously broken.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (newStickerWM !== null) {
+            if (newStickerWM === 'null') {
+                if (!settings.packname) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return await sendInteractive(client, m, `╭─❏ 「 STICKER WM 」
+│ The bot already has no sticker watermark.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                }
+                await updateSetting('packname', '');
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await sendInteractive(client, m, `╭─❏ 「 STICKER WM 」
+│ Sticker watermark removed. Happy now?\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            } else {
+                if (settings.packname === newStickerWM) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return await sendInteractive(client, m, `╭─❏ 「 STICKER WM 」
+│ Watermark already set to: ${newStickerWM}.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                }
+                await updateSetting('packname', newStickerWM);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await sendInteractive(client, m, `╭─❏ 「 STICKER WM」
+│ Watermark updated to: ${newStickerWM}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        } else {
+            await sendInteractive(client, m, `╭─❏ 「 STICKER WM」
+│ Current watermark: ${settings.packname || 'None set'}\n│ \n│ Use '${settings.prefix}stickerwm null' to remove\n│ Use '${settings.prefix}stickerwm <text>' to set\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

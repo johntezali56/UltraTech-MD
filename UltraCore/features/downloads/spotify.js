@@ -1,1 +1,60 @@
-function a0_0x232c(_0x16cb8f,_0x49446f){_0x16cb8f=_0x16cb8f-0xd2;const _0x21713f=a0_0x2171();let _0x232c1c=_0x21713f[_0x16cb8f];return _0x232c1c;}function a0_0x2171(){const _0x1eb1e1=['╭─❏\x20「\x20SPOTIFY」\x0a│\x20','spotify','artist','117288TFoSWj','╭─❏\x20「\x20SPOTIFY」\x0a│\x20Song\x20title\x20longer\x20than\x20my\x20patience.\x20200\x20chars\x20MAX!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','297644vWKJWM','\x20-\x20','channel','sendMessage','81TiejvN','catch','spotifydl','Unknown\x20Song','reactKey','10AVNJwe','spt','audio/mpeg','error','chat','1369570CatDNS','3020276CQASfu','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','substring','18neacDY','2312478kMwdQp','273671sbLlki','4330tpUrPR','╭─❏\x20「\x20SPOTIFY」\x0a│\x20Give\x20me\x20a\x20song\x20name\x20or\x20a\x20Spotify\x20link.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','thumbnail','message','title'];a0_0x2171=function(){return _0x1eb1e1;};return a0_0x2171();}const a0_0x52257e=a0_0x232c;(function(_0x29aa70,_0x2c4b1c){const _0x1334c6=a0_0x232c,_0x371f0b=_0x29aa70();while(!![]){try{const _0xcd39e=-parseInt(_0x1334c6(0xe9))/0x1+-parseInt(_0x1334c6(0xea))/0x2*(parseInt(_0x1334c6(0xe7))/0x3)+parseInt(_0x1334c6(0xd5))/0x4*(parseInt(_0x1334c6(0xde))/0x5)+-parseInt(_0x1334c6(0xe8))/0x6+-parseInt(_0x1334c6(0xe4))/0x7+-parseInt(_0x1334c6(0xd3))/0x8+parseInt(_0x1334c6(0xd9))/0x9*(parseInt(_0x1334c6(0xe3))/0xa);if(_0xcd39e===_0x2c4b1c)break;else _0x371f0b['push'](_0x371f0b['shift']());}catch(_0x1c074c){_0x371f0b['push'](_0x371f0b['shift']());}}}(a0_0x2171,0x40440));import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveSpotify,mediaBuffer}from'../../libraries/downloaderChain.js';export default{'name':a0_0x52257e(0xf0),'aliases':[a0_0x52257e(0xdb),'spoti',a0_0x52257e(0xdf)],'description':'Downloads\x20songs\x20from\x20Spotify','run':async _0x1825c8=>{const _0x1dd620=a0_0x52257e,{client:_0x4c4446,m:_0x75b5bb,text:_0x5bba29}=_0x1825c8;await _0x4c4446['sendMessage'](_0x75b5bb[_0x1dd620(0xe2)],{'react':{'text':'⌛','key':_0x75b5bb[_0x1dd620(0xdd)]}})['catch'](()=>{});try{const _0x399654=(_0x5bba29||'')['trim']();if(!_0x399654)return await _0x4c4446[_0x1dd620(0xd8)](_0x75b5bb[_0x1dd620(0xe2)],{'react':{'text':'❌','key':_0x75b5bb[_0x1dd620(0xdd)]}})['catch'](()=>{}),sendInteractive(_0x4c4446,_0x75b5bb,_0x1dd620(0xeb));if(_0x399654['length']>0xc8)return await _0x4c4446['sendMessage'](_0x75b5bb[_0x1dd620(0xe2)],{'react':{'text':'❌','key':_0x75b5bb[_0x1dd620(0xdd)]}})[_0x1dd620(0xda)](()=>{}),sendInteractive(_0x4c4446,_0x75b5bb,_0x1dd620(0xd4));const _0x226cc2=await resolveSpotify(_0x399654),_0x48e977=await mediaBuffer(_0x226cc2),_0x3e7528=_0x226cc2[_0x1dd620(0xee)]||_0x1dd620(0xdc),_0x1ac7c6=_0x226cc2[_0x1dd620(0xd2)]||_0x226cc2[_0x1dd620(0xd7)]||'Unknown\x20Artist';await _0x4c4446[_0x1dd620(0xd8)](_0x75b5bb[_0x1dd620(0xe2)],{'react':{'text':'✅','key':_0x75b5bb['reactKey']}})[_0x1dd620(0xda)](()=>{}),await _0x4c4446[_0x1dd620(0xd8)](_0x75b5bb[_0x1dd620(0xe2)],{'audio':_0x48e977,'mimetype':_0x1dd620(0xe0),'fileName':_0x3e7528+'.mp3','contextInfo':{'externalAdReply':{'title':_0x3e7528[_0x1dd620(0xe6)](0x0,0x1e),'body':_0x1ac7c6['substring'](0x0,0x1e),'thumbnailUrl':_0x226cc2[_0x1dd620(0xec)]||'','sourceUrl':'','mediaType':0x1,'renderLargerThumbnail':!![]}}}),await _0x4c4446[_0x1dd620(0xd8)](_0x75b5bb['chat'],{'document':_0x48e977,'mimetype':_0x1dd620(0xe0),'fileName':_0x3e7528['replace'](/[<>:"/\\|?*]/g,'_')+'.mp3','caption':_0x1dd620(0xef)+_0x3e7528+_0x1dd620(0xd6)+_0x1ac7c6+_0x1dd620(0xe5)});}catch(_0x3f67bc){console[_0x1dd620(0xe1)]('Spotify\x20error:',_0x3f67bc),await _0x4c4446['sendMessage'](_0x75b5bb['chat'],{'react':{'text':'❌','key':_0x75b5bb[_0x1dd620(0xdd)]}})[_0x1dd620(0xda)](()=>{}),await sendInteractive(_0x4c4446,_0x75b5bb,'╭─❏\x20「\x20SPOTIFY\x20ERROR」\x0a│\x20Download\x20failed.\x0a│\x20'+_0x3f67bc[_0x1dd620(0xed)]+_0x1dd620(0xe5));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveSpotify, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default {
+  name: 'spotify',
+  aliases: ['spotifydl', 'spoti', 'spt'],
+  description: 'Downloads songs from Spotify',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    try {
+      const query = (text || '').trim();
+      if (!query) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, "╭─❏ 「 SPOTIFY」\n│ Give me a song name or a Spotify link.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃");
+      }
+
+      if (query.length > 200) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, "╭─❏ 「 SPOTIFY」\n│ Song title longer than my patience. 200 chars MAX!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃");
+      }
+
+      const song = await resolveSpotify(query);
+      const buf = await mediaBuffer(song);
+      const filename = song.title || 'Unknown Song';
+      const artist = song.artist || song.channel || 'Unknown Artist';
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+
+      await client.sendMessage(m.chat, {
+        audio: buf,
+        mimetype: 'audio/mpeg',
+        fileName: `${filename}.mp3`,
+        contextInfo: {
+          externalAdReply: {
+            title: filename.substring(0, 30),
+            body: artist.substring(0, 30),
+            thumbnailUrl: song.thumbnail || '',
+            sourceUrl: '',
+            mediaType: 1,
+            renderLargerThumbnail: true
+          }
+        }
+      });
+
+      await client.sendMessage(m.chat, {
+        document: buf,
+        mimetype: 'audio/mpeg',
+        fileName: `${filename.replace(/[<>:"/\\|?*]/g, '_')}.mp3`,
+        caption: `╭─❏ 「 SPOTIFY」\n│ ${filename} - ${artist}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+      });
+
+    } catch (error) {
+      console.error('Spotify error:', error);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await sendInteractive(client, m, `╭─❏ 「 SPOTIFY ERROR」\n│ Download failed.\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+  }
+};

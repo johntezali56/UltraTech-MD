@@ -1,1 +1,21 @@
-const a0_0x2e7d6b=a0_0x295e;(function(_0xc899a5,_0x1f7463){const _0xdb6b2d=a0_0x295e,_0x836610=_0xc899a5();while(!![]){try{const _0x436bef=parseInt(_0xdb6b2d(0x78))/0x1*(parseInt(_0xdb6b2d(0x86))/0x2)+-parseInt(_0xdb6b2d(0x83))/0x3*(-parseInt(_0xdb6b2d(0x8d))/0x4)+parseInt(_0xdb6b2d(0x88))/0x5*(parseInt(_0xdb6b2d(0x80))/0x6)+parseInt(_0xdb6b2d(0x82))/0x7*(-parseInt(_0xdb6b2d(0x8c))/0x8)+parseInt(_0xdb6b2d(0x7c))/0x9*(parseInt(_0xdb6b2d(0x81))/0xa)+-parseInt(_0xdb6b2d(0x87))/0xb*(-parseInt(_0xdb6b2d(0x7e))/0xc)+-parseInt(_0xdb6b2d(0x7f))/0xd*(parseInt(_0xdb6b2d(0x84))/0xe);if(_0x436bef===_0x1f7463)break;else _0x836610['push'](_0x836610['shift']());}catch(_0x1b7fdb){_0x836610['push'](_0x836610['shift']());}}}(a0_0x717f,0x42b09));function a0_0x717f(){const _0x4ee481=['20MfcyEI','7amCQSb','6rYeGCW','852502SilmWb','once','484910tgpFow','192819YRnHeU','8695QWHhVf','min','inherit','join','1145576zlRylT','106476mKMsrY','[UltraTech-MD]\x20Heartbeat\x20launch\x20failed:','1WAjiCf','message','error','resolve','533565AKZBDG','close','360LSCftx','156UeIoFF','714OMYIoV'];a0_0x717f=function(){return _0x4ee481;};return a0_0x717f();}import{spawn}from'node:child_process';import a0_0x4c81f7 from'node:path';import{fileURLToPath}from'node:url';const projectRoot=a0_0x4c81f7[a0_0x2e7d6b(0x7b)](a0_0x4c81f7['dirname'](fileURLToPath(import.meta.url)),'..');let restartCount=0x0;function a0_0x295e(_0x21085,_0x4b635d){_0x21085=_0x21085-0x78;const _0x717f92=a0_0x717f();let _0x295eaa=_0x717f92[_0x21085];return _0x295eaa;}function start(){const _0x1f0dcf=a0_0x2e7d6b,_0x4f221e=spawn(process['execPath'],[a0_0x4c81f7[_0x1f0dcf(0x8b)](projectRoot,'bootstrap.js')],{'cwd':projectRoot,'stdio':_0x1f0dcf(0x8a),'env':process.env});_0x4f221e[_0x1f0dcf(0x85)](_0x1f0dcf(0x7d),()=>{const _0x4c47ed=_0x1f0dcf;restartCount+=0x1,setTimeout(start,Math[_0x4c47ed(0x89)](restartCount*0x7d0,0x3a98));}),_0x4f221e['once'](_0x1f0dcf(0x7a),_0x4852f8=>console['error'](_0x1f0dcf(0x8e),_0x4852f8[_0x1f0dcf(0x79)]));}start();
+import { spawn } from 'node:child_process';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+let restartCount = 0;
+
+function start() {
+  const child = spawn(process.execPath, [path.join(projectRoot, 'bootstrap.js')], {
+    cwd: projectRoot,
+    stdio: 'inherit',
+    env: process.env
+  });
+  child.once('close', () => {
+    restartCount += 1;
+    setTimeout(start, Math.min(restartCount * 2000, 15000));
+  });
+  child.once('error', (error) => console.error('[UltraTech-MD] Heartbeat launch failed:', error.message));
+}
+
+start();

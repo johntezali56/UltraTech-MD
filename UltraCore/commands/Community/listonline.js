@@ -1,1 +1,9 @@
-function a0_0x9a32(_0x232050,_0x12e7a0){_0x232050=_0x232050-0x13b;const _0x23c804=a0_0x23c8();let _0x9a32ef=_0x23c804[_0x232050];return _0x9a32ef;}const a0_0x7e5acc=a0_0x9a32;(function(_0x4bb81e,_0x32054f){const _0x114200=a0_0x9a32,_0x56201e=_0x4bb81e();while(!![]){try{const _0x848264=parseInt(_0x114200(0x13e))/0x1+-parseInt(_0x114200(0x144))/0x2+-parseInt(_0x114200(0x13d))/0x3*(-parseInt(_0x114200(0x140))/0x4)+parseInt(_0x114200(0x13b))/0x5+-parseInt(_0x114200(0x145))/0x6+parseInt(_0x114200(0x146))/0x7+parseInt(_0x114200(0x143))/0x8*(-parseInt(_0x114200(0x13c))/0x9);if(_0x848264===_0x32054f)break;else _0x56201e['push'](_0x56201e['shift']());}catch(_0x7a9fec){_0x56201e['push'](_0x56201e['shift']());}}}(a0_0x23c8,0xec5bc));import*as a0_0x3d837b from'../../features/group/listonline.js';const sourcePlugin=a0_0x3d837b[a0_0x7e5acc(0x141)]??a0_0x3d837b,legacyCategory='Group\x20Menu',wrappedPlugin=Array[a0_0x7e5acc(0x142)](sourcePlugin)?sourcePlugin['map'](_0x39ee83=>_0x39ee83&&typeof _0x39ee83===a0_0x7e5acc(0x13f)?{..._0x39ee83,'__legacyCategory':legacyCategory}:_0x39ee83):sourcePlugin&&typeof sourcePlugin===a0_0x7e5acc(0x13f)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x23c8(){const _0x3fd547=['isArray','16VvoHQc','1131428WxafVj','5872200wWDzwO','9148797IOsFom','907285LtVsEA','3098718tUHHiy','45855ebfBfB','92504bascrx','object','424PNhPOD','default'];a0_0x23c8=function(){return _0x3fd547;};return a0_0x23c8();}
+import * as sourceModule from "../../features/group/listonline.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Group Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

@@ -1,1 +1,49 @@
-(function(_0x2aca68,_0x35e6de){const _0x1e11a3=a0_0x5995,_0x2d31d3=_0x2aca68();while(!![]){try{const _0xa6a2b1=-parseInt(_0x1e11a3(0xc2))/0x1+parseInt(_0x1e11a3(0xbf))/0x2+-parseInt(_0x1e11a3(0xc6))/0x3+-parseInt(_0x1e11a3(0xb2))/0x4*(-parseInt(_0x1e11a3(0xb9))/0x5)+parseInt(_0x1e11a3(0xc9))/0x6+-parseInt(_0x1e11a3(0xc8))/0x7*(-parseInt(_0x1e11a3(0xc4))/0x8)+-parseInt(_0x1e11a3(0xc5))/0x9;if(_0xa6a2b1===_0x35e6de)break;else _0x2d31d3['push'](_0x2d31d3['shift']());}catch(_0x19fa16){_0x2d31d3['push'](_0x2d31d3['shift']());}}}(a0_0x2201,0x9e250));function a0_0x5995(_0x48ab85,_0x539b23){_0x48ab85=_0x48ab85-0xb2;const _0x220102=a0_0x2201();let _0x599575=_0x220102[_0x48ab85];return _0x599575;}function a0_0x2201(){const _0x4850d6=['7174608LoWEZh','antipromote\x20off','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','OFF\x20❌','antipromote','antipromote\x20on\x20|\x20','3551624ZBPoTQ','╭─❏\x20「\x20ANTIPROMOTE」\x0a│\x20Status:\x20','reactKey','sendMessage','╭─❏\x20「\x20','catch','This\x20command\x20is\x20for\x20groups\x20only.','5tLgEQc','」\x0a│\x20','prefix','chat','\x0a│\x20\x0a│\x20Options:\x0a│\x20','@g.us','862128YiJAUa','off','ANTIPROMOTE','718843NcRopo','endsWith','56432gzqPqT','11676312NafUrX','1816635lXThpY','.\x0a│\x20\x0a│\x20📌\x20Usage:\x20','749sSMZbF'];a0_0x2201=function(){return _0x4850d6;};return a0_0x2201();}import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getSettings,getGroupSettings,updateGroupSetting}from'../../database/config.js';import a0_0x5bad66 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x14bb29=>{await a0_0x5bad66(_0x14bb29,async()=>{const _0x4e7dc0=a0_0x5995,{client:_0x4fc908,m:_0x2016f5,args:_0x4260fb}=_0x14bb29;await _0x4fc908['sendMessage'](_0x2016f5[_0x4e7dc0(0xbc)],{'react':{'text':'⌛','key':_0x2016f5[_0x4e7dc0(0xb4)]}});const _0x56fe19=_0x4260fb[0x0]?.['toLowerCase'](),_0x449fea=_0x2016f5[_0x4e7dc0(0xbc)],_0x284d5f=(_0x23fa46,_0x1b4037)=>{const _0x37f261=_0x4e7dc0;return _0x37f261(0xb6)+_0x23fa46+_0x37f261(0xba)+_0x1b4037+_0x37f261(0xcb);};if(!_0x449fea[_0x4e7dc0(0xc3)](_0x4e7dc0(0xbe)))return await _0x4fc908['sendMessage'](_0x2016f5[_0x4e7dc0(0xbc)],{'react':{'text':'❌','key':_0x2016f5['reactKey']}}),await _0x4fc908[_0x4e7dc0(0xb5)](_0x2016f5[_0x4e7dc0(0xbc)],{'react':{'text':'❌','key':_0x2016f5['reactKey']}})[_0x4e7dc0(0xb7)](()=>{}),await _0x4fc908[_0x4e7dc0(0xb5)](_0x2016f5[_0x4e7dc0(0xbc)],{'text':_0x284d5f('ANTIPROMOTE',_0x4e7dc0(0xb8))});const _0x3f7faf=await getSettings(),_0x2634f2=_0x3f7faf[_0x4e7dc0(0xbb)];let _0x4e518b=await getGroupSettings(_0x449fea),_0x409af0=_0x4e518b?.['antipromote']===!![];if(_0x56fe19==='on'||_0x56fe19===_0x4e7dc0(0xc0)){const _0xfb2a47=_0x56fe19==='on';if(_0x409af0===_0xfb2a47)return await _0x4fc908['sendMessage'](_0x2016f5['chat'],{'react':{'text':'❌','key':_0x2016f5[_0x4e7dc0(0xb4)]}})[_0x4e7dc0(0xb7)](()=>{}),await _0x4fc908['sendMessage'](_0x2016f5['chat'],{'text':_0x284d5f('ANTIPROMOTE','Antipromote\x20is\x20already\x20'+_0x56fe19['toUpperCase']()+_0x4e7dc0(0xc7)+_0x2634f2+_0x4e7dc0(0xce)+_0x2634f2+_0x4e7dc0(0xca))});return await updateGroupSetting(_0x449fea,_0x4e7dc0(0xcd),_0xfb2a47),await _0x4fc908[_0x4e7dc0(0xb5)](_0x2016f5['chat'],{'react':{'text':'✅','key':_0x2016f5[_0x4e7dc0(0xb4)]}}),await _0x4fc908[_0x4e7dc0(0xb5)](_0x2016f5['chat'],{'text':_0x284d5f(_0x4e7dc0(0xc1),'Antipromote\x20'+_0x56fe19['toUpperCase']()+'!\x0a│\x20Promotions\x20are\x20under\x20my\x20control,\x20king!\x0a│\x20\x0a│\x20📌\x20Usage:\x20'+_0x2634f2+_0x4e7dc0(0xce)+_0x2634f2+_0x4e7dc0(0xca))});}await _0x4fc908[_0x4e7dc0(0xb5)](_0x2016f5['chat'],{'react':{'text':'📋','key':_0x2016f5[_0x4e7dc0(0xb4)]}}),await sendInteractive(_0x4fc908,_0x2016f5,_0x4e7dc0(0xb3)+(_0x3f7faf[_0x4e7dc0(0xcd)]?'ON\x20✅':_0x4e7dc0(0xcc))+_0x4e7dc0(0xbd)+_0x2634f2+'antipromote\x20on\x0a│\x20'+_0x2634f2+'antipromote\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const value = args[0]?.toLowerCase();
+    const jid = m.chat;
+
+    const formatStylishReply = (title, message) => {
+      return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    if (!jid.endsWith('@g.us')) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return await client.sendMessage(m.chat, { text: formatStylishReply("ANTIPROMOTE", "This command is for groups only.") });
+    }
+
+    const settings = await getSettings();
+    const prefix = settings.prefix;
+
+    let groupSettings = await getGroupSettings(jid);
+    let isEnabled = groupSettings?.antipromote === true;
+
+    if (value === 'on' || value === 'off') {
+      const action = value === 'on';
+
+      if (isEnabled === action) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await client.sendMessage(m.chat, { text: formatStylishReply("ANTIPROMOTE", `Antipromote is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}antipromote on | ${prefix}antipromote off`) });
+      }
+
+      await updateGroupSetting(jid, 'antipromote', action);
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      return await client.sendMessage(m.chat, { text: formatStylishReply("ANTIPROMOTE", `Antipromote ${value.toUpperCase()}!\n│ Promotions are under my control, king!\n│ \n│ 📌 Usage: ${prefix}antipromote on | ${prefix}antipromote off`) });
+    }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ANTIPROMOTE」
+│ Status: ${settings.antipromote ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}antipromote on\n│ ${prefix}antipromote off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+  });
+};

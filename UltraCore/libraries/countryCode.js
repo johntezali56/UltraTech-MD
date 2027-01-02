@@ -1,1 +1,75 @@
-const a0_0xddb350=a0_0x52c8;(function(_0x2f54e4,_0x58c4af){const _0x1ee6ac=a0_0x52c8,_0x3453f3=_0x2f54e4();while(!![]){try{const _0x7c2845=-parseInt(_0x1ee6ac(0x1d9))/0x1*(parseInt(_0x1ee6ac(0x1f1))/0x2)+parseInt(_0x1ee6ac(0x1d8))/0x3*(parseInt(_0x1ee6ac(0x1dc))/0x4)+-parseInt(_0x1ee6ac(0x1da))/0x5*(-parseInt(_0x1ee6ac(0x1ef))/0x6)+-parseInt(_0x1ee6ac(0x1ea))/0x7+-parseInt(_0x1ee6ac(0x1e1))/0x8+-parseInt(_0x1ee6ac(0x1e0))/0x9*(-parseInt(_0x1ee6ac(0x1ed))/0xa)+parseInt(_0x1ee6ac(0x1e9))/0xb;if(_0x7c2845===_0x58c4af)break;else _0x3453f3['push'](_0x3453f3['shift']());}catch(_0x36f10e){_0x3453f3['push'](_0x3453f3['shift']());}}}(a0_0x4d63,0xe3f18));const digitsOf=_0x52cf96=>String(_0x52cf96||'')[a0_0xddb350(0x1f0)]('@')[0x0][a0_0xddb350(0x1f0)](':')[0x0][a0_0xddb350(0x1e3)](/\D/g,'');function phoneFields(_0x8a4df2){const _0x53d968=a0_0xddb350;if(!_0x8a4df2||typeof _0x8a4df2!=='object')return'';const _0x5b62d2=_0x8a4df2['phoneNumber']||_0x8a4df2[_0x53d968(0x1e8)]||_0x8a4df2['pn']||_0x8a4df2[_0x53d968(0x1e4)]||'',_0x37ac89=digitsOf(_0x5b62d2);if(_0x37ac89&&_0x37ac89[_0x53d968(0x1e6)]>=0x7&&_0x37ac89[_0x53d968(0x1e6)]<=0xf)return _0x37ac89;return'';}function baseJid(_0x1f9c8e){const _0x452ea4=a0_0xddb350;if(!_0x1f9c8e)return'';if(typeof _0x1f9c8e==='string')return _0x1f9c8e;return _0x1f9c8e['id']||_0x1f9c8e[_0x452ea4(0x1e2)]||_0x1f9c8e[_0x452ea4(0x1d7)]||'';}function phoneOfParticipant(_0x3fb310,_0x4f715b,_0x48e1c7){const _0x546ca4=a0_0xddb350,_0x51a89c=phoneFields(_0x3fb310);if(_0x51a89c)return _0x51a89c;const _0x93e266=baseJid(_0x3fb310);if(!_0x93e266)return'';if(!String(_0x93e266)[_0x546ca4(0x1de)](_0x546ca4(0x1e5))&&String(_0x93e266)[_0x546ca4(0x1ec)]('@')){const _0x49c35c=digitsOf(_0x93e266);if(_0x49c35c&&_0x49c35c[_0x546ca4(0x1e6)]>=0x7&&_0x49c35c[_0x546ca4(0x1e6)]<=0xf)return _0x49c35c;return'';}if(!_0x48e1c7)return'';let _0x5dbb6c=null;try{_0x5dbb6c=_0x48e1c7(_0x93e266,_0x4f715b||[]);}catch{}if(!_0x5dbb6c||typeof _0x5dbb6c!=='string')return'';if(_0x5dbb6c['endsWith']('@s.whatsapp.net')){const _0x44bdcf=digitsOf(_0x5dbb6c);if(_0x44bdcf&&_0x44bdcf['length']>=0x7&&_0x44bdcf[_0x546ca4(0x1e6)]<=0xf)return _0x44bdcf;return'';}const _0x320acd=(_0x4f715b||[])[_0x546ca4(0x1ee)](_0x510e41=>baseJid(_0x510e41)===_0x5dbb6c);if(_0x320acd)return phoneFields(_0x320acd);return'';}function a0_0x52c8(_0x344676,_0x2632a1){_0x344676=_0x344676-0x1d7;const _0x4d63cf=a0_0x4d63();let _0x52c847=_0x4d63cf[_0x344676];return _0x52c847;}function a0_0x4d63(){const _0x463da9=['2701840jcqYLp','jid','replace','number','@lid','length','startsWith','phone_number','3616899LNEtOs','1882293jXgLhR','trim','includes','67430ejZcOb','find','2753718bNAZML','split','393012ecvpUP','participant','36QQyret','2rrbQZB','5SEXSBF','phoneNumber','361616paVTmR','lid','endsWith','has','81bvQQbp'];a0_0x4d63=function(){return _0x463da9;};return a0_0x4d63();}function participantIdSet(_0x271778){const _0xe4e0bb=a0_0xddb350,_0xd8661e=new Set(),_0x4aa066=_0x16aa90=>{const _0x3815a0=digitsOf(_0x16aa90);if(_0x3815a0)_0xd8661e['add'](_0x3815a0);};if(!_0x271778)return _0xd8661e;if(typeof _0x271778==='string')return _0x4aa066(_0x271778),_0xd8661e;return _0x4aa066(_0x271778['id']),_0x4aa066(_0x271778[_0xe4e0bb(0x1e2)]),_0x4aa066(_0x271778[_0xe4e0bb(0x1d7)]),_0x4aa066(_0x271778[_0xe4e0bb(0x1db)]),_0x4aa066(_0x271778['phone_number']),_0x4aa066(_0x271778['pn']),_0x4aa066(_0x271778[_0xe4e0bb(0x1e4)]),_0x4aa066(_0x271778[_0xe4e0bb(0x1dd)]),_0xd8661e;}function matchByCountryCode(_0x49dc97,_0x3956cd,_0x357fdc){const _0x378219=a0_0xddb350,_0x36ad2e=digitsOf(_0x3956cd);if(!_0x36ad2e)return[];const _0x5cc1c0=[],_0x554158=new Set();for(const _0x275d41 of _0x49dc97||[]){const _0x25d31d=baseJid(_0x275d41);if(!_0x25d31d||_0x554158[_0x378219(0x1df)](_0x25d31d))continue;_0x554158['add'](_0x25d31d);const _0x55e7a0=phoneOfParticipant(_0x275d41,_0x49dc97,_0x357fdc||null);if(_0x55e7a0&&_0x55e7a0[_0x378219(0x1e7)](_0x36ad2e))_0x5cc1c0['push']({'jid':_0x25d31d,'phone':_0x55e7a0});}return _0x5cc1c0;}function parseCountryCodeArg(_0x135b8d){const _0x17b990=a0_0xddb350;for(const _0x370970 of _0x135b8d||[]){const _0x6f3450=String(_0x370970||'')[_0x17b990(0x1eb)]();if(/^\+?\d{1,4}$/['test'](_0x6f3450))return digitsOf(_0x6f3450);}return null;}export{digitsOf,phoneOfParticipant,participantIdSet,matchByCountryCode,parseCountryCodeArg};
+const digitsOf = (value) => String(value || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+function phoneFields(p) {
+    if (!p || typeof p !== 'object') return '';
+    const raw = p.phoneNumber || p.phone_number || p.pn || p.number || '';
+    const n = digitsOf(raw);
+    if (n && n.length >= 7 && n.length <= 15) return n;
+    return '';
+}
+
+function baseJid(p) {
+    if (!p) return '';
+    if (typeof p === 'string') return p;
+    return p.id || p.jid || p.participant || '';
+}
+
+function phoneOfParticipant(p, participants, resolveLid) {
+    const direct = phoneFields(p);
+    if (direct) return direct;
+    const base = baseJid(p);
+    if (!base) return '';
+    if (!String(base).endsWith('@lid') && String(base).includes('@')) {
+        const n = digitsOf(base);
+        if (n && n.length >= 7 && n.length <= 15) return n;
+        return '';
+    }
+    if (!resolveLid) return '';
+    let resolved = null;
+    try { resolved = resolveLid(base, participants || []); } catch {}
+    if (!resolved || typeof resolved !== 'string') return '';
+    if (resolved.endsWith('@s.whatsapp.net')) {
+        const n = digitsOf(resolved);
+        if (n && n.length >= 7 && n.length <= 15) return n;
+        return '';
+    }
+    const match = (participants || []).find(q => baseJid(q) === resolved);
+    if (match) return phoneFields(match);
+    return '';
+}
+
+function participantIdSet(p) {
+    const set = new Set();
+    const add = (v) => { const n = digitsOf(v); if (n) set.add(n); };
+    if (!p) return set;
+    if (typeof p === 'string') { add(p); return set; }
+    add(p.id); add(p.jid); add(p.participant);
+    add(p.phoneNumber); add(p.phone_number); add(p.pn); add(p.number);
+    add(p.lid);
+    return set;
+}
+
+function matchByCountryCode(participants, code, resolveLid) {
+    const clean = digitsOf(code);
+    if (!clean) return [];
+    const out = [];
+    const seen = new Set();
+    for (const p of participants || []) {
+        const jid = baseJid(p);
+        if (!jid || seen.has(jid)) continue;
+        seen.add(jid);
+        const phone = phoneOfParticipant(p, participants, resolveLid || null);
+        if (phone && phone.startsWith(clean)) out.push({ jid, phone });
+    }
+    return out;
+}
+
+function parseCountryCodeArg(args) {
+    for (const a of args || []) {
+        const s = String(a || '').trim();
+        if (/^\+?\d{1,4}$/.test(s)) return digitsOf(s);
+    }
+    return null;
+}
+
+export { digitsOf, phoneOfParticipant, participantIdSet, matchByCountryCode, parseCountryCodeArg };

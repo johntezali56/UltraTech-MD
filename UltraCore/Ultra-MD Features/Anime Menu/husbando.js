@@ -1,1 +1,25 @@
-const a0_0x42475d=a0_0x47b7;function a0_0x5157(){const _0x179dc0=['husbandopic','reactKey','3042ZmDRcl','husbando','485307BfIiIM','361454qNMKhj','chat','1478406LtOziW','2453994TxdIQd','2072655jpiTcj','╭─❏\x20「\x20Hᴜsʙᴀɴᴅᴏ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4XtyAwN','sendMessage','5816OKEGVB','19754040hRAKjr','7GVgKOI'];a0_0x5157=function(){return _0x179dc0;};return a0_0x5157();}(function(_0x39c88b,_0x59e35c){const _0x119e61=a0_0x47b7,_0x8ab430=_0x39c88b();while(!![]){try{const _0x10fe18=parseInt(_0x119e61(0x101))/0x1+parseInt(_0x119e61(0x102))/0x2+parseInt(_0x119e61(0xf4))/0x3+parseInt(_0x119e61(0xf8))/0x4*(parseInt(_0x119e61(0xf6))/0x5)+-parseInt(_0x119e61(0xf5))/0x6*(-parseInt(_0x119e61(0xfc))/0x7)+parseInt(_0x119e61(0xfa))/0x8*(parseInt(_0x119e61(0xff))/0x9)+-parseInt(_0x119e61(0xfb))/0xa;if(_0x10fe18===_0x59e35c)break;else _0x8ab430['push'](_0x8ab430['shift']());}catch(_0x540060){_0x8ab430['push'](_0x8ab430['shift']());}}}(a0_0x5157,0x3db10));import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x47b7(_0x5b8a6f,_0x58f209){_0x5b8a6f=_0x5b8a6f-0xf3;const _0x51572f=a0_0x5157();let _0x47b7de=_0x51572f[_0x5b8a6f];return _0x47b7de;}export default{'name':a0_0x42475d(0x100),'aliases':['animeguy',a0_0x42475d(0xfd)],'description':'Get\x20a\x20random\x20husbando\x20image','run':async _0x602ec2=>{const _0x3cbd94=a0_0x42475d,{client:_0x529ffb,m:_0x195682}=_0x602ec2;try{await _0x529ffb['sendMessage'](_0x195682[_0x3cbd94(0xf3)],{'react':{'text':'⌛','key':_0x195682[_0x3cbd94(0xfe)]}});const _0xcde7d4=await getAnime('husbando');await _0x529ffb[_0x3cbd94(0xf9)](_0x195682[_0x3cbd94(0xf3)],{'react':{'text':'✅','key':_0x195682['reactKey']}}),await _0x529ffb['sendMessage'](_0x195682[_0x3cbd94(0xf3)],{'image':{'url':_0xcde7d4},'caption':_0x3cbd94(0xf7)});}catch(_0x9c7ffb){await _0x529ffb[_0x3cbd94(0xf9)](_0x195682['chat'],{'react':{'text':'❌','key':_0x195682[_0x3cbd94(0xfe)]}}),await sendInteractive(_0x529ffb,_0x195682,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Husbando\x20fled!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'husbando',
+    aliases: ['animeguy', 'husbandopic'],
+    description: 'Get a random husbando image',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('husbando');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Hᴜsʙᴀɴᴅᴏ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Husbando fled!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

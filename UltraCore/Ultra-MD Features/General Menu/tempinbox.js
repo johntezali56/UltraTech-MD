@@ -1,1 +1,66 @@
-function a0_0x7ef3(_0x4ccece,_0x256b04){_0x4ccece=_0x4ccece-0x1af;const _0x13735b=a0_0x1373();let _0x7ef3a8=_0x13735b[_0x4ccece];return _0x7ef3a8;}const a0_0xcb0d2f=a0_0x7ef3;(function(_0x4f0ed0,_0x1f427b){const _0x1475b6=a0_0x7ef3,_0x1d5253=_0x4f0ed0();while(!![]){try{const _0x789536=-parseInt(_0x1475b6(0x1c7))/0x1*(-parseInt(_0x1475b6(0x1b8))/0x2)+parseInt(_0x1475b6(0x1b6))/0x3*(parseInt(_0x1475b6(0x1c9))/0x4)+parseInt(_0x1475b6(0x1bb))/0x5*(parseInt(_0x1475b6(0x1b1))/0x6)+parseInt(_0x1475b6(0x1c0))/0x7+-parseInt(_0x1475b6(0x1c8))/0x8+parseInt(_0x1475b6(0x1b7))/0x9+-parseInt(_0x1475b6(0x1bd))/0xa*(parseInt(_0x1475b6(0x1c2))/0xb);if(_0x789536===_0x1f427b)break;else _0x1d5253['push'](_0x1d5253['shift']());}catch(_0xb11682){_0x1d5253['push'](_0x1d5253['shift']());}}}(a0_0x1373,0x419f5));import{sendInteractive}from'../../libraries/sendInteractive.js';import{checkTempInbox,formatInboxText,resolveSessionCode}from'../../libraries/tempMail.js';function a0_0x1373(){const _0x3700ac=['╭─❏\x20「\x20Tᴇᴍᴘ\x20Iɴʙᴏx」\x0a│\x20Yo,\x20where\x27s\x20the\x20session\x20ID?\x0a│\x20You\x20created\x20the\x20temp\x20mail,\x20right?\x0a│\x20Usage:\x20','49866VLPSNL','2390912eMisGv','36LsacGr','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','args','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20','chat','body','2688cRLteU','tempinbox\x20YOUR_SESSION_ID\x0a│\x20Create\x20one\x20first\x20with\x20','sendMessage','split','checkinbox','153708KSxLQn','4365234XedQwQ','14FEKsWm','That\x20session\x20ID\x20is\x20trash.\x20Create\x20a\x20new\x20email\x20with\x20tempmail\x20first.','tempmail\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1720TqaimN','reactKey','1742870QXDfwI','Failed\x20to\x20check\x20inbox.\x20The\x20email\x20provider\x20is\x20not\x20responding,\x20try\x20again\x20in\x20a\x20bit.','Check\x20your\x20temporary\x20email\x20inbox','2368366Kzvomg','tempinbox','77ukOSQs','substring','includes','tempcheck'];a0_0x1373=function(){return _0x3700ac;};return a0_0x1373();}export default{'name':a0_0xcb0d2f(0x1c1),'aliases':[a0_0xcb0d2f(0x1b5),'tempmailinbox',a0_0xcb0d2f(0x1c5)],'description':a0_0xcb0d2f(0x1bf),'run':async _0x2eac25=>{const _0x42469c=a0_0xcb0d2f,{client:_0xe07bf,m:_0x560cec,prefix:_0x37a0b6}=_0x2eac25;await _0xe07bf[_0x42469c(0x1b3)](_0x560cec[_0x42469c(0x1af)],{'react':{'text':'⌛','key':_0x560cec[_0x42469c(0x1bc)]}});const _0x3b8b8d=_0x2eac25[_0x42469c(0x1cc)]?.[0x0]||_0x560cec[_0x42469c(0x1b0)]?.[_0x42469c(0x1b4)]('\x20')?.[0x1],_0x149597=_0x3b8b8d?resolveSessionCode(_0x3b8b8d)||_0x3b8b8d:null;if(!_0x149597)return sendInteractive(_0xe07bf,_0x560cec,_0x42469c(0x1c6)+_0x37a0b6+_0x42469c(0x1b2)+_0x37a0b6+_0x42469c(0x1ba));try{const {total:_0x24edb8,emails:_0x1a012a}=await checkTempInbox(_0x149597);await _0xe07bf[_0x42469c(0x1b3)](_0x560cec['chat'],{'react':{'text':'✅','key':_0x560cec[_0x42469c(0x1bc)]}});if(_0x24edb8===0x0)return sendInteractive(_0xe07bf,_0x560cec,'╭─❏\x20「\x20Tᴇᴍᴘ\x20Iɴʙᴏx」\x0a│\x20Inbox\x20is\x20empty.\x0a│\x20No\x20emails\x20yet.\x0a│\x20Use\x20your\x20temp\x20email\x20somewhere\x0a│\x20and\x20check\x20back.\x0a│\x20Total\x20Emails:\x200\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x28cdba=formatInboxText(_0x24edb8,_0x1a012a);if(_0x28cdba['length']>0xfa0){const _0x157984=_0x28cdba[_0x42469c(0x1c3)](0x0,0xfa0),_0x1f1c29=_0x28cdba[_0x42469c(0x1c3)](0xfa0);await _0xe07bf[_0x42469c(0x1b3)](_0x560cec['chat'],{'text':_0x157984}),await _0xe07bf[_0x42469c(0x1b3)](_0x560cec[_0x42469c(0x1af)],{'text':_0x1f1c29});}else await _0xe07bf['sendMessage'](_0x560cec[_0x42469c(0x1af)],{'text':_0x28cdba});}catch(_0x58e81b){console['error']('TempInbox\x20error:',_0x58e81b['message']),await _0xe07bf[_0x42469c(0x1b3)](_0x560cec['chat'],{'react':{'text':'❌','key':_0x560cec['reactKey']}});const _0x3082d2=_0x58e81b[_0x42469c(0x1cb)][_0x42469c(0x1c4)]('Invalid\x20session')?_0x42469c(0x1b9):_0x42469c(0x1be);await sendInteractive(_0xe07bf,_0x560cec,_0x42469c(0x1cd)+_0x3082d2+_0x42469c(0x1ca));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { checkTempInbox, formatInboxText, resolveSessionCode } from '../../libraries/tempMail.js';
+
+export default {
+    name: 'tempinbox',
+    aliases: ['checkinbox', 'tempmailinbox', 'tempcheck'],
+    description: 'Check your temporary email inbox',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const rawArg = context.args?.[0] || m.body?.split(" ")?.[1];
+        const sessionId = rawArg ? (resolveSessionCode(rawArg) || rawArg) : null;
+
+        if (!sessionId) {
+            return sendInteractive(client, m, `╭─❏ 「 Tᴇᴍᴘ Iɴʙᴏx」
+│ Yo, where's the session ID?
+│ You created the temp mail, right?
+│ Usage: ${prefix}tempinbox YOUR_SESSION_ID
+│ Create one first with ${prefix}tempmail
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            const { total, emails } = await checkTempInbox(sessionId);
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            if (total === 0) {
+                return sendInteractive(client, m, `╭─❏ 「 Tᴇᴍᴘ Iɴʙᴏx」
+│ Inbox is empty.
+│ No emails yet.
+│ Use your temp email somewhere
+│ and check back.
+│ Total Emails: 0
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const inboxText = formatInboxText(total, emails);
+
+            if (inboxText.length > 4000) {
+                const firstPart = inboxText.substring(0, 4000);
+                const secondPart = inboxText.substring(4000);
+
+                await client.sendMessage(m.chat, { text: firstPart });
+                await client.sendMessage(m.chat, { text: secondPart });
+            } else {
+                await client.sendMessage(m.chat, { text: inboxText });
+            }
+
+        } catch (error) {
+            console.error('TempInbox error:', error.message);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+
+            const errorMessage = error.message.includes('Invalid session')
+                ? 'That session ID is trash. Create a new email with tempmail first.'
+                : 'Failed to check inbox. The email provider is not responding, try again in a bit.';
+
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ ${errorMessage}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    } };

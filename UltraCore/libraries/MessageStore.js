@@ -1,1 +1,7 @@
-(function(_0x5df685,_0x42698a){var _0x4e953f=a0_0x1e25,_0x48e0be=_0x5df685();while(!![]){try{var _0x10113e=parseInt(_0x4e953f(0x1ca))/0x1+-parseInt(_0x4e953f(0x1c4))/0x2+-parseInt(_0x4e953f(0x1c7))/0x3*(-parseInt(_0x4e953f(0x1c6))/0x4)+parseInt(_0x4e953f(0x1c5))/0x5*(-parseInt(_0x4e953f(0x1c9))/0x6)+-parseInt(_0x4e953f(0x1cc))/0x7+parseInt(_0x4e953f(0x1c3))/0x8*(parseInt(_0x4e953f(0x1cb))/0x9)+-parseInt(_0x4e953f(0x1c8))/0xa;if(_0x10113e===_0x42698a)break;else _0x48e0be['push'](_0x48e0be['shift']());}catch(_0x146b06){_0x48e0be['push'](_0x48e0be['shift']());}}}(a0_0x33a0,0xea0db));function a0_0x1e25(_0x2fe1fb,_0x440bf7){_0x2fe1fb=_0x2fe1fb-0x1c3;var _0x33a01e=a0_0x33a0();var _0x1e252b=_0x33a01e[_0x2fe1fb];return _0x1e252b;}import{saveMessage,getMessage,deleteMessage,cleanupOldMsgStore}from'../database/config.js';function cleanupOldMessages(_0x73765c=0xc*0x3c*0x3c*0x3e8){cleanupOldMsgStore(_0x73765c);}function a0_0x33a0(){var _0x4321da=['8137230leGbaN','14364sxbrFj','1226781cdlaGj','3190293fEJScN','8376123YAHrxx','24OjueGJ','518794pQCWqq','895WmOcGY','1012zGtAPz','16206yBHjdo'];a0_0x33a0=function(){return _0x4321da;};return a0_0x33a0();}export{saveMessage,getMessage,deleteMessage,cleanupOldMessages};
+import { saveMessage, getMessage, deleteMessage, cleanupOldMsgStore } from '../database/config.js';
+
+function cleanupOldMessages(maxAgeMs = 12 * 60 * 60 * 1000) {
+    cleanupOldMsgStore(maxAgeMs);
+}
+
+export { saveMessage, getMessage, deleteMessage, cleanupOldMessages };

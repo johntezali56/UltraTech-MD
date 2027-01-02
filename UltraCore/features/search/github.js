@@ -1,1 +1,106 @@
-const a0_0xcb5170=a0_0x18df;function a0_0x18df(_0x49645f,_0xea1e4c){_0x49645f=_0x49645f-0xd2;const _0x18ee24=a0_0x18ee();let _0x18df4d=_0x18ee24[_0x49645f];return _0x18df4d;}(function(_0xdccb51,_0x324004){const _0x12c0bb=a0_0x18df,_0x301b03=_0xdccb51();while(!![]){try{const _0x4f39f0=-parseInt(_0x12c0bb(0xe7))/0x1+-parseInt(_0x12c0bb(0xff))/0x2*(parseInt(_0x12c0bb(0x10d))/0x3)+parseInt(_0x12c0bb(0xe4))/0x4*(-parseInt(_0x12c0bb(0xd9))/0x5)+-parseInt(_0x12c0bb(0xd4))/0x6*(parseInt(_0x12c0bb(0x111))/0x7)+parseInt(_0x12c0bb(0x114))/0x8+parseInt(_0x12c0bb(0x10c))/0x9+-parseInt(_0x12c0bb(0xfb))/0xa*(-parseInt(_0x12c0bb(0xf5))/0xb);if(_0x4f39f0===_0x324004)break;else _0x301b03['push'](_0x301b03['shift']());}catch(_0x400d98){_0x301b03['push'](_0x301b03['shift']());}}}(a0_0x18ee,0x65c23));import a0_0xd606b3 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x18ee(){const _0x1ee963=['from','blog','│\x20📄\x20Bio:\x20\x20\x20\x20\x20\x20\x20\x20','45xObCre','bio','push','created_at','avatar_url','│\x20\x20\x20•\x20Repos:\x20\x20\x20\x20\x20','No\x20bio\x20set','╭─❗\x20「\x20GitHub\x20Stalker\x20」','│\x20📊\x20Stats','sendMessage','all','346888CuTNxk','│\x20User\x20not\x20found:\x20','stargazers_count','251314dnZYbU','chat','│\x20🔄\x20Updated:\x20\x20\x20','trim','│\x20\x20\x20•\x20Following:\x20','language','json','│\x20\x20\x20•\x20Gists:\x20\x20\x20\x20\x20','following','None','catch','github\x20<username>','│\x20👀\x20Company:\x20\x20\x20','reactKey','264jnkibc','name','short','application/vnd.github.v3+json','forEach','Unknown\x20error','478430LVsqQZ','╰───────────────','login','\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','463238DAGufB','toLocaleDateString','Unknown','slice','│\x20\x20\x20','replace','/repos?sort=pushed&per_page=5','╭─❗\x20「\x20GitHub\x20」','UltraTech-MD-Bot/2.0','company','│\x20Usage:\x20','github\x20johntezali56','public_gists','5253336dtnKbs','3nYZluu','followers','╭─❗\x20「\x20👤\x20GitHub\x20Profile\x20」','numeric','7lLlnJT','https://api.github.com/users/','│\x20🔗\x20Username:\x20\x20@','831080ervBuY','en-US','│\x20Error:\x20','933522jtgqIM','status'];a0_0x18ee=function(){return _0x1ee963;};return a0_0x18ee();}const HEADERS={'User-Agent':a0_0xcb5170(0x107),'Accept':a0_0xcb5170(0xf8)},fmt=_0x196ef0=>_0x196ef0['join']('\x0a')+a0_0xcb5170(0xfe);export default async _0x3f92f2=>{const _0x4e75a1=a0_0xcb5170,{client:_0x43cc5a,m:_0x3bbc69,text:_0xcfa988,prefix:_0x4d0459}=_0x3f92f2;if(!_0xcfa988?.[_0x4e75a1(0xea)]())return await _0x43cc5a[_0x4e75a1(0xe2)](_0x3bbc69['chat'],{'react':{'text':'❌','key':_0x3bbc69[_0x4e75a1(0xf4)]}})['catch'](()=>{}),sendInteractive(_0x43cc5a,_0x3bbc69,fmt([_0x4e75a1(0xe0),_0x4e75a1(0x109)+_0x4d0459+_0x4e75a1(0xf2),'│\x20Example:\x20'+_0x4d0459+_0x4e75a1(0x10a),'╰───────────────']));const _0x17a619=_0xcfa988[_0x4e75a1(0xea)]()[_0x4e75a1(0x104)](/^@/,'');await _0x43cc5a[_0x4e75a1(0xe2)](_0x3bbc69[_0x4e75a1(0xe8)],{'react':{'text':'⌛','key':_0x3bbc69['reactKey']}})[_0x4e75a1(0xf1)](()=>{});try{const [_0x47a8e9,_0x2c79c4]=await Promise[_0x4e75a1(0xe3)]([a0_0xd606b3('https://api.github.com/users/'+encodeURIComponent(_0x17a619),{'headers':HEADERS}),a0_0xd606b3(_0x4e75a1(0x112)+encodeURIComponent(_0x17a619)+_0x4e75a1(0x105),{'headers':HEADERS})]);if(!_0x47a8e9['ok']){await _0x43cc5a[_0x4e75a1(0xe2)](_0x3bbc69['chat'],{'react':{'text':'❌','key':_0x3bbc69[_0x4e75a1(0xf4)]}})[_0x4e75a1(0xf1)](()=>{});if(_0x47a8e9['status']===0x194)return sendInteractive(_0x43cc5a,_0x3bbc69,fmt([_0x4e75a1(0x106),_0x4e75a1(0xe5)+_0x17a619,_0x4e75a1(0xfc)]));if(_0x47a8e9[_0x4e75a1(0xd5)]===0x193)return sendInteractive(_0x43cc5a,_0x3bbc69,fmt(['╭─❗\x20「\x20GitHub\x20」','│\x20Rate\x20limit\x20hit.\x20Try\x20again\x20in\x20a\x20minute.',_0x4e75a1(0xfc)]));throw new Error('GitHub\x20API:\x20'+_0x47a8e9[_0x4e75a1(0xd5)]);}const _0x3f1049=await _0x47a8e9[_0x4e75a1(0xed)](),_0x3ae33b=_0x2c79c4['ok']?await _0x2c79c4[_0x4e75a1(0xed)]():[],_0x482de6=new Date(_0x3f1049['created_at'])[_0x4e75a1(0x100)](_0x4e75a1(0xd2),{'year':_0x4e75a1(0x110),'month':_0x4e75a1(0xf7),'day':_0x4e75a1(0x110)}),_0x26f05e=new Date(_0x3f1049['updated_at']||_0x3f1049[_0x4e75a1(0xdc)])['toLocaleDateString'](_0x4e75a1(0xd2),{'year':'numeric','month':'short'}),_0xbd2515=[_0x4e75a1(0x10f),'│','│\x20👤\x20Name:\x20\x20\x20\x20\x20\x20\x20'+(_0x3f1049[_0x4e75a1(0xf6)]||_0x3f1049[_0x4e75a1(0xfd)]),_0x4e75a1(0x113)+_0x3f1049[_0x4e75a1(0xfd)],_0x4e75a1(0xd8)+(_0x3f1049[_0x4e75a1(0xda)]||_0x4e75a1(0xdf)),'│\x20📍\x20Location:\x20\x20'+(_0x3f1049['location']||_0x4e75a1(0x101)),'│\x20🌎\x20Blog:\x20\x20\x20\x20\x20\x20\x20'+(_0x3f1049[_0x4e75a1(0xd7)]||_0x4e75a1(0xf0)),_0x4e75a1(0xf3)+(_0x3f1049[_0x4e75a1(0x108)]||_0x4e75a1(0xf0)),'│',_0x4e75a1(0xe1),_0x4e75a1(0xde)+_0x3f1049['public_repos'],_0x4e75a1(0xee)+_0x3f1049[_0x4e75a1(0x10b)],'│\x20\x20\x20•\x20Followers:\x20'+_0x3f1049[_0x4e75a1(0x10e)],_0x4e75a1(0xeb)+_0x3f1049[_0x4e75a1(0xef)],'│','│\x20📅\x20Joined:\x20\x20\x20\x20'+_0x482de6,_0x4e75a1(0xe9)+_0x26f05e];_0x3ae33b['length']>0x0&&(_0xbd2515[_0x4e75a1(0xdb)]('│'),_0xbd2515[_0x4e75a1(0xdb)]('│\x20🗂️\x20Recent\x20Repos'),_0x3ae33b[_0x4e75a1(0x102)](0x0,0x5)[_0x4e75a1(0xf9)]((_0x3dbe5d,_0x13945e)=>{const _0x519bbd=_0x4e75a1,_0x7d3d89=_0x3dbe5d[_0x519bbd(0xe6)]>0x0?'\x20⭐'+_0x3dbe5d[_0x519bbd(0xe6)]:'',_0xbcbcd=_0x3dbe5d['language']?'\x20['+_0x3dbe5d[_0x519bbd(0xec)]+']':'';_0xbd2515['push'](_0x519bbd(0x103)+(_0x13945e+0x1)+'.\x20'+_0x3dbe5d[_0x519bbd(0xf6)]+_0xbcbcd+_0x7d3d89);}));_0xbd2515[_0x4e75a1(0xdb)]('│'),_0xbd2515[_0x4e75a1(0xdb)]('│\x20🔗\x20'+_0x3f1049['html_url']),_0xbd2515[_0x4e75a1(0xdb)](_0x4e75a1(0xfc)),await _0x43cc5a['sendMessage'](_0x3bbc69[_0x4e75a1(0xe8)],{'react':{'text':'✅','key':_0x3bbc69[_0x4e75a1(0xf4)]}})['catch'](()=>{});if(_0x3f1049[_0x4e75a1(0xdd)])try{const _0x29e9a2=await a0_0xd606b3(_0x3f1049[_0x4e75a1(0xdd)],{'headers':{'User-Agent':_0x4e75a1(0x107)}});if(_0x29e9a2['ok']){const _0x299cc1=Buffer[_0x4e75a1(0xd6)](await _0x29e9a2['arrayBuffer']());return _0x43cc5a[_0x4e75a1(0xe2)](_0x3bbc69[_0x4e75a1(0xe8)],{'image':_0x299cc1,'caption':fmt(_0xbd2515)});}}catch{}return sendInteractive(_0x43cc5a,_0x3bbc69,fmt(_0xbd2515));}catch(_0x41cb58){return await _0x43cc5a[_0x4e75a1(0xe2)](_0x3bbc69[_0x4e75a1(0xe8)],{'react':{'text':'❌','key':_0x3bbc69[_0x4e75a1(0xf4)]}})['catch'](()=>{}),sendInteractive(_0x43cc5a,_0x3bbc69,fmt([_0x4e75a1(0x106),_0x4e75a1(0xd3)+(_0x41cb58['message']||_0x4e75a1(0xfa)),'╰───────────────']));}};
+import fetch from 'node-fetch';
+  import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  const HEADERS = {
+      'User-Agent': 'UltraTech-MD-Bot/2.0',
+      'Accept': 'application/vnd.github.v3+json',
+  };
+
+  const fmt = (lines) => lines.join('\n') + '\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+
+  export default async (context) => {
+      const { client, m, text, prefix } = context;
+
+      if (!text?.trim()) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, fmt([
+              '╭─❗ 「 GitHub Stalker 」',
+              '│ Usage: ' + prefix + 'github <username>',
+              '│ Example: ' + prefix + 'github johntezali56',
+              '╰───────────────',
+          ]));
+      }
+
+      const username = text.trim().replace(/^@/, '');
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+      try {
+          const [userRes, reposRes] = await Promise.all([
+              fetch(`https://api.github.com/users/${encodeURIComponent(username)}`, { headers: HEADERS }),
+              fetch(`https://api.github.com/users/${encodeURIComponent(username)}/repos?sort=pushed&per_page=5`, { headers: HEADERS }),
+          ]);
+
+          if (!userRes.ok) {
+              await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+              if (userRes.status === 404) return sendInteractive(client, m, fmt(['╭─❗ 「 GitHub 」', '│ User not found: ' + username, '╰───────────────']));
+              if (userRes.status === 403) return sendInteractive(client, m, fmt(['╭─❗ 「 GitHub 」', '│ Rate limit hit. Try again in a minute.', '╰───────────────']));
+              throw new Error('GitHub API: ' + userRes.status);
+          }
+
+          const u = await userRes.json();
+          const repos = reposRes.ok ? await reposRes.json() : [];
+
+          const joined = new Date(u.created_at).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+          const updated = new Date(u.updated_at || u.created_at).toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
+
+          const lines = [
+              '╭─❗ 「 👤 GitHub Profile 」',
+              '│',
+              '│ 👤 Name:       ' + (u.name || u.login),
+              '│ 🔗 Username:  @' + u.login,
+              '│ 📄 Bio:        ' + (u.bio || 'No bio set'),
+              '│ 📍 Location:  ' + (u.location || 'Unknown'),
+              '│ 🌎 Blog:       ' + (u.blog || 'None'),
+              '│ 👀 Company:   ' + (u.company || 'None'),
+              '│',
+              '│ 📊 Stats',
+              '│   • Repos:     ' + u.public_repos,
+              '│   • Gists:     ' + u.public_gists,
+              '│   • Followers: ' + u.followers,
+              '│   • Following: ' + u.following,
+              '│',
+              '│ 📅 Joined:    ' + joined,
+              '│ 🔄 Updated:   ' + updated,
+          ];
+
+          if (repos.length > 0) {
+              lines.push('│');
+              lines.push('│ 🗂️ Recent Repos');
+              repos.slice(0, 5).forEach((repo, i) => {
+                  const stars = repo.stargazers_count > 0 ? ' ⭐' + repo.stargazers_count : '';
+                  const lang = repo.language ? ' [' + repo.language + ']' : '';
+                  lines.push(`│   ${i + 1}. ${repo.name}${lang}${stars}`);
+              });
+          }
+
+          lines.push('│');
+          lines.push('│ 🔗 ' + u.html_url);
+          lines.push('╰───────────────');
+
+          await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+
+          // Send profile picture if available
+          if (u.avatar_url) {
+              try {
+                  const imgRes = await fetch(u.avatar_url, { headers: { 'User-Agent': 'UltraTech-MD-Bot/2.0' } });
+                  if (imgRes.ok) {
+                      const imgBuf = Buffer.from(await imgRes.arrayBuffer());
+                      return client.sendMessage(m.chat, {
+                          image: imgBuf,
+                          caption: fmt(lines),
+                      });
+                  }
+              } catch {}
+          }
+          return sendInteractive(client, m, fmt(lines));
+
+      } catch (err) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, fmt([
+              '╭─❗ 「 GitHub 」',
+              '│ Error: ' + (err.message || 'Unknown error'),
+              '╰───────────────',
+          ]));
+      }
+  };
+  

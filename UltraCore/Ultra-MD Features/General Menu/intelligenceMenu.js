@@ -1,1 +1,43 @@
-const a0_0x2baa69=a0_0x479b;(function(_0x30a3b3,_0x134a10){const _0x5b23d7=a0_0x479b,_0x51778b=_0x30a3b3();while(!![]){try{const _0x12722e=-parseInt(_0x5b23d7(0xfe))/0x1*(parseInt(_0x5b23d7(0xfd))/0x2)+parseInt(_0x5b23d7(0xf8))/0x3*(parseInt(_0x5b23d7(0x106))/0x4)+-parseInt(_0x5b23d7(0x100))/0x5*(-parseInt(_0x5b23d7(0xf6))/0x6)+parseInt(_0x5b23d7(0xeb))/0x7+parseInt(_0x5b23d7(0x108))/0x8*(-parseInt(_0x5b23d7(0xf7))/0x9)+-parseInt(_0x5b23d7(0xef))/0xa*(parseInt(_0x5b23d7(0xf1))/0xb)+parseInt(_0x5b23d7(0xed))/0xc;if(_0x12722e===_0x134a10)break;else _0x51778b['push'](_0x51778b['shift']());}catch(_0x54b260){_0x51778b['push'](_0x51778b['shift']());}}}(a0_0x1db0,0xce704));function a0_0x479b(_0x240369,_0x52c81e){_0x240369=_0x240369-0xeb;const _0x1db08c=a0_0x1db0();let _0x479b32=_0x1db08c[_0x240369];return _0x479b32;}import{DateTime}from'luxon';import{getSettings}from'../../database/config.js';function a0_0x1db0(){const _0x1e6c72=['Displays\x20only\x20the\x20AI\x20menu','find','split','key','6exYpJM','81jxLgiK','534ocMUZt','catch','join','aimenu','sendMessage','90gpOvWT','18907InPuow','AI\x20Menu','5023345oBtVSs','reactKey','commands','╰───────────────\x0a','prefix','None','2804sqTnhq','\x0a│\x20\x0a','261224dMuBQx','6474426fasGjU','chat','9126324zlMHdF','╭─❏\x20「\x20AI\x20MENU」\x0a│\x20Prefix:\x20','2061570bSCevL','map','44FREokR'];a0_0x1db0=function(){return _0x1e6c72;};return a0_0x1db0();}import{getCommandCategories,formatCommandList}from'../../libraries/menuCommands.js';export default{'name':a0_0x2baa69(0xfb),'aliases':[],'description':a0_0x2baa69(0xf2),'run':async _0x59d3f2=>{const _0x57c4b9=a0_0x2baa69,{client:_0x450c0e,m:_0x1812fe,pict:_0x57d16e}=_0x59d3f2;await _0x450c0e[_0x57c4b9(0xfc)](_0x1812fe['chat'],{'react':{'text':'⌛','key':_0x1812fe[_0x57c4b9(0x101)]}});const _0x76d051='𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_0xd805fb=await getSettings(),_0x984563=_0xd805fb[_0x57c4b9(0x104)]||'',_0x4c91ce=(_0x41e262,_0x3b2501=![])=>{const _0x16ca4b=_0x57c4b9,_0x3fd5ec={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x3b2501?_0x41e262['toUpperCase']():_0x41e262['toLowerCase']())[_0x16ca4b(0xf4)]('')[_0x16ca4b(0xf0)](_0x17792e=>_0x3fd5ec[_0x17792e]||_0x17792e)[_0x16ca4b(0xfa)]('');};let _0x382e58=_0x57c4b9(0xee)+(_0x984563||_0x57c4b9(0x105))+_0x57c4b9(0x107);const {categories:_0x3ed29c}=await getCommandCategories(),_0x27730f=_0x3ed29c[_0x57c4b9(0xf3)](_0x498bd8=>_0x498bd8[_0x57c4b9(0xf5)]===_0x57c4b9(0xff))?.[_0x57c4b9(0x102)]||[];_0x382e58+=await formatCommandList(_0x27730f)+'\x0a',_0x382e58+=_0x57c4b9(0x103),await _0x450c0e[_0x57c4b9(0xfc)](_0x1812fe[_0x57c4b9(0xec)],{'react':{'text':'⌛','key':_0x1812fe[_0x57c4b9(0x101)]}}),await _0x450c0e[_0x57c4b9(0xfc)](_0x1812fe[_0x57c4b9(0xec)],{'text':_0x382e58}),await _0x450c0e[_0x57c4b9(0xfc)](_0x1812fe[_0x57c4b9(0xec)],{'react':{'text':'✅','key':_0x1812fe[_0x57c4b9(0x101)]}})[_0x57c4b9(0xf9)](()=>{});}};
+import { DateTime } from 'luxon';
+import { getSettings } from '../../database/config.js';
+import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'aimenu',
+  aliases: [],
+  description: 'Displays only the AI menu',
+  run: async (context) => {
+    const { client, m, pict } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const botname = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = `╭─❏ 「 AI MENU」
+│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+
+    const { categories } = await getCommandCategories();
+    const commandFiles = categories.find(category => category.key === 'AI Menu')?.commands || [];
+    menuText += (await formatCommandList(commandFiles)) + '\n';
+
+    menuText += `╰───────────────\n`;
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { text: menuText });
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  }
+};

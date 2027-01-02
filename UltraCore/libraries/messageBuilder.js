@@ -1,1 +1,27 @@
-function a0_0x52ad(_0x5e40d6,_0x43141e){_0x5e40d6=_0x5e40d6-0xb3;const _0x18b71a=a0_0x18b7();let _0x52ad16=_0x18b71a[_0x5e40d6];return _0x52ad16;}const a0_0x3f7a45=a0_0x52ad;(function(_0x107ea8,_0xbbac2){const _0x2ee5b0=a0_0x52ad,_0x48a40e=_0x107ea8();while(!![]){try{const _0x1bbc7f=parseInt(_0x2ee5b0(0xc1))/0x1+parseInt(_0x2ee5b0(0xb8))/0x2+parseInt(_0x2ee5b0(0xbe))/0x3*(-parseInt(_0x2ee5b0(0xc3))/0x4)+-parseInt(_0x2ee5b0(0xbc))/0x5*(parseInt(_0x2ee5b0(0xbd))/0x6)+parseInt(_0x2ee5b0(0xb4))/0x7*(-parseInt(_0x2ee5b0(0xc2))/0x8)+-parseInt(_0x2ee5b0(0xb7))/0x9+parseInt(_0x2ee5b0(0xbf))/0xa;if(_0x1bbc7f===_0xbbac2)break;else _0x48a40e['push'](_0x48a40e['shift']());}catch(_0x53d438){_0x48a40e['push'](_0x48a40e['shift']());}}}(a0_0x18b7,0xa3ff3));export function buildMsg(_0x3c6847,_0x52a761=[],_0x47db91='𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'){const _0x3823fb=a0_0x52ad,_0x243eb4=_0x52a761[_0x3823fb(0xc4)](_0x4bbc2a=>'│\x20'+_0x4bbc2a)[_0x3823fb(0xba)]('\x0a');return _0x3823fb(0xb6)+_0x3c6847+'」\x0a'+_0x243eb4+'\x0a╰───────────────\x0a>\x20'+_0x47db91;}export function buildLine(_0x206e3e,_0x28d261=a0_0x3f7a45(0xb5)){const _0x2f3e75=a0_0x3f7a45;return'│\x20'+_0x206e3e+_0x2f3e75(0xc0)+_0x28d261;}function a0_0x18b7(){const _0x230e21=['7548912WkSiGV','380996GxKLtD','\x0a│\x20Example:\x20','join','\x20ERROR」\x0a│\x20','5hQTYRj','5494092pgXrNF','288KSCYjz','21115050VZlPdR','\x0a╰───────────────\x0a>\x20','1268754tVjrFy','544JZwtWr','18836zcXsKa','map','toUpperCase','entries','71288nJAUxd','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20'];a0_0x18b7=function(){return _0x230e21;};return a0_0x18b7();}export function buildError(_0x3fbb74,_0x16e37b,_0x5cfc15='𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'){const _0x1b63a7=a0_0x3f7a45,_0x275fe8=_0x16e37b instanceof Error?_0x16e37b['message']:String(_0x16e37b);return _0x1b63a7(0xb6)+_0x3fbb74+_0x1b63a7(0xbb)+_0x275fe8+_0x1b63a7(0xc0)+_0x5cfc15;}export function buildList(_0x2a7ddc,_0x5d752c=[],_0x4910c4='𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'){const _0x147deb=a0_0x3f7a45,_0x1a602b=_0x5d752c[_0x147deb(0xc4)]((_0x311fa6,_0x2f745d)=>'│\x20'+(_0x2f745d+0x1)+'.\x20'+_0x311fa6)[_0x147deb(0xba)]('\x0a');return _0x147deb(0xb6)+_0x2a7ddc+'」\x0a'+_0x1a602b+_0x147deb(0xc0)+_0x4910c4;}export function buildField(_0x49c9e2,_0x35e7c6={},_0x1bc5d6=a0_0x3f7a45(0xb5)){const _0x471b6a=a0_0x3f7a45,_0xb71593=Object[_0x471b6a(0xb3)](_0x35e7c6)['map'](([_0x314493,_0x132bca])=>'│\x20'+_0x314493+':\x20'+_0x132bca)['join']('\x0a');return _0x471b6a(0xb6)+_0x49c9e2+'」\x0a'+_0xb71593+_0x471b6a(0xc0)+_0x1bc5d6;}export function buildUsage(_0xbe8222,_0xee0007,_0xe5df1d,_0x1efac5=a0_0x3f7a45(0xb5)){const _0x72ec7d=a0_0x3f7a45;return _0x72ec7d(0xb6)+_0xbe8222[_0x72ec7d(0xc5)]()+'」\x0a│\x20Usage:\x20'+_0xee0007+_0x72ec7d(0xb9)+_0xe5df1d+_0x72ec7d(0xc0)+_0x1efac5;}
+export function buildMsg(title, lines = [], footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃') {
+    const body = lines.map(l => `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title}」\n${body}\n╰───────────────\n> ${footer}`;
+}
+
+export function buildLine(msg, footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃') {
+    return `│ ${msg}\n╰───────────────\n> ${footer}`;
+}
+
+export function buildError(title, err, footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃') {
+    const msg = err instanceof Error ? err.message : String(err);
+    return `╭─❏ 「 ${title} ERROR」\n│ ${msg}\n╰───────────────\n> ${footer}`;
+}
+
+export function buildList(title, items = [], footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃') {
+    const body = items.map((item, i) => `│ ${i + 1}. ${item}`).join('\n');
+    return `╭─❏ 「 ${title}」\n${body}\n╰───────────────\n> ${footer}`;
+}
+
+export function buildField(title, fields = {}, footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃') {
+    const body = Object.entries(fields).map(([k, v]) => `│ ${k}: ${v}`).join('\n');
+    return `╭─❏ 「 ${title}」\n${body}\n╰───────────────\n> ${footer}`;
+}
+
+export function buildUsage(cmd, usage, example, footer = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃') {
+    return `╭─❏ 「 ${cmd.toUpperCase()}」\n│ Usage: ${usage}\n│ Example: ${example}\n╰───────────────\n> ${footer}`;
+}

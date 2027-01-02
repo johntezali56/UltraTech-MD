@@ -1,1 +1,37 @@
-(function(_0x13287d,_0x26dd86){const _0x262fc3=a0_0x40b1,_0xea3481=_0x13287d();while(!![]){try{const _0x2a60b9=parseInt(_0x262fc3(0x1d9))/0x1+-parseInt(_0x262fc3(0x1e1))/0x2*(parseInt(_0x262fc3(0x1da))/0x3)+-parseInt(_0x262fc3(0x1e0))/0x4+parseInt(_0x262fc3(0x1e8))/0x5*(-parseInt(_0x262fc3(0x1e6))/0x6)+parseInt(_0x262fc3(0x1ec))/0x7*(-parseInt(_0x262fc3(0x1e3))/0x8)+-parseInt(_0x262fc3(0x1de))/0x9+parseInt(_0x262fc3(0x1eb))/0xa*(parseInt(_0x262fc3(0x1df))/0xb);if(_0x2a60b9===_0x26dd86)break;else _0xea3481['push'](_0xea3481['shift']());}catch(_0x4cee4d){_0xea3481['push'](_0xea3481['shift']());}}}(a0_0x4985,0x2cb8e));function a0_0x40b1(_0x23d496,_0x556dff){_0x23d496=_0x23d496-0x1d9;const _0x4985dc=a0_0x4985();let _0x40b110=_0x4985dc[_0x23d496];return _0x40b110;}import a0_0x4a903a from'../../utilities/botUtil/ownerAccess.js';import{getBannedUsers}from'../../database/config.js';function a0_0x4985(){const _0xf07289=['╭─❏\x20「\x20BAN\x20LIST」\x0a','catch','1230UljzTo','447965IrUcEq','reactKey','358262qqiGIy','210996WLlRjj','sendMessage','╰───────────────\x0a','join','2493486ctkqQo','65109ZxdjPj','1062952riuIwk','6HbvYZx','chat','16gZNkGs','│\x20There\x20are\x20no\x20banned\x20users\x20at\x20the\x20moment.\x0a','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','54oKzYZV','│\x20\x0a','11855vwhWWu'];a0_0x4985=function(){return _0xf07289;};return a0_0x4985();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x3a8dc2=>{await a0_0x4a903a(_0x3a8dc2,async()=>{const _0x19b1e5=a0_0x40b1,{m:_0x3767b0}=_0x3a8dc2,_0x1fa755=await getBannedUsers();if(!_0x1fa755||_0x1fa755['length']===0x0)return await client[_0x19b1e5(0x1db)](_0x3767b0[_0x19b1e5(0x1e2)],{'react':{'text':'⌛','key':_0x3767b0[_0x19b1e5(0x1ed)]}}),await client['sendMessage'](_0x3767b0['chat'],{'react':{'text':'❌','key':_0x3767b0['reactKey']}})[_0x19b1e5(0x1ea)](()=>{}),await sendInteractive(client,_0x3767b0,''+'╭─❏\x20「\x20BAN\x20LIST」\x0a'+_0x19b1e5(0x1e7)+_0x19b1e5(0x1e4)+'╰───────────────\x0a'+'>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x10f7d3=_0x1fa755['map']((_0x23294d,_0x4d337a)=>'│\x20'+(_0x4d337a+0x1)+'.\x20'+_0x23294d)[_0x19b1e5(0x1dd)]('\x0a');await sendInteractive(client,_0x3767b0,''+_0x19b1e5(0x1e9)+'│\x20\x0a'+(_0x10f7d3+'\x0a')+_0x19b1e5(0x1dc)+_0x19b1e5(0x1e5)),await client['sendMessage'](_0x3767b0['chat'],{'react':{'text':'✅','key':_0x3767b0['reactKey']}});});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getBannedUsers } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { m } = context;
+
+        const bannedUsers = await getBannedUsers();
+
+        if (!bannedUsers || bannedUsers.length === 0) {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, 
+                `` +
+                `╭─❏ 「 BAN LIST」
+` +
+                `│ \n` +
+                `│ There are no banned users at the moment.\n` +
+                `╰───────────────\n` +
+                `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            );
+        }
+
+        const list = bannedUsers.map((num, index) => `│ ${index + 1}. ${num}`).join('\n');
+        await sendInteractive(client, m, 
+            `` +
+            `╭─❏ 「 BAN LIST」
+` +
+            `│ \n` +
+            `${list}\n` +
+            `╰───────────────\n` +
+            `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        );
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    });
+};

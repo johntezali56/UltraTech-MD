@@ -1,1 +1,59 @@
-(function(_0x1819db,_0xcd5b27){const _0x5325f0=a0_0x5d10,_0x48e145=_0x1819db();while(!![]){try{const _0x5e56e9=-parseInt(_0x5325f0(0xfb))/0x1*(parseInt(_0x5325f0(0x110))/0x2)+-parseInt(_0x5325f0(0xf0))/0x3*(-parseInt(_0x5325f0(0xee))/0x4)+parseInt(_0x5325f0(0xff))/0x5*(-parseInt(_0x5325f0(0xf1))/0x6)+-parseInt(_0x5325f0(0x111))/0x7*(parseInt(_0x5325f0(0xea))/0x8)+parseInt(_0x5325f0(0xf6))/0x9*(parseInt(_0x5325f0(0xe9))/0xa)+parseInt(_0x5325f0(0x100))/0xb*(parseInt(_0x5325f0(0xed))/0xc)+parseInt(_0x5325f0(0x106))/0xd*(parseInt(_0x5325f0(0xf9))/0xe);if(_0x5e56e9===_0xcd5b27)break;else _0x48e145['push'](_0x48e145['shift']());}catch(_0x28f27b){_0x48e145['push'](_0x48e145['shift']());}}}(a0_0x6fc6,0x76c25));function a0_0x6fc6(){const _0x1d355d=['186708YSejUN','298108EZgPYs','stop','15gguKHg','2880seulMd','╭─❏\x20「\x20','ON\x20✅','start','join','3458673xqdiXA','reactKey','chat','28tExhfP','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2058QNjLVC','catch','.\x0a│\x20\x0a│\x20📌\x20Usage:\x20','activate','2160Dsnhwx','539jtEhoj','deactivate','has','anticall','Anticall\x20is\x20already\x20','ANTICALL','3004963BKfZTW','\x0a│\x20\x0a│\x20Options:\x0a│\x20','toLowerCase','enable','toUpperCase','anticall\x20off','sendMessage','activated','yes','disable','866CJXyAX','925666PBfKBJ','╭─❏\x20「\x20ANTICALL」\x0a│\x20Status:\x20','Shit\x20broke,\x20couldn\x27t\x20update\x20anticall.\x20Database\x20or\x20something\x27s\x20fucked.\x20Try\x20later.','anticall\x20on\x20|\x20','deactivated','10RkafsI','24USAbTy','!\x20Callers\x20will\x20get\x20wrecked!\x0a│\x20\x0a│\x20📌\x20Usage:\x20','enabled'];a0_0x6fc6=function(){return _0x1d355d;};return a0_0x6fc6();}function a0_0x5d10(_0x3b68dc,_0x18851d){_0x3b68dc=_0x3b68dc-0xe7;const _0x6fc6ed=a0_0x6fc6();let _0x5d10d1=_0x6fc6ed[_0x3b68dc];return _0x5d10d1;}import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getSettings,updateSetting}from'../../database/config.js';import a0_0x389aba from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x143af9=>{await a0_0x389aba(_0x143af9,async()=>{const _0x31767d=a0_0x5d10,{client:_0x28be74,m:_0x358bcb,args:_0x288a2e,prefix:_0x4d5c7b}=_0x143af9;await _0x28be74[_0x31767d(0x10c)](_0x358bcb[_0x31767d(0xf8)],{'react':{'text':'⌛','key':_0x358bcb['reactKey']}});const _0x3ba984=(_0x3bfe6c,_0x207b11)=>{const _0x2002c3=_0x31767d;return _0x2002c3(0xf2)+_0x3bfe6c+'」\x0a│\x20'+_0x207b11+_0x2002c3(0xfa);};try{const _0x13ae24=await getSettings(),_0x1809cc=_0x288a2e[_0x31767d(0xf5)]('\x20')[_0x31767d(0x108)](),_0x1ef2d1=_0x13ae24[_0x31767d(0x103)]===!![],_0x27153d=new Set(['on',_0x31767d(0x109),_0x31767d(0xec),_0x31767d(0xfe),_0x31767d(0x10d),'true','1',_0x31767d(0x10e),_0x31767d(0xf4)]),_0x1ea5ba=new Set(['off',_0x31767d(0x10f),'disabled',_0x31767d(0x101),_0x31767d(0xe8),'false','0','no',_0x31767d(0xef)]);if(_0x27153d[_0x31767d(0x102)](_0x1809cc)||_0x1ea5ba[_0x31767d(0x102)](_0x1809cc)){const _0x28f208=_0x27153d['has'](_0x1809cc);if(_0x1ef2d1===_0x28f208)return await _0x28be74[_0x31767d(0x10c)](_0x358bcb[_0x31767d(0xf8)],{'react':{'text':'❌','key':_0x358bcb['reactKey']}})[_0x31767d(0xfc)](()=>{}),await _0x28be74[_0x31767d(0x10c)](_0x358bcb['chat'],{'text':_0x3ba984(_0x31767d(0x105),_0x31767d(0x104)+_0x1809cc[_0x31767d(0x10a)]()+_0x31767d(0xfd)+_0x4d5c7b+_0x31767d(0xe7)+_0x4d5c7b+_0x31767d(0x10b))},{'ad':!![]});return await updateSetting(_0x31767d(0x103),_0x28f208),await _0x28be74[_0x31767d(0x10c)](_0x358bcb['chat'],{'react':{'text':'✅','key':_0x358bcb[_0x31767d(0xf7)]}}),await _0x28be74[_0x31767d(0x10c)](_0x358bcb[_0x31767d(0xf8)],{'text':_0x3ba984(_0x31767d(0x105),'Anticall\x20'+_0x1809cc[_0x31767d(0x10a)]()+_0x31767d(0xeb)+_0x4d5c7b+_0x31767d(0xe7)+_0x4d5c7b+'anticall\x20off')},{'ad':!![]});}await _0x28be74['sendMessage'](_0x358bcb[_0x31767d(0xf8)],{'react':{'text':'📋','key':_0x358bcb['reactKey']}}),await sendInteractive(_0x28be74,_0x358bcb,_0x31767d(0x112)+(_0x13ae24[_0x31767d(0x103)]?_0x31767d(0xf3):'OFF\x20❌')+_0x31767d(0x107)+_0x4d5c7b+'anticall\x20on\x0a│\x20'+_0x4d5c7b+'anticall\x20off\x0a╰───────────────');}catch(_0x2dccca){await _0x28be74[_0x31767d(0x10c)](_0x358bcb['chat'],{'react':{'text':'❌','key':_0x358bcb['reactKey']}})['catch'](()=>{}),await _0x28be74[_0x31767d(0x10c)](_0x358bcb[_0x31767d(0xf8)],{'text':_0x3ba984(_0x31767d(0x105),_0x31767d(0x113))},{'ad':!![]});}});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const formatStylishReply = (title, message) => {
+      return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    try {
+      const settings = await getSettings();
+
+      const value = args.join(" ").toLowerCase();
+      const isEnabled = settings.anticall === true;
+
+      const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+          const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+        if (_ON.has(value) || _OFF.has(value)) {
+        const action = _ON.has(value);
+        if (isEnabled === action) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+          return await client.sendMessage(
+            m.chat,
+            { text: formatStylishReply("ANTICALL", `Anticall is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}anticall on | ${prefix}anticall off`) },
+            { ad: true }
+          );
+        }
+
+        await updateSetting('anticall', action);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return await client.sendMessage(
+          m.chat,
+          { text: formatStylishReply("ANTICALL", `Anticall ${value.toUpperCase()}! Callers will get wrecked!\n│ \n│ 📌 Usage: ${prefix}anticall on | ${prefix}anticall off`) },
+          { ad: true }
+        );
+      }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ANTICALL」
+│ Status: ${settings.anticall ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}anticall on\n│ ${prefix}anticall off\n╰───────────────`);
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await client.sendMessage(
+        m.chat,
+        { text: formatStylishReply("ANTICALL", "Shit broke, couldn't update anticall. Database or something's fucked. Try later.") },
+        { ad: true }
+      );
+    }
+  });
+};

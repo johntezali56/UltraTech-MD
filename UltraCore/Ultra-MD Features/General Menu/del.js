@@ -1,1 +1,45 @@
-const a0_0x47eac0=a0_0x9eb3;function a0_0x9eb3(_0x2cb98b,_0x4321c5){_0x2cb98b=_0x2cb98b-0x17d;const _0x45d005=a0_0x45d0();let _0x9eb31b=_0x45d005[_0x2cb98b];return _0x9eb31b;}function a0_0x45d0(){const _0x59a21b=['389268DNqlVQ','endsWith','quoted','49awUWRW','409816YRuZcl','fromMe','23099290CueaXZ','key','8604657GRoQTr','catch','sendMessage','18QgssyT','33kuyvkd','chat','reactKey','860860cAWCKH','@g.us','sender','77446yVhnxa','del\x20command\x20error:','error','1313535fSygkm','del'];a0_0x45d0=function(){return _0x59a21b;};return a0_0x45d0();}(function(_0x439a93,_0x2c685b){const _0x1ec9d9=a0_0x9eb3,_0x2eb6f2=_0x439a93();while(!![]){try{const _0x4c71f9=-parseInt(_0x1ec9d9(0x18e))/0x1+-parseInt(_0x1ec9d9(0x191))/0x2*(-parseInt(_0x1ec9d9(0x18b))/0x3)+parseInt(_0x1ec9d9(0x17f))/0x4+parseInt(_0x1ec9d9(0x17d))/0x5*(-parseInt(_0x1ec9d9(0x18a))/0x6)+parseInt(_0x1ec9d9(0x182))/0x7*(parseInt(_0x1ec9d9(0x183))/0x8)+-parseInt(_0x1ec9d9(0x187))/0x9+parseInt(_0x1ec9d9(0x185))/0xa;if(_0x4c71f9===_0x2c685b)break;else _0x2eb6f2['push'](_0x2eb6f2['shift']());}catch(_0x3f7e3b){_0x2eb6f2['push'](_0x2eb6f2['shift']());}}}(a0_0x45d0,0x8f3ee));export default{'name':a0_0x47eac0(0x17e),'aliases':['delete','d'],'description':'Deletes\x20the\x20replied-to\x20or\x20quoted\x20message,\x20you\x20lazy\x20fuck','run':async _0x29fc5f=>{const _0x220248=a0_0x47eac0,{client:_0x5117f9,m:_0x54a03b,botname:_0x2f8ff9}=_0x29fc5f;await _0x5117f9[_0x220248(0x189)](_0x54a03b[_0x220248(0x18c)],{'react':{'text':'⌛','key':_0x54a03b[_0x220248(0x18d)]}});try{if(!_0x54a03b||!_0x54a03b[_0x220248(0x186)])return;if(!_0x54a03b['quoted'])return;const _0x265226=_0x54a03b[_0x220248(0x18c)]?.[_0x220248(0x180)](_0x220248(0x18f)),_0x226576=_0x54a03b[_0x220248(0x190)]['split']('@')[0x0],_0x5554e0={'remoteJid':_0x54a03b[_0x220248(0x18c)],'fromMe':_0x54a03b[_0x220248(0x181)][_0x220248(0x184)]||![],'id':_0x54a03b[_0x220248(0x181)]['id'],'participant':_0x54a03b[_0x220248(0x181)][_0x220248(0x184)]?undefined:_0x54a03b['quoted'][_0x220248(0x190)]};await _0x5117f9['sendMessage'](_0x54a03b[_0x220248(0x18c)],{'delete':_0x5554e0});if(_0x54a03b[_0x220248(0x186)]&&_0x54a03b[_0x220248(0x186)]['id']){const _0x155157={'remoteJid':_0x54a03b[_0x220248(0x18c)],'fromMe':_0x54a03b[_0x220248(0x186)][_0x220248(0x184)]||![],'id':_0x54a03b['key']['id'],..._0x265226&&(_0x54a03b['participant']||_0x54a03b[_0x220248(0x190)])?{'participant':_0x54a03b['participant']||_0x54a03b[_0x220248(0x190)]}:{}};await _0x5117f9[_0x220248(0x189)](_0x54a03b['chat'],{'delete':_0x155157})[_0x220248(0x188)](()=>{});}}catch(_0xaf9a5d){await _0x5117f9['sendMessage'](_0x54a03b['chat'],{'react':{'text':'❌','key':_0x54a03b[_0x220248(0x18d)]}})[_0x220248(0x188)](()=>{}),console[_0x220248(0x193)](_0x220248(0x192),_0xaf9a5d);}}};
+export default {
+  name: 'del',
+  aliases: ['delete', 'd'],
+  description: 'Deletes the replied-to or quoted message, you lazy fuck',
+  run: async (context) => {
+    const { client, m, botname } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+      if (!m || !m.key) {
+        return;
+      }
+
+      if (!m.quoted) {
+        return;
+      }
+
+      const isGroup = m.chat?.endsWith('@g.us');
+      const userNumber = m.sender.split('@')[0];
+      
+      const deleteKey = {
+        remoteJid: m.chat,
+        fromMe: m.quoted.fromMe || false,
+        id: m.quoted.id,
+        participant: m.quoted.fromMe ? undefined : m.quoted.sender
+      };
+
+      await client.sendMessage(m.chat, { delete: deleteKey });
+
+      if (m.key && m.key.id) {
+        const selfDeleteKey = {
+          remoteJid: m.chat,
+          fromMe: m.key.fromMe || false,
+          id: m.key.id,
+          ...(isGroup && (m.participant || m.sender) ? { participant: m.participant || m.sender } : {})
+        };
+        await client.sendMessage(m.chat, { delete: selfDeleteKey }).catch(() => {});
+      }
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error(`del command error:`, error);
+    }
+  }
+};

@@ -1,1 +1,79 @@
-(function(_0x32a1b7,_0x240fb7){const _0x54566c=a0_0x4fc4,_0x509fd5=_0x32a1b7();while(!![]){try{const _0x481c91=-parseInt(_0x54566c(0x109))/0x1*(-parseInt(_0x54566c(0xf7))/0x2)+parseInt(_0x54566c(0x102))/0x3*(-parseInt(_0x54566c(0xf2))/0x4)+-parseInt(_0x54566c(0xef))/0x5*(parseInt(_0x54566c(0xfc))/0x6)+-parseInt(_0x54566c(0x10b))/0x7+-parseInt(_0x54566c(0xf4))/0x8*(-parseInt(_0x54566c(0xed))/0x9)+parseInt(_0x54566c(0xf3))/0xa+parseInt(_0x54566c(0x105))/0xb;if(_0x481c91===_0x240fb7)break;else _0x509fd5['push'](_0x509fd5['shift']());}catch(_0x1def1e){_0x509fd5['push'](_0x509fd5['shift']());}}}(a0_0x4385,0xc8900));import{runtimeEnv}from'../../configuration/settings.js';function a0_0x4385(){const _0x4ccb98=['POST','--reset','message','3682524qUKrHf','chat\x20error:','╭─❏\x20「\x20Cʜᴀᴛ\x20Rᴇsᴇᴛ」\x0a│\x20Conversation\x20history\x20cleared.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','GROQ_API_KEYS','GROQ_API_KEY','catch','136191ZIBcxh','https://api.groq.com/openai/v1/chat/completions','status','9837531bKXRGR','GROQ_KEY_1','length','reactKey','304401AERZag','All\x20GROQ\x20keys\x20exhausted','7978509oAfdVN','You\x20are\x20a\x20highly\x20intelligent\x20AI\x20assistant\x20with\x20memory.\x20Be\x20helpful,\x20accurate,\x20and\x20conversational.','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Give\x20me\x20something\x20to\x20work\x20with.\x0a│\x20Chats\x20are\x20stored\x20for\x20context.\x0a│\x20To\x20clear\x20history:\x20','slice','content','add','user','role','╭─❏\x20「\x20Cʜᴀᴛ」\x0a│\x20','4831704sfhBPV','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','5LTUxaj','chat','sendMessage','100oBcegO','8287340nwSYJc','16DmrOzV','chat\x20--reset\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','toLowerCase','6CROVmG','getNextGroqKey'];a0_0x4385=function(){return _0x4ccb98;};return a0_0x4385();}function a0_0x4fc4(_0x57ad46,_0x1e047f){_0x57ad46=_0x57ad46-0xeb;const _0x4385d5=a0_0x4385();let _0x4fc420=_0x4385d5[_0x57ad46];return _0x4fc420;}import a0_0x48d4f7 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';import{groqChat}from'../../libraries/groqChat.js';import{getConversationHistory,addConversationMessage,clearConversationHistory}from'../../database/config.js';export default async _0x2031ea=>{const _0x52d977=a0_0x4fc4,{client:_0x1ccd13,m:_0x141776,text:_0x24acaa,prefix:_0xb4b1b1}=_0x2031ea;await _0x1ccd13['sendMessage'](_0x141776['chat'],{'react':{'text':'⌛','key':_0x141776['reactKey']}});const _0x3e91d3=_0x141776['sender'];if(!_0x24acaa)return await _0x1ccd13[_0x52d977(0xf1)](_0x141776[_0x52d977(0xf0)],{'react':{'text':'❌','key':_0x141776[_0x52d977(0x108)]}})[_0x52d977(0x101)](()=>{}),sendInteractive(_0x1ccd13,_0x141776,_0x52d977(0x10d)+_0xb4b1b1+_0x52d977(0xf5));if(_0x24acaa[_0x52d977(0xf6)]()['includes'](_0x52d977(0xfa)))return await clearConversationHistory(_0x3e91d3),await _0x1ccd13['sendMessage'](_0x141776[_0x52d977(0xf0)],{'react':{'text':'❌','key':_0x141776[_0x52d977(0x108)]}})['catch'](()=>{}),sendInteractive(_0x1ccd13,_0x141776,_0x52d977(0xfe));let _0x7432dd={};try{_0x7432dd=await import('../../credentials.js');}catch{}const _0x214080=_0x7432dd[_0x52d977(0xff)]?.[_0x52d977(0x107)]?_0x7432dd['GROQ_API_KEYS']:[_0x7432dd[_0x52d977(0x100)]||runtimeEnv[_0x52d977(0x106)]||runtimeEnv[_0x52d977(0x100)]||'']['filter'](Boolean);if(!_0x214080[_0x52d977(0x107)])return await _0x1ccd13[_0x52d977(0xf1)](_0x141776[_0x52d977(0xf0)],{'react':{'text':'❌','key':_0x141776[_0x52d977(0x108)]}})[_0x52d977(0x101)](()=>{}),sendInteractive(_0x1ccd13,_0x141776,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20No\x20GROQ\x20key\x20set.\x20Add\x20GROQ_KEY_1\x20to\x20env\x20vars.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x1f11ae=async _0x5e0096=>{const _0x40208c=_0x52d977,_0x13f497=new Set();for(let _0x436d3d=0x0;_0x436d3d<_0x214080[_0x40208c(0x107)];_0x436d3d++){const _0x6d2b0d=_0x7432dd[_0x40208c(0xf8)]?.()||_0x214080[_0x436d3d];if(!_0x6d2b0d||_0x13f497['has'](_0x6d2b0d))continue;_0x13f497[_0x40208c(0x110)](_0x6d2b0d);const _0x533717=await a0_0x48d4f7(_0x40208c(0x103),{'method':_0x40208c(0xf9),'headers':{'Authorization':'Bearer\x20'+_0x6d2b0d,'Content-Type':'application/json'},'body':JSON['stringify'](_0x5e0096)});if((_0x533717['status']===0x1ad||_0x533717[_0x40208c(0x104)]===0x191||_0x533717[_0x40208c(0x104)]===0x193)&&_0x214080[_0x40208c(0x107)]>0x1){_0x7432dd['markKeyFailed']?.(_0x6d2b0d);continue;}return _0x533717;}throw new Error(_0x40208c(0x10a));};try{await _0x1ccd13[_0x52d977(0xf1)](_0x141776[_0x52d977(0xf0)],{'react':{'text':'⌛','key':_0x141776['reactKey']}});const _0x201b1d=await getConversationHistory(_0x3e91d3),_0x423c85=[{'role':'system','content':_0x52d977(0x10c)},..._0x201b1d[_0x52d977(0x10e)](-0xa)['map'](_0x4ee8ff=>({'role':_0x4ee8ff[_0x52d977(0xeb)],'content':_0x4ee8ff[_0x52d977(0x10f)]})),{'role':'user','content':_0x24acaa}],{reply:_0x2ec6ea}=await groqChat({'messages':_0x423c85,'temperature':0.7,'max_tokens':0x400});await addConversationMessage(_0x3e91d3,_0x52d977(0x111),_0x24acaa),await addConversationMessage(_0x3e91d3,'assistant',_0x2ec6ea),await _0x1ccd13['sendMessage'](_0x141776[_0x52d977(0xf0)],{'react':{'text':'✅','key':_0x141776['reactKey']}}),await sendInteractive(_0x1ccd13,_0x141776,_0x52d977(0xec)+_0x2ec6ea+_0x52d977(0xee));}catch(_0x3b2280){console['error'](_0x52d977(0xfd),_0x3b2280),await _0x1ccd13[_0x52d977(0xf1)](_0x141776[_0x52d977(0xf0)],{'react':{'text':'❌','key':_0x141776[_0x52d977(0x108)]}}),sendInteractive(_0x1ccd13,_0x141776,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20'+_0x3b2280[_0x52d977(0xfb)]+_0x52d977(0xee));}};
+import { runtimeEnv } from '../../configuration/settings.js';
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { groqChat } from '../../libraries/groqChat.js';
+
+  import { getConversationHistory, addConversationMessage, clearConversationHistory } from '../../database/config.js';
+
+  export default async (context) => {
+      const { client, m, text, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+      const num = m.sender;
+
+      if (!text) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Give me something to work with.\n│ Chats are stored for context.\n│ To clear history: ${prefix}chat --reset\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+      if (text.toLowerCase().includes('--reset')) {
+          await clearConversationHistory(num);
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, `╭─❏ 「 Cʜᴀᴛ Rᴇsᴇᴛ」
+│ Conversation history cleared.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+      let _km = {};
+      try { _km = await import('../../credentials.js'); } catch {}
+      const _groqKeys = _km.GROQ_API_KEYS?.length ? _km.GROQ_API_KEYS : [_km.GROQ_API_KEY || runtimeEnv.GROQ_KEY_1 || runtimeEnv.GROQ_API_KEY || ''].filter(Boolean);
+      if (!_groqKeys.length) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ No GROQ key set. Add GROQ_KEY_1 to env vars.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+      const _callGroq = async (payload) => {
+          const tried = new Set();
+          for (let i = 0; i < _groqKeys.length; i++) {
+            const k = (_km.getNextGroqKey?.()) || _groqKeys[i];
+            if (!k || tried.has(k)) continue;
+            tried.add(k);
+            const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+                method: 'POST',
+                headers: { 'Authorization': `Bearer ${k}`, 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+            if ((r.status === 429 || r.status === 401 || r.status === 403) && _groqKeys.length > 1) {
+                _km.markKeyFailed?.(k);
+                continue;
+            }
+            return r;
+          }
+          throw new Error('All GROQ keys exhausted');
+      };
+
+      try {
+          await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+          const history = await getConversationHistory(num);
+          const messages = [
+              { role: 'system', content: 'You are a highly intelligent AI assistant with memory. Be helpful, accurate, and conversational.' },
+              ...history.slice(-10).map(h => ({ role: h.role, content: h.content })),
+              { role: 'user', content: text }
+          ];
+
+          const { reply } = await groqChat({ messages, temperature: 0.7, max_tokens: 1024 });
+
+          await addConversationMessage(num, 'user', text);
+          await addConversationMessage(num, 'assistant', reply);
+
+          await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 Cʜᴀᴛ」
+│ ${reply}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      } catch (error) {
+          console.error('chat error:', error);
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+          sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+  };
+  

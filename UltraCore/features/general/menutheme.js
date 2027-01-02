@@ -1,1 +1,44 @@
-const a0_0x1c2416=a0_0x501c;function a0_0x501c(_0x5cdc25,_0x167ac8){_0x5cdc25=_0x5cdc25-0x132;const _0x532c54=a0_0x532c();let _0x501cfe=_0x532c54[_0x5cdc25];return _0x501cfe;}(function(_0x57fd9e,_0x37faba){const _0x19373d=a0_0x501c,_0x395669=_0x57fd9e();while(!![]){try{const _0x2b70f8=-parseInt(_0x19373d(0x14f))/0x1+-parseInt(_0x19373d(0x144))/0x2*(-parseInt(_0x19373d(0x15d))/0x3)+-parseInt(_0x19373d(0x135))/0x4+-parseInt(_0x19373d(0x13d))/0x5*(-parseInt(_0x19373d(0x141))/0x6)+parseInt(_0x19373d(0x152))/0x7*(-parseInt(_0x19373d(0x136))/0x8)+parseInt(_0x19373d(0x15c))/0x9+-parseInt(_0x19373d(0x14b))/0xa*(parseInt(_0x19373d(0x156))/0xb);if(_0x2b70f8===_0x37faba)break;else _0x395669['push'](_0x395669['shift']());}catch(_0x1dee8e){_0x395669['push'](_0x395669['shift']());}}}(a0_0x532c,0x7c11e));import{getSettings,updateSetting}from'../../database/config.js';import a0_0x313c51 from'../../utilities/botUtil/ownerAccess.js';function a0_0x532c(){const _0xe4f6bd=['test','reset','Minimal','8546364RPqeUf','3sKuhvA','Gothic\x20Bold','Subscript','🅤🅛🅣🅡🅐🅣🅔🅒🅗-🅜🅓','*\x20—\x20','map','italicserif','𝙐𝙡𝙩𝙧𝙖𝙏𝙚𝙘𝙝-𝙈𝘿','3681252lgvMbW','40iBLJRR','Menu\x20font\x20reset\x20to\x20Bold\x20Serif.\x20Your\x20.menustyle\x20layout\x20is\x20unchanged.','Italic\x20Serif','Bold\x20Italic','Bold\x20Serif','《𝔘𝔩𝔱𝔯𝔞𝔗𝔢𝔠𝔥》','default','167005zQVnKM','toLowerCase','gothicbold','Menu\x20font\x20changed\x20to\x20','66KcoXpT','Choose\x20the\x20font\x20used\x20for\x20menu\x20headings,\x20categories\x20and\x20command\x20names','menutheme\x20list.','1962058GwddRy','negativecircle','menuTheme','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','minimal','𝑈𝑙𝑡𝑟𝑎𝑇𝑒𝑐ℎ-𝑀𝐷','join','178810RBIqnr','fullwidth','chat','Unknown\x20font.\x20Use\x20','207381uplIIi','gothicframe','Gothic\x20Frame','501445ZhNFmJ','menutheme','menutheme\x20reset\x20for\x20the\x20default\x20font.','sendMessage','187bACxHq','ᵤₗₜᵣₐₜₑ꜀ₕ-ₘD','boldserif'];a0_0x532c=function(){return _0xe4f6bd;};return a0_0x532c();}const THEMES=[[a0_0x1c2416(0x158),a0_0x1c2416(0x13a),a0_0x1c2416(0x147)],[a0_0x1c2416(0x133),a0_0x1c2416(0x138),a0_0x1c2416(0x149)],['bolditalic',a0_0x1c2416(0x139),a0_0x1c2416(0x134)],[a0_0x1c2416(0x13f),a0_0x1c2416(0x15e),'𝖀𝖑𝖙𝖗𝖆𝕿𝖊𝖈𝖍-𝕸𝕯'],[a0_0x1c2416(0x145),'Negative\x20Circle',a0_0x1c2416(0x160)],[a0_0x1c2416(0x14c),'Fullwidth','ＵｌｔｒａＴｅｃｈ－ＭＤ'],['subscript',a0_0x1c2416(0x15f),a0_0x1c2416(0x157)],[a0_0x1c2416(0x150),a0_0x1c2416(0x151),a0_0x1c2416(0x13b)],['starframe','Star\x20Frame','✦\x20UltraTech-MD\x20✦'],[a0_0x1c2416(0x148),a0_0x1c2416(0x15b),'ultratech.md']],DEFAULT_THEME=a0_0x1c2416(0x158);export default{'name':a0_0x1c2416(0x153),'aliases':[],'description':a0_0x1c2416(0x142),'run':async _0x56b56f=>a0_0x313c51(_0x56b56f,async()=>{const _0x242db5=a0_0x1c2416,{client:_0x5acba4,m:_0x4801c7,args:_0x265a8d,prefix:prefix='.'}=_0x56b56f,_0x14f50a=await getSettings(),_0xed372e=String(_0x14f50a['menuTheme']||DEFAULT_THEME)['toLowerCase'](),_0x530e7f=THEMES['some'](([_0x179729])=>_0x179729===_0xed372e)?_0xed372e:DEFAULT_THEME,_0xba1b24=String(_0x265a8d?.[0x0]||'')['trim']()[_0x242db5(0x13e)](),_0x4f180f=/^\d+$/[_0x242db5(0x159)](_0xba1b24)?Number(_0xba1b24)-0x1:-0x1,_0x3a52d0=_0x4f180f>=0x0&&_0x4f180f<THEMES['length']?THEMES[_0x4f180f][0x0]:_0xba1b24;if(!_0x3a52d0||_0x3a52d0==='list'){const _0x3bfea0=THEMES[_0x242db5(0x132)](([_0x374bd6,_0x48a078,_0x1b722d],_0x3a5d21)=>_0x3a5d21+0x1+'.\x20*'+_0x48a078+_0x242db5(0x161)+_0x1b722d+(_0x374bd6===_0x530e7f?'\x20\x20←\x20active':''))[_0x242db5(0x14a)]('\x0a');return _0x5acba4[_0x242db5(0x155)](_0x4801c7[_0x242db5(0x14d)],{'text':'╭─❏\x20「\x20MENU\x20FONTS\x20」\x0a'+_0x3bfea0+'\x0a╰────────────\x0aUse\x20'+prefix+'menutheme\x20<name>\x20to\x20choose.\x0aUse\x20'+prefix+_0x242db5(0x154)},{'quoted':_0x4801c7});}if(_0x3a52d0===_0x242db5(0x15a)||_0x3a52d0===_0x242db5(0x13c))return await updateSetting('menuTheme',DEFAULT_THEME),_0x5acba4['sendMessage'](_0x4801c7[_0x242db5(0x14d)],{'text':_0x242db5(0x137)},{'quoted':_0x4801c7});const _0x2fc73b=THEMES['find'](([_0x46cf8d,_0x59ac16])=>_0x46cf8d===_0x3a52d0||_0x59ac16[_0x242db5(0x13e)]()===_0x3a52d0);if(!_0x2fc73b)return _0x5acba4['sendMessage'](_0x4801c7['chat'],{'text':_0x242db5(0x14e)+prefix+_0x242db5(0x143)},{'quoted':_0x4801c7});return await updateSetting(_0x242db5(0x146),_0x2fc73b[0x0]),_0x5acba4[_0x242db5(0x155)](_0x4801c7['chat'],{'text':_0x242db5(0x140)+_0x2fc73b[0x1]+'.\x20Your\x20.menustyle\x20layout\x20is\x20unchanged.'},{'quoted':_0x4801c7});})};
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+
+const THEMES = [
+  ['boldserif', 'Bold Serif', '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'],
+  ['italicserif', 'Italic Serif', '𝑈𝑙𝑡𝑟𝑎𝑇𝑒𝑐ℎ-𝑀𝐷'],
+  ['bolditalic', 'Bold Italic', '𝙐𝙡𝙩𝙧𝙖𝙏𝙚𝙘𝙝-𝙈𝘿'],
+  ['gothicbold', 'Gothic Bold', '𝖀𝖑𝖙𝖗𝖆𝕿𝖊𝖈𝖍-𝕸𝕯'],
+  ['negativecircle', 'Negative Circle', '🅤🅛🅣🅡🅐🅣🅔🅒🅗-🅜🅓'],
+  ['fullwidth', 'Fullwidth', 'ＵｌｔｒａＴｅｃｈ－ＭＤ'],
+  ['subscript', 'Subscript', 'ᵤₗₜᵣₐₜₑ꜀ₕ-ₘD'],
+  ['gothicframe', 'Gothic Frame', '《𝔘𝔩𝔱𝔯𝔞𝔗𝔢𝔠𝔥》'],
+  ['starframe', 'Star Frame', '✦ UltraTech-MD ✦'],
+  ['minimal', 'Minimal', 'ultratech.md']
+];
+const DEFAULT_THEME = 'boldserif';
+
+export default {
+  name: 'menutheme',
+  aliases: [],
+  description: 'Choose the font used for menu headings, categories and command names',
+  run: async (context) => ownerGuard(context, async () => {
+    const { client, m, args, prefix = '.' } = context;
+    const settings = await getSettings();
+    const stored = String(settings.menuTheme || DEFAULT_THEME).toLowerCase();
+    const current = THEMES.some(([id]) => id === stored) ? stored : DEFAULT_THEME;
+    const rawRequested = String(args?.[0] || '').trim().toLowerCase();
+    // Numeric selection follows the numbered list shown by `.menutheme list`.
+    const numericIndex = /^\d+$/.test(rawRequested) ? Number(rawRequested) - 1 : -1;
+    const requested = numericIndex >= 0 && numericIndex < THEMES.length ? THEMES[numericIndex][0] : rawRequested;
+    if (!requested || requested === 'list') {
+      const lines = THEMES.map(([id, name, sample], index) => `${index + 1}. *${name}* — ${sample}${id === current ? '  ← active' : ''}`).join('\n');
+      return client.sendMessage(m.chat, { text: `╭─❏ 「 MENU FONTS 」\n${lines}\n╰────────────\nUse ${prefix}menutheme <name> to choose.\nUse ${prefix}menutheme reset for the default font.` }, { quoted: m });
+    }
+    if (requested === 'reset' || requested === 'default') {
+      await updateSetting('menuTheme', DEFAULT_THEME);
+      return client.sendMessage(m.chat, { text: 'Menu font reset to Bold Serif. Your .menustyle layout is unchanged.' }, { quoted: m });
+    }
+    const selected = THEMES.find(([id, name]) => id === requested || name.toLowerCase() === requested);
+    if (!selected) return client.sendMessage(m.chat, { text: `Unknown font. Use ${prefix}menutheme list.` }, { quoted: m });
+    await updateSetting('menuTheme', selected[0]);
+    return client.sendMessage(m.chat, { text: `Menu font changed to ${selected[1]}. Your .menustyle layout is unchanged.` }, { quoted: m });
+  })
+};

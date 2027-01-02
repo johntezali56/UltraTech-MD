@@ -1,1 +1,9 @@
-const a0_0x3d84d5=a0_0x4295;(function(_0x688ec7,_0x159bd0){const _0xeff3cf=a0_0x4295,_0x56a762=_0x688ec7();while(!![]){try{const _0x480d36=-parseInt(_0xeff3cf(0x1f5))/0x1+parseInt(_0xeff3cf(0x1f7))/0x2*(-parseInt(_0xeff3cf(0x1fa))/0x3)+-parseInt(_0xeff3cf(0x1f6))/0x4*(-parseInt(_0xeff3cf(0x1fc))/0x5)+-parseInt(_0xeff3cf(0x1f9))/0x6+parseInt(_0xeff3cf(0x1fb))/0x7+-parseInt(_0xeff3cf(0x1f1))/0x8+parseInt(_0xeff3cf(0x1f4))/0x9;if(_0x480d36===_0x159bd0)break;else _0x56a762['push'](_0x56a762['shift']());}catch(_0x3b4788){_0x56a762['push'](_0x56a762['shift']());}}}(a0_0x3825,0xe1b7d));import*as a0_0x295daa from'../../features/settings/unban.js';const sourcePlugin=a0_0x295daa['default']??a0_0x295daa,legacyCategory=a0_0x3d84d5(0x1f0),wrappedPlugin=Array[a0_0x3d84d5(0x1f3)](sourcePlugin)?sourcePlugin[a0_0x3d84d5(0x1f2)](_0x50ec27=>_0x50ec27&&typeof _0x50ec27===a0_0x3d84d5(0x1f8)?{..._0x50ec27,'__legacyCategory':legacyCategory}:_0x50ec27):sourcePlugin&&typeof sourcePlugin===a0_0x3d84d5(0x1f8)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x4295(_0x281c88,_0x37e8b9){_0x281c88=_0x281c88-0x1f0;const _0x3825b2=a0_0x3825();let _0x42956e=_0x3825b2[_0x281c88];return _0x42956e;}export default wrappedPlugin;function a0_0x3825(){const _0x58eabe=['8wRCXGj','1245062kZSSIg','object','5698062lfzYso','3bvZoKm','5594806mNmWvP','2058515DMbjop','Settings\x20Menu','14350744FCLMzo','map','isArray','26759754LYSehm','305378TfQZyX'];a0_0x3825=function(){return _0x58eabe;};return a0_0x3825();}
+import * as sourceModule from "../../features/settings/unban.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

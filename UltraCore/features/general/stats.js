@@ -1,1 +1,100 @@
-const a0_0x171eb5=a0_0x55d0;(function(_0x1cf766,_0x4fcbec){const _0x30b421=a0_0x55d0,_0x2dc582=_0x1cf766();while(!![]){try{const _0x238f4b=-parseInt(_0x30b421(0x11d))/0x1*(parseInt(_0x30b421(0x100))/0x2)+-parseInt(_0x30b421(0x105))/0x3*(-parseInt(_0x30b421(0x108))/0x4)+-parseInt(_0x30b421(0x120))/0x5*(-parseInt(_0x30b421(0x10f))/0x6)+parseInt(_0x30b421(0x119))/0x7*(parseInt(_0x30b421(0xf0))/0x8)+-parseInt(_0x30b421(0x110))/0x9+-parseInt(_0x30b421(0x11b))/0xa+-parseInt(_0x30b421(0x113))/0xb*(-parseInt(_0x30b421(0xf2))/0xc);if(_0x238f4b===_0x4fcbec)break;else _0x2dc582['push'](_0x2dc582['shift']());}catch(_0xd06c1b){_0x2dc582['push'](_0x2dc582['shift']());}}}(a0_0x26ee,0xa54de));import{runtimeEnv}from'../../configuration/settings.js';import{getSudoUsers,getBannedUsers}from'../../database/config.js';import{commands}from'../../handlers/commandHandler.js';import{botname}from'../../configuration/settings.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{detectHostingPlatform}from'../../libraries/hostPlatform.js';function detectPlatform(){const _0x32c6c5=a0_0x55d0;if(runtimeEnv[_0x32c6c5(0xfb)])return _0x32c6c5(0xf7);if(runtimeEnv[_0x32c6c5(0x128)]||runtimeEnv['RAILWAY_PROJECT_ID'])return _0x32c6c5(0x10b);if(runtimeEnv[_0x32c6c5(0x123)])return _0x32c6c5(0x12b);if(runtimeEnv[_0x32c6c5(0x111)]||runtimeEnv[_0x32c6c5(0xf5)])return'Replit';if(runtimeEnv['FLY_APP_NAME'])return _0x32c6c5(0x107);if(runtimeEnv[_0x32c6c5(0x125)])return _0x32c6c5(0x11a);if(runtimeEnv[_0x32c6c5(0xee)]||runtimeEnv[_0x32c6c5(0x10a)])return'Google\x20Cloud';if(runtimeEnv[_0x32c6c5(0xfd)])return _0x32c6c5(0x116);const _0x23a7c3=process['platform'];if(_0x23a7c3==='linux')return _0x32c6c5(0x10e);if(_0x23a7c3==='darwin')return _0x32c6c5(0xf4);if(_0x23a7c3==='win32')return _0x32c6c5(0x122);return _0x32c6c5(0xf3)+_0x23a7c3+_0x32c6c5(0xfa);}function a0_0x55d0(_0x2ce383,_0x1f4006){_0x2ce383=_0x2ce383-0xee;const _0x26ee88=a0_0x26ee();let _0x55d0a7=_0x26ee88[_0x2ce383];return _0x55d0a7;}function formatUptime(_0x2abb8f){const _0x527a97=a0_0x55d0,_0xeb3208=Math[_0x527a97(0x12d)](_0x2abb8f/0x15180),_0x5d0530=Math[_0x527a97(0x12d)](_0x2abb8f%0x15180/0xe10),_0x5d0335=Math[_0x527a97(0x12d)](_0x2abb8f%0xe10/0x3c),_0x4f34df=Math[_0x527a97(0x12d)](_0x2abb8f%0x3c);return[_0xeb3208&&_0xeb3208+'d',_0x5d0530&&_0x5d0530+'h',_0x5d0335&&_0x5d0335+'m',_0x4f34df&&_0x4f34df+'s'][_0x527a97(0xf6)](Boolean)[_0x527a97(0xfc)]('\x20')||'0s';}export default{'name':'stats','aliases':[a0_0x171eb5(0x114),'botstats',a0_0x171eb5(0x121),a0_0x171eb5(0x115),'botinfo'],'description':'Displays\x20full\x20bot\x20statistics\x20and\x20system\x20info','run':async _0x28104a=>{const _0x2d0063=a0_0x171eb5,{client:_0x1baf85,m:_0x38dc60}=_0x28104a;try{await _0x1baf85[_0x2d0063(0x11e)](_0x38dc60[_0x2d0063(0xef)],{'react':{'text':'⌛','key':_0x38dc60[_0x2d0063(0x10c)]}});const _0x493fce=process[_0x2d0063(0xfe)](),_0x5ed75f=(_0x493fce['rss']/0x400/0x400)[_0x2d0063(0x11c)](0x1),_0x56a270=(_0x493fce[_0x2d0063(0x112)]/0x400/0x400)[_0x2d0063(0x11c)](0x1),_0x1ed78f=(_0x493fce['heapTotal']/0x400/0x400)[_0x2d0063(0x11c)](0x1),_0x5af102=formatUptime(process['uptime']()),_0x307468=await detectHostingPlatform(detectPlatform()),_0x38ca1a=botname||_0x2d0063(0x129),_0x31f781=Object[_0x2d0063(0x12e)](commands)[_0x2d0063(0x118)],_0x13380b=global['_ultratechGroupMetaCache']?.[_0x2d0063(0xff)]??'?',_0x4ccf43=await getSudoUsers()['catch'](()=>[]),_0x3aab9a=await getBannedUsers()['catch'](()=>[]),_0x1b0fc8=(_0x1baf85['user']?.['id']||'')[_0x2d0063(0x109)]('@')[0x0][_0x2d0063(0x109)](':')[0x0],_0x118f42=''+_0x2d0063(0xf1)+'│\x0a'+('│\x20🤖\x20*Bot\x20Name:*\x20'+_0x38ca1a+'\x0a')+('│\x20📱\x20*Bot\x20Number:*\x20+'+_0x1b0fc8+'\x0a')+(_0x2d0063(0xf9)+_0x5af102+'\x0a')+'│\x0a'+_0x2d0063(0x10d)+'│\x0a'+('│\x20🧠\x20*RAM:*\x20'+_0x5ed75f+'\x20MB\x20used\x0a')+('│\x20💾\x20*Heap:*\x20'+_0x56a270+'/'+_0x1ed78f+_0x2d0063(0x127))+(_0x2d0063(0x104)+_0x307468+'\x0a')+(_0x2d0063(0x12a)+process[_0x2d0063(0x126)]+'\x0a')+'│\x0a'+_0x2d0063(0x12c)+'│\x0a'+(_0x2d0063(0x117)+_0x31f781+'\x0a')+(_0x2d0063(0x124)+_0x13380b+'\x0a')+(_0x2d0063(0x101)+_0x4ccf43[_0x2d0063(0x118)]+'\x0a')+(_0x2d0063(0x102)+_0x3aab9a['length']+'\x0a')+'│\x0a'+_0x2d0063(0x106)+'>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';await _0x1baf85['sendMessage'](_0x38dc60[_0x2d0063(0xef)],{'react':{'text':'📊','key':_0x38dc60[_0x2d0063(0x10c)]}}),await _0x1baf85[_0x2d0063(0x11e)](_0x38dc60['chat'],{'text':_0x118f42});}catch(_0x1d0b4d){await _0x1baf85[_0x2d0063(0x11e)](_0x38dc60[_0x2d0063(0xef)],{'react':{'text':'❌','key':_0x38dc60[_0x2d0063(0x10c)]}})[_0x2d0063(0xf8)](()=>{}),await sendInteractive(_0x1baf85,_0x38dc60,'╭─❏\x20「\x20STATS\x20ERROR」\x0a│\x20Something\x20broke\x20fetching\x20stats.\x0a│\x20Error:\x20'+_0x1d0b4d[_0x2d0063(0x103)]+_0x2d0063(0x11f));}}};function a0_0x26ee(){const _0x1db19e=['reactKey','╭─❏\x20「\x20System」\x0a','VPS/Linux\x20🖥️','378042Gtdwme','9773757NTBdYn','REPLIT_DEPLOYMENT','heapUsed','22EIljGy','stat','statistics','AWS\x20Lambda\x20λ','│\x20📋\x20*Commands:*\x20','length','7989415oGGTzu','Koyeb','12222110GNEblC','toFixed','2663XOzFfD','sendMessage','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','65tVcQrS','botstat','Windows\x20','RENDER','│\x20👥\x20*Groups:*\x20','KOYEB_SERVICE_ID','version','\x20MB\x0a','RAILWAY_ENVIRONMENT','UltraTech-MD','│\x20🟢\x20*Node.js:*\x20','Render','╭─❏\x20「\x20Bot\x20Data」\x0a','floor','keys','K_SERVICE','chat','8qEoacW','╭─❏\x20「\x20BOT\x20STATS」\x0a','624276Cuztaf','Local\x20(','macOS\x20','REPL_ID','filter','Heroku','catch','│\x20⏱\x20*Uptime:*\x20',')\x20🖥️','DYNO','join','AWS_LAMBDA_FUNCTION_NAME','memoryUsage','size','142HjGvnX','│\x20🛡️\x20*Sudo\x20Users:*\x20','│\x20🚫\x20*Banned\x20Users:*\x20','message','│\x20🖥️\x20*Platform:*\x20','3329583UuhNjG','╰───────────────\x0a','Fly.io','4IpMtxF','split','FUNCTION_TARGET','Railway'];a0_0x26ee=function(){return _0x1db19e;};return a0_0x26ee();}
+import { runtimeEnv } from '../../configuration/settings.js';
+import { getSudoUsers, getBannedUsers } from '../../database/config.js';
+import { commands } from '../../handlers/commandHandler.js';
+import { botname } from '../../configuration/settings.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { detectHostingPlatform } from '../../libraries/hostPlatform.js';
+
+function detectPlatform() {
+    if (runtimeEnv.DYNO)                                              return 'Heroku';
+    if (runtimeEnv.RAILWAY_ENVIRONMENT || runtimeEnv.RAILWAY_PROJECT_ID) return 'Railway';
+    if (runtimeEnv.RENDER)                                            return 'Render';
+    if (runtimeEnv.REPLIT_DEPLOYMENT || runtimeEnv.REPL_ID)         return 'Replit';
+    if (runtimeEnv.FLY_APP_NAME)                                      return 'Fly.io';
+    if (runtimeEnv.KOYEB_SERVICE_ID)                                  return 'Koyeb';
+    if (runtimeEnv.K_SERVICE || runtimeEnv.FUNCTION_TARGET)          return 'Google Cloud';
+    if (runtimeEnv.AWS_LAMBDA_FUNCTION_NAME)                          return 'AWS Lambda λ';
+    const os = process.platform;
+    if (os === 'linux')  return 'VPS/Linux 🖥️';
+    if (os === 'darwin') return 'macOS ';
+    if (os === 'win32')  return 'Windows ';
+    return `Local (${os}) 🖥️`;
+}
+
+function formatUptime(seconds) {
+    const d = Math.floor(seconds / 86400);
+    const h = Math.floor((seconds % 86400) / 3600);
+    const m = Math.floor((seconds % 3600) / 60);
+    const s = Math.floor(seconds % 60);
+    return [d && `${d}d`, h && `${h}h`, m && `${m}m`, s && `${s}s`].filter(Boolean).join(' ') || '0s';
+}
+
+export default {
+    name: 'stats',
+    aliases: ['stat', 'botstats', 'botstat', 'statistics', 'botinfo'],
+    description: 'Displays full bot statistics and system info',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const mem = process.memoryUsage();
+            const usedMB = (mem.rss / 1024 / 1024).toFixed(1);
+            const heapMB = (mem.heapUsed / 1024 / 1024).toFixed(1);
+            const totalHeapMB = (mem.heapTotal / 1024 / 1024).toFixed(1);
+
+            const uptime = formatUptime(process.uptime());
+            const platform = await detectHostingPlatform(detectPlatform());
+            const bName = botname || 'UltraTech-MD';
+
+            const cmdCount = Object.keys(commands).length;
+            const groupCount = global._ultratechGroupMetaCache?.size ?? '?';
+
+            const sudoUsers = await getSudoUsers().catch(() => []);
+            const bannedUsers = await getBannedUsers().catch(() => []);
+
+            const botNum = (client.user?.id || '').split('@')[0].split(':')[0];
+
+            const text =
+                `` +
+                `╭─❏ 「 BOT STATS」
+` +
+                `│
+` +
+                `│ 🤖 *Bot Name:* ${bName}\n` +
+                `│ 📱 *Bot Number:* +${botNum}\n` +
+                `│ ⏱ *Uptime:* ${uptime}\n` +
+                `│
+` +
+                `╭─❏ 「 System」
+` +
+                `│
+` +
+                `│ 🧠 *RAM:* ${usedMB} MB used\n` +
+                `│ 💾 *Heap:* ${heapMB}/${totalHeapMB} MB\n` +
+                `│ 🖥️ *Platform:* ${platform}\n` +
+                `│ 🟢 *Node.js:* ${process.version}\n` +
+                `│
+` +
+                `╭─❏ 「 Bot Data」
+` +
+                `│
+` +
+                `│ 📋 *Commands:* ${cmdCount}\n` +
+                `│ 👥 *Groups:* ${groupCount}\n` +
+                `│ 🛡️ *Sudo Users:* ${sudoUsers.length}\n` +
+                `│ 🚫 *Banned Users:* ${bannedUsers.length}\n` +
+                `│
+` +
+                `╰───────────────\n` +
+                `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+            await client.sendMessage(m.chat, { react: { text: '📊', key: m.reactKey } });
+            await client.sendMessage(m.chat, { text });
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 STATS ERROR」
+│ Something broke fetching stats.\n│ Error: ${e.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

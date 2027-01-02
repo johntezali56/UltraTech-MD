@@ -1,1 +1,41 @@
-function a0_0x4387(_0xed9678,_0x5226b6){_0xed9678=_0xed9678-0x166;const _0x28ee52=a0_0x28ee();let _0x43876e=_0x28ee52[_0xed9678];return _0x43876e;}function a0_0x28ee(){const _0x3cfd84=['5337528vTqrjU','╭─❏\x20「\x20IMAGE\x20」\x0a│\x20Image\x20search\x20failed.\x20Try\x20again\x20later.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20IMAGE\x20','replace','\x20skipped:\x20','slice','chat','Image\x20','reactKey','327432SWNCAt','184kOwCrH','message','sendMessage','14TVXCih','img','pic','img\x20cats\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','image','15490971CqJNni','2842160tpCuHI','」\x0a│\x20','3977452bpWwAT','4132806baYeeJ','14995YkGyGd','searchimage','error','warn'];a0_0x28ee=function(){return _0x3cfd84;};return a0_0x28ee();}const a0_0x2b22cc=a0_0x4387;(function(_0x1894ba,_0x15ae7c){const _0x451e3f=a0_0x4387,_0x2ae96a=_0x1894ba();while(!![]){try{const _0x5b0b7f=-parseInt(_0x451e3f(0x179))/0x1*(-parseInt(_0x451e3f(0x16c))/0x2)+-parseInt(_0x451e3f(0x16b))/0x3+-parseInt(_0x451e3f(0x177))/0x4+-parseInt(_0x451e3f(0x175))/0x5+-parseInt(_0x451e3f(0x178))/0x6*(parseInt(_0x451e3f(0x16f))/0x7)+parseInt(_0x451e3f(0x17d))/0x8+parseInt(_0x451e3f(0x174))/0x9;if(_0x5b0b7f===_0x15ae7c)break;else _0x2ae96a['push'](_0x2ae96a['shift']());}catch(_0x1a28e5){_0x2ae96a['push'](_0x2ae96a['shift']());}}}(a0_0x28ee,0xaf649));import{sendInteractive}from'../../libraries/sendInteractive.js';import{searchImages}from'../../libraries/googleImages.js';export default{'name':a0_0x2b22cc(0x173),'aliases':[a0_0x2b22cc(0x170),a0_0x2b22cc(0x171),a0_0x2b22cc(0x17a)],'description':'Search\x20and\x20send\x20images','run':async _0x320847=>{const _0x2ef6c5=a0_0x2b22cc,{client:_0x2fa961,m:_0x53e287,prefix:_0x18c8c0}=_0x320847;await _0x2fa961[_0x2ef6c5(0x16e)](_0x53e287[_0x2ef6c5(0x168)],{'react':{'text':'⌛','key':_0x53e287['reactKey']}});const _0x38ead8=_0x53e287['body'][_0x2ef6c5(0x180)](new RegExp('^'+_0x18c8c0+'(image|img|pic|searchimage)\x5cs*','i'),'')['trim']();if(!_0x38ead8)return await _0x2fa961['sendMessage'](_0x53e287[_0x2ef6c5(0x168)],{'react':{'text':'❌','key':_0x53e287[_0x2ef6c5(0x16a)]}})['catch'](()=>{}),sendInteractive(_0x2fa961,_0x53e287,'╭─❏\x20「\x20IMAGE\x20」\x0a│\x20Give\x20me\x20something\x20to\x20search!\x0a│\x20Example:\x20'+_0x18c8c0+_0x2ef6c5(0x172));try{const _0x29ceb9=await searchImages(_0x38ead8,0x5);await _0x2fa961[_0x2ef6c5(0x16e)](_0x53e287[_0x2ef6c5(0x168)],{'react':{'text':'✅','key':_0x53e287['reactKey']}});for(let _0x4fa65b=0x0;_0x4fa65b<_0x29ceb9['length'];_0x4fa65b++){const _0x2cf793=_0x29ceb9[_0x4fa65b];try{await _0x2fa961[_0x2ef6c5(0x16e)](_0x53e287[_0x2ef6c5(0x168)],{'image':{'url':_0x2cf793[_0x2ef6c5(0x173)]},'caption':_0x2ef6c5(0x17f)+(_0x4fa65b+0x1)+'/'+_0x29ceb9['length']+_0x2ef6c5(0x176)+(_0x2cf793['title']||_0x38ead8)[_0x2ef6c5(0x167)](0x0,0x50)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});if(_0x4fa65b<_0x29ceb9['length']-0x1)await new Promise(_0x2f53d7=>setTimeout(_0x2f53d7,0x4b0));}catch(_0x5371db){console[_0x2ef6c5(0x17c)](_0x2ef6c5(0x169)+(_0x4fa65b+0x1)+_0x2ef6c5(0x166)+_0x5371db[_0x2ef6c5(0x16d)]);}}}catch(_0x12e8a8){console[_0x2ef6c5(0x17b)]('Image\x20search\x20error:',_0x12e8a8[_0x2ef6c5(0x16d)]),await _0x2fa961[_0x2ef6c5(0x16e)](_0x53e287[_0x2ef6c5(0x168)],{'react':{'text':'❌','key':_0x53e287[_0x2ef6c5(0x16a)]}}),await sendInteractive(_0x2fa961,_0x53e287,_0x2ef6c5(0x17e));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { searchImages } from '../../libraries/googleImages.js';
+
+export default {
+    name: 'image',
+    aliases: ['img', 'pic', 'searchimage'],
+    description: 'Search and send images',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const query = m.body.replace(new RegExp(`^${prefix}(image|img|pic|searchimage)\\s*`, 'i'), '').trim();
+        if (!query) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 IMAGE 」\n│ Give me something to search!\n│ Example: ${prefix}img cats\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            const items = await searchImages(query, 5);
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            for (let i = 0; i < items.length; i++) {
+                const item = items[i];
+                try {
+                    await client.sendMessage(m.chat, {
+                        image: { url: item.image },
+                        caption: `╭─❏ 「 IMAGE ${i + 1}/${items.length}」\n│ ${(item.title || query).slice(0, 80)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                    });
+                    if (i < items.length - 1) await new Promise(r => setTimeout(r, 1200));
+                } catch (imgErr) {
+                    console.warn(`Image ${i + 1} skipped: ${imgErr.message}`);
+                }
+            }
+        } catch (error) {
+            console.error('Image search error:', error.message);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 IMAGE 」\n│ Image search failed. Try again later.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

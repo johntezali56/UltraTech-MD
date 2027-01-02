@@ -1,1 +1,15 @@
-(function(_0x4edd87,_0x4ad45a){const _0x2dadee=a0_0x50ef,_0x303a30=_0x4edd87();while(!![]){try{const _0x4c97ac=-parseInt(_0x2dadee(0x112))/0x1+parseInt(_0x2dadee(0x113))/0x2+parseInt(_0x2dadee(0x110))/0x3*(-parseInt(_0x2dadee(0x10f))/0x4)+-parseInt(_0x2dadee(0x111))/0x5+-parseInt(_0x2dadee(0x108))/0x6+-parseInt(_0x2dadee(0x10a))/0x7*(parseInt(_0x2dadee(0x109))/0x8)+-parseInt(_0x2dadee(0x10d))/0x9*(-parseInt(_0x2dadee(0x10e))/0xa);if(_0x4c97ac===_0x4ad45a)break;else _0x303a30['push'](_0x303a30['shift']());}catch(_0x37999e){_0x303a30['push'](_0x303a30['shift']());}}}(a0_0x41cf,0xeb2b5));function a0_0x50ef(_0x39963c,_0x2cc4b1){_0x39963c=_0x39963c-0x108;const _0x41cfb0=a0_0x41cf();let _0x50ef63=_0x41cfb0[_0x39963c];return _0x50ef63;}export default async(_0x3526bc,_0x57b618)=>{const _0x49f005=a0_0x50ef,{m:_0x322518,isBotAdmin:_0x2c6c5b}=_0x3526bc;if(!_0x322518[_0x49f005(0x10b)])return _0x322518['reply']('╭─❏\x20「\x20Gʀᴏᴜᴘ\x20Oɴʟʏ」\x0a│\x20This\x20command\x20only\x20works\x20in\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(!_0x2c6c5b)return _0x322518['reply'](_0x49f005(0x10c));await _0x57b618();};function a0_0x41cf(){const _0x2f8e04=['7LFSeNa','isGroup','╭─❏\x20「\x20Aᴅᴍɪɴ\x20Rᴇϙᴜɪʀᴇᴅ」\x0a│\x20I\x20need\x20admin\x20rights\x20to\x20get\x20the\x20group\x20link!\x0a│\x20Make\x20me\x20admin\x20or\x20watch\x20me\x20do\x20nothing.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','27ViMOIb','15609590ZdTBIl','3994292IMydaG','3HnZmfR','4681455LNPJXk','1696270yIhuWM','2415396YNaxps','5181948UaNYiD','3460240OtLVnC'];a0_0x41cf=function(){return _0x2f8e04;};return a0_0x41cf();}
+export default async (context, next) => {
+    const { m, isBotAdmin } = context;
+
+    if (!m.isGroup) {
+        return m.reply(`╭─❏ 「 Gʀᴏᴜᴘ Oɴʟʏ」
+│ This command only works in groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    if (!isBotAdmin) {
+        return m.reply(`╭─❏ 「 Aᴅᴍɪɴ Rᴇϙᴜɪʀᴇᴅ」
+│ I need admin rights to get the group link!\n│ Make me admin or watch me do nothing.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    await next();
+};

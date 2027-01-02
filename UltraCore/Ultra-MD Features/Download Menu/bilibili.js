@@ -1,1 +1,26 @@
-(function(_0x1bb8ee,_0x4938e4){const _0x305484=a0_0x450a,_0x165b0d=_0x1bb8ee();while(!![]){try{const _0x401fe8=parseInt(_0x305484(0x19f))/0x1+-parseInt(_0x305484(0x19c))/0x2+-parseInt(_0x305484(0x1af))/0x3+parseInt(_0x305484(0x1ad))/0x4*(parseInt(_0x305484(0x1a4))/0x5)+-parseInt(_0x305484(0x1a9))/0x6*(-parseInt(_0x305484(0x1a1))/0x7)+parseInt(_0x305484(0x1a0))/0x8*(-parseInt(_0x305484(0x1b0))/0x9)+-parseInt(_0x305484(0x1a8))/0xa*(-parseInt(_0x305484(0x199))/0xb);if(_0x401fe8===_0x4938e4)break;else _0x165b0d['push'](_0x165b0d['shift']());}catch(_0x597a1c){_0x165b0d['push'](_0x165b0d['shift']());}}}(a0_0x3000,0xafe0b));function a0_0x3000(){const _0x529150=['10eiDRbV','169518TyPXmB','includes','Failed:\x20','chat','13008TnhoVl','Example:\x20','36351LRXtad','14859vvvACg','245839vHPeSH','slice','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1806890zkdQFD','catch','sendMessage','1346267LtSUtn','3104jusCnt','63nzfVAM','message','bilibili\x20error:','1005vlbtKy','reactKey','bilibili.com','That\x27s\x20not\x20a\x20Bilibili\x20link.'];a0_0x3000=function(){return _0x529150;};return a0_0x3000();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveNexrayDownload,mediaBuffer}from'../../libraries/downloaderChain.js';function a0_0x450a(_0x217884,_0x4070b5){_0x217884=_0x217884-0x199;const _0x3000b1=a0_0x3000();let _0x450ae0=_0x3000b1[_0x217884];return _0x450ae0;}export default async _0x33a1f1=>{const _0x16d072=a0_0x450a,{client:_0xbe159c,m:_0x45e006,text:_0xd1b618,prefix:_0x507866}=_0x33a1f1;await _0xbe159c[_0x16d072(0x19e)](_0x45e006[_0x16d072(0x1ac)],{'react':{'text':'⌛','key':_0x45e006[_0x16d072(0x1a5)]}})[_0x16d072(0x19d)](()=>{});const _0x5799be=_0x1dbc41=>'╭─❏\x20「\x20BILIBILI」\x0a│\x20'+_0x1dbc41+_0x16d072(0x19b);if(!_0xd1b618)return await _0xbe159c['sendMessage'](_0x45e006[_0x16d072(0x1ac)],{'react':{'text':'❌','key':_0x45e006['reactKey']}})[_0x16d072(0x19d)](()=>{}),sendInteractive(_0xbe159c,_0x45e006,_0x5799be(_0x16d072(0x1ae)+_0x507866+'bilibili\x20https://www.bilibili.com/video/BVxxxxxx'));if(!_0xd1b618['includes'](_0x16d072(0x1a6))&&!_0xd1b618[_0x16d072(0x1aa)]('b23.tv'))return await _0xbe159c[_0x16d072(0x19e)](_0x45e006[_0x16d072(0x1ac)],{'react':{'text':'❌','key':_0x45e006['reactKey']}})[_0x16d072(0x19d)](()=>{}),sendInteractive(_0xbe159c,_0x45e006,_0x5799be(_0x16d072(0x1a7)));try{const _0x4dac4f=await resolveNexrayDownload('/downloader/bilibili',_0xd1b618['trim']()),_0x189a7d=await mediaBuffer(_0x4dac4f);await _0xbe159c[_0x16d072(0x19e)](_0x45e006[_0x16d072(0x1ac)],{'video':_0x189a7d,'caption':_0x5799be('🎬\x20'+(_0x4dac4f['title']||'Bilibili\x20Video')[_0x16d072(0x19a)](0x0,0x64)),'mimetype':'video/mp4'}),await _0xbe159c['sendMessage'](_0x45e006['chat'],{'react':{'text':'✅','key':_0x45e006['reactKey']}})['catch'](()=>{});}catch(_0x123c10){console['error'](_0x16d072(0x1a3),_0x123c10),await _0xbe159c['sendMessage'](_0x45e006[_0x16d072(0x1ac)],{'react':{'text':'❌','key':_0x45e006['reactKey']}})[_0x16d072(0x19d)](()=>{}),sendInteractive(_0xbe159c,_0x45e006,_0x5799be(_0x16d072(0x1ab)+_0x123c10[_0x16d072(0x1a2)]));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveNexrayDownload, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 BILIBILI」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}bilibili https://www.bilibili.com/video/BVxxxxxx`));
+  }
+  if (!text.includes('bilibili.com') && !text.includes('b23.tv')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not a Bilibili link."));
+  }
+  try {
+    const media = await resolveNexrayDownload('/downloader/bilibili', text.trim());
+    const buf = await mediaBuffer(media);
+    await client.sendMessage(m.chat, { video: buf, caption: fmt(`🎬 ${(media.title || 'Bilibili Video').slice(0, 100)}`), mimetype: 'video/mp4' });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('bilibili error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

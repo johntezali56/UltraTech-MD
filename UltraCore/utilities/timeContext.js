@@ -1,1 +1,17 @@
-const a0_0x397d2f=a0_0x51e8;(function(_0x14d9de,_0x5213f6){const _0x784f5=a0_0x51e8,_0x13cabc=_0x14d9de();while(!![]){try{const _0x74e459=parseInt(_0x784f5(0x192))/0x1*(-parseInt(_0x784f5(0x194))/0x2)+parseInt(_0x784f5(0x198))/0x3+-parseInt(_0x784f5(0x193))/0x4+-parseInt(_0x784f5(0x195))/0x5+-parseInt(_0x784f5(0x187))/0x6*(parseInt(_0x784f5(0x18c))/0x7)+-parseInt(_0x784f5(0x196))/0x8*(-parseInt(_0x784f5(0x18b))/0x9)+parseInt(_0x784f5(0x190))/0xa;if(_0x74e459===_0x5213f6)break;else _0x13cabc['push'](_0x13cabc['shift']());}catch(_0x5408e6){_0x13cabc['push'](_0x13cabc['shift']());}}}(a0_0x3b7d,0x20054));function a0_0x3b7d(){const _0x6bf054=['setZone','timezone','Africa/Nairobi','9HLJBXi','805Jancmu','cccc,\x20dd\x20LLLL\x20yyyy','toFormat','time','3223920cmQRRo','now','2071nnzJAN','777436zmQkYi','26UAzIGh','634900kDLWes','1032328LjWciV',';\x20ISO\x20timestamp:\x20','739800wRCvVL','HH:mm:ss',';\x20current\x20local\x20time:\x20','Current\x20local\x20date:\x20','iso','toISO','11406uDZNLu'];a0_0x3b7d=function(){return _0x6bf054;};return a0_0x3b7d();}function a0_0x51e8(_0x347180,_0xa9cd54){_0x347180=_0x347180-0x186;const _0x3b7d4a=a0_0x3b7d();let _0x51e89c=_0x3b7d4a[_0x347180];return _0x51e89c;}import{DateTime}from'luxon';import{config}from'../configuration/settings.js';export function getCurrentTimeContext(_0xd6a120=config[a0_0x397d2f(0x189)]||'Africa/Nairobi'){const _0x1748fb=a0_0x397d2f,_0x1f560d=DateTime[_0x1748fb(0x191)]()[_0x1748fb(0x188)](_0xd6a120);return{'timezone':_0xd6a120,'date':_0x1f560d['toFormat'](_0x1748fb(0x18d)),'time':_0x1f560d[_0x1748fb(0x18e)](_0x1748fb(0x199)),'iso':_0x1f560d[_0x1748fb(0x186)]()};}export function formatCurrentTimeContext(_0x58b497=config['timezone']||a0_0x397d2f(0x18a)){const _0x44a753=a0_0x397d2f,_0x46f415=getCurrentTimeContext(_0x58b497);return _0x44a753(0x19b)+_0x46f415['date']+_0x44a753(0x19a)+_0x46f415[_0x44a753(0x18f)]+';\x20timezone:\x20'+_0x46f415['timezone']+_0x44a753(0x197)+_0x46f415[_0x44a753(0x19c)];}
+import { DateTime } from 'luxon';
+import { config } from '../configuration/settings.js';
+
+export function getCurrentTimeContext(zone = config.timezone || 'Africa/Nairobi') {
+  const now = DateTime.now().setZone(zone);
+  return {
+    timezone: zone,
+    date: now.toFormat('cccc, dd LLLL yyyy'),
+    time: now.toFormat('HH:mm:ss'),
+    iso: now.toISO()
+  };
+}
+
+export function formatCurrentTimeContext(zone = config.timezone || 'Africa/Nairobi') {
+  const current = getCurrentTimeContext(zone);
+  return `Current local date: ${current.date}; current local time: ${current.time}; timezone: ${current.timezone}; ISO timestamp: ${current.iso}`;
+}

@@ -1,1 +1,160 @@
-const a0_0x427db9=a0_0x317e;(function(_0xedae8a,_0x470b){const _0x4f5d10=a0_0x317e,_0x3ffb2d=_0xedae8a();while(!![]){try{const _0xb64afc=parseInt(_0x4f5d10(0x212))/0x1*(-parseInt(_0x4f5d10(0x22e))/0x2)+-parseInt(_0x4f5d10(0x238))/0x3*(parseInt(_0x4f5d10(0x20c))/0x4)+parseInt(_0x4f5d10(0x215))/0x5*(-parseInt(_0x4f5d10(0x21c))/0x6)+parseInt(_0x4f5d10(0x1fb))/0x7*(parseInt(_0x4f5d10(0x233))/0x8)+-parseInt(_0x4f5d10(0x227))/0x9+parseInt(_0x4f5d10(0x205))/0xa+parseInt(_0x4f5d10(0x210))/0xb*(parseInt(_0x4f5d10(0x216))/0xc);if(_0xb64afc===_0x470b)break;else _0x3ffb2d['push'](_0x3ffb2d['shift']());}catch(_0x448b2f){_0x3ffb2d['push'](_0x3ffb2d['shift']());}}}(a0_0x3921,0xd3abd));function a0_0x317e(_0x27b476,_0x375f54){_0x27b476=_0x27b476-0x1e3;const _0x3921d5=a0_0x3921();let _0x317e4e=_0x3921d5[_0x27b476];return _0x317e4e;}import a0_0x3a85b3 from'axios';import*as a0_0x28cf8a from'cheerio';import a0_0x424648 from'form-data';const UA='Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/131.0.0.0\x20Safari/537.36';export const EPHOTO_EFFECTS={'glossysilver':a0_0x427db9(0x21f),'glitchtext':a0_0x427db9(0x229),'writetext':a0_0x427db9(0x208),'advancedglow':'https://en.ephoto360.com/advanced-glow-effects-74.html','typographytext':a0_0x427db9(0x1e4),'pixelglitch':'https://en.ephoto360.com/create-pixel-glitch-text-effect-online-769.html','neonglitch':a0_0x427db9(0x22a),'flagtext':a0_0x427db9(0x234),'flag3dtext':a0_0x427db9(0x21e),'deletingtext':a0_0x427db9(0x204),'blackpinkstyle':a0_0x427db9(0x237),'glowingtext':'https://en.ephoto360.com/create-glowing-text-effects-online-706.html','underwater':a0_0x427db9(0x20d),'underwatertext':a0_0x427db9(0x20d),'logomaker':a0_0x427db9(0x1f5),'cartoonstyle':'https://en.ephoto360.com/create-a-cartoon-style-graffiti-text-effect-online-668.html','papercutstyle':'https://en.ephoto360.com/multicolor-3d-paper-cut-style-text-effect-658.html','watercolortext':a0_0x427db9(0x1ff),'effectclouds':'https://en.ephoto360.com/write-text-effect-clouds-in-the-sky-online-619.html','blackpinklogo':a0_0x427db9(0x219),'gradienttext':a0_0x427db9(0x1e3),'summerbeach':'https://en.ephoto360.com/write-in-sand-summer-beach-online-free-595.html','luxurygold':'https://en.ephoto360.com/create-a-luxury-gold-text-effect-online-594.html','multicoloredneon':'https://en.ephoto360.com/create-multicolored-neon-light-signatures-591.html','multicolored':a0_0x427db9(0x1f6),'sandsummer':a0_0x427db9(0x235),'galaxywallpaper':a0_0x427db9(0x22b),'galaxy':a0_0x427db9(0x22b),'1917style':a0_0x427db9(0x230),'makingneon':a0_0x427db9(0x21d),'royaltext':a0_0x427db9(0x1ee),'freecreate':'https://en.ephoto360.com/free-create-a-3d-hologram-text-effect-441.html','galaxystyle':'https://en.ephoto360.com/create-galaxy-style-free-name-logo-438.html','amongustext':a0_0x427db9(0x225),'rainytext':a0_0x427db9(0x232),'lighteffects':a0_0x427db9(0x214),'hackeravatar':a0_0x427db9(0x1eb),'greenneon':'https://en.ephoto360.com/green-neon-text-effect-395.html','colorfulneon':a0_0x427db9(0x21a),'gradientlogo3d':a0_0x427db9(0x22d),'papercut':a0_0x427db9(0x201),'1917':a0_0x427db9(0x230),'texteffect':a0_0x427db9(0x1f9),'lighteffect':'https://en.ephoto360.com/light-effects-74.html','angelwing':a0_0x427db9(0x23b),'jokeravatar':a0_0x427db9(0x1ef),'avengerslogo':a0_0x427db9(0x1f2),'wolflogo':a0_0x427db9(0x1e8),'dragonfire':'https://en.ephoto360.com/dragon-fire-text-effect-111.html','dragonsteel':a0_0x427db9(0x239),'icetext':a0_0x427db9(0x1f4),'halloweenfire':a0_0x427db9(0x223),'blueneon':a0_0x427db9(0x20f),'bluelogo':a0_0x427db9(0x1ea),'neontext':a0_0x427db9(0x203),'fireworktext':a0_0x427db9(0x23c)};function a0_0x3921(){const _0x140e3e=['https://en.ephoto360.com/colorful-glowing-text-effect-69.html','arraybuffer','2564844jDxYPr','https://en.ephoto360.com/making-neon-light-text-effect-with-galaxy-style-521.html','https://en.ephoto360.com/free-online-american-flag-3d-text-effect-generator-725.html','https://en.ephoto360.com/create-glossy-silver-3d-text-effect-online-802.html','append','map','split','https://en.ephoto360.com/halloween-fire-text-effect-online-369.html','headers','https://en.ephoto360.com/create-a-cover-image-for-the-game-among-us-online-762.html','join','11557764IkyRBP','text','https://en.ephoto360.com/create-digital-glitch-text-effects-online-767.html','https://en.ephoto360.com/create-impressive-neon-glitch-text-effects-online-768.html','https://en.ephoto360.com/create-galaxy-wallpaper-mobile-online-528.html','post','https://en.ephoto360.com/create-gradient-logo-3d-online-476.html','32542fzMUTp','ephoto360\x20token\x20not\x20found','https://en.ephoto360.com/1917-style-text-effect-523.html','input[name=\x22token\x22]','https://en.ephoto360.com/foggy-rainy-text-effect-75.html','2504qyDSza','https://en.ephoto360.com/nigeria-3d-flag-text-effect-online-free-753.html','https://en.ephoto360.com/write-in-sand-summer-beach-online-576.html','ephoto360\x20form\x20data\x20not\x20found','https://en.ephoto360.com/online-blackpink-style-logo-maker-effect-711.html','792NSoDOW','https://en.ephoto360.com/dragon-steel-text-effect-online-347.html','data','https://en.ephoto360.com/angel-wing-effect-329.html','https://en.ephoto360.com/text-firework-effect-356.html','https://en.ephoto360.com/create-3d-gradient-text-effect-online-600.html','https://en.ephoto360.com/create-typography-text-effect-on-pavement-online-774.html','input[name=\x22text[]\x22]','length','https://en.ephoto360.com/effect/create-image','https://en.ephoto360.com/create-logo-avatar-wolf-galaxy-online-366.html','load','https://en.ephoto360.com/create-blue-neon-logo-online-507.html','https://en.ephoto360.com/create-anonymous-hacker-avatars-cyan-neon-677.html','object','href','https://en.ephoto360.com/royal-text-effect-online-free-471.html','https://en.ephoto360.com/create-avatar-online-style-joker-365.html','val','entries','https://en.ephoto360.com/create-logo-3d-style-avengers-online-427.html','each','https://en.ephoto360.com/ice-text-effect-online-101.html','https://en.ephoto360.com/free-bear-logo-maker-online-673.html','https://en.ephoto360.com/create-multicolored-neon-light-signatures-591.html','ephoto360\x20image\x20url\x20not\x20found','name','https://en.ephoto360.com/free-create-a-3d-hologram-text-effect-441.html','text[]','21427ieXBwc','isArray','input[type=\x22radio\x22][checked]','en-US,en;q=0.9','https://en.ephoto360.com/create-a-watercolor-text-effect-online-655.html','attr','https://en.ephoto360.com/multicolor-3d-paper-cut-style-text-effect-658.html','Unknown\x20effect:\x20','https://en.ephoto360.com/neon-text-effect-171.html','https://en.ephoto360.com/create-eraser-deleting-text-effect-online-717.html','13633030XbHanH','input[name=\x22form_value_input\x22]','from','https://en.ephoto360.com/write-text-on-wet-glass-online-589.html','image','build_server_id','value','2112OqhGWO','https://en.ephoto360.com/3d-underwater-text-effect-online-682.html','get','https://en.ephoto360.com/blue-neon-text-effect-117.html','50237pbuTWM','set-cookie','82leXxSY','parse','https://en.ephoto360.com/light-effects-74.html','5iGUzgS','4548OahLgT','getHeaders','token','https://en.ephoto360.com/create-blackpink-logo-online-free-607.html'];a0_0x3921=function(){return _0x140e3e;};return a0_0x3921();}export async function ephoto360(_0x3d5c55,_0x3fd171){const _0x258b0d=a0_0x427db9,_0x1447df=EPHOTO_EFFECTS[String(_0x3d5c55||'')['toLowerCase']()];if(!_0x1447df)throw new Error(_0x258b0d(0x202)+_0x3d5c55);const _0x32b5c7=await a0_0x3a85b3[_0x258b0d(0x20e)](_0x1447df,{'headers':{'User-Agent':UA},'timeout':0x7530}),_0x36ebcc=a0_0x28cf8a['load'](_0x32b5c7[_0x258b0d(0x23a)]),_0x274f95=_0x36ebcc(_0x258b0d(0x231))[_0x258b0d(0x1f0)](),_0x142770=_0x36ebcc('input[name=\x22build_server\x22]')[_0x258b0d(0x1f0)](),_0x3a6281=_0x36ebcc('input[name=\x22build_server_id\x22]')[_0x258b0d(0x1f0)](),_0x15bedd=_0x32b5c7[_0x258b0d(0x224)][_0x258b0d(0x211)]||[],_0x418c3c=_0x15bedd[_0x258b0d(0x221)](_0x5b607f=>_0x5b607f[_0x258b0d(0x222)](';')[0x0])[_0x258b0d(0x226)](';\x20');if(!_0x274f95||!_0x142770||!_0x3a6281)throw new Error(_0x258b0d(0x22f));const _0x5cb3f1=new a0_0x424648(),_0x45c8b0=Math['max'](0x1,_0x36ebcc(_0x258b0d(0x1e5))[_0x258b0d(0x1e6)]);for(let _0x3d1288=0x0;_0x3d1288<_0x45c8b0;_0x3d1288++)_0x5cb3f1['append'](_0x258b0d(0x1fa),_0x3fd171);_0x5cb3f1['append'](_0x258b0d(0x218),_0x274f95),_0x5cb3f1[_0x258b0d(0x220)]('build_server',_0x142770),_0x5cb3f1['append'](_0x258b0d(0x20a),_0x3a6281),_0x36ebcc(_0x258b0d(0x1fd))[_0x258b0d(0x1f3)]((_0xd2601,_0x256044)=>{const _0x107d71=_0x258b0d,_0x53952d=_0x36ebcc(_0x256044)[_0x107d71(0x200)](_0x107d71(0x1f8)),_0x561541=_0x36ebcc(_0x256044)[_0x107d71(0x200)](_0x107d71(0x20b));if(_0x53952d&&_0x561541)_0x5cb3f1[_0x107d71(0x220)](_0x53952d,_0x561541);});const _0x36815a=await a0_0x3a85b3['post'](_0x1447df,_0x5cb3f1,{'headers':{..._0x5cb3f1[_0x258b0d(0x217)](),'User-Agent':UA,'Accept':'*/*','Accept-Language':_0x258b0d(0x1fe),'Cookie':_0x418c3c,'Referer':_0x1447df},'timeout':0x7530}),_0x1b2c8b=a0_0x28cf8a[_0x258b0d(0x1e9)](_0x36815a[_0x258b0d(0x23a)]),_0x521810=_0x1b2c8b(_0x258b0d(0x206))['val']();if(!_0x521810)throw new Error(_0x258b0d(0x236));const _0xc88cb8=JSON[_0x258b0d(0x213)](_0x521810),_0x31dc9a=new URLSearchParams();for(const [_0x33370d,_0x37c21e]of Object[_0x258b0d(0x1f1)](_0xc88cb8)){if(_0x33370d===_0x258b0d(0x228)){if(Array[_0x258b0d(0x1fc)](_0x37c21e)){for(const _0x175741 of _0x37c21e)_0x31dc9a['append']('text[]',_0x175741);}else _0x37c21e&&_0x31dc9a[_0x258b0d(0x220)]('text[]',_0x37c21e);}else{if(_0x37c21e&&typeof _0x37c21e===_0x258b0d(0x1ec)&&!Array['isArray'](_0x37c21e))for(const [_0x41537e,_0x2bc9cd]of Object[_0x258b0d(0x1f1)](_0x37c21e)){_0x31dc9a[_0x258b0d(0x220)](_0x33370d+'['+_0x41537e+']',_0x2bc9cd);}else{if(Array['isArray'](_0x37c21e)){for(const _0x38c9fd of _0x37c21e)_0x31dc9a['append'](_0x33370d+'[]',_0x38c9fd);}else _0x37c21e!==undefined&&_0x37c21e!==null&&_0x31dc9a[_0x258b0d(0x220)](_0x33370d,_0x37c21e);}}}const _0x8cad6e=await a0_0x3a85b3[_0x258b0d(0x22c)](_0x258b0d(0x1e7),_0x31dc9a,{'headers':{'User-Agent':UA,'Cookie':_0x418c3c,'Referer':_0x1447df,'Content-Type':'application/x-www-form-urlencoded'},'timeout':0x7530});if(!_0x8cad6e[_0x258b0d(0x23a)]?.[_0x258b0d(0x209)])throw new Error(_0x258b0d(0x1f7));return new URL(_0x8cad6e['data']['image'],_0x142770)[_0x258b0d(0x1ed)];}export async function ephoto360Buffer(_0x236d02,_0xb08173){const _0x640fac=a0_0x427db9,_0x464826=await ephoto360(_0x236d02,_0xb08173),_0xdd49b5=await a0_0x3a85b3['get'](_0x464826,{'responseType':_0x640fac(0x21b),'headers':{'User-Agent':UA},'timeout':0x7530});return Buffer[_0x640fac(0x207)](_0xdd49b5[_0x640fac(0x23a)]);}
+import axios from 'axios';
+import * as cheerio from 'cheerio';
+import FormData from 'form-data';
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
+export const EPHOTO_EFFECTS = {
+  glossysilver: 'https://en.ephoto360.com/create-glossy-silver-3d-text-effect-online-802.html',
+  glitchtext: 'https://en.ephoto360.com/create-digital-glitch-text-effects-online-767.html',
+  writetext: 'https://en.ephoto360.com/write-text-on-wet-glass-online-589.html',
+  advancedglow: 'https://en.ephoto360.com/advanced-glow-effects-74.html',
+  typographytext: 'https://en.ephoto360.com/create-typography-text-effect-on-pavement-online-774.html',
+  pixelglitch: 'https://en.ephoto360.com/create-pixel-glitch-text-effect-online-769.html',
+  neonglitch: 'https://en.ephoto360.com/create-impressive-neon-glitch-text-effects-online-768.html',
+  flagtext: 'https://en.ephoto360.com/nigeria-3d-flag-text-effect-online-free-753.html',
+  flag3dtext: 'https://en.ephoto360.com/free-online-american-flag-3d-text-effect-generator-725.html',
+  deletingtext: 'https://en.ephoto360.com/create-eraser-deleting-text-effect-online-717.html',
+  blackpinkstyle: 'https://en.ephoto360.com/online-blackpink-style-logo-maker-effect-711.html',
+  glowingtext: 'https://en.ephoto360.com/create-glowing-text-effects-online-706.html',
+  underwater: 'https://en.ephoto360.com/3d-underwater-text-effect-online-682.html',
+  underwatertext: 'https://en.ephoto360.com/3d-underwater-text-effect-online-682.html',
+  logomaker: 'https://en.ephoto360.com/free-bear-logo-maker-online-673.html',
+  cartoonstyle: 'https://en.ephoto360.com/create-a-cartoon-style-graffiti-text-effect-online-668.html',
+  papercutstyle: 'https://en.ephoto360.com/multicolor-3d-paper-cut-style-text-effect-658.html',
+  watercolortext: 'https://en.ephoto360.com/create-a-watercolor-text-effect-online-655.html',
+  effectclouds: 'https://en.ephoto360.com/write-text-effect-clouds-in-the-sky-online-619.html',
+  blackpinklogo: 'https://en.ephoto360.com/create-blackpink-logo-online-free-607.html',
+  gradienttext: 'https://en.ephoto360.com/create-3d-gradient-text-effect-online-600.html',
+  summerbeach: 'https://en.ephoto360.com/write-in-sand-summer-beach-online-free-595.html',
+  luxurygold: 'https://en.ephoto360.com/create-a-luxury-gold-text-effect-online-594.html',
+  multicoloredneon: 'https://en.ephoto360.com/create-multicolored-neon-light-signatures-591.html',
+  multicolored: 'https://en.ephoto360.com/create-multicolored-neon-light-signatures-591.html',
+  sandsummer: 'https://en.ephoto360.com/write-in-sand-summer-beach-online-576.html',
+  galaxywallpaper: 'https://en.ephoto360.com/create-galaxy-wallpaper-mobile-online-528.html',
+  galaxy: 'https://en.ephoto360.com/create-galaxy-wallpaper-mobile-online-528.html',
+  '1917style': 'https://en.ephoto360.com/1917-style-text-effect-523.html',
+  makingneon: 'https://en.ephoto360.com/making-neon-light-text-effect-with-galaxy-style-521.html',
+  royaltext: 'https://en.ephoto360.com/royal-text-effect-online-free-471.html',
+  freecreate: 'https://en.ephoto360.com/free-create-a-3d-hologram-text-effect-441.html',
+  galaxystyle: 'https://en.ephoto360.com/create-galaxy-style-free-name-logo-438.html',
+  amongustext: 'https://en.ephoto360.com/create-a-cover-image-for-the-game-among-us-online-762.html',
+  rainytext: 'https://en.ephoto360.com/foggy-rainy-text-effect-75.html',
+  lighteffects: 'https://en.ephoto360.com/light-effects-74.html',
+  hackeravatar: 'https://en.ephoto360.com/create-anonymous-hacker-avatars-cyan-neon-677.html',
+  greenneon: 'https://en.ephoto360.com/green-neon-text-effect-395.html',
+  colorfulneon: 'https://en.ephoto360.com/colorful-glowing-text-effect-69.html',
+  gradientlogo3d: 'https://en.ephoto360.com/create-gradient-logo-3d-online-476.html',
+  papercut: 'https://en.ephoto360.com/multicolor-3d-paper-cut-style-text-effect-658.html',
+  '1917': 'https://en.ephoto360.com/1917-style-text-effect-523.html',
+  texteffect: 'https://en.ephoto360.com/free-create-a-3d-hologram-text-effect-441.html',
+  lighteffect: 'https://en.ephoto360.com/light-effects-74.html',
+  angelwing: 'https://en.ephoto360.com/angel-wing-effect-329.html',
+  jokeravatar: 'https://en.ephoto360.com/create-avatar-online-style-joker-365.html',
+  avengerslogo: 'https://en.ephoto360.com/create-logo-3d-style-avengers-online-427.html',
+  wolflogo: 'https://en.ephoto360.com/create-logo-avatar-wolf-galaxy-online-366.html',
+  dragonfire: 'https://en.ephoto360.com/dragon-fire-text-effect-111.html',
+  dragonsteel: 'https://en.ephoto360.com/dragon-steel-text-effect-online-347.html',
+  icetext: 'https://en.ephoto360.com/ice-text-effect-online-101.html',
+  halloweenfire: 'https://en.ephoto360.com/halloween-fire-text-effect-online-369.html',
+  blueneon: 'https://en.ephoto360.com/blue-neon-text-effect-117.html',
+  bluelogo: 'https://en.ephoto360.com/create-blue-neon-logo-online-507.html',
+  neontext: 'https://en.ephoto360.com/neon-text-effect-171.html',
+  fireworktext: 'https://en.ephoto360.com/text-firework-effect-356.html'
+};
+
+export async function ephoto360(effectId, textInput) {
+  const url = EPHOTO_EFFECTS[String(effectId || '').toLowerCase()];
+  if (!url) throw new Error(`Unknown effect: ${effectId}`);
+
+  const initialResponse = await axios.get(url, {
+    headers: { 'User-Agent': UA },
+    timeout: 30000
+  });
+
+  const $ = cheerio.load(initialResponse.data);
+  const token = $('input[name="token"]').val();
+  const buildServer = $('input[name="build_server"]').val();
+  const buildServerId = $('input[name="build_server_id"]').val();
+  const cookies = initialResponse.headers['set-cookie'] || [];
+  const cookieHeader = cookies.map(c => c.split(';')[0]).join('; ');
+
+  if (!token || !buildServer || !buildServerId) {
+    throw new Error('ephoto360 token not found');
+  }
+
+  const formData = new FormData();
+  const textFieldCount = Math.max(1, $('input[name="text[]"]').length);
+  for (let i = 0; i < textFieldCount; i++) formData.append('text[]', textInput);
+  formData.append('token', token);
+  formData.append('build_server', buildServer);
+  formData.append('build_server_id', buildServerId);
+  $('input[type="radio"][checked]').each((_, el) => {
+    const name = $(el).attr('name');
+    const value = $(el).attr('value');
+    if (name && value) formData.append(name, value);
+  });
+
+  const postResponse = await axios.post(url, formData, {
+    headers: {
+      ...formData.getHeaders(),
+      'User-Agent': UA,
+      'Accept': '*/*',
+      'Accept-Language': 'en-US,en;q=0.9',
+      'Cookie': cookieHeader,
+      'Referer': url
+    },
+    timeout: 30000
+  });
+
+  const $$ = cheerio.load(postResponse.data);
+  const rawFormValue = $$('input[name="form_value_input"]').val();
+  if (!rawFormValue) throw new Error('ephoto360 form data not found');
+
+  const formValueInput = JSON.parse(rawFormValue);
+  const finalParams = new URLSearchParams();
+  for (const [key, value] of Object.entries(formValueInput)) {
+    if (key === 'text') {
+      if (Array.isArray(value)) {
+        for (const t of value) finalParams.append('text[]', t);
+      } else if (value) {
+        finalParams.append('text[]', value);
+      }
+    } else if (value && typeof value === 'object' && !Array.isArray(value)) {
+      for (const [subKey, subValue] of Object.entries(value)) {
+        finalParams.append(`${key}[${subKey}]`, subValue);
+      }
+    } else if (Array.isArray(value)) {
+      for (const v of value) finalParams.append(`${key}[]`, v);
+    } else if (value !== undefined && value !== null) {
+      finalParams.append(key, value);
+    }
+  }
+
+  const finalResponse = await axios.post(
+    'https://en.ephoto360.com/effect/create-image',
+    finalParams,
+    {
+      headers: {
+        'User-Agent': UA,
+        'Cookie': cookieHeader,
+        'Referer': url,
+        'Content-Type': 'application/x-www-form-urlencoded'
+      },
+      timeout: 30000
+    }
+  );
+
+  if (!finalResponse.data?.image) throw new Error('ephoto360 image url not found');
+  return new URL(finalResponse.data.image, buildServer).href;
+}
+
+export async function ephoto360Buffer(effectId, textInput) {
+  const imgUrl = await ephoto360(effectId, textInput);
+  const res = await axios.get(imgUrl, {
+    responseType: 'arraybuffer',
+    headers: { 'User-Agent': UA },
+    timeout: 30000
+  });
+  return Buffer.from(res.data);
+}

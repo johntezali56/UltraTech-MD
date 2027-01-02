@@ -1,1 +1,87 @@
-const a0_0x1f18d9=a0_0x3437;(function(_0x1859dd,_0x657766){const _0x44a2ee=a0_0x3437,_0x1718cc=_0x1859dd();while(!![]){try{const _0x3da839=parseInt(_0x44a2ee(0xef))/0x1+-parseInt(_0x44a2ee(0xf6))/0x2*(-parseInt(_0x44a2ee(0xfc))/0x3)+parseInt(_0x44a2ee(0xda))/0x4*(parseInt(_0x44a2ee(0xfd))/0x5)+-parseInt(_0x44a2ee(0xeb))/0x6+-parseInt(_0x44a2ee(0xf1))/0x7+parseInt(_0x44a2ee(0xe0))/0x8+-parseInt(_0x44a2ee(0xd8))/0x9*(parseInt(_0x44a2ee(0xfe))/0xa);if(_0x3da839===_0x657766)break;else _0x1718cc['push'](_0x1718cc['shift']());}catch(_0x3d32c2){_0x1718cc['push'](_0x1718cc['shift']());}}}(a0_0x514b,0x1938f));function a0_0x3437(_0x273807,_0x51db35){_0x273807=_0x273807-0xd5;const _0x514bee=a0_0x514b();let _0x343789=_0x514bee[_0x273807];return _0x343789;}import a0_0x4fc281 from'axios';import{Sticker,StickerTypes}from'wa-sticker-formatter';import{fileURLToPath}from'url';import{dirname}from'path';function a0_0x514b(){const _0x449f0c=['includes','https://api.nexray.eu.cc/maker/bratvid?text=','144816DKFHCN','unlink','761019naFWwl','status','toBuffer','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃[dev]','message','187276Zmnodn','join','catch','!\x0a│\x20Example:\x20','temp-bratvid-','API\x20returned\x20empty\x20video','3HYICLP','5015kQFbon','10aOeYpX','body','Brat\x20video\x20command\x20error:','get','data','bratvid\x20i\x27m\x20a\x20dumbass\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','345132fFqeau','bratvideo','24JgnziN','Network','Please\x20check\x20your\x20internet\x20connection\x20and\x20try\x20again.','sendMessage','trim','Failed\x20to\x20process.\x20Try\x20again\x20later.','475184xVoZKZ','chat','split','sender','╭─❏\x20「\x20BRAT\x20VID」\x0a│\x20Please\x20add\x20some\x20text,\x20@','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','bratvid','error','bratanimated','now','reactKey','320964bXlgRR','length'];a0_0x514b=function(){return _0x449f0c;};return a0_0x514b();}const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import{promises as a0_0x8daf09}from'fs';import a0_0x4b88b1 from'path';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x1f18d9(0xe6),'aliases':[a0_0x1f18d9(0xd9),a0_0x1f18d9(0xe8)],'description':'Makes\x20animated\x20brat\x20stickers\x20for\x20your\x20attention-seeking\x20ass','run':async _0x3cc138=>{const _0xbcc714=a0_0x1f18d9,{client:_0x165359,m:_0x5a5cb9,prefix:_0x474973,packname:_0x495fce,author:_0x1d0770}=_0x3cc138;await _0x165359[_0xbcc714(0xdd)](_0x5a5cb9[_0xbcc714(0xe1)],{'react':{'text':'⌛','key':_0x5a5cb9[_0xbcc714(0xea)]}});const _0x4ee886=_0x5a5cb9[_0xbcc714(0xff)]['replace'](new RegExp('^'+_0x474973+'(bratvid|bratvideo|bratanimated)\x5cs*','i'),'')[_0xbcc714(0xde)]();if(!_0x4ee886)return await _0x165359[_0xbcc714(0xdd)](_0x5a5cb9[_0xbcc714(0xe1)],{'react':{'text':'❌','key':_0x5a5cb9['reactKey']}}),sendInteractive(_0x165359,_0x5a5cb9,_0xbcc714(0xe4)+_0x5a5cb9[_0xbcc714(0xe3)][_0xbcc714(0xe2)]('@')[0x0]+_0xbcc714(0xf9)+_0x474973+_0xbcc714(0xd7),{'mentions':[_0x5a5cb9[_0xbcc714(0xe3)]]});try{await _0x165359[_0xbcc714(0xdd)](_0x5a5cb9[_0xbcc714(0xe1)],{'react':{'text':'⌛','key':_0x5a5cb9['reactKey']}});const _0x1f660b=_0xbcc714(0xee)+encodeURIComponent(_0x4ee886),_0xdcb8f3=await a0_0x4fc281[_0xbcc714(0xd5)](_0x1f660b,{'responseType':'arraybuffer','headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36'}});if(!_0xdcb8f3['data']||_0xdcb8f3[_0xbcc714(0xd6)][_0xbcc714(0xec)]<0x3e8)throw new Error(_0xbcc714(0xfb));const _0x2cf133=a0_0x4b88b1[_0xbcc714(0xf7)](__dirname,_0xbcc714(0xfa)+Date[_0xbcc714(0xe9)]()+'.mp4');await a0_0x8daf09['writeFile'](_0x2cf133,_0xdcb8f3[_0xbcc714(0xd6)]);const _0x55045a=new Sticker(_0x2cf133,{'pack':_0x495fce||'p','author':_0x1d0770||_0xbcc714(0xf4),'type':StickerTypes['FULL'],'categories':['🤩','🎉'],'id':'12345','quality':0x32,'background':'transparent'}),_0x39e4ec=await _0x55045a[_0xbcc714(0xf3)]();await _0x165359[_0xbcc714(0xdd)](_0x5a5cb9[_0xbcc714(0xe1)],{'react':{'text':'✅','key':_0x5a5cb9[_0xbcc714(0xea)]}}),await _0x165359[_0xbcc714(0xdd)](_0x5a5cb9['chat'],{'sticker':_0x39e4ec}),await a0_0x8daf09[_0xbcc714(0xf0)](_0x2cf133)[_0xbcc714(0xf8)](()=>{});}catch(_0x340600){console[_0xbcc714(0xe7)](_0xbcc714(0x100),_0x340600),await _0x165359['sendMessage'](_0x5a5cb9[_0xbcc714(0xe1)],{'react':{'text':'❌','key':_0x5a5cb9[_0xbcc714(0xea)]}});let _0x448631='Your\x20brat\x20video\x20failed.\x20Please\x20try\x20again.';if(_0x340600[_0xbcc714(0xf5)][_0xbcc714(0xed)](_0xbcc714(0xf2)))_0x448631='The\x20API\x20failed.\x20Please\x20try\x20again.';else{if(_0x340600[_0xbcc714(0xf5)][_0xbcc714(0xed)](_0xbcc714(0xdb)))_0x448631=_0xbcc714(0xdc);else _0x340600['message']['includes']('empty')?_0x448631='The\x20API\x20returned\x20an\x20empty\x20video.\x20Please\x20try\x20again.':_0x448631=_0xbcc714(0xdf);}await sendInteractive(_0x165359,_0x5a5cb9,'╭─❏\x20「\x20FAILED」\x0a│\x20Brat\x20video\x20generation\x20failed.\x0a│\x20'+_0x448631+_0xbcc714(0xe5));}}};
+import axios from 'axios';
+import { Sticker, StickerTypes } from 'wa-sticker-formatter';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { promises as fs } from 'fs';
+import path from 'path';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'bratvid',
+    aliases: ['bratvideo', 'bratanimated'],
+    description: 'Makes animated brat stickers for your attention-seeking ass',
+    run: async (context) => {
+        const { client, m, prefix, packname, author } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const text = m.body.replace(new RegExp(`^${prefix}(bratvid|bratvideo|bratanimated)\\s*`, 'i'), '').trim();
+
+        if (!text) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 BRAT VID」
+│ Please add some text, @${m.sender.split('@')[0]}!
+│ Example: ${prefix}bratvid i'm a dumbass
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`, { mentions: [m.sender] });
+        }
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const apiUrl = `https://api.nexray.eu.cc/maker/bratvid?text=${encodeURIComponent(text)}`;
+            
+            const videoResponse = await axios.get(apiUrl, {
+                responseType: 'arraybuffer',
+                headers: {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+                }
+            });
+
+            if (!videoResponse.data || videoResponse.data.length < 1000) {
+                throw new Error('API returned empty video');
+            }
+
+            const tempFile = path.join(__dirname, `temp-bratvid-${Date.now()}.mp4`);
+            await fs.writeFile(tempFile, videoResponse.data);
+
+            const sticker = new Sticker(tempFile, {
+                pack: packname || 'p',
+                author: author || '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃[dev]',
+                type: StickerTypes.FULL,
+                categories: ['🤩', '🎉'],
+                id: '12345',
+                quality: 50,
+                background: 'transparent'
+            });
+
+            const stickerBuffer = await sticker.toBuffer();
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, { sticker: stickerBuffer });
+
+            await fs.unlink(tempFile).catch(() => {});
+
+        } catch (error) {
+            console.error('Brat video command error:', error);
+
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+
+            let errorMessage = 'Your brat video failed. Please try again.';
+
+            if (error.message.includes('status')) {
+                errorMessage = 'The API failed. Please try again.';
+            } else if (error.message.includes('Network')) {
+                errorMessage = 'Please check your internet connection and try again.';
+            } else if (error.message.includes('empty')) {
+                errorMessage = 'The API returned an empty video. Please try again.';
+            } else {
+                errorMessage = 'Failed to process. Try again later.';
+            }
+
+            await sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ Brat video generation failed.\n│ ${errorMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

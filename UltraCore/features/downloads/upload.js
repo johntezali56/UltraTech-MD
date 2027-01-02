@@ -1,1 +1,63 @@
-const a0_0x3f1f4d=a0_0x3400;(function(_0x35cbbe,_0x7de335){const _0x1db2bd=a0_0x3400,_0x250ce0=_0x35cbbe();while(!![]){try{const _0x10a29e=-parseInt(_0x1db2bd(0x100))/0x1+-parseInt(_0x1db2bd(0x110))/0x2*(parseInt(_0x1db2bd(0x101))/0x3)+parseInt(_0x1db2bd(0x109))/0x4*(-parseInt(_0x1db2bd(0x10f))/0x5)+parseInt(_0x1db2bd(0xfc))/0x6*(parseInt(_0x1db2bd(0xfd))/0x7)+parseInt(_0x1db2bd(0x119))/0x8*(-parseInt(_0x1db2bd(0x10b))/0x9)+parseInt(_0x1db2bd(0xfe))/0xa*(-parseInt(_0x1db2bd(0x105))/0xb)+parseInt(_0x1db2bd(0x106))/0xc*(parseInt(_0x1db2bd(0x11b))/0xd);if(_0x10a29e===_0x7de335)break;else _0x250ce0['push'](_0x250ce0['shift']());}catch(_0x579708){_0x250ce0['push'](_0x250ce0['shift']());}}}(a0_0x4728,0x9909c));import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';import{uploadToUrl}from'../../libraries/toUrl.js';function a0_0x3400(_0x314d7f,_0xa7d846){_0x314d7f=_0x314d7f-0xf6;const _0x4728ce=a0_0x4728();let _0x340073=_0x4728ce[_0x314d7f];return _0x340073;}export default{'name':a0_0x3f1f4d(0xf8),'aliases':[a0_0x3f1f4d(0x11a),a0_0x3f1f4d(0x10c),a0_0x3f1f4d(0x10a),a0_0x3f1f4d(0x111)],'run':async _0x2fbd80=>{const _0x53af60=a0_0x3f1f4d,{client:_0x3b0d44,m:_0x5ec3b7}=_0x2fbd80;await _0x3b0d44[_0x53af60(0xfb)](_0x5ec3b7['chat'],{'react':{'text':'⌛','key':_0x5ec3b7['reactKey']}});try{const _0x1ec640=_0x5ec3b7[_0x53af60(0x107)]?_0x5ec3b7['quoted']:_0x5ec3b7,_0x41d49f=(_0x1ec640[_0x53af60(0x10e)]||_0x1ec640)[_0x53af60(0x112)]||'';if(!_0x41d49f)return await _0x3b0d44[_0x53af60(0xfb)](_0x5ec3b7['chat'],{'react':{'text':'❌','key':_0x5ec3b7[_0x53af60(0xf7)]}})[_0x53af60(0x104)](()=>{}),sendInteractive(_0x3b0d44,_0x5ec3b7,_0x53af60(0x102));const _0x1cdf27=await _0x1ec640['download']();if(_0x1cdf27[_0x53af60(0xff)]>0x100*0x400*0x400)return await _0x3b0d44[_0x53af60(0xfb)](_0x5ec3b7[_0x53af60(0x118)],{'react':{'text':'❌','key':_0x5ec3b7[_0x53af60(0xf7)]}})[_0x53af60(0x104)](()=>{}),sendInteractive(_0x3b0d44,_0x5ec3b7,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20File\x20too\x20large!\x20Max\x20256MB.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await _0x3b0d44[_0x53af60(0xfb)](_0x5ec3b7[_0x53af60(0x118)],{'react':{'text':'⌛','key':_0x5ec3b7[_0x53af60(0xf7)]}});const _0x39d8ea=_0x41d49f[_0x53af60(0x10d)]('/')[0x1]||_0x53af60(0xfa),_0x3d4957=await uploadToUrl(_0x1cdf27,_0x39d8ea),_0x36908e=(_0x1cdf27[_0x53af60(0xff)]/(0x400*0x400))[_0x53af60(0x113)](0x2);await _0x3b0d44[_0x53af60(0xfb)](_0x5ec3b7['chat'],{'react':{'text':'✅','key':_0x5ec3b7[_0x53af60(0xf7)]}});const _0x45a18d='╭─❏\x20「\x20Uᴘʟᴏᴀᴅ\x20Dᴏɴᴇ」\x0a│\x20\x0a│\x20🔗\x20*Link:*\x20'+_0x3d4957+'\x0a│\x20📁\x20*Size:*\x20'+_0x36908e+'\x20MB\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';try{const _0x15d492=await generateWAMessageFromContent(_0x5ec3b7[_0x53af60(0x118)],proto[_0x53af60(0x114)][_0x53af60(0xf9)]({'interactiveMessage':{'body':{'text':_0x45a18d},'footer':{'text':_0x53af60(0x117)},'nativeFlowMessage':{'messageVersion':0x1,'buttons':[{'name':'cta_copy','buttonParamsJson':JSON['stringify']({'display_text':'Copy\x20Link','copy_code':_0x3d4957})}],'messageParamsJson':''}}}),{'userJid':_0x3b0d44[_0x53af60(0x103)]?.['id']});await _0x3b0d44[_0x53af60(0x115)](_0x5ec3b7['chat'],_0x15d492[_0x53af60(0x108)],{'messageId':_0x15d492[_0x53af60(0xf6)]['id']});}catch{await sendInteractive(_0x3b0d44,_0x5ec3b7,_0x45a18d);}}catch(_0x385d05){await _0x3b0d44[_0x53af60(0xfb)](_0x5ec3b7[_0x53af60(0x118)],{'react':{'text':'❌','key':_0x5ec3b7['reactKey']}})[_0x53af60(0x104)](()=>{}),sendInteractive(_0x3b0d44,_0x5ec3b7,_0x53af60(0x116));}}};function a0_0x4728(){const _0x4093ce=['𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','59680ikLPNS','upl','3026127meHlqd','key','reactKey','upload','fromObject','bin','sendMessage','78TFAwfI','422555VoZohh','106240uNfyEw','length','239315epIEZO','213CWSwFR','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Quote\x20or\x20send\x20a\x20media\x20file\x20to\x20upload.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','user','catch','352CDzJBF','120QxtSTH','quoted','message','79372sWWDli','tourl','378EFrvvs','url','split','msg','270mjnhPQ','14692PDrAdE','fileupload','mimetype','toFixed','Message','relayMessage','╭─❏\x20「\x20Uᴘʟᴏᴀᴅ\x20Eʀʀᴏʀ」\x0a│\x20Upload\x20failed,\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0x4728=function(){return _0x4093ce;};return a0_0x4728();}
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { uploadToUrl } from '../../libraries/toUrl.js';
+
+export default {
+    name: 'upload',
+    aliases: ['upl', 'url', 'tourl', 'fileupload'],
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const q = m.quoted ? m.quoted : m;
+            const mime = (q.msg || q).mimetype || '';
+
+            if (!mime) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│ Quote or send a media file to upload.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const mediaBuffer = await q.download();
+
+            if (mediaBuffer.length > 256 * 1024 * 1024) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│ File too large! Max 256MB.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const ext = mime.split('/')[1] || 'bin';
+            const link = await uploadToUrl(mediaBuffer, ext);
+            const fileSizeMB = (mediaBuffer.length / (1024 * 1024)).toFixed(2);
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            const resultText = `╭─❏ 「 Uᴘʟᴏᴀᴅ Dᴏɴᴇ」\n│ \n│ 🔗 *Link:* ${link}\n│ 📁 *Size:* ${fileSizeMB} MB\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+            try {
+                const msg = await generateWAMessageFromContent(m.chat, proto.Message.fromObject({
+                    interactiveMessage: {
+                        body: { text: resultText },
+                        footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                        nativeFlowMessage: {
+                            messageVersion: 1,
+                            buttons: [{
+                                name: 'cta_copy',
+                                buttonParamsJson: JSON.stringify({ display_text: 'Copy Link', copy_code: link })
+                            }],
+                            messageParamsJson: ''
+                        }
+                    }
+                }), { userJid: client.user?.id });
+                await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+            } catch {
+                await sendInteractive(client, m, resultText);
+            }
+
+        } catch (err) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            sendInteractive(client, m, `╭─❏ 「 Uᴘʟᴏᴀᴅ Eʀʀᴏʀ」\n│ Upload failed, try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

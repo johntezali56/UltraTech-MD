@@ -1,1 +1,41 @@
-const a0_0x548f4d=a0_0x50ea;(function(_0x20ebb9,_0x1118db){const _0x125a9f=a0_0x50ea,_0x4aa209=_0x20ebb9();while(!![]){try{const _0x4e5db5=-parseInt(_0x125a9f(0x119))/0x1*(-parseInt(_0x125a9f(0x117))/0x2)+-parseInt(_0x125a9f(0x112))/0x3*(parseInt(_0x125a9f(0x116))/0x4)+-parseInt(_0x125a9f(0x10c))/0x5+parseInt(_0x125a9f(0x10f))/0x6+parseInt(_0x125a9f(0x110))/0x7*(-parseInt(_0x125a9f(0x11a))/0x8)+-parseInt(_0x125a9f(0x109))/0x9+parseInt(_0x125a9f(0x11b))/0xa;if(_0x4e5db5===_0x1118db)break;else _0x4aa209['push'](_0x4aa209['shift']());}catch(_0x439bc3){_0x4aa209['push'](_0x4aa209['shift']());}}}(a0_0x5b83,0x57efe));import{sendInteractive}from'../../libraries/sendInteractive.js';import{groqChat}from'../../libraries/groqChat.js';function a0_0x5b83(){const _0x54004c=['13281420SjiTdd','message','sendMessage','Chat\x20with\x20AI','chatgpt','3828537RcJTtD','user','GPT\x20error:','3036485bYolKv','╭─❏\x20「\x20GPT」\x0a│\x20','error','4172724afahPE','235886oYoJJv','You\x20are\x20a\x20helpful,\x20smart\x20AI\x20assistant.\x20Be\x20clear\x20and\x20useful.','366cFtjbf','catch','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','23204oPNQWh','6RGAAzC','reactKey','48134nLxCeH','16yFQjCS'];a0_0x5b83=function(){return _0x54004c;};return a0_0x5b83();}function a0_0x50ea(_0x962462,_0xcd7025){_0x962462=_0x962462-0x105;const _0x5b8353=a0_0x5b83();let _0x50ea6f=_0x5b8353[_0x962462];return _0x50ea6f;}export default{'name':'gpt','aliases':['ai',a0_0x548f4d(0x108)],'description':a0_0x548f4d(0x107),'run':async _0x449ccf=>{const _0x3e5b52=a0_0x548f4d,{client:_0x4688ac,m:_0x4e4c93,text:_0x2358b5,prefix:_0x39a732}=_0x449ccf;await _0x4688ac['sendMessage'](_0x4e4c93[_0x3e5b52(0x115)],{'react':{'text':'⌛','key':_0x4e4c93['reactKey']}})['catch'](()=>{});if(!_0x2358b5)return await _0x4688ac[_0x3e5b52(0x106)](_0x4e4c93[_0x3e5b52(0x115)],{'react':{'text':'❌','key':_0x4e4c93[_0x3e5b52(0x118)]}})[_0x3e5b52(0x113)](()=>{}),sendInteractive(_0x4688ac,_0x4e4c93,'╭─❏\x20「\x20GPT」\x0a│\x20Example:\x20'+(_0x39a732||'.')+'gpt\x20hello\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{const {reply:_0x854b5a}=await groqChat({'messages':[{'role':'system','content':_0x3e5b52(0x111)},{'role':_0x3e5b52(0x10a),'content':_0x2358b5}],'temperature':0.7,'max_tokens':0x400});await _0x4688ac[_0x3e5b52(0x106)](_0x4e4c93[_0x3e5b52(0x115)],{'react':{'text':'✅','key':_0x4e4c93[_0x3e5b52(0x118)]}})['catch'](()=>{}),await sendInteractive(_0x4688ac,_0x4e4c93,_0x3e5b52(0x10d)+_0x854b5a+_0x3e5b52(0x114));}catch(_0x343b8a){console[_0x3e5b52(0x10e)](_0x3e5b52(0x10b),_0x343b8a),await _0x4688ac[_0x3e5b52(0x106)](_0x4e4c93[_0x3e5b52(0x115)],{'react':{'text':'❌','key':_0x4e4c93[_0x3e5b52(0x118)]}})[_0x3e5b52(0x113)](()=>{}),await sendInteractive(_0x4688ac,_0x4e4c93,_0x3e5b52(0x10d)+(_0x343b8a[_0x3e5b52(0x105)]||_0x343b8a)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { groqChat } from '../../libraries/groqChat.js';
+
+export default {
+    name: 'gpt',
+    aliases: ['ai', 'chatgpt'],
+    description: 'Chat with AI',
+    run: async (context) => {
+        const { client, m, text, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+        if (!text) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 GPT」
+│ Example: ${prefix || '.'}gpt hello
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            const { reply } = await groqChat({
+                messages: [
+                    { role: 'system', content: 'You are a helpful, smart AI assistant. Be clear and useful.' },
+                    { role: 'user', content: text }
+                ],
+                temperature: 0.7,
+                max_tokens: 1024
+            });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 GPT」
+│ ${reply}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (error) {
+            console.error('GPT error:', error);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 GPT」
+│ ${error.message || error}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

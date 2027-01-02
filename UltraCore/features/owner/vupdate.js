@@ -1,1 +1,125 @@
-const a0_0x54508a=a0_0x1625;(function(_0x5de025,_0x597fbe){const _0x50b48b=a0_0x1625,_0xf230d=_0x5de025();while(!![]){try{const _0x4a543b=-parseInt(_0x50b48b(0xed))/0x1*(parseInt(_0x50b48b(0xff))/0x2)+parseInt(_0x50b48b(0xf1))/0x3*(-parseInt(_0x50b48b(0x11a))/0x4)+parseInt(_0x50b48b(0xf9))/0x5*(parseInt(_0x50b48b(0xee))/0x6)+parseInt(_0x50b48b(0x115))/0x7+-parseInt(_0x50b48b(0xe5))/0x8+parseInt(_0x50b48b(0x124))/0x9+parseInt(_0x50b48b(0x10a))/0xa*(parseInt(_0x50b48b(0x114))/0xb);if(_0x4a543b===_0x597fbe)break;else _0xf230d['push'](_0xf230d['shift']());}catch(_0x69b536){_0xf230d['push'](_0xf230d['shift']());}}}(a0_0x2ae1,0xb811c));import{runtimeEnv}from'../../configuration/settings.js';import a0_0x1fb43a from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{herokuAppName,getHerokuApiKey}from'../../configuration/settings.js';import{exec}from'child_process';import{promisify}from'util';import a0_0x1c85de from'axios';import a0_0x2219c1 from'fs';import a0_0x212cd2 from'path';const execAsync=promisify(exec),fmt=_0x56af7a=>a0_0x54508a(0x101)+_0x56af7a+a0_0x54508a(0x102),GITHUB_REPO=(runtimeEnv[a0_0x54508a(0xfe)]||a0_0x54508a(0x11e))[a0_0x54508a(0x119)](/^https?:\/\/github\.com\//,'')['replace'](/\.git$/,''),EXCLUDE_TOP=new Set([a0_0x54508a(0xe6),'node_modules',a0_0x54508a(0xea),'config.env',a0_0x54508a(0x113),a0_0x54508a(0x118),a0_0x54508a(0xe2),a0_0x54508a(0x11f),a0_0x54508a(0x104),'session']),restart=_0x22ef21=>{setTimeout(()=>{exec('pm2\x20restart\x20ultratech-v2\x20||\x20pm2\x20restart\x20all',{'cwd':_0x22ef21},()=>{const _0xb36265=a0_0x1625;process[_0xb36265(0x11c)](0x0);});},0x5dc);};function a0_0x2ae1(){const _0x317a63=['dependencies\x20up\x20to\x20date','3439440nsRmgA','/builds','adm-zip','default','rmSync','Updated\x20from\x20the\x20GitHub\x20zip.\x0a│\x20','.\x0a│\x20It\x20will\x20restart\x20automatically\x20once\x20the\x20build\x20finishes.','git\x20rev-parse\x20--short\x20HEAD','sep','npm\x20install\x20--no-audit\x20--no-fund','whatsasena.json','https://github.com/','extractAllTo','8035280QUamdU','.git','filter','Heroku\x20detected.\x20Triggering\x20a\x20rebuild...','sendMessage','.env','.db','message','35027CCPqSY','4155858ycMVXS','\x0a│\x20\x0a│\x20Restarting\x20now...','from','3QSEDNl','existsSync','database','application/json','catch','npm\x20warning:\x20','https://api.heroku.com/apps/','data','5aLtqPC','chat','HEAD','env/user-settings/','/tarball/main','GITHUB_REPO','34TuwxxT','writeFileSync','╭─❏\x20「\x20VUPDATE」\x0a│\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','pop','Session','dependencies\x20installed','relative','endsWith','.session','split','11474810GMKRNo','\x0a│\x20','git\x20rev-parse\x20--is-inside-work-tree','git\x20rev-parse\x20--abbrev-ref\x20HEAD','reactKey','application/vnd.heroku+json;\x20version=3','join','adm-zip\x20is\x20not\x20installed\x20yet.\x0a│\x20Run\x20npm\x20install\x20once\x20(or\x20redeploy),\x20then\x20try\x20.vupdate\x20again.','get','session.json','11YsAJta','8859228IDksqK','git\x20fetch\x20origin','Update\x20failed:\x20','creds.json','replace','4536284cUUiku','Updated\x20to\x20','exit','Heroku\x20rebuild\x20triggered\x20for\x20','johntezali56/UltraTech-MD','auth','main','\x0a│\x20Bot\x20was\x20NOT\x20restarted.','trim'];a0_0x2ae1=function(){return _0x317a63;};return a0_0x2ae1();}async function gitUpdate(_0x4c0c38,_0x3f3b8d,_0x1b0038,_0x1bf633){const _0x39191d=a0_0x54508a;await sendInteractive(_0x4c0c38,_0x3f3b8d,fmt('Git\x20checkout\x20detected.\x20Pulling\x20the\x20latest\x20code...'));let _0x216277=_0x39191d(0x120);try{const {stdout:_0x5592d3}=await execAsync(_0x39191d(0x10d),_0x1b0038);if(_0x5592d3&&_0x5592d3[_0x39191d(0x122)]()&&_0x5592d3[_0x39191d(0x122)]()!==_0x39191d(0xfb))_0x216277=_0x5592d3[_0x39191d(0x122)]();}catch{}await execAsync(_0x39191d(0x116),_0x1b0038),await execAsync('git\x20reset\x20--hard\x20origin/'+_0x216277,_0x1b0038);const {stdout:_0x3d54a3}=await execAsync(_0x39191d(0x12b),_0x1b0038);let _0x231c8b='dependencies\x20up\x20to\x20date';try{await execAsync(_0x39191d(0xe1),_0x1b0038),_0x231c8b='dependencies\x20installed';}catch(_0xc83d1a){_0x231c8b=_0x39191d(0xf6)+String(_0xc83d1a[_0x39191d(0xec)]||_0xc83d1a)[_0x39191d(0x109)]('\x0a')[0x0];}await _0x4c0c38[_0x39191d(0xe9)](_0x3f3b8d[_0x39191d(0xfa)],{'react':{'text':'✅','key':_0x3f3b8d[_0x39191d(0x10e)]}}),await sendInteractive(_0x4c0c38,_0x3f3b8d,fmt(_0x39191d(0x11b)+_0x3d54a3['trim']()+_0x39191d(0x10b)+_0x231c8b+'\x0a│\x20\x0a│\x20Restarting\x20now...')),restart(_0x1bf633);}async function herokuUpdate(_0x69e0c2,_0x43aceb,_0x47079c){const _0x4f9001=a0_0x54508a;return await sendInteractive(_0x69e0c2,_0x43aceb,fmt(_0x4f9001(0xe8))),await a0_0x1c85de['post'](_0x4f9001(0xf7)+herokuAppName+_0x4f9001(0x125),{'source_blob':{'url':'https://github.com/'+GITHUB_REPO+_0x4f9001(0xfd)}},{'headers':{'Authorization':'Bearer\x20'+_0x47079c,'Accept':_0x4f9001(0x10f),'Content-Type':_0x4f9001(0xf4)},'timeout':0xea60}),await _0x69e0c2[_0x4f9001(0xe9)](_0x43aceb['chat'],{'react':{'text':'✅','key':_0x43aceb['reactKey']}}),sendInteractive(_0x69e0c2,_0x43aceb,fmt(_0x4f9001(0x11d)+herokuAppName+_0x4f9001(0x12a)));}function a0_0x1625(_0x349f9c,_0x5dc6b2){_0x349f9c=_0x349f9c-0xe0;const _0x2ae190=a0_0x2ae1();let _0x1625af=_0x2ae190[_0x349f9c];return _0x1625af;}async function zipUpdate(_0x485df7,_0x790ac3,_0x1e17e9,_0x38f905){const _0xf8ee77=a0_0x54508a;let _0x4e5137;try{_0x4e5137=(await import(_0xf8ee77(0x126)))[_0xf8ee77(0x127)];}catch{return await _0x485df7[_0xf8ee77(0xe9)](_0x790ac3['chat'],{'react':{'text':'❌','key':_0x790ac3['reactKey']}})[_0xf8ee77(0xf5)](()=>{}),sendInteractive(_0x485df7,_0x790ac3,fmt(_0xf8ee77(0x111)));}await sendInteractive(_0x485df7,_0x790ac3,fmt('No\x20git\x20checkout.\x20Downloading\x20the\x20latest\x20code\x20from\x20GitHub...'));const _0xe49e91=a0_0x212cd2['join'](_0x38f905,'.ultratech_update.zip'),_0x209a3=a0_0x212cd2[_0xf8ee77(0x110)](_0x38f905,'.ultratech_update'),_0x154a9c=await a0_0x1c85de[_0xf8ee77(0x112)](_0xf8ee77(0xe3)+GITHUB_REPO+'/archive/refs/heads/main.zip',{'responseType':'arraybuffer','timeout':0x1d4c0,'maxContentLength':Infinity,'maxBodyLength':Infinity,'headers':{'User-Agent':'UltraTech-MD'}});a0_0x2219c1[_0xf8ee77(0x100)](_0xe49e91,Buffer[_0xf8ee77(0xf0)](_0x154a9c['data'])),a0_0x2219c1[_0xf8ee77(0x128)](_0x209a3,{'recursive':!![],'force':!![]}),new _0x4e5137(_0xe49e91)[_0xf8ee77(0xe4)](_0x209a3,!![]);const _0x5d8cdb=GITHUB_REPO[_0xf8ee77(0x109)]('/')[_0xf8ee77(0x103)]();let _0x41c5d8=a0_0x212cd2[_0xf8ee77(0x110)](_0x209a3,_0x5d8cdb+'-main');if(!a0_0x2219c1[_0xf8ee77(0xf2)](_0x41c5d8)){const _0x3bd369=a0_0x2219c1['readdirSync'](_0x209a3)['map'](_0x2eec6d=>a0_0x212cd2[_0xf8ee77(0x110)](_0x209a3,_0x2eec6d))[_0xf8ee77(0xe7)](_0x5ecb02=>a0_0x2219c1['statSync'](_0x5ecb02)['isDirectory']());if(_0x3bd369['length'])_0x41c5d8=_0x3bd369[0x0];}a0_0x2219c1['cpSync'](_0x41c5d8,_0x38f905,{'recursive':!![],'force':!![],'filter':_0x4aa5c2=>{const _0x784906=_0xf8ee77,_0x562d9b=a0_0x212cd2[_0x784906(0x106)](_0x41c5d8,_0x4aa5c2);if(!_0x562d9b)return!![];const _0x115dc0=_0x562d9b[_0x784906(0x109)](a0_0x212cd2[_0x784906(0xe0)])['join']('/');if(_0x115dc0==='env/.env'||_0x115dc0['startsWith'](_0x784906(0xfc)))return![];const _0x269366=_0x562d9b[_0x784906(0x109)](a0_0x212cd2['sep'])[0x0];if(EXCLUDE_TOP['has'](_0x269366))return![];if(_0x562d9b[_0x784906(0x107)](_0x784906(0x108)))return![];if(_0x269366===_0x784906(0xf3)&&_0x562d9b[_0x784906(0x107)](_0x784906(0xeb)))return![];return!![];}}),a0_0x2219c1[_0xf8ee77(0x128)](_0xe49e91,{'force':!![]}),a0_0x2219c1['rmSync'](_0x209a3,{'recursive':!![],'force':!![]});let _0x30bcc7=_0xf8ee77(0x123);try{await execAsync(_0xf8ee77(0xe1),_0x1e17e9),_0x30bcc7=_0xf8ee77(0x105);}catch(_0x18d0f8){_0x30bcc7=_0xf8ee77(0xf6)+String(_0x18d0f8[_0xf8ee77(0xec)]||_0x18d0f8)[_0xf8ee77(0x109)]('\x0a')[0x0];}await _0x485df7['sendMessage'](_0x790ac3[_0xf8ee77(0xfa)],{'react':{'text':'✅','key':_0x790ac3['reactKey']}}),await sendInteractive(_0x485df7,_0x790ac3,fmt(_0xf8ee77(0x129)+_0x30bcc7+_0xf8ee77(0xef))),restart(_0x38f905);}export default async _0x459fc1=>{await a0_0x1fb43a(_0x459fc1,async()=>{const _0x274486=a0_0x1625,{client:_0x17b207,m:_0xd57bc9}=_0x459fc1,_0x4f60d5=process['cwd'](),_0x195626={'cwd':_0x4f60d5,'timeout':0x493e0,'maxBuffer':0x400*0x400*0x14};await _0x17b207[_0x274486(0xe9)](_0xd57bc9[_0x274486(0xfa)],{'react':{'text':'⌛','key':_0xd57bc9[_0x274486(0x10e)]}});let _0x20a81e=![];try{await execAsync(_0x274486(0x10c),_0x195626),_0x20a81e=!![];}catch{_0x20a81e=![];}try{if(_0x20a81e)return await gitUpdate(_0x17b207,_0xd57bc9,_0x195626,_0x4f60d5);const _0x41a5c4=getHerokuApiKey();if(_0x41a5c4&&herokuAppName)return await herokuUpdate(_0x17b207,_0xd57bc9,_0x41a5c4);return await zipUpdate(_0x17b207,_0xd57bc9,_0x195626,_0x4f60d5);}catch(_0x3321b6){await _0x17b207['sendMessage'](_0xd57bc9[_0x274486(0xfa)],{'react':{'text':'❌','key':_0xd57bc9[_0x274486(0x10e)]}})[_0x274486(0xf5)](()=>{});const _0xf5e4=_0x3321b6?.['response']?.[_0x274486(0xf8)]?.[_0x274486(0xec)]||_0x3321b6?.[_0x274486(0xec)]||String(_0x3321b6);return sendInteractive(_0x17b207,_0xd57bc9,fmt(_0x274486(0x117)+String(_0xf5e4)[_0x274486(0x109)]('\x0a')[0x0]+_0x274486(0x121)));}});};
+import { runtimeEnv } from '../../configuration/settings.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { herokuAppName, getHerokuApiKey } from '../../configuration/settings.js';
+import { exec } from 'child_process';
+import { promisify } from 'util';
+import axios from 'axios';
+import fs from 'fs';
+import path from 'path';
+
+const execAsync = promisify(exec);
+
+const fmt = (msg) => `╭─❏ 「 VUPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+const GITHUB_REPO = (runtimeEnv.GITHUB_REPO || 'johntezali56/UltraTech-MD').replace(/^https?:\/\/github\.com\//, '').replace(/\.git$/, '');
+const EXCLUDE_TOP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'whatsasena.json', 'auth', 'Session', 'session']);
+
+const restart = (root) => {
+    setTimeout(() => {
+        exec('pm2 restart ultratech-v2 || pm2 restart all', { cwd: root }, () => { process.exit(0); });
+    }, 1500);
+};
+
+async function gitUpdate(client, m, opts, root) {
+    await sendInteractive(client, m, fmt('Git checkout detected. Pulling the latest code...'));
+    let branch = 'main';
+    try {
+        const { stdout } = await execAsync('git rev-parse --abbrev-ref HEAD', opts);
+        if (stdout && stdout.trim() && stdout.trim() !== 'HEAD') branch = stdout.trim();
+    } catch {}
+    await execAsync('git fetch origin', opts);
+    await execAsync(`git reset --hard origin/${branch}`, opts);
+    const { stdout: head } = await execAsync('git rev-parse --short HEAD', opts);
+    let depNote = 'dependencies up to date';
+    try { await execAsync('npm install --no-audit --no-fund', opts); depNote = 'dependencies installed'; }
+    catch (e) { depNote = 'npm warning: ' + String(e.message || e).split('\n')[0]; }
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    await sendInteractive(client, m, fmt('Updated to ' + head.trim() + '\n│ ' + depNote + '\n│ \n│ Restarting now...'));
+    restart(root);
+}
+
+async function herokuUpdate(client, m, apiKey) {
+    await sendInteractive(client, m, fmt('Heroku detected. Triggering a rebuild...'));
+    await axios.post(
+        `https://api.heroku.com/apps/${herokuAppName}/builds`,
+        { source_blob: { url: `https://github.com/${GITHUB_REPO}/tarball/main` } },
+        { headers: { Authorization: `Bearer ${apiKey}`, Accept: 'application/vnd.heroku+json; version=3', 'Content-Type': 'application/json' }, timeout: 60000 }
+    );
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    return sendInteractive(client, m, fmt('Heroku rebuild triggered for ' + herokuAppName + '.\n│ It will restart automatically once the build finishes.'));
+}
+
+async function zipUpdate(client, m, opts, root) {
+    let AdmZip;
+    try { AdmZip = (await import('adm-zip')).default; }
+    catch {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt('adm-zip is not installed yet.\n│ Run npm install once (or redeploy), then try .vupdate again.'));
+    }
+
+    await sendInteractive(client, m, fmt('No git checkout. Downloading the latest code from GitHub...'));
+    const zipPath = path.join(root, '.ultratech_update.zip');
+    const extractRoot = path.join(root, '.ultratech_update');
+
+    const res = await axios.get(`https://github.com/${GITHUB_REPO}/archive/refs/heads/main.zip`, {
+        responseType: 'arraybuffer', timeout: 120000, maxContentLength: Infinity, maxBodyLength: Infinity, headers: { 'User-Agent': 'UltraTech-MD' }
+    });
+    fs.writeFileSync(zipPath, Buffer.from(res.data));
+    fs.rmSync(extractRoot, { recursive: true, force: true });
+    new AdmZip(zipPath).extractAllTo(extractRoot, true);
+
+    const repoName = GITHUB_REPO.split('/').pop();
+    let srcDir = path.join(extractRoot, `${repoName}-main`);
+    if (!fs.existsSync(srcDir)) {
+        const dirs = fs.readdirSync(extractRoot).map(d => path.join(extractRoot, d)).filter(p => fs.statSync(p).isDirectory());
+        if (dirs.length) srcDir = dirs[0];
+    }
+
+    fs.cpSync(srcDir, root, {
+        recursive: true, force: true, filter: (src) => {
+            const rel = path.relative(srcDir, src);
+            if (!rel) return true;
+            const normalizedRel = rel.split(path.sep).join('/');
+            if (normalizedRel === 'env/.env' || normalizedRel.startsWith('env/user-settings/')) return false;
+            const top = rel.split(path.sep)[0];
+            if (EXCLUDE_TOP.has(top)) return false;
+            if (rel.endsWith('.session')) return false;
+            if (top === 'database' && rel.endsWith('.db')) return false;
+            return true;
+        }
+    });
+
+    fs.rmSync(zipPath, { force: true });
+    fs.rmSync(extractRoot, { recursive: true, force: true });
+
+    let depNote = 'dependencies up to date';
+    try { await execAsync('npm install --no-audit --no-fund', opts); depNote = 'dependencies installed'; }
+    catch (e) { depNote = 'npm warning: ' + String(e.message || e).split('\n')[0]; }
+
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    await sendInteractive(client, m, fmt('Updated from the GitHub zip.\n│ ' + depNote + '\n│ \n│ Restarting now...'));
+    restart(root);
+}
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m } = context;
+        const root = process.cwd();
+        const opts = { cwd: root, timeout: 300000, maxBuffer: 1024 * 1024 * 20 };
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let isGit = false;
+        try { await execAsync('git rev-parse --is-inside-work-tree', opts); isGit = true; } catch { isGit = false; }
+
+        try {
+            if (isGit) return await gitUpdate(client, m, opts, root);
+            const apiKey = getHerokuApiKey();
+            if (apiKey && herokuAppName) return await herokuUpdate(client, m, apiKey);
+            return await zipUpdate(client, m, opts, root);
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            const detail = e?.response?.data?.message || e?.message || String(e);
+            return sendInteractive(client, m, fmt('Update failed: ' + String(detail).split('\n')[0] + '\n│ Bot was NOT restarted.'));
+        }
+    });
+};

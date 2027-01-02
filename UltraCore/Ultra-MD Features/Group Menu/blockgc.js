@@ -1,1 +1,118 @@
-const a0_0x3e0488=a0_0x2865;(function(_0x14a17f,_0x37b0b4){const _0x515f6c=a0_0x2865,_0x3fcb12=_0x14a17f();while(!![]){try{const _0x2d1e9b=parseInt(_0x515f6c(0x206))/0x1+-parseInt(_0x515f6c(0x216))/0x2*(-parseInt(_0x515f6c(0x1f2))/0x3)+-parseInt(_0x515f6c(0x205))/0x4+-parseInt(_0x515f6c(0x208))/0x5*(parseInt(_0x515f6c(0x202))/0x6)+-parseInt(_0x515f6c(0x1f3))/0x7*(-parseInt(_0x515f6c(0x21d))/0x8)+-parseInt(_0x515f6c(0x1ff))/0x9+parseInt(_0x515f6c(0x1f9))/0xa*(parseInt(_0x515f6c(0x213))/0xb);if(_0x2d1e9b===_0x37b0b4)break;else _0x3fcb12['push'](_0x3fcb12['shift']());}catch(_0x374f0f){_0x3fcb12['push'](_0x3fcb12['shift']());}}}(a0_0x333b,0xb89dd));import{addBannedGroup,removeBannedGroup,getBannedGroups}from'../../database/config.js';function a0_0x333b(){const _0x4aa2a7=['List\x20all\x20blocked/silenced\x20groups','102tKlQta','replace','ungc','1071388PkNSvZ','1239330pqKuFh','`\x20is\x20already\x20blocked.','378610rWsrXd','Group\x20unblocked:\x20`','sendMessage','Provide\x20a\x20valid\x20group\x20JID\x20(e.g.\x201234567890-12345@g.us)\x20or\x20just\x20the\x20numeric\x20ID.','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','test','blockgc','blockedgroups','Provide\x20a\x20group\x20JID,\x20or\x20run\x20this\x20inside\x20the\x20group\x20you\x20want\x20to\x20block.','╭─❏\x20「\x20','chat','11nTDyDZ','Ban/silence\x20the\x20bot\x20in\x20a\x20group\x20(bot\x20ignores\x20all\x20messages\x20from\x20that\x20group)','`\x0a│\x20Bot\x20will\x20resume\x20responding\x20in\x20that\x20group.','1910774Ntnvui','`\x0a│\x20Bot\x20will\x20ignore\x20all\x20messages\x20from\x20that\x20group.','\x0a│\x20','bannedgcs','Provide\x20a\x20valid\x20group\x20JID\x20or\x20numeric\x20ID.','endsWith','trim','817184rRiqvb','reactKey','Group\x20blocked:\x20`','BLOCKED\x20GCS','\x20blocked\x20group(s):\x0a│\x20','mutegc','3gPQFzS','7gVRolH','catch','BLOCKGC','UNBLOCKGC','unsilencegc','includes','5260660kCMIji','Unblock/unsilence\x20the\x20bot\x20in\x20a\x20previously\x20blocked\x20group','unbangc','@g.us','map','indexOf','4604589hNFAXa','silencegc'];a0_0x333b=function(){return _0x4aa2a7;};return a0_0x333b();}import{seedBannedGroups}from'../../libraries/settingsCache.js';function a0_0x2865(_0x3846d5,_0x2cb929){_0x3846d5=_0x3846d5-0x1f0;const _0x333bd1=a0_0x333b();let _0x2865f5=_0x333bd1[_0x3846d5];return _0x2865f5;}import a0_0x2a6d65 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=(_0x441d69,_0x4764f7)=>a0_0x3e0488(0x211)+_0x441d69+'」\x0a│\x20'+_0x4764f7+a0_0x3e0488(0x20c),normalizeJid=_0x53697d=>{const _0x41b957=a0_0x3e0488;if(!_0x53697d)return'';return _0x53697d[_0x41b957(0x203)](/:(\d+)@/,'@')['trim']();};export default[{'name':a0_0x3e0488(0x20e),'aliases':['bangc',a0_0x3e0488(0x200),a0_0x3e0488(0x1f1)],'description':a0_0x3e0488(0x214),'run':async _0x4195c5=>{await a0_0x2a6d65(_0x4195c5,async()=>{const _0x5755f4=a0_0x2865,{client:_0x4faef3,m:_0x2a9741,text:_0x4872b1,isGroup:_0xd90395}=_0x4195c5;await _0x4faef3['sendMessage'](_0x2a9741['chat'],{'react':{'text':'⌛','key':_0x2a9741[_0x5755f4(0x21e)]}});let _0x24d87f='';if(_0x4872b1&&_0x4872b1['trim']()){const _0x451d6a=_0x4872b1[_0x5755f4(0x21c)]();if(_0x451d6a[_0x5755f4(0x21b)](_0x5755f4(0x1fc)))_0x24d87f=normalizeJid(_0x451d6a);else{if(/^\d+[-\d]*$/[_0x5755f4(0x20d)](_0x451d6a[_0x5755f4(0x203)]('@g.us','')))_0x24d87f=normalizeJid(_0x451d6a['includes'](_0x5755f4(0x1fc))?_0x451d6a:_0x451d6a+_0x5755f4(0x1fc));else return await _0x4faef3[_0x5755f4(0x20a)](_0x2a9741[_0x5755f4(0x212)],{'react':{'text':'❌','key':_0x2a9741['reactKey']}})[_0x5755f4(0x1f4)](()=>{}),sendInteractive(_0x4faef3,_0x2a9741,fmt('BLOCKGC',_0x5755f4(0x20b)));}}else{if(_0xd90395)_0x24d87f=normalizeJid(_0x2a9741[_0x5755f4(0x212)]);else return await _0x4faef3[_0x5755f4(0x20a)](_0x2a9741[_0x5755f4(0x212)],{'react':{'text':'❌','key':_0x2a9741[_0x5755f4(0x21e)]}})[_0x5755f4(0x1f4)](()=>{}),sendInteractive(_0x4faef3,_0x2a9741,fmt(_0x5755f4(0x1f5),_0x5755f4(0x210)));}const _0x24cc14=await getBannedGroups(),_0x2e0a3e=_0x24cc14['map'](normalizeJid);if(_0x2e0a3e[_0x5755f4(0x1f8)](_0x24d87f))return await _0x4faef3[_0x5755f4(0x20a)](_0x2a9741[_0x5755f4(0x212)],{'react':{'text':'❌','key':_0x2a9741[_0x5755f4(0x21e)]}})['catch'](()=>{}),sendInteractive(_0x4faef3,_0x2a9741,fmt('BLOCKGC','Group\x20`'+_0x24d87f+_0x5755f4(0x207)));return await addBannedGroup(_0x24d87f),seedBannedGroups([..._0x2e0a3e,_0x24d87f]),await _0x4faef3[_0x5755f4(0x20a)](_0x2a9741[_0x5755f4(0x212)],{'react':{'text':'✅','key':_0x2a9741[_0x5755f4(0x21e)]}}),sendInteractive(_0x4faef3,_0x2a9741,fmt('BLOCKGC',_0x5755f4(0x21f)+_0x24d87f+_0x5755f4(0x217)));});}},{'name':'unblockgc','aliases':[a0_0x3e0488(0x204),a0_0x3e0488(0x1fb),a0_0x3e0488(0x1f7)],'description':a0_0x3e0488(0x1fa),'run':async _0x2ac8a7=>{await a0_0x2a6d65(_0x2ac8a7,async()=>{const _0x522e91=a0_0x2865,{client:_0x5318d8,m:_0x2758ef,text:_0x472374,isGroup:_0x2a3c40}=_0x2ac8a7;await _0x5318d8[_0x522e91(0x20a)](_0x2758ef['chat'],{'react':{'text':'⌛','key':_0x2758ef[_0x522e91(0x21e)]}});let _0x432e5c='';if(_0x472374&&_0x472374['trim']()){const _0x2e91f3=_0x472374[_0x522e91(0x21c)]();if(_0x2e91f3[_0x522e91(0x21b)](_0x522e91(0x1fc)))_0x432e5c=normalizeJid(_0x2e91f3);else{if(/^\d+[-\d]*$/[_0x522e91(0x20d)](_0x2e91f3['replace'](_0x522e91(0x1fc),'')))_0x432e5c=normalizeJid(_0x2e91f3[_0x522e91(0x1f8)]('@g.us')?_0x2e91f3:_0x2e91f3+_0x522e91(0x1fc));else return await _0x5318d8[_0x522e91(0x20a)](_0x2758ef['chat'],{'react':{'text':'❌','key':_0x2758ef[_0x522e91(0x21e)]}})[_0x522e91(0x1f4)](()=>{}),sendInteractive(_0x5318d8,_0x2758ef,fmt(_0x522e91(0x1f6),_0x522e91(0x21a)));}}else{if(_0x2a3c40)_0x432e5c=normalizeJid(_0x2758ef[_0x522e91(0x212)]);else return await _0x5318d8[_0x522e91(0x20a)](_0x2758ef[_0x522e91(0x212)],{'react':{'text':'❌','key':_0x2758ef['reactKey']}})['catch'](()=>{}),sendInteractive(_0x5318d8,_0x2758ef,fmt('UNBLOCKGC','Provide\x20a\x20group\x20JID,\x20or\x20run\x20inside\x20the\x20group.'));}const _0x4934f2=await getBannedGroups(),_0x13eefb=_0x4934f2[_0x522e91(0x1fd)](normalizeJid),_0x386fc8=_0x13eefb[_0x522e91(0x1fe)](_0x432e5c);if(_0x386fc8===-0x1)return await _0x5318d8[_0x522e91(0x20a)](_0x2758ef[_0x522e91(0x212)],{'react':{'text':'❌','key':_0x2758ef[_0x522e91(0x21e)]}})[_0x522e91(0x1f4)](()=>{}),sendInteractive(_0x5318d8,_0x2758ef,fmt(_0x522e91(0x1f6),'Group\x20`'+_0x432e5c+'`\x20is\x20not\x20blocked.'));return await removeBannedGroup(_0x4934f2[_0x386fc8]),seedBannedGroups(_0x13eefb['filter'](_0x2cafc8=>_0x2cafc8!==_0x432e5c)),await _0x5318d8[_0x522e91(0x20a)](_0x2758ef[_0x522e91(0x212)],{'react':{'text':'✅','key':_0x2758ef[_0x522e91(0x21e)]}}),sendInteractive(_0x5318d8,_0x2758ef,fmt(_0x522e91(0x1f6),_0x522e91(0x209)+_0x432e5c+_0x522e91(0x215)));});}},{'name':'blockedgcs','aliases':['listblockedgc',a0_0x3e0488(0x219),a0_0x3e0488(0x20f)],'description':a0_0x3e0488(0x201),'run':async _0x266bb4=>{await a0_0x2a6d65(_0x266bb4,async()=>{const _0x439a81=a0_0x2865,{client:_0x10b5a0,m:_0x4335d7}=_0x266bb4;await _0x10b5a0[_0x439a81(0x20a)](_0x4335d7[_0x439a81(0x212)],{'react':{'text':'⌛','key':_0x4335d7[_0x439a81(0x21e)]}});const _0x4b1c09=await getBannedGroups();if(!_0x4b1c09||_0x4b1c09['length']===0x0)return await _0x10b5a0['sendMessage'](_0x4335d7['chat'],{'react':{'text':'✅','key':_0x4335d7['reactKey']}}),sendInteractive(_0x10b5a0,_0x4335d7,fmt(_0x439a81(0x220),'No\x20groups\x20are\x20currently\x20blocked.'));const _0x2ac11b=_0x4b1c09['map']((_0x36e48d,_0x4aa070)=>_0x4aa070+0x1+'.\x20`'+_0x36e48d+'`')['join'](_0x439a81(0x218));return await _0x10b5a0[_0x439a81(0x20a)](_0x4335d7[_0x439a81(0x212)],{'react':{'text':'✅','key':_0x4335d7[_0x439a81(0x21e)]}}),sendInteractive(_0x10b5a0,_0x4335d7,fmt('BLOCKED\x20GCS',_0x4b1c09['length']+_0x439a81(0x1f0)+_0x2ac11b));});}}];
+import { addBannedGroup, removeBannedGroup, getBannedGroups } from '../../database/config.js';
+import { seedBannedGroups } from '../../libraries/settingsCache.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const normalizeJid = (jid) => {
+    if (!jid) return '';
+    return jid.replace(/:(\d+)@/, '@').trim();
+};
+
+export default [
+    {
+        name: 'blockgc',
+        aliases: ['bangc', 'silencegc', 'mutegc'],
+        description: 'Ban/silence the bot in a group (bot ignores all messages from that group)',
+        run: async (context) => {
+            await ownerGuard(context, async () => {
+                const { client, m, text, isGroup } = context;
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+                let targetJid = '';
+
+                if (text && text.trim()) {
+                    const t = text.trim();
+                    if (t.endsWith('@g.us')) {
+                        targetJid = normalizeJid(t);
+                    } else if (/^\d+[-\d]*$/.test(t.replace('@g.us', ''))) {
+                        targetJid = normalizeJid(t.includes('@g.us') ? t : t + '@g.us');
+                    } else {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                        return sendInteractive(client, m, fmt("BLOCKGC", "Provide a valid group JID (e.g. 1234567890-12345@g.us) or just the numeric ID."));
+                    }
+                } else if (isGroup) {
+                    targetJid = normalizeJid(m.chat);
+                } else {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt("BLOCKGC", "Provide a group JID, or run this inside the group you want to block."));
+                }
+
+                const raw = await getBannedGroups();
+                const banned = raw.map(normalizeJid);
+                if (banned.includes(targetJid)) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt("BLOCKGC", `Group \`${targetJid}\` is already blocked.`));
+                }
+
+                await addBannedGroup(targetJid);
+                seedBannedGroups([...banned, targetJid]);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("BLOCKGC", `Group blocked: \`${targetJid}\`\n│ Bot will ignore all messages from that group.`));
+            });
+        }
+    },
+    {
+        name: 'unblockgc',
+        aliases: ['ungc', 'unbangc', 'unsilencegc'],
+        description: 'Unblock/unsilence the bot in a previously blocked group',
+        run: async (context) => {
+            await ownerGuard(context, async () => {
+                const { client, m, text, isGroup } = context;
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+                let targetJid = '';
+
+                if (text && text.trim()) {
+                    const t = text.trim();
+                    if (t.endsWith('@g.us')) {
+                        targetJid = normalizeJid(t);
+                    } else if (/^\d+[-\d]*$/.test(t.replace('@g.us', ''))) {
+                        targetJid = normalizeJid(t.includes('@g.us') ? t : t + '@g.us');
+                    } else {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                        return sendInteractive(client, m, fmt("UNBLOCKGC", "Provide a valid group JID or numeric ID."));
+                    }
+                } else if (isGroup) {
+                    targetJid = normalizeJid(m.chat);
+                } else {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt("UNBLOCKGC", "Provide a group JID, or run inside the group."));
+                }
+
+                const raw = await getBannedGroups();
+                const normalized = raw.map(normalizeJid);
+                const idx = normalized.indexOf(targetJid);
+                if (idx === -1) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt("UNBLOCKGC", `Group \`${targetJid}\` is not blocked.`));
+                }
+
+                await removeBannedGroup(raw[idx]);
+                seedBannedGroups(normalized.filter(j => j !== targetJid));
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("UNBLOCKGC", `Group unblocked: \`${targetJid}\`\n│ Bot will resume responding in that group.`));
+            });
+        }
+    },
+    {
+        name: 'blockedgcs',
+        aliases: ['listblockedgc', 'bannedgcs', 'blockedgroups'],
+        description: 'List all blocked/silenced groups',
+        run: async (context) => {
+            await ownerGuard(context, async () => {
+                const { client, m } = context;
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                const banned = await getBannedGroups();
+                if (!banned || banned.length === 0) {
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    return sendInteractive(client, m, fmt("BLOCKED GCS", "No groups are currently blocked."));
+                }
+                const list = banned.map((jid, i) => `${i + 1}. \`${jid}\``).join('\n│ ');
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("BLOCKED GCS", `${banned.length} blocked group(s):\n│ ${list}`));
+            });
+        }
+    }
+];

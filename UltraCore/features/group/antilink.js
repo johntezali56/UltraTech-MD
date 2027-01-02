@@ -1,1 +1,58 @@
-function a0_0x21a3(){const _0x586ccb=['kick','You’re\x20not\x20the\x20owner\x20or\x20a\x20group\x20admin.\x20This\x20command\x20is\x20admins\x20only.','3803200tGEevv','true','setwarncount\x205','Links\x20=\x20Instant\x20kick.\x20No\x20second\x20chances.','3092390YxzcMX','sendMessage','5426776upbsgA','catch','13218mOYVgU','7841namSxK','Groups\x20only.','off','includes','Antilink\x20command\x20error:','Antilink\x20is\x20already\x20set\x20to\x20*','*\x20warns\x20they\x27re\x20auto-kicked.\x0a│\x20kick\x20—\x20Delete\x20link\x20+\x20instant\x20kick\x0a│\x20\x0a│\x20To\x20allow\x20a\x20specific\x20link\x20use:\x20','warn','*\x20warns\x20before\x20kick\x0a│\x20\x0a│\x20Usage:\x20','*\x0a│\x20Warn\x20limit:\x20*','45124980TbKqKr','enabled','*.\x20Pay\x20attention.','Antilink\x20set\x20to\x20*','Links\x20will\x20be\x20deleted\x20and\x20sender\x20warned.\x0aAt\x20the\x20warn\x20limit\x20they\x27re\x20KICKED.','chat','9PAnZON','isGroup','3043725mpJGwT','464loajsq','Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.','3295qAEoWi','toLowerCase','antilink','╭─❏\x20「\x20ANTILINK」\x0a│\x20','Current\x20mode:\x20*','reactKey','Links\x20are\x20now\x20allowed.\x20Hope\x20you\x20know\x20what\x20you\x27re\x20doing.','toUpperCase','error','delete','Something\x20broke.\x20Try\x20again.','false','stop','enable','trim'];a0_0x21a3=function(){return _0x586ccb;};return a0_0x21a3();}(function(_0xe6aee3,_0x3fc59b){const _0x14e878=a0_0x4c16,_0x49f403=_0xe6aee3();while(!![]){try{const _0x546df6=-parseInt(_0x14e878(0x1c2))/0x1*(parseInt(_0x14e878(0x1a6))/0x2)+-parseInt(_0x14e878(0x1a5))/0x3+parseInt(_0x14e878(0x1b9))/0x4+-parseInt(_0x14e878(0x1a8))/0x5*(parseInt(_0x14e878(0x1c1))/0x6)+parseInt(_0x14e878(0x1bd))/0x7+parseInt(_0x14e878(0x1bf))/0x8*(-parseInt(_0x14e878(0x1a3))/0x9)+parseInt(_0x14e878(0x19d))/0xa;if(_0x546df6===_0x3fc59b)break;else _0x49f403['push'](_0x49f403['shift']());}catch(_0xa91935){_0x49f403['push'](_0x49f403['shift']());}}}(a0_0x21a3,0xe5cc9));import{getGroupSettings,updateGroupSetting,getWarnLimit}from'../../database/config.js';function a0_0x4c16(_0x338998,_0x439817){_0x338998=_0x338998-0x19c;const _0x21a30f=a0_0x21a3();let _0x4c16dd=_0x21a30f[_0x338998];return _0x4c16dd;}export default async _0xc33502=>{const _0x581501=a0_0x4c16,{client:_0x3bd923,m:_0x3cbe27,args:_0x50e78f,isAdmin:_0x257a5c,isBotAdmin:_0x2b91e2,prefix:_0x20899e}=_0xc33502;await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'⌛','key':_0x3cbe27[_0x581501(0x1ad)]}});const _0x3c1891=_0x23254d=>_0x581501(0x1ab)+_0x23254d+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x3cbe27[_0x581501(0x1a4)])return await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'❌','key':_0x3cbe27[_0x581501(0x1ad)]}})['catch'](()=>{}),await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'text':_0x3c1891(_0x581501(0x1c3))});if(!_0x257a5c)return await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'❌','key':_0x3cbe27[_0x581501(0x1ad)]}})['catch'](()=>{}),await _0x3bd923[_0x581501(0x1be)](_0x3cbe27['chat'],{'text':_0x3c1891(_0x581501(0x1b8))});if(!_0x2b91e2)return await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'❌','key':_0x3cbe27[_0x581501(0x1ad)]}})['catch'](()=>{}),await _0x3bd923['sendMessage'](_0x3cbe27[_0x581501(0x1a2)],{'text':_0x3c1891(_0x581501(0x1a7))});try{const _0x6b3d65=await getGroupSettings(_0x3cbe27[_0x581501(0x1a2)]);let _0x10383b=_0x50e78f['join']('\x20')[_0x581501(0x1a9)]()[_0x581501(0x1b6)]();if(_0x10383b==='on'||_0x10383b===_0x581501(0x1b5)||_0x10383b===_0x581501(0x19e)||_0x10383b===_0x581501(0x1ba)||_0x10383b==='1'||_0x10383b==='yes'||_0x10383b===_0x581501(0x1b1))_0x10383b=_0x581501(0x1b1);if(_0x10383b==='disable'||_0x10383b==='disabled'||_0x10383b===_0x581501(0x1b3)||_0x10383b==='0'||_0x10383b==='no'||_0x10383b===_0x581501(0x1b4))_0x10383b='off';const _0x9e4b5c=[_0x581501(0x1c4),'warn',_0x581501(0x1b7),'delete'];if(_0x9e4b5c[_0x581501(0x1c5)](_0x10383b)){const _0x508c4f=String(_0x6b3d65[_0x581501(0x1aa)]||_0x581501(0x1c4))[_0x581501(0x1a9)]();if(_0x508c4f===_0x10383b)return await _0x3bd923['sendMessage'](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'⚠️','key':_0x3cbe27[_0x581501(0x1ad)]}})[_0x581501(0x1c0)](()=>{}),await _0x3bd923[_0x581501(0x1be)](_0x3cbe27['chat'],{'text':_0x3c1891(_0x581501(0x1c7)+_0x10383b['toUpperCase']()+_0x581501(0x19f))});await updateGroupSetting(_0x3cbe27[_0x581501(0x1a2)],'antilink',_0x10383b),await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'✅','key':_0x3cbe27['reactKey']}});const _0x23c25c=_0x10383b==='off'?_0x581501(0x1ae):_0x10383b===_0x581501(0x1c9)?_0x581501(0x1a1):_0x10383b==='delete'?'Links\x20will\x20be\x20deleted\x20only.\x20No\x20warn\x20or\x20kick.':_0x581501(0x1bc);return await _0x3bd923['sendMessage'](_0x3cbe27[_0x581501(0x1a2)],{'text':_0x3c1891(_0x581501(0x1a0)+_0x10383b['toUpperCase']()+'*.\x0a│\x20'+_0x23c25c)});}const _0x4467c7=String(_0x6b3d65['antilink']||_0x581501(0x1c4))[_0x581501(0x1af)](),_0x9b0f2c=await getWarnLimit(_0x3cbe27['chat']),_0x386aed=_0x3c1891(_0x581501(0x1ac)+_0x4467c7+_0x581501(0x19c)+_0x9b0f2c+_0x581501(0x1ca)+_0x20899e+'antilink\x20off\x20|\x20on\x20|\x20delete\x20|\x20warn\x20|\x20kick\x0a│\x20\x0a│\x20off\x20—\x20Allow\x20links\x0a│\x20on\x20/\x20delete\x20—\x20Delete\x20link\x20only\x0a│\x20warn\x20—\x20Delete\x20link\x20+\x20warn\x20the\x20sender.\x20After\x20*'+_0x9b0f2c+_0x581501(0x1c8)+_0x20899e+'trustlink\x20<link>\x0a│\x20This\x20current\x20group\x20link\x20is\x20excluded\x20always\x20and\x20will\x20not\x20be\x20flagged\x20by\x20antilink!\x0a│\x20\x0a│\x20Change\x20warn\x20limit:\x20'+_0x20899e+'setwarncount\x20<number>\x0a│\x20Example:\x20'+_0x20899e+_0x581501(0x1bb));return await _0x3bd923['sendMessage'](_0x3cbe27['chat'],{'react':{'text':'📋','key':_0x3cbe27[_0x581501(0x1ad)]}}),await _0x3bd923['sendMessage'](_0x3cbe27['chat'],{'text':_0x386aed});}catch(_0x36dcea){await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'react':{'text':'❌','key':_0x3cbe27['reactKey']}})[_0x581501(0x1c0)](()=>{}),console[_0x581501(0x1b0)](_0x581501(0x1c6),_0x36dcea),await _0x3bd923[_0x581501(0x1be)](_0x3cbe27[_0x581501(0x1a2)],{'text':_0x3c1891(_0x581501(0x1b2))});}};
+import { getGroupSettings, updateGroupSetting, getWarnLimit } from '../../database/config.js';
+
+export default async (context) => {
+    const { client, m, args, isAdmin, isBotAdmin, prefix } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const fmt = (msg) => `╭─❏ 「 ANTILINK」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    if (!m.isGroup) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await client.sendMessage(m.chat, { text: fmt('Groups only.') });
+    }
+
+    if (!isAdmin) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await client.sendMessage(m.chat, { text: fmt("You’re not the owner or a group admin. This command is admins only.") });
+    }
+
+    if (!isBotAdmin) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await client.sendMessage(m.chat, { text: fmt("Promote the bot to admin to execute this command.") });
+    }
+
+    try {
+        const groupSettings = await getGroupSettings(m.chat);
+        let value = args.join(" ").toLowerCase().trim();
+        if (value === 'on' || value === 'enable' || value === 'enabled' || value === 'true' || value === '1' || value === 'yes' || value === 'delete') value = 'delete';
+        if (value === 'disable' || value === 'disabled' || value === 'false' || value === '0' || value === 'no' || value === 'stop') value = 'off';
+        const validModes = ["off", "warn", "kick", "delete"];
+
+        if (validModes.includes(value)) {
+            const currentMode = String(groupSettings.antilink || "off").toLowerCase();
+            if (currentMode === value) {
+                await client.sendMessage(m.chat, { react: { text: '⚠️', key: m.reactKey } }).catch(() => {});
+                return await client.sendMessage(m.chat, { text: fmt(`Antilink is already set to *${value.toUpperCase()}*. Pay attention.`) });
+            }
+            await updateGroupSetting(m.chat, 'antilink', value);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            const desc =
+                value === 'off' ? "Links are now allowed. Hope you know what you're doing." :
+                value === 'warn' ? `Links will be deleted and sender warned.\nAt the warn limit they're KICKED.` :
+                value === 'delete' ? "Links will be deleted only. No warn or kick." :
+                'Links = Instant kick. No second chances.';
+            return await client.sendMessage(m.chat, { text: fmt(`Antilink set to *${value.toUpperCase()}*.\n│ ${desc}`) });
+        }
+
+        const currentMode = String(groupSettings.antilink || "off").toUpperCase();
+        const warnLimit = await getWarnLimit(m.chat);
+        const bodyText = fmt(`Current mode: *${currentMode}*\n│ Warn limit: *${warnLimit}* warns before kick\n│ \n│ Usage: ${prefix}antilink off | on | delete | warn | kick\n│ \n│ off — Allow links\n│ on / delete — Delete link only\n│ warn — Delete link + warn the sender. After *${warnLimit}* warns they're auto-kicked.\n│ kick — Delete link + instant kick\n│ \n│ To allow a specific link use: ${prefix}trustlink <link>\n│ This current group link is excluded always and will not be flagged by antilink!\n│ \n│ Change warn limit: ${prefix}setwarncount <number>\n│ Example: ${prefix}setwarncount 5`);
+
+        await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+        return await client.sendMessage(m.chat, { text: bodyText });
+    } catch (error) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        console.error("Antilink command error:", error);
+        await client.sendMessage(m.chat, { text: fmt('Something broke. Try again.') });
+    }
+};

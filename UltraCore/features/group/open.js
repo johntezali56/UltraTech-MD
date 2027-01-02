@@ -1,1 +1,37 @@
-(function(_0x2ce445,_0x5c97dd){const _0x4cc549=a0_0x1d81,_0x36947b=_0x2ce445();while(!![]){try{const _0x1661a6=parseInt(_0x4cc549(0x10f))/0x1+parseInt(_0x4cc549(0x101))/0x2+parseInt(_0x4cc549(0x10c))/0x3*(parseInt(_0x4cc549(0x10e))/0x4)+-parseInt(_0x4cc549(0x110))/0x5+parseInt(_0x4cc549(0x103))/0x6+-parseInt(_0x4cc549(0x108))/0x7*(-parseInt(_0x4cc549(0x114))/0x8)+-parseInt(_0x4cc549(0x111))/0x9;if(_0x1661a6===_0x5c97dd)break;else _0x36947b['push'](_0x36947b['shift']());}catch(_0x372791){_0x36947b['push'](_0x36947b['shift']());}}}(a0_0x5f16,0x8f653));function a0_0x1d81(_0x4ec871,_0x23bc1c){_0x4ec871=_0x4ec871-0x101;const _0x5f16d9=a0_0x5f16();let _0x1d8138=_0x5f16d9[_0x4ec871];return _0x1d8138;}import a0_0x30be78 from'../../utilities/botUtil/groupAdminAccess.js';import{parseDelay,scheduleAction,cancelScheduled}from'../../libraries/groupTimers.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x5f16(){const _0x4ec763=['876653iFuBfG','1072030WdLTkq','14873688JIubLp','╭─❏\x20「\x20OPENED」\x0a│\x20⏰\x20Scheduled\x20open\x20executed!\x0a│\x20Group\x20is\x20now\x20open.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','slice','49264xrIabx','901386VnuALc','reply','1914684iQKtfO','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','reactKey','open','catch','763VarMeg','chat','sendMessage','groupSettingUpdate','3JFawrP','not_announcement','546812gWoizn'];a0_0x5f16=function(){return _0x4ec763;};return a0_0x5f16();}export default async _0x3c8002=>{await a0_0x30be78(_0x3c8002,async()=>{const _0x3c9321=a0_0x1d81,{client:_0x4362b8,m:_0xef5f23,args:_0x1a39ac}=_0x3c8002,_0x22dd2b=parseDelay(_0x1a39ac?.[0x0]);await _0x4362b8['sendMessage'](_0xef5f23[_0x3c9321(0x109)],{'react':{'text':'⌛','key':_0xef5f23[_0x3c9321(0x105)]}});if(_0x22dd2b!==null){const _0x17eb5b=_0x1a39ac[0x0];return cancelScheduled(_0xef5f23['chat'],_0x3c9321(0x106)),scheduleAction(_0xef5f23[_0x3c9321(0x109)],_0x3c9321(0x106),_0x22dd2b,async()=>{const _0x25c89b=_0x3c9321;try{await _0x4362b8['groupSettingUpdate'](_0xef5f23['chat'],'not_announcement'),await sendInteractive(_0x4362b8,_0xef5f23,_0x25c89b(0x112));}catch{}}),await _0x4362b8[_0x3c9321(0x10a)](_0xef5f23['chat'],{'react':{'text':'⏰','key':_0xef5f23['reactKey']}}),_0xef5f23[_0x3c9321(0x102)]('╭─❏\x20「\x20TIMER\x20SET」\x0a│\x20⏰\x20Group\x20will\x20open\x20in\x20*'+_0x17eb5b+'*.\x0a│\x20Use\x20.open\x20to\x20cancel\x20&\x20open\x20now.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}try{cancelScheduled(_0xef5f23['chat'],_0x3c9321(0x106)),await _0x4362b8[_0x3c9321(0x10b)](_0xef5f23['chat'],_0x3c9321(0x10d)),await _0x4362b8['sendMessage'](_0xef5f23[_0x3c9321(0x109)],{'react':{'text':'✅','key':_0xef5f23[_0x3c9321(0x105)]}}),_0xef5f23['reply']('╭─❏\x20「\x20OPENED」\x0a│\x20Group\x20opened.\x20Talk\x20your\x20trash.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x18b63b){await _0x4362b8['sendMessage'](_0xef5f23['chat'],{'react':{'text':'❌','key':_0xef5f23[_0x3c9321(0x105)]}})[_0x3c9321(0x107)](()=>{}),_0xef5f23[_0x3c9321(0x102)]('│\x20Failed\x20to\x20open\x20group:\x20'+_0x18b63b['message']?.[_0x3c9321(0x113)](0x0,0x3c)+_0x3c9321(0x104));}});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { parseDelay, scheduleAction, cancelScheduled } from '../../libraries/groupTimers.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, args } = context;
+        const delayMs = parseDelay(args?.[0]);
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (delayMs !== null) {
+            const label = args[0];
+            cancelScheduled(m.chat, 'open');
+            scheduleAction(m.chat, 'open', delayMs, async () => {
+                try {
+                    await client.groupSettingUpdate(m.chat, 'not_announcement');
+                    await sendInteractive(client, m, `╭─❏ 「 OPENED」
+│ ⏰ Scheduled open executed!\n│ Group is now open.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                } catch {}
+            });
+            await client.sendMessage(m.chat, { react: { text: '⏰', key: m.reactKey } });
+            return m.reply(`╭─❏ 「 TIMER SET」
+│ ⏰ Group will open in *${label}*.\n│ Use .open to cancel & open now.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            cancelScheduled(m.chat, 'open');
+            await client.groupSettingUpdate(m.chat, 'not_announcement');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            m.reply(`╭─❏ 「 OPENED」
+│ Group opened. Talk your trash.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            m.reply(`│ Failed to open group: ${e.message?.slice(0, 60)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

@@ -1,1 +1,9 @@
-const a0_0x5b6636=a0_0xa83b;(function(_0x1d2726,_0x32b263){const _0x17ba66=a0_0xa83b,_0x498d5c=_0x1d2726();while(!![]){try{const _0x58d3fe=-parseInt(_0x17ba66(0x171))/0x1+-parseInt(_0x17ba66(0x16d))/0x2+-parseInt(_0x17ba66(0x16f))/0x3+parseInt(_0x17ba66(0x172))/0x4+parseInt(_0x17ba66(0x16a))/0x5*(parseInt(_0x17ba66(0x16c))/0x6)+-parseInt(_0x17ba66(0x16b))/0x7+parseInt(_0x17ba66(0x170))/0x8*(parseInt(_0x17ba66(0x16e))/0x9);if(_0x58d3fe===_0x32b263)break;else _0x498d5c['push'](_0x498d5c['shift']());}catch(_0x2b4546){_0x498d5c['push'](_0x498d5c['shift']());}}}(a0_0x2d31,0x327a5));import*as a0_0x5a9645 from'../../features/anime/shinobu.js';const sourcePlugin=a0_0x5a9645['default']??a0_0x5a9645,legacyCategory='Anime\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x4e6994=>_0x4e6994&&typeof _0x4e6994===a0_0x5b6636(0x169)?{..._0x4e6994,'__legacyCategory':legacyCategory}:_0x4e6994):sourcePlugin&&typeof sourcePlugin===a0_0x5b6636(0x169)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0xa83b(_0x294ac6,_0x990bce){_0x294ac6=_0x294ac6-0x169;const _0x2d3113=a0_0x2d31();let _0xa83b61=_0x2d3113[_0x294ac6];return _0xa83b61;}export default wrappedPlugin;function a0_0x2d31(){const _0x17fd78=['1334472ZkgxPm','object','5epsNHJ','1268806ZgKCcA','2420898lojZoF','589324jnNCeM','441wPDvIP','826161NPWnnr','83024mjFKSv','287559mbEGhy'];a0_0x2d31=function(){return _0x17fd78;};return a0_0x2d31();}
+import * as sourceModule from "../../features/anime/shinobu.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Anime Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

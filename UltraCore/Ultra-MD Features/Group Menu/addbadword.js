@@ -1,1 +1,8 @@
-var a0_0x31fd7b=a0_0x54a4;(function(_0x13e927,_0x28aa8f){var _0x1ecb61=a0_0x54a4,_0x9f54d2=_0x13e927();while(!![]){try{var _0x50e76e=parseInt(_0x1ecb61(0x188))/0x1+parseInt(_0x1ecb61(0x18a))/0x2*(parseInt(_0x1ecb61(0x192))/0x3)+-parseInt(_0x1ecb61(0x195))/0x4+parseInt(_0x1ecb61(0x18d))/0x5*(-parseInt(_0x1ecb61(0x196))/0x6)+-parseInt(_0x1ecb61(0x191))/0x7*(parseInt(_0x1ecb61(0x189))/0x8)+-parseInt(_0x1ecb61(0x18b))/0x9+-parseInt(_0x1ecb61(0x193))/0xa*(-parseInt(_0x1ecb61(0x18f))/0xb);if(_0x50e76e===_0x28aa8f)break;else _0x9f54d2['push'](_0x9f54d2['shift']());}catch(_0xb6dcae){_0x9f54d2['push'](_0x9f54d2['shift']());}}}(a0_0x31ba,0x2b163));import{badwordManage}from'./antibadword.js';function a0_0x54a4(_0x344ecb,_0x5dbf5c){_0x344ecb=_0x344ecb-0x188;var _0x31bade=a0_0x31ba();var _0x54a461=_0x31bade[_0x344ecb];return _0x54a461;}function a0_0x31ba(){var _0x2ab586=['56349iWlMXd','248560aCQwvs','Add\x20a\x20custom\x20bad\x20word\x20to\x20this\x20group.\x20Usage:\x20.addbadword\x20<word>','1181216ISdpKx','19788jUSYrR','128326LRbuHb','1641704QVcIAR','2mjPLnJ','555759UTIbPW','abw','535dVsejX','newbadword','418XKlQQG','addword','7xIkWuk'];a0_0x31ba=function(){return _0x2ab586;};return a0_0x31ba();}export default{'name':'addbadword','aliases':['flagword',a0_0x31fd7b(0x18c),a0_0x31fd7b(0x190),a0_0x31fd7b(0x18e)],'description':a0_0x31fd7b(0x194),'run':_0x59612b=>badwordManage(_0x59612b,'add')};
+import { badwordManage } from './antibadword.js';
+
+export default {
+    name: 'addbadword',
+    aliases: ['flagword', 'abw', 'addword', 'newbadword'],
+    description: 'Add a custom bad word to this group. Usage: .addbadword <word>',
+    run: (context) => badwordManage(context, 'add')
+};

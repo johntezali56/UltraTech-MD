@@ -1,1 +1,32 @@
-const a0_0x4805c7=a0_0x15c1;(function(_0x48c44c,_0x1db4e0){const _0x199b51=a0_0x15c1,_0x1a8783=_0x48c44c();while(!![]){try{const _0x244c4d=-parseInt(_0x199b51(0x1fb))/0x1*(parseInt(_0x199b51(0x1f8))/0x2)+-parseInt(_0x199b51(0x1e7))/0x3*(parseInt(_0x199b51(0x1ed))/0x4)+parseInt(_0x199b51(0x1f6))/0x5+-parseInt(_0x199b51(0x1ef))/0x6+-parseInt(_0x199b51(0x200))/0x7*(-parseInt(_0x199b51(0x1fa))/0x8)+parseInt(_0x199b51(0x1f0))/0x9+-parseInt(_0x199b51(0x1ee))/0xa*(parseInt(_0x199b51(0x1f3))/0xb);if(_0x244c4d===_0x1db4e0)break;else _0x1a8783['push'](_0x1a8783['shift']());}catch(_0x1a98ef){_0x1a8783['push'](_0x1a8783['shift']());}}}(a0_0x2edd,0xe15fe));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x15c1(_0x27351e,_0x10ab62){_0x27351e=_0x27351e-0x1e5;const _0x2edd6e=a0_0x2edd();let _0x15c1fd=_0x2edd6e[_0x27351e];return _0x15c1fd;}function a0_0x2edd(){const _0x2f2a6c=['sendMessage','8KFSIsC','\x0a│\x20UID:\x20','4687888uejJXL','388184MHgdzF','orderId','Verified!\x0a│\x20Email:\x20','amverif','reactKey','21oaZyLC','chat','Format:\x20.amverify\x20<email>\x20<verification\x20link>\x0a│\x20Example:\x20.amverify\x20user@example.com\x20https://alightcreative.com/signin?oobCode=xxxx','\x0a│\x20Status:\x20Successfully\x20verified','ALIGHT\x20MOTION','startsWith','split','57XTrbZm','Failed:\x20','╭─❏\x20「\x20','slice','catch','amverify','150508VBsZOO','10fDNPjj','2208324WtkDcO','6783768WzFplR','join','response','7120949MUsmJs','amverify\x20error:','message','8472430AlsTBB'];a0_0x2edd=function(){return _0x2f2a6c;};return a0_0x2edd();}import{verifyAmAccount}from'../../libraries/alightmotion.js';const box=(_0x36e323,_0xd7263a)=>a0_0x4805c7(0x1e9)+_0x36e323+'」\x0a│\x20'+_0xd7263a+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';export default{'name':a0_0x4805c7(0x1ec),'aliases':[a0_0x4805c7(0x1fe)],'description':'Verify\x20an\x20Alight\x20Motion\x20account\x20with\x20email\x20+\x20magic\x20link','run':async _0x4024d5=>{const _0x1db626=a0_0x4805c7,{client:_0x33b764,m:_0x358dba,text:_0x16c044}=_0x4024d5;await _0x33b764['sendMessage'](_0x358dba[_0x1db626(0x201)],{'react':{'text':'⌛','key':_0x358dba[_0x1db626(0x1ff)]}})[_0x1db626(0x1eb)](()=>{});const _0x571a59=(_0x16c044||'')['trim']()[_0x1db626(0x1e6)](/\s+/),_0x503bdb=_0x571a59[0x0],_0x33da61=_0x571a59[_0x1db626(0x1ea)](0x1)[_0x1db626(0x1f1)]('\x20');if(!_0x503bdb||!_0x33da61||!_0x503bdb['includes']('@')||!_0x33da61[_0x1db626(0x1e5)]('http'))return await _0x33b764[_0x1db626(0x1f7)](_0x358dba[_0x1db626(0x201)],{'react':{'text':'❌','key':_0x358dba[_0x1db626(0x1ff)]}})['catch'](()=>{}),sendInteractive(_0x33b764,_0x358dba,box(_0x1db626(0x204),_0x1db626(0x202)));try{const _0x42b4c5=await verifyAmAccount(_0x503bdb,_0x33da61);return await _0x33b764[_0x1db626(0x1f7)](_0x358dba['chat'],{'react':{'text':'✅','key':_0x358dba['reactKey']}})[_0x1db626(0x1eb)](()=>{}),sendInteractive(_0x33b764,_0x358dba,box('ALIGHT\x20MOTION',_0x1db626(0x1fd)+_0x503bdb+'\x0a│\x20Order\x20ID:\x20'+(_0x42b4c5?.[_0x1db626(0x1fc)]||'-')+_0x1db626(0x1f9)+(_0x42b4c5?.['uid']||'-')+_0x1db626(0x203)));}catch(_0x32b089){return console['error'](_0x1db626(0x1f4),_0x32b089),await _0x33b764['sendMessage'](_0x358dba['chat'],{'react':{'text':'❌','key':_0x358dba[_0x1db626(0x1ff)]}})['catch'](()=>{}),sendInteractive(_0x33b764,_0x358dba,box(_0x1db626(0x204),_0x1db626(0x1e8)+(_0x32b089[_0x1db626(0x1f2)]?.['data']?.['message']||_0x32b089[_0x1db626(0x1f5)]||_0x32b089)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { verifyAmAccount } from '../../libraries/alightmotion.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'amverify',
+  aliases: ['amverif'],
+  description: 'Verify an Alight Motion account with email + magic link',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    const parts = (text || '').trim().split(/\s+/);
+    const email = parts[0];
+    const link = parts.slice(1).join(' ');
+    if (!email || !link || !email.includes('@') || !link.startsWith('http')) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('ALIGHT MOTION', 'Format: .amverify <email> <verification link>\n│ Example: .amverify user@example.com https://alightcreative.com/signin?oobCode=xxxx'));
+    }
+
+    try {
+      const res = await verifyAmAccount(email, link);
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('ALIGHT MOTION', `Verified!\n│ Email: ${email}\n│ Order ID: ${res?.orderId || '-'}\n│ UID: ${res?.uid || '-'}\n│ Status: Successfully verified`));
+    } catch (e) {
+      console.error('amverify error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('ALIGHT MOTION', `Failed: ${e.response?.data?.message || e.message || e}`));
+    }
+  }
+};

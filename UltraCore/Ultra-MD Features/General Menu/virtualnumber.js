@@ -1,1 +1,150 @@
-const a0_0x50ab65=a0_0x596d;function a0_0x596d(_0x1c28eb,_0x575908){_0x1c28eb=_0x1c28eb-0xc9;const _0x1cc088=a0_0x1cc0();let _0x596d25=_0x1cc088[_0x1c28eb];return _0x596d25;}(function(_0x295e73,_0xd54c61){const _0xe8a5aa=a0_0x596d,_0x37a60e=_0x295e73();while(!![]){try{const _0x408495=parseInt(_0xe8a5aa(0xe7))/0x1*(parseInt(_0xe8a5aa(0xcd))/0x2)+parseInt(_0xe8a5aa(0xf6))/0x3*(parseInt(_0xe8a5aa(0xfa))/0x4)+parseInt(_0xe8a5aa(0x104))/0x5+-parseInt(_0xe8a5aa(0xdf))/0x6+-parseInt(_0xe8a5aa(0xfe))/0x7*(parseInt(_0xe8a5aa(0xd1))/0x8)+-parseInt(_0xe8a5aa(0xfc))/0x9*(-parseInt(_0xe8a5aa(0xda))/0xa)+parseInt(_0xe8a5aa(0xde))/0xb*(-parseInt(_0xe8a5aa(0xd8))/0xc);if(_0x408495===_0xd54c61)break;else _0x37a60e['push'](_0x37a60e['shift']());}catch(_0x2127da){_0x37a60e['push'](_0x37a60e['shift']());}}}(a0_0x1cc0,0x666be));import a0_0x478d6d from'axios';import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1cc0(){const _0x145c24=['◦\x20Number\x20:\x0a','🔄\x20Generate\x20New','random','◦\x20Country\x20:\x0a','relayMessage','key','No\x20numbers\x20available\x20from\x20API\x20right\x20now.\x20Try\x20again\x20later.','virtualnumber\x20otp\x20','status','otp','length','stringify','virtualnum','54bqJSKQ','user','🆕\x20New\x20Number','toLowerCase','103660FIoPRw','sendMessage','1386zlrZgY','https://api.synoxcloud.xyz','144340qwdjWz','message','get','Copy\x20Number','vnum','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3176515ZOshXd','gennumber','vtnum','gachano','◦\x20Total\x20OTP\x20:\x0a','💬\x20Check\x20OTP','data','*GACHA\x20VIRTUAL\x20NUMBER*\x20\x0a\x0a','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','setBody','catch','country','addButton','result','╭─❏\x20「\x20VIRTUAL\x20NUMBER\x20」\x0a│\x20','vnm','2mBGeJR','flag','join','send','224CLnYqc','chat','Failed\x20to\x20pick\x20a\x20number.\x20Try\x20again.','🔄\x20Re-check\x20OTP','Get\x20a\x20random\x20virtual\x20number\x20or\x20check\x20its\x20OTP','\x0a\x0a*OTP\x20List:*\x0a','number','5217084nmyjCt','Please\x20provide\x20a\x20number.\x0aExample:\x20.virtualnumber\x20otp\x20+6281234567890','12590RuPuNt','forEach','total','Error:\x20','11BvFzYF','3387750snowoU','reactKey','*OTP\x20CHECKER\x20RESULT*\x20📥\x0a\x0a','numbers','isArray','setThumbnail','virtualnumber','https://img2.pixhost.to/images/9055/745533062_rafaofficial.jpg','700601ZgKMWy','quick_reply'];a0_0x1cc0=function(){return _0x145c24;};return a0_0x1cc0();}import{ButtonV2}from'@whiskeysockets/baileys';const THUMB=a0_0x50ab65(0xe6),API_BASE=a0_0x50ab65(0xfd),fmt=_0x2c3547=>a0_0x50ab65(0xcb)+_0x2c3547+a0_0x50ab65(0x10c),sendGachaResult=async(_0x217b7c,_0x538585,_0x418b66,_0x4c866a,_0x1f72e3,_0x212921)=>{const _0x56883d=a0_0x50ab65,_0x4e1491=_0x56883d(0x10b)+('◦\x20Number\x20:\x0a'+_0x418b66+'\x0a\x0a')+(_0x56883d(0xec)+_0x4c866a+'\x20'+_0x1f72e3);try{const _0x4475d5=generateWAMessageFromContent(_0x538585[_0x56883d(0xd2)],{'interactiveMessage':{'body':{'text':_0x4e1491},'footer':{'text':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},'nativeFlowMessage':{'messageVersion':0x1,'buttons':[{'name':'cta_copy','buttonParamsJson':JSON['stringify']({'display_text':_0x56883d(0x101),'copy_code':_0x418b66})},{'name':'quick_reply','buttonParamsJson':JSON[_0x56883d(0xf4)]({'display_text':'🔄\x20Generate\x20New','id':_0x212921+'virtualnumber'})},{'name':_0x56883d(0xe8),'buttonParamsJson':JSON['stringify']({'display_text':'💬\x20Check\x20OTP','id':_0x212921+'virtualnumber\x20otp\x20'+_0x418b66})}]}}},{'userJid':_0x217b7c['user']?.['id']});await _0x217b7c[_0x56883d(0xed)](_0x538585[_0x56883d(0xd2)],_0x4475d5['message'],{'messageId':_0x4475d5[_0x56883d(0xee)]['id']});return;}catch{}const _0xc33cf0=new ButtonV2(_0x217b7c);_0xc33cf0[_0x56883d(0x10d)](_0x4e1491)['setFooter'](_0x56883d(0x103))[_0x56883d(0xe4)](THUMB)[_0x56883d(0xc9)](_0x56883d(0xea),_0x212921+_0x56883d(0xe5))[_0x56883d(0xc9)](_0x56883d(0x109),_0x212921+_0x56883d(0xf0)+_0x418b66),await _0xc33cf0['send'](_0x538585[_0x56883d(0xd2)],{'userJid':_0x217b7c['user']['id'],'quoted':_0x538585});},sendOtpResult=async(_0x3900e3,_0x34559e,_0x365b40,_0x10cc1d,_0x4e3c56)=>{const _0x562ec6=a0_0x50ab65;let _0x510166=_0x562ec6(0xe1)+(_0x562ec6(0xe9)+_0x365b40+'\x0a\x0a')+('◦\x20Status\x20:\x0a'+_0x10cc1d[_0x562ec6(0xff)]+'\x0a\x0a')+(_0x562ec6(0x108)+(_0x10cc1d[_0x562ec6(0xca)]?.[_0x562ec6(0xdc)]??0x0));_0x10cc1d[_0x562ec6(0xca)]?.['otps']?.['length']>0x0?(_0x510166+=_0x562ec6(0xd6),_0x10cc1d[_0x562ec6(0xca)]['otps'][_0x562ec6(0xdb)]((_0xb43760,_0x9caeac)=>{_0x510166+=_0x9caeac+0x1+'.\x20'+_0xb43760+'\x0a';})):_0x510166+='\x0a\x0a_No\x20new\x20OTPs\x20received\x20yet._';const _0x6b1ef2=new ButtonV2(_0x3900e3);_0x6b1ef2[_0x562ec6(0x10d)](_0x510166)['setFooter'](_0x562ec6(0x103))[_0x562ec6(0xe4)](THUMB)[_0x562ec6(0xc9)](_0x562ec6(0xd4),_0x4e3c56+'virtualnumber\x20otp\x20'+_0x365b40)[_0x562ec6(0xc9)](_0x562ec6(0xf8),_0x4e3c56+_0x562ec6(0xe5)),await _0x6b1ef2[_0x562ec6(0xd0)](_0x34559e[_0x562ec6(0xd2)],{'userJid':_0x3900e3[_0x562ec6(0xf7)]['id'],'quoted':_0x34559e});};export default{'name':a0_0x50ab65(0xe5),'aliases':[a0_0x50ab65(0x102),a0_0x50ab65(0x107),a0_0x50ab65(0x106),a0_0x50ab65(0xcc),a0_0x50ab65(0xf5),'genvirtual',a0_0x50ab65(0x105),'virtnum'],'description':a0_0x50ab65(0xd5),'run':async _0x163d0b=>{const _0x42e100=a0_0x50ab65,{client:_0xd5f5df,m:_0x34c120,args:_0x233566,prefix:_0xad9724}=_0x163d0b;await _0xd5f5df['sendMessage'](_0x34c120['chat'],{'react':{'text':'⌛','key':_0x34c120[_0x42e100(0xe0)]}});try{const _0x3cdcd7=(_0x233566[0x0]||'')[_0x42e100(0xf9)]();if(_0x3cdcd7===_0x42e100(0xf2)){const _0x8e802f=_0x233566['slice'](0x1)[_0x42e100(0xcf)]('\x20')['trim']();if(!_0x8e802f)return await _0xd5f5df['sendMessage'](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'❌','key':_0x34c120[_0x42e100(0xe0)]}})[_0x42e100(0x10e)](()=>{}),sendInteractive(_0xd5f5df,_0x34c120,fmt(_0x42e100(0xd9)));const _0x867bb0=await a0_0x478d6d['get'](API_BASE+'/tools/otp-checker?number='+encodeURIComponent(_0x8e802f)),_0x41c855=_0x867bb0[_0x42e100(0x10a)];if(!_0x41c855?.[_0x42e100(0xf1)])return await _0xd5f5df['sendMessage'](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'❌','key':_0x34c120[_0x42e100(0xe0)]}})[_0x42e100(0x10e)](()=>{}),sendInteractive(_0xd5f5df,_0x34c120,fmt('OTP\x20check\x20failed:\x20'+(_0x41c855?.['message']||'Unknown\x20error')));return await _0xd5f5df['sendMessage'](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'✅','key':_0x34c120[_0x42e100(0xe0)]}})[_0x42e100(0x10e)](()=>{}),sendOtpResult(_0xd5f5df,_0x34c120,_0x8e802f,_0x41c855,_0xad9724);}const _0x3fb49f=await a0_0x478d6d[_0x42e100(0x100)](API_BASE+'/tools/virtual-numbers'),_0x2d2c89=_0x3fb49f[_0x42e100(0x10a)]?.[_0x42e100(0xca)]?.[_0x42e100(0xe2)];if(!Array[_0x42e100(0xe3)](_0x2d2c89)||_0x2d2c89[_0x42e100(0xf3)]===0x0)return await _0xd5f5df[_0x42e100(0xfb)](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'❌','key':_0x34c120['reactKey']}})[_0x42e100(0x10e)](()=>{}),sendInteractive(_0xd5f5df,_0x34c120,fmt(_0x42e100(0xef)));const _0x39f2ee=_0x2d2c89[Math['floor'](Math[_0x42e100(0xeb)]()*_0x2d2c89[_0x42e100(0xf3)])],_0x3dbed4=_0x39f2ee?.[_0x42e100(0xd7)];if(!_0x3dbed4)return await _0xd5f5df[_0x42e100(0xfb)](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'❌','key':_0x34c120[_0x42e100(0xe0)]}})[_0x42e100(0x10e)](()=>{}),sendInteractive(_0xd5f5df,_0x34c120,fmt(_0x42e100(0xd3)));const _0x5f46a4=_0x39f2ee[_0x42e100(0x10f)]||'Unknown',_0x33a79a=_0x39f2ee[_0x42e100(0xce)]||'';return await _0xd5f5df[_0x42e100(0xfb)](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'✅','key':_0x34c120['reactKey']}})[_0x42e100(0x10e)](()=>{}),sendGachaResult(_0xd5f5df,_0x34c120,_0x3dbed4,_0x5f46a4,_0x33a79a,_0xad9724);}catch(_0x303e08){return await _0xd5f5df['sendMessage'](_0x34c120[_0x42e100(0xd2)],{'react':{'text':'❌','key':_0x34c120[_0x42e100(0xe0)]}})[_0x42e100(0x10e)](()=>{}),sendInteractive(_0xd5f5df,_0x34c120,fmt(_0x42e100(0xdd)+(_0x303e08?.[_0x42e100(0xff)]||_0x303e08)));}}};
+import axios from 'axios';
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+const THUMB = 'https://img2.pixhost.to/images/9055/745533062_rafaofficial.jpg';
+const API_BASE = 'https://api.synoxcloud.xyz';
+const fmt = (msg) => `╭─❏ 「 VIRTUAL NUMBER 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const sendGachaResult = async (client, m, nomor, negara, bendera, prefix) => {
+    const title =
+        `*GACHA VIRTUAL NUMBER* \n\n` +
+        `◦ Number :\n${nomor}\n\n` +
+        `◦ Country :\n${negara} ${bendera}`;
+
+    try {
+        const msg = generateWAMessageFromContent(
+            m.chat,
+            {
+                interactiveMessage: {
+                    body: { text: title },
+                    footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                    nativeFlowMessage: {
+                        messageVersion: 1,
+                        buttons: [
+                            {
+                                name: 'cta_copy',
+                                buttonParamsJson: JSON.stringify({
+                                    display_text: 'Copy Number',
+                                    copy_code: nomor
+                                })
+                            },
+                            {
+                                name: 'quick_reply',
+                                buttonParamsJson: JSON.stringify({
+                                    display_text: '🔄 Generate New',
+                                    id: `${prefix}virtualnumber`
+                                })
+                            },
+                            {
+                                name: 'quick_reply',
+                                buttonParamsJson: JSON.stringify({
+                                    display_text: '💬 Check OTP',
+                                    id: `${prefix}virtualnumber otp ${nomor}`
+                                })
+                            }
+                        ]
+                    }
+                }
+            },
+            { userJid: client.user?.id }
+        );
+        await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+        return;
+    } catch {}
+
+    const btnV2 = new ButtonV2(client);
+    btnV2.setBody(title)
+        .setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')
+        .setThumbnail(THUMB)
+        .addButton('🔄 Generate New', `${prefix}virtualnumber`)
+        .addButton('💬 Check OTP', `${prefix}virtualnumber otp ${nomor}`);
+
+    await btnV2.send(m.chat, { userJid: client.user.id, quoted: m });
+};
+
+const sendOtpResult = async (client, m, nomor, resData, prefix) => {
+    let title =
+        `*OTP CHECKER RESULT* 📥\n\n` +
+        `◦ Number :\n${nomor}\n\n` +
+        `◦ Status :\n${resData.message}\n\n` +
+        `◦ Total OTP :\n${resData.result?.total ?? 0}`;
+
+    if (resData.result?.otps?.length > 0) {
+        title += `\n\n*OTP List:*\n`;
+        resData.result.otps.forEach((otp, i) => {
+            title += `${i + 1}. ${otp}\n`;
+        });
+    } else {
+        title += `\n\n_No new OTPs received yet._`;
+    }
+
+    const btnV2 = new ButtonV2(client);
+    btnV2.setBody(title)
+        .setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')
+        .setThumbnail(THUMB)
+        .addButton('🔄 Re-check OTP', `${prefix}virtualnumber otp ${nomor}`)
+        .addButton('🆕 New Number', `${prefix}virtualnumber`);
+    
+    await btnV2.send(m.chat, { userJid: client.user.id, quoted: m });
+};
+
+export default {
+    name: 'virtualnumber',
+    aliases: ['vnum', 'gachano', 'vtnum', 'vnm', 'virtualnum', 'genvirtual', 'gennumber', 'virtnum'],
+    description: 'Get a random virtual number or check its OTP',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const sub = (args[0] || '').toLowerCase();
+
+            if (sub === 'otp') {
+                const nomor = args.slice(1).join(' ').trim();
+                if (!nomor) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt(`Please provide a number.\nExample: .virtualnumber otp +6281234567890`));
+                }
+
+                const res = await axios.get(`${API_BASE}/tools/otp-checker?number=${encodeURIComponent(nomor)}`);
+                const resData = res.data;
+
+                if (!resData?.status) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt(`OTP check failed: ${resData?.message || 'Unknown error'}`));
+                }
+
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                return sendOtpResult(client, m, nomor, resData, prefix);
+            }
+
+            const res = await axios.get(`${API_BASE}/tools/virtual-numbers`);
+            const allNumbers = res.data?.result?.numbers;
+
+            if (!Array.isArray(allNumbers) || allNumbers.length === 0) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('No numbers available from API right now. Try again later.'));
+            }
+
+            const selected = allNumbers[Math.floor(Math.random() * allNumbers.length)];
+            const nomor = selected?.number;
+
+            if (!nomor) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Failed to pick a number. Try again.'));
+            }
+
+            const negara = selected.country || 'Unknown';
+            const bendera = selected.flag || '';
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendGachaResult(client, m, nomor, negara, bendera, prefix);
+
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Error: ${e?.message || e}`));
+        }
+    }
+};

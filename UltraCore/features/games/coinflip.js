@@ -1,1 +1,17 @@
-const a0_0x5552eb=a0_0x3077;function a0_0x3077(_0x3c68b9,_0x34f9d7){_0x3c68b9=_0x3c68b9-0x67;const _0x5de50e=a0_0x5de5();let _0x307759=_0x5de50e[_0x3c68b9];return _0x307759;}(function(_0x5cf942,_0x4b35e0){const _0x2234c7=a0_0x3077,_0x1f5d49=_0x5cf942();while(!![]){try{const _0x128b8d=-parseInt(_0x2234c7(0x6c))/0x1+parseInt(_0x2234c7(0x6a))/0x2*(-parseInt(_0x2234c7(0x70))/0x3)+-parseInt(_0x2234c7(0x75))/0x4+parseInt(_0x2234c7(0x73))/0x5+-parseInt(_0x2234c7(0x67))/0x6*(parseInt(_0x2234c7(0x74))/0x7)+-parseInt(_0x2234c7(0x71))/0x8*(parseInt(_0x2234c7(0x6f))/0x9)+parseInt(_0x2234c7(0x6b))/0xa;if(_0x128b8d===_0x4b35e0)break;else _0x1f5d49['push'](_0x1f5d49['shift']());}catch(_0x5aa543){_0x1f5d49['push'](_0x1f5d49['shift']());}}}(a0_0x5de5,0x35f7c));function a0_0x5de5(){const _0x2f67d3=['14GzeOdR','1225444kMgFPb','coinflip','coin','Flip\x20a\x20coin','1121658skLKje','reactKey','🪙\x20Heads','13054aCQAtt','17162100wgesRW','389076ZKQMoQ','headstails','sendMessage','2059137IyXpXW','183lnZFnz','8RNmGar','chat','1005525EjbQRW'];a0_0x5de5=function(){return _0x2f67d3;};return a0_0x5de5();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x5552eb(0x76),'aliases':['flip',a0_0x5552eb(0x77),a0_0x5552eb(0x6d)],'description':a0_0x5552eb(0x78),'run':async _0x14df94=>{const _0x1dfa9a=a0_0x5552eb,{client:_0xb318af,m:_0x206002}=_0x14df94,_0x117ca7=Math['random']()<0.5?_0x1dfa9a(0x69):'🪙\x20Tails';return await _0xb318af[_0x1dfa9a(0x6e)](_0x206002[_0x1dfa9a(0x72)],{'react':{'text':'⌛','key':_0x206002[_0x1dfa9a(0x68)]}}),sendInteractive(_0xb318af,_0x206002,'╭─❏\x20「\x20Cᴏɪɴ\x20Fʟɪᴘ」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x0a│\x20'+_0x117ca7+'\x0a│\x0a│\x20There.\x20Decision\x20made.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'coinflip',
+    aliases: ['flip', 'coin', 'headstails'],
+    description: 'Flip a coin',
+    run: async (context) => {
+        const { client, m } = context;
+        const result = Math.random() < 0.5 ? '🪙 Heads' : '🪙 Tails';
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        return sendInteractive(client, m, `╭─❏ 「 Cᴏɪɴ Fʟɪᴘ」
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│
+│ ${result}\n│
+│ There. Decision made.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

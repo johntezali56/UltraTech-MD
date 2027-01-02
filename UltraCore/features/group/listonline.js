@@ -1,1 +1,96 @@
-function a0_0x352c(_0x2207e7,_0x35e0c1){_0x2207e7=_0x2207e7-0xbd;const _0xb4caa3=a0_0xb4ca();let _0x352c4b=_0xb4caa3[_0x2207e7];return _0x352c4b;}const a0_0x3a78cb=a0_0x352c;(function(_0x4d2617,_0x36f2a5){const _0x12c737=a0_0x352c,_0x1900d8=_0x4d2617();while(!![]){try{const _0x193873=-parseInt(_0x12c737(0xbd))/0x1*(-parseInt(_0x12c737(0xc3))/0x2)+parseInt(_0x12c737(0xdc))/0x3+-parseInt(_0x12c737(0xcc))/0x4*(-parseInt(_0x12c737(0xc5))/0x5)+parseInt(_0x12c737(0xd6))/0x6*(parseInt(_0x12c737(0xd5))/0x7)+-parseInt(_0x12c737(0xcd))/0x8+-parseInt(_0x12c737(0xce))/0x9*(-parseInt(_0x12c737(0xd8))/0xa)+-parseInt(_0x12c737(0xca))/0xb*(parseInt(_0x12c737(0xde))/0xc);if(_0x193873===_0x36f2a5)break;else _0x1900d8['push'](_0x1900d8['shift']());}catch(_0x51ab3c){_0x1900d8['push'](_0x1900d8['shift']());}}}(a0_0xb4ca,0xaac4d));import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'listonline','aliases':[a0_0x3a78cb(0xd0),'whosonline','onlinerusers','usersonline'],'description':a0_0x3a78cb(0xbf),'run':async _0x5bf424=>{const _0x3dac17=a0_0x3a78cb,{client:_0x9d0ce8,m:_0x4535e8,isGroup:_0x41ea57}=_0x5bf424;await _0x9d0ce8[_0x3dac17(0xd3)](_0x4535e8['chat'],{'react':{'text':'⌛','key':_0x4535e8[_0x3dac17(0xd4)]}});const _0x14f732=_0x41ea57||_0x4535e8['isGroup']||_0x4535e8[_0x3dac17(0xcb)]?.['endsWith'](_0x3dac17(0xc8));if(!_0x14f732)return sendInteractive(_0x9d0ce8,_0x4535e8,_0x3dac17(0xda));try{const _0x35e382=await _0x9d0ce8['groupMetadata'](_0x4535e8['chat']),_0x52797e=(_0x35e382['participants']||[])['slice'](0x0,0x19),_0xf1802=[];for(const _0x2c4dfa of _0x52797e){const _0x3460a2=_0x2c4dfa['id']||_0x2c4dfa['jid']||'';if(!_0x3460a2)continue;const _0x449f8c=_0x3460a2[_0x3dac17(0xc1)](_0x3dac17(0xd7)),_0x5f1044=_0x449f8c?_0x3460a2[_0x3dac17(0xc6)]('@')[0x0][_0x3dac17(0xc6)](':')[0x0]:'';let _0x51a85b='';if(!_0x449f8c)_0x51a85b=_0x3460a2[_0x3dac17(0xc6)]('@')[0x0][_0x3dac17(0xc6)](':')[0x0][_0x3dac17(0xc4)](/\D/g,'');else{const _0x3ecf48=globalThis['lidPhoneCache']?.[_0x3dac17(0xc0)](_0x5f1044);if(_0x3ecf48)_0x51a85b=String(_0x3ecf48)[_0x3dac17(0xc4)](/\D/g,'');else{if(globalThis[_0x3dac17(0xd1)]){const _0x2c5f72=globalThis['resolvePhoneFromLid'](_0x3460a2);_0x2c5f72&&!_0x2c5f72[_0x3dac17(0xc1)](_0x3dac17(0xd7))&&(_0x51a85b=_0x2c5f72['split']('@')[0x0][_0x3dac17(0xc4)](/\D/g,''));}}}_0xf1802['push']({'originalJid':_0x3460a2,'phoneJid':_0x51a85b?_0x51a85b+_0x3dac17(0xe0):'','lidJid':_0x5f1044?_0x5f1044+'@lid':'','phone':_0x51a85b,'lidNum':_0x5f1044});}for(const {originalJid:_0x401b75,phoneJid:_0x451e4f,lidJid:_0x304c25}of _0xf1802){try{await _0x9d0ce8[_0x3dac17(0xcf)](_0x401b75);}catch{}if(_0x451e4f&&_0x451e4f!==_0x401b75)try{await _0x9d0ce8['presenceSubscribe'](_0x451e4f);}catch{}if(_0x304c25&&_0x304c25!==_0x401b75)try{await _0x9d0ce8['presenceSubscribe'](_0x304c25);}catch{}}await new Promise(_0x1f9d4f=>setTimeout(_0x1f9d4f,0x1b58));const _0x113941=global['_ultratechPresenceMap']||new Map(),_0x5885c3=[];for(const {originalJid:_0x209e47,phoneJid:_0x13083d,lidJid:_0x41329e,phone:_0x106cb5,lidNum:_0x5a4c0f}of _0xf1802){const _0x125548=_0x113941['get'](_0x209e47)||_0x113941[_0x3dac17(0xc0)](_0x13083d)||_0x113941['get'](_0x41329e)||(_0x106cb5?_0x113941['get'](_0x106cb5):null)||(_0x5a4c0f?_0x113941[_0x3dac17(0xc0)](_0x5a4c0f):null);if(_0x125548&&(_0x125548[_0x3dac17(0xdf)]===_0x3dac17(0xc2)||_0x125548[_0x3dac17(0xdf)]==='composing'||_0x125548[_0x3dac17(0xdf)]===_0x3dac17(0xd9))&&Date[_0x3dac17(0xc7)]()-(_0x125548['timestamp']||0x0)<0x1d4c0){const _0x2521d9=_0x13083d&&!_0x13083d['endsWith']('@lid')?_0x13083d:_0x209e47;_0x5885c3['push'](_0x2521d9);}}await _0x9d0ce8[_0x3dac17(0xd3)](_0x4535e8[_0x3dac17(0xcb)],{'react':{'text':'✅','key':_0x4535e8[_0x3dac17(0xd4)]}});const _0x575d97=_0x5885c3['length']>0x0?_0x5885c3['map']((_0x19f52d,_0xd71aa8)=>_0x3dac17(0xd2)+(_0xd71aa8+0x1)+_0x3dac17(0xbe)+_0x19f52d['split']('@')[0x0])[_0x3dac17(0xdb)]('\x0a'):'│\x20Nobody\x20seems\x20online\x20right\x20now.\x0a│\x20WhatsApp\x20only\x20reports\x20presence\x20for\x20subscribed\x20contacts.';return _0x9d0ce8[_0x3dac17(0xd3)](_0x4535e8[_0x3dac17(0xcb)],{'text':'╭─❏\x20「\x20Oɴʟɪɴᴇ\x20Mᴇᴍʙᴇʀs」\x0a│\x0a'+_0x575d97+_0x3dac17(0xdd),'mentions':_0x5885c3});}catch{return await _0x9d0ce8[_0x3dac17(0xd3)](_0x4535e8[_0x3dac17(0xcb)],{'react':{'text':'❌','key':_0x4535e8[_0x3dac17(0xd4)]}}),sendInteractive(_0x9d0ce8,_0x4535e8,_0x3dac17(0xc9));}}};function a0_0xb4ca(){const _0x4a045f=['20oxcqWI','recording','╭─❏\x20「\x20Oɴʟɪɴᴇ\x20Lɪsᴛ」\x0a│\x0a│\x20This\x20only\x20works\x20in\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','1172832jVIPtw','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','12VtSdvT','lastKnownPresence','@s.whatsapp.net','1MkVGop',']\x20@','List\x20group\x20members\x20who\x20are\x20currently\x20online','get','endsWith','available','605714XwBzBc','replace','3204885FjnvYB','split','now','@g.us','╭─❏\x20「\x20Oɴʟɪɴᴇ\x20Lɪsᴛ」\x0a│\x0a│\x20Couldn\x27t\x20fetch\x20online\x20members.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','15988489zcqqNf','chat','8jxjKfT','8978360iscKVS','993519NsqYxS','presenceSubscribe','onlinelist','resolvePhoneFromLid','│\x20[','sendMessage','reactKey','154CfLFrO','294198tcTTmi','@lid'];a0_0xb4ca=function(){return _0x4a045f;};return a0_0xb4ca();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'listonline',
+    aliases: ['onlinelist', 'whosonline', 'onlinerusers', 'usersonline'],
+    description: 'List group members who are currently online',
+    run: async (context) => {
+        const { client, m, isGroup } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const _isGroup = isGroup || m.isGroup || m.chat?.endsWith('@g.us');
+        if (!_isGroup) {
+            return sendInteractive(client, m, `╭─❏ 「 Oɴʟɪɴᴇ Lɪsᴛ」\n│\n│ This only works in groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            const meta = await client.groupMetadata(m.chat);
+            const participants = (meta.participants || []).slice(0, 25);
+
+            const memberMap = [];
+            for (const p of participants) {
+                const rawJid = p.id || p.jid || '';
+                if (!rawJid) continue;
+
+                const isLid = rawJid.endsWith('@lid');
+                const lidNum = isLid ? rawJid.split('@')[0].split(':')[0] : '';
+                let phone = '';
+
+                if (!isLid) {
+                    phone = rawJid.split('@')[0].split(':')[0].replace(/\D/g, '');
+                } else {
+                    const cached = globalThis.lidPhoneCache?.get(lidNum);
+                    if (cached) {
+                        phone = String(cached).replace(/\D/g, '');
+                    } else if (globalThis.resolvePhoneFromLid) {
+                        const resolved = globalThis.resolvePhoneFromLid(rawJid);
+                        if (resolved && !resolved.endsWith('@lid')) {
+                            phone = resolved.split('@')[0].replace(/\D/g, '');
+                        }
+                    }
+                }
+
+                memberMap.push({
+                    originalJid: rawJid,
+                    phoneJid: phone ? phone + '@s.whatsapp.net' : '',
+                    lidJid: lidNum ? lidNum + '@lid' : '',
+                    phone,
+                    lidNum
+                });
+            }
+
+            for (const { originalJid, phoneJid, lidJid } of memberMap) {
+                try { await client.presenceSubscribe(originalJid); } catch {}
+                if (phoneJid && phoneJid !== originalJid) {
+                    try { await client.presenceSubscribe(phoneJid); } catch {}
+                }
+                if (lidJid && lidJid !== originalJid) {
+                    try { await client.presenceSubscribe(lidJid); } catch {}
+                }
+            }
+
+            await new Promise(r => setTimeout(r, 7000));
+
+            const presenceMap = global._ultratechPresenceMap || new Map();
+            const onlineList = [];
+
+            for (const { originalJid, phoneJid, lidJid, phone, lidNum } of memberMap) {
+                const data =
+                    presenceMap.get(originalJid) ||
+                    presenceMap.get(phoneJid) ||
+                    presenceMap.get(lidJid) ||
+                    (phone ? presenceMap.get(phone) : null) ||
+                    (lidNum ? presenceMap.get(lidNum) : null);
+
+                if (
+                    data &&
+                    (data.lastKnownPresence === 'available' || data.lastKnownPresence === 'composing' || data.lastKnownPresence === 'recording') &&
+                    (Date.now() - (data.timestamp || 0)) < 120000
+                ) {
+                    const displayJid = (phoneJid && !phoneJid.endsWith('@lid')) ? phoneJid : originalJid;
+                    onlineList.push(displayJid);
+                }
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            const body = onlineList.length > 0
+                ? onlineList.map((j, i) => `│ [${i + 1}] @${j.split('@')[0]}`).join('\n')
+                : '│ Nobody seems online right now.\n│ WhatsApp only reports presence for subscribed contacts.';
+            return client.sendMessage(m.chat, {
+                text: `╭─❏ 「 Oɴʟɪɴᴇ Mᴇᴍʙᴇʀs」\n│\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                mentions: onlineList
+            });
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Oɴʟɪɴᴇ Lɪsᴛ」\n│\n│ Couldn't fetch online members.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

@@ -1,1 +1,81 @@
-const a0_0x51dc42=a0_0x337d;(function(_0x488437,_0x115922){const _0x53f59c=a0_0x337d,_0x1d286d=_0x488437();while(!![]){try{const _0x459504=-parseInt(_0x53f59c(0xe3))/0x1+parseInt(_0x53f59c(0xe7))/0x2*(-parseInt(_0x53f59c(0xf9))/0x3)+-parseInt(_0x53f59c(0xfd))/0x4*(-parseInt(_0x53f59c(0x104))/0x5)+-parseInt(_0x53f59c(0xe4))/0x6*(parseInt(_0x53f59c(0xfa))/0x7)+parseInt(_0x53f59c(0xef))/0x8+parseInt(_0x53f59c(0x105))/0x9+-parseInt(_0x53f59c(0xe8))/0xa;if(_0x459504===_0x115922)break;else _0x1d286d['push'](_0x1d286d['shift']());}catch(_0x1a283c){_0x1d286d['push'](_0x1d286d['shift']());}}}(a0_0x2cf4,0xae5b9));import a0_0x503ff7 from'node-fetch';import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x40e78d,_0x17e9ca)=>'╭─❏\x20「\x20'+_0x40e78d+'」\x0a'+_0x17e9ca+a0_0x51dc42(0xf5);function a0_0x2cf4(){const _0x4c748e=['reactKey','plainLyrics','8888872Hjblbi','LYRICS','artist','isArray','artistName','slice','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','message','sendMessage','273WywrAw','11445ZYgZzD','│\x20Can\x27t\x20get\x20lyrics\x20for\x20\x22','find','4pzwsic','lyrics','json','https://lrclib.net/api/search?q=','\x20-\x20','Unknown','chat','2126165WUWSWW','64881YxbLnK','\x0a│\x20\x0a','85520sstSmG','666zInOUK','Unknown\x20Artist','cta_copy','1592gSXjcE','4899410CDDDHP','plain_lyrics','key','name','LYRICS\x20ERROR'];a0_0x2cf4=function(){return _0x4c748e;};return a0_0x2cf4();}function a0_0x337d(_0x15ac12,_0x49443b){_0x15ac12=_0x15ac12-0xe3;const _0x2cf419=a0_0x2cf4();let _0x337d72=_0x2cf419[_0x15ac12];return _0x337d72;}export default async _0x535bd7=>{const _0x5b933d=a0_0x51dc42,{client:_0x591a42,m:_0x491d1a,text:_0x9dfdd3}=_0x535bd7;await _0x591a42[_0x5b933d(0xf8)](_0x491d1a[_0x5b933d(0x103)],{'react':{'text':'⌛','key':_0x491d1a[_0x5b933d(0xed)]}});if(!_0x9dfdd3)return sendInteractive(_0x591a42,_0x491d1a,box('LYRICS','│\x20Tell\x20me\x20a\x20song\x20name!\x0a│\x20Example:\x20.lyrics\x20Alone\x20ft\x20ava\x20max'));try{let _0x355aaf=_0x5b933d(0x102),_0x45fc31=_0x5b933d(0xe5),_0x5be61f='';try{const _0x2da073=await a0_0x503ff7('https://api.nexray.eu.cc/search/lyrics?q='+encodeURIComponent(_0x9dfdd3),{'timeout':0x7530}),_0x4517e4=await _0x2da073['json'](),_0x2fb90e=_0x4517e4?.['result'];_0x4517e4?.['status']&&_0x2fb90e?.['lyrics']?.[_0x5b933d(0xe9)]&&(_0x355aaf=_0x2fb90e['title']||_0x2fb90e[_0x5b933d(0xfe)]['track_name']||_0x5b933d(0x102),_0x45fc31=_0x2fb90e[_0x5b933d(0xf1)]||_0x2fb90e[_0x5b933d(0xfe)]['artist_name']||_0x5b933d(0xe5),_0x5be61f=_0x2fb90e[_0x5b933d(0xfe)][_0x5b933d(0xe9)]);}catch{}if(!_0x5be61f){const _0x26c47a=await a0_0x503ff7(_0x5b933d(0x100)+encodeURIComponent(_0x9dfdd3),{'timeout':0x7530}),_0x4b6e02=await _0x26c47a[_0x5b933d(0xff)](),_0x305ea1=Array[_0x5b933d(0xf2)](_0x4b6e02)?_0x4b6e02[_0x5b933d(0xfc)](_0x57666c=>_0x57666c['plainLyrics']):null;_0x305ea1&&(_0x355aaf=_0x305ea1['trackName']||_0x305ea1[_0x5b933d(0xeb)]||_0x5b933d(0x102),_0x45fc31=_0x305ea1[_0x5b933d(0xf3)]||_0x5b933d(0xe5),_0x5be61f=_0x305ea1[_0x5b933d(0xee)]);}if(!_0x5be61f)return await _0x591a42[_0x5b933d(0xf8)](_0x491d1a[_0x5b933d(0x103)],{'react':{'text':'❌','key':_0x491d1a['reactKey']}})[_0x5b933d(0xf6)](()=>{}),sendInteractive(_0x591a42,_0x491d1a,box('LYRICS','│\x20No\x20lyrics\x20found\x20for\x20\x22'+_0x9dfdd3+'\x22.'));const _0x313bbe=box(_0x5b933d(0xf0),'│\x20'+_0x355aaf+_0x5b933d(0x101)+_0x45fc31+_0x5b933d(0x106)+_0x5be61f),_0x379120=(_0x355aaf+'\x20-\x20'+_0x45fc31+'\x0a\x0a'+_0x5be61f)[_0x5b933d(0xf4)](0x0,0x1000);try{const _0x14dd0e=generateWAMessageFromContent(_0x491d1a['chat'],{'interactiveMessage':{'body':{'text':_0x313bbe},'footer':{'text':''},'nativeFlowMessage':{'buttons':[{'name':_0x5b933d(0xe6),'buttonParamsJson':JSON['stringify']({'display_text':'📋\x20Copy\x20Lyrics','copy_code':_0x379120})}]}}});await _0x591a42['relayMessage'](_0x491d1a[_0x5b933d(0x103)],_0x14dd0e[_0x5b933d(0xf7)],{'messageId':_0x14dd0e[_0x5b933d(0xea)]['id']}),await _0x591a42[_0x5b933d(0xf8)](_0x491d1a[_0x5b933d(0x103)],{'react':{'text':'✅','key':_0x491d1a[_0x5b933d(0xed)]}})[_0x5b933d(0xf6)](()=>{});}catch{await _0x591a42['sendMessage'](_0x491d1a[_0x5b933d(0x103)],{'react':{'text':'✅','key':_0x491d1a[_0x5b933d(0xed)]}}),await _0x591a42[_0x5b933d(0xf8)](_0x491d1a['chat'],{'text':_0x313bbe});}}catch(_0x431b39){await _0x591a42[_0x5b933d(0xf8)](_0x491d1a[_0x5b933d(0x103)],{'react':{'text':'❌','key':_0x491d1a[_0x5b933d(0xed)]}})[_0x5b933d(0xf6)](()=>{}),await sendInteractive(_0x591a42,_0x491d1a,box(_0x5b933d(0xec),_0x5b933d(0xfb)+_0x9dfdd3+'\x22.'));}};
+import fetch from 'node-fetch';
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default async (context) => {
+  const { client, m, text } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+  if (!text) {
+    return sendInteractive(client, m, box('LYRICS', '│ Tell me a song name!\n│ Example: .lyrics Alone ft ava max'));
+  }
+
+  try {
+    let songTitle = 'Unknown';
+    let artistName = 'Unknown Artist';
+    let cleanLyrics = '';
+
+    try {
+      const res = await fetch(`https://api.nexray.eu.cc/search/lyrics?q=${encodeURIComponent(text)}`, { timeout: 30000 });
+      const data = await res.json();
+      const r = data?.result;
+      if (data?.status && r?.lyrics?.plain_lyrics) {
+        songTitle = r.title || r.lyrics.track_name || 'Unknown';
+        artistName = r.artist || r.lyrics.artist_name || 'Unknown Artist';
+        cleanLyrics = r.lyrics.plain_lyrics;
+      }
+    } catch {}
+
+    if (!cleanLyrics) {
+      const res = await fetch(`https://lrclib.net/api/search?q=${encodeURIComponent(text)}`, { timeout: 30000 });
+      const list = await res.json();
+      const song = Array.isArray(list) ? list.find(s => s.plainLyrics) : null;
+      if (song) {
+        songTitle = song.trackName || song.name || 'Unknown';
+        artistName = song.artistName || 'Unknown Artist';
+        cleanLyrics = song.plainLyrics;
+      }
+    }
+
+    if (!cleanLyrics) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('LYRICS', `│ No lyrics found for "${text}".`));
+    }
+
+    const bodyText = box('LYRICS', `│ ${songTitle} - ${artistName}\n│ \n${cleanLyrics}`);
+    const copyCode = `${songTitle} - ${artistName}\n\n${cleanLyrics}`.slice(0, 4096);
+
+    try {
+      const msg = generateWAMessageFromContent(
+        m.chat,
+        {
+          interactiveMessage: {
+            body: { text: bodyText },
+            footer: { text: '' },
+            nativeFlowMessage: {
+              buttons: [
+                {
+                  name: 'cta_copy',
+                  buttonParamsJson: JSON.stringify({
+                    display_text: '📋 Copy Lyrics',
+                    copy_code: copyCode
+                  })
+                }
+              ]
+            }
+          }
+        }
+      );
+      await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    } catch {
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+      await client.sendMessage(m.chat, { text: bodyText });
+    }
+  } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    await sendInteractive(client, m, box('LYRICS ERROR', `│ Can't get lyrics for "${text}".`));
+  }
+};

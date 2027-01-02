@@ -1,1 +1,45 @@
-const a0_0x57ee84=a0_0x8d33;function a0_0x8d33(_0x1c47f5,_0x55bb87){_0x1c47f5=_0x1c47f5-0x8c;const _0x46bdde=a0_0x46bd();let _0x8d3330=_0x46bdde[_0x1c47f5];return _0x8d3330;}function a0_0x46bd(){const _0x1be4d7=['error','9420896NTqYmm','2621320NhPEDz','204436BtXOqe','7124142xViZoB','Deletes\x20the\x20replied-to\x20or\x20quoted\x20message,\x20you\x20lazy\x20fuck','322169tabmKs','delete','endsWith','reactKey','chat','10JtOdqe','sender','del\x20command\x20error:','fromMe','2227214EMGKVo','7cbitQZ','sendMessage','9RYlBzO','key','split','quoted','participant','4UVwrjD','catch','1079307PYIRlP'];a0_0x46bd=function(){return _0x1be4d7;};return a0_0x46bd();}(function(_0x6c78b7,_0x4fc460){const _0x1257b1=a0_0x8d33,_0x43f20f=_0x6c78b7();while(!![]){try{const _0x2d59cd=parseInt(_0x1257b1(0x93))/0x1*(parseInt(_0x1257b1(0xa4))/0x2)+-parseInt(_0x1257b1(0x9f))/0x3*(parseInt(_0x1257b1(0x90))/0x4)+parseInt(_0x1257b1(0x8f))/0x5+-parseInt(_0x1257b1(0x91))/0x6+-parseInt(_0x1257b1(0x9d))/0x7*(-parseInt(_0x1257b1(0x8e))/0x8)+parseInt(_0x1257b1(0x8c))/0x9+-parseInt(_0x1257b1(0x98))/0xa*(parseInt(_0x1257b1(0x9c))/0xb);if(_0x2d59cd===_0x4fc460)break;else _0x43f20f['push'](_0x43f20f['shift']());}catch(_0x441862){_0x43f20f['push'](_0x43f20f['shift']());}}}(a0_0x46bd,0xe1563));export default{'name':'del','aliases':[a0_0x57ee84(0x94),'d'],'description':a0_0x57ee84(0x92),'run':async _0x1fa9c1=>{const _0x3e4215=a0_0x57ee84,{client:_0x3fc2ef,m:_0x33a10a,botname:_0xc20e14}=_0x1fa9c1;await _0x3fc2ef[_0x3e4215(0x9e)](_0x33a10a[_0x3e4215(0x97)],{'react':{'text':'⌛','key':_0x33a10a[_0x3e4215(0x96)]}});try{if(!_0x33a10a||!_0x33a10a['key'])return;if(!_0x33a10a['quoted'])return;const _0x32fc49=_0x33a10a[_0x3e4215(0x97)]?.[_0x3e4215(0x95)]('@g.us'),_0x156b88=_0x33a10a[_0x3e4215(0x99)][_0x3e4215(0xa1)]('@')[0x0],_0x3aa74f={'remoteJid':_0x33a10a['chat'],'fromMe':_0x33a10a['quoted']['fromMe']||![],'id':_0x33a10a['quoted']['id'],'participant':_0x33a10a[_0x3e4215(0xa2)][_0x3e4215(0x9b)]?undefined:_0x33a10a[_0x3e4215(0xa2)]['sender']};await _0x3fc2ef[_0x3e4215(0x9e)](_0x33a10a['chat'],{'delete':_0x3aa74f});if(_0x33a10a[_0x3e4215(0xa0)]&&_0x33a10a[_0x3e4215(0xa0)]['id']){const _0x447a5a={'remoteJid':_0x33a10a[_0x3e4215(0x97)],'fromMe':_0x33a10a['key']['fromMe']||![],'id':_0x33a10a[_0x3e4215(0xa0)]['id'],..._0x32fc49&&(_0x33a10a[_0x3e4215(0xa3)]||_0x33a10a[_0x3e4215(0x99)])?{'participant':_0x33a10a[_0x3e4215(0xa3)]||_0x33a10a['sender']}:{}};await _0x3fc2ef['sendMessage'](_0x33a10a[_0x3e4215(0x97)],{'delete':_0x447a5a})['catch'](()=>{});}}catch(_0x47d334){await _0x3fc2ef[_0x3e4215(0x9e)](_0x33a10a[_0x3e4215(0x97)],{'react':{'text':'❌','key':_0x33a10a[_0x3e4215(0x96)]}})[_0x3e4215(0xa5)](()=>{}),console[_0x3e4215(0x8d)](_0x3e4215(0x9a),_0x47d334);}}};
+export default {
+  name: 'del',
+  aliases: ['delete', 'd'],
+  description: 'Deletes the replied-to or quoted message, you lazy fuck',
+  run: async (context) => {
+    const { client, m, botname } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+      if (!m || !m.key) {
+        return;
+      }
+
+      if (!m.quoted) {
+        return;
+      }
+
+      const isGroup = m.chat?.endsWith('@g.us');
+      const userNumber = m.sender.split('@')[0];
+      
+      const deleteKey = {
+        remoteJid: m.chat,
+        fromMe: m.quoted.fromMe || false,
+        id: m.quoted.id,
+        participant: m.quoted.fromMe ? undefined : m.quoted.sender
+      };
+
+      await client.sendMessage(m.chat, { delete: deleteKey });
+
+      if (m.key && m.key.id) {
+        const selfDeleteKey = {
+          remoteJid: m.chat,
+          fromMe: m.key.fromMe || false,
+          id: m.key.id,
+          ...(isGroup && (m.participant || m.sender) ? { participant: m.participant || m.sender } : {})
+        };
+        await client.sendMessage(m.chat, { delete: selfDeleteKey }).catch(() => {});
+      }
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error(`del command error:`, error);
+    }
+  }
+};

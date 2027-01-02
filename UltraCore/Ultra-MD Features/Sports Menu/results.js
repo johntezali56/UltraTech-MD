@@ -1,1 +1,37 @@
-const a0_0x3aee55=a0_0x23cf;(function(_0x40fc92,_0x19482a){const _0x5842d4=a0_0x23cf,_0x43d4db=_0x40fc92();while(!![]){try{const _0x5cac3d=-parseInt(_0x5842d4(0x91))/0x1+parseInt(_0x5842d4(0x85))/0x2*(parseInt(_0x5842d4(0x83))/0x3)+parseInt(_0x5842d4(0x80))/0x4*(-parseInt(_0x5842d4(0x90))/0x5)+parseInt(_0x5842d4(0x7f))/0x6*(-parseInt(_0x5842d4(0x9a))/0x7)+-parseInt(_0x5842d4(0x98))/0x8*(parseInt(_0x5842d4(0x9b))/0x9)+parseInt(_0x5842d4(0x95))/0xa*(parseInt(_0x5842d4(0x81))/0xb)+parseInt(_0x5842d4(0x87))/0xc;if(_0x5cac3d===_0x19482a)break;else _0x43d4db['push'](_0x43d4db['shift']());}catch(_0x2f095b){_0x43d4db['push'](_0x43d4db['shift']());}}}(a0_0x116f,0x1ed36));function a0_0x116f(){const _0x486286=['sendMessage','reactKey','\x0a│\x20Example:\x20.results\x20laliga\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','trim','chat','╭─❏\x20「\x20RESULTS」\x0a','5SQZMVE','138809bJGQLC','length','message','result','7950zITeHl','Recent\x20results\x20for\x20a\x20league','name','72KmPfHP','╭─❏\x20「\x20RESULTS」\x0a│\x20Results\x20are\x20unreachable\x20right\x20now.\x0a│\x20Try\x20again\x20in\x20a\x20bit.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1759156RqxmVj','159237fsynEG','6MIDaJa','354580gYCdTs','440RiFsVG','╭─❏\x20「\x20RESULTS」\x0a│\x20Unknown\x20league.\x20Try\x20one\x20of\x20these:\x0a│\x20','9WHhVKE','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','22522wJYWVM','catch','8384136KEixiX','error','forEach'];a0_0x116f=function(){return _0x486286;};return a0_0x116f();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveLeague,leagueHelp,getResults,formatMatch}from'../../libraries/sportsApi.js';function a0_0x23cf(_0x424cc6,_0xcc33aa){_0x424cc6=_0x424cc6-0x7f;const _0x116fca=a0_0x116f();let _0x23cfe7=_0x116fca[_0x424cc6];return _0x23cfe7;}export default{'name':'results','aliases':[a0_0x3aee55(0x94),'lastresults'],'description':a0_0x3aee55(0x96),'run':async _0x14e968=>{const _0x4da6aa=a0_0x3aee55,{client:_0x2fb835,m:_0x13fc9c,text:_0x5ea0e0}=_0x14e968;await _0x2fb835[_0x4da6aa(0x8a)](_0x13fc9c[_0x4da6aa(0x8e)],{'react':{'text':'⌛','key':_0x13fc9c[_0x4da6aa(0x8b)]}});try{const _0x5eb073=resolveLeague((_0x5ea0e0||'')[_0x4da6aa(0x8d)]());if(!_0x5eb073)return await _0x2fb835['sendMessage'](_0x13fc9c[_0x4da6aa(0x8e)],{'react':{'text':'❌','key':_0x13fc9c['reactKey']}})[_0x4da6aa(0x86)](()=>{}),sendInteractive(_0x2fb835,_0x13fc9c,_0x4da6aa(0x82)+leagueHelp()+_0x4da6aa(0x8c));const _0x2ccde3=await getResults(_0x5eb073);await _0x2fb835[_0x4da6aa(0x8a)](_0x13fc9c[_0x4da6aa(0x8e)],{'react':{'text':'✅','key':_0x13fc9c[_0x4da6aa(0x8b)]}})['catch'](()=>{});if(!_0x2ccde3[_0x4da6aa(0x92)])return sendInteractive(_0x2fb835,_0x13fc9c,'╭─❏\x20「\x20RESULTS」\x0a│\x20No\x20recent\x20'+_0x5eb073[_0x4da6aa(0x97)]+'\x20results\x20found.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');let _0x575491='│\x20'+_0x5eb073[_0x4da6aa(0x97)]+'\x0a│\x20\x0a';return _0x2ccde3['slice'](0x0,0xc)[_0x4da6aa(0x89)](_0x371e2a=>{_0x575491+='│\x20'+formatMatch(_0x371e2a)+'\x0a';}),sendInteractive(_0x2fb835,_0x13fc9c,_0x4da6aa(0x8f)+_0x575491+_0x4da6aa(0x84));}catch(_0x191b7c){return console[_0x4da6aa(0x88)]('Results\x20error:',_0x191b7c[_0x4da6aa(0x93)]),await _0x2fb835[_0x4da6aa(0x8a)](_0x13fc9c[_0x4da6aa(0x8e)],{'react':{'text':'❌','key':_0x13fc9c['reactKey']}})[_0x4da6aa(0x86)](()=>{}),sendInteractive(_0x2fb835,_0x13fc9c,_0x4da6aa(0x99));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveLeague, leagueHelp, getResults, formatMatch } from '../../libraries/sportsApi.js';
+
+export default {
+    name: 'results',
+    aliases: ['result', 'lastresults'],
+    description: 'Recent results for a league',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            const league = resolveLeague((text || '').trim());
+            if (!league) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 RESULTS」
+│ Unknown league. Try one of these:\n│ ${leagueHelp()}\n│ Example: .results laliga\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const matches = await getResults(league);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            if (!matches.length) {
+                return sendInteractive(client, m, `╭─❏ 「 RESULTS」
+│ No recent ${league.name} results found.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            let body = `│ ${league.name}\n│ \n`;
+            matches.slice(0, 12).forEach(mt => { body += `│ ${formatMatch(mt)}\n`; });
+            return sendInteractive(client, m, `╭─❏ 「 RESULTS」
+${body}╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (err) {
+            console.error('Results error:', err.message);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 RESULTS」
+│ Results are unreachable right now.\n│ Try again in a bit.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

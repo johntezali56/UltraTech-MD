@@ -1,1 +1,58 @@
-function a0_0x157d(_0x14cc64,_0x50ffd5){_0x14cc64=_0x14cc64-0x134;const _0x556fc7=a0_0x556f();let _0x157db5=_0x556fc7[_0x14cc64];return _0x157db5;}(function(_0x5755a2,_0x2651b6){const _0x5d2135=a0_0x157d,_0xf27d1a=_0x5755a2();while(!![]){try{const _0x2596bd=-parseInt(_0x5d2135(0x157))/0x1+parseInt(_0x5d2135(0x153))/0x2*(-parseInt(_0x5d2135(0x13b))/0x3)+-parseInt(_0x5d2135(0x156))/0x4*(parseInt(_0x5d2135(0x158))/0x5)+parseInt(_0x5d2135(0x146))/0x6*(parseInt(_0x5d2135(0x134))/0x7)+parseInt(_0x5d2135(0x140))/0x8+parseInt(_0x5d2135(0x142))/0x9+-parseInt(_0x5d2135(0x152))/0xa*(-parseInt(_0x5d2135(0x155))/0xb);if(_0x2596bd===_0x2651b6)break;else _0xf27d1a['push'](_0xf27d1a['shift']());}catch(_0xbfddb6){_0xf27d1a['push'](_0xf27d1a['shift']());}}}(a0_0x556f,0x8df33));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getSettings,updateSetting}from'../../database/config.js';import a0_0x2f6e03 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x556f(){const _0x2307b5=['Autobio\x20is\x20already\x20','start','stop','activate','Bot\x27s\x20flexing\x20status\x20updates\x20every\x2010\x20seconds,\x20bow\x20down!','chat','activated','150eOasKZ','12QxYoYA','Autobio\x20','949289eJURed','58440BhirFs','783698BanLVO','345DJYTYn','join','catch','29918pWNmvX','enable','╭─❏\x20「\x20','╭─❏\x20「\x20AUTOBIO」\x0a│\x20Status:\x20','ON\x20✅','Shit\x20broke,\x20couldn\x27t\x20mess\x20with\x20autobio.\x20Database\x20or\x20something\x27s\x20fucked.\x20Try\x20later.','false','168933JZuSej','autobio','reactKey','AUTOBIO','\x20activated!\x20','2583368CZfnqi','autobio\x20on\x20|\x20','5996475sYBHqw','\x0a│\x20\x0a│\x20📌\x20Usage:\x20','off','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','600gZxzUt','has','enabled','sendMessage','toUpperCase'];a0_0x556f=function(){return _0x2307b5;};return a0_0x556f();}export default async _0x3d6c42=>{await a0_0x2f6e03(_0x3d6c42,async()=>{const _0x3f786f=a0_0x157d,{client:_0x5e07fe,m:_0x1c1d53,args:_0x39d5ee,prefix:_0x4d0f0e}=_0x3d6c42;await _0x5e07fe[_0x3f786f(0x149)](_0x1c1d53[_0x3f786f(0x150)],{'react':{'text':'⌛','key':_0x1c1d53[_0x3f786f(0x13d)]}});const _0x56f63c=(_0x5ef8f8,_0x1ab2bc)=>{const _0x538b08=_0x3f786f;return _0x538b08(0x136)+_0x5ef8f8+'」\x0a│\x20'+_0x1ab2bc+_0x538b08(0x145);};try{const _0x19c9cd=await getSettings(),_0x5c865c=_0x39d5ee[_0x3f786f(0x159)]('\x20')['toLowerCase'](),_0x3f3105=new Set(['on',_0x3f786f(0x135),_0x3f786f(0x148),_0x3f786f(0x14e),_0x3f786f(0x151),'true','1','yes',_0x3f786f(0x14c)]),_0x1e12bd=new Set([_0x3f786f(0x144),'disable','disabled','deactivate','deactivated',_0x3f786f(0x13a),'0','no',_0x3f786f(0x14d)]);if(_0x3f3105['has'](_0x5c865c)||_0x1e12bd[_0x3f786f(0x147)](_0x5c865c)){const _0x454eba=_0x3f3105['has'](_0x5c865c);if(_0x19c9cd[_0x3f786f(0x13c)]===_0x454eba)return await _0x5e07fe[_0x3f786f(0x149)](_0x1c1d53[_0x3f786f(0x150)],{'react':{'text':'❌','key':_0x1c1d53[_0x3f786f(0x13d)]}})[_0x3f786f(0x15a)](()=>{}),await _0x5e07fe[_0x3f786f(0x149)](_0x1c1d53[_0x3f786f(0x150)],{'text':_0x56f63c(_0x3f786f(0x13e),_0x3f786f(0x14b)+_0x5c865c['toUpperCase']()+'.\x0a│\x20\x0a│\x20📌\x20Usage:\x20'+_0x4d0f0e+_0x3f786f(0x141)+_0x4d0f0e+'autobio\x20off')},{'ad':!![]});return await updateSetting(_0x3f786f(0x13c),_0x454eba),await _0x5e07fe[_0x3f786f(0x149)](_0x1c1d53['chat'],{'react':{'text':'✅','key':_0x1c1d53[_0x3f786f(0x13d)]}}),await _0x5e07fe[_0x3f786f(0x149)](_0x1c1d53['chat'],{'text':_0x56f63c('AUTOBIO',_0x3f786f(0x154)+_0x5c865c[_0x3f786f(0x14a)]()+_0x3f786f(0x13f)+(_0x454eba?_0x3f786f(0x14f):'No\x20more\x20status\x20flexing,\x20you\x27re\x20not\x20worth\x20it.')+_0x3f786f(0x143)+_0x4d0f0e+_0x3f786f(0x141)+_0x4d0f0e+'autobio\x20off')},{'ad':!![]});}await _0x5e07fe[_0x3f786f(0x149)](_0x1c1d53[_0x3f786f(0x150)],{'react':{'text':'📋','key':_0x1c1d53[_0x3f786f(0x13d)]}}),await sendInteractive(_0x5e07fe,_0x1c1d53,_0x3f786f(0x137)+(_0x19c9cd[_0x3f786f(0x13c)]?_0x3f786f(0x138):'OFF\x20❌')+'\x0a│\x20\x0a│\x20Options:\x0a│\x20'+_0x4d0f0e+'autobio\x20on\x0a│\x20'+_0x4d0f0e+'autobio\x20off\x0a╰───────────────');}catch(_0x2dadfb){await _0x5e07fe['sendMessage'](_0x1c1d53[_0x3f786f(0x150)],{'react':{'text':'❌','key':_0x1c1d53[_0x3f786f(0x13d)]}})[_0x3f786f(0x15a)](()=>{}),await _0x5e07fe['sendMessage'](_0x1c1d53[_0x3f786f(0x150)],{'text':_0x56f63c(_0x3f786f(0x13e),_0x3f786f(0x139))},{'ad':!![]});}});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const formatStylishReply = (title, message) => {
+      return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    try {
+      const settings = await getSettings();
+
+      const value = args.join(" ").toLowerCase();
+
+      const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+          const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+        if (_ON.has(value) || _OFF.has(value)) {
+        const action = _ON.has(value);
+        if (settings.autobio === action) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+          return await client.sendMessage(
+            m.chat,
+            { text: formatStylishReply("AUTOBIO", `Autobio is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}autobio on | ${prefix}autobio off`) },
+            { ad: true }
+          );
+        }
+
+        await updateSetting('autobio', action);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return await client.sendMessage(
+          m.chat,
+          { text: formatStylishReply("AUTOBIO", `Autobio ${value.toUpperCase()} activated! ${action ? 'Bot\'s flexing status updates every 10 seconds, bow down!' : 'No more status flexing, you\'re not worth it.'}\n│ \n│ 📌 Usage: ${prefix}autobio on | ${prefix}autobio off`) },
+          { ad: true }
+        );
+      }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 AUTOBIO」
+│ Status: ${settings.autobio ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}autobio on\n│ ${prefix}autobio off\n╰───────────────`);
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await client.sendMessage(
+        m.chat,
+        { text: formatStylishReply("AUTOBIO", "Shit broke, couldn't mess with autobio. Database or something's fucked. Try later.") },
+        { ad: true }
+      );
+    }
+  });
+};

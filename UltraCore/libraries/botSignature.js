@@ -1,1 +1,51 @@
-const a0_0x448347=a0_0x26ad;(function(_0x4c164b,_0x426e2f){const _0x2a310f=a0_0x26ad,_0x5aa9a4=_0x4c164b();while(!![]){try{const _0x164df3=parseInt(_0x2a310f(0x110))/0x1*(parseInt(_0x2a310f(0xff))/0x2)+-parseInt(_0x2a310f(0x105))/0x3+-parseInt(_0x2a310f(0x106))/0x4*(-parseInt(_0x2a310f(0x108))/0x5)+parseInt(_0x2a310f(0xfd))/0x6*(parseInt(_0x2a310f(0x10a))/0x7)+-parseInt(_0x2a310f(0x100))/0x8+-parseInt(_0x2a310f(0x10d))/0x9*(parseInt(_0x2a310f(0x102))/0xa)+-parseInt(_0x2a310f(0x107))/0xb*(-parseInt(_0x2a310f(0x103))/0xc);if(_0x164df3===_0x426e2f)break;else _0x5aa9a4['push'](_0x5aa9a4['shift']());}catch(_0x325990){_0x5aa9a4['push'](_0x5aa9a4['shift']());}}}(a0_0x13ca,0xd1a03));function a0_0x13ca(){const _0x526892=['3EB0','90wvYxVy','@bot','endsWith','2lpKKeX','test','startsWith','some','codePointAt','13494KkdvJK','length','1499966ZdChFy','11753888gNVbGZ','BAE5','707220Wtmitl','60JkDDCf','replace','4002936FFVxGa','3389584CTXQkb','2063633xmYCrv','5mNpxTn','split','3374cJucLR','trim'];a0_0x13ca=function(){return _0x526892;};return a0_0x13ca();}const _num=_0x3775d2=>(_0x3775d2||'')[a0_0x448347(0x109)]('@')[0x0][a0_0x448347(0x109)](':')[0x0][a0_0x448347(0x104)](/\D/g,''),OFFICIAL_ID_RE=/^[A-F0-9]{32}$/i;export function getDeviceId(_0x259dd1){const _0x356767=a0_0x448347,_0x21ae5c=(_0x259dd1||'')[_0x356767(0x109)]('@')[0x0];if(_0x21ae5c['includes'](':'))return parseInt(_0x21ae5c[_0x356767(0x109)](':')[0x1]||'0',0xa);return 0x0;}export function isBaileysStyleId(_0x4d2869){const _0x468d49=a0_0x448347,_0x4f65c6=_0x4d2869||'';if(!_0x4f65c6)return![];if(OFFICIAL_ID_RE[_0x468d49(0x111)](_0x4f65c6))return![];return(_0x4f65c6['startsWith'](_0x468d49(0x10c))||_0x4f65c6[_0x468d49(0x112)](_0x468d49(0x101)))&&_0x4f65c6['length']<=0x18;}function a0_0x26ad(_0xde8ac7,_0x40da5c){_0xde8ac7=_0xde8ac7-0xfd;const _0x13cab3=a0_0x13ca();let _0x26ade6=_0x13cab3[_0xde8ac7];return _0x26ade6;}export function isLidSenderOversized(_0x53e299){const _0x45af69=a0_0x448347,_0x3ee0ca=_num(_0x53e299||'');return _0x3ee0ca[_0x45af69(0xfe)]>0xd||(_0x53e299||'')[_0x45af69(0x10f)](_0x45af69(0x10e));}const STYLED_RANGES=[[0x1d400,0x1d7ff],[0xff00,0xffef],[0x2460,0x24ff],[0x1f100,0x1f1ff],[0x300,0x36f]];export function isStyledFontHeavy(_0x370207){const _0x491ca8=a0_0x448347,_0x337b31=(_0x370207||'')[_0x491ca8(0x10b)]();if(_0x337b31[_0x491ca8(0xfe)]<0xc)return![];let _0xa6c9b0=0x0;for(const _0x58670d of _0x337b31){const _0x438ff2=_0x58670d[_0x491ca8(0x114)](0x0);if(STYLED_RANGES[_0x491ca8(0x113)](([_0x411b66,_0x365aa7])=>_0x438ff2>=_0x411b66&&_0x438ff2<=_0x365aa7))_0xa6c9b0++;}return _0xa6c9b0/_0x337b31[_0x491ca8(0xfe)]>0.3;}export function computeBotScore({id:_0x42defb,rawKeyJid:_0x2cbcd2,resolvedSender:_0x3efdae,text:_0x2c4a84,isBurst:_0x78924e}){const _0x185a70={'baileysId':isBaileysStyleId(_0x42defb),'lidOversized':isLidSenderOversized(_0x3efdae),'styledFont':isStyledFontHeavy(_0x2c4a84),'burst':!!_0x78924e},_0x9c45ac=Object['values'](_0x185a70)['filter'](Boolean)['length'];return{'score':_0x9c45ac,'signals':_0x185a70};}
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const OFFICIAL_ID_RE = /^[A-F0-9]{32}$/i;
+
+export function getDeviceId(rawJid) {
+    const part = (rawJid || '').split('@')[0];
+    if (part.includes(':')) return parseInt(part.split(':')[1] || '0', 10);
+    return 0;
+}
+
+export function isBaileysStyleId(id) {
+    const msgId = id || '';
+    if (!msgId) return false;
+    if (OFFICIAL_ID_RE.test(msgId)) return false;
+    return (msgId.startsWith('3EB0') || msgId.startsWith('BAE5')) && msgId.length <= 24;
+}
+
+export function isLidSenderOversized(resolvedSender) {
+    const resolvedNum = _num(resolvedSender || '');
+    return resolvedNum.length > 13 || (resolvedSender || '').endsWith('@bot');
+}
+
+const STYLED_RANGES = [
+    [0x1D400, 0x1D7FF],
+    [0xFF00, 0xFFEF],
+    [0x2460, 0x24FF],
+    [0x1F100, 0x1F1FF],
+    [0x0300, 0x036F]
+];
+
+export function isStyledFontHeavy(text) {
+    const str = (text || '').trim();
+    if (str.length < 12) return false;
+    let styled = 0;
+    for (const ch of str) {
+        const cp = ch.codePointAt(0);
+        if (STYLED_RANGES.some(([lo, hi]) => cp >= lo && cp <= hi)) styled++;
+    }
+    return (styled / str.length) > 0.3;
+}
+
+export function computeBotScore({ id, rawKeyJid, resolvedSender, text, isBurst }) {
+    const signals = {
+        baileysId: isBaileysStyleId(id),
+        lidOversized: isLidSenderOversized(resolvedSender),
+        styledFont: isStyledFontHeavy(text),
+        burst: !!isBurst
+    };
+    const score = Object.values(signals).filter(Boolean).length;
+    return { score, signals };
+}

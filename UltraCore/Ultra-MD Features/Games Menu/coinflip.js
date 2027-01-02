@@ -1,1 +1,17 @@
-const a0_0x7d78ba=a0_0x43a6;function a0_0x43a6(_0x53383f,_0x335624){_0x53383f=_0x53383f-0x11d;const _0x203723=a0_0x2037();let _0x43a613=_0x203723[_0x53383f];return _0x43a613;}(function(_0x333de8,_0x53ba51){const _0x4fc2a0=a0_0x43a6,_0x2febaa=_0x333de8();while(!![]){try{const _0x4736ed=parseInt(_0x4fc2a0(0x126))/0x1*(-parseInt(_0x4fc2a0(0x11f))/0x2)+parseInt(_0x4fc2a0(0x129))/0x3*(-parseInt(_0x4fc2a0(0x128))/0x4)+parseInt(_0x4fc2a0(0x130))/0x5*(-parseInt(_0x4fc2a0(0x12f))/0x6)+parseInt(_0x4fc2a0(0x121))/0x7*(-parseInt(_0x4fc2a0(0x123))/0x8)+parseInt(_0x4fc2a0(0x120))/0x9+parseInt(_0x4fc2a0(0x132))/0xa+parseInt(_0x4fc2a0(0x125))/0xb*(parseInt(_0x4fc2a0(0x11d))/0xc);if(_0x4736ed===_0x53ba51)break;else _0x2febaa['push'](_0x2febaa['shift']());}catch(_0x453308){_0x2febaa['push'](_0x2febaa['shift']());}}}(a0_0x2037,0x21c04));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2037(){const _0x1d1163=['691586BwlwGF','flip','16lUGYaT','chat','32131oRYgDG','60948PsAnhI','sendMessage','556zVVcwb','2973hFsaEK','\x0a│\x0a│\x20There.\x20Decision\x20made.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20Cᴏɪɴ\x20Fʟɪᴘ」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x0a│\x20','coinflip','Flip\x20a\x20coin','headstails','6NlBSrI','324635PnemDj','reactKey','1863870zvWIIV','1620EGWPIw','random','4LZmMPg','717210cPawJy'];a0_0x2037=function(){return _0x1d1163;};return a0_0x2037();}export default{'name':a0_0x7d78ba(0x12c),'aliases':[a0_0x7d78ba(0x122),'coin',a0_0x7d78ba(0x12e)],'description':a0_0x7d78ba(0x12d),'run':async _0x107728=>{const _0x5b1a13=a0_0x7d78ba,{client:_0x11029c,m:_0x624138}=_0x107728,_0x3b569e=Math[_0x5b1a13(0x11e)]()<0.5?'🪙\x20Heads':'🪙\x20Tails';return await _0x11029c[_0x5b1a13(0x127)](_0x624138[_0x5b1a13(0x124)],{'react':{'text':'⌛','key':_0x624138[_0x5b1a13(0x131)]}}),sendInteractive(_0x11029c,_0x624138,_0x5b1a13(0x12b)+_0x3b569e+_0x5b1a13(0x12a));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'coinflip',
+    aliases: ['flip', 'coin', 'headstails'],
+    description: 'Flip a coin',
+    run: async (context) => {
+        const { client, m } = context;
+        const result = Math.random() < 0.5 ? '🪙 Heads' : '🪙 Tails';
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        return sendInteractive(client, m, `╭─❏ 「 Cᴏɪɴ Fʟɪᴘ」
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│
+│ ${result}\n│
+│ There. Decision made.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

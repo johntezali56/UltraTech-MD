@@ -1,1 +1,9 @@
-const a0_0x4a3020=a0_0xb2c9;function a0_0xb2c9(_0x327ddf,_0x40b041){_0x327ddf=_0x327ddf-0xf3;const _0x4b82cd=a0_0x4b82();let _0xb2c9ab=_0x4b82cd[_0x327ddf];return _0xb2c9ab;}(function(_0x4922aa,_0x23a411){const _0x590671=a0_0xb2c9,_0x119f7a=_0x4922aa();while(!![]){try{const _0x336a3e=parseInt(_0x590671(0xfc))/0x1+-parseInt(_0x590671(0xfd))/0x2+parseInt(_0x590671(0xf5))/0x3+parseInt(_0x590671(0xf9))/0x4+parseInt(_0x590671(0xf7))/0x5+parseInt(_0x590671(0xf4))/0x6+-parseInt(_0x590671(0xf8))/0x7;if(_0x336a3e===_0x23a411)break;else _0x119f7a['push'](_0x119f7a['shift']());}catch(_0x14d0b9){_0x119f7a['push'](_0x119f7a['shift']());}}}(a0_0x4b82,0x3a9bc));import*as a0_0x4bb547 from'../../../features/owner/getvar.js';const sourcePlugin=a0_0x4bb547[a0_0x4a3020(0xfa)]??a0_0x4bb547,legacyCategory=a0_0x4a3020(0xfb),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x4a3020(0xf3)](_0x4df92f=>_0x4df92f&&typeof _0x4df92f==='object'?{..._0x4df92f,'__legacyCategory':legacyCategory}:_0x4df92f):sourcePlugin&&typeof sourcePlugin===a0_0x4a3020(0xf6)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x4b82(){const _0x8b8caa=['774932PfPztH','map','2036352lllbud','135354QXNqNt','object','644830XlNUBh','3173051TcgQcm','940824twdFjV','default','Owner\x20Menu','332137mrEgjY'];a0_0x4b82=function(){return _0x8b8caa;};return a0_0x4b82();}
+import * as sourceModule from "../../../features/owner/getvar.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

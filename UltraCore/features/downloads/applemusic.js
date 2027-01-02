@@ -1,1 +1,27 @@
-(function(_0x2a5e29,_0xcda2ed){const _0x2e3bec=a0_0x1504,_0xb7471=_0x2a5e29();while(!![]){try{const _0x49560d=-parseInt(_0x2e3bec(0x1c4))/0x1*(-parseInt(_0x2e3bec(0x1c9))/0x2)+parseInt(_0x2e3bec(0x1cd))/0x3*(parseInt(_0x2e3bec(0x1c8))/0x4)+parseInt(_0x2e3bec(0x1cf))/0x5+-parseInt(_0x2e3bec(0x1b8))/0x6*(parseInt(_0x2e3bec(0x1bc))/0x7)+parseInt(_0x2e3bec(0x1ba))/0x8+parseInt(_0x2e3bec(0x1bd))/0x9+-parseInt(_0x2e3bec(0x1c3))/0xa;if(_0x49560d===_0xcda2ed)break;else _0xb7471['push'](_0xb7471['shift']());}catch(_0x1f6e54){_0xb7471['push'](_0xb7471['shift']());}}}(a0_0x42e7,0x52543));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1504(_0x1c0636,_0x29ce43){_0x1c0636=_0x1c0636-0x1b8;const _0x42e7f9=a0_0x42e7();let _0x150453=_0x42e7f9[_0x1c0636];return _0x150453;}function a0_0x42e7(){const _0x327bf9=['message','chat','╭─❏\x20「\x20APPLE\x20MUSIC」\x0a│\x20','45376jnsDLu','1552pgclIx','audio','trim','applemusic\x20https://music.apple.com/us/song/...','66OfxnNO','.mp3','2386930KXdEVW','188070ZXYMxq','Failed:\x20','487008POgWak','reactKey','147WtomFi','2337768hWZORO','error','sendMessage','name','That\x27s\x20not\x20an\x20Apple\x20Music\x20link.','catch','6729180WxtkEF','800NiOlkO'];a0_0x42e7=function(){return _0x327bf9;};return a0_0x42e7();}import{resolveNexrayDownload,mediaBuffer}from'../../libraries/downloaderChain.js';export default async _0x151a67=>{const _0x1ea432=a0_0x1504,{client:_0x430ee8,m:_0x8c857c,text:_0x4a0ba5,prefix:_0x48390e}=_0x151a67;await _0x430ee8[_0x1ea432(0x1bf)](_0x8c857c['chat'],{'react':{'text':'⌛','key':_0x8c857c[_0x1ea432(0x1bb)]}})[_0x1ea432(0x1c2)](()=>{});const _0x24db22=_0x59840f=>_0x1ea432(0x1c7)+_0x59840f+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x4a0ba5)return await _0x430ee8[_0x1ea432(0x1bf)](_0x8c857c[_0x1ea432(0x1c6)],{'react':{'text':'❌','key':_0x8c857c[_0x1ea432(0x1bb)]}})['catch'](()=>{}),sendInteractive(_0x430ee8,_0x8c857c,_0x24db22('Example:\x20'+_0x48390e+_0x1ea432(0x1cc)));if(!_0x4a0ba5['includes']('music.apple.com'))return await _0x430ee8['sendMessage'](_0x8c857c['chat'],{'react':{'text':'❌','key':_0x8c857c[_0x1ea432(0x1bb)]}})[_0x1ea432(0x1c2)](()=>{}),sendInteractive(_0x430ee8,_0x8c857c,_0x24db22(_0x1ea432(0x1c1)));try{const _0x3f882e=await resolveNexrayDownload('/downloader/applemusic',_0x4a0ba5[_0x1ea432(0x1cb)](),{'prefer':_0x1ea432(0x1ca),'timeout':0x15f90}),_0x5e165d=await mediaBuffer(_0x3f882e),_0x166b23=_0x3f882e['raw']?.[_0x1ea432(0x1c0)]||_0x3f882e['title']||'Apple\x20Music';await _0x430ee8['sendMessage'](_0x8c857c[_0x1ea432(0x1c6)],{'audio':_0x5e165d,'mimetype':'audio/mpeg','ptt':![],'fileName':_0x166b23['slice'](0x0,0x3c)+_0x1ea432(0x1ce)}),await _0x430ee8[_0x1ea432(0x1bf)](_0x8c857c[_0x1ea432(0x1c6)],{'react':{'text':'✅','key':_0x8c857c['reactKey']}})[_0x1ea432(0x1c2)](()=>{});}catch(_0x21aee6){console[_0x1ea432(0x1be)]('applemusic\x20error:',_0x21aee6),await _0x430ee8[_0x1ea432(0x1bf)](_0x8c857c[_0x1ea432(0x1c6)],{'react':{'text':'❌','key':_0x8c857c[_0x1ea432(0x1bb)]}})[_0x1ea432(0x1c2)](()=>{}),sendInteractive(_0x430ee8,_0x8c857c,_0x24db22(_0x1ea432(0x1b9)+_0x21aee6[_0x1ea432(0x1c5)]));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveNexrayDownload, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 APPLE MUSIC」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}applemusic https://music.apple.com/us/song/...`));
+  }
+  if (!text.includes('music.apple.com')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not an Apple Music link."));
+  }
+  try {
+    const media = await resolveNexrayDownload('/downloader/applemusic', text.trim(), { prefer: 'audio', timeout: 90000 });
+    const buf = await mediaBuffer(media);
+    const title = media.raw?.name || media.title || 'Apple Music';
+    await client.sendMessage(m.chat, { audio: buf, mimetype: 'audio/mpeg', ptt: false, fileName: `${title.slice(0, 60)}.mp3` });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('applemusic error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

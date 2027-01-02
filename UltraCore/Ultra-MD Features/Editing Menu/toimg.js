@@ -1,1 +1,88 @@
-const a0_0x27989a=a0_0x233d;(function(_0x2721af,_0x20dee5){const _0x11a509=a0_0x233d,_0x507dbe=_0x2721af();while(!![]){try{const _0x50cce0=-parseInt(_0x11a509(0xaf))/0x1*(-parseInt(_0x11a509(0xa2))/0x2)+parseInt(_0x11a509(0xa0))/0x3*(-parseInt(_0x11a509(0xa5))/0x4)+parseInt(_0x11a509(0xcb))/0x5*(parseInt(_0x11a509(0xc1))/0x6)+-parseInt(_0x11a509(0xbc))/0x7+-parseInt(_0x11a509(0xbf))/0x8*(-parseInt(_0x11a509(0xb4))/0x9)+-parseInt(_0x11a509(0xc7))/0xa+parseInt(_0x11a509(0xc3))/0xb;if(_0x50cce0===_0x20dee5)break;else _0x507dbe['push'](_0x507dbe['shift']());}catch(_0x5122d7){_0x507dbe['push'](_0x507dbe['shift']());}}}(a0_0xdbfb,0xa724e));function a0_0x233d(_0x5a134e,_0xd6b931){_0x5a134e=_0x5a134e-0x9e;const _0xdbfbd5=a0_0xdbfb();let _0x233dd2=_0xdbfbd5[_0x5a134e];return _0x233dd2;}import a0_0x3e9adf from'fs';import{exec}from'child_process';import a0_0x47045e from'path';import{tmpdir}from'os';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0xdbfb(){const _0x4d174a=['test','The\x20conversion\x20failed.\x20Please\x20try\x20again.','11022507ciqmCQ','ffmpeg\x20-i\x20','Took\x20too\x20long.\x20Your\x20sticker\x20is\x20probably\x20as\x20bloated\x20as\x20your\x20ego.','reactKey','readFileSync','.webp','toimage','\x0a│\x20Error:\x20','5796315IPceOh','╭─❏\x20「\x20PNG\x20FILE」\x0a│\x20PNG\x20version.\x20Slightly\x20less\x20terrible.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20FAILED」\x0a│\x20','8dcDSnQ','╭─❏\x20「\x20TO\x20IMAGE」\x0a│\x20Your\x20sticker\x20is\x20now\x20an\x20image.\x0a│\x20A\x20miraculous\x20achievement.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','6602982gMnQOQ','ToImg\x20error:','7513770VMpUIf','timeout','stickertoimg','message','12629050GKJiLQ','Network\x20error.\x20Is\x20your\x20router\x20powered\x20by\x20hopes\x20and\x20dreams?','unlinkSync','sendMessage','5gcYIxL','join','sticker_','3qLuUuX','mimetype','658936tVdqMX','quoted','toimg','4884488uFKoQi','error','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','now','Converts\x20stickers\x20to\x20images','.png','writeFileSync','╭─❏\x20「\x20TO\x20IMAGE」\x0a│\x20That\x20is\x20not\x20a\x20sticker.\x20Do\x20you\x20need\x0a│\x20glasses?\x20That\x20is\x20clearly\x20not\x20a\x20.webp\x20file.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','Network\x20Error','3ZYwWnR','includes','╭─❏\x20「\x20TO\x20IMAGE」\x0a│\x20Quote\x20a\x20sticker\x20to\x20use\x20this\x20command.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0xdbfb=function(){return _0x4d174a;};return a0_0xdbfb();}export default{'name':a0_0x27989a(0xa4),'aliases':[a0_0x27989a(0xba),a0_0x27989a(0xc5)],'description':a0_0x27989a(0xa9),'run':async _0xdf66e=>{const _0x4de32e=a0_0x27989a,{client:_0xd7054d,m:_0x2ef0fd}=_0xdf66e;let _0x3fec69=null,_0x300898=null;try{await _0xd7054d[_0x4de32e(0xca)](_0x2ef0fd['chat'],{'react':{'text':'⌛','key':_0x2ef0fd['reactKey']}});if(!_0x2ef0fd[_0x4de32e(0xa3)])return await _0xd7054d[_0x4de32e(0xca)](_0x2ef0fd[_0x4de32e(0xad)],{'react':{'text':'❌','key':_0x2ef0fd[_0x4de32e(0xb7)]}})['catch'](()=>{}),sendInteractive(_0xd7054d,_0x2ef0fd,_0x4de32e(0xb1));const _0x510bb6=_0x2ef0fd['quoted'][_0x4de32e(0xa1)]||'';if(!/webp/[_0x4de32e(0xb2)](_0x510bb6))return sendInteractive(_0xd7054d,_0x2ef0fd,_0x4de32e(0xac));_0x3fec69=await _0x2ef0fd['quoted']['download']();if(!_0x3fec69)return await _0xd7054d['sendMessage'](_0x2ef0fd[_0x4de32e(0xad)],{'react':{'text':'❌','key':_0x2ef0fd[_0x4de32e(0xb7)]}})['catch'](()=>{}),sendInteractive(_0xd7054d,_0x2ef0fd,'╭─❏\x20「\x20FAILED」\x0a│\x20Failed\x20to\x20download\x20the\x20sticker.\x0a│\x20Your\x20phone\x20is\x20probably\x20as\x20useless\x0a│\x20as\x20you\x20are.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x3320b4=a0_0x47045e[_0x4de32e(0x9e)](tmpdir(),_0x4de32e(0x9f)+Date[_0x4de32e(0xa8)]()+_0x4de32e(0xb9));_0x300898=a0_0x47045e['join'](tmpdir(),_0x4de32e(0x9f)+Date['now']()+_0x4de32e(0xaa)),a0_0x3e9adf[_0x4de32e(0xab)](_0x3320b4,_0x3fec69),await new Promise((_0x9ab716,_0x244976)=>{const _0x37d622=_0x4de32e;exec(_0x37d622(0xb5)+_0x3320b4+'\x20'+_0x300898,_0x298f73=>{if(_0x298f73)_0x244976(_0x298f73);else _0x9ab716();});});const _0x3f101c=a0_0x3e9adf[_0x4de32e(0xb8)](_0x300898);await _0xd7054d[_0x4de32e(0xca)](_0x2ef0fd['chat'],{'react':{'text':'✅','key':_0x2ef0fd['reactKey']}}),await _0xd7054d[_0x4de32e(0xca)](_0x2ef0fd['chat'],{'image':_0x3f101c,'caption':_0x4de32e(0xc0)}),await _0xd7054d[_0x4de32e(0xca)](_0x2ef0fd['chat'],{'document':_0x3f101c,'mimetype':'image/png','fileName':_0x4de32e(0x9f)+Date['now']()+_0x4de32e(0xaa),'caption':_0x4de32e(0xbd)});try{a0_0x3e9adf['unlinkSync'](_0x3320b4),a0_0x3e9adf['unlinkSync'](_0x300898);}catch(_0x41e2eb){}}catch(_0x44f8d7){console[_0x4de32e(0xa6)](_0x4de32e(0xc2),_0x44f8d7),await _0xd7054d['sendMessage'](_0x2ef0fd['chat'],{'react':{'text':'❌','key':_0x2ef0fd[_0x4de32e(0xb7)]}});let _0x5d893e=_0x4de32e(0xb3);if(_0x44f8d7[_0x4de32e(0xc6)]['includes'](_0x4de32e(0xc4)))_0x5d893e=_0x4de32e(0xb6);if(_0x44f8d7[_0x4de32e(0xc6)][_0x4de32e(0xb0)](_0x4de32e(0xae)))_0x5d893e=_0x4de32e(0xc8);await sendInteractive(_0xd7054d,_0x2ef0fd,_0x4de32e(0xbe)+_0x5d893e+_0x4de32e(0xbb)+_0x44f8d7['message']+_0x4de32e(0xa7));try{if(_0x3fec69)a0_0x3e9adf[_0x4de32e(0xc9)](_0x3fec69);if(_0x300898)a0_0x3e9adf[_0x4de32e(0xc9)](_0x300898);}catch(_0x1a14e8){}}}};
+import fs from 'fs';
+import { exec } from 'child_process';
+import path from 'path';
+import { tmpdir } from 'os';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'toimg',
+    aliases: ['toimage', 'stickertoimg'],
+    description: 'Converts stickers to images',
+    run: async (context) => {
+        const { client, m } = context;
+        let mediaPath = null;
+        let outPath = null;
+        
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            
+            if (!m.quoted) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 TO IMAGE」
+│ Quote a sticker to use this command.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            
+            const quotedMime = m.quoted.mimetype || '';
+            if (!/webp/.test(quotedMime)) return sendInteractive(client, m, `╭─❏ 「 TO IMAGE」
+│ That is not a sticker. Do you need\n│ glasses? That is clearly not a .webp file.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            
+            mediaPath = await m.quoted.download();
+            if (!mediaPath) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ Failed to download the sticker.\n│ Your phone is probably as useless\n│ as you are.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            
+            const tempFile = path.join(tmpdir(), `sticker_${Date.now()}.webp`);
+            outPath = path.join(tmpdir(), `sticker_${Date.now()}.png`);
+            
+            fs.writeFileSync(tempFile, mediaPath);
+            
+            await new Promise((resolve, reject) => {
+                exec(`ffmpeg -i ${tempFile} ${outPath}`, (err) => {
+                    if (err) reject(err);
+                    else resolve();
+                });
+            });
+            
+            const imageBuffer = fs.readFileSync(outPath);
+            
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            
+            await client.sendMessage(m.chat, { 
+                image: imageBuffer, 
+                caption: `╭─❏ 「 TO IMAGE」
+│ Your sticker is now an image.\n│ A miraculous achievement.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` 
+            });
+            
+            await client.sendMessage(m.chat, { 
+                document: imageBuffer, 
+                mimetype: 'image/png', 
+                fileName: `sticker_${Date.now()}.png`, 
+                caption: `╭─❏ 「 PNG FILE」
+│ PNG version. Slightly less terrible.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` 
+            });
+            
+            try {
+                fs.unlinkSync(tempFile);
+                fs.unlinkSync(outPath);
+            } catch (e) {}
+            
+        } catch (err) {
+            console.error('ToImg error:', err);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            
+            let userMessage = 'The conversion failed. Please try again.';
+            if (err.message.includes('timeout')) userMessage = 'Took too long. Your sticker is probably as bloated as your ego.';
+            if (err.message.includes('Network Error')) userMessage = 'Network error. Is your router powered by hopes and dreams?';
+            
+            await sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ ${userMessage}\n│ Error: ${err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            
+            try {
+                if (mediaPath) fs.unlinkSync(mediaPath);
+                if (outPath) fs.unlinkSync(outPath);
+            } catch (e) {}
+        }
+    }
+};

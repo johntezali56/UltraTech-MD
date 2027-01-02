@@ -1,1 +1,96 @@
-function a0_0x551d(_0x40d189,_0x9cb7b6){_0x40d189=_0x40d189-0x18e;const _0x477161=a0_0x4771();let _0x551d2e=_0x477161[_0x40d189];return _0x551d2e;}(function(_0x5ccfe9,_0x2b8741){const _0x4f7728=a0_0x551d,_0xa9c8bf=_0x5ccfe9();while(!![]){try{const _0x2d151e=-parseInt(_0x4f7728(0x1b0))/0x1*(parseInt(_0x4f7728(0x1ab))/0x2)+parseInt(_0x4f7728(0x1bd))/0x3*(-parseInt(_0x4f7728(0x1a2))/0x4)+parseInt(_0x4f7728(0x1b3))/0x5*(parseInt(_0x4f7728(0x19f))/0x6)+parseInt(_0x4f7728(0x1a4))/0x7+-parseInt(_0x4f7728(0x1b5))/0x8*(-parseInt(_0x4f7728(0x197))/0x9)+-parseInt(_0x4f7728(0x19d))/0xa*(parseInt(_0x4f7728(0x1aa))/0xb)+-parseInt(_0x4f7728(0x1c2))/0xc*(-parseInt(_0x4f7728(0x1ba))/0xd);if(_0x2d151e===_0x2b8741)break;else _0xa9c8bf['push'](_0xa9c8bf['shift']());}catch(_0xf338d0){_0xa9c8bf['push'](_0xa9c8bf['shift']());}}}(a0_0x4771,0x67f23));function a0_0x4771(){const _0xd97870=['36oChLbg','startsWith','quoted','80NaLDOD','error','912zHXmby','base64','json','╭─❏\x20「\x20Iᴍᴀɢᴇ\x20Aɴᴀʟʏsɪs」\x0a','vision\x20error:','1131usiGLg','image/jpeg','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Quote\x20an\x20image\x20first.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','48QxPYMZ','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','add','join','chat','66648eBAAmb','catch','Empty\x20response\x20from\x20vision\x20model','../../credentials.js','image/','stringify','getNextGroqKey','No\x20GROQ\x20key\x20set','Bearer\x20','image_url','text','29241OgreVc','map','markKeyFailed','╭─❏\x20「\x20Fᴀɪʟᴇᴅ」\x0a│\x20Vision\x20analysis\x20failed.\x0a│\x20','toString','application/json','108760pboiIV','content','172182ZzKfJj','https://api.groq.com/openai/v1/chat/completions','GROQ_KEY_1','131208evEKpE','choices','1225329YlMMUn','status','length','reactKey','sendMessage','GROQ_API_KEYS','385JzJamw','8696SJBxXJ','has','Describe\x20this\x20image\x20in\x20detail.\x20Be\x20thorough\x20but\x20concise.','user','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20That\x27s\x20not\x20an\x20image,\x20you\x20donkey.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0x4771=function(){return _0xd97870;};return a0_0x4771();}import{runtimeEnv}from'../../configuration/settings.js';import a0_0x544e60 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x3171c9=>{const _0x1302d7=a0_0x551d,{client:_0x2a2a21,m:_0x23e93d,text:_0x2c0cc8}=_0x3171c9;try{await _0x2a2a21[_0x1302d7(0x1a8)](_0x23e93d[_0x1302d7(0x1c1)],{'react':{'text':'⌛','key':_0x23e93d[_0x1302d7(0x1a7)]}});if(!_0x23e93d[_0x1302d7(0x1b2)])return await _0x2a2a21['sendMessage'](_0x23e93d[_0x1302d7(0x1c1)],{'react':{'text':'❌','key':_0x23e93d['reactKey']}})[_0x1302d7(0x1c3)](()=>{}),sendInteractive(_0x2a2a21,_0x23e93d,_0x1302d7(0x1bc));const _0x494d4f=_0x23e93d['quoted']||_0x23e93d,_0x49c098=(_0x494d4f['msg']||_0x494d4f)['mimetype']||'';if(!_0x49c098[_0x1302d7(0x1b1)](_0x1302d7(0x190)))return await _0x2a2a21['sendMessage'](_0x23e93d[_0x1302d7(0x1c1)],{'react':{'text':'❌','key':_0x23e93d['reactKey']}})[_0x1302d7(0x1c3)](()=>{}),sendInteractive(_0x2a2a21,_0x23e93d,_0x1302d7(0x1af));let _0x4f8aad={};try{_0x4f8aad=await import(_0x1302d7(0x18f));}catch{}const _0x48abdd=_0x4f8aad['GROQ_API_KEYS']?.[_0x1302d7(0x1a6)]?_0x4f8aad[_0x1302d7(0x1a9)]:[_0x4f8aad['GROQ_API_KEY']||runtimeEnv[_0x1302d7(0x1a1)]||runtimeEnv['GROQ_API_KEY']||'']['filter'](Boolean);if(!_0x48abdd[_0x1302d7(0x1a6)])throw new Error(_0x1302d7(0x193));const _0x103c1c=async _0x3e7541=>{const _0x55e25d=_0x1302d7,_0x1eed1a=new Set();for(let _0x4d40e5=0x0;_0x4d40e5<_0x48abdd[_0x55e25d(0x1a6)];_0x4d40e5++){const _0xbb9e0d=_0x4f8aad[_0x55e25d(0x192)]?.()||_0x48abdd[_0x4d40e5];if(!_0xbb9e0d||_0x1eed1a[_0x55e25d(0x1ac)](_0xbb9e0d))continue;_0x1eed1a[_0x55e25d(0x1bf)](_0xbb9e0d);const _0x3abc0d=await a0_0x544e60(_0x55e25d(0x1a0),{'method':'POST','headers':{'Authorization':_0x55e25d(0x194)+_0xbb9e0d,'Content-Type':_0x55e25d(0x19c)},'body':JSON[_0x55e25d(0x191)](_0x3e7541)});if((_0x3abc0d[_0x55e25d(0x1a5)]===0x1ad||_0x3abc0d[_0x55e25d(0x1a5)]===0x191||_0x3abc0d[_0x55e25d(0x1a5)]===0x193)&&_0x48abdd[_0x55e25d(0x1a6)]>0x1){_0x4f8aad[_0x55e25d(0x199)]?.(_0xbb9e0d);continue;}return _0x3abc0d;}throw new Error('All\x20GROQ\x20keys\x20exhausted');},_0x1acbec=await _0x494d4f['download'](),_0x38a2e0=_0x1acbec[_0x1302d7(0x19b)](_0x1302d7(0x1b6)),_0x1e3885=_0x49c098||_0x1302d7(0x1bb),_0x32465f=_0x2c0cc8?_0x2c0cc8['trim']():_0x1302d7(0x1ad),_0x201593=await _0x103c1c({'model':'qwen/qwen3.8-27b','messages':[{'role':_0x1302d7(0x1ae),'content':[{'type':_0x1302d7(0x195),'image_url':{'url':'data:'+_0x1e3885+';base64,'+_0x38a2e0}},{'type':_0x1302d7(0x196),'text':_0x32465f}]}],'max_tokens':0x400,'temperature':0.7});if(!_0x201593['ok']){const _0x449037=await _0x201593[_0x1302d7(0x196)]();throw new Error('Groq\x20API\x20error\x20'+_0x201593[_0x1302d7(0x1a5)]+':\x20'+_0x449037);}const _0xc4e227=await _0x201593[_0x1302d7(0x1b7)](),_0x3101e3=_0xc4e227[_0x1302d7(0x1a3)]?.[0x0]?.['message']?.[_0x1302d7(0x19e)]?.['trim']();if(!_0x3101e3)throw new Error(_0x1302d7(0x18e));await _0x2a2a21[_0x1302d7(0x1a8)](_0x23e93d[_0x1302d7(0x1c1)],{'react':{'text':'✅','key':_0x23e93d[_0x1302d7(0x1a7)]}}),await _0x2a2a21['sendMessage'](_0x23e93d[_0x1302d7(0x1c1)],{'text':_0x1302d7(0x1b8)+_0x3101e3['split']('\x0a')[_0x1302d7(0x198)](_0x3b7cea=>'│\x20'+_0x3b7cea)[_0x1302d7(0x1c0)]('\x0a')+_0x1302d7(0x1be)});}catch(_0x36ace6){console[_0x1302d7(0x1b4)](_0x1302d7(0x1b9),_0x36ace6),await _0x2a2a21['sendMessage'](_0x23e93d[_0x1302d7(0x1c1)],{'react':{'text':'❌','key':_0x23e93d[_0x1302d7(0x1a7)]}}),await sendInteractive(_0x2a2a21,_0x23e93d,_0x1302d7(0x19a)+_0x36ace6['message']+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import { runtimeEnv } from '../../configuration/settings.js';
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+
+export default async (context) => {
+    const { client, m, text } = context;
+
+    try {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.quoted) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Quote an image first.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const q = m.quoted || m;
+        const mime = (q.msg || q).mimetype || '';
+
+        if (!mime.startsWith('image/')) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ That's not an image, you donkey.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        let _km = {};
+        try { _km = await import('../../credentials.js'); } catch {}
+        const _groqKeys = _km.GROQ_API_KEYS?.length ? _km.GROQ_API_KEYS : [_km.GROQ_API_KEY || runtimeEnv.GROQ_KEY_1 || runtimeEnv.GROQ_API_KEY || ''].filter(Boolean);
+        if (!_groqKeys.length) throw new Error('No GROQ key set');
+        const _callGroq = async (payload) => {
+            const tried = new Set();
+            for (let i = 0; i < _groqKeys.length; i++) {
+                const k = (_km.getNextGroqKey?.()) || _groqKeys[i];
+                if (!k || tried.has(k)) continue;
+                tried.add(k);
+                const r = await fetch('https://api.groq.com/openai/v1/chat/completions', { method: 'POST', headers: { 'Authorization': `Bearer ${k}`, 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+                if ((r.status === 429 || r.status === 401 || r.status === 403) && _groqKeys.length > 1) { _km.markKeyFailed?.(k); continue; }
+                return r;
+            }
+            throw new Error('All GROQ keys exhausted');
+        };
+
+        const mediaBuffer = await q.download();
+        const base64Image = mediaBuffer.toString('base64');
+        const mimeType = mime || 'image/jpeg';
+
+        const prompt = text ? text.trim() : 'Describe this image in detail. Be thorough but concise.';
+
+        const res = await _callGroq({
+                model: 'qwen/qwen3.8-27b',
+                messages: [
+                    {
+                        role: 'user',
+                        content: [
+                            {
+                                type: 'image_url',
+                                image_url: { url: `data:${mimeType};base64,${base64Image}` }
+                            },
+                            {
+                                type: 'text',
+                                text: prompt
+                            }
+                        ]
+                    }
+                ],
+                max_tokens: 1024,
+                temperature: 0.7
+            });
+
+        if (!res.ok) {
+            const errText = await res.text();
+            throw new Error(`Groq API error ${res.status}: ${errText}`);
+        }
+
+        const data = await res.json();
+        const result = data.choices?.[0]?.message?.content?.trim();
+
+        if (!result) throw new Error('Empty response from vision model');
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        await client.sendMessage(
+            m.chat,
+            {
+                text: `╭─❏ 「 Iᴍᴀɢᴇ Aɴᴀʟʏsɪs」
+${result.split('\n').map(l => `│ ${l}`).join('\n')}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` }
+        );
+
+    } catch (err) {
+        console.error('vision error:', err);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 Fᴀɪʟᴇᴅ」
+│ Vision analysis failed.\n│ ${err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

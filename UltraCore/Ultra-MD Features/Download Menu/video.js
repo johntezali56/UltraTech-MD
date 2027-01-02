@@ -1,1 +1,40 @@
-function a0_0x1419(_0x8f7544,_0x24877c){_0x8f7544=_0x8f7544-0xb4;const _0x250513=a0_0x2505();let _0x1419ed=_0x250513[_0x8f7544];return _0x1419ed;}function a0_0x2505(){const _0x45a19a=['title','4213286qoVkyV','Video\x20error:','15GfHmwc','video','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','\x20official','chat','481895AhNdZq','Download\x20failed.\x0a│\x20','425996ZAbIdd','name','.mp4','reactKey','1314242iuTKeH','catch','duration','╭─❏\x20「\x20VIDEO」\x0a│\x20','url','author','4086096ZjsVLD','trim','6319180GceVjc','27dAcPVa','\x20·\x20','1UyNidE','message','1870206JiSDEo','slice'];a0_0x2505=function(){return _0x45a19a;};return a0_0x2505();}(function(_0x58b1bb,_0x3833f0){const _0x321551=a0_0x1419,_0x5d0fa9=_0x58b1bb();while(!![]){try{const _0x448c23=parseInt(_0x321551(0xc8))/0x1*(-parseInt(_0x321551(0xbd))/0x2)+-parseInt(_0x321551(0xcf))/0x3*(parseInt(_0x321551(0xb9))/0x4)+-parseInt(_0x321551(0xb7))/0x5+-parseInt(_0x321551(0xca))/0x6+parseInt(_0x321551(0xcd))/0x7+-parseInt(_0x321551(0xc3))/0x8+-parseInt(_0x321551(0xc6))/0x9*(-parseInt(_0x321551(0xc5))/0xa);if(_0x448c23===_0x3833f0)break;else _0x5d0fa9['push'](_0x5d0fa9['shift']());}catch(_0x2e5d1c){_0x5d0fa9['push'](_0x5d0fa9['shift']());}}}(a0_0x2505,0x5f04a));import a0_0x1712cf from'yt-search';import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveYoutubeVideo,mediaBuffer,isYoutubeUrl}from'../../libraries/downloaderChain.js';export default async _0x169aaf=>{const _0x30af35=a0_0x1419,{client:_0x41bb2f,m:_0x424e8c,text:_0x383df5}=_0x169aaf;await _0x41bb2f[_0x30af35(0xb4)](_0x424e8c['chat'],{'react':{'text':'⌛','key':_0x424e8c[_0x30af35(0xbc)]}})['catch'](()=>{});const _0x2010e7=_0x161755=>_0x30af35(0xc0)+_0x161755+_0x30af35(0xd1);if(!_0x383df5)return await _0x41bb2f[_0x30af35(0xb4)](_0x424e8c[_0x30af35(0xb6)],{'react':{'text':'❌','key':_0x424e8c[_0x30af35(0xbc)]}})['catch'](()=>{}),sendInteractive(_0x41bb2f,_0x424e8c,_0x2010e7('Type\x20a\x20title\x20or\x20YouTube\x20link.\x0a│\x20Example:\x20.video\x20PIXY\x20LEGACY'));try{let _0x3c870e=_0x383df5[_0x30af35(0xc4)](),_0x456d14=null;if(!isYoutubeUrl(_0x3c870e)){const _0x4851f7=await a0_0x1712cf(_0x383df5+_0x30af35(0xb5));_0x456d14=_0x4851f7?.['videos']?.[0x0];if(!_0x456d14?.[_0x30af35(0xc1)])return await _0x41bb2f[_0x30af35(0xb4)](_0x424e8c['chat'],{'react':{'text':'❌','key':_0x424e8c[_0x30af35(0xbc)]}})['catch'](()=>{}),sendInteractive(_0x41bb2f,_0x424e8c,_0x2010e7('Nothing\x20found\x20for\x20\x22'+_0x383df5+'\x22.'));_0x3c870e=_0x456d14[_0x30af35(0xc1)];}const _0x3a5488=await resolveYoutubeVideo(_0x3c870e,'720'),_0x3ca249=await mediaBuffer(_0x3a5488),_0x2558da=(_0x3a5488[_0x30af35(0xcc)]||_0x456d14?.[_0x30af35(0xcc)]||_0x30af35(0xd0))[_0x30af35(0xcb)](0x0,0x50);await _0x41bb2f[_0x30af35(0xb4)](_0x424e8c['chat'],{'video':_0x3ca249,'mimetype':'video/mp4','fileName':_0x2558da+_0x30af35(0xbb),'caption':('*'+_0x2558da+'*\x0a'+(_0x3a5488['channel']||_0x456d14?.[_0x30af35(0xc2)]?.[_0x30af35(0xba)]||'')+_0x30af35(0xc7)+(_0x3a5488[_0x30af35(0xbf)]||_0x456d14?.['timestamp']||''))[_0x30af35(0xc4)]()},{'quoted':_0x424e8c}),await _0x41bb2f[_0x30af35(0xb4)](_0x424e8c[_0x30af35(0xb6)],{'react':{'text':'✅','key':_0x424e8c[_0x30af35(0xbc)]}})[_0x30af35(0xbe)](()=>{});}catch(_0x49fa0a){console['error'](_0x30af35(0xce),_0x49fa0a),await _0x41bb2f[_0x30af35(0xb4)](_0x424e8c[_0x30af35(0xb6)],{'react':{'text':'❌','key':_0x424e8c[_0x30af35(0xbc)]}})[_0x30af35(0xbe)](()=>{}),await sendInteractive(_0x41bb2f,_0x424e8c,_0x2010e7(_0x30af35(0xb8)+(_0x49fa0a[_0x30af35(0xc9)]||_0x49fa0a)));}};
+import yts from 'yt-search';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveYoutubeVideo, mediaBuffer, isYoutubeUrl } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 VIDEO」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt('Type a title or YouTube link.\n│ Example: .video PIXY LEGACY'));
+  }
+  try {
+    let url = text.trim();
+    let video = null;
+    if (!isYoutubeUrl(url)) {
+      const searchResult = await yts(`${text} official`);
+      video = searchResult?.videos?.[0];
+      if (!video?.url) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(`Nothing found for "${text}".`));
+      }
+      url = video.url;
+    }
+    const media = await resolveYoutubeVideo(url, '720');
+    const buf = await mediaBuffer(media);
+    const title = (media.title || video?.title || 'video').slice(0, 80);
+    await client.sendMessage(m.chat, {
+      video: buf,
+      mimetype: 'video/mp4',
+      fileName: `${title}.mp4`,
+      caption: `*${title}*\n${media.channel || video?.author?.name || ''} · ${media.duration || video?.timestamp || ''}`.trim()
+    }, { quoted: m });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (error) {
+    console.error('Video error:', error);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    await sendInteractive(client, m, fmt(`Download failed.\n│ ${error.message || error}`));
+  }
+};

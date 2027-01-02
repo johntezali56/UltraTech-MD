@@ -1,1 +1,52 @@
-(function(_0x5a855f,_0x326fa4){const _0x40ccc1=a0_0x4ed5,_0x352d00=_0x5a855f();while(!![]){try{const _0x54b81d=parseInt(_0x40ccc1(0x1ab))/0x1+parseInt(_0x40ccc1(0x1a7))/0x2*(-parseInt(_0x40ccc1(0x19f))/0x3)+-parseInt(_0x40ccc1(0x1a3))/0x4+parseInt(_0x40ccc1(0x19a))/0x5*(-parseInt(_0x40ccc1(0x1a0))/0x6)+-parseInt(_0x40ccc1(0x1ae))/0x7+-parseInt(_0x40ccc1(0x1a4))/0x8*(-parseInt(_0x40ccc1(0x19e))/0x9)+parseInt(_0x40ccc1(0x1ac))/0xa;if(_0x54b81d===_0x326fa4)break;else _0x352d00['push'](_0x352d00['shift']());}catch(_0x359671){_0x352d00['push'](_0x352d00['shift']());}}}(a0_0x52a8,0x7bed5));function a0_0x4ed5(_0x538d0a,_0x621e96){_0x538d0a=_0x538d0a-0x192;const _0x52a87c=a0_0x52a8();let _0x4ed539=_0x52a87c[_0x538d0a];return _0x4ed539;}import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getSettings,updateSetting}from'../../database/config.js';import a0_0x5f2e5f from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x2f9ee1=>{await a0_0x5f2e5f(_0x2f9ee1,async()=>{const _0x23d825=a0_0x4ed5,{client:_0x17cb6b,m:_0x5d455e,args:_0x2ac88e,prefix:_0x5a856a}=_0x2f9ee1;await _0x17cb6b['sendMessage'](_0x5d455e['chat'],{'react':{'text':'⌛','key':_0x5d455e[_0x23d825(0x195)]}});const _0xba9405=_0x3ff362=>_0x23d825(0x1a6)+_0x3ff362+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';try{const _0x19bd9a=await getSettings(),_0x3079a8=_0x2ac88e[0x0],_0x5ca293=_0x19bd9a['autolikeemoji']||'random';if(_0x3079a8){if(_0x3079a8===_0x23d825(0x1aa)){if(_0x5ca293===_0x23d825(0x1aa))return await _0x17cb6b[_0x23d825(0x193)](_0x5d455e['chat'],{'react':{'text':'❌','key':_0x5d455e['reactKey']}}),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e[_0x23d825(0x1a8)],{'react':{'text':'❌','key':_0x5d455e['reactKey']}})[_0x23d825(0x196)](()=>{}),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e[_0x23d825(0x1a8)],{'text':_0xba9405(_0x23d825(0x1ad))});return await updateSetting('autolikeemoji',_0x23d825(0x1aa)),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e[_0x23d825(0x1a8)],{'react':{'text':'✅','key':_0x5d455e['reactKey']}}),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e[_0x23d825(0x1a8)],{'text':_0xba9405(_0x23d825(0x198))});}else{if(_0x5ca293===_0x3079a8)return await _0x17cb6b[_0x23d825(0x193)](_0x5d455e['chat'],{'react':{'text':'❌','key':_0x5d455e[_0x23d825(0x195)]}})['catch'](()=>{}),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e[_0x23d825(0x1a8)],{'text':_0xba9405(_0x23d825(0x19c)+_0x3079a8+'\x20emoji.')});return await updateSetting('autolikeemoji',_0x3079a8),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e['chat'],{'react':{'text':'✅','key':_0x5d455e['reactKey']}}),await _0x17cb6b[_0x23d825(0x193)](_0x5d455e['chat'],{'text':_0xba9405(_0x23d825(0x199)+_0x3079a8+'!')});}}const _0x33921a=_0x5ca293===_0x23d825(0x1aa)?_0x23d825(0x19d):_0x5ca293+'\x20emoji';await _0x17cb6b[_0x23d825(0x193)](_0x5d455e[_0x23d825(0x1a8)],{'react':{'text':'📋','key':_0x5d455e[_0x23d825(0x195)]}}),await sendInteractive(_0x17cb6b,_0x5d455e,_0x23d825(0x192)+(_0x19bd9a[_0x23d825(0x194)]?_0x23d825(0x1a2):_0x23d825(0x1a1))+_0x23d825(0x1a9)+_0x5a856a+'reaction\x20random\x0a│\x20'+_0x5a856a+'reaction\x20❤️\x0a│\x20'+_0x5a856a+_0x23d825(0x1a5)+_0x5a856a+_0x23d825(0x197));}catch(_0x5996f6){await _0x17cb6b['sendMessage'](_0x5d455e[_0x23d825(0x1a8)],{'react':{'text':'❌','key':_0x5d455e[_0x23d825(0x195)]}})[_0x23d825(0x196)](()=>{}),console['error']('Reaction\x20command\x20error:',_0x5996f6),await _0x17cb6b['sendMessage'](_0x5d455e['chat'],{'text':_0xba9405(_0x23d825(0x19b))});}});};function a0_0x52a8(){const _0x15119f=['1765qPydOT','Failed\x20to\x20update\x20reaction\x20settings.\x20Something\x27s\x20broken.','Already\x20using\x20','Random\x20emojis','19773gyJPJj','1453827WNEzYz','7302JvDWLY','OFF\x20❌','ON\x20✅','509768uMliaQ','1448HXeDAj','reaction\x20🔥\x0a│\x20','╭─❏\x20「\x20REACTION\x20」\x0a│\x20','4KeJHbO','chat','\x0a│\x20\x0a│\x20Options:\x0a│\x20','random','654771VIMTZl','16525900wHcZjO','Already\x20using\x20random\x20emojis.','4698064IZIOAg','╭─❏\x20「\x20REACTION」\x0a│\x20Status:\x20','sendMessage','reaction','reactKey','catch','reaction\x20😂\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Reaction\x20emoji\x20set\x20to\x20random!','Reaction\x20emoji\x20set\x20to\x20'];a0_0x52a8=function(){return _0x15119f;};return a0_0x52a8();}
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const fmtMsg = (msg) => `╭─❏ 「 REACTION 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    try {
+      const settings = await getSettings();
+      const newEmoji = args[0];
+      const currentEmoji = settings.autolikeemoji || 'random';
+
+      if (newEmoji) {
+        if (newEmoji === 'random') {
+          if (currentEmoji === 'random') {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: fmtMsg('Already using random emojis.') });
+          }
+          await updateSetting('autolikeemoji', 'random');
+          await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+          return await client.sendMessage(m.chat, { text: fmtMsg('Reaction emoji set to random!') });
+        } else {
+          if (currentEmoji === newEmoji) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: fmtMsg(`Already using ${newEmoji} emoji.`) });
+          }
+          await updateSetting('autolikeemoji', newEmoji);
+          await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+          return await client.sendMessage(m.chat, { text: fmtMsg(`Reaction emoji set to ${newEmoji}!`) });
+        }
+      }
+
+      const currentText = currentEmoji === 'random' ? 'Random emojis' : `${currentEmoji} emoji`;
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 REACTION」
+│ Status: ${settings.reaction ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}reaction random\n│ ${prefix}reaction ❤️\n│ ${prefix}reaction 🔥\n│ ${prefix}reaction 😂\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error('Reaction command error:', error);
+      await client.sendMessage(m.chat, { text: fmtMsg("Failed to update reaction settings. Something's broken.") });
+    }
+  });
+};

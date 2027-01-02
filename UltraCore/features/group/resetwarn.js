@@ -1,1 +1,55 @@
-const a0_0xd7b8d4=a0_0x26c6;(function(_0xb79ece,_0x4a0975){const _0x5d5ef5=a0_0x26c6,_0x54b775=_0xb79ece();while(!![]){try{const _0x454d1e=parseInt(_0x5d5ef5(0xbe))/0x1*(-parseInt(_0x5d5ef5(0xd5))/0x2)+parseInt(_0x5d5ef5(0xc2))/0x3+parseInt(_0x5d5ef5(0xbd))/0x4+parseInt(_0x5d5ef5(0xcc))/0x5*(-parseInt(_0x5d5ef5(0xcf))/0x6)+parseInt(_0x5d5ef5(0xd4))/0x7*(parseInt(_0x5d5ef5(0xc0))/0x8)+-parseInt(_0x5d5ef5(0xd6))/0x9*(parseInt(_0x5d5ef5(0xc6))/0xa)+parseInt(_0x5d5ef5(0xca))/0xb*(-parseInt(_0x5d5ef5(0xd7))/0xc);if(_0x454d1e===_0x4a0975)break;else _0x54b775['push'](_0x54b775['shift']());}catch(_0x4c76f4){_0x54b775['push'](_0x54b775['shift']());}}}(a0_0x1e1f,0x7d60b));function a0_0x1e1f(){const _0x54e1c2=['2057340vxQhXe','clearwarn','╭─❏\x20「\x20RESETWARN\x20」\x0a│\x20Reply\x20or\x20mention\x20the\x20user.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20RESETWARN\x20」\x0a│\x20Couldn\x27t\x20find\x20that\x20person\x20in\x20this\x20group.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','10PfsVZX','catch','sendMessage','chat','341prmHSl','groupMetadata','5YFqhih','isGroup','resetwarn','291738khTRZP','participants','mention','quoted','jid','49cKseyt','786598lfeAAO','8414748EHbvBN','8220hjduHL','text','sender','3421208pvGNpB','1keWDrX','mentionedJid','423536dQsmSN','reactKey'];a0_0x1e1f=function(){return _0x54e1c2;};return a0_0x1e1f();}import{resetWarn,getWarnCount}from'../../database/config.js';import{resolveTargetJid}from'../../libraries/lidResolver.js';function a0_0x26c6(_0x5466f9,_0x3b10c1){_0x5466f9=_0x5466f9-0xbd;const _0x1e1f70=a0_0x1e1f();let _0x26c63f=_0x1e1f70[_0x5466f9];return _0x26c63f;}import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveTarget as a0_0x17b133,pickActionableJid,primeGroupUsernames}from'../../libraries/usernameResolver.js';export default{'name':a0_0xd7b8d4(0xce),'alias':['delwarn',a0_0xd7b8d4(0xc3)],'description':'Reset\x20warns\x20for\x20a\x20user','run':async _0x7ab7cf=>{const _0x5c6b5d=a0_0xd7b8d4,{client:_0x7ab33,m:_0x306319,isAdmin:_0x2bad06,isBotAdmin:_0x2f8249}=_0x7ab7cf;await _0x7ab33[_0x5c6b5d(0xc8)](_0x306319['chat'],{'react':{'text':'⌛','key':_0x306319[_0x5c6b5d(0xc1)]}});if(!_0x306319[_0x5c6b5d(0xcd)])return await _0x7ab33[_0x5c6b5d(0xc8)](_0x306319[_0x5c6b5d(0xc9)],{'react':{'text':'❌','key':_0x306319['reactKey']}})[_0x5c6b5d(0xc7)](()=>{}),sendInteractive(_0x7ab33,_0x306319,'╭─❏\x20「\x20RESETWARN\x20」\x0a│\x20Group\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(!_0x2bad06)return await _0x7ab33[_0x5c6b5d(0xc8)](_0x306319[_0x5c6b5d(0xc9)],{'react':{'text':'❌','key':_0x306319['reactKey']}})['catch'](()=>{}),sendInteractive(_0x7ab33,_0x306319,'╭─❏\x20「\x20RESETWARN\x20」\x0a│\x20Admin\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x5bac6a=await _0x7ab33[_0x5c6b5d(0xcb)](_0x306319[_0x5c6b5d(0xc9)]),_0x31d840=_0x5bac6a[_0x5c6b5d(0xd0)];primeGroupUsernames(_0x7ab33,_0x5bac6a,{'chat':_0x306319['chat']})[_0x5c6b5d(0xc7)](()=>{});const _0x2d733e=await a0_0x17b133(_0x7ab33,{..._0x7ab7cf,'participants':_0x31d840},{'participants':_0x31d840,'chat':_0x306319[_0x5c6b5d(0xc9)],'order':[_0x5c6b5d(0xd2),_0x5c6b5d(0xd1),_0x5c6b5d(0xd8)]});let _0x1fc5a7=_0x2d733e?.[_0x5c6b5d(0xd3)]||_0x306319[_0x5c6b5d(0xd2)]?.[_0x5c6b5d(0xd9)]||_0x306319[_0x5c6b5d(0xbf)]?.[0x0];if(!_0x1fc5a7)return await _0x7ab33[_0x5c6b5d(0xc8)](_0x306319[_0x5c6b5d(0xc9)],{'react':{'text':'❌','key':_0x306319[_0x5c6b5d(0xc1)]}})[_0x5c6b5d(0xc7)](()=>{}),sendInteractive(_0x7ab33,_0x306319,_0x5c6b5d(0xc4));const _0x39d2de=_0x31d840,_0x1b4a16=_0x2d733e?.[_0x5c6b5d(0xd3)]||resolveTargetJid(_0x1fc5a7,_0x39d2de)||pickActionableJid(_0x1fc5a7,_0x39d2de);if(!_0x1b4a16)return await _0x7ab33['sendMessage'](_0x306319[_0x5c6b5d(0xc9)],{'react':{'text':'❌','key':_0x306319['reactKey']}})['catch'](()=>{}),sendInteractive(_0x7ab33,_0x306319,_0x5c6b5d(0xc5));const _0x39dad4=_0x1b4a16['split']('@')[0x0]['split'](':')[0x0];return await resetWarn(_0x306319[_0x5c6b5d(0xc9)],_0x39dad4),await _0x7ab33['sendMessage'](_0x306319['chat'],{'react':{'text':'✅','key':_0x306319[_0x5c6b5d(0xc1)]}}),_0x7ab33[_0x5c6b5d(0xc8)](_0x306319[_0x5c6b5d(0xc9)],{'text':'╭─❏\x20「\x20RESETWARN\x20」\x0a│\x20Warns\x20cleared\x20for\x20@'+_0x39dad4+'\x20🧹\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentions':[_0x1b4a16]});}};
+import { resetWarn, getWarnCount } from '../../database/config.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveTarget as resolveUserTarget, pickActionableJid, primeGroupUsernames } from '../../libraries/usernameResolver.js';
+
+export default {
+    name: 'resetwarn',
+    alias: ['delwarn', 'clearwarn'],
+    description: 'Reset warns for a user',
+    run: async (context) => {
+        const { client, m, isAdmin, isBotAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 RESETWARN 」
+│ Group only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        if (!isAdmin) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 RESETWARN 」
+│ Admin only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const groupMeta = await client.groupMetadata(m.chat);
+        const groupParticipants = groupMeta.participants;
+        primeGroupUsernames(client, groupMeta, { chat: m.chat }).catch(() => {});
+
+        const picked = await resolveUserTarget(client, { ...context, participants: groupParticipants }, { participants: groupParticipants, chat: m.chat, order: ['quoted', 'mention', 'text'] });
+        let rawJid = picked?.jid || m.quoted?.sender || m.mentionedJid?.[0];
+        if (!rawJid) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 RESETWARN 」
+│ Reply or mention the user.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const participants = groupParticipants;
+        const target = picked?.jid || resolveTargetJid(rawJid, participants) || pickActionableJid(rawJid, participants);
+        if (!target) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 RESETWARN 」
+│ Couldn't find that person in this group.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const userNum = target.split('@')[0].split(':')[0];
+        await resetWarn(m.chat, userNum);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        return client.sendMessage(m.chat, {
+            text: `╭─❏ 「 RESETWARN 」
+│ Warns cleared for @${userNum} 🧹\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+            mentions: [target]
+        });
+    }
+};

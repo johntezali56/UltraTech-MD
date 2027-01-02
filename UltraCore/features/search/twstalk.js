@@ -1,1 +1,41 @@
-(function(_0x42d80a,_0xd7db4f){const _0x31a0f1=a0_0x2809,_0x47ad75=_0x42d80a();while(!![]){try{const _0x47f4ce=parseInt(_0x31a0f1(0x1fd))/0x1*(parseInt(_0x31a0f1(0x1d9))/0x2)+-parseInt(_0x31a0f1(0x1e7))/0x3*(-parseInt(_0x31a0f1(0x1fe))/0x4)+-parseInt(_0x31a0f1(0x1e3))/0x5*(parseInt(_0x31a0f1(0x1e9))/0x6)+parseInt(_0x31a0f1(0x1d5))/0x7+parseInt(_0x31a0f1(0x1df))/0x8*(-parseInt(_0x31a0f1(0x1ee))/0x9)+-parseInt(_0x31a0f1(0x1f5))/0xa*(-parseInt(_0x31a0f1(0x1f7))/0xb)+parseInt(_0x31a0f1(0x1f1))/0xc*(-parseInt(_0x31a0f1(0x1e6))/0xd);if(_0x47f4ce===_0xd7db4f)break;else _0x47ad75['push'](_0x47ad75['shift']());}catch(_0x25e053){_0x47ad75['push'](_0x47ad75['shift']());}}}(a0_0x22cc,0x6a3f3));function a0_0x2809(_0x44c89d,_0x455bb2){_0x44c89d=_0x44c89d-0x1d2;const _0x22cc7a=a0_0x22cc();let _0x280992=_0x22cc7a[_0x44c89d];return _0x280992;}function a0_0x22cc(){const _0x3063fd=['👤\x20Name:\x20','129018jNCHLT','tweets','twstalk\x20error:','catch','│\x20Location:\x20','15669pOzfac','followers','message','3576NnrtSY','│\x20Followers:\x20','stats','chat','381740WAuYim','/stalker/twitter','66dUNGqa','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','profile\x20not\x20found','error','│\x20Joined:\x20','created_at','12inpqDH','2002916zFFYfZ','│\x20@','reactKey','sendMessage','avatar','╭─❏\x20「\x20TWITTER/X\x20PROFILE」\x0a│\x20','description','│\x20Tweets:\x20','avatarUrl','5826891RVUFvO','Example:\x20','trim','following','47536PnMcoh','Yes','verified','│\x20Likes:\x20','likes','name','1424aytnZz','toLocaleString','slice','location','65EiecHk','twstalk\x20username','profile_image_url','35893oJUtKD','3ZOYSCk'];a0_0x22cc=function(){return _0x3063fd;};return a0_0x22cc();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{nexrayGet}from'../../libraries/downloaderChain.js';export default async _0x5b9d74=>{const _0x2a9fc3=a0_0x2809,{client:_0x5c401f,m:_0x5366b8,text:_0x57636c,prefix:_0x149e34}=_0x5b9d74;await _0x5c401f[_0x2a9fc3(0x201)](_0x5366b8[_0x2a9fc3(0x1f4)],{'react':{'text':'⌛','key':_0x5366b8[_0x2a9fc3(0x200)]}})[_0x2a9fc3(0x1ec)](()=>{});const _0x533101=_0xbb3f96=>_0x2a9fc3(0x203)+_0xbb3f96+_0x2a9fc3(0x1f8);if(!_0x57636c)return await _0x5c401f[_0x2a9fc3(0x201)](_0x5366b8[_0x2a9fc3(0x1f4)],{'react':{'text':'❌','key':_0x5366b8[_0x2a9fc3(0x200)]}})[_0x2a9fc3(0x1ec)](()=>{}),sendInteractive(_0x5c401f,_0x5366b8,_0x533101(_0x2a9fc3(0x1d6)+_0x149e34+_0x2a9fc3(0x1e4)));try{const _0x4f7bba=_0x57636c[_0x2a9fc3(0x1d7)]()['replace'](/^@/,''),_0x3f10a3=await nexrayGet(_0x2a9fc3(0x1f6),{'username':_0x4f7bba});if(!_0x3f10a3)throw new Error(_0x2a9fc3(0x1f9));const _0x2f4600=_0x6c63da=>_0x6c63da===undefined||_0x6c63da===null?'-':Number(_0x6c63da)[_0x2a9fc3(0x1e0)]('en-US'),_0x275b84=[_0x2a9fc3(0x1e8)+(_0x3f10a3[_0x2a9fc3(0x1de)]||'-'),_0x2a9fc3(0x1ff)+(_0x3f10a3['username']||_0x4f7bba),'│\x20Verified:\x20'+(_0x3f10a3[_0x2a9fc3(0x1db)]?_0x2a9fc3(0x1da):'No'),'│\x20Bio:\x20'+(_0x3f10a3[_0x2a9fc3(0x1d2)]||'-')[_0x2a9fc3(0x1e1)](0x0,0xc8),_0x2a9fc3(0x1ed)+(_0x3f10a3[_0x2a9fc3(0x1e2)]||'-'),_0x2a9fc3(0x1fb)+(_0x3f10a3[_0x2a9fc3(0x1fc)]||'-'),_0x2a9fc3(0x1d3)+_0x2f4600(_0x3f10a3['stats']?.[_0x2a9fc3(0x1ea)]),'│\x20Following:\x20'+_0x2f4600(_0x3f10a3[_0x2a9fc3(0x1f3)]?.[_0x2a9fc3(0x1d8)]),_0x2a9fc3(0x1f2)+_0x2f4600(_0x3f10a3[_0x2a9fc3(0x1f3)]?.[_0x2a9fc3(0x1ef)]),_0x2a9fc3(0x1dc)+_0x2f4600(_0x3f10a3['stats']?.[_0x2a9fc3(0x1dd)])]['join']('\x0a'),_0x7bf22c=_0x3f10a3[_0x2a9fc3(0x202)]||_0x3f10a3[_0x2a9fc3(0x1d4)]||_0x3f10a3[_0x2a9fc3(0x1e5)]||_0x3f10a3['thumbnail'];_0x7bf22c?await _0x5c401f[_0x2a9fc3(0x201)](_0x5366b8[_0x2a9fc3(0x1f4)],{'image':{'url':_0x7bf22c},'caption':_0x533101(_0x275b84)}):await sendInteractive(_0x5c401f,_0x5366b8,_0x533101(_0x275b84)),await _0x5c401f[_0x2a9fc3(0x201)](_0x5366b8[_0x2a9fc3(0x1f4)],{'react':{'text':'✅','key':_0x5366b8[_0x2a9fc3(0x200)]}})[_0x2a9fc3(0x1ec)](()=>{});}catch(_0x2042ce){console[_0x2a9fc3(0x1fa)](_0x2a9fc3(0x1eb),_0x2042ce),await _0x5c401f['sendMessage'](_0x5366b8[_0x2a9fc3(0x1f4)],{'react':{'text':'❌','key':_0x5366b8['reactKey']}})[_0x2a9fc3(0x1ec)](()=>{}),sendInteractive(_0x5c401f,_0x5366b8,_0x533101('Failed:\x20'+_0x2042ce[_0x2a9fc3(0x1f0)]));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { nexrayGet } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 TWITTER/X PROFILE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}twstalk username`));
+  }
+  try {
+    const username = text.trim().replace(/^@/, '');
+    const d = await nexrayGet('/stalker/twitter', { username });
+    if (!d) throw new Error('profile not found');
+    const num = (v) => (v === undefined || v === null ? '-' : Number(v).toLocaleString('en-US'));
+    const lines = [
+      `👤 Name: ${d.name || '-'}`,
+      `│ @${d.username || username}`,
+      `│ Verified: ${d.verified ? 'Yes' : 'No'}`,
+      `│ Bio: ${(d.description || '-').slice(0, 200)}`,
+      `│ Location: ${d.location || '-'}`,
+      `│ Joined: ${d.created_at || '-'}`,
+      `│ Tweets: ${num(d.stats?.tweets)}`,
+      `│ Following: ${num(d.stats?.following)}`,
+      `│ Followers: ${num(d.stats?.followers)}`,
+      `│ Likes: ${num(d.stats?.likes)}`
+    ].join('\n');
+    const avatar = d.avatar || d.avatarUrl || d.profile_image_url || d.thumbnail;
+    if (avatar) {
+      await client.sendMessage(m.chat, { image: { url: avatar }, caption: fmt(lines) });
+    } else {
+      await sendInteractive(client, m, fmt(lines));
+    }
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('twstalk error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

@@ -1,1 +1,67 @@
-function a0_0x3710(){const _0x3d8e6e=['4655200JlGJhL','reactKey','error','goodbye\x20on/off*\x20to\x20toggle.\x0a│\x20\x0a│\x20Customise\x20message:\x20*','OFF','toUpperCase','\x20in\x20this\x20group.','ios','catch','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','goodbye','╭─❏\x20「\x20Gᴏᴏᴅʙʏᴇ」\x0a│\x20','sendMessage','410487jYXZmI','Bruh\x20Goodbye\x20is\x20already\x20','𝐎𝐍','4ClkWPZ','@g.us','addButton','12jGxoRl','36bNdTxy','*\x0aUse:\x20*','878845jWZChR','390999KLaLXn','chat','129371bbWHOx','goodbye\x20off','3394512qDQwBj','3184430jAvPNV','endsWith'];a0_0x3710=function(){return _0x3d8e6e;};return a0_0x3710();}(function(_0x6b5aa8,_0xe54171){const _0x23ac30=a0_0x1c5f,_0x4171b0=_0x6b5aa8();while(!![]){try{const _0x1fdd3a=-parseInt(_0x23ac30(0x150))/0x1*(-parseInt(_0x23ac30(0x147))/0x2)+parseInt(_0x23ac30(0x14e))/0x3*(parseInt(_0x23ac30(0x14a))/0x4)+-parseInt(_0x23ac30(0x14d))/0x5+parseInt(_0x23ac30(0x134))/0x6+parseInt(_0x23ac30(0x144))/0x7+parseInt(_0x23ac30(0x137))/0x8+parseInt(_0x23ac30(0x14b))/0x9*(-parseInt(_0x23ac30(0x135))/0xa);if(_0x1fdd3a===_0xe54171)break;else _0x4171b0['push'](_0x4171b0['shift']());}catch(_0x5bcf60){_0x4171b0['push'](_0x4171b0['shift']());}}}(a0_0x3710,0x633dd));import{getGroupSettings,updateGroupSetting}from'../../database/config.js';import a0_0x23c84d from'../../utilities/botUtil/groupAdminAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';function a0_0x1c5f(_0x5397d2,_0x1c7fee){_0x5397d2=_0x5397d2-0x133;const _0x3710ab=a0_0x3710();let _0x1c5f04=_0x3710ab[_0x5397d2];return _0x1c5f04;}import{ButtonV2}from'@whiskeysockets/baileys';export default async _0x11c17a=>{await a0_0x23c84d(_0x11c17a,async()=>{const _0xbf6aa6=a0_0x1c5f,{client:_0xf1ba63,m:_0x1bf354,args:_0x573687,prefix:_0x42f729}=_0x11c17a;await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'react':{'text':'⌛','key':_0x1bf354[_0xbf6aa6(0x138)]}});const _0x476069=_0x1bf354[_0xbf6aa6(0x14f)],_0x590e6b=_0x17da90=>_0xbf6aa6(0x142)+_0x17da90+_0xbf6aa6(0x140);try{if(!_0x476069[_0xbf6aa6(0x136)](_0xbf6aa6(0x148)))return await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354['chat'],{'react':{'text':'❌','key':_0x1bf354[_0xbf6aa6(0x138)]}})[_0xbf6aa6(0x13f)](()=>{}),await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'text':_0x590e6b('This\x20only\x20works\x20in\x20groups.')});const _0x39d11e=await getGroupSettings(_0x476069),_0x11a86b=_0x39d11e?.['goodbye']===!![]||_0x39d11e?.['goodbye']===0x1,_0x4a8db3=_0x573687[0x0]?.['toLowerCase']();if(_0x4a8db3==='on'||_0x4a8db3==='off'){const _0x2da302=_0x4a8db3==='on';if(_0x11a86b===_0x2da302)return await _0xf1ba63['sendMessage'](_0x1bf354['chat'],{'react':{'text':'❌','key':_0x1bf354['reactKey']}})[_0xbf6aa6(0x13f)](()=>{}),await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'text':_0x590e6b(_0xbf6aa6(0x145)+_0x4a8db3[_0xbf6aa6(0x13c)]()+_0xbf6aa6(0x13d))});return await updateGroupSetting(_0x476069,_0xbf6aa6(0x141),_0x2da302),await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'react':{'text':'✅','key':_0x1bf354['reactKey']}}),await _0xf1ba63['sendMessage'](_0x1bf354[_0xbf6aa6(0x14f)],{'text':_0x590e6b('Goodbye\x20messages\x20'+_0x4a8db3[_0xbf6aa6(0x13c)]()+'!\x20'+(_0x2da302?'Leavers\x20will\x20get\x20roasted\x20on\x20their\x20way\x20out':'Let\x20them\x20leave\x20in\x20silence\x20like\x20the\x20nobodies\x20they\x20are'))});}const _0x159b13=_0x590e6b('Goodbye\x20messages\x20are\x20currently\x20*'+(_0x11a86b?'ON':_0xbf6aa6(0x13b))+_0xbf6aa6(0x14c)+_0x42f729+_0xbf6aa6(0x13a)+_0x42f729+'setgoodbye\x20<message>*\x0a│\x20Reset:\x20*'+_0x42f729+'setgoodbye\x20reset*'),_0xe4e8fc=await getDeviceMode();if(_0xe4e8fc===_0xbf6aa6(0x13e))return await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'react':{'text':'✅','key':_0x1bf354[_0xbf6aa6(0x138)]}}),await _0xf1ba63['sendMessage'](_0x1bf354[_0xbf6aa6(0x14f)],{'text':_0x159b13});try{const _0x3398f9=new ButtonV2(_0xf1ba63);_0x3398f9['setBody'](_0x159b13)[_0xbf6aa6(0x149)](_0xbf6aa6(0x146),_0x42f729+'goodbye\x20on')[_0xbf6aa6(0x149)]('𝐎𝐅𝐅',_0x42f729+_0xbf6aa6(0x133)),await _0x3398f9['send'](_0x1bf354[_0xbf6aa6(0x14f)],{'userJid':_0xf1ba63['user']?.['id']||''}),await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354['chat'],{'react':{'text':'✅','key':_0x1bf354[_0xbf6aa6(0x138)]}});}catch{await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'text':_0x159b13}),await _0xf1ba63['sendMessage'](_0x1bf354[_0xbf6aa6(0x14f)],{'react':{'text':'✅','key':_0x1bf354[_0xbf6aa6(0x138)]}});}}catch(_0x1b6a66){await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354[_0xbf6aa6(0x14f)],{'react':{'text':'❌','key':_0x1bf354[_0xbf6aa6(0x138)]}})['catch'](()=>{}),console[_0xbf6aa6(0x139)]('UltraTech-MD:\x20Error\x20in\x20goodbye.js:',_0x1b6a66),await _0xf1ba63[_0xbf6aa6(0x143)](_0x1bf354['chat'],{'text':_0x590e6b('Something\x20crashed.\x20Error:\x20'+_0x1b6a66['message'])});}});};
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const jid = m.chat;
+
+        const fmt = (msg) =>
+            `╭─❏ 「 Gᴏᴏᴅʙʏᴇ」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            if (!jid.endsWith('@g.us')) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return await client.sendMessage(m.chat, { text: fmt("This only works in groups.") });
+            }
+
+            const groupSettings = await getGroupSettings(jid);
+            const isEnabled = groupSettings?.goodbye === true || groupSettings?.goodbye === 1;
+            const value = args[0]?.toLowerCase();
+
+            if (value === 'on' || value === 'off') {
+                const action = value === 'on';
+                if (isEnabled === action) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return await client.sendMessage(m.chat, { text: fmt(`Bruh Goodbye is already ${value.toUpperCase()} in this group.`) });
+                }
+                await updateGroupSetting(jid, 'goodbye', action);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return await client.sendMessage(m.chat, {
+                    text: fmt(`Goodbye messages ${value.toUpperCase()}! ${action ? "Leavers will get roasted on their way out" : "Let them leave in silence like the nobodies they are"}`)
+                });
+            }
+
+            const bodyText = fmt(`Goodbye messages are currently *${isEnabled ? 'ON' : 'OFF'}*\nUse: *${prefix}goodbye on/off* to toggle.
+│ 
+│ Customise message: *${prefix}setgoodbye <message>*
+│ Reset: *${prefix}setgoodbye reset*`);
+            const device = await getDeviceMode();
+
+            if (device === 'ios') {
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return await client.sendMessage(m.chat, { text: bodyText });
+            }
+
+            try {
+                const btnV2 = new ButtonV2(client);
+                btnV2.setBody(bodyText)
+
+                    .addButton('𝐎𝐍', `${prefix}goodbye on`)
+                    .addButton('𝐎𝐅𝐅', `${prefix}goodbye off`);
+                await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            } catch {
+                await client.sendMessage(m.chat, { text: bodyText });
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            }
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            console.error('UltraTech-MD: Error in goodbye.js:', error);
+            await client.sendMessage(m.chat, { text: fmt(`Something crashed. Error: ${error.message}`) });
+        }
+    });
+};

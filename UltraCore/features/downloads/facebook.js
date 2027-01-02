@@ -1,1 +1,33 @@
-(function(_0xc61134,_0x22eb66){const _0x467d8f=a0_0x10f1,_0x58d0e9=_0xc61134();while(!![]){try{const _0x32c76f=parseInt(_0x467d8f(0xff))/0x1+parseInt(_0x467d8f(0xf4))/0x2*(-parseInt(_0x467d8f(0xef))/0x3)+parseInt(_0x467d8f(0xf7))/0x4*(parseInt(_0x467d8f(0xeb))/0x5)+-parseInt(_0x467d8f(0xfc))/0x6+parseInt(_0x467d8f(0xf9))/0x7*(-parseInt(_0x467d8f(0xee))/0x8)+-parseInt(_0x467d8f(0xf2))/0x9+parseInt(_0x467d8f(0xfd))/0xa;if(_0x32c76f===_0x22eb66)break;else _0x58d0e9['push'](_0x58d0e9['shift']());}catch(_0x5348bf){_0x58d0e9['push'](_0x58d0e9['shift']());}}}(a0_0x1ef6,0x23118));function a0_0x10f1(_0x26ffc1,_0x58867b){_0x26ffc1=_0x26ffc1-0xea;const _0x1ef63f=a0_0x1ef6();let _0x10f1ef=_0x1ef63f[_0x26ffc1];return _0x10f1ef;}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1ef6(){const _0x35b054=['58932PsXhhW','title','Failed:\x20','1684656gwyFXk','link','4KILFPB','reactKey','includes','741480Svxqsb','╭─❏\x20「\x20Facebook\x20DL」\x0a│\x20','904078kjTTFG','slice','sendMessage','618312aBokXc','2013590kcxlws','catch','215589RwISUx','Example:\x20','5yFzDeu','error','chat','8IeIzAn'];a0_0x1ef6=function(){return _0x35b054;};return a0_0x1ef6();}import{resolveFacebook,dlDownload}from'../../libraries/downloaderChain.js';export default async _0x56a468=>{const _0x27ba68=a0_0x10f1,{client:_0x53f30a,m:_0x10c0a7,text:_0x381a32,prefix:_0x1b7350}=_0x56a468;await _0x53f30a['sendMessage'](_0x10c0a7['chat'],{'react':{'text':'⌛','key':_0x10c0a7['reactKey']}})[_0x27ba68(0xfe)](()=>{});const _0x35f2ba=_0x55e85b=>_0x27ba68(0xf8)+_0x55e85b+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x381a32)return await _0x53f30a[_0x27ba68(0xfb)](_0x10c0a7[_0x27ba68(0xed)],{'react':{'text':'❌','key':_0x10c0a7['reactKey']}})['catch'](()=>{}),sendInteractive(_0x53f30a,_0x10c0a7,_0x35f2ba(_0x27ba68(0xea)+_0x1b7350+'fbdl\x20https://fb.watch/xxxxx'));if(!_0x381a32['includes']('facebook.com')&&!_0x381a32[_0x27ba68(0xf6)]('fb.watch'))return await _0x53f30a[_0x27ba68(0xfb)](_0x10c0a7['chat'],{'react':{'text':'❌','key':_0x10c0a7[_0x27ba68(0xf5)]}})['catch'](()=>{}),sendInteractive(_0x53f30a,_0x10c0a7,_0x35f2ba('That\x27s\x20not\x20a\x20Facebook\x20link.'));try{const _0x407340=await resolveFacebook(_0x381a32['trim']()),_0x196407=await dlDownload(_0x407340[_0x27ba68(0xf3)]);await _0x53f30a[_0x27ba68(0xfb)](_0x10c0a7[_0x27ba68(0xed)],{'react':{'text':'✅','key':_0x10c0a7['reactKey']}})[_0x27ba68(0xfe)](()=>{}),await _0x53f30a[_0x27ba68(0xfb)](_0x10c0a7[_0x27ba68(0xed)],{'video':_0x196407,'mimetype':'video/mp4','caption':_0x35f2ba(''+(_0x407340[_0x27ba68(0xf0)]||'Facebook\x20Video')[_0x27ba68(0xfa)](0x0,0x64))});}catch(_0x5a4395){console[_0x27ba68(0xec)]('fbdl\x20error:',_0x5a4395),await _0x53f30a[_0x27ba68(0xfb)](_0x10c0a7[_0x27ba68(0xed)],{'react':{'text':'❌','key':_0x10c0a7[_0x27ba68(0xf5)]}})['catch'](()=>{}),sendInteractive(_0x53f30a,_0x10c0a7,_0x35f2ba(_0x27ba68(0xf1)+_0x5a4395['message']));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveFacebook, dlDownload } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+  const fmt = (msg) => `╭─❏ 「 Facebook DL」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}fbdl https://fb.watch/xxxxx`));
+  }
+  if (!text.includes('facebook.com') && !text.includes('fb.watch')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not a Facebook link."));
+  }
+
+  try {
+    const media = await resolveFacebook(text.trim());
+    const buf = await dlDownload(media.link);
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    await client.sendMessage(m.chat, {
+      video: buf,
+      mimetype: 'video/mp4',
+      caption: fmt(`${(media.title || 'Facebook Video').slice(0, 100)}`)
+    });
+  } catch (e) {
+    console.error('fbdl error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

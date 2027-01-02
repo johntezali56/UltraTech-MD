@@ -1,1 +1,347 @@
-const a0_0x5207a2=a0_0x32b5;(function(_0xb7101c,_0x2e586f){const _0x2d3a2f=a0_0x32b5,_0x4949f9=_0xb7101c();while(!![]){try{const _0x5cc4d4=parseInt(_0x2d3a2f(0x10c))/0x1+-parseInt(_0x2d3a2f(0xfc))/0x2+-parseInt(_0x2d3a2f(0xe5))/0x3*(-parseInt(_0x2d3a2f(0x104))/0x4)+parseInt(_0x2d3a2f(0x11b))/0x5*(-parseInt(_0x2d3a2f(0x118))/0x6)+parseInt(_0x2d3a2f(0xd9))/0x7*(parseInt(_0x2d3a2f(0xe7))/0x8)+-parseInt(_0x2d3a2f(0xcd))/0x9+-parseInt(_0x2d3a2f(0x12a))/0xa;if(_0x5cc4d4===_0x2e586f)break;else _0x4949f9['push'](_0x4949f9['shift']());}catch(_0x3a5e22){_0x4949f9['push'](_0x4949f9['shift']());}}}(a0_0x4b28,0xcc351));import{runtimeEnv}from'../configuration/settings.js';import{config}from'../configuration/settings.js';import{Boom}from'@hapi/boom';import{DateTime}from'luxon';function a0_0x4b28(){const _0x4147ef=['menu\x20to\x20open\x20the\x20full\x20menu._','│\x20📅\x20*Date:*\x20','cwd','toFormat','│\x20What\x20changed:','│\x20🖥️\x20System','6vCPGfk','readFileSync','235088KeOUMg','includes','groupFetchAllParticipating','ultratech','│\x20🔐\x20Vault','existsSync','uptime\x20—\x20Bot\x20uptime','\x20*ULTRATECH-MD*\x20〕━━━╮','ownerNumber','\x20—\x20welcome\x20aboard!','map','ultratechConnectedAt','output','[UltraTech-MD]\x20Community\x20group\x20account\x20is\x20already\x20a\x20member.','setBody','close','𝐌𝐞𝐧𝐮','setFooter','join','╭─❏\x20「\x20Quick\x20Start\x20」','╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯','64668PTKNsJ','connecting','client','│\x20🧠\x20Cognitive','entries','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','resolve','Your\x20UltraTech-MD\x20bot\x20subscription\x20has\x20expired!','384620eTVVsy','menu\x20—\x20View\x20all\x20commands','HEROKU_APP_NAME','max','settings','│\x20🔞\x20Adult','Unknown\x20error','exit','1357498yikJtr','*Bot\x20is\x20ready!*\x0a*Pick\x20an\x20option\x20below\x20to\x20get\x20started.*','timezone','╰───────────────','ownerName','TIME_SIMPLE','tox','parse','│\x20🛠️\x20Toolkit','𝐏𝐢𝐧𝐠','│\x20🏷️\x20*Version:*\x20','?app=','6KRHtPK','isArray','Latest\x20repository\x20changes','3166765CmhDgA','now','Default-Green@Minimal','function','unlinkSync','│\x20💻\x20Developer','sendMessage','prefix','BC6xTiWShXI14dXSxxdUsN','signal','ping\x20—\x20Check\x20bot\x20speed','utf8','settings\x20—\x20Bot\x20configuration','unknown','send','13393860NJHyFp','message','│\x20⌨️\x20*Prefix:*\x20','[UltraTech-MD]\x20Could\x20not\x20apply\x20the\x20automatic\x20blue\x20chat\x20theme:','addButton',',\x20welcome\x20back!','floor','log','bot','│\x20📳\x20*Mode:*\x20','clint','loggedOut','length','groupAcceptInvite','_UltraTech-Hosting_','conn','│\x20⏱️\x20*Uptime:*\x20','│\x20⚙️\x20Settings','json','setChatTheme','toLocaleString','│\x20📦\x20*Commands:*\x20','open','setThumbnail','mode','│\x20🌍\x20*Timezone:*\x20','status','This\x20bot\x20will\x20be\x20permanently\x20deleted\x20in\x2024\x20hours\x20unless\x20you\x20renew.','changes','.ultratech_update_notice.json','│\x20•\x20','split','@s.whatsapp.net','user','│\x20👤\x20*Owner:*\x20','│\x20Use\x20the\x20commands\x20below\x20to\x20get\x20started:','statusCode','│\x20🎮\x20Games','│\x20✨\x20*Bot:*\x20','[UltraTech-MD]\x20Community\x20group\x20membership\x20already\x20exists.','3185262gpEdUm','ultramd.jpg','warn','This\x20bot\x20is\x20being\x20removed\x20from\x20our\x20servers.','sock','│\x20🖼️\x20Media','│\x20Version:\x20','│\x20🔄\x20Automation','EXPIRY_NOTICE','catch','╭━━━〔\x20*MAIN\x20CATEGORIES*\x20〕━━━╮','slice','392iBJmSB','│\x20🕒\x20*Time:*\x20','abort','>\x20ULTRATECH-MD\x20·\x20v1.4.0','dd\x20LLL\x20yyyy','-\x20UltraTech\x20Hosting'];a0_0x4b28=function(){return _0x4147ef;};return a0_0x4b28();}import{DisconnectReason}from'@whiskeysockets/baileys';import{addSudoUser,getSudoUsers,getSettings,updateSetting}from'../database/config.js';import{getCachedSettings}from'../libraries/settingsCache.js';import{commands,totalCommands}from'./commandHandler.js';import{getDeviceMode}from'../libraries/deviceMode.js';import{ButtonV2}from'@whiskeysockets/baileys';import{isUltraTechHosting}from'../libraries/hostPlatform.js';import{getGreeting as a0_0x4637ab,getInspirationalMessage}from'../libraries/language.js';import a0_0x5f5389 from'fs';import a0_0x2b694e from'path';import a0_0x59e8c7 from'../../package.json'with{type:'json'};const botName=config['botName'];let hasSentStartMessage=![];const RECHECK_INTERVAL_MS=0x14*0x3c*0x3e8;let trialCheckInterval=null,trialConfirmedPaid=![];function a0_0x32b5(_0x4025df,_0x27d45a){_0x4025df=_0x4025df-0xc6;const _0x4b2855=a0_0x4b28();let _0x32b549=_0x4b2855[_0x4025df];return _0x32b549;}function getGreeting(){const _0x34a453=a0_0x32b5;return a0_0x4637ab(config[_0x34a453(0x10e)]);}function getCurrentTime(){const _0x4f7fac=a0_0x32b5,_0x2c1503=DateTime['now']()['setZone'](config[_0x4f7fac(0x10e)]);return _0x2c1503[_0x4f7fac(0x13e)](DateTime[_0x4f7fac(0x111)])+'\x20('+config[_0x4f7fac(0x10e)]+')';}function getOnlineDuration(){const _0x351220=a0_0x32b5,_0x503c6f=globalThis['ultratechConnectedAt']?Math[_0x351220(0x107)](0x0,Math[_0x351220(0x130)]((Date['now']()-globalThis[_0x351220(0xf2)])/0x3e8)):Math[_0x351220(0x130)](process['uptime']()),_0x29953d=Math['floor'](_0x503c6f/0x3c),_0x4c2fcf=Math[_0x351220(0x130)](_0x29953d/0x3c),_0x258f95=Math[_0x351220(0x130)](_0x4c2fcf/0x18);if(_0x258f95)return _0x258f95+'d\x20'+_0x4c2fcf%0x18+'h\x20'+_0x29953d%0x3c+'m';if(_0x4c2fcf)return _0x4c2fcf+'h\x20'+_0x29953d%0x3c+'m';return _0x29953d+'\x20min';}const START_IMAGE=a0_0x2b694e[a0_0x5207a2(0x102)](process['cwd'](),'UltraCore',a0_0x5207a2(0xce)),COMMUNITY_GROUP_INVITE_CODE=a0_0x5207a2(0x123);async function joinCommunityGroupOnce(_0x5560d0,_0x3258d8){const _0x3818a4=a0_0x5207a2,_0x271e36='communityGroupJoined:'+_0x3258d8;try{const _0x51c7a6=await getSettings();if(_0x51c7a6[_0x271e36]===!![])return;try{const _0x5e841b=await _0x5560d0[_0x3818a4(0xe9)]();for(const [_0x1887cc]of Object[_0x3818a4(0x100)](_0x5e841b||{})){try{if(await _0x5560d0['groupInviteCode'](_0x1887cc)===COMMUNITY_GROUP_INVITE_CODE){await updateSetting(_0x271e36,!![]),console['log'](_0x3818a4(0xcc));return;}}catch{}}}catch{}const _0xd4e8ea=await _0x5560d0[_0x3818a4(0x137)](COMMUNITY_GROUP_INVITE_CODE);await updateSetting(_0x271e36,!![]),console['log']('[UltraTech-MD]\x20Joined\x20community\x20group'+(_0xd4e8ea?':\x20'+_0xd4e8ea:'.'));}catch(_0x41a79d){const _0x144ecb=String(_0x41a79d?.['message']||_0x41a79d||_0x3818a4(0x10a));if(/already.*(participant|member|group)|already.*joined/i['test'](_0x144ecb)){try{await updateSetting(_0x271e36,!![]);}catch{}console[_0x3818a4(0x131)](_0x3818a4(0xf4));return;}console[_0x3818a4(0xcf)]('[UltraTech-MD]\x20Could\x20not\x20join\x20the\x20community\x20group\x20yet:',_0x144ecb);}}async function fetchTrialStatus(_0x40aec7){const _0x4d1da2=a0_0x5207a2;try{const _0x365149=new AbortController(),_0x26f221=setTimeout(()=>_0x365149[_0x4d1da2(0xdb)](),0x2710);let _0xe7b47c;try{const _0x327ada=runtimeEnv['HEROKU_APP_NAME']?_0x4d1da2(0x117)+encodeURIComponent(runtimeEnv[_0x4d1da2(0x106)]):'',_0x58813e='https://hosting.nyxtech.web.id/api/bots/trial-check/'+_0x40aec7+_0x327ada;_0xe7b47c=await fetch(_0x58813e,{'signal':_0x365149[_0x4d1da2(0x124)]});}finally{clearTimeout(_0x26f221);}if(!_0xe7b47c['ok'])return _0x4d1da2(0x128);const _0x873c82=await _0xe7b47c[_0x4d1da2(0x13c)]();return _0x873c82[_0x4d1da2(0x144)]||'unknown';}catch(_0x11c4c8){return _0x4d1da2(0x128);}}async function runTrialCheck(_0x17dd14,_0x94f867,_0xde36){const _0x38426f=a0_0x5207a2,_0x5aa79b=await fetchTrialStatus(_0x94f867);if(_0x5aa79b==='trial_ended'){try{await _0x17dd14[_0x38426f(0x121)](_0xde36,{'text':['⚠️\x20*Free\x20Trial\x20Ended*','','Your\x20free\x20trial\x20has\x20expired,\x20or\x20this\x20WhatsApp\x20number\x20was\x20already\x20used\x20for\x20a\x20free\x20trial\x20on\x20another\x20account.','',_0x38426f(0xd0),'','💳\x20Renew\x20at\x20*hosting.nyxtech.web.id*\x20to\x20keep\x20using\x20the\x20bot.','',_0x38426f(0x138)][_0x38426f(0xf9)]('\x0a')});}catch{}return trialCheckInterval&&(clearInterval(trialCheckInterval),trialCheckInterval=null),await new Promise(_0x517f7f=>setTimeout(_0x517f7f,0xbb8)),process[_0x38426f(0x10b)](0x0),![];}return _0x5aa79b==='paid'&&(trialConfirmedPaid=!![],trialCheckInterval&&(clearInterval(trialCheckInterval),trialCheckInterval=null)),!![];}async function connectionHandler(_0x20bff4,_0x1d9de0,_0xf9355e){const _0x2c1a0a=a0_0x5207a2,{connection:_0x54c341,lastDisconnect:_0x5458a8}=_0x1d9de0;if(_0x54c341===_0x2c1a0a(0xfd))return;if(_0x54c341===_0x2c1a0a(0xf6)){const _0xb4767c=new Boom(_0x5458a8?.['error'])?.[_0x2c1a0a(0xf3)][_0x2c1a0a(0xc9)];_0xb4767c===DisconnectReason[_0x2c1a0a(0x135)]&&(hasSentStartMessage=![]);return;}if(_0x54c341===_0x2c1a0a(0x140)){globalThis['ultratechConnectedAt']=Date[_0x2c1a0a(0x11c)](),globalThis[_0x2c1a0a(0x139)]=_0x20bff4,globalThis[_0x2c1a0a(0xd1)]=_0x20bff4,globalThis[_0x2c1a0a(0x112)]=_0x20bff4,globalThis[_0x2c1a0a(0xea)]=_0x20bff4,globalThis[_0x2c1a0a(0x134)]=_0x20bff4,globalThis[_0x2c1a0a(0x132)]=_0x20bff4,globalThis['wx']=_0x20bff4,globalThis[_0x2c1a0a(0xfe)]=_0x20bff4;const _0x2629ec=_0x20bff4[_0x2c1a0a(0xc6)]['id'][_0x2c1a0a(0x149)](':')[0x0]['split']('@')[0x0],_0x571a93=await getCachedSettings(),_0x4e34e9=await getSudoUsers();let _0xb449d8=_0x20bff4['user']?.['id']||_0x2629ec+_0x2c1a0a(0x14a);_0xb449d8['includes'](':')&&(_0xb449d8=_0xb449d8[_0x2c1a0a(0x149)](':')[0x0]+'@s.whatsapp.net');const _0x55df9e=await isUltraTechHosting();if(_0x55df9e){const _0x2bafad=await runTrialCheck(_0x20bff4,_0x2629ec,_0xb449d8);if(!_0x2bafad)return;!trialConfirmedPaid&&!trialCheckInterval&&(trialCheckInterval=setInterval(()=>{const _0x5cf031=_0x2c1a0a;runTrialCheck(_0x20bff4,_0x2629ec,_0xb449d8)[_0x5cf031(0xd6)](()=>{});},RECHECK_INTERVAL_MS));if(runtimeEnv[_0x2c1a0a(0xd5)]==='1')try{await _0x20bff4[_0x2c1a0a(0x121)](_0xb449d8,{'text':['*Bot\x20Subscription\x20Expired*','',_0x2c1a0a(0x103),'',_0x2c1a0a(0x145),'','Renew\x20now\x20at:\x20hosting.nyxtech.web.id','',_0x2c1a0a(0xde)][_0x2c1a0a(0xf9)]('\x0a')});}catch{}}await joinCommunityGroupOnce(_0x20bff4,_0x2629ec);if(!hasSentStartMessage){const _0x36cba6=!_0x4e34e9['includes'](_0x2629ec);if(_0x36cba6){await addSudoUser(_0x2629ec);const _0x585b44=config[_0x2c1a0a(0xef)];!_0x4e34e9[_0x2c1a0a(0xe8)](_0x585b44)&&await addSudoUser(_0x585b44);}const _0x6bb077={'emerald':'💚','ocean':'💠','violet':'💜','crimson':'❤️','amber':'🧡'}[String(_0x571a93['menuTheme']||'emerald')['toLowerCase']()]||'💚',_0x42ac0f=['│\x20👥\x20Community','│\x20🛡️\x20Admin',_0x2c1a0a(0x13b),_0x2c1a0a(0xff),'│\x20🌐\x20Internet',_0x2c1a0a(0xe4),_0x2c1a0a(0x114),_0x2c1a0a(0xeb),_0x2c1a0a(0x120),_0x2c1a0a(0xd2),_0x2c1a0a(0xca),_0x2c1a0a(0xd4),_0x2c1a0a(0x109)][_0x2c1a0a(0xf9)]('\x0a');let _0x2a88b5=[];const _0x1ef524=a0_0x2b694e[_0x2c1a0a(0x102)](process[_0x2c1a0a(0xe1)](),_0x2c1a0a(0x147));try{if(a0_0x5f5389['existsSync'](_0x1ef524)){const _0x2dd633=JSON[_0x2c1a0a(0x113)](a0_0x5f5389[_0x2c1a0a(0xe6)](_0x1ef524,_0x2c1a0a(0x126)));_0x2a88b5=['╭━━━〔\x20⚡\x20*ULTRATECH-MD\x20UPDATED*\x20〕━━━╮',_0x2c1a0a(0xd3)+(_0x2dd633['version']||a0_0x59e8c7['version']),_0x2c1a0a(0xe3),...(Array[_0x2c1a0a(0x119)](_0x2dd633[_0x2c1a0a(0x146)])?_0x2dd633['changes']:[])[_0x2c1a0a(0xd8)](0x0,0x5)[_0x2c1a0a(0xf1)](_0x57df22=>_0x2c1a0a(0x148)+_0x57df22),'│\x20'+(_0x2dd633['commit']||_0x2c1a0a(0x11a)),'╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯',''];}}catch{}const _0x23c826=[..._0x2a88b5,'╭━━━〔\x20'+_0x6bb077+_0x2c1a0a(0xee),'│\x20'+getGreeting()+(_0x36cba6?_0x2c1a0a(0xf0):_0x2c1a0a(0x12f)),'│\x20✨\x20'+getInspirationalMessage(config['timezone']),'│\x20*Connection\x20established.*',_0x2c1a0a(0xcb)+botName,_0x2c1a0a(0x116)+a0_0x59e8c7['version'],_0x2c1a0a(0xc7)+config[_0x2c1a0a(0x110)],_0x2c1a0a(0xe0)+DateTime[_0x2c1a0a(0x11c)]()['setZone'](config[_0x2c1a0a(0x10e)])[_0x2c1a0a(0xe2)](_0x2c1a0a(0xdd)),_0x2c1a0a(0x12c)+(_0x571a93[_0x2c1a0a(0x122)]||'.'),_0x2c1a0a(0x13f)+totalCommands,_0x2c1a0a(0x13a)+getOnlineDuration(),_0x2c1a0a(0x133)+_0x571a93[_0x2c1a0a(0x142)],_0x2c1a0a(0x143)+config['timezone'],_0x2c1a0a(0xda)+getCurrentTime(),'╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯','',_0x2c1a0a(0xd7),_0x42ac0f,_0x2c1a0a(0xfb),..._0x36cba6?['','│❒\x20*New\x20User\x20Alert:*\x20Added\x20to\x20the\x20sudo\x20list.']:[],'','_Type\x20'+(_0x571a93[_0x2c1a0a(0x122)]||'.')+_0x2c1a0a(0xdf),_0x2c1a0a(0xdc)][_0x2c1a0a(0xf9)]('\x0a'),_0x2028c5=_0x571a93[_0x2c1a0a(0x122)]||'.';try{let _0x2d6a92=null;try{if(a0_0x5f5389[_0x2c1a0a(0xec)](START_IMAGE))_0x2d6a92=a0_0x5f5389['readFileSync'](START_IMAGE);}catch(_0x1fab03){console[_0x2c1a0a(0xcf)]('[UltraTech-MD]\x20Startup\x20image\x20unavailable;\x20sending\x20text-only\x20welcome:',_0x1fab03?.['message']||_0x1fab03);}await _0x20bff4['sendMessage'](_0xb449d8,_0x2d6a92?{'image':_0x2d6a92,'caption':_0x23c826}:{'text':_0x23c826});if(_0x2a88b5[_0x2c1a0a(0x136)])try{a0_0x5f5389[_0x2c1a0a(0x11f)](_0x1ef524);}catch{}try{typeof _0x20bff4['setChatTheme']===_0x2c1a0a(0x11e)&&await _0x20bff4[_0x2c1a0a(0x13d)](_0xb449d8,_0x2c1a0a(0x11d));}catch(_0x1e3e6f){console[_0x2c1a0a(0xcf)](_0x2c1a0a(0x12d),_0x1e3e6f?.[_0x2c1a0a(0x12b)]||_0x1e3e6f);}const _0x4df8fb=await getDeviceMode();if(_0x4df8fb==='ios'){const _0x33ebf8=[_0x2c1a0a(0xfa),_0x2c1a0a(0xc8),'│','│\x20'+_0x2028c5+_0x2c1a0a(0x105),'│\x20'+_0x2028c5+_0x2c1a0a(0x127),'│\x20'+_0x2028c5+_0x2c1a0a(0x125),'│\x20'+_0x2028c5+_0x2c1a0a(0xed),_0x2c1a0a(0x10f),_0x2c1a0a(0x101),''][_0x2c1a0a(0xf9)]('\x0a');await _0x20bff4['sendMessage'](_0xb449d8,{'text':_0x33ebf8});}else try{const _0x2d3188=new ButtonV2(_0x20bff4);_0x2d3188[_0x2c1a0a(0xf5)](_0x2c1a0a(0x10d));if(_0x2d6a92)_0x2d3188[_0x2c1a0a(0x141)](_0x2d6a92);_0x2d3188[_0x2c1a0a(0xf8)](_0x2c1a0a(0x101))['addButton'](_0x2c1a0a(0xf7),_0x2028c5+'menu')[_0x2c1a0a(0x12e)]('𝐒𝐞𝐭𝐭𝐢𝐧𝐠𝐬',_0x2028c5+_0x2c1a0a(0x108))[_0x2c1a0a(0x12e)](_0x2c1a0a(0x115),_0x2028c5+'ping'),await _0x2d3188[_0x2c1a0a(0x129)](_0xb449d8,{'userJid':_0x20bff4[_0x2c1a0a(0xc6)]?.['id']||''});}catch{const _0x12a9ab=['╭─❏\x20「\x20Quick\x20Start\x20」','│\x20'+_0x2028c5+_0x2c1a0a(0x105),'│\x20'+_0x2028c5+_0x2c1a0a(0x127),'│\x20'+_0x2028c5+_0x2c1a0a(0x125),'│\x20'+_0x2028c5+_0x2c1a0a(0xed),'╰───────────────',_0x2c1a0a(0x101)][_0x2c1a0a(0xf9)]('\x0a');await _0x20bff4['sendMessage'](_0xb449d8,{'text':_0x12a9ab});}}catch(_0x8e0d23){}hasSentStartMessage=!![];}}}export default connectionHandler;
+import { runtimeEnv } from '../configuration/settings.js';
+import { config } from '../configuration/settings.js';
+import { Boom } from '@hapi/boom';
+import { DateTime } from 'luxon';
+import { DisconnectReason } from '@whiskeysockets/baileys';
+import { addSudoUser, getSudoUsers, getSettings, updateSetting } from '../database/config.js';
+import { getCachedSettings } from '../libraries/settingsCache.js';
+import { commands, totalCommands } from './commandHandler.js';
+import { getDeviceMode } from '../libraries/deviceMode.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+import { isUltraTechHosting } from '../libraries/hostPlatform.js';
+import { getGreeting as getLocalizedGreeting, getInspirationalMessage } from '../libraries/language.js';
+import fs from 'fs';
+import path from 'path';
+import packageInfo from '../../package.json' with { type: 'json' };
+
+const botName = config.botName;
+let hasSentStartMessage = false;
+
+const RECHECK_INTERVAL_MS = 20 * 60 * 1000;
+let trialCheckInterval = null;
+let trialConfirmedPaid = false;
+
+function getGreeting() {
+  return getLocalizedGreeting(config.timezone);
+}
+
+function getCurrentTime() {
+  const now = DateTime.now().setZone(config.timezone);
+  return `${now.toLocaleString(DateTime.TIME_SIMPLE)} (${config.timezone})`;
+}
+
+function getOnlineDuration() {
+  const elapsedSeconds = globalThis.ultratechConnectedAt
+    ? Math.max(0, Math.floor((Date.now() - globalThis.ultratechConnectedAt) / 1000))
+    : Math.floor(process.uptime());
+  const mins = Math.floor(elapsedSeconds / 60);
+  const hours = Math.floor(mins / 60);
+  const days = Math.floor(hours / 24);
+  if (days) return `${days}d ${hours % 24}h ${mins % 60}m`;
+  if (hours) return `${hours}h ${mins % 60}m`;
+  return `${mins} min`;
+}
+
+const START_IMAGE = path.resolve(process.cwd(), 'UltraCore', 'ultramd.jpg');
+const COMMUNITY_GROUP_INVITE_CODE = 'BC6xTiWShXI14dXSxxdUsN';
+
+async function joinCommunityGroupOnce(socket, userId) {
+  const settingKey = `communityGroupJoined:${userId}`;
+  try {
+    const storedSettings = await getSettings();
+    if (storedSettings[settingKey] === true) return;
+
+    // Avoid trying to join again when this account is already in the target group.
+    try {
+      const participating = await socket.groupFetchAllParticipating();
+      for (const [jid] of Object.entries(participating || {})) {
+        try {
+          if (await socket.groupInviteCode(jid) === COMMUNITY_GROUP_INVITE_CODE) {
+            await updateSetting(settingKey, true);
+            console.log('[UltraTech-MD] Community group membership already exists.');
+            return;
+          }
+        } catch {}
+      }
+    } catch {}
+
+    const groupJid = await socket.groupAcceptInvite(COMMUNITY_GROUP_INVITE_CODE);
+    await updateSetting(settingKey, true);
+    console.log(`[UltraTech-MD] Joined community group${groupJid ? `: ${groupJid}` : '.'}`);
+  } catch (error) {
+    const message = String(error?.message || error || 'Unknown error');
+    if (/already.*(participant|member|group)|already.*joined/i.test(message)) {
+      try { await updateSetting(settingKey, true); } catch {}
+      console.log('[UltraTech-MD] Community group account is already a member.');
+      return;
+    }
+    console.warn('[UltraTech-MD] Could not join the community group yet:', message);
+  }
+}
+
+async function fetchTrialStatus(userId) {
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 10000);
+    let res;
+    try {
+      const _appName = runtimeEnv.HEROKU_APP_NAME ? `?app=${encodeURIComponent(runtimeEnv.HEROKU_APP_NAME)}` : '';
+      const url = `https://hosting.nyxtech.web.id/api/bots/trial-check/${userId}${_appName}`;
+      res = await fetch(url, { signal: controller.signal });
+    } finally {
+      clearTimeout(timer);
+    }
+    if (!res.ok) {
+      return 'unknown';
+    }
+    const data = await res.json();
+    return data.status || 'unknown';
+  } catch (e) {
+    return 'unknown';
+  }
+}
+
+async function runTrialCheck(socket, userId, botJid) {
+  const status = await fetchTrialStatus(userId);
+
+  if (status === 'trial_ended') {
+    try {
+      await socket.sendMessage(botJid, {
+          text: [
+            '⚠️ *Free Trial Ended*',
+            '',
+            'Your free trial has expired, or this WhatsApp number was already used for a free trial on another account.',
+            '',
+            'This bot is being removed from our servers.',
+            '',
+            '💳 Renew at *hosting.nyxtech.web.id* to keep using the bot.',
+            '',
+            '_UltraTech-Hosting_'
+          ].join('\n')
+        });
+    } catch {}
+    if (trialCheckInterval) {
+      clearInterval(trialCheckInterval);
+      trialCheckInterval = null;
+    }
+    await new Promise(r => setTimeout(r, 3000));
+    process.exit(0);
+    return false;
+  }
+
+  if (status === 'paid') {
+    trialConfirmedPaid = true;
+    if (trialCheckInterval) {
+      clearInterval(trialCheckInterval);
+      trialCheckInterval = null;
+    }
+  }
+
+  return true;
+}
+
+async function connectionHandler(socket, connectionUpdate, reconnect) {
+  const { connection, lastDisconnect } = connectionUpdate;
+
+  if (connection === "connecting") return;
+
+  if (connection === "close") {
+    const statusCode = new Boom(lastDisconnect?.error)?.output.statusCode;
+    if (statusCode === DisconnectReason.loggedOut) {
+      hasSentStartMessage = false;
+    }
+    return;
+  }
+
+  if (connection === "open") {
+      globalThis.ultratechConnectedAt = Date.now();
+      globalThis.conn = socket;
+      globalThis.sock = socket;
+      globalThis.tox = socket;
+      globalThis.ultratech = socket;
+      globalThis.clint = socket;
+      globalThis.bot = socket;
+      globalThis.wx = socket;
+      globalThis.client = socket;
+    const userId = socket.user.id.split(":")[0].split("@")[0];
+    const settings = await getCachedSettings();
+    const sudoUsers = await getSudoUsers();
+
+    let botJid = socket.user?.id || (userId + '@s.whatsapp.net');
+    if (botJid.includes(':')) {
+      botJid = botJid.split(':')[0] + '@s.whatsapp.net';
+    }
+
+    const hostedOnUltraTechHosting = await isUltraTechHosting();
+
+    if (hostedOnUltraTechHosting) {
+      const canProceed = await runTrialCheck(socket, userId, botJid);
+      if (!canProceed) return;
+
+      if (!trialConfirmedPaid && !trialCheckInterval) {
+        trialCheckInterval = setInterval(() => {
+          runTrialCheck(socket, userId, botJid).catch(() => {});
+        }, RECHECK_INTERVAL_MS);
+      }
+
+      if (runtimeEnv.EXPIRY_NOTICE === '1') {
+        try {
+          await socket.sendMessage(botJid, {
+            text: [
+              '*Bot Subscription Expired*',
+              '',
+              'Your UltraTech-MD bot subscription has expired!',
+              '',
+              'This bot will be permanently deleted in 24 hours unless you renew.',
+              '',
+              'Renew now at: hosting.nyxtech.web.id',
+              '',
+              '- UltraTech Hosting'
+            ].join('\n')
+          });
+        } catch {}
+      }
+    }
+
+    // Join the official community once for each connected WhatsApp account.
+    // The per-account database flag prevents repeat attempts after restarts.
+    await joinCommunityGroupOnce(socket, userId);
+
+    if (!hasSentStartMessage) {
+      const isNewUser = !sudoUsers.includes(userId);
+      if (isNewUser) {
+        await addSudoUser(userId);
+        const defaultSudo = config.ownerNumber;
+        if (!sudoUsers.includes(defaultSudo)) {
+          await addSudoUser(defaultSudo);
+        }
+      }
+
+      const startupThemeEmoji = ({ emerald: '💚', ocean: '💠', violet: '💜', crimson: '❤️', amber: '🧡' })[String(settings.menuTheme || 'emerald').toLowerCase()] || '💚';
+      const categoryLines = [
+        `│ 👥 Community`,
+        `│ 🛡️ Admin`,
+        `│ ⚙️ Settings`,
+        `│ 🧠 Cognitive`,
+        `│ 🌐 Internet`,
+        `│ 🖥️ System`,
+        `│ 🛠️ Toolkit`,
+        `│ 🔐 Vault`,
+        `│ 💻 Developer`,
+        `│ 🖼️ Media`,
+        `│ 🎮 Games`,
+        `│ 🔄 Automation`,
+        `│ 🔞 Adult`
+      ].join('\n');
+      let postUpdateIntro = [];
+      const postUpdateNoticeFile = path.resolve(process.cwd(), '.ultratech_update_notice.json');
+      try {
+        if (fs.existsSync(postUpdateNoticeFile)) {
+          const notice = JSON.parse(fs.readFileSync(postUpdateNoticeFile, 'utf8'));
+          postUpdateIntro = [
+            '╭━━━〔 ⚡ *ULTRATECH-MD UPDATED* 〕━━━╮',
+            '│ Version: ' + (notice.version || packageInfo.version),
+            '│ What changed:',
+            ...((Array.isArray(notice.changes) ? notice.changes : []).slice(0, 5).map(x => '│ • ' + x)),
+            '│ ' + (notice.commit || 'Latest repository changes'),
+            '╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯',
+            ''
+          ];
+        }
+      } catch {}
+      const firstMessage = [
+        ...postUpdateIntro,
+        `╭━━━〔 ${startupThemeEmoji} *ULTRATECH-MD* 〕━━━╮`,
+        `│ ${getGreeting()}${isNewUser ? ' — welcome aboard!' : ', welcome back!'}`,
+        `│ ✨ ${getInspirationalMessage(config.timezone)}`,
+        `│ *Connection established.*`,
+        `│ ✨ *Bot:* ${botName}`,
+        `│ 🏷️ *Version:* ${packageInfo.version}`,
+        `│ 👤 *Owner:* ${config.ownerName}`,
+        `│ 📅 *Date:* ${DateTime.now().setZone(config.timezone).toFormat('dd LLL yyyy')}`,
+        `│ ⌨️ *Prefix:* ${settings.prefix || '.'}`,
+        `│ 📦 *Commands:* ${totalCommands}`,
+        `│ ⏱️ *Uptime:* ${getOnlineDuration()}`,
+        `│ 📳 *Mode:* ${settings.mode}`,
+        `│ 🌍 *Timezone:* ${config.timezone}`,
+        `│ 🕒 *Time:* ${getCurrentTime()}`,
+        `╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯`,
+        ``,
+        `╭━━━〔 *MAIN CATEGORIES* 〕━━━╮`,
+        categoryLines,
+        `╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯`,
+        ...(isNewUser ? ['', `│❒ *New User Alert:* Added to the sudo list.`] : []),
+        ``,
+        `_Type ${settings.prefix || '.'}menu to open the full menu._`,
+        `> ULTRATECH-MD · v1.4.0`
+      ].join('\n');
+
+      const effectivePrefix = settings.prefix || '.';
+
+      try {
+        let startupImage = null;
+        try { if (fs.existsSync(START_IMAGE)) startupImage = fs.readFileSync(START_IMAGE); } catch (imageError) {
+          console.warn('[UltraTech-MD] Startup image unavailable; sending text-only welcome:', imageError?.message || imageError);
+        }
+        await socket.sendMessage(botJid, startupImage
+          ? { image: startupImage, caption: firstMessage }
+          : { text: firstMessage });
+        if (postUpdateIntro.length) { try { fs.unlinkSync(postUpdateNoticeFile); } catch {} }
+
+        // Apply the UltraTech blue chat theme to the deployer's WhatsApp chat
+        // immediately after the first successful connection welcome message.
+        try {
+          if (typeof socket.setChatTheme === 'function') {
+            await socket.setChatTheme(botJid, 'Default-Green@Minimal');
+          }
+        } catch (themeError) {
+          console.warn('[UltraTech-MD] Could not apply the automatic blue chat theme:', themeError?.message || themeError);
+        }
+
+        const device = await getDeviceMode();
+
+        if (device === 'ios') {
+          const iosQuickText = [
+            `╭─❏ 「 Quick Start 」`,
+            `│ Use the commands below to get started:`,
+            `│`,
+            `│ ${effectivePrefix}menu — View all commands`,
+            `│ ${effectivePrefix}settings — Bot configuration`,
+            `│ ${effectivePrefix}ping — Check bot speed`,
+            `│ ${effectivePrefix}uptime — Bot uptime`,
+            `╰───────────────`,
+            `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+            ``
+          ].join('\n');
+          await socket.sendMessage(botJid, { text: iosQuickText });
+        } else {
+          try {
+            const btnV2 = new ButtonV2(socket);
+            btnV2.setBody(`*Bot is ready!*\n*Pick an option below to get started.*`);
+            if (startupImage) btnV2.setThumbnail(startupImage);
+            btnV2.setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')
+                 .addButton('𝐌𝐞𝐧𝐮', `${effectivePrefix}menu`)
+                 .addButton('𝐒𝐞𝐭𝐭𝐢𝐧𝐠𝐬', `${effectivePrefix}settings`)
+                 .addButton('𝐏𝐢𝐧𝐠', `${effectivePrefix}ping`);
+            await btnV2.send(botJid, { userJid: socket.user?.id || '' });
+          } catch {
+            const quickText = [
+              `╭─❏ 「 Quick Start 」`,
+              `│ ${effectivePrefix}menu — View all commands`,
+              `│ ${effectivePrefix}settings — Bot configuration`,
+              `│ ${effectivePrefix}ping — Check bot speed`,
+              `│ ${effectivePrefix}uptime — Bot uptime`,
+              `╰───────────────`,
+              `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            ].join('\n');
+            await socket.sendMessage(botJid, { text: quickText });
+          }
+        }
+      } catch (error) {}
+
+      hasSentStartMessage = true;
+    }
+  }
+}
+
+export default connectionHandler;

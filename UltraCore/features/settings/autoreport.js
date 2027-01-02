@@ -1,1 +1,100 @@
-const a0_0x39bfc7=a0_0x5866;(function(_0x27e3f3,_0x578c1b){const _0xa9805b=a0_0x5866,_0x2ba92c=_0x27e3f3();while(!![]){try{const _0x341394=parseInt(_0xa9805b(0xd3))/0x1+-parseInt(_0xa9805b(0xb3))/0x2+-parseInt(_0xa9805b(0xd0))/0x3*(parseInt(_0xa9805b(0xcf))/0x4)+parseInt(_0xa9805b(0xb1))/0x5*(-parseInt(_0xa9805b(0xc9))/0x6)+-parseInt(_0xa9805b(0xce))/0x7+-parseInt(_0xa9805b(0xaf))/0x8*(parseInt(_0xa9805b(0xb2))/0x9)+parseInt(_0xa9805b(0xbe))/0xa*(parseInt(_0xa9805b(0xbc))/0xb);if(_0x341394===_0x578c1b)break;else _0x2ba92c['push'](_0x2ba92c['shift']());}catch(_0x506b2e){_0x2ba92c['push'](_0x2ba92c['shift']());}}}(a0_0xa8f6,0x454de));function a0_0x5866(_0x5e865f,_0x26a3a4){_0x5e865f=_0x5e865f-0xa8;const _0xa8f684=a0_0xa8f6();let _0x58662e=_0xa8f684[_0x5e865f];return _0x58662e;}import{sendInteractive}from'../../libraries/sendInteractive.js';import{generateAndSendReport}from'../../runtime-features/autoreport.js';import{getGroupSettings,updateGroupSetting}from'../../database/config.js';const _intervals=new Map(),_lastReportTimes=new Map(),REPORT_INTERVAL=0x18*0x3c*0x3c*0x3e8,fmt=_0x56d5a9=>a0_0x39bfc7(0xd2)+_0x56d5a9+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';async function runReport(_0x44eb13,_0x2a5e70){const _0x30de2b=await generateAndSendReport(_0x44eb13,_0x2a5e70);return _lastReportTimes['set'](_0x2a5e70,Date['now']()),_0x30de2b;}function startAutoReport(_0x2186dd,_0x13d693){const _0x59c5d3=a0_0x39bfc7;if(_intervals['has'](_0x13d693))clearInterval(_intervals['get'](_0x13d693));const _0x343fe5=setInterval(async()=>{const _0x2ca8b2=a0_0x5866;try{await generateAndSendReport(_0x2186dd,_0x13d693),_lastReportTimes['set'](_0x13d693,Date['now']());}catch(_0x2acb96){console[_0x2ca8b2(0xa8)](_0x2ca8b2(0xaa),_0x2acb96['message']);}},REPORT_INTERVAL);_intervals[_0x59c5d3(0xc1)](_0x13d693,_0x343fe5);}function stopAutoReport(_0x50dc0b){const _0x5608c4=a0_0x39bfc7;_intervals[_0x5608c4(0xc0)](_0x50dc0b)&&(clearInterval(_intervals[_0x5608c4(0xb4)](_0x50dc0b)),_intervals[_0x5608c4(0xad)](_0x50dc0b));}function a0_0xa8f6(){const _0x1a9156=['*\x0a│\x20Last\x20report:\x20','h\x20ago','17318686GiAALA','Never','10ljyfUL','sendMessage','has','set','autorp','includes','autoreport\x20now\x20—\x20post\x20report\x20immediately\x0a│\x20\x0a│\x20Aliases:\x20','Auto-report\x20is\x20currently\x20*','autoreport\x20off\x20—\x20disable\x0a│\x20','stop','Toggle\x20automatic\x20daily\x20group\x20stats\x20report\x20to\x20group\x20status.\x20Admins\x20only.','6PqMZgU','enable','Auto-report\x20DISABLED.\x0a│\x20No\x20more\x20daily\x20spam\x20to\x20your\x20group\x20status.','reactKey','false','3442285gKFkbC','228dPdkIH','2271PvVmtA','true','╭─❏\x20「\x20AUTOREPORT」\x0a│\x20','84873vRzVCT','\x0a│\x20\x0a│\x20Usage:\x0a│\x20','arp','error','autoreport\x20off','[AUTOREPORT]\x20scheduled\x20report\x20failed:','Auto-report\x20ENABLED!\x0a│\x20I\x20will\x20post\x20group\x20stats\x20to\x20status\x20every\x2024\x20hours.\x0a│\x20\x0a│\x20Turn\x20off:\x20','chat','delete','send','984uophHd','force','1643010ouPqwm','23301yqVinQ','386952ySsFDC','get','off','catch','now','autoreport','Failed\x20to\x20generate\x20report.\x20Not\x20enough\x20chat\x20data\x20yet.'];a0_0xa8f6=function(){return _0x1a9156;};return a0_0xa8f6();}export default{'name':a0_0x39bfc7(0xb8),'aliases':[a0_0x39bfc7(0xc2),a0_0x39bfc7(0xd5),'dailyreport'],'description':a0_0x39bfc7(0xc8),'run':async _0x17cd9b=>{const _0x3836f3=a0_0x39bfc7,{client:_0x496334,m:_0x3404ec,args:_0x54bf7b,isAdmin:_0x4c82f0,isDev:_0x53aeab,Owner:_0x1f3e33,prefix:_0x59acb5}=_0x17cd9b;if(!_0x3404ec['isGroup'])return await _0x496334['sendMessage'](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'❌','key':_0x3404ec[_0x3836f3(0xcc)]}})[_0x3836f3(0xb6)](()=>{}),sendInteractive(_0x496334,_0x3404ec,fmt('Groups\x20only.\x20This\x20is\x20a\x20group\x20feature.'));if(!_0x4c82f0&&!_0x53aeab&&!_0x1f3e33)return await _0x496334[_0x3836f3(0xbf)](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'❌','key':_0x3404ec[_0x3836f3(0xcc)]}})[_0x3836f3(0xb6)](()=>{}),sendInteractive(_0x496334,_0x3404ec,fmt('Admins\x20only.\x20You\x27re\x20not\x20special\x20enough.'));const _0x30bed1=(_0x54bf7b[0x0]||'')['toLowerCase']()['trim']();if(_0x30bed1==='now'||_0x30bed1===_0x3836f3(0xae)||_0x30bed1===_0x3836f3(0xb0)){await _0x496334[_0x3836f3(0xbf)](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'⌛','key':_0x3404ec[_0x3836f3(0xcc)]}});const _0x4ef357=await runReport(_0x496334,_0x3404ec[_0x3836f3(0xac)]);return _0x4ef357?(await _0x496334['sendMessage'](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'✅','key':_0x3404ec[_0x3836f3(0xcc)]}}),sendInteractive(_0x496334,_0x3404ec,fmt('Daily\x20report\x20posted\x20to\x20group\x20status!\x0a│\x20Next\x20auto-report\x20in\x2024\x20hours.\x0a│\x20\x0a│\x20Turn\x20off\x20anytime:\x20'+(_0x59acb5||'.')+_0x3836f3(0xa9)))):(await _0x496334[_0x3836f3(0xbf)](_0x3404ec['chat'],{'react':{'text':'❌','key':_0x3404ec[_0x3836f3(0xcc)]}})[_0x3836f3(0xb6)](()=>{}),sendInteractive(_0x496334,_0x3404ec,fmt(_0x3836f3(0xb9))));}if(['on',_0x3836f3(0xca),'start',_0x3836f3(0xd1)]['includes'](_0x30bed1)){try{await updateGroupSetting(_0x3404ec[_0x3836f3(0xac)],'autoreport',0x1);}catch{}return startAutoReport(_0x496334,_0x3404ec[_0x3836f3(0xac)]),await _0x496334[_0x3836f3(0xbf)](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'✅','key':_0x3404ec['reactKey']}}),sendInteractive(_0x496334,_0x3404ec,fmt(_0x3836f3(0xab)+(_0x59acb5||'.')+_0x3836f3(0xa9)));}if([_0x3836f3(0xb5),'disable',_0x3836f3(0xc7),_0x3836f3(0xcd)][_0x3836f3(0xc3)](_0x30bed1)){try{await updateGroupSetting(_0x3404ec['chat'],_0x3836f3(0xb8),0x0);}catch{}return stopAutoReport(_0x3404ec['chat']),await _0x496334[_0x3836f3(0xbf)](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'❌','key':_0x3404ec['reactKey']}}),sendInteractive(_0x496334,_0x3404ec,fmt(_0x3836f3(0xcb)));}const _0x58aca0=await getGroupSettings(_0x3404ec[_0x3836f3(0xac)]),_0x3c2e60=_0x58aca0?.[_0x3836f3(0xb8)]===!![]||_0x58aca0?.['autoreport']===0x1,_0x305241=_lastReportTimes['get'](_0x3404ec[_0x3836f3(0xac)])||0x0,_0x5b0069=Date[_0x3836f3(0xb7)]()-_0x305241,_0x90fbc5=_0x305241>0x0?Math['floor'](_0x5b0069/0x36ee80)+_0x3836f3(0xbb):_0x3836f3(0xbd);return await _0x496334[_0x3836f3(0xbf)](_0x3404ec[_0x3836f3(0xac)],{'react':{'text':'📋','key':_0x3404ec[_0x3836f3(0xcc)]}})['catch'](()=>{}),sendInteractive(_0x496334,_0x3404ec,fmt(_0x3836f3(0xc5)+(_0x3c2e60?'ON':'OFF')+_0x3836f3(0xba)+_0x90fbc5+_0x3836f3(0xd4)+(_0x59acb5||'.')+'autoreport\x20on\x20—\x20enable\x20daily\x20reports\x0a│\x20'+(_0x59acb5||'.')+_0x3836f3(0xc6)+(_0x59acb5||'.')+_0x3836f3(0xc4)+(_0x59acb5||'.')+'autorp,\x20'+(_0x59acb5||'.')+'arp'));}};export{startAutoReport,stopAutoReport};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { generateAndSendReport } from '../../runtime-features/autoreport.js';
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+
+const _intervals = new Map();
+const _lastReportTimes = new Map();
+
+const REPORT_INTERVAL = 24 * 60 * 60 * 1000;
+
+const fmt = (msg) => `╭─❏ 「 AUTOREPORT」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+async function runReport(client, jid) {
+    const result = await generateAndSendReport(client, jid);
+    _lastReportTimes.set(jid, Date.now());
+    return result;
+}
+
+function startAutoReport(client, jid) {
+    if (_intervals.has(jid)) clearInterval(_intervals.get(jid));
+    const id = setInterval(async () => {
+        try {
+            await generateAndSendReport(client, jid);
+            _lastReportTimes.set(jid, Date.now());
+        } catch (e) {
+            console.error('[AUTOREPORT] scheduled report failed:', e.message);
+        }
+    }, REPORT_INTERVAL);
+    _intervals.set(jid, id);
+}
+
+function stopAutoReport(jid) {
+    if (_intervals.has(jid)) {
+        clearInterval(_intervals.get(jid));
+        _intervals.delete(jid);
+    }
+}
+
+export default {
+    name: 'autoreport',
+    aliases: ['autorp', 'arp', 'dailyreport'],
+    description: 'Toggle automatic daily group stats report to group status. Admins only.',
+    run: async (context) => {
+        const { client, m, args, isAdmin, isDev, Owner, prefix } = context;
+
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Groups only. This is a group feature.'));
+        }
+
+        if (!isAdmin && !isDev && !Owner) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt("Admins only. You're not special enough."));
+        }
+
+        const arg = (args[0] || '').toLowerCase().trim();
+
+        if (arg === 'now' || arg === 'send' || arg === 'force') {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const ok = await runReport(client, m.chat);
+            if (ok) {
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt('Daily report posted to group status!\n│ Next auto-report in 24 hours.\n│ \n│ Turn off anytime: ' + (prefix || '.') + 'autoreport off'));
+            } else {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Failed to generate report. Not enough chat data yet.'));
+            }
+        }
+
+        if (['on', 'enable', 'start', 'true'].includes(arg)) {
+            try {
+                await updateGroupSetting(m.chat, 'autoreport', 1);
+            } catch {}
+            startAutoReport(client, m.chat);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, fmt('Auto-report ENABLED!\n│ I will post group stats to status every 24 hours.\n│ \n│ Turn off: ' + (prefix || '.') + 'autoreport off'));
+        }
+
+        if (['off', 'disable', 'stop', 'false'].includes(arg)) {
+            try {
+                await updateGroupSetting(m.chat, 'autoreport', 0);
+            } catch {}
+            stopAutoReport(m.chat);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, fmt('Auto-report DISABLED.\n│ No more daily spam to your group status.'));
+        }
+
+        const gs = await getGroupSettings(m.chat);
+        const isEnabled = gs?.autoreport === true || gs?.autoreport === 1;
+        const lastTime = _lastReportTimes.get(m.chat) || 0;
+        const timeSinceLast = Date.now() - lastTime;
+        const timeStr = lastTime > 0
+            ? `${Math.floor(timeSinceLast / 3600000)}h ago`
+            : 'Never';
+
+        await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(`Auto-report is currently *${isEnabled ? 'ON' : 'OFF'}*\n│ Last report: ${timeStr}\n│ \n│ Usage:\n│ ${(prefix || '.')}autoreport on — enable daily reports\n│ ${(prefix || '.')}autoreport off — disable\n│ ${(prefix || '.')}autoreport now — post report immediately\n│ \n│ Aliases: ${(prefix || '.')}autorp, ${(prefix || '.')}arp`));
+    }
+};
+
+export { startAutoReport, stopAutoReport };

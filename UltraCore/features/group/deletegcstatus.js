@@ -1,1 +1,187 @@
-const a0_0x51f16e=a0_0x2b97;function a0_0x3a20(){const _0x48ffa5=['catch','list','find','@g.us','status','fromMe','some','That\x20number\x20is\x20out\x20of\x20range.\x0a│\x20This\x20group\x20only\x20has\x20','5073448elCJhA','length','key','357321LGFShG','sender','remoteJid','toUpperCase','chat','contextInfo','replace','split','Unknown','phoneNumber','I\x20am\x20not\x20an\x20admin\x20in\x20that\x20group,\x20so\x20I\x20cannot\x20delete\x20its\x20statuses.','admin','function','reactKey','Africa/Nairobi','stanzaId','Deleted\x20that\x20group\x20status.','add','475HFeVlT','You\x20are\x20not\x20an\x20admin\x20in\x20that\x20group.','filter','delgcstatus','participants','superadmin','2-digit','168980faaQQW','You’re\x20not\x20the\x20owner\x20or\x20a\x20group\x20admin.\x20This\x20command\x20is\x20admins\x20only.','participantAlt','dgc','Could\x20not\x20delete\x20that\x20status.\x0a│\x20It\x20may\x20already\x20be\x20gone,\x20or\x20I\x20may\x20not\x20have\x20the\x20rights\x20to\x20remove\x20it.','That\x20status\x20ID\x20is\x20not\x20on\x20record\x20for\x20this\x20group.\x0a│\x20Reply\x20to\x20the\x20status\x20with\x20.dgs\x20to\x20delete\x20it\x20instead.','error','endsWith','Give\x20me\x20a\x20group\x20JID.\x0a│\x20Usage:\x20*','[DELETEGCSTATUS]\x20reply\x20delete\x20failed:','dgs','deletegcstatus','toLowerCase','410710BuplCX','7WcKCIR','message','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','24345eTEufT','jid','join','map','Delete\x20group\x20statuses\x20in\x20a\x20group.\x20Usage:\x20reply\x20to\x20a\x20status\x20with\x20.dgs,\x20or\x20.dgc\x20(in\x20group),\x20.dgc\x20list,\x20.dgc\x20<number>,\x20.dgc\x20<statusId>,\x20or\x20.dgc\x20<groupJid>','slice','234hdHjZp','Deleted\x20*','test','*\x20group\x20status','user','sendMessage','\x20status','phone_number','36264mUOSBn','Group\x20statuses\x20on\x20record\x20(','574984DygDfI','│\x20Use\x20.dgs\x20<number>\x20to\x20delete\x20just\x20one,\x20or\x20.dgs\x20to\x20delete\x20them\x20all.','*\x20—\x20check\x20my\x20admin\x20rights.','has','type','toLocaleString','push','\x20—\x20','[DELETEGCSTATUS]\x20deleteGroupStatus\x20failed,\x20trying\x20fallback:','participant','lid','Can\x27t\x20reach\x20that\x20group.\x0a│\x20Check\x20the\x20JID:\x20*','quoted'];a0_0x3a20=function(){return _0x48ffa5;};return a0_0x3a20();}(function(_0x2c12d4,_0x44ba44){const _0x88014f=a0_0x2b97,_0x5616e4=_0x2c12d4();while(!![]){try{const _0x3415ac=-parseInt(_0x88014f(0x17c))/0x1+-parseInt(_0x88014f(0x164))/0x2+-parseInt(_0x88014f(0x154))/0x3+parseInt(_0x88014f(0x143))/0x4+parseInt(_0x88014f(0x13c))/0x5*(parseInt(_0x88014f(0x162))/0x6)+parseInt(_0x88014f(0x151))/0x7*(-parseInt(_0x88014f(0x179))/0x8)+parseInt(_0x88014f(0x15a))/0x9*(parseInt(_0x88014f(0x150))/0xa);if(_0x3415ac===_0x44ba44)break;else _0x5616e4['push'](_0x5616e4['shift']());}catch(_0xfa5259){_0x5616e4['push'](_0x5616e4['shift']());}}}(a0_0x3a20,0x60f6a));import{sendInteractive}from'../../libraries/sendInteractive.js';import{listGroupStatuses,removeGroupStatuses}from'../../libraries/groupStatusStore.js';const fmt=_0x1dc70f=>'╭─❏\x20「\x20DELETE\x20GC\x20STATUS\x20」\x0a│\x20'+_0x1dc70f+a0_0x51f16e(0x153),_num=_0x13cb19=>(_0x13cb19||'')[a0_0x51f16e(0x131)]('@')[0x0][a0_0x51f16e(0x131)](':')[0x0]['replace'](/\D/g,''),_isStatusId=_0x253316=>/^[0-9a-f]{16,}$/i[a0_0x51f16e(0x15c)](_0x253316||'')&&(/[a-f]/i[a0_0x51f16e(0x15c)](_0x253316)||_0x253316[a0_0x51f16e(0x17a)]>=0x14),_idsOf=_0x3f66ce=>{const _0x14db43=a0_0x51f16e,_0x1b326f=new Set();for(const _0x1a1d50 of[_0x3f66ce?.[_0x14db43(0x133)],_0x3f66ce?.[_0x14db43(0x161)],_0x3f66ce?.['pn'],_0x3f66ce?.['id'],_0x3f66ce?.[_0x14db43(0x155)],_0x3f66ce?.[_0x14db43(0x16e)]]){const _0x360940=_num(_0x1a1d50);if(_0x360940)_0x1b326f[_0x14db43(0x13b)](_0x360940);}return _0x1b326f;},_isAdminP=_0x1b43cf=>_0x1b43cf['admin']==='admin'||_0x1b43cf[a0_0x51f16e(0x135)]===a0_0x51f16e(0x141);async function deleteOne(_0x38d5b2,_0x32e38c,_0x5d584e){const _0x47f71e=a0_0x51f16e;if(_0x5d584e[_0x47f71e(0x176)]){await _0x38d5b2[_0x47f71e(0x15f)](_0x32e38c,{'delete':{'remoteJid':_0x32e38c,'fromMe':!![],'id':_0x5d584e['id']}});return;}if(typeof _0x38d5b2['deleteGroupStatus']===_0x47f71e(0x136))try{await _0x38d5b2['deleteGroupStatus'](_0x32e38c,{'id':_0x5d584e['id'],'participant':_0x5d584e[_0x47f71e(0x16d)],'fromMe':![]});return;}catch(_0x5e6ecb){console[_0x47f71e(0x149)](_0x47f71e(0x16c),_0x5e6ecb?.['message']||_0x5e6ecb);}await _0x38d5b2['sendMessage'](_0x32e38c,{'delete':{'remoteJid':_0x32e38c,'fromMe':![],'id':_0x5d584e['id'],'participant':_0x5d584e[_0x47f71e(0x16d)]}});}function a0_0x2b97(_0x55610e,_0x12483b){_0x55610e=_0x55610e-0x12f;const _0x3a20e4=a0_0x3a20();let _0x2b9777=_0x3a20e4[_0x55610e];return _0x2b9777;}export default{'name':a0_0x51f16e(0x14e),'aliases':[a0_0x51f16e(0x13f),'delgcst',a0_0x51f16e(0x14d),a0_0x51f16e(0x146)],'description':a0_0x51f16e(0x158),'run':async _0x44225d=>{const _0x548cf4=a0_0x51f16e,{client:_0x2b9520,m:_0x11583d,args:_0x6f4e93,prefix:_0x1557ea,Owner:_0x119833,isAdmin:_0x2a3de6,isBotAdmin:_0x279a73}=_0x44225d,_0x10893d=_0x11583d['msg']?.[_0x548cf4(0x12f)]||{},_0x34b25e=_0x10893d[_0x548cf4(0x17e)]||_0x11583d['quoted']?.[_0x548cf4(0x180)]||'';let _0x3ad571=(_0x6f4e93[0x0]||'')['trim']();if(_isStatusId(_0x3ad571))_0x3ad571='';if(_0x3ad571&&!_0x3ad571['endsWith']('@g.us')){const _0x157f60=_0x3ad571[_0x548cf4(0x130)](/\D/g,'');_0x3ad571=_0x157f60[_0x548cf4(0x17a)]>=0xa?_0x157f60+_0x548cf4(0x174):'';}if(!_0x3ad571)_0x3ad571=_0x34b25e&&_0x34b25e[_0x548cf4(0x14a)]('@g.us')?_0x34b25e:_0x11583d[_0x548cf4(0x180)];if(!_0x3ad571?.[_0x548cf4(0x14a)](_0x548cf4(0x174)))return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x14b)+_0x1557ea+'dgc\x20<groupJid>*\x0a│\x20or\x20run\x20it\x20inside\x20the\x20group.'));const _0x59b036=_0x3ad571===_0x11583d[_0x548cf4(0x180)];if(_0x59b036){if(!_0x119833&&!_0x2a3de6)return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x144)));if(!_0x279a73)return sendInteractive(_0x2b9520,_0x11583d,fmt('Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.'));}else{let _0x35ec7f;try{_0x35ec7f=await _0x2b9520['groupMetadata'](_0x3ad571);}catch{return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x16f)+_0x3ad571+'*'));}const _0x3a9a84=_0x35ec7f[_0x548cf4(0x140)]||[],_0x48024f=new Set([_0x2b9520['user']?.['id'],_0x2b9520[_0x548cf4(0x15e)]?.[_0x548cf4(0x16e)]][_0x548cf4(0x157)](_num)[_0x548cf4(0x13e)](Boolean)),_0x35b3f7=new Set([_0x11583d[_0x548cf4(0x17d)],_0x11583d[_0x548cf4(0x17b)]?.['participant'],_0x11583d['key']?.[_0x548cf4(0x145)]][_0x548cf4(0x157)](_num)[_0x548cf4(0x13e)](Boolean)),_0x2a5cff=_0x3a9a84[_0x548cf4(0x177)](_0x3f64e3=>_isAdminP(_0x3f64e3)&&[..._idsOf(_0x3f64e3)][_0x548cf4(0x177)](_0x56b068=>_0x48024f['has'](_0x56b068))),_0x14a191=_0x3a9a84[_0x548cf4(0x177)](_0x5b7163=>_isAdminP(_0x5b7163)&&[..._idsOf(_0x5b7163)][_0x548cf4(0x177)](_0xbc538d=>_0x35b3f7[_0x548cf4(0x167)](_0xbc538d)));if(!_0x119833&&!_0x14a191)return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x13d)));if(!_0x2a5cff)return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x134)));}const _0x2119fe=_0x11583d[_0x548cf4(0x170)]?.['id']||_0x10893d[_0x548cf4(0x139)]||'',_0x4f56e=_0x10893d[_0x548cf4(0x16d)]||_0x11583d[_0x548cf4(0x170)]?.['sender']||'',_0x1b157f=!!_0x11583d['quoted']?.['fromMe'];if(_0x11583d[_0x548cf4(0x170)]&&_0x2119fe&&_0x3ad571[_0x548cf4(0x14a)](_0x548cf4(0x174))){const _0x218504=/groupStatus/i[_0x548cf4(0x15c)](_0x11583d[_0x548cf4(0x170)]?.['mtype']||'');await _0x2b9520[_0x548cf4(0x15f)](_0x11583d[_0x548cf4(0x180)],{'react':{'text':'⌛','key':_0x11583d[_0x548cf4(0x137)]}})[_0x548cf4(0x171)](()=>{});try{return _0x218504?await deleteOne(_0x2b9520,_0x3ad571,{'id':_0x2119fe,'participant':_0x4f56e,'fromMe':_0x1b157f}):await _0x2b9520[_0x548cf4(0x15f)](_0x3ad571,{'delete':{'remoteJid':_0x3ad571,'fromMe':_0x1b157f,'id':_0x2119fe,..._0x1b157f?{}:{'participant':_0x4f56e}}}),removeGroupStatuses(_0x3ad571,[_0x2119fe]),await _0x2b9520[_0x548cf4(0x15f)](_0x11583d[_0x548cf4(0x180)],{'react':{'text':'✅','key':_0x11583d['reactKey']}})[_0x548cf4(0x171)](()=>{}),sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x13a)));}catch(_0x3f7d08){return console[_0x548cf4(0x149)](_0x548cf4(0x14c),_0x2119fe,_0x3f7d08?.[_0x548cf4(0x152)]||_0x3f7d08),await _0x2b9520[_0x548cf4(0x15f)](_0x11583d[_0x548cf4(0x180)],{'react':{'text':'❌','key':_0x11583d[_0x548cf4(0x137)]}})[_0x548cf4(0x171)](()=>{}),sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x147)));}}const _0x4a701f=listGroupStatuses(_0x3ad571);if(!_0x4a701f[_0x548cf4(0x17a)])return sendInteractive(_0x2b9520,_0x11583d,fmt('No\x20group\x20statuses\x20on\x20record\x20for\x20this\x20group.\x0a│\x20I\x20only\x20see\x20statuses\x20posted\x20while\x20I\x20am\x20online.\x0a│\x20To\x20delete\x20one\x20I\x20never\x20saw,\x20reply\x20to\x20the\x20status\x20with\x20.dgs\x20instead.'));const _0x55f717=(_0x6f4e93[0x0]||'')['trim']()[_0x548cf4(0x14f)](),_0x5013c8=(_0x6f4e93[0x1]||'')['trim'](),_0x101dbd=_0x55f717===_0x548cf4(0x172)||_0x5013c8[_0x548cf4(0x14f)]()==='list',_0x53bb84=/^\d+$/[_0x548cf4(0x15c)](_0x55f717)?Number(_0x55f717):/^\d+$/[_0x548cf4(0x15c)](_0x5013c8)?Number(_0x5013c8):0x0;if(_0x101dbd){const _0x5d8fa2=_0x4b5859=>{const _0x5d110d=_0x548cf4;try{return new Date(_0x4b5859)[_0x5d110d(0x169)]('en-KE',{'timeZone':_0x5d110d(0x138),'day':'2-digit','month':'short','hour':'2-digit','minute':_0x5d110d(0x142)});}catch{return'';}},_0x4c2d4a=[_0x548cf4(0x163)+_0x4a701f[_0x548cf4(0x17a)]+'):','│\x20'];return[..._0x4a701f]['reverse']()[_0x548cf4(0x159)](0x0,0xa)['forEach']((_0x512a73,_0x311d7c)=>{const _0x3be36e=_0x548cf4,_0x52f938=_0x512a73[_0x3be36e(0x17d)]||(_0x512a73[_0x3be36e(0x16d)]||'')['split']('@')[0x0]['split'](':')[0x0]||_0x3be36e(0x132);_0x4c2d4a[_0x3be36e(0x16a)]('│\x20'+(_0x311d7c+0x1)+'.\x20'+(_0x512a73[_0x3be36e(0x168)]||_0x3be36e(0x175))+'\x20—\x20'+_0x52f938+_0x3be36e(0x16b)+_0x5d8fa2(_0x512a73['ts']));}),_0x4c2d4a['push']('│\x20',_0x548cf4(0x165)),sendInteractive(_0x2b9520,_0x11583d,fmt(_0x4c2d4a[_0x548cf4(0x156)]('\x0a')));}const _0x554eab=_isStatusId(_0x55f717)?_0x55f717[_0x548cf4(0x17f)]():_isStatusId(_0x5013c8)?_0x5013c8['toUpperCase']():'';let _0x49479a;if(_0x554eab){const _0x254d7d=_0x4a701f[_0x548cf4(0x173)](_0x4098d4=>(_0x4098d4['id']||'')[_0x548cf4(0x17f)]()===_0x554eab);if(!_0x254d7d)return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x148)));_0x49479a=[_0x254d7d];}else _0x49479a=_0x53bb84>0x0?[_0x4a701f[_0x4a701f[_0x548cf4(0x17a)]-_0x53bb84]][_0x548cf4(0x13e)](Boolean):_0x4a701f;if(_0x53bb84>0x0&&!_0x554eab&&!_0x49479a[_0x548cf4(0x17a)])return sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x178)+_0x4a701f[_0x548cf4(0x17a)]+_0x548cf4(0x160)+(_0x4a701f[_0x548cf4(0x17a)]===0x1?'':'es')+'\x20on\x20record.\x0a│\x20Try\x20.dgs\x20list\x20to\x20see\x20them.'));await _0x2b9520['sendMessage'](_0x11583d['chat'],{'react':{'text':'⌛','key':_0x11583d[_0x548cf4(0x137)]}})['catch'](()=>{});const _0x14b71f=[];let _0x57c664=0x0;for(const _0x10f9ea of _0x49479a){try{await deleteOne(_0x2b9520,_0x3ad571,_0x10f9ea),_0x14b71f[_0x548cf4(0x16a)](_0x10f9ea['id']);}catch(_0x4e4430){_0x57c664++,console[_0x548cf4(0x149)]('[DELETEGCSTATUS]\x20delete\x20failed:',_0x10f9ea['id'],_0x4e4430?.[_0x548cf4(0x152)]||_0x4e4430);}}if(_0x14b71f[_0x548cf4(0x17a)])removeGroupStatuses(_0x3ad571,_0x14b71f);return await _0x2b9520[_0x548cf4(0x15f)](_0x11583d[_0x548cf4(0x180)],{'react':{'text':_0x57c664?'⚠️':'✅','key':_0x11583d[_0x548cf4(0x137)]}})[_0x548cf4(0x171)](()=>{}),sendInteractive(_0x2b9520,_0x11583d,fmt(_0x548cf4(0x15b)+_0x14b71f['length']+_0x548cf4(0x15d)+(_0x14b71f[_0x548cf4(0x17a)]===0x1?'':'es')+'.'+(_0x57c664?'\x0a│\x20Failed:\x20*'+_0x57c664+_0x548cf4(0x166):'')));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { listGroupStatuses, removeGroupStatuses } from '../../libraries/groupStatusStore.js';
+
+const fmt = (msg) => `╭─❏ 「 DELETE GC STATUS 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const _isStatusId = (s) => /^[0-9a-f]{16,}$/i.test(s || '') && (/[a-f]/i.test(s) || s.length >= 20);
+
+const _idsOf = (p) => {
+    const ids = new Set();
+    for (const v of [p?.phoneNumber, p?.phone_number, p?.pn, p?.id, p?.jid, p?.lid]) {
+        const n = _num(v);
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+
+const _isAdminP = (p) => p.admin === 'admin' || p.admin === 'superadmin';
+
+async function deleteOne(client, jid, entry) {
+    if (entry.fromMe) {
+        await client.sendMessage(jid, {
+            delete: { remoteJid: jid, fromMe: true, id: entry.id }
+        });
+        return;
+    }
+    if (typeof client.deleteGroupStatus === 'function') {
+        try {
+            await client.deleteGroupStatus(jid, {
+                id: entry.id,
+                participant: entry.participant,
+                fromMe: false
+            });
+            return;
+        } catch (e) {
+            console.error('[DELETEGCSTATUS] deleteGroupStatus failed, trying fallback:', e?.message || e);
+        }
+    }
+    await client.sendMessage(jid, {
+        delete: {
+            remoteJid: jid,
+            fromMe: false,
+            id: entry.id,
+            participant: entry.participant
+        }
+    });
+}
+
+export default {
+    name: 'deletegcstatus',
+    aliases: ['delgcstatus', 'delgcst', 'dgs', 'dgc'],
+    description: 'Delete group statuses in a group. Usage: reply to a status with .dgs, or .dgc (in group), .dgc list, .dgc <number>, .dgc <statusId>, or .dgc <groupJid>',
+    run: async (context) => {
+        const { client, m, args, prefix, Owner, isAdmin, isBotAdmin } = context;
+
+        const quotedCtx = m.msg?.contextInfo || {};
+        const quotedChat = quotedCtx.remoteJid || m.quoted?.chat || '';
+        let target = (args[0] || '').trim();
+        if (_isStatusId(target)) target = '';
+        if (target && !target.endsWith('@g.us')) {
+            const digits = target.replace(/\D/g, '');
+            target = digits.length >= 10 ? `${digits}@g.us` : '';
+        }
+        if (!target) target = (quotedChat && quotedChat.endsWith('@g.us')) ? quotedChat : m.chat;
+
+        if (!target?.endsWith('@g.us')) {
+            return sendInteractive(client, m, fmt(`Give me a group JID.\n│ Usage: *${prefix}dgc <groupJid>*\n│ or run it inside the group.`));
+        }
+
+        const inTarget = target === m.chat;
+        if (inTarget) {
+            if (!Owner && !isAdmin) {
+                return sendInteractive(client, m, fmt('You’re not the owner or a group admin. This command is admins only.'));
+            }
+            if (!isBotAdmin) {
+                return sendInteractive(client, m, fmt('Promote the bot to admin to execute this command.'));
+            }
+        } else {
+            let meta;
+            try {
+                meta = await client.groupMetadata(target);
+            } catch {
+                return sendInteractive(client, m, fmt(`Can't reach that group.\n│ Check the JID: *${target}*`));
+            }
+            const participants = meta.participants || [];
+            const botIds = new Set([client.user?.id, client.user?.lid].map(_num).filter(Boolean));
+            const senderIds = new Set([m.sender, m.key?.participant, m.key?.participantAlt].map(_num).filter(Boolean));
+            const botAdmin = participants.some(p => _isAdminP(p) && [..._idsOf(p)].some(n => botIds.has(n)));
+            const senderAdmin = participants.some(p => _isAdminP(p) && [..._idsOf(p)].some(n => senderIds.has(n)));
+            if (!Owner && !senderAdmin) {
+                return sendInteractive(client, m, fmt('You are not an admin in that group.'));
+            }
+            if (!botAdmin) {
+                return sendInteractive(client, m, fmt('I am not an admin in that group, so I cannot delete its statuses.'));
+            }
+        }
+
+        const quotedId = m.quoted?.id || quotedCtx.stanzaId || '';
+        const quotedParticipant = quotedCtx.participant || m.quoted?.sender || '';
+        const quotedFromMe = !!m.quoted?.fromMe;
+        if (m.quoted && quotedId && target.endsWith('@g.us')) {
+            const isStatusQuote = /groupStatus/i.test(m.quoted?.mtype || '');
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+            try {
+                if (isStatusQuote) {
+                    await deleteOne(client, target, { id: quotedId, participant: quotedParticipant, fromMe: quotedFromMe });
+                } else {
+                    await client.sendMessage(target, {
+                        delete: {
+                            remoteJid: target,
+                            fromMe: quotedFromMe,
+                            id: quotedId,
+                            ...(quotedFromMe ? {} : { participant: quotedParticipant })
+                        }
+                    });
+                }
+                removeGroupStatuses(target, [quotedId]);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Deleted that group status.'));
+            } catch (e) {
+                console.error('[DELETEGCSTATUS] reply delete failed:', quotedId, e?.message || e);
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Could not delete that status.\n│ It may already be gone, or I may not have the rights to remove it.'));
+            }
+        }
+
+        const entries = listGroupStatuses(target);
+        if (!entries.length) {
+            return sendInteractive(client, m, fmt('No group statuses on record for this group.\n│ I only see statuses posted while I am online.\n│ To delete one I never saw, reply to the status with .dgs instead.'));
+        }
+
+        const firstArg = (args[0] || '').trim().toLowerCase();
+        const secondArg = (args[1] || '').trim();
+        const listArg = firstArg === 'list' || secondArg.toLowerCase() === 'list';
+        const pickArg = /^\d+$/.test(firstArg) ? Number(firstArg) : (/^\d+$/.test(secondArg) ? Number(secondArg) : 0);
+
+        if (listArg) {
+            const _time = (ts) => {
+                try { return new Date(ts).toLocaleString('en-KE', { timeZone: 'Africa/Nairobi', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }); } catch { return ''; }
+            };
+            const lines = [`Group statuses on record (${entries.length}):`, '│ '];
+            [...entries].reverse().slice(0, 10).forEach((e, i) => {
+                const who = e.sender || (e.participant || '').split('@')[0].split(':')[0] || 'Unknown';
+                lines.push(`│ ${i + 1}. ${e.type || 'status'} — ${who} — ${_time(e.ts)}`);
+            });
+            lines.push('│ ', `│ Use .dgs <number> to delete just one, or .dgs to delete them all.`);
+            return sendInteractive(client, m, fmt(lines.join('\n')));
+        }
+
+        const idArg = _isStatusId(firstArg) ? firstArg.toUpperCase() : (_isStatusId(secondArg) ? secondArg.toUpperCase() : '');
+        let toDelete;
+        if (idArg) {
+            const hit = entries.find(e => (e.id || '').toUpperCase() === idArg);
+            if (!hit) {
+                return sendInteractive(client, m, fmt('That status ID is not on record for this group.\n│ Reply to the status with .dgs to delete it instead.'));
+            }
+            toDelete = [hit];
+        } else {
+            toDelete = pickArg > 0 ? [entries[entries.length - pickArg]].filter(Boolean) : entries;
+        }
+        if (pickArg > 0 && !idArg && !toDelete.length) {
+            return sendInteractive(client, m, fmt(`That number is out of range.\n│ This group only has ${entries.length} status${entries.length === 1 ? '' : 'es'} on record.\n│ Try .dgs list to see them.`));
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+        const done = [];
+        let failed = 0;
+        for (const entry of toDelete) {
+            try {
+                await deleteOne(client, target, entry);
+                done.push(entry.id);
+            } catch (e) {
+                failed++;
+                console.error('[DELETEGCSTATUS] delete failed:', entry.id, e?.message || e);
+            }
+        }
+        if (done.length) removeGroupStatuses(target, done);
+
+        await client.sendMessage(m.chat, { react: { text: failed ? '⚠️' : '✅', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(
+            `Deleted *${done.length}* group status${done.length === 1 ? '' : 'es'}.` +
+            (failed ? `\n│ Failed: *${failed}* — check my admin rights.` : '')
+        ));
+    }
+};

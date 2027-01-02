@@ -1,1 +1,23 @@
-function a0_0x46f1(){const _0x33f72d=['2527546erAGeq','\x20(key\x20ends\x20...','93050zkZNoC','44534EEXlbH','CLOUDFLARE_ACCOUNT_ID',':\x20no\x20key\x20loaded','error','log','Authorization','x-goog-api-key','GEMINI_API_KEY','status','/ai/models/search?per_page=1','12RIipud','catch','9626728KgvOtz','19QZawBP','slice','Bearer\x20','Cloudflare\x20Workers\x20AI','2316310lUeAig','13440843KxzbVu','104ScLmAo','timeout','1899135VQBEHS','https://generativelanguage.googleapis.com/v1beta/models?pageSize=1','CLOUDFLARE_API_TOKEN','https://api.cloudflare.com/client/v4/user/tokens/verify'];a0_0x46f1=function(){return _0x33f72d;};return a0_0x46f1();}function a0_0xf920(_0x5579a1,_0x5f186b){_0x5579a1=_0x5579a1-0x65;const _0x46f172=a0_0x46f1();let _0xf92011=_0x46f172[_0x5579a1];return _0xf92011;}const a0_0x3cd82d=a0_0xf920;(function(_0x23af4e,_0xb43f4e){const _0x542e02=a0_0xf920,_0x405d21=_0x23af4e();while(!![]){try{const _0x3e77f1=-parseInt(_0x542e02(0x6b))/0x1*(parseInt(_0x542e02(0x7a))/0x2)+parseInt(_0x542e02(0x73))/0x3+-parseInt(_0x542e02(0x71))/0x4*(parseInt(_0x542e02(0x79))/0x5)+-parseInt(_0x542e02(0x68))/0x6*(-parseInt(_0x542e02(0x77))/0x7)+-parseInt(_0x542e02(0x6a))/0x8+parseInt(_0x542e02(0x70))/0x9+parseInt(_0x542e02(0x6f))/0xa;if(_0x3e77f1===_0xb43f4e)break;else _0x405d21['push'](_0x405d21['shift']());}catch(_0x17dd8a){_0x405d21['push'](_0x405d21['shift']());}}}(a0_0x46f1,0xecd01));import*as a0_0x5a2fd7 from'./credentials.js';async function test(_0x3b2657,_0x260312,_0x4baa12,_0x48d99c='Authorization'){const _0x2fb1c5=a0_0xf920;if(!_0x4baa12)return console[_0x2fb1c5(0x7e)](_0x3b2657+_0x2fb1c5(0x7c));try{const _0x45b255=await fetch(_0x260312,{'headers':{[_0x48d99c]:_0x48d99c===_0x2fb1c5(0x7f)?_0x2fb1c5(0x6d)+_0x4baa12:_0x4baa12},'signal':AbortSignal[_0x2fb1c5(0x72)](0x3a98)}),_0x26da7f=await _0x45b255['json']()[_0x2fb1c5(0x69)](()=>({})),_0x8ed7bf=_0x26da7f['errors']?.[0x0]?.['message']||_0x26da7f['error']?.['message']||_0x26da7f[_0x2fb1c5(0x7d)]||'';console[_0x2fb1c5(0x7e)](_0x3b2657+':\x20'+_0x45b255[_0x2fb1c5(0x66)]+'\x20'+(_0x45b255['ok']?'OK':_0x8ed7bf)+_0x2fb1c5(0x78)+_0x4baa12[_0x2fb1c5(0x6c)](-0x4)+')');}catch(_0x3f524c){console[_0x2fb1c5(0x7e)](_0x3b2657+':\x20'+_0x3f524c['message']);}}const account=a0_0x5a2fd7[a0_0x3cd82d(0x7b)];await test('Cloudflare\x20token',a0_0x3cd82d(0x76),a0_0x5a2fd7['CLOUDFLARE_API_TOKEN']),await test(a0_0x3cd82d(0x6e),'https://api.cloudflare.com/client/v4/accounts/'+account+a0_0x3cd82d(0x67),a0_0x5a2fd7[a0_0x3cd82d(0x75)]),await test('Gemini',a0_0x3cd82d(0x74),a0_0x5a2fd7[a0_0x3cd82d(0x65)],a0_0x3cd82d(0x80)),await test('Grok','https://api.x.ai/v1/models',a0_0x5a2fd7['XAI_API_KEY']);
+// Run: node check-keys.js   (keep this file next to credentials.js). Never prints keys.
+import * as k from './credentials.js';
+
+async function test(name, url, key, header = 'Authorization') {
+  if (!key) return console.log(`${name}: no key loaded`);
+  try {
+    const res = await fetch(url, {
+      headers: { [header]: header === 'Authorization' ? `Bearer ${key}` : key },
+      signal: AbortSignal.timeout(15000)
+    });
+    const data = await res.json().catch(() => ({}));
+    const reason = data.errors?.[0]?.message || data.error?.message || data.error || '';
+    console.log(`${name}: ${res.status} ${res.ok ? 'OK' : reason} (key ends ...${key.slice(-4)})`);
+  } catch (error) {
+    console.log(`${name}: ${error.message}`);
+  }
+}
+
+const account = k.CLOUDFLARE_ACCOUNT_ID;
+await test('Cloudflare token', 'https://api.cloudflare.com/client/v4/user/tokens/verify', k.CLOUDFLARE_API_TOKEN);
+await test('Cloudflare Workers AI', `https://api.cloudflare.com/client/v4/accounts/${account}/ai/models/search?per_page=1`, k.CLOUDFLARE_API_TOKEN);
+await test('Gemini', 'https://generativelanguage.googleapis.com/v1beta/models?pageSize=1', k.GEMINI_API_KEY, 'x-goog-api-key');
+await test('Grok', 'https://api.x.ai/v1/models', k.XAI_API_KEY);

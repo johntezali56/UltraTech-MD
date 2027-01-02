@@ -1,1 +1,87 @@
-const a0_0xa8f43e=a0_0x5ac7;(function(_0x2076f8,_0x3a7a77){const _0x2b74fa=a0_0x5ac7,_0x311481=_0x2076f8();while(!![]){try{const _0x1d87aa=-parseInt(_0x2b74fa(0x16c))/0x1+parseInt(_0x2b74fa(0x167))/0x2+-parseInt(_0x2b74fa(0x16e))/0x3+parseInt(_0x2b74fa(0x15c))/0x4+-parseInt(_0x2b74fa(0x154))/0x5*(-parseInt(_0x2b74fa(0x164))/0x6)+-parseInt(_0x2b74fa(0x16d))/0x7+-parseInt(_0x2b74fa(0x158))/0x8*(-parseInt(_0x2b74fa(0x15d))/0x9);if(_0x1d87aa===_0x3a7a77)break;else _0x311481['push'](_0x311481['shift']());}catch(_0x2b4af6){_0x311481['push'](_0x311481['shift']());}}}(a0_0x640f,0xcb0ec));import a0_0x2b9763 from'fs';import{exec}from'child_process';import a0_0x1b4c5a from'path';import{tmpdir}from'os';function a0_0x5ac7(_0x4332c2,_0x480c85){_0x4332c2=_0x4332c2-0x153;const _0x640f01=a0_0x640f();let _0x5ac73e=_0x640f01[_0x4332c2];return _0x5ac73e;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'tomp3','aliases':['toaudio','mp3',a0_0xa8f43e(0x157),'vid2mp3',a0_0xa8f43e(0x163)],'description':a0_0xa8f43e(0x160),'run':async _0x120282=>{const _0x4d563e=a0_0xa8f43e,{client:_0x27a9ee,m:_0x56cdd5}=_0x120282;let _0x2039a9=null,_0x3ad716=null;try{await _0x27a9ee['sendMessage'](_0x56cdd5['chat'],{'react':{'text':'⌛','key':_0x56cdd5['reactKey']}});if(!_0x56cdd5['quoted'])return await _0x27a9ee[_0x4d563e(0x16f)](_0x56cdd5['chat'],{'react':{'text':'❌','key':_0x56cdd5[_0x4d563e(0x165)]}})[_0x4d563e(0x173)](()=>{}),sendInteractive(_0x27a9ee,_0x56cdd5,_0x4d563e(0x15a));const _0x416307=_0x56cdd5[_0x4d563e(0x16b)]['mimetype']||'';if(!/video/[_0x4d563e(0x169)](_0x416307))return await _0x27a9ee[_0x4d563e(0x16f)](_0x56cdd5[_0x4d563e(0x168)],{'react':{'text':'❌','key':_0x56cdd5[_0x4d563e(0x165)]}})['catch'](()=>{}),sendInteractive(_0x27a9ee,_0x56cdd5,_0x4d563e(0x162));const _0x4d795d=await _0x56cdd5[_0x4d563e(0x16b)][_0x4d563e(0x15b)]();if(!_0x4d795d||!_0x4d795d[_0x4d563e(0x170)])return await _0x27a9ee[_0x4d563e(0x16f)](_0x56cdd5[_0x4d563e(0x168)],{'react':{'text':'❌','key':_0x56cdd5[_0x4d563e(0x165)]}})[_0x4d563e(0x173)](()=>{}),sendInteractive(_0x27a9ee,_0x56cdd5,'╭─❏\x20「\x20FAILED」\x0a│\x20Could\x20not\x20download\x20the\x20video.\x0a│\x20Try\x20again\x20or\x20resend\x20the\x20video.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x2fe627=Date['now']();_0x2039a9=a0_0x1b4c5a['join'](tmpdir(),'tomp3_in_'+_0x2fe627+'.mp4'),_0x3ad716=a0_0x1b4c5a[_0x4d563e(0x156)](tmpdir(),'tomp3_out_'+_0x2fe627+'.ogg'),a0_0x2b9763['writeFileSync'](_0x2039a9,_0x4d795d);const _0x444abc=process.env.FFMPEG_PATH||'ffmpeg';await new Promise((_0x250627,_0x425f11)=>{const _0x1b5b3c=_0x4d563e;exec('\x22'+_0x444abc+_0x1b5b3c(0x155)+_0x2039a9+_0x1b5b3c(0x15f)+_0x3ad716+'\x22',{'timeout':0x1d4c0},_0x34c38b=>{if(_0x34c38b)return _0x425f11(new Error(_0x34c38b['message']));_0x250627();});});const _0x9b7097=a0_0x2b9763[_0x4d563e(0x166)](_0x3ad716);if(!_0x9b7097||_0x9b7097[_0x4d563e(0x170)]===0x0)throw new Error('empty\x20file');await _0x27a9ee[_0x4d563e(0x16f)](_0x56cdd5['chat'],{'react':{'text':'✅','key':_0x56cdd5['reactKey']}}),await _0x27a9ee['sendMessage'](_0x56cdd5[_0x4d563e(0x168)],{'audio':_0x9b7097,'mimetype':'audio/ogg;\x20codecs=opus','ptt':!![]});}catch(_0x2e9dd4){console['error']('tomp3\x20error:',_0x2e9dd4),await _0x27a9ee[_0x4d563e(0x16f)](_0x56cdd5[_0x4d563e(0x168)],{'react':{'text':'❌','key':_0x56cdd5[_0x4d563e(0x165)]}})['catch'](()=>{});let _0x4ad9fb='Conversion\x20failed.\x20Please\x20try\x20again.';if(_0x2e9dd4[_0x4d563e(0x161)][_0x4d563e(0x172)](_0x4d563e(0x159)))_0x4ad9fb='That\x20video\x20has\x20no\x20audio\x20track.\x20Nothing\x20to\x20extract.';else{if(_0x2e9dd4[_0x4d563e(0x161)]['includes'](_0x4d563e(0x16a)))_0x4ad9fb='Conversion\x20timed\x20out.\x20The\x20video\x20is\x20too\x20long\x20or\x20too\x20large.';else(_0x2e9dd4['message'][_0x4d563e(0x172)]('download')||_0x2e9dd4['message'][_0x4d563e(0x172)]('Download'))&&(_0x4ad9fb=_0x4d563e(0x171));}await sendInteractive(_0x27a9ee,_0x56cdd5,_0x4d563e(0x153)+_0x4ad9fb+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}finally{try{if(_0x2039a9)a0_0x2b9763[_0x4d563e(0x15e)](_0x2039a9);}catch(_0x3a43b4){}try{if(_0x3ad716)a0_0x2b9763[_0x4d563e(0x15e)](_0x3ad716);}catch(_0x376c51){}}}};function a0_0x640f(){const _0x2b6d12=['\x22\x20-vn\x20-c:a\x20libopus\x20-b:a\x20128k\x20-ar\x2048000\x20-ac\x201\x20\x22','Converts\x20a\x20replied\x20video\x20to\x20MP3\x20voice\x20note','message','╭─❏\x20「\x20TO\x20MP3」\x0a│\x20That\x20is\x20not\x20a\x20video.\x0a│\x20Quote\x20a\x20video\x20message\x20and\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','videotomp3','542478JvsSAz','reactKey','readFileSync','2791042sstEOw','chat','test','timeout','quoted','973539ycuneW','10033282wKtmyh','2608035NveaWj','sendMessage','length','Failed\x20to\x20download\x20the\x20video.\x20Try\x20sending\x20it\x20again.','includes','catch','╭─❏\x20「\x20FAILED」\x0a│\x20','35jziXdo','\x22\x20-y\x20-i\x20\x22','join','extractaudio','8yiPteK','empty\x20file','╭─❏\x20「\x20TO\x20MP3」\x0a│\x20Reply\x20to\x20a\x20video\x20with\x20.tomp3\x0a│\x20No\x20video\x20was\x20quoted.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','download','10756zGyvtQ','18691497RHwGhF','unlinkSync'];a0_0x640f=function(){return _0x2b6d12;};return a0_0x640f();}
+import fs from 'fs';
+import { exec } from 'child_process';
+import path from 'path';
+import { tmpdir } from 'os';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'tomp3',
+    aliases: ['toaudio', 'mp3', 'extractaudio', 'vid2mp3', 'videotomp3'],
+    description: 'Converts a replied video to MP3 voice note',
+    run: async (context) => {
+        const { client, m } = context;
+        let tempInput = null;
+        let tempOutput = null;
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (!m.quoted) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 TO MP3」\n│ Reply to a video with .tomp3\n│ No video was quoted.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const quotedMime = m.quoted.mimetype || '';
+
+            if (!/video/.test(quotedMime)) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 TO MP3」\n│ That is not a video.\n│ Quote a video message and try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const videoBuffer = await m.quoted.download();
+            if (!videoBuffer || !videoBuffer.length) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 FAILED」\n│ Could not download the video.\n│ Try again or resend the video.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const ts = Date.now();
+            tempInput = path.join(tmpdir(), `tomp3_in_${ts}.mp4`);
+            tempOutput = path.join(tmpdir(), `tomp3_out_${ts}.ogg`);
+            fs.writeFileSync(tempInput, videoBuffer);
+
+            const ffmpegPath = process.env.FFMPEG_PATH || 'ffmpeg';
+            await new Promise((resolve, reject) => {
+                exec(
+                    `"${ffmpegPath}" -y -i "${tempInput}" -vn -c:a libopus -b:a 128k -ar 48000 -ac 1 "${tempOutput}"`,
+                    { timeout: 120000 },
+                    (err) => {
+                        if (err) return reject(new Error(err.message));
+                        resolve();
+                    }
+                );
+            });
+
+            const oggBuffer = fs.readFileSync(tempOutput);
+            if (!oggBuffer || oggBuffer.length === 0) {
+                throw new Error('empty file');
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.sendMessage(m.chat, {
+                audio: oggBuffer,
+                mimetype: 'audio/ogg; codecs=opus',
+                ptt: true
+            });
+
+        } catch (err) {
+            console.error('tomp3 error:', err);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+            let userMessage = 'Conversion failed. Please try again.';
+            if (err.message.includes('empty file')) {
+                userMessage = 'That video has no audio track. Nothing to extract.';
+            } else if (err.message.includes('timeout')) {
+                userMessage = 'Conversion timed out. The video is too long or too large.';
+            } else if (err.message.includes('download') || err.message.includes('Download')) {
+                userMessage = 'Failed to download the video. Try sending it again.';
+            }
+
+            await sendInteractive(client, m, `╭─❏ 「 FAILED」\n│ ${userMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        } finally {
+            try { if (tempInput) fs.unlinkSync(tempInput); } catch (_) {}
+            try { if (tempOutput) fs.unlinkSync(tempOutput); } catch (_) {}
+        }
+    }
+};

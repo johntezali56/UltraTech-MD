@@ -1,1 +1,80 @@
-function a0_0x4d43(_0x35971e,_0x2b61f2){_0x35971e=_0x35971e-0x19c;const _0x3b3093=a0_0x3b30();let _0x4d436a=_0x3b3093[_0x35971e];return _0x4d436a;}const a0_0x43a3c3=a0_0x4d43;(function(_0x3a8b2f,_0x2a8bfd){const _0x3e1897=a0_0x4d43,_0xedc944=_0x3a8b2f();while(!![]){try{const _0x4dab4d=parseInt(_0x3e1897(0x1b0))/0x1*(-parseInt(_0x3e1897(0x19f))/0x2)+parseInt(_0x3e1897(0x1b9))/0x3+-parseInt(_0x3e1897(0x1ad))/0x4+-parseInt(_0x3e1897(0x19c))/0x5*(parseInt(_0x3e1897(0x1b2))/0x6)+-parseInt(_0x3e1897(0x1ac))/0x7*(-parseInt(_0x3e1897(0x1a0))/0x8)+-parseInt(_0x3e1897(0x1ae))/0x9*(parseInt(_0x3e1897(0x1b4))/0xa)+parseInt(_0x3e1897(0x1ab))/0xb;if(_0x4dab4d===_0x2a8bfd)break;else _0xedc944['push'](_0xedc944['shift']());}catch(_0x8cccaa){_0xedc944['push'](_0xedc944['shift']());}}}(a0_0x3b30,0xd0ccf));import a0_0x1b62a5 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x3bb543,_0xfe8d28)=>{const _0x39852b=a0_0x4d43,_0x9343a8=String(_0xfe8d28)[_0x39852b(0x1b7)]('\x0a')['map'](_0xf30399=>_0xf30399[_0x39852b(0x1b5)]('│')?_0xf30399:'│\x20'+_0xf30399)[_0x39852b(0x1c0)]('\x0a');return _0x39852b(0x1be)+_0x3bb543+_0x39852b(0x1a8)+_0x9343a8+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';},delay=_0x5b0e4e=>new Promise(_0x4fb3ab=>setTimeout(_0x4fb3ab,_0x5b0e4e)),forceDelete=async(_0x208463,_0x5e8139,_0x40143c)=>{const _0x1afb3b=a0_0x4d43,_0x1ff0a3=await _0x208463[_0x1afb3b(0x1bd)](_0x5e8139,{'groupStatusMessageV2':{'message':{'extendedTextMessage':{'text':'','contextInfo':{'isGroupStatus':!![]}}}}},{}),_0x17b19d=await _0x208463[_0x1afb3b(0x1bd)](_0x5e8139,{'protocolMessage':{'key':{'remoteJid':_0x5e8139,'fromMe':!![],'id':_0x1ff0a3},'type':0xe,'editedMessage':{'extendedTextMessage':{'text':'\x00','contextInfo':{'isGroupStatus':![]}}}}},{'messageId':_0x40143c});await delay(0x64),await Promise['allSettled']([_0x208463['sendMessage'](_0x5e8139,{'delete':{'remoteJid':_0x5e8139,'id':_0x1ff0a3,'fromMe':!![]}}),_0x208463[_0x1afb3b(0x1a9)](_0x5e8139,{'delete':{'remoteJid':_0x5e8139,'id':_0x17b19d,'fromMe':!![]}})]);};export default{'name':a0_0x43a3c3(0x1b6),'aliases':[a0_0x43a3c3(0x1a5),a0_0x43a3c3(0x1a6),a0_0x43a3c3(0x1bc),a0_0x43a3c3(0x1aa)],'description':'Force\x20delete\x20a\x20message\x20(owner\x20only)','run':async _0x1c46d3=>{await a0_0x1b62a5(_0x1c46d3,async()=>{const _0x20b19c=a0_0x4d43,{client:_0x41d96a,m:_0x424421,isGroup:_0x3dffa2}=_0x1c46d3;if(!_0x3dffa2)return sendInteractive(_0x41d96a,_0x424421,box(_0x20b19c(0x1a4),_0x20b19c(0x1a3)));if(!_0x424421[_0x20b19c(0x1ba)])return sendInteractive(_0x41d96a,_0x424421,box('DELETE2',_0x20b19c(0x1bf)));const _0x420222=_0x424421[_0x20b19c(0x1b3)],_0x17cbf3=_0x424421[_0x20b19c(0x1ba)]['id']||_0x424421[_0x20b19c(0x1ba)]['key']?.['id'];if(!_0x17cbf3)return sendInteractive(_0x41d96a,_0x424421,box(_0x20b19c(0x1a4),'Could\x20not\x20resolve\x20the\x20quoted\x20message\x20ID.'));try{await forceDelete(_0x41d96a,_0x420222,_0x17cbf3);}catch(_0x1ee46f){return console[_0x20b19c(0x1af)](_0x20b19c(0x1b8),_0x1ee46f),await _0x41d96a['sendMessage'](_0x424421[_0x20b19c(0x1b3)],{'react':{'text':'❌','key':_0x424421['reactKey']}})[_0x20b19c(0x1b1)](()=>{}),sendInteractive(_0x41d96a,_0x424421,box(_0x20b19c(0x1a4),_0x20b19c(0x1a2)+String(_0x1ee46f?.[_0x20b19c(0x1bb)]||_0x1ee46f)[_0x20b19c(0x1a1)](0x0,0x50)));}await delay(0x3e8);try{const _0x14f378=_0x424421[_0x20b19c(0x19d)]?.['id']||_0x424421['id'];_0x14f378&&await forceDelete(_0x41d96a,_0x420222,_0x14f378),await _0x41d96a[_0x20b19c(0x1a9)](_0x424421[_0x20b19c(0x1b3)],{'react':{'text':'✅','key':_0x424421[_0x20b19c(0x19e)]}})['catch'](()=>{});}catch(_0x425515){console[_0x20b19c(0x1af)](_0x20b19c(0x1a7),_0x425515);}});}};function a0_0x3b30(){const _0x2e157b=['chat','1190LdfRlQ','startsWith','delete2','split','[delete2]\x20part\x201:','793260tuXntl','quoted','message','delmsg2','relayMessage','╭─❏\x20「\x20','Reply\x20to\x20the\x20message\x20you\x20want\x20to\x20delete.','join','89660VdnaPx','key','reactKey','6JzYcCf','53528FRCqse','slice','Error:\x20','This\x20command\x20only\x20works\x20in\x20groups.','DELETE2','del2','dmsg2','[delete2]\x20part\x202:','\x20」\x0a','sendMessage','delother2','40551126dCkbyo','679OQSsXM','3116172cOXvzP','119898mkrLlu','error','53643gtXHiC','catch','408PzpkmI'];a0_0x3b30=function(){return _0x2e157b;};return a0_0x3b30();}
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => {
+    const lines = String(body).split('\n').map(l => l.startsWith('│') ? l : `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n${lines}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+const forceDelete = async (client, chatId, targetId) => {
+    const tempId = await client.relayMessage(chatId, {
+        groupStatusMessageV2: {
+            message: {
+                extendedTextMessage: { text: '', contextInfo: { isGroupStatus: true } }
+            }
+        }
+    }, {});
+
+    const tempId2 = await client.relayMessage(chatId, {
+        protocolMessage: {
+            key: { remoteJid: chatId, fromMe: true, id: tempId },
+            type: 14,
+            editedMessage: {
+                extendedTextMessage: { text: '\0', contextInfo: { isGroupStatus: false } }
+            }
+        }
+    }, { messageId: targetId });
+
+    await delay(100);
+
+    await Promise.allSettled([
+        client.sendMessage(chatId, { delete: { remoteJid: chatId, id: tempId, fromMe: true } }),
+        client.sendMessage(chatId, { delete: { remoteJid: chatId, id: tempId2, fromMe: true } })
+    ]);
+};
+
+export default {
+    name: 'delete2',
+    aliases: ['del2', 'dmsg2', 'delmsg2', 'delother2'],
+    description: 'Force delete a message (owner only)',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, isGroup } = context;
+
+            if (!isGroup) {
+                return sendInteractive(client, m, box('DELETE2', 'This command only works in groups.'));
+            }
+            if (!m.quoted) {
+                return sendInteractive(client, m, box('DELETE2', 'Reply to the message you want to delete.'));
+            }
+
+            const chatId = m.chat;
+            const targetId = m.quoted.id || m.quoted.key?.id;
+            if (!targetId) {
+                return sendInteractive(client, m, box('DELETE2', 'Could not resolve the quoted message ID.'));
+            }
+
+            try {
+                await forceDelete(client, chatId, targetId);
+            } catch (err) {
+                console.error('[delete2] part 1:', err);
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, box('DELETE2', `Error: ${String(err?.message || err).slice(0, 80)}`));
+            }
+
+            await delay(1000);
+
+            try {
+                const commandId = m.key?.id || m.id;
+                if (commandId) {
+                    await forceDelete(client, chatId, commandId);
+                }
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            } catch (err) {
+                console.error('[delete2] part 2:', err);
+            }
+        });
+    }
+};

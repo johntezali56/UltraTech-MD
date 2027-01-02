@@ -1,1 +1,58 @@
-(function(_0x2e205b,_0x51f761){const _0x55a8cf=a0_0x416c,_0x511638=_0x2e205b();while(!![]){try{const _0x56bae5=parseInt(_0x55a8cf(0x19c))/0x1*(-parseInt(_0x55a8cf(0x194))/0x2)+-parseInt(_0x55a8cf(0x196))/0x3*(parseInt(_0x55a8cf(0x19d))/0x4)+parseInt(_0x55a8cf(0x193))/0x5*(parseInt(_0x55a8cf(0x192))/0x6)+parseInt(_0x55a8cf(0x183))/0x7*(parseInt(_0x55a8cf(0x197))/0x8)+parseInt(_0x55a8cf(0x1b2))/0x9+parseInt(_0x55a8cf(0x1ae))/0xa*(-parseInt(_0x55a8cf(0x1a4))/0xb)+parseInt(_0x55a8cf(0x1a2))/0xc;if(_0x56bae5===_0x51f761)break;else _0x511638['push'](_0x511638['shift']());}catch(_0x5706eb){_0x511638['push'](_0x511638['shift']());}}}(a0_0x33f6,0xecf93));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{getGroupSettings,updateGroupSetting}from'../../database/config.js';import a0_0x56d44 from'../../utilities/botUtil/ownerAccess.js';function a0_0x33f6(){const _0x49972e=['admin','yes','antitag\x20on\x20|\x20','deactivate','off','true','433140krfpUF','has','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','disabled','14878440qqoGVp','Antitag\x20has\x20been\x20turned\x20','30275qHKqHG','chat','false','stop','decodeJid','catch','filter','toLowerCase','sendMessage','deactivated','map','activated','reactKey','includes','\x0a│\x20\x0a│\x20Options:\x0a│\x20','1309572CxaInC','10wFagGt','1124212YWMOLa','antitag','168AESEnn','1528pQSjpJ','╭─❏\x20「\x20ANTITAG」\x0a│\x20Status:\x20','endsWith','.\x0a│\x20\x0a│\x20📌\x20Usage:\x20','ANTITAG','1ArCnTX','129676uEwRfK','ON\x20✅','enabled','OFF\x20❌','antitag\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','21302256Tsbwuc','start','341dCNHsE','activate','groupMetadata','toUpperCase'];a0_0x33f6=function(){return _0x49972e;};return a0_0x33f6();}import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x416c(_0xaf6c01,_0x23a517){_0xaf6c01=_0xaf6c01-0x182;const _0x33f672=a0_0x33f6();let _0x416c0c=_0x33f672[_0xaf6c01];return _0x416c0c;}export default async _0x5d6b4f=>{await a0_0x56d44(_0x5d6b4f,async()=>{const _0x3e401d=a0_0x416c,{client:_0x2b0974,m:_0x2788c8,args:_0x53715e,prefix:_0x4536be}=_0x5d6b4f;await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8['chat'],{'react':{'text':'⌛','key':_0x2788c8[_0x3e401d(0x18f)]}});const _0x5ac9f3=_0x53715e[0x0]?.[_0x3e401d(0x18a)](),_0x5286b8=_0x2788c8[_0x3e401d(0x184)],_0x5bbf0b=(_0x171d55,_0x307868)=>{const _0x5a79f6=_0x3e401d;return'╭─❏\x20「\x20'+_0x171d55+'」\x0a│\x20'+_0x307868+_0x5a79f6(0x1b0);};if(!_0x5286b8[_0x3e401d(0x199)]('@g.us'))return await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8[_0x3e401d(0x184)],{'react':{'text':'❌','key':_0x2788c8[_0x3e401d(0x18f)]}}),await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8[_0x3e401d(0x184)],{'react':{'text':'❌','key':_0x2788c8[_0x3e401d(0x18f)]}})['catch'](()=>{}),await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8[_0x3e401d(0x184)],{'text':_0x5bbf0b('ANTITAG','This\x20command\x20can\x20only\x20be\x20used\x20in\x20groups.')});let _0x346f7f=await getGroupSettings(_0x5286b8),_0x106e62=_0x346f7f?.['antitag']===!![];const _0xa19a5e=await _0x2b0974[_0x3e401d(0x187)](_0x2b0974['user']['id']),_0x5e2aed=await _0x2b0974[_0x3e401d(0x1a6)](_0x2788c8['chat']),_0x241d49=_0x5e2aed['participants'][_0x3e401d(0x189)](_0x4044a4=>_0x4044a4[_0x3e401d(0x1a8)]!==null)[_0x3e401d(0x18d)](_0x5a4c25=>_0x5a4c25['id']),_0x1880fe=_0x241d49[_0x3e401d(0x190)](_0xa19a5e);if(_0x5ac9f3==='on'&&!_0x1880fe)return await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8[_0x3e401d(0x184)],{'react':{'text':'❌','key':_0x2788c8['reactKey']}})['catch'](()=>{}),await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8['chat'],{'text':_0x5bbf0b(_0x3e401d(0x19b),'I\x20need\x20admin\x20privileges\x20to\x20enable\x20Antitag,\x20you\x20clown!')});const _0x32edff=new Set(['on','enable',_0x3e401d(0x19f),_0x3e401d(0x1a5),_0x3e401d(0x18e),_0x3e401d(0x1ad),'1',_0x3e401d(0x1a9),_0x3e401d(0x1a3)]),_0x589cef=new Set([_0x3e401d(0x1ac),'disable',_0x3e401d(0x1b1),_0x3e401d(0x1ab),_0x3e401d(0x18c),_0x3e401d(0x185),'0','no',_0x3e401d(0x186)]);if(_0x32edff['has'](_0x5ac9f3)||_0x589cef[_0x3e401d(0x1af)](_0x5ac9f3)){const _0x42c49e=_0x32edff[_0x3e401d(0x1af)](_0x5ac9f3);if(_0x106e62===_0x42c49e)return await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8[_0x3e401d(0x184)],{'react':{'text':'❌','key':_0x2788c8['reactKey']}})[_0x3e401d(0x188)](()=>{}),await _0x2b0974['sendMessage'](_0x2788c8[_0x3e401d(0x184)],{'text':_0x5bbf0b(_0x3e401d(0x19b),'Antitag\x20is\x20already\x20'+_0x5ac9f3[_0x3e401d(0x1a7)]()+_0x3e401d(0x19a)+_0x4536be+_0x3e401d(0x1aa)+_0x4536be+'antitag\x20off')});return await updateGroupSetting(_0x5286b8,_0x3e401d(0x195),_0x42c49e),await _0x2b0974['sendMessage'](_0x2788c8[_0x3e401d(0x184)],{'react':{'text':'✅','key':_0x2788c8[_0x3e401d(0x18f)]}}),await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8[_0x3e401d(0x184)],{'text':_0x5bbf0b('ANTITAG',_0x3e401d(0x182)+_0x5ac9f3['toUpperCase']()+'\x20for\x20this\x20group.\x0a│\x20\x0a│\x20📌\x20Usage:\x20'+_0x4536be+_0x3e401d(0x1aa)+_0x4536be+'antitag\x20off')});}await _0x2b0974[_0x3e401d(0x18b)](_0x2788c8['chat'],{'react':{'text':'📋','key':_0x2788c8['reactKey']}}),await sendInteractive(_0x2b0974,_0x2788c8,_0x3e401d(0x198)+(settings[_0x3e401d(0x195)]?_0x3e401d(0x19e):_0x3e401d(0x1a0))+_0x3e401d(0x191)+_0x4536be+'antitag\x20on\x0a│\x20'+_0x4536be+_0x3e401d(0x1a1));});};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const value = args[0]?.toLowerCase();
+        const jid = m.chat;
+
+        const formatStylishReply = (title, message) => {
+            return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        };
+
+        if (!jid.endsWith('@g.us')) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: formatStylishReply("ANTITAG", "This command can only be used in groups.") });
+        }
+
+        let groupSettings = await getGroupSettings(jid);
+        let isEnabled = groupSettings?.antitag === true;
+
+        const Myself = await client.decodeJid(client.user.id);
+        const groupMetadata = await client.groupMetadata(m.chat);
+        const userAdmins = groupMetadata.participants.filter(p => p.admin !== null).map(p => p.id);
+        const isBotAdmin = userAdmins.includes(Myself);
+
+        if (value === 'on' && !isBotAdmin) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await client.sendMessage(m.chat, { text: formatStylishReply("ANTITAG", "I need admin privileges to enable Antitag, you clown!") });
+        }
+
+        const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+          const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+        if (_ON.has(value) || _OFF.has(value)) {
+            const action = _ON.has(value);
+
+            if (isEnabled === action) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return await client.sendMessage(m.chat, { text: formatStylishReply("ANTITAG", `Antitag is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}antitag on | ${prefix}antitag off`) });
+            }
+
+            await updateGroupSetting(jid, 'antitag', action);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return await client.sendMessage(m.chat, { text: formatStylishReply("ANTITAG", `Antitag has been turned ${value.toUpperCase()} for this group.\n│ \n│ 📌 Usage: ${prefix}antitag on | ${prefix}antitag off`) });
+        }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ANTITAG」
+│ Status: ${settings.antitag ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}antitag on\n│ ${prefix}antitag off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+    });
+};

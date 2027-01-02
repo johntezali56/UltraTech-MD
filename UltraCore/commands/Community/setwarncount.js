@@ -1,1 +1,9 @@
-const a0_0xc2d9f5=a0_0x36c7;(function(_0x3bf20b,_0x5c0a03){const _0x1c283e=a0_0x36c7,_0x3b372e=_0x3bf20b();while(!![]){try{const _0x36cca8=parseInt(_0x1c283e(0x1e3))/0x1+parseInt(_0x1c283e(0x1e8))/0x2*(parseInt(_0x1c283e(0x1e7))/0x3)+parseInt(_0x1c283e(0x1de))/0x4+parseInt(_0x1c283e(0x1e0))/0x5+parseInt(_0x1c283e(0x1e5))/0x6*(parseInt(_0x1c283e(0x1e2))/0x7)+parseInt(_0x1c283e(0x1e6))/0x8+-parseInt(_0x1c283e(0x1df))/0x9*(parseInt(_0x1c283e(0x1e1))/0xa);if(_0x36cca8===_0x5c0a03)break;else _0x3b372e['push'](_0x3b372e['shift']());}catch(_0x94f679){_0x3b372e['push'](_0x3b372e['shift']());}}}(a0_0x1dba,0x3553e));function a0_0x36c7(_0x148d6f,_0x41dac5){_0x148d6f=_0x148d6f-0x1de;const _0x1dba9e=a0_0x1dba();let _0x36c780=_0x1dba9e[_0x148d6f];return _0x36c780;}import*as a0_0x8e59fe from'../../features/group/setwarncount.js';const sourcePlugin=a0_0x8e59fe['default']??a0_0x8e59fe,legacyCategory='Group\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0xc2d9f5(0x1e4)](_0x1bd032=>_0x1bd032&&typeof _0x1bd032==='object'?{..._0x1bd032,'__legacyCategory':legacyCategory}:_0x1bd032):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x1dba(){const _0x47d161=['27EtLOtA','1349130lLPQUa','4050170DJWasZ','648746HlTMcD','215068TUoVPi','map','24ElwuBP','1287744hohUIs','3oOJMUB','46638hinheK','1574352YHUMFI'];a0_0x1dba=function(){return _0x47d161;};return a0_0x1dba();}
+import * as sourceModule from "../../features/group/setwarncount.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Group Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

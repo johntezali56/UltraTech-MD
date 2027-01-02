@@ -1,1 +1,53 @@
-const a0_0x7a1552=a0_0x4323;function a0_0x5d49(){const _0x4ef5bb=['message','catch','2723151zaDTJZ','amfinder\x20error:','Failed\x20to\x20process\x20that\x20TikTok','preset','data','chat','\x0a│\x20','AM\x20FINDER','╭─❏\x20「\x20','trim','cover','caripreset','1592090MKXpxN','sendMessage','3942584ygsmYT','\x0a│\x20Video:\x20','555kkXzkW','length','99pPNBNG','3933639LONRPD','url','1374ycZuCf','link','amfinder','presetam','」\x0a│\x20','Find\x20Alight\x20Motion\x20preset\x20links\x20in\x20a\x20TikTok\x20video\x27s\x20comments','unknown','266812HuHNeT','Failed:\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','forEach','thumb','reactKey','\x0a│\x20Total\x20Presets:\x20','162ESBtGw','8qDzEcK','6062060ekKGpU','test','https://apiii-xrina.my.id/search/amfinder?url=','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/131.0.0.0\x20Safari/537.36'];a0_0x5d49=function(){return _0x4ef5bb;};return a0_0x5d49();}(function(_0x5915e3,_0x319fb3){const _0x468878=a0_0x4323,_0x5e0bc1=_0x5915e3();while(!![]){try{const _0x2708b0=parseInt(_0x468878(0x7d))/0x1*(-parseInt(_0x468878(0x82))/0x2)+-parseInt(_0x468878(0x6d))/0x3+parseInt(_0x468878(0x7b))/0x4+parseInt(_0x468878(0x92))/0x5+parseInt(_0x468878(0x90))/0x6*(parseInt(_0x468878(0x89))/0x7)+-parseInt(_0x468878(0x91))/0x8*(-parseInt(_0x468878(0x80))/0x9)+-parseInt(_0x468878(0x79))/0xa*(parseInt(_0x468878(0x7f))/0xb);if(_0x2708b0===_0x319fb3)break;else _0x5e0bc1['push'](_0x5e0bc1['shift']());}catch(_0x241e59){_0x5e0bc1['push'](_0x5e0bc1['shift']());}}}(a0_0x5d49,0xe612a));import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0xcb3b35,_0x136c0b)=>a0_0x7a1552(0x75)+_0xcb3b35+a0_0x7a1552(0x86)+_0x136c0b+a0_0x7a1552(0x8b);function a0_0x4323(_0x5f195a,_0x27b9f4){_0x5f195a=_0x5f195a-0x69;const _0x5d490f=a0_0x5d49();let _0x43234c=_0x5d490f[_0x5f195a];return _0x43234c;}export default{'name':a0_0x7a1552(0x84),'aliases':[a0_0x7a1552(0x85),'ampreset',a0_0x7a1552(0x78)],'description':a0_0x7a1552(0x87),'run':async _0x35a633=>{const _0x4a3b0b=a0_0x7a1552,{client:_0x244a71,m:_0x2e80b8,text:_0x3f0edf}=_0x35a633;await _0x244a71[_0x4a3b0b(0x7a)](_0x2e80b8[_0x4a3b0b(0x72)],{'react':{'text':'⌛','key':_0x2e80b8['reactKey']}})['catch'](()=>{});if(!_0x3f0edf||!/tiktok\.com/i[_0x4a3b0b(0x93)](_0x3f0edf))return await _0x244a71['sendMessage'](_0x2e80b8[_0x4a3b0b(0x72)],{'react':{'text':'❌','key':_0x2e80b8['reactKey']}})['catch'](()=>{}),sendInteractive(_0x244a71,_0x2e80b8,box('AM\x20FINDER','Give\x20me\x20a\x20TikTok\x20video\x20link.\x0a│\x20Example:\x20.amfinder\x20https://vt.tiktok.com/ZSpqmFP7H/'));try{const _0x2a67fa=await fetch(_0x4a3b0b(0x69)+encodeURIComponent(_0x3f0edf['trim']()),{'headers':{'User-Agent':_0x4a3b0b(0x6a)},'signal':AbortSignal['timeout'](0x15f90)}),_0x286c6e=await _0x2a67fa['json']();if(!_0x286c6e?.['status']||!_0x286c6e?.[_0x4a3b0b(0x71)])throw new Error(_0x286c6e?.[_0x4a3b0b(0x6b)]||_0x4a3b0b(0x6f));const {author:_0xaa9c5c,avatar:_0x18079e,video:_0x177aeb,presetLinks:_0x2c4454}=_0x286c6e['data'];let _0x451fe7='Author:\x20@'+(_0xaa9c5c||_0x4a3b0b(0x88))+_0x4a3b0b(0x7c)+(_0x177aeb?.[_0x4a3b0b(0x81)]||_0x3f0edf[_0x4a3b0b(0x76)]());if(!_0x2c4454||!_0x2c4454[_0x4a3b0b(0x7e)])return await _0x244a71['sendMessage'](_0x2e80b8['chat'],{'react':{'text':'❌','key':_0x2e80b8[_0x4a3b0b(0x8e)]}})[_0x4a3b0b(0x6c)](()=>{}),sendInteractive(_0x244a71,_0x2e80b8,box(_0x4a3b0b(0x74),_0x451fe7+'\x0a│\x20No\x20Alight\x20Motion\x20preset\x20links\x20found\x20in\x20that\x20video.'));_0x451fe7+=_0x4a3b0b(0x8f)+_0x2c4454[_0x4a3b0b(0x7e)]+'\x20found\x0a│\x20',_0x2c4454[_0x4a3b0b(0x8c)]((_0x5083cb,_0x205ff0)=>{const _0x2ac3b4=_0x4a3b0b,_0x116e5d=_0x5083cb[_0x2ac3b4(0x83)]||_0x5083cb[_0x2ac3b4(0x81)]||_0x5083cb[_0x2ac3b4(0x70)]||'';_0x451fe7+=_0x2ac3b4(0x73)+(_0x205ff0+0x1)+'.\x20'+_0x116e5d;});const _0x5b5507=_0x2c4454[0x0]?.[_0x4a3b0b(0x8d)]||_0x18079e||_0x177aeb?.[_0x4a3b0b(0x77)]||null;await _0x244a71['sendMessage'](_0x2e80b8[_0x4a3b0b(0x72)],{'react':{'text':'✅','key':_0x2e80b8['reactKey']}})['catch'](()=>{});if(_0x5b5507)await _0x244a71[_0x4a3b0b(0x7a)](_0x2e80b8[_0x4a3b0b(0x72)],{'image':{'url':_0x5b5507},'caption':box('AM\x20FINDER',_0x451fe7)});else return sendInteractive(_0x244a71,_0x2e80b8,box(_0x4a3b0b(0x74),_0x451fe7));}catch(_0x2b4a74){return console['error'](_0x4a3b0b(0x6e),_0x2b4a74),await _0x244a71[_0x4a3b0b(0x7a)](_0x2e80b8[_0x4a3b0b(0x72)],{'react':{'text':'❌','key':_0x2e80b8['reactKey']}})[_0x4a3b0b(0x6c)](()=>{}),sendInteractive(_0x244a71,_0x2e80b8,box('AM\x20FINDER',_0x4a3b0b(0x8a)+(_0x2b4a74['message']||_0x2b4a74)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'amfinder',
+  aliases: ['presetam', 'ampreset', 'caripreset'],
+  description: 'Find Alight Motion preset links in a TikTok video\'s comments',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text || !/tiktok\.com/i.test(text)) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('AM FINDER', 'Give me a TikTok video link.\n│ Example: .amfinder https://vt.tiktok.com/ZSpqmFP7H/'));
+    }
+
+    try {
+      const res = await fetch(`https://apiii-xrina.my.id/search/amfinder?url=${encodeURIComponent(text.trim())}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(90000)
+      });
+      const json = await res.json();
+      if (!json?.status || !json?.data) throw new Error(json?.message || 'Failed to process that TikTok');
+
+      const { author, avatar, video, presetLinks } = json.data;
+      let caption = `Author: @${author || 'unknown'}\n│ Video: ${video?.url || text.trim()}`;
+
+      if (!presetLinks || !presetLinks.length) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, box('AM FINDER', `${caption}\n│ No Alight Motion preset links found in that video.`));
+      }
+
+      caption += `\n│ Total Presets: ${presetLinks.length} found\n│ `;
+      presetLinks.forEach((p, i) => {
+        const link = p.link || p.url || p.preset || '';
+        caption += `\n│ ${i + 1}. ${link}`;
+      });
+
+      const banner = presetLinks[0]?.thumb || avatar || video?.cover || null;
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      if (banner) {
+        await client.sendMessage(m.chat, { image: { url: banner }, caption: box('AM FINDER', caption) });
+      } else {
+        return sendInteractive(client, m, box('AM FINDER', caption));
+      }
+    } catch (e) {
+      console.error('amfinder error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('AM FINDER', `Failed: ${e.message || e}`));
+    }
+  }
+};

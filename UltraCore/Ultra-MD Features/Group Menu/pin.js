@@ -1,1 +1,48 @@
-const a0_0xb92a81=a0_0x4df9;(function(_0x46e068,_0x31afa0){const _0x45d257=a0_0x4df9,_0x5d838a=_0x46e068();while(!![]){try{const _0x2064e4=parseInt(_0x45d257(0xb9))/0x1+parseInt(_0x45d257(0xb7))/0x2*(parseInt(_0x45d257(0xc4))/0x3)+-parseInt(_0x45d257(0xc3))/0x4*(parseInt(_0x45d257(0xbf))/0x5)+-parseInt(_0x45d257(0xc5))/0x6+parseInt(_0x45d257(0xc6))/0x7+parseInt(_0x45d257(0xba))/0x8*(-parseInt(_0x45d257(0xbd))/0x9)+parseInt(_0x45d257(0xad))/0xa;if(_0x2064e4===_0x31afa0)break;else _0x5d838a['push'](_0x5d838a['shift']());}catch(_0x3b6d67){_0x5d838a['push'](_0x5d838a['shift']());}}}(a0_0x51ef,0x37809));function a0_0x51ef(){const _0x22d7b5=['519188ciuuyX','177237IhkyOf','1668606eophwT','2750846hyTjCg','pinned','sender','pin','includes','\x20successfully.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20PIN\x20」\x0a│\x20\x0a│\x20Quote\x20a\x20message\x20to\x20pin\x20it,\x0a│\x20you\x20absolute\x20muppet.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2647460MPawRT','catch','message','unpinned','quoted','sendMessage','UNPINNED','slice','unpin','Pin\x20or\x20unpin\x20a\x20message\x20in\x20a\x20group','6crOKEW','pinmsg','250832LFxwOd','763856PDprEW','error','chat','18obwYDE','forbidden','15ifmZUN','toLowerCase','reactKey','[PIN\x20ERROR]'];a0_0x51ef=function(){return _0x22d7b5;};return a0_0x51ef();}import a0_0x2174ea from'../../utilities/botUtil/groupAdminAccess.js';function a0_0x4df9(_0x301dca,_0x49094b){_0x301dca=_0x301dca-0xa8;const _0x51efd2=a0_0x51ef();let _0x4df9cc=_0x51efd2[_0x301dca];return _0x4df9cc;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0xb92a81(0xa8),'aliases':[a0_0xb92a81(0xb8),a0_0xb92a81(0xb5)],'description':a0_0xb92a81(0xb6),'run':async _0x2fc0c0=>{await a0_0x2174ea(_0x2fc0c0,async()=>{const _0x12e10a=a0_0x4df9,{client:_0x258b37,m:_0x1787da,args:_0x4c22fc}=_0x2fc0c0;await _0x258b37['sendMessage'](_0x1787da['chat'],{'react':{'text':'⌛','key':_0x1787da['reactKey']}});if(!_0x1787da['quoted'])return await _0x258b37[_0x12e10a(0xb2)](_0x1787da[_0x12e10a(0xbc)],{'react':{'text':'❌','key':_0x1787da[_0x12e10a(0xc1)]}})[_0x12e10a(0xae)](()=>{}),sendInteractive(_0x258b37,_0x1787da,_0x12e10a(0xab));const _0x3f782a=(_0x4c22fc[0x0]||'')[_0x12e10a(0xc0)]()===_0x12e10a(0xb5),_0x1b13d7={'id':_0x1787da['quoted']['id'],'remoteJid':_0x1787da['chat'],'participant':_0x1787da[_0x12e10a(0xb1)][_0x12e10a(0xc8)]};try{await _0x258b37[_0x12e10a(0xb2)](_0x1787da['chat'],{'react':{'text':'❌','key':_0x1787da[_0x12e10a(0xc1)]}}),_0x3f782a?await _0x258b37['unpinMessage'](_0x1787da[_0x12e10a(0xbc)],_0x1b13d7):await _0x258b37['pinMessage'](_0x1787da[_0x12e10a(0xbc)],_0x1b13d7),await sendInteractive(_0x258b37,_0x1787da,'╭─❏\x20「\x20PIN\x20」\x0a╭─❏\x20「\x20'+(_0x3f782a?_0x12e10a(0xb3):'PINNED')+'\x20」\x0a│\x20\x0a│\x20Message\x20'+(_0x3f782a?_0x12e10a(0xb0):_0x12e10a(0xc7))+_0x12e10a(0xaa));}catch(_0x445132){await _0x258b37[_0x12e10a(0xb2)](_0x1787da['chat'],{'react':{'text':'❌','key':_0x1787da['reactKey']}})[_0x12e10a(0xae)](()=>{}),console[_0x12e10a(0xbb)](_0x12e10a(0xc2),_0x445132?.[_0x12e10a(0xaf)]||_0x445132);const _0x36e42e=_0x445132?.[_0x12e10a(0xaf)]||String(_0x445132),_0x8c821f=_0x36e42e[_0x12e10a(0xa9)](_0x12e10a(0xbe))||_0x36e42e['includes']('not-authorized')||_0x36e42e['includes']('403');_0x8c821f?await sendInteractive(_0x258b37,_0x1787da,'╭─❏\x20「\x20ERROR\x20」\x0a│\x20\x0a│\x20Failed\x20to\x20pin.\x20Make\x20sure\x20I\x27m\x20admin.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'):await sendInteractive(_0x258b37,_0x1787da,'╭─❏\x20「\x20ERROR\x20」\x0a│\x20\x0a│\x20Pin\x20failed:\x20'+_0x36e42e[_0x12e10a(0xb4)](0x0,0x50)+_0x12e10a(0xac));}});}};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'pin',
+    aliases: ['pinmsg', 'unpin'],
+    description: 'Pin or unpin a message in a group',
+    run: async (context) => {
+        await groupAdminGuard(context, async () => {
+            const { client, m, args } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (!m.quoted) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, '╭─❏ 「 PIN 」\n│ \n│ Quote a message to pin it,\n│ you absolute muppet.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+            }
+
+            const isUnpin = (args[0] || '').toLowerCase() === 'unpin';
+
+            const messageKey = {
+                id: m.quoted.id,
+                remoteJid: m.chat,
+                participant: m.quoted.sender
+            };
+
+            try {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                if (isUnpin) {
+                    await client.unpinMessage(m.chat, messageKey);
+                } else {
+                    await client.pinMessage(m.chat, messageKey);
+                }
+                await sendInteractive(client, m, `╭─❏ 「 PIN 」
+╭─❏ 「 ${isUnpin ? 'UNPINNED' : 'PINNED'} 」\n│ \n│ Message ${isUnpin ? 'unpinned' : 'pinned'} successfully.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                console.error('[PIN ERROR]', error?.message || error);
+                const msg = error?.message || String(error);
+                const isAuth = msg.includes('forbidden') || msg.includes('not-authorized') || msg.includes('403');
+                if (isAuth) {
+                    await sendInteractive(client, m, '╭─❏ 「 ERROR 」\n│ \n│ Failed to pin. Make sure I\'m admin.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+                } else {
+                    await sendInteractive(client, m, '╭─❏ 「 ERROR 」\n│ \n│ Pin failed: ' + msg.slice(0, 80) + '\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+                }
+            }
+        });
+    }
+};

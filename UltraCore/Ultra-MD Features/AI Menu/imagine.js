@@ -1,1 +1,50 @@
-const a0_0x1144e8=a0_0xc08c;function a0_0x301d(){const _0x4eac93=['1737198BFVCkO','floor','Imagine\x20command\x20error:','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Forgot\x20the\x20prompt?\x20Typical.\x0a│\x20Example:\x20','sendMessage','7kcgriI','sender','status','?width=768&height=768&model=flux&nologo=true&seed=','reactKey','Image\x20generation\x20failed:\x20','16276068kwCfgb','arrayBuffer','707079NqGXfJ','Generates\x20AI\x20images\x20from\x20text\x20prompts\x20using\x20Pollinations.ai','message','body','generate','9059170zbAbzy','https://image.pollinations.ai/prompt/','\x0a│\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃}\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','imagine','chat','25hwxOoR','27CInwvL','from','372604iJwCXg','4929032vkCDpF','2uufNaJ','error','replace','30225151UhKiRT'];a0_0x301d=function(){return _0x4eac93;};return a0_0x301d();}function a0_0xc08c(_0x1463c7,_0x2f36b8){_0x1463c7=_0x1463c7-0x1dc;const _0x301dc2=a0_0x301d();let _0xc08c1b=_0x301dc2[_0x1463c7];return _0xc08c1b;}(function(_0x2e6e11,_0x27537b){const _0x1566b6=a0_0xc08c,_0x1d7fec=_0x2e6e11();while(!![]){try{const _0x5e2507=parseInt(_0x1566b6(0x1dc))/0x1*(-parseInt(_0x1566b6(0x1eb))/0x2)+-parseInt(_0x1566b6(0x1e7))/0x3*(-parseInt(_0x1566b6(0x1e9))/0x4)+parseInt(_0x1566b6(0x1e6))/0x5*(parseInt(_0x1566b6(0x1ef))/0x6)+parseInt(_0x1566b6(0x1f4))/0x7*(-parseInt(_0x1566b6(0x1ea))/0x8)+parseInt(_0x1566b6(0x1fa))/0x9+parseInt(_0x1566b6(0x1e1))/0xa+-parseInt(_0x1566b6(0x1ee))/0xb;if(_0x5e2507===_0x27537b)break;else _0x1d7fec['push'](_0x1d7fec['shift']());}catch(_0x2a3a63){_0x1d7fec['push'](_0x1d7fec['shift']());}}}(a0_0x301d,0xe2ea4));import a0_0x29a424 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x1144e8(0x1e4),'aliases':['aiimage','dream',a0_0x1144e8(0x1e0)],'description':a0_0x1144e8(0x1dd),'run':async _0x4d80a6=>{const _0x57c309=a0_0x1144e8,{client:_0x3d6f9b,m:_0x43eb48,prefix:_0x294786,botname:_0x57fdfa}=_0x4d80a6;await _0x3d6f9b[_0x57c309(0x1f3)](_0x43eb48[_0x57c309(0x1e5)],{'react':{'text':'⌛','key':_0x43eb48['reactKey']}});const _0x53cafd=_0x43eb48[_0x57c309(0x1df)][_0x57c309(0x1ed)](new RegExp('^'+_0x294786+'(imagine|aiimage|dream|generate)\x5cs*','i'),'')['trim']();if(!_0x53cafd)return _0x3d6f9b[_0x57c309(0x1f3)](_0x43eb48[_0x57c309(0x1e5)],{'text':_0x57c309(0x1f2)+_0x294786+'imagine\x20a\x20cat\x20playing\x20football\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentions':[_0x43eb48[_0x57c309(0x1f5)]]});try{await _0x3d6f9b[_0x57c309(0x1f3)](_0x43eb48[_0x57c309(0x1e5)],{'react':{'text':'⌛','key':_0x43eb48[_0x57c309(0x1f8)]}});const _0xa2d267=_0x57c309(0x1e2)+encodeURIComponent(_0x53cafd)+_0x57c309(0x1f7)+Math[_0x57c309(0x1f0)](Math['random']()*0x1869f),_0x5645a8=await a0_0x29a424(_0xa2d267,{'timeout':0xea60});if(!_0x5645a8['ok'])throw new Error(_0x57c309(0x1f9)+_0x5645a8[_0x57c309(0x1f6)]);const _0x165bf0=Buffer[_0x57c309(0x1e8)](await _0x5645a8[_0x57c309(0x1fb)]());await _0x3d6f9b[_0x57c309(0x1f3)](_0x43eb48['chat'],{'react':{'text':'✅','key':_0x43eb48[_0x57c309(0x1f8)]}}),await _0x3d6f9b['sendMessage'](_0x43eb48['chat'],{'image':_0x165bf0,'caption':'╭─❏\x20「\x20Aɪ\x20Iᴍᴀɢᴇ」\x0a│\x20Prompt:\x20'+_0x53cafd+_0x57c309(0x1e3)});}catch(_0x5a1f51){console[_0x57c309(0x1ec)](_0x57c309(0x1f1),_0x5a1f51),await _0x3d6f9b[_0x57c309(0x1f3)](_0x43eb48[_0x57c309(0x1e5)],{'react':{'text':'❌','key':_0x43eb48[_0x57c309(0x1f8)]}}),await sendInteractive(_0x3d6f9b,_0x43eb48,'╭─❏\x20「\x20Fᴀɪʟᴇᴅ」\x0a│\x20Image\x20generation\x20failed.\x0a│\x20'+_0x5a1f51[_0x57c309(0x1de)]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'imagine',
+    aliases: ['aiimage', 'dream', 'generate'],
+    description: 'Generates AI images from text prompts using Pollinations.ai',
+    run: async (context) => {
+        const { client, m, prefix, botname } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const prompt = m.body.replace(new RegExp(`^${prefix}(imagine|aiimage|dream|generate)\\s*`, 'i'), '').trim();
+
+        if (!prompt) {
+            return client.sendMessage(m.chat, {
+                text: `╭─❏ 「 Eʀʀᴏʀ」
+│ Forgot the prompt? Typical.\n│ Example: ${prefix}imagine a cat playing football\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                mentions: [m.sender]
+            });
+        }
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const imageUrl = `https://image.pollinations.ai/prompt/${encodeURIComponent(prompt)}?width=768&height=768&model=flux&nologo=true&seed=${Math.floor(Math.random() * 99999)}`;
+
+            const imgRes = await fetch(imageUrl, { timeout: 60000 });
+            if (!imgRes.ok) throw new Error(`Image generation failed: ${imgRes.status}`);
+
+            const buffer = Buffer.from(await imgRes.arrayBuffer());
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.sendMessage(
+                m.chat,
+                {
+                    image: buffer,
+                    caption: `╭─❏ 「 Aɪ Iᴍᴀɢᴇ」
+│ Prompt: ${prompt}\n│ 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                }
+            );
+
+        } catch (error) {
+            console.error('Imagine command error:', error);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Fᴀɪʟᴇᴅ」
+│ Image generation failed.\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

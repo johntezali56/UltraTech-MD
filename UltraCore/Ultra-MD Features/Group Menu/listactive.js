@@ -1,1 +1,79 @@
-const a0_0x40c659=a0_0x42fe;(function(_0x10353a,_0x251447){const _0x37f08f=a0_0x42fe,_0xed9b40=_0x10353a();while(!![]){try{const _0x3df669=-parseInt(_0x37f08f(0x68))/0x1+-parseInt(_0x37f08f(0x97))/0x2+-parseInt(_0x37f08f(0x8f))/0x3*(parseInt(_0x37f08f(0x95))/0x4)+parseInt(_0x37f08f(0x8c))/0x5*(parseInt(_0x37f08f(0x6c))/0x6)+parseInt(_0x37f08f(0x6a))/0x7+parseInt(_0x37f08f(0x6b))/0x8*(parseInt(_0x37f08f(0x7d))/0x9)+-parseInt(_0x37f08f(0x90))/0xa*(-parseInt(_0x37f08f(0x84))/0xb);if(_0x3df669===_0x251447)break;else _0xed9b40['push'](_0xed9b40['shift']());}catch(_0x3397f1){_0xed9b40['push'](_0xed9b40['shift']());}}}(a0_0x5382,0x68593));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x42fe(_0x13de3c,_0x1f5322){_0x13de3c=_0x13de3c-0x68;const _0x53828c=a0_0x5382();let _0x42fecc=_0x53828c[_0x13de3c];return _0x42fecc;}export default{'name':'listactive','aliases':[a0_0x40c659(0x73),'aet',a0_0x40c659(0x69),a0_0x40c659(0x8a),'active'],'description':a0_0x40c659(0x88),'run':async _0x45b077=>{const _0x20dba7=a0_0x40c659,{client:_0x435899,m:_0x478eca,isGroup:_0x4c4561}=_0x45b077;await _0x435899[_0x20dba7(0x75)](_0x478eca[_0x20dba7(0x91)],{'react':{'text':'⌛','key':_0x478eca[_0x20dba7(0x99)]}});const _0x1b701c=_0x4c4561||_0x478eca[_0x20dba7(0x72)]||_0x478eca['chat']?.[_0x20dba7(0x7b)]('@g.us');if(!_0x1b701c)return sendInteractive(_0x435899,_0x478eca,_0x20dba7(0x7a));try{const _0x1ebf27=await _0x435899[_0x20dba7(0x78)](_0x478eca[_0x20dba7(0x91)]),_0x336b05=_0x1ebf27[_0x20dba7(0x7f)]||[],_0x31b79a=global['_ultratechMsgCountsByGroup']||{},_0x331f4b=global[_0x20dba7(0x79)]||{},_0x3034d7=globalThis[_0x20dba7(0x8d)]||new Map();function _0x2ebdf4(_0x193f0a){const _0x494fd8=_0x20dba7,_0x5431d6=_0x193f0a['id']||'';if(!_0x5431d6)return'';if(!_0x5431d6[_0x494fd8(0x7b)](_0x494fd8(0x7c)))return _0x5431d6[_0x494fd8(0x93)]('@')[0x0][_0x494fd8(0x93)](':')[0x0][_0x494fd8(0x6e)](/\D/g,'');const _0x568c8c=_0x5431d6[_0x494fd8(0x93)]('@')[0x0]['split'](':')[0x0],_0x1976a5=globalThis['lidPhoneCache']?.[_0x494fd8(0x87)](_0x568c8c);if(_0x1976a5)return String(_0x1976a5)['replace'](/\D/g,'');if(globalThis[_0x494fd8(0x98)]){const _0x4cbf4d=globalThis[_0x494fd8(0x98)](_0x5431d6);if(_0x4cbf4d&&!_0x4cbf4d[_0x494fd8(0x7b)]('@lid'))return _0x4cbf4d[_0x494fd8(0x93)]('@')[0x0]['replace'](/\D/g,'');}for(const _0x6ef990 of _0x336b05){const _0x1f7043=(_0x6ef990['id']||'')[_0x494fd8(0x93)]('@')[0x0]['split'](':')[0x0];if(_0x1f7043===_0x568c8c){const _0x2ea626=_0x6ef990[_0x494fd8(0x77)]||_0x6ef990[_0x494fd8(0x85)]||_0x6ef990['pn']||'';if(_0x2ea626)return String(_0x2ea626)[_0x494fd8(0x6e)](/\D/g,'');}}return _0x568c8c;}const _0x44a342=_0x336b05[_0x20dba7(0x80)](_0x5e147d=>!_0x5e147d['id']?.['endsWith'](_0x20dba7(0x83))&&!_0x5e147d['id']?.['endsWith'](_0x20dba7(0x6f)))[_0x20dba7(0x94)](_0x40f40e=>{const _0x1c8d63=_0x20dba7,_0x59ab15=_0x2ebdf4(_0x40f40e),_0x521bf3=_0x478eca[_0x1c8d63(0x91)]+':'+_0x59ab15,_0x176290=_0x31b79a[_0x521bf3]||_0x331f4b[_0x59ab15]||0x0;return{'jid':_0x40f40e['id'],'phone':_0x59ab15,'count':_0x176290};})[_0x20dba7(0x80)](_0x5a7503=>_0x5a7503[_0x20dba7(0x86)]>0x0)[_0x20dba7(0x74)]((_0xf10d35,_0x5b533b)=>_0x5b533b[_0x20dba7(0x86)]-_0xf10d35[_0x20dba7(0x86)])[_0x20dba7(0x92)](0x0,0xa);if(!_0x44a342['length'])return await _0x435899[_0x20dba7(0x75)](_0x478eca['chat'],{'react':{'text':'📋','key':_0x478eca[_0x20dba7(0x99)]}})[_0x20dba7(0x7e)](()=>{}),sendInteractive(_0x435899,_0x478eca,_0x20dba7(0x76));let _0x19eb7e=_0x20dba7(0x71)+_0x44a342[_0x20dba7(0x81)]+'\x20active\x20users:\x0a│\x0a';const _0x5ccf29=[];_0x44a342[_0x20dba7(0x8e)]((_0x1427c2,_0x57eda1)=>{const _0x2f4af1=_0x20dba7,_0x2871cc='@'+(_0x1427c2[_0x2f4af1(0x9a)]||_0x1427c2[_0x2f4af1(0x89)][_0x2f4af1(0x93)]('@')[0x0]);_0x19eb7e+='│\x20'+(_0x57eda1+0x1)+'.\x20'+_0x2871cc+_0x2f4af1(0x70)+_0x1427c2['count'][_0x2f4af1(0x96)]()+_0x2f4af1(0x6d),_0x5ccf29[_0x2f4af1(0x8b)](_0x1427c2[_0x2f4af1(0x89)]);}),_0x19eb7e+='│\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',await _0x435899['sendMessage'](_0x478eca[_0x20dba7(0x91)],{'react':{'text':'✅','key':_0x478eca[_0x20dba7(0x99)]}})['catch'](()=>{}),await _0x435899[_0x20dba7(0x75)](_0x478eca[_0x20dba7(0x91)],{'text':_0x19eb7e,'mentions':_0x5ccf29});}catch(_0xa0b69b){return await _0x435899[_0x20dba7(0x75)](_0x478eca[_0x20dba7(0x91)],{'react':{'text':'❌','key':_0x478eca['reactKey']}})[_0x20dba7(0x7e)](()=>{}),sendInteractive(_0x435899,_0x478eca,_0x20dba7(0x82));}}};function a0_0x5382(){const _0x14f963=['participants','filter','length','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x0a│\x20Failed\x20to\x20load\x20active\x20list.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','@newsletter','3898081Stmckn','phone_number','count','get','Show\x20top\x2010\x20most\x20active\x20users\x20in\x20this\x20group\x20by\x20message\x20count\x20(tags\x20only)','jid','topactive','push','337745gmTpny','_ultratechPushNames','forEach','3OMLBQL','30ScrBZw','chat','slice','split','map','2871404VWaUdt','toLocaleString','1518004fSFlsC','resolvePhoneFromLid','reactKey','phone','30853cZRuBr','activeusers','1301433NlcBPN','114728mQCqGD','24ZuBPIU','\x20msgs\x0a','replace','@g.us','\x20—\x20','╭─❏\x20「\x20Aᴄᴛɪᴠᴇ\x20Lɪsᴛ」\x0a│\x0a│\x20Top\x20','isGroup','activelist','sort','sendMessage','╭─❏\x20「\x20Aᴄᴛɪᴠᴇ\x20Lɪsᴛ」\x0a│\x0a│\x20No\x20activity\x20data\x20yet.\x0a│\x20Keep\x20chatting\x20and\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','phoneNumber','groupMetadata','_ultratechMsgCounts','╭─❏\x20「\x20Aᴄᴛɪᴠᴇ\x20Lɪsᴛ」\x0a│\x0a│\x20Groups\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','endsWith','@lid','261fWtWRn','catch'];a0_0x5382=function(){return _0x14f963;};return a0_0x5382();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'listactive',
+    aliases: ['activelist', 'aet', 'activeusers', 'topactive', 'active'],
+    description: 'Show top 10 most active users in this group by message count (tags only)',
+    run: async (context) => {
+        const { client, m, isGroup } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const _isGroup = isGroup || m.isGroup || m.chat?.endsWith('@g.us');
+        if (!_isGroup) {
+            return sendInteractive(client, m, `╭─❏ 「 Aᴄᴛɪᴠᴇ Lɪsᴛ」\n│\n│ Groups only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            const meta = await client.groupMetadata(m.chat);
+            const participants = meta.participants || [];
+            const allCountsByGroup = global._ultratechMsgCountsByGroup || {};
+            const allCounts = global._ultratechMsgCounts || {};
+            const pushNames = globalThis._ultratechPushNames || new Map();
+
+            function resolvePhone(p) {
+                const jid = p.id || '';
+                if (!jid) return '';
+                if (!jid.endsWith('@lid')) {
+                    return jid.split('@')[0].split(':')[0].replace(/\D/g, '');
+                }
+                const lidNum = jid.split('@')[0].split(':')[0];
+                const cached = globalThis.lidPhoneCache?.get(lidNum);
+                if (cached) return String(cached).replace(/\D/g, '');
+                if (globalThis.resolvePhoneFromLid) {
+                    const resolved = globalThis.resolvePhoneFromLid(jid);
+                    if (resolved && !resolved.endsWith('@lid')) {
+                        return resolved.split('@')[0].replace(/\D/g, '');
+                    }
+                }
+                for (const pp of participants) {
+                    const ppLid = (pp.id || '').split('@')[0].split(':')[0];
+                    if (ppLid === lidNum) {
+                        const ppPhone = pp.phoneNumber || pp.phone_number || pp.pn || '';
+                        if (ppPhone) return String(ppPhone).replace(/\D/g, '');
+                    }
+                }
+                return lidNum;
+            }
+
+            const users = participants
+                .filter(p => !p.id?.endsWith('@newsletter') && !p.id?.endsWith('@g.us'))
+                .map(p => {
+                    const phone = resolvePhone(p);
+                    const gKey = m.chat + ':' + phone;
+                    const count = allCountsByGroup[gKey] || allCounts[phone] || 0;
+                    return { jid: p.id, phone, count };
+                })
+                .filter(u => u.count > 0)
+                .sort((a, b) => b.count - a.count)
+                .slice(0, 10);
+
+            if (!users.length) {
+                await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 Aᴄᴛɪᴠᴇ Lɪsᴛ」\n│\n│ No activity data yet.\n│ Keep chatting and try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            let text = `╭─❏ 「 Aᴄᴛɪᴠᴇ Lɪsᴛ」\n│\n│ Top ${users.length} active users:\n│\n`;
+            const mentions = [];
+            users.forEach((u, i) => {
+                const tag = '@' + (u.phone || u.jid.split('@')[0]);
+                text += `│ ${i + 1}. ${tag} — ${u.count.toLocaleString()} msgs\n`;
+                mentions.push(u.jid);
+            });
+            text += `│\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            await client.sendMessage(m.chat, { text, mentions });
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│\n│ Failed to load active list.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

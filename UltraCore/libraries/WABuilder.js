@@ -1,1 +1,2800 @@
-const a0_0x591ce3=a0_0x562a;(function(_0x11ff2c,_0x3c49f6){const _0x1ded21=a0_0x562a,_0x2fcb25=_0x11ff2c();while(!![]){try{const _0x39f86b=parseInt(_0x1ded21(0xad))/0x1*(parseInt(_0x1ded21(0xec))/0x2)+parseInt(_0x1ded21(0xaf))/0x3+parseInt(_0x1ded21(0x195))/0x4*(parseInt(_0x1ded21(0x185))/0x5)+-parseInt(_0x1ded21(0x1a2))/0x6+-parseInt(_0x1ded21(0xcf))/0x7+-parseInt(_0x1ded21(0xbb))/0x8+parseInt(_0x1ded21(0x22a))/0x9;if(_0x39f86b===_0x3c49f6)break;else _0x2fcb25['push'](_0x2fcb25['shift']());}catch(_0x448979){_0x2fcb25['push'](_0x2fcb25['shift']());}}}(a0_0xfffe,0x2adea));import{generateWAMessageFromContent,prepareWAMessageMedia}from'@whiskeysockets/baileys';import a0_0x11552a from'crypto';import a0_0x57391 from'sharp';import{PassThrough,Readable}from'stream';import a0_0x16bb78 from'node:fs';const VERSION='4.6',CACHE_PATH=a0_0x591ce3(0xde);let latexCache=new Map();try{a0_0x16bb78[a0_0x591ce3(0x1ff)](CACHE_PATH)&&(latexCache=new Map(JSON[a0_0x591ce3(0x238)](a0_0x16bb78['readFileSync'](CACHE_PATH,a0_0x591ce3(0xfb)))));}catch(a0_0x414d91){}function a0_0x562a(_0x30c204,_0x2604e3){_0x30c204=_0x30c204-0x99;const _0xfffe8b=a0_0xfffe();let _0x562a58=_0xfffe8b[_0x30c204];return _0x562a58;}async function sendHtmlView(_0x28bb40,_0x5c4c1c,_0x1e6acc,{quoted:_0x91a83a}={}){const _0x25b28b=a0_0x591ce3,_0x5434b8=_0x1e6acc['trim'](),_0x2eb24f=Buffer[_0x25b28b(0x1ab)](_0x5434b8,'utf8');_0x2eb24f>0x16e360&&console['warn'](_0x25b28b(0x120)+(_0x2eb24f/0x400/0x400)[_0x25b28b(0x213)](0x2)+_0x25b28b(0xe8)+_0x25b28b(0xd4));const _0x391eb7={'isForwarded':!![],'forwardOrigin':0x4};_0x91a83a?.['key']&&_0x91a83a?.['message']&&(_0x391eb7['stanzaId']=_0x91a83a['key']['id'],_0x391eb7['participant']=_0x91a83a[_0x25b28b(0x19b)][_0x25b28b(0x126)]||_0x91a83a['key']['remoteJid'],_0x391eb7[_0x25b28b(0x114)]=_0x91a83a['message']);const _0x32881b={'botForwardedMessage':{'message':{'richResponseMessage':{'messageType':0x1,'unifiedResponse':{'data':Buffer['from'](JSON[_0x25b28b(0x109)]({'__typename':_0x25b28b(0x1ee),'response_id':a0_0x11552a['randomUUID'](),'sections':[{'__typename':_0x25b28b(0x119),'view_model':{'__typename':_0x25b28b(0x123),'primitive':{'__typename':_0x25b28b(0x169),'trusted_sources':[],'payload':_0x5434b8}}}]}))['toString'](_0x25b28b(0x15e))},'contextInfo':_0x391eb7}}}};if(!_0x28bb40||typeof _0x28bb40[_0x25b28b(0x1e4)]!==_0x25b28b(0x196))throw new TypeError(_0x25b28b(0x201));const _0x4c9409=generateWAMessageFromContent(_0x5c4c1c,_0x32881b,{'userJid':_0x28bb40[_0x25b28b(0x128)]?.['id']||''});if(!_0x4c9409?.[_0x25b28b(0x19b)]?.['id']||!_0x4c9409?.[_0x25b28b(0x21f)])throw new Error('Baileys\x20could\x20not\x20build\x20the\x20HTML\x20mini-app\x20message');return _0x28bb40['relayMessage'](_0x5c4c1c,_0x4c9409[_0x25b28b(0x21f)],{'messageId':_0x4c9409['key']['id']});}function saveCache(){const _0x31d42b=a0_0x591ce3;try{a0_0x16bb78[_0x31d42b(0x1c9)](CACHE_PATH,JSON['stringify']([...latexCache[_0x31d42b(0xbc)]()]),_0x31d42b(0xfb));}catch(_0x177e96){}}function createIE(_0x374685,_0x7296d8){const _0x269986=a0_0x591ce3;if(_0x374685==_0x269986(0x1bd))return{'key':_0x7296d8[_0x269986(0x19b)],'metadata':{'display_name':_0x7296d8[_0x269986(0x1b7)],'is_trusted':_0x7296d8[_0x269986(0xf0)]??!![],'url':_0x7296d8['url'],'__typename':_0x269986(0x10f)}};if(_0x374685=='citation')return{'key':_0x7296d8['key'],'metadata':{'reference_id':_0x7296d8['reference_id'],'reference_url':_0x7296d8[_0x269986(0xc4)],'reference_title':_0x7296d8[_0x269986(0xc4)],'reference_display_name':_0x7296d8['url'],'sources':[],'__typename':_0x269986(0x139)}};if(_0x374685==_0x269986(0x257)){let _0x21be94=Number(_0x7296d8['font_height'])||0x32;const _0x4bb268=_0x7296d8[_0x269986(0x1b7)]?_0x7296d8[_0x269986(0x1b7)][_0x269986(0x13b)](/\\\\/g):[''],_0x480652=Math['max'](..._0x4bb268[_0x269986(0x1d0)](_0x56971e=>_0x56971e[_0x269986(0xf1)]()[_0x269986(0x20a)]))||0x1,_0x16138a=_0x480652*(_0x21be94/1.8);_0x16138a>0x118&&(_0x21be94=Math['max'](0xa,Math[_0x269986(0x1fd)](0x118*1.8/_0x480652)));const _0x507d23={'latex_expression':_0x7296d8[_0x269986(0x1b7)],'font_height':_0x21be94,'padding':Number(_0x7296d8['padding'])||0x8,'__typename':_0x269986(0x159)};if(_0x7296d8['width']&&_0x7296d8['height']){const _0x7742=Number(_0x7296d8[_0x269986(0xfa)])||0x64,_0xfc68cf=Number(_0x7296d8[_0x269986(0xb1)])||0x32;_0x507d23[_0x269986(0x197)]={'url':_0x7296d8['url'],'width':Math[_0x269986(0x1a1)](0xa,Math[_0x269986(0x113)](_0x7742/_0xfc68cf*_0x21be94)),'height':_0x21be94};}else _0x507d23[_0x269986(0x197)]=Toolkit[_0x269986(0x17c)](_0x7296d8['url'],_0x21be94);return{'key':_0x7296d8[_0x269986(0x19b)],'metadata':_0x507d23};}}function extractIE(_0x38b78e,{extract:extract=!![],hyperlink:hyperlink=!![],citation:citation=!![],latex:latex=!![]}={}){const _0x30a06e=a0_0x591ce3;if(!extract)return{'text':_0x38b78e,'ie':[],'inline_entities':[]};let _0x2f511d=[],_0x5c0f8c=[],_0x196152='',_0x471258=0x0,_0x493482=0x1,_0x597e1f=0x0,_0x2186ce=0x0,_0x50eec9=[];for(let _0x253a67=0x0;_0x253a67<_0x38b78e[_0x30a06e(0x20a)];_0x253a67++){if(_0x38b78e[_0x253a67]=='['&&_0x38b78e[_0x253a67-0x1]!='\x5c')_0x50eec9[_0x30a06e(0x17a)](_0x253a67);else{if(_0x38b78e[_0x253a67]==']'&&_0x38b78e[_0x253a67-0x1]!='\x5c'){if(_0x38b78e[_0x253a67+0x1]=='('||_0x38b78e[_0x253a67+0x1]=='<'){let _0x3c7e06=_0x50eec9['pop']();if(_0x3c7e06==null)continue;let _0x57601f=_0x38b78e[_0x253a67+0x1],_0x29a2d9=_0x57601f=='('?')':'>',_0x300750=_0x57601f=='('?_0x30a06e(0xe7):_0x30a06e(0x257),_0x3d5f74=_0x253a67+0x2,_0x4a5a87=0x1;while(_0x3d5f74<_0x38b78e[_0x30a06e(0x20a)]&&_0x4a5a87){if(_0x38b78e[_0x3d5f74]==_0x57601f&&_0x38b78e[_0x3d5f74-0x1]!='\x5c')_0x4a5a87++;else{if(_0x38b78e[_0x3d5f74]==_0x29a2d9&&_0x38b78e[_0x3d5f74-0x1]!='\x5c')_0x4a5a87--;}_0x3d5f74++;}if(_0x4a5a87)continue;let _0x296df0=_0x38b78e[_0x30a06e(0x1c6)](_0x3c7e06+0x1,_0x253a67)[_0x30a06e(0xf1)](),_0x4d6eb2=_0x38b78e[_0x30a06e(0x1c6)](_0x253a67+0x2,_0x3d5f74-0x1)[_0x30a06e(0xf1)](),_0x5d9a56,_0x4b9a9c,_0x1a6ac5;if(_0x300750==_0x30a06e(0x257)){if(!latex)continue;let _0x98d938=_0x296df0,_0x132f4e=null,_0x4d0cf3=null,_0x5da55f=0x32,_0x3ccc79=0x8;const _0x785754=_0x296df0[_0x30a06e(0x233)](/^(.*?)(?:\|(\d+)\|(\d+)(?:\|(\d+)(?:\|(\d+))?)?)?$/);if(_0x785754&&_0x785754[0x2]&&_0x785754[0x3]){_0x98d938=_0x785754[0x1],_0x132f4e=Number(_0x785754[0x2]),_0x4d0cf3=Number(_0x785754[0x3]);if(_0x785754[0x4])_0x5da55f=Number(_0x785754[0x4]);if(_0x785754[0x5])_0x3ccc79=Number(_0x785754[0x5]);}let _0xd854e8=_0x4d6eb2;try{const _0x18174d=_0x4d6eb2[_0x30a06e(0xba)]('#');if(_0x18174d!==-0x1){const _0x35b105=new URLSearchParams(_0x4d6eb2[_0x30a06e(0x12c)](_0x18174d+0x1));if(_0x35b105['has'](_0x30a06e(0xfa)))_0x132f4e=Number(_0x35b105[_0x30a06e(0x149)]('width'));if(_0x35b105['has'](_0x30a06e(0xb1)))_0x4d0cf3=Number(_0x35b105['get']('height'));if(_0x35b105['has'](_0x30a06e(0xbd)))_0x5da55f=Number(_0x35b105[_0x30a06e(0x149)](_0x30a06e(0xbd)));if(_0x35b105[_0x30a06e(0x222)](_0x30a06e(0x24e)))_0x3ccc79=Number(_0x35b105['get']('padding'));_0xd854e8=_0x4d6eb2[_0x30a06e(0x12c)](0x0,_0x18174d);}}catch(_0x748352){}_0x5d9a56=_0x30a06e(0x17b)+_0x2186ce++,_0x4b9a9c='{{'+_0x5d9a56+'}}'+(_0x98d938||'image')+_0x30a06e(0x182)+_0x5d9a56+'}}',_0x1a6ac5={'type':_0x30a06e(0x257),'ie':{'key':_0x5d9a56,'text':_0x98d938,'url':_0xd854e8,'width':_0x132f4e,'height':_0x4d0cf3,'font_height':_0x5da55f,'padding':_0x3ccc79}};}else{if(_0x296df0){if(!hyperlink)continue;const _0xd212b5=!_0x4d6eb2[_0x30a06e(0xc9)]('!');!_0xd212b5&&(_0x4d6eb2=_0x4d6eb2[_0x30a06e(0x1c6)](0x1)),_0x5d9a56=_0x30a06e(0x129)+_0x597e1f++,_0x4b9a9c='{{'+_0x5d9a56+'}}'+_0x296df0+'{{/'+_0x5d9a56+'}}',_0x1a6ac5={'type':'hyperlink','ie':{'key':_0x5d9a56,'text':_0x296df0,'url':_0x4d6eb2,'is_trusted':_0xd212b5}};}else{if(!citation)continue;_0x5d9a56=_0x30a06e(0x1bb)+(_0x493482-0x1),_0x4b9a9c='{{'+_0x5d9a56+'}}'+_0x4d6eb2+'{{/'+_0x5d9a56+'}}',_0x1a6ac5={'type':'citation','ie':{'reference_id':_0x493482++,'key':_0x5d9a56,'text':'','url':_0x4d6eb2}};}}_0x196152+=_0x38b78e[_0x30a06e(0x1c6)](_0x471258,_0x3c7e06)+_0x4b9a9c,_0x471258=_0x3d5f74,_0x2f511d['push'](_0x1a6ac5);const _0x35a5c6=createIE(_0x1a6ac5[_0x30a06e(0x20e)],_0x1a6ac5['ie']);_0x35a5c6&&_0x5c0f8c['push'](_0x35a5c6),_0x253a67=_0x3d5f74-0x1;}else _0x50eec9[_0x30a06e(0x23e)]();}}}return _0x196152+=_0x38b78e[_0x30a06e(0x1c6)](_0x471258),{'text':_0x196152,'ie':_0x2f511d,'inline_entities':_0x5c0f8c};}async function waitAllPromises(_0x49e55c){const _0x1abf38=a0_0x591ce3,_0x54c5b9=_0x1883bd=>_0x1883bd&&typeof _0x1883bd['then']===_0x1abf38(0x196),_0x2a51ce=_0xe1298b=>_0xe1298b&&typeof _0xe1298b===_0x1abf38(0xf9),_0x3131f3=async _0x312892=>{const _0x4212be=_0x1abf38;if(_0x54c5b9(_0x312892))return _0x3131f3(await _0x312892);if(Array[_0x4212be(0x1bc)](_0x312892))return Promise['all'](_0x312892['map'](_0x3131f3));if(_0x2a51ce(_0x312892)){const _0x5087a7=await Promise['all'](Object[_0x4212be(0xbc)](_0x312892)['map'](async([_0x6aa2e5,_0x10845d])=>[_0x6aa2e5,await _0x3131f3(_0x10845d)]));return Object[_0x4212be(0x130)](_0x5087a7);}return _0x312892;};return _0x3131f3(await _0x49e55c);}class Toolkit{constructor(){}static[a0_0x591ce3(0x16a)](_0x3ab89f,{extract:extract=!![],hyperlink:hyperlink=!![],citation:citation=!![],latex:latex=!![]}={}){return extractIE(_0x3ab89f,{'extract':extract,'hyperlink':hyperlink,'citation':citation,'latex':latex});}static async[a0_0x591ce3(0x132)](_0x18e228,_0x544812,_0x85883d,_0x528592='cover'){const _0x55ab57=a0_0x591ce3;return await a0_0x57391(_0x18e228)[_0x55ab57(0x132)](_0x544812,_0x85883d,{'fit':_0x528592,'position':_0x55ab57(0x17d),'background':{'r':0x0,'g':0x0,'b':0x0,'alpha':0x0}})[_0x55ab57(0xd3)]()[_0x55ab57(0x1be)]();}static async[a0_0x591ce3(0x141)](_0x2eb590){return await waitAllPromises(_0x2eb590);}static async['fetchBuffer'](_0x13bebc,_0x5120e0={},_0x126e08={}){const _0x5c38d0=a0_0x591ce3;try{let _0x33b1e4=await fetch(_0x13bebc,_0x5120e0);if(!_0x33b1e4['ok'])throw Error(_0x5c38d0(0x11f)+_0x33b1e4[_0x5c38d0(0xa9)]);return Buffer[_0x5c38d0(0xe2)](await _0x33b1e4[_0x5c38d0(0x1ca)]());}catch(_0x3ce56a){if(_0x126e08[_0x5c38d0(0xe9)]??!![])return Buffer['alloc'](0x0);throw _0x3ce56a;}}static async[a0_0x591ce3(0x17c)](_0x37dbf7,_0x142a6d){const _0x226285=a0_0x591ce3,_0x42b499=_0x142a6d||0x2d;if(latexCache[_0x226285(0x222)](_0x37dbf7)){const _0x62cee5=latexCache[_0x226285(0x149)](_0x37dbf7),_0x4bcdcd=_0x62cee5[_0x226285(0xfa)]||0x64,_0xe4ae3f=_0x62cee5['height']||0x32;return{'url':_0x37dbf7,'width':Math[_0x226285(0x1a1)](0xa,Math['round'](_0x4bcdcd/_0xe4ae3f*_0x42b499)),'height':_0x42b499};}try{const _0x4cb246=await fetch(_0x37dbf7,{'signal':AbortSignal[_0x226285(0x252)](0xbb8)});if(_0x4cb246['ok']){const _0x2f0ac1=await _0x4cb246[_0x226285(0x1ca)](),_0xf4a95b=Buffer['from'](_0x2f0ac1),_0x24e4ee=await a0_0x57391(_0xf4a95b)['metadata'](),_0x375c18=_0x24e4ee[_0x226285(0xfa)]||0x64,_0xb981e1=_0x24e4ee['height']||0x32;return latexCache[_0x226285(0x1f9)](_0x37dbf7,{'width':_0x375c18,'height':_0xb981e1}),saveCache(),{'url':_0x37dbf7,'width':Math['max'](0xa,Math[_0x226285(0x113)](_0x375c18/_0xb981e1*_0x42b499)),'height':_0x42b499};}}catch(_0x598e8f){console[_0x226285(0x11e)](_0x226285(0xa2),_0x598e8f[_0x226285(0x21f)]);}let _0x3e25ce='';try{const _0x36c063=new URL(_0x37dbf7);if(_0x36c063['hostname']==='latex.codecogs.com'){const _0x250592=_0x36c063[_0x226285(0x230)]||'';_0x3e25ce=decodeURIComponent(_0x250592[_0x226285(0x223)](/^\?/,'')),_0x3e25ce=_0x3e25ce['replace'](/\\dpi\{\d+\}/g,'')['replace'](/\\bg\{[a-zA-Z0-9#_]+\}/g,'')['replace'](/\\color\{[a-zA-Z0-9#_]+\}/g,'')['replace'](/\\space\s+/g,'')['trim']();}}catch(_0x527ab1){}!_0x3e25ce&&(_0x3e25ce=_0x37dbf7[_0x226285(0x13b)]('/')[_0x226285(0x23e)]()||'');const _0x1931d7=_0x3e25ce['replace'](/\\[a-zA-Z]+/g,'\x20'),_0x3b3d17=Math[_0x226285(0x1a1)](0x5,_0x1931d7[_0x226285(0x20a)]),_0x2ef785=Math[_0x226285(0x1a1)](0x1e,_0x3b3d17*8.5),_0x1d0b0d=_0x3e25ce[_0x226285(0x13c)](_0x226285(0x99))||_0x3e25ce[_0x226285(0x13c)](_0x226285(0x14b))||_0x3e25ce[_0x226285(0x13c)](_0x226285(0x1fe))?0x20:0x14;return{'url':_0x37dbf7,'width':Math['max'](0xa,Math[_0x226285(0x113)](_0x2ef785/_0x1d0b0d*_0x42b499)),'height':_0x42b499};}static async[a0_0x591ce3(0xa1)](_0x1f7eb6,_0x246a3e,_0x4a624a='document'){const _0x39c1f4=a0_0x591ce3;if(!_0x246a3e)throw new Error(_0x39c1f4(0x1f7));const _0x440b30=await prepareWAMessageMedia({[_0x4a624a]:Buffer['isBuffer'](_0x246a3e)?_0x246a3e:{'url':_0x246a3e}},{'upload':_0x1f7eb6['waUploadToServer'],'jid':_0x39c1f4(0x16b)});return Object[_0x39c1f4(0x146)](_0x440b30)[0x0]?.[_0x39c1f4(0xc4)];}static async['resolveMedia'](_0x775b04,_0x1d7aed,_0x585a0b=a0_0x591ce3(0x199),{resolveUrl:resolveUrl=![],resolveWAUrl:resolveWAUrl=![],result:result=a0_0x591ce3(0xc4),resize:resize=![],width:width=0x12c,height:height=0x12c}={}){const _0x67daed=a0_0x591ce3,_0x3fbf6f=_0x852b33=>/^https?:\/\/.+/i[_0x67daed(0x254)](_0x852b33),_0x12f671=_0x76d7ec=>/^https?:\/\/[^/]*\.whatsapp\.net\//i[_0x67daed(0x254)](_0x76d7ec);if(Array[_0x67daed(0x1bc)](_0x1d7aed))return Promise[_0x67daed(0x134)](_0x1d7aed['map'](_0x209e56=>Toolkit[_0x67daed(0x1ce)](_0x775b04,_0x209e56,_0x585a0b,{'resolveUrl':resolveUrl,'resolveWAUrl':resolveWAUrl,'result':result,'resize':resize,'width':width,'height':height})));const _0x4c40d8=Buffer['isBuffer'](_0x1d7aed);if(typeof _0x1d7aed==='string'&&_0x3fbf6f(_0x1d7aed)){if(_0x12f671(_0x1d7aed)){if(resolveWAUrl)_0x1d7aed=await Toolkit['fetchBuffer'](_0x1d7aed,{},{'silent':!![]});else{if(!resolveUrl){if(result===_0x67daed(0xc4))return _0x1d7aed;_0x1d7aed=await Toolkit[_0x67daed(0x226)](_0x1d7aed,{},{'silent':!![]});}}}else{if(!resolveUrl){if(result===_0x67daed(0xc4))return _0x1d7aed;_0x1d7aed=await Toolkit[_0x67daed(0x226)](_0x1d7aed,{},{'silent':!![]});}else _0x1d7aed=await Toolkit['fetchBuffer'](_0x1d7aed,{},{'silent':!![]});}}typeof _0x1d7aed===_0x67daed(0x21e)&&!_0x3fbf6f(_0x1d7aed)&&(_0x1d7aed=Buffer['from'](_0x1d7aed,_0x67daed(0x15e)));if(!Buffer['isBuffer'](_0x1d7aed)||!_0x1d7aed[_0x67daed(0x20a)])return;resize&&Buffer['isBuffer'](_0x1d7aed)&&(_0x1d7aed=await Toolkit['resize'](_0x1d7aed,width,height));if(result===_0x67daed(0x1e1))return _0x1d7aed;if(result==='base64')return _0x1d7aed[_0x67daed(0xe6)](_0x67daed(0x15e));return Toolkit['toUrl'](_0x775b04,_0x1d7aed,_0x585a0b);}static[a0_0x591ce3(0x18e)](_0xdb3e3b,{silent:silent=!![]}={}){const _0x4bbd7e=a0_0x591ce3;try{if(!Buffer[_0x4bbd7e(0x23f)](_0xdb3e3b)||_0xdb3e3b[_0x4bbd7e(0x20a)]<0x8){if(silent)return 0x0;throw new Error('Invalid\x20buffer');}let _0x533d71=0x0;while(_0x533d71<_0xdb3e3b['length']-0x8){const _0x1a6701=_0xdb3e3b['readUInt32BE'](_0x533d71);if(_0x1a6701<0x8||_0x533d71+_0x1a6701>_0xdb3e3b[_0x4bbd7e(0x20a)]){if(silent)return 0x0;throw new Error('Invalid\x20atom\x20size');}const _0x23a648=_0xdb3e3b[_0x4bbd7e(0xe6)](_0x4bbd7e(0x24c),_0x533d71+0x4,_0x533d71+0x8);if(_0x23a648==='moov'){let _0x47ff57=_0x533d71+0x8;const _0x58116e=_0x533d71+_0x1a6701;while(_0x47ff57<_0x58116e-0x8){const _0x25d371=_0xdb3e3b['readUInt32BE'](_0x47ff57);if(_0x25d371<0x8||_0x47ff57+_0x25d371>_0x58116e){if(silent)return 0x0;throw new Error('Invalid\x20child\x20atom\x20size');}const _0x1f4ded=_0xdb3e3b['toString'](_0x4bbd7e(0x24c),_0x47ff57+0x4,_0x47ff57+0x8);if(_0x1f4ded===_0x4bbd7e(0x259)){const _0x329862=_0xdb3e3b[_0x4bbd7e(0x214)](_0x47ff57+0x8);if(_0x329862===0x0){const _0x411988=_0xdb3e3b[_0x4bbd7e(0x1da)](_0x47ff57+0x14),_0x3ed282=_0xdb3e3b['readUInt32BE'](_0x47ff57+0x18);if(!_0x411988){if(silent)return 0x0;throw new Error('Invalid\x20timescale');}return _0x3ed282/_0x411988;}if(_0x329862===0x1){const _0xb7ec1b=_0xdb3e3b[_0x4bbd7e(0x1da)](_0x47ff57+0x20),_0x3496ef=Number(_0xdb3e3b['readBigUInt64BE'](_0x47ff57+0x24));if(!_0xb7ec1b){if(silent)return 0x0;throw new Error(_0x4bbd7e(0x1f3));}return _0x3496ef/_0xb7ec1b;}}_0x47ff57+=_0x25d371;}}_0x533d71+=_0x1a6701;}if(silent)return 0x0;throw new Error(_0x4bbd7e(0x23a));}catch(_0x262e8e){if(silent)return 0x0;throw _0x262e8e;}}static[a0_0x591ce3(0x11b)](_0x3f059d,{time:_0x1a5ab6,result:result='buffer',resize:resize=!![],width:width=0x12c,height:height=0x12c,silent:silent=!![]}={}){return new Promise(async(_0x3f88e8,_0x4f1559)=>{const _0x51357d=a0_0x562a,_0x45de8f=_0x52bb01=>{const _0x142349=a0_0x562a;if(silent)return _0x3f88e8(result===_0x142349(0x15e)?'':Buffer[_0x142349(0x180)](0x0));return _0x4f1559(_0x52bb01);};try{if(!Buffer['isBuffer'](_0x3f059d)||!_0x3f059d['length'])return _0x45de8f(new Error(_0x51357d(0x24b)));const _0x5e170f=await import('fluent-ffmpeg')['then'](_0x4d94dc=>_0x4d94dc['default'])[_0x51357d(0x170)](()=>null);if(!_0x5e170f)return _0x45de8f(new Error(_0x51357d(0x13f)));const _0x3faa4f=new Readable({'read'(){}});_0x3faa4f[_0x51357d(0x17a)](_0x3f059d),_0x3faa4f[_0x51357d(0x17a)](null);const _0x2c8d46=new PassThrough(),_0x532497=[];_0x2c8d46['on'](_0x51357d(0x1bf),_0x217f2e=>_0x532497[_0x51357d(0x17a)](_0x217f2e)),_0x2c8d46['on']('end',async()=>{const _0x37e184=_0x51357d;try{let _0x40c46b=Buffer[_0x37e184(0x193)](_0x532497);if(!_0x40c46b['length'])return _0x45de8f(new Error(_0x37e184(0x192)));return resize&&(_0x40c46b=await Toolkit[_0x37e184(0x132)](_0x40c46b,width,height)),_0x3f88e8(result===_0x37e184(0x15e)?_0x40c46b[_0x37e184(0xe6)]('base64'):_0x40c46b);}catch(_0x4ddd19){return _0x45de8f(_0x4ddd19);}}),_0x2c8d46['on'](_0x51357d(0x11e),_0x45de8f),_0x1a5ab6??=Math['min'](Toolkit[_0x51357d(0x18e)](_0x3f059d)*0.2,0xa),_0x5e170f(_0x3faa4f)['outputOptions']([_0x51357d(0x1f5)+_0x1a5ab6,'-vframes\x201',_0x51357d(0x162),'-f\x20image2pipe'])['on']('error',_0x1567ed=>_0x45de8f(new Error('ffmpeg\x20error:\x20'+_0x1567ed['message'])))['pipe'](_0x2c8d46,{'end':!![]});}catch(_0x55122b){return _0x45de8f(_0x55122b);}});}}class BaseBuilder{constructor(){const _0xec75de=a0_0x591ce3;this[_0xec75de(0xf6)]='',this[_0xec75de(0x156)]='',this[_0xec75de(0x1c1)]='',this[_0xec75de(0xc8)]=_0xec75de(0x177),this['_contextInfo']={},this['_extraPayload']={};}[a0_0x591ce3(0x161)](_0x5c19b0){const _0x3e3d2e=a0_0x591ce3;if(typeof _0x5c19b0!=='string')throw new TypeError(_0x3e3d2e(0x1fb));return this[_0x3e3d2e(0xf6)]=_0x5c19b0,this;}[a0_0x591ce3(0x21d)](_0x2850bb){const _0x514737=a0_0x591ce3;if(typeof _0x2850bb!==_0x514737(0x21e))throw new TypeError(_0x514737(0x1db));return this['_subtitle']=_0x2850bb,this;}[a0_0x591ce3(0x1e5)](_0x2c0f93){const _0x4ade48=a0_0x591ce3;if(typeof _0x2c0f93!==_0x4ade48(0x21e))throw new TypeError(_0x4ade48(0xd9));return this[_0x4ade48(0x1c1)]=_0x2c0f93,this;}[a0_0x591ce3(0xe0)](_0x33015b){const _0x3ded72=a0_0x591ce3;if(typeof _0x33015b!==_0x3ded72(0x21e))throw new TypeError(_0x3ded72(0xd7));return this[_0x3ded72(0xc8)]=_0x33015b,this;}[a0_0x591ce3(0x103)](_0x56e09b){const _0x4fea03=a0_0x591ce3;if(typeof _0x56e09b!==_0x4fea03(0xf9)||_0x56e09b===null||Array[_0x4fea03(0x1bc)](_0x56e09b))throw new TypeError(_0x4fea03(0x248));return this[_0x4fea03(0x101)]=_0x56e09b,this;}[a0_0x591ce3(0x1a5)](_0x19cd1b){const _0x43e581=a0_0x591ce3;if(typeof _0x19cd1b!==_0x43e581(0xf9)||_0x19cd1b===null||Array[_0x43e581(0x1bc)](_0x19cd1b))throw new TypeError(_0x43e581(0x23d));return Object[_0x43e581(0x115)](this[_0x43e581(0x1b5)],_0x19cd1b),this;}static async[a0_0x591ce3(0x132)](_0x592ca5,_0x577b39,_0x1d5de9,_0x4f0f3d=a0_0x591ce3(0x227)){return await Toolkit['resize'](_0x592ca5,_0x577b39,_0x1d5de9,_0x4f0f3d);}static async[a0_0x591ce3(0x226)](_0x4bdf68,_0x26317a={},_0x127716={}){const _0xa4bc4c=a0_0x591ce3;return await Toolkit[_0xa4bc4c(0x226)](_0x4bdf68,_0x26317a,_0x127716);}}function a0_0xfffe(){const _0x315669=['search','crate','source_app','match','final','_params','profile_url','footer_icon','parse','typeof','No\x20mvhd\x20found!','codeContent','void','Payload\x20must\x20be\x20a\x20plain\x20object','pop','isBuffer','continue','undefined','else','include_once','paramsList','then','brand','mod','ContextInfo\x20must\x20be\x20a\x20plain\x20object','float','waUploadToServer','videoBuffer\x20tidak\x20valid\x20atau\x20kosong','ascii','icon_url','padding','sections','primitive','false','timeout','view','test','package','setLocation','latex','html','mvhd','\x5cfrac','virtual','implements','namespace','image/jpeg','comments_count','func','single_select','toUrl','[latex]\x20Fetch\x20dimensions\x20failed,\x20using\x20estimation:','profileIconUrl','image_url','buttonParamsJson','[\x20CANNOT_LOAD_PRODUCT\x20]','addCancelReminder','readonly','status','local','friend','asserts','6452XPZYCM','meta','637329BPUzAc','nav','height','setMedia','STR','post_url','infer','addSection','move','cta_cancel_reminder','elif','indexOf','2368976TbxoqH','entries','font_height','byte','where','GenAISearchResultPrimitive','return','_buttons','synchronized','url','symbol','Invalid\x20media\x20type','import','_footer','startsWith','addPost','#####','export','[\x20CANNOT_LOAD_POST\x20]','GenATableUXPrimitive','1822443nWmxzK','goto','addRawButton','address_message','png','WhatsApp\x20tends\x20to\x20silently\x20drop\x20these\x20past\x20~2-3MB.\x20Trim\x20assets/scripts.','send_location','KARL','Footer\x20must\x20be\x20a\x20string','struct','Body\x20must\x20be\x20a\x20string','try','sizeof','strictfp','ref','./temporary/latex_dimensions.json','elseif','setFooter','unified_codeBlock','from','plaintext','while','videoUrl','toString','link','MB\x20—\x20','silent','unsafe','HScroll','88ZfhqBR','GenAICodeUXPrimitive','form','unified_rows','is_trusted','trim','addSuggest','use','False','addCard','_title','COMMENT','with','object','width','utf-8','var','_sections','imageUrl\x20must\x20be\x20string\x20|\x20buffer\x20|\x20array\x20of\x20string/buffer','transient','DEFAULT','_contextInfo','profile','setContextInfo','endif','_data','not','clone','await','stringify','source','delete','_richResponseSources','LANDSCAPE','span','GenAIInlineLinkItem','unsigned','impl','Table\x20must\x20be\x20a\x20nested\x20array\x20of\x20strings','round','quotedMessage','assign','Media\x20must\x20be\x20a\x20plain\x20object','addReels','footer','GenAIUnifiedResponseSection','run','getMp4Preview','IMAGE','defer','error','HTTP\x20','[sendHtmlView]\x20payload\x20is\x20~','satisfies','noexcept','GenAISingleLayoutViewModel','class','addLocation','participant','null','user','KARL_HYPERLINK_','GenAIMetadataTextPrimitive','file_length','substring','verified','interactive','chan','fromEntries','hasMediaAttachment','resize','biz','all','addText','alignas','username','GenAI','GenAISearchCitationItem','raise','split','includes','extern','toCard','fluent-ffmpeg\x20is\x20not\x20installed','typename','waitAllPromises','switch','addTable','addButton','Post\x20items\x20must\x20be\x20an\x20object\x20or\x20an\x20array\x20of\x20objects','values','cta_call','css','get','send','\x5csum','READY','public','and','int','break','any','case','del','finally','mentionedJid','_subtitle','long','_pendingUploads','GenAILatexItem','Product\x20items\x20must\x20be\x20an\x20object\x20or\x20an\x20array\x20of\x20objects','interface','python','tokenizer','base64','Single','True','setTitle','-vcodec\x20png','true','signed','let','build','unknown','throw','FOAHtmlPrimitiveDemoDONOTUSE','extractIE','@newsletter','addVideo','toTableMetadata','Card\x20[','comment','catch','makeSection','addAddress','imagePreviewUrl','fill','double','static','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','profile_picture_url','global','push','KARL_LATEX_','resolveLatexDimensions','center','likes_count','protected','alloc','newLayout','{{/','addReply','Sources\x20must\x20be\x20a\x20string\x20array\x20or\x20an\x20array\x20of\x20string\x20arrays','852485xEqnmr','Table\x20must\x20be\x20an\x20array','toLowerCase','like','setButton','except','video','throws','volatile','getMp4Duration','some','foreach','cta_reminder','Output\x20kosong\x20—\x20cek\x20format\x20atau\x20timestamp\x20video','concat','instanceof','8rXVGte','function','latex_image','def','image','endforeach','key','every','Language\x20and\x20code\x20must\x20be\x20a\x20string','~\x20Ahmad\x20tumbuh\x20kembang','addSelection','select','max','1233294HuqMmx','addTip','addUrl','addPayload','_currentSectionIndex','union','abstract','addSubmessage','######','byteLength','never','default','nullptr','share','constexpr','addImage','highlightType','using','self','_extraPayload','_image','text','loop','post_caption','inline_entities','KARL_CITATION_','isArray','hyperlink','toBuffer','data','audio','_body','GenAIFollowUpSuggestionPillPrimitive','style','_submessages','bool','slice','new','until','writeFileSync','arrayBuffer','short','quick_reply','declare','resolveMedia','mixed','map','caption','METHOD','bash','Socket\x20is\x20required','reel_source','forEach','done','GenAIImaginePrimitive','title','readUInt32BE','Subtitle\x20must\x20be\x20a\x20string','Self','super','####','_currentSelectionIndex','GenAIProductItemCardPrimitive','buffer','thumbnail','for','relayMessage','setBody','require','yield','view_model','remoteJid','reels_title','addSource','endwhile','thumbnail_url','GenAIUnifiedResponse','keyof','button','explicit','async','Invalid\x20timescale','extends','-ss\x20','rows','Url\x20or\x20buffer\x20needed','native_flow','set','post_type','Title\x20must\x20be\x20a\x20string','now','floor','\x5cint','existsSync','require_once','sendHtmlView\x20requires\x20an\x20active\x20Baileys\x20socket\x20with\x20relayMessage()','Section\x20must\x20be\x20a\x20plain\x20object\x20or\x20array\x20of\x20plain\x20objects','_thumbnail','esac','header','makeRow','bigint','ButtonV2\x20requires\x20at\x20least\x20one\x20button',']\x20must\x20include\x20an\x20image\x20or\x20video\x20in\x20header','length','_avatar','addCode','GenAIMarkdownTextUXPrimitive','type','NUMBER','enum','fallthrough','article','toFixed','readUInt8','javascript','LayoutViewModel','nonlocal','GenAIPostPrimitive','override','pass','__typename','cta_copy','setSubtitle','string','message','cells','char','has','replace','_cards','this','fetchBuffer','cover','setParams','product_url','902601cRnjAK','const','footer_label','number','assert','body'];a0_0xfffe=function(){return _0x315669;};return a0_0xfffe();}class Button extends BaseBuilder{#client;constructor(_0xfe2be3){const _0x486de9=a0_0x591ce3;super();if(!_0xfe2be3)throw new Error(_0x486de9(0x1d4));this.#client=_0xfe2be3,this['_buttons']=[],this[_0x486de9(0x105)],this[_0x486de9(0x1df)]=-0x1,this['_currentSectionIndex']=-0x1,this['_params']={};}['setVideo'](_0x7d3ce,_0x2ed55a={}){const _0x37f5c0=a0_0x591ce3;if(!_0x7d3ce)throw new Error('Url\x20or\x20buffer\x20needed');return Buffer['isBuffer'](_0x7d3ce)?this[_0x37f5c0(0x105)]={'video':_0x7d3ce,..._0x2ed55a}:this[_0x37f5c0(0x105)]={'video':{'url':_0x7d3ce},..._0x2ed55a},this;}['setImage'](_0xeff21f,_0x288cb9={}){const _0x551092=a0_0x591ce3;if(!_0xeff21f)throw new Error(_0x551092(0x1f7));return Buffer[_0x551092(0x23f)](_0xeff21f)?this[_0x551092(0x105)]={'image':_0xeff21f,..._0x288cb9}:this[_0x551092(0x105)]={'image':{'url':_0xeff21f},..._0x288cb9},this;}['setDocument'](_0x146482,_0x2728aa={}){const _0x4b2437=a0_0x591ce3;if(!_0x146482)throw new Error(_0x4b2437(0x1f7));return Buffer[_0x4b2437(0x23f)](_0x146482)?this['_data']={'document':_0x146482,..._0x2728aa}:this[_0x4b2437(0x105)]={'document':{'url':_0x146482},..._0x2728aa},this;}[a0_0x591ce3(0xb2)](_0x2317ad){const _0xa50914=a0_0x591ce3;if(typeof _0x2317ad!=='object'||_0x2317ad===null||Array[_0xa50914(0x1bc)](_0x2317ad))throw new TypeError(_0xa50914(0x116));return this[_0xa50914(0x105)]=_0x2317ad,this;}async[a0_0x591ce3(0x256)](_0x5a8543,_0x1c6358='',_0x265f5b=''){const _0x4c40ad=a0_0x591ce3;let _0x3699d0=null;if(_0x5a8543){const _0x43dbe1=Buffer[_0x4c40ad(0x23f)](_0x5a8543)?_0x5a8543:await BaseBuilder['fetchBuffer'](_0x5a8543,{},{'silent':!![]});_0x43dbe1[_0x4c40ad(0x20a)]>0x0&&(_0x3699d0=await BaseBuilder[_0x4c40ad(0x132)](_0x43dbe1,0x12c,0x12c));}return this[_0x4c40ad(0x105)]={'headerType':0x6,'locationMessage':{'degreesLatitude':0x0,'degreesLongitude':0x0,'name':_0x1c6358,'address':_0x265f5b,'jpegThumbnail':_0x3699d0}},this;}['clearButtons'](){const _0x25ca31=a0_0x591ce3;return this[_0x25ca31(0xc2)]=[],this;}[a0_0x591ce3(0x228)](_0x2e3f98){const _0x2fa7a2=a0_0x591ce3;return this[_0x2fa7a2(0x235)]=_0x2e3f98,this;}[a0_0x591ce3(0x144)](_0x54d416,_0x1875f5){const _0xd0031f=a0_0x591ce3;return this[_0xd0031f(0xc2)][_0xd0031f(0x17a)]({'name':_0x54d416,'buttonParamsJson':typeof _0x1875f5===_0xd0031f(0x21e)?_0x1875f5:JSON['stringify'](_0x1875f5)}),this;}[a0_0x591ce3(0x206)](_0x19c56d='',_0x30afbb='',_0x3088c9='',_0x3fc8cd=''){const _0x543bff=a0_0x591ce3;if(this['_currentSelectionIndex']===-0x1||this[_0x543bff(0x1a6)]===-0x1)throw new Error('You\x20need\x20to\x20create\x20a\x20selection\x20and\x20a\x20section\x20first');const _0x33cb08=JSON['parse'](this['_buttons'][this[_0x543bff(0x1df)]][_0x543bff(0xa5)]);return _0x33cb08[_0x543bff(0x24f)][this[_0x543bff(0x1a6)]][_0x543bff(0x1f6)]['push']({'header':_0x19c56d,'title':_0x30afbb,'description':_0x3088c9,'id':_0x3fc8cd}),this['_buttons'][this[_0x543bff(0x1df)]]['buttonParamsJson']=JSON[_0x543bff(0x109)](_0x33cb08),this;}[a0_0x591ce3(0x171)](_0x581035='',_0xc0bba1=''){const _0x35d8c2=a0_0x591ce3;if(this[_0x35d8c2(0x1df)]===-0x1)throw new Error('You\x20need\x20to\x20create\x20a\x20selection\x20first');const _0x2ef04f=JSON[_0x35d8c2(0x238)](this[_0x35d8c2(0xc2)][this[_0x35d8c2(0x1df)]][_0x35d8c2(0xa5)]);return _0x2ef04f[_0x35d8c2(0x24f)][_0x35d8c2(0x17a)]({'title':_0x581035,'highlight_label':_0xc0bba1,'rows':[]}),this['_currentSectionIndex']=_0x2ef04f[_0x35d8c2(0x24f)]['length']-0x1,this[_0x35d8c2(0xc2)][this['_currentSelectionIndex']][_0x35d8c2(0xa5)]=JSON[_0x35d8c2(0x109)](_0x2ef04f),this;}[a0_0x591ce3(0x19f)](_0x3c1966,_0xa8413e={}){const _0x56e7e2=a0_0x591ce3;return this[_0x56e7e2(0xc2)][_0x56e7e2(0x17a)]({..._0xa8413e,'name':_0x56e7e2(0xa0),'buttonParamsJson':JSON[_0x56e7e2(0x109)]({'title':_0x3c1966,'sections':[]})}),this['_currentSelectionIndex']=this['_buttons'][_0x56e7e2(0x20a)]-0x1,this[_0x56e7e2(0x1a6)]=-0x1,this;}[a0_0x591ce3(0x183)](_0x16e7de='',_0x38a334='',_0x28fa77={}){const _0x58fe67=a0_0x591ce3;return this[_0x58fe67(0xc2)][_0x58fe67(0x17a)]({'name':_0x58fe67(0x1cc),'buttonParamsJson':JSON['stringify']({'display_text':_0x16e7de,'id':_0x38a334,..._0x28fa77})}),this;}['addCall'](_0x41be50='',_0x26c61b='',_0x50e9e4={}){const _0xd5b5ec=a0_0x591ce3;return this[_0xd5b5ec(0xc2)][_0xd5b5ec(0x17a)]({'name':_0xd5b5ec(0x147),'buttonParamsJson':JSON[_0xd5b5ec(0x109)]({'display_text':_0x41be50,'id':_0x26c61b,..._0x50e9e4})}),this;}['addReminder'](_0x5def83='',_0x437f72='',_0x2297d7={}){const _0x1c5973=a0_0x591ce3;return this['_buttons']['push']({'name':_0x1c5973(0x191),'buttonParamsJson':JSON['stringify']({'display_text':_0x5def83,'id':_0x437f72,..._0x2297d7})}),this;}[a0_0x591ce3(0xa7)](_0x5de88b='',_0x54bbe2='',_0x1a9755={}){const _0xd73a22=a0_0x591ce3;return this['_buttons']['push']({'name':_0xd73a22(0xb8),'buttonParamsJson':JSON[_0xd73a22(0x109)]({'display_text':_0x5de88b,'id':_0x54bbe2,..._0x1a9755})}),this;}[a0_0x591ce3(0x172)](_0x2f29b9='',_0x59768f='',_0x228d1a={}){const _0x4b8769=a0_0x591ce3;return this[_0x4b8769(0xc2)][_0x4b8769(0x17a)]({'name':_0x4b8769(0xd2),'buttonParamsJson':JSON['stringify']({'display_text':_0x2f29b9,'id':_0x59768f,..._0x228d1a})}),this;}[a0_0x591ce3(0x125)](_0x54e509={}){const _0x3e4cff=a0_0x591ce3;return this[_0x3e4cff(0xc2)]['push']({'name':_0x3e4cff(0xd5),'buttonParamsJson':JSON[_0x3e4cff(0x109)](_0x54e509)}),this;}[a0_0x591ce3(0x1a4)](_0x349972='',_0x448f8e='',_0x4582c8=![],_0x319da={}){const _0x3c919c=a0_0x591ce3;return this[_0x3c919c(0xc2)]['push']({..._0x319da,'name':'cta_url','buttonParamsJson':JSON['stringify']({'display_text':_0x349972,'url':_0x448f8e,'webview_interaction':_0x4582c8,..._0x319da})}),this;}['addCopy'](_0x26569a='',_0x58b15e='',_0x4e96ee={}){const _0x10170a=a0_0x591ce3;return this['_buttons'][_0x10170a(0x17a)]({'name':_0x10170a(0x21c),'buttonParamsJson':JSON[_0x10170a(0x109)]({'display_text':_0x26569a,'copy_code':_0x58b15e,..._0x4e96ee})}),this;}static [a0_0x591ce3(0x244)]={'limited_time_offer':{'text':a0_0x591ce3(0x21e),'url':a0_0x591ce3(0x21e),'copy_code':a0_0x591ce3(0x21e),'expiration_time':a0_0x591ce3(0x22d)},'bottom_sheet':{'in_thread_buttons_limit':a0_0x591ce3(0x22d),'divider_indices':[a0_0x591ce3(0x22d)],'list_title':'string','button_title':a0_0x591ce3(0x21e)},'tap_target_configuration':{'title':a0_0x591ce3(0x21e),'description':'string','canonical_url':a0_0x591ce3(0x21e),'domain':'string','buttonIndex':a0_0x591ce3(0x22d)}};async[a0_0x591ce3(0x13e)](){const _0x10540b=a0_0x591ce3;return{'body':{'text':this['_body']},'footer':{'text':this[_0x10540b(0xc8)]},'header':{'title':this[_0x10540b(0xf6)],'subtitle':this[_0x10540b(0x156)],'hasMediaAttachment':!!this[_0x10540b(0x105)],...this['_data']?await prepareWAMessageMedia(this[_0x10540b(0x105)],{'upload':this.#client[_0x10540b(0x24a)]})['catch'](_0x45fa8a=>{const _0x5a9376=_0x10540b;if(String(_0x45fa8a)['includes'](_0x5a9376(0xc6)))return this[_0x5a9376(0x105)];throw _0x45fa8a;}):{}},'nativeFlowMessage':{'messageParamsJson':JSON[_0x10540b(0x109)](this[_0x10540b(0x235)]),'buttons':this['_buttons']}};}async[a0_0x591ce3(0x166)](_0x9925cb,{mentions:_0x4f50b1,..._0x6ded97}={}){const _0x387ce2=a0_0x591ce3,_0x4151bc=await this[_0x387ce2(0x13e)](),_0x26aca6={...this[_0x387ce2(0x101)]};if(_0x4f50b1?.[_0x387ce2(0x20a)])_0x26aca6[_0x387ce2(0x155)]=_0x4f50b1;return generateWAMessageFromContent(_0x9925cb,{...this[_0x387ce2(0x1b5)],'interactiveMessage':{..._0x4151bc,'contextInfo':_0x26aca6}},{..._0x6ded97});}async[a0_0x591ce3(0x14a)](_0x3d642e,{..._0x2979a8}={}){const _0x7111ab=a0_0x591ce3,_0x274e97=await this[_0x7111ab(0x166)](_0x3d642e,_0x2979a8);return await this.#client['relayMessage'](_0x274e97['key']['remoteJid'],_0x274e97[_0x7111ab(0x21f)],{'messageId':_0x274e97['key']['id'],'additionalNodes':[{'tag':'biz','attrs':{},'content':[{'tag':_0x7111ab(0x12e),'attrs':{'type':_0x7111ab(0x1f8),'v':'1'},'content':[{'tag':_0x7111ab(0x1f8),'attrs':{'v':'9','name':_0x7111ab(0x1cf)}}]}]}],..._0x2979a8}),_0x274e97;}[a0_0x591ce3(0x189)](_0x236480,_0x4a7712){const _0x436b75=a0_0x591ce3;return this[_0x436b75(0x144)](_0x236480,_0x4a7712);}async[a0_0x591ce3(0x11a)](_0x2765a0,_0x2557c6,_0x405464={}){const _0xbb4169=a0_0x591ce3;return this[_0xbb4169(0x14a)](_0x2765a0,_0x405464);}}class ButtonV2 extends BaseBuilder{#client;constructor(_0x27bebd){const _0xc3f483=a0_0x591ce3;super();if(!_0x27bebd)throw new Error('Socket\x20is\x20required');this.#client=_0x27bebd,this[_0xc3f483(0x1b6)],this[_0xc3f483(0x105)],this['_buttons']=[];}[a0_0x591ce3(0x144)](_0x3ed65f='',_0x8b3820=a0_0x11552a['randomUUID']()){return this['_buttons']['push']({'buttonId':_0x8b3820,'buttonText':{'displayText':_0x3ed65f},'type':0x1}),this;}[a0_0x591ce3(0xd1)](_0x5285b7){const _0x455785=a0_0x591ce3;if(typeof _0x5285b7!==_0x455785(0xf9)||_0x5285b7===null||Array['isArray'](_0x5285b7))throw new TypeError('Buttons\x20must\x20be\x20a\x20plain\x20object');return this[_0x455785(0xc2)][_0x455785(0x17a)](_0x5285b7),this;}['setThumbnail'](_0x295c9e){const _0x3aaea9=a0_0x591ce3;if(!_0x295c9e)throw new Error('Url\x20or\x20buffer\x20needed');return this[_0x3aaea9(0x1b6)]=_0x295c9e,this;}['setMedia'](_0x24bb04){const _0x46dda9=a0_0x591ce3;if(typeof _0x24bb04!==_0x46dda9(0xf9)||_0x24bb04===null||Array[_0x46dda9(0x1bc)](_0x24bb04))throw new TypeError(_0x46dda9(0x116));return this[_0x46dda9(0x105)]=_0x24bb04,this;}async[a0_0x591ce3(0x256)](_0x257a00,_0x419c1c='',_0x2da2a4=''){const _0x4d4cd8=a0_0x591ce3;let _0x5cd5d0=null;if(_0x257a00){const _0x5be107=Buffer[_0x4d4cd8(0x23f)](_0x257a00)?_0x257a00:await BaseBuilder[_0x4d4cd8(0x226)](_0x257a00,{},{'silent':!![]});_0x5be107['length']>0x0&&(_0x5cd5d0=await BaseBuilder[_0x4d4cd8(0x132)](_0x5be107,0x12c,0x12c));}return this[_0x4d4cd8(0xf6)]=_0x419c1c,this[_0x4d4cd8(0x156)]=_0x2da2a4,this[_0x4d4cd8(0x1b6)]=_0x5cd5d0,this;}async[a0_0x591ce3(0x166)](_0x3abf54,{mentions:_0x175bda,..._0x29c9aa}={}){const _0x27c0f6=a0_0x591ce3;let _0x3802ad=this[_0x27c0f6(0x1b6)]?await BaseBuilder[_0x27c0f6(0x132)](Buffer['isBuffer'](this[_0x27c0f6(0x1b6)])?this[_0x27c0f6(0x1b6)]:await BaseBuilder['fetchBuffer'](this[_0x27c0f6(0x1b6)],{},{'silent':!![]}),0x12c,0x12c):null;const _0x51418d={...this['_contextInfo']};if(_0x175bda?.[_0x27c0f6(0x20a)])_0x51418d[_0x27c0f6(0x155)]=_0x175bda;const _0x3a88de=generateWAMessageFromContent(_0x3abf54,{...this[_0x27c0f6(0x1b5)],'buttonsMessage':{'contentText':this[_0x27c0f6(0x1c1)],'footerText':this[_0x27c0f6(0xc8)],...this['_data']?this['_data']:{'headerType':0x6,'locationMessage':{'degreesLatitude':0x0,'degreesLongitude':0x0,'name':this[_0x27c0f6(0xf6)],'address':this['_subtitle'],'jpegThumbnail':_0x3802ad}},'viewOnce':!![],'contextInfo':_0x51418d,'buttons':[...this['_buttons']]}},{..._0x29c9aa});return _0x3a88de;}async[a0_0x591ce3(0x14a)](_0x28c433,{..._0x4e710c}={}){const _0x4990a9=a0_0x591ce3;if(this[_0x4990a9(0xc2)][_0x4990a9(0x20a)]<0x1)throw new Error(_0x4990a9(0x208));const _0x3742e8=await this[_0x4990a9(0x166)](_0x28c433,_0x4e710c);return await this.#client[_0x4990a9(0x1e4)](_0x3742e8[_0x4990a9(0x19b)][_0x4990a9(0x1e9)],_0x3742e8[_0x4990a9(0x21f)],{'messageId':_0x3742e8[_0x4990a9(0x19b)]['id'],'additionalNodes':[{'tag':_0x4990a9(0x133),'attrs':{},'content':[{'tag':_0x4990a9(0x12e),'attrs':{'type':_0x4990a9(0x1f8),'v':'1'},'content':[{'tag':_0x4990a9(0x1f8),'attrs':{'v':'9','name':_0x4990a9(0x1cf)}}]}]}],..._0x4e710c}),_0x3742e8;}async[a0_0x591ce3(0x11a)](_0x26b322,_0x310c56,_0x565161={}){return this['send'](_0x26b322,_0x565161);}}class Carousel extends BaseBuilder{#client;constructor(_0x5a162f){const _0xa48918=a0_0x591ce3;super();if(!_0x5a162f)throw new Error(_0xa48918(0x1d4));this.#client=_0x5a162f,this[_0xa48918(0x224)]=[];}[a0_0x591ce3(0xf5)](_0x140ef3){const _0x32bbe5=a0_0x591ce3,_0x4c6e54=Array[_0x32bbe5(0x1bc)](_0x140ef3)?_0x140ef3:[_0x140ef3],_0x34e8f3=this['_cards']['length'];for(const [_0x2ad5f8,_0x2872c7]of _0x4c6e54[_0x32bbe5(0xbc)]()){if(!_0x2872c7?.[_0x32bbe5(0x205)]?.[_0x32bbe5(0x131)])throw new Error(_0x32bbe5(0x16e)+(_0x34e8f3+_0x2ad5f8)+_0x32bbe5(0x209));}return this[_0x32bbe5(0x224)][_0x32bbe5(0x17a)](..._0x4c6e54),this;}[a0_0x591ce3(0x166)](_0x589144,{..._0x194aed}={}){const _0x458b90=a0_0x591ce3;return generateWAMessageFromContent(_0x589144,{...this['_extraPayload'],'interactiveMessage':{'header':{'hasMediaAttachment':![]},'body':{'text':this[_0x458b90(0x1c1)]},'footer':{'text':this[_0x458b90(0xc8)]},'contextInfo':this['_contextInfo'],'carouselMessage':{'cards':this[_0x458b90(0x224)]}}},{..._0x194aed});}async[a0_0x591ce3(0x14a)](_0x491e53,{..._0x49683c}={}){const _0x39c19b=a0_0x591ce3,_0x1b4b3f=this['build'](_0x491e53,_0x49683c);return await this.#client[_0x39c19b(0x1e4)](_0x1b4b3f[_0x39c19b(0x19b)][_0x39c19b(0x1e9)],_0x1b4b3f[_0x39c19b(0x21f)],{'messageId':_0x1b4b3f[_0x39c19b(0x19b)]['id'],'additionalNodes':[{'tag':_0x39c19b(0x133),'attrs':{},'content':[{'tag':_0x39c19b(0x12e),'attrs':{'type':_0x39c19b(0x1f8),'v':'1'},'content':[{'tag':'native_flow','attrs':{'v':'9','name':_0x39c19b(0x1cf)}}]}]}],..._0x49683c}),_0x1b4b3f;}async[a0_0x591ce3(0x11a)](_0x2e3b27,_0x5ae21,_0x1f75b3={}){const _0x220f1c=a0_0x591ce3;return this[_0x220f1c(0x14a)](_0x2e3b27,_0x1f75b3);}}class AIRich extends BaseBuilder{#client;constructor(_0x903f6f){const _0x55af9b=a0_0x591ce3;if(!_0x903f6f)throw new Error(_0x55af9b(0x1d4));super(),this.#client=_0x903f6f,this['_contextInfo']={},this['_submessages']=[],this[_0x55af9b(0xfd)]=[],this[_0x55af9b(0x10c)]=[],this[_0x55af9b(0x158)]=[];}static[a0_0x591ce3(0x181)](_0x22b9d8,_0x2b5b23,_0x55d914={}){const _0x2a8899=a0_0x591ce3;return{..._0x55d914,'view_model':{[Array['isArray'](_0x2b5b23)?'primitives':_0x2a8899(0x250)]:_0x2b5b23,'__typename':_0x2a8899(0x138)+_0x22b9d8+_0x2a8899(0x216)}};}[a0_0x591ce3(0x1a9)](_0x16b7a8){const _0x58f36f=a0_0x591ce3,_0x2cb936=Array[_0x58f36f(0x1bc)](_0x16b7a8)?_0x16b7a8:[_0x16b7a8];for(const _0x332f86 of _0x2cb936){if(typeof _0x332f86!==_0x58f36f(0xf9)||_0x332f86===null||Array['isArray'](_0x332f86))throw new TypeError('Submessage\x20must\x20be\x20a\x20plain\x20object\x20or\x20array\x20of\x20plain\x20objects');this['_submessages'][_0x58f36f(0x17a)](_0x332f86);}return this;}[a0_0x591ce3(0xb6)](_0x1dbe1c){const _0x174566=a0_0x591ce3,_0x42365c=Array[_0x174566(0x1bc)](_0x1dbe1c)?_0x1dbe1c:[_0x1dbe1c];for(const _0x27fab0 of _0x42365c){if(typeof _0x27fab0!=='object'||_0x27fab0===null||Array[_0x174566(0x1bc)](_0x27fab0))throw new TypeError(_0x174566(0x202));this[_0x174566(0xfd)]['push'](_0x27fab0);}return this;}[a0_0x591ce3(0x135)](_0x3d5bd9,{hyperlink:hyperlink=!![],citation:citation=!![],latex:latex=!![]}={}){const _0x2d105a=a0_0x591ce3;if(typeof _0x3d5bd9!=_0x2d105a(0x21e))throw new TypeError('Text\x20must\x20be\x20a\x20string');const _0x40cea2=extractIE(_0x3d5bd9,{'hyperlink':hyperlink,'citation':citation,'latex':latex});this[_0x2d105a(0x1c4)]['push']({'messageType':0x2,'messageText':_0x40cea2[_0x2d105a(0x1b7)]});if(this['_sections'][_0x2d105a(0x20a)]>0x0){const _0x41d1d6=this['_sections'][this[_0x2d105a(0xfd)]['length']-0x1],_0x5f5d32=_0x41d1d6?.[_0x2d105a(0x1e8)]?.['primitive']?.[_0x2d105a(0x21b)],_0x2fcf76=_0x41d1d6?.[_0x2d105a(0x1e8)]?.[_0x2d105a(0x250)]?.[_0x2d105a(0x1b7)];_0x5f5d32&&_0x5f5d32!==_0x2d105a(0x20d)&&_0x2fcf76!=='\x20'&&this[_0x2d105a(0xfd)][_0x2d105a(0x17a)](AIRich['newLayout'](_0x2d105a(0x15f),{'text':'\x20','__typename':_0x2d105a(0x20d)}));}return this[_0x2d105a(0xfd)][_0x2d105a(0x17a)](AIRich['newLayout'](_0x2d105a(0x15f),{'text':_0x40cea2[_0x2d105a(0x1b7)],..._0x40cea2[_0x2d105a(0x1ba)][_0x2d105a(0x20a)]&&{'inline_entities':_0x40cea2['inline_entities']},'__typename':'GenAIMarkdownTextUXPrimitive'})),this;}[a0_0x591ce3(0x20c)](_0x3d30ef,_0x3595ec){const _0x4dccc0=a0_0x591ce3;if(typeof _0x3d30ef!=='string'||typeof _0x3595ec!=='string')throw new TypeError(_0x4dccc0(0x19d));const _0xd0fc6b=_0x3595ec['replace'](/^[\r\n]+|[\r\n]+$/g,''),_0x51d499=AIRich[_0x4dccc0(0x15d)](_0xd0fc6b,_0x3d30ef);return this['_submessages'][_0x4dccc0(0x17a)]({'messageType':0x5,'codeMetadata':{'codeLanguage':_0x3d30ef,'codeBlocks':_0x51d499['codeBlock']}}),this['_sections'][_0x4dccc0(0x17a)](AIRich[_0x4dccc0(0x181)](_0x4dccc0(0x15f),{'language':_0x3d30ef,'code_blocks':_0x51d499[_0x4dccc0(0xe1)],'__typename':_0x4dccc0(0xed)})),this;}[a0_0x591ce3(0x143)](_0x2ab7bc,{hyperlink:hyperlink=!![],citation:citation=!![],latex:latex=!![]}={}){const _0x5da2c3=a0_0x591ce3;if(!Array[_0x5da2c3(0x1bc)](_0x2ab7bc))throw new TypeError(_0x5da2c3(0x186));const _0x185ad4=AIRich[_0x5da2c3(0x16d)](_0x2ab7bc,{'hyperlink':hyperlink,'citation':citation,'latex':latex});return this['_submessages'][_0x5da2c3(0x17a)]({'messageType':0x4,'tableMetadata':{'title':_0x185ad4[_0x5da2c3(0x1d9)],'rows':_0x185ad4[_0x5da2c3(0x1f6)]}}),this[_0x5da2c3(0xfd)][_0x5da2c3(0x17a)](AIRich[_0x5da2c3(0x181)](_0x5da2c3(0x15f),{'rows':_0x185ad4[_0x5da2c3(0xef)],'__typename':_0x5da2c3(0xce)})),this;}[a0_0x591ce3(0x1eb)](_0x32ebe9=[]){const _0x5daf7a=a0_0x591ce3;if(!(Array['isArray'](_0x32ebe9)&&(_0x32ebe9['every'](_0x72c6be=>typeof _0x72c6be==='string')||_0x32ebe9[_0x5daf7a(0x19c)](_0x37bb0c=>Array[_0x5daf7a(0x1bc)](_0x37bb0c)&&_0x37bb0c['every'](_0x2330be=>typeof _0x2330be==='string')))))throw new TypeError(_0x5daf7a(0x184));_0x32ebe9[_0x5daf7a(0x19c)](_0x12e3a6=>typeof _0x12e3a6===_0x5daf7a(0x21e))&&(_0x32ebe9=[_0x32ebe9]);const _0x4d0df2=_0x32ebe9[_0x5daf7a(0x1d0)](([_0x16eb96,_0x2a40bf,_0x4fd934])=>({'source_type':'THIRD_PARTY','source_display_name':_0x4fd934??'','source_subtitle':'AI','source_url':_0x2a40bf??'','favicon':{'url':Toolkit['resolveMedia'](this.#client,_0x16eb96??'',_0x5daf7a(0x199)),'mime_type':_0x5daf7a(0x9d),'width':0x10,'height':0x10}}));return this[_0x5daf7a(0xfd)][_0x5daf7a(0x17a)](AIRich[_0x5daf7a(0x181)](_0x5daf7a(0x15f),{'sources':_0x4d0df2,'__typename':_0x5daf7a(0xc0)})),this;}[a0_0x591ce3(0x117)](_0x2af8bb=[]){const _0x5e8e84=a0_0x591ce3;if(!(_0x2af8bb&&typeof _0x2af8bb===_0x5e8e84(0xf9)&&!Array[_0x5e8e84(0x1bc)](_0x2af8bb)||Array[_0x5e8e84(0x1bc)](_0x2af8bb)&&_0x2af8bb['every'](_0x19e2ec=>_0x19e2ec&&typeof _0x19e2ec==='object'&&!Array['isArray'](_0x19e2ec))))throw new TypeError('Reels\x20items\x20must\x20be\x20an\x20object\x20or\x20an\x20array\x20of\x20objects');!Array[_0x5e8e84(0x1bc)](_0x2af8bb)&&(_0x2af8bb=[_0x2af8bb]);const _0x3c6fad=_0x2af8bb[_0x5e8e84(0x1d0)](_0x5a4916=>({..._0x5a4916,'_avatar':Toolkit[_0x5e8e84(0x1ce)](this.#client,_0x5a4916[_0x5e8e84(0xa3)]??_0x5a4916['profile_url']??_0x5a4916[_0x5e8e84(0x102)]??'',_0x5e8e84(0x199)),'_thumbnail':Toolkit[_0x5e8e84(0x1ce)](this.#client,_0x5a4916['thumbnailUrl']??_0x5a4916[_0x5e8e84(0x1e2)]??'','image')}));return this['_submessages'][_0x5e8e84(0x17a)]({'messageType':0x9,'contentItemsMetadata':{'contentType':0x1,'itemsMetadata':_0x3c6fad['map'](_0x1a998d=>({'reelItem':{'title':_0x1a998d['username']??'','profileIconUrl':_0x1a998d['_avatar'],'thumbnailUrl':_0x1a998d['_thumbnail'],'videoUrl':_0x1a998d['videoUrl']??_0x1a998d['url']??''}}))}}),_0x3c6fad['forEach']((_0x5c5441,_0x68fcfc)=>{const _0x4c3911=_0x5e8e84;this[_0x4c3911(0x10c)][_0x4c3911(0x17a)]({'provider':_0x4c3911(0xd6),'thumbnailCDNURL':_0x5c5441[_0x4c3911(0x203)],'sourceProviderURL':_0x5c5441['videoUrl']??_0x5c5441[_0x4c3911(0xc4)]??'','sourceQuery':'','faviconCDNURL':_0x5c5441[_0x4c3911(0x20b)],'citationNumber':_0x68fcfc+0x1,'sourceTitle':_0x5c5441[_0x4c3911(0x137)]??''});}),this['_sections']['push'](AIRich[_0x5e8e84(0x181)](_0x5e8e84(0xeb),_0x3c6fad[_0x5e8e84(0x1d0)](_0x722000=>({'reels_url':_0x722000[_0x5e8e84(0xe5)]??_0x722000[_0x5e8e84(0xc4)]??'','thumbnail_url':_0x722000[_0x5e8e84(0x203)],'creator':_0x722000['username']??_0x722000[_0x5e8e84(0x1d9)]??'','avatar_url':_0x722000['_avatar'],'reels_title':_0x722000[_0x5e8e84(0x1ea)]??_0x722000[_0x5e8e84(0x1d9)]??'','likes_count':_0x722000[_0x5e8e84(0x17e)]??_0x722000['like']??0x0,'shares_count':_0x722000['shares_count']??_0x722000[_0x5e8e84(0x1af)]??0x0,'view_count':_0x722000['view_count']??_0x722000[_0x5e8e84(0x253)]??0x0,'reel_source':_0x722000[_0x5e8e84(0x1d5)]??_0x722000[_0x5e8e84(0x10a)]??'IG','is_verified':!!(_0x722000['is_verified']||_0x722000[_0x5e8e84(0x12d)]),'__typename':'GenAIReelPrimitive'})))),this;}[a0_0x591ce3(0x1b1)](_0x306e6e,{resolveUrl:resolveUrl=![]}={}){const _0x495607=a0_0x591ce3;if(!(typeof _0x306e6e==='string'||Buffer['isBuffer'](_0x306e6e)||Array[_0x495607(0x1bc)](_0x306e6e)&&_0x306e6e['every'](_0x1e1d04=>typeof _0x1e1d04==='string'||Buffer['isBuffer'](_0x1e1d04))))throw new TypeError(_0x495607(0xfe));const _0x189aca=Array['isArray'](_0x306e6e)?_0x306e6e['map'](_0x443c04=>{const _0x4eaff8=_0x495607,_0x3b5067=Toolkit['resolveMedia'](this.#client,_0x443c04,_0x4eaff8(0x199),{'resolveUrl':resolveUrl});return{'imagePreviewUrl':_0x3b5067,'imageHighResUrl':_0x3b5067,'sourceUrl':_0x3b5067};}):((()=>{const _0x48e7e8=_0x495607,_0x478dfe=Toolkit['resolveMedia'](this.#client,_0x306e6e,_0x48e7e8(0x199),{'resolveUrl':resolveUrl});return[{'imagePreviewUrl':_0x478dfe,'imageHighResUrl':_0x478dfe,'sourceUrl':_0x478dfe}];})());return this['_submessages'][_0x495607(0x17a)]({'messageType':0x1,'gridImageMetadata':{'gridImageUrl':{'imagePreviewUrl':_0x189aca[0x0]?.[_0x495607(0x173)]},'imageUrls':_0x189aca}}),_0x189aca['forEach'](({imagePreviewUrl:_0x411547})=>{const _0x50aaca=_0x495607;this['_sections'][_0x50aaca(0x17a)](AIRich[_0x50aaca(0x181)]('Single',{'media':{'url':_0x411547,'mime_type':'image/png'},'imagine_type':_0x50aaca(0x11c),'status':{'status':_0x50aaca(0x14c)},'__typename':'GenAIImaginePrimitive'}));}),this;}[a0_0x591ce3(0x16c)](_0x1a931d,{autoFill:autoFill=!![]}={}){const _0x39651f=a0_0x591ce3,_0x234608=_0x295c39=>_0x295c39&&typeof _0x295c39===_0x39651f(0xf9)&&_0x295c39[_0x39651f(0xc4)],_0x4ad06c=typeof _0x1a931d==='string'||Buffer[_0x39651f(0x23f)](_0x1a931d)||_0x234608(_0x1a931d)||Array[_0x39651f(0x1bc)](_0x1a931d)&&_0x1a931d['every'](_0x1ee4b6=>typeof _0x1ee4b6===_0x39651f(0x21e)||Buffer['isBuffer'](_0x1ee4b6)||_0x234608(_0x1ee4b6));if(!_0x4ad06c)throw new TypeError('videoUrl\x20must\x20be\x20string\x20|\x20buffer\x20|\x20object\x20|\x20array');const _0xa1b98e=Array[_0x39651f(0x1bc)](_0x1a931d)?_0x1a931d:[_0x1a931d];return this['_submessages']['push']({'messageType':0x2,'messageText':'[\x20CANNOT_LOAD_VIDEO\x20]'}),_0xa1b98e[_0x39651f(0x1d6)](_0x62d99c=>{const _0x3a75fb=_0x39651f,_0x372899=_0x234608(_0x62d99c),_0x26c003=_0x372899?Toolkit[_0x3a75fb(0x1ce)](this.#client,_0x62d99c[_0x3a75fb(0xc4)]??'','video'):Toolkit[_0x3a75fb(0x1ce)](this.#client,_0x62d99c,'video'),_0x27e170=autoFill?Promise['resolve'](_0x26c003)[_0x3a75fb(0x245)](_0x4ce167=>Toolkit['fetchBuffer'](_0x4ce167)):null,_0x3169cf=_0x372899&&_0x62d99c[_0x3a75fb(0x12b)]!=null?_0x62d99c[_0x3a75fb(0x12b)]:autoFill?_0x27e170['then'](_0x20e295=>_0x20e295?.[_0x3a75fb(0x20a)]??0x0):0x0,_0x3226c2=_0x372899&&_0x62d99c['duration']!=null?_0x62d99c['duration']:autoFill?_0x27e170['then'](_0x2cf202=>Toolkit['getMp4Duration'](_0x2cf202,{'silent':!![]})):0x0,_0x2224ea=_0x372899&&_0x62d99c['thumbnail']?Toolkit['resolveMedia'](this.#client,_0x62d99c['thumbnail'],'image',{'result':_0x3a75fb(0x15e),'resize':!![],'width':0x12c,'height':0x12c}):autoFill?_0x27e170?_0x27e170[_0x3a75fb(0x245)](_0x1716ec=>Toolkit[_0x3a75fb(0x11b)](_0x1716ec,{'time':0x0,'result':_0x3a75fb(0x15e)})):null:null;this[_0x3a75fb(0xfd)]['push'](AIRich[_0x3a75fb(0x181)](_0x3a75fb(0x15f),{'media':{'url':_0x26c003,'mime_type':_0x372899?_0x62d99c['mime_type']??'video/mp4':'video/mp4','file_length':_0x3169cf,'duration':_0x3226c2},'imagine_type':'ANIMATE','status':{'status':_0x3a75fb(0x14c)},'thumbnail':{'raw_media':_0x2224ea},'__typename':_0x3a75fb(0x1d8)}));}),this;}['addProduct'](_0x67cce7={}){const _0x1ab91e=a0_0x591ce3;if(!(_0x67cce7&&typeof _0x67cce7==='object'&&!Array['isArray'](_0x67cce7)||Array[_0x1ab91e(0x1bc)](_0x67cce7)&&_0x67cce7['every'](_0x94430f=>_0x94430f&&typeof _0x94430f==='object'&&!Array['isArray'](_0x94430f))))throw new TypeError(_0x1ab91e(0x15a));this[_0x1ab91e(0x1c4)][_0x1ab91e(0x17a)]({'messageType':0x2,'messageText':_0x1ab91e(0xa6)});const _0x45a3fc=Array['isArray'](_0x67cce7)?_0x67cce7:[_0x67cce7],_0x47d9de=_0x45a3fc[_0x1ab91e(0x1d0)](_0x3a0364=>({'title':_0x3a0364[_0x1ab91e(0x1d9)],'brand':_0x3a0364[_0x1ab91e(0x246)],'price':_0x3a0364['price'],'sale_price':_0x3a0364['sale_price'],'product_url':_0x3a0364[_0x1ab91e(0x229)]??_0x3a0364['url'],'image':{'url':Toolkit[_0x1ab91e(0x1ce)](this.#client,_0x3a0364[_0x1ab91e(0xa4)]??_0x3a0364['image'],_0x1ab91e(0x199))},'additional_images':[{'url':Toolkit[_0x1ab91e(0x1ce)](this.#client,_0x3a0364[_0x1ab91e(0x24d)]??_0x3a0364['icon'],_0x1ab91e(0x199))}],'__typename':_0x1ab91e(0x1e0)}));return this[_0x1ab91e(0xfd)][_0x1ab91e(0x20a)]>0x0&&this[_0x1ab91e(0xfd)][_0x1ab91e(0x17a)](AIRich[_0x1ab91e(0x181)](_0x1ab91e(0x15f),{'text':'\x20','__typename':'GenAIMarkdownTextUXPrimitive'})),this[_0x1ab91e(0xfd)]['push'](AIRich['newLayout'](Array[_0x1ab91e(0x1bc)](_0x67cce7)?_0x1ab91e(0xeb):'Single',Array['isArray'](_0x67cce7)?_0x47d9de:_0x47d9de[0x0])),this;}[a0_0x591ce3(0xca)](_0x218304={}){const _0x4689da=a0_0x591ce3;if(!(_0x218304&&typeof _0x218304==='object'&&!Array['isArray'](_0x218304)||Array['isArray'](_0x218304)&&_0x218304[_0x4689da(0x19c)](_0x24e23f=>_0x24e23f&&typeof _0x24e23f===_0x4689da(0xf9)&&!Array[_0x4689da(0x1bc)](_0x24e23f))))throw new TypeError(_0x4689da(0x145));const _0x46c32c=Array[_0x4689da(0x1bc)](_0x218304)?_0x218304:[_0x218304];this[_0x4689da(0x1c4)][_0x4689da(0x17a)]({'messageType':0x2,'messageText':_0x4689da(0xcd)});const _0x1e2871=_0x46c32c['map'](_0x2bfb65=>({'title':_0x2bfb65[_0x4689da(0x1d9)]??'','subtitle':_0x2bfb65['subtitle']??'','username':_0x2bfb65[_0x4689da(0x137)]??'','profile_picture_url':Toolkit[_0x4689da(0x1ce)](this.#client,_0x2bfb65[_0x4689da(0x178)]??_0x2bfb65[_0x4689da(0x236)]??_0x2bfb65['profile']??'',_0x4689da(0x199)),'is_verified':!!(_0x2bfb65['is_verified']||_0x2bfb65[_0x4689da(0x12d)]),'thumbnail_url':Toolkit['resolveMedia'](this.#client,_0x2bfb65[_0x4689da(0x1ed)]??_0x2bfb65['thumbnail']??'',_0x4689da(0x199)),'post_caption':_0x2bfb65[_0x4689da(0x1b9)]??_0x2bfb65[_0x4689da(0x1d1)]??'','likes_count':_0x2bfb65[_0x4689da(0x17e)]??_0x2bfb65[_0x4689da(0x188)]??0x0,'comments_count':_0x2bfb65[_0x4689da(0x9e)]??_0x2bfb65[_0x4689da(0x16f)]??0x0,'shares_count':_0x2bfb65['shares_count']??_0x2bfb65[_0x4689da(0x1af)]??0x0,'post_url':_0x2bfb65[_0x4689da(0xb4)]??_0x2bfb65[_0x4689da(0xc4)]??'','post_deeplink':_0x2bfb65['post_deeplink']??_0x2bfb65['deeplink']??'','source_app':_0x2bfb65[_0x4689da(0x232)]||_0x2bfb65[_0x4689da(0x10a)]||'INSTAGRAM','footer_label':_0x2bfb65[_0x4689da(0x22c)]??_0x2bfb65[_0x4689da(0x118)]??'','footer_icon':Toolkit[_0x4689da(0x1ce)](this.#client,_0x2bfb65[_0x4689da(0x237)]??_0x2bfb65['icon']??'','image'),'is_carousel':_0x46c32c[_0x4689da(0x20a)]>0x1,'orientation':_0x2bfb65['orientation']??_0x4689da(0x10d),'post_type':_0x2bfb65[_0x4689da(0x1fa)]??'VIDEO','__typename':_0x4689da(0x218)}));return this[_0x4689da(0xfd)]['push'](AIRich[_0x4689da(0x181)](_0x4689da(0xeb),_0x1e2871)),this;}[a0_0x591ce3(0x1a3)](_0x317f78){const _0x177031=a0_0x591ce3;return this['_submessages']['push']({'messageType':0x2,'messageText':_0x317f78}),this['_sections'][_0x177031(0x17a)](AIRich[_0x177031(0x181)](_0x177031(0x15f),{'text':_0x317f78,'__typename':_0x177031(0x12a)})),this;}[a0_0x591ce3(0xf2)](_0x3e50b1,{scroll:scroll=!![],layout:_0x4892c0}={}){const _0x27596b=a0_0x591ce3;if(!(typeof _0x3e50b1===_0x27596b(0x21e)||Array[_0x27596b(0x1bc)](_0x3e50b1)&&_0x3e50b1[_0x27596b(0x19c)](_0x5ae8f4=>typeof _0x5ae8f4===_0x27596b(0x21e))))throw new TypeError('Suggestion\x20must\x20be\x20a\x20string\x20or\x20array\x20of\x20strings');const _0x5608d1=Array['isArray'](_0x3e50b1)?_0x3e50b1[_0x27596b(0x1d0)](_0x5e4cf3=>({'prompt_text':_0x5e4cf3,'prompt_type':'SUGGESTED_PROMPT','__typename':_0x27596b(0x1c2)})):[{'prompt_text':_0x3e50b1,'prompt_type':'SUGGESTED_PROMPT','__typename':_0x27596b(0x1c2)}],_0x271062=_0x4892c0??(_0x5608d1[_0x27596b(0x20a)]===0x1?'Single':scroll?'HScroll':'ActionRow');return this[_0x27596b(0xfd)]['push'](AIRich[_0x27596b(0x181)](_0x271062,_0x271062===_0x27596b(0x15f)?_0x5608d1[0x0]:_0x5608d1,{'__typename':_0x27596b(0x119)})),this;}async[a0_0x591ce3(0x166)]({forwarded:forwarded=!![],notification:notification=![],includesUnifiedResponse:includesUnifiedResponse=!![],includesSubmessages:includesSubmessages=!![],quoted:_0x478132,quotedParticipant:_0x5a302f,..._0x16e828}={}){const _0x1433ed=a0_0x591ce3,_0xe3c5ba=forwarded?{'forwardingScore':0x1,'isForwarded':!![],'forwardedAiBotMessageInfo':{'botJid':'0@bot'},'forwardOrigin':0x4}:{},_0x7d5851=notification?{'sessionTransparencyMetadata':{'disclaimerText':_0x1433ed(0x19e),'hcaId':'hca_'+Date[_0x1433ed(0x1fc)](),'sessionTransparencyType':0x1}}:{},_0x522227=_0x478132?{'stanzaId':_0x478132?.['key']?.['id']||_0x478132?.['id'],'participant':_0x5a302f||_0x478132?.[_0x1433ed(0x19b)]?.[_0x1433ed(0x126)]||_0x478132?.['key']?.['remoteJid'],'quotedType':0x0,'quotedMessage':typeof _0x478132==='object'&&_0x478132!==null?_0x478132[_0x1433ed(0x21f)]??_0x478132:undefined}:{},_0x234763=this['_footer']?[...await waitAllPromises(this[_0x1433ed(0xfd)]),AIRich[_0x1433ed(0x181)]('Single',{'text':this['_footer'],'__typename':'GenAIMetadataTextPrimitive'})]:[...await waitAllPromises(this[_0x1433ed(0xfd)])],_0x2e1ab0=await waitAllPromises(this['_richResponseSources']);return{'messageContextInfo':{'deviceListMetadata':{},'deviceListMetadataVersion':0x2,'botMetadata':{'messageDisclaimerText':this[_0x1433ed(0xf6)],'richResponseSourcesMetadata':{'sources':_0x2e1ab0},..._0x7d5851}},...this[_0x1433ed(0x1b5)],'botForwardedMessage':{'message':{'richResponseMessage':{'messageType':0x1,'submessages':includesSubmessages?await waitAllPromises(this['_submessages']):[],'unifiedResponse':{'data':includesUnifiedResponse?Buffer[_0x1433ed(0xe2)](JSON['stringify']({'response_id':a0_0x11552a['randomUUID'](),'sections':_0x234763}))['toString'](_0x1433ed(0x15e)):''},'contextInfo':{..._0xe3c5ba,..._0x522227,...this[_0x1433ed(0x101)]}}}}};}async[a0_0x591ce3(0x14a)](_0x5c0325,{forwarded:_0x371f30,notification:_0x36b7ca,includesUnifiedResponse:_0x5d20b0,includesSubmessages:_0x26012d,..._0x3660c5}={}){const _0xb249af=a0_0x591ce3,_0x555308=await this['build']({'forwarded':_0x371f30,'notification':_0x36b7ca,'includesUnifiedResponse':_0x5d20b0,'includesSubmessages':_0x26012d,..._0x3660c5});return await this.#client[_0xb249af(0x1e4)](_0x5c0325,_0x555308,{..._0x3660c5});}async[a0_0x591ce3(0x11a)](_0x379408,_0x4c97e7,_0x3afc63={}){return this['send'](_0x379408,_0x3afc63);}static[a0_0x591ce3(0x15d)](_0x25c0ec,_0x238526=a0_0x591ce3(0x215)){const _0x5de784=a0_0x591ce3,_0x29db9a={'javascript':new Set(['break',_0x5de784(0x152),_0x5de784(0x170),'continue','debugger',_0x5de784(0x10b),'do',_0x5de784(0x242),_0x5de784(0x154),_0x5de784(0x1e3),_0x5de784(0x196),'if','in',_0x5de784(0x194),_0x5de784(0x1c7),_0x5de784(0xc1),_0x5de784(0x142),_0x5de784(0x225),_0x5de784(0x168),'try',_0x5de784(0x239),'var',_0x5de784(0x23c),'while',_0x5de784(0xf8),'true',_0x5de784(0x251),_0x5de784(0x127),_0x5de784(0x241),'class','const','let',_0x5de784(0x1dd),'extends',_0x5de784(0xcc),_0x5de784(0xc7),'yield',_0x5de784(0x176),'constructor',_0x5de784(0x1f2),_0x5de784(0x108),'get',_0x5de784(0x1f9)]),'typescript':new Set([_0x5de784(0x1a8),_0x5de784(0x151),'as',_0x5de784(0xac),_0x5de784(0x207),'boolean',_0x5de784(0x1cd),_0x5de784(0x210),_0x5de784(0x9b),_0x5de784(0xb5),'interface','is',_0x5de784(0x1ef),'module','namespace',_0x5de784(0x1ac),_0x5de784(0xa8),_0x5de784(0x1e6),'number',_0x5de784(0xf9),_0x5de784(0x219),'private','protected','public',_0x5de784(0x121),'string',_0x5de784(0xc5),_0x5de784(0x20e),_0x5de784(0x167),_0x5de784(0x1b3),_0x5de784(0xe2),_0x5de784(0x150),_0x5de784(0x152),_0x5de784(0x170),_0x5de784(0x240),'do',_0x5de784(0x242),_0x5de784(0x154),'for',_0x5de784(0x196),'if','new',_0x5de784(0xc1),'switch',_0x5de784(0x225),'throw',_0x5de784(0xda),_0x5de784(0xfc),'void',_0x5de784(0xe4),_0x5de784(0x124),_0x5de784(0x22b),_0x5de784(0x165),_0x5de784(0x1f4),_0x5de784(0xc7),_0x5de784(0xcc),_0x5de784(0x1f2),_0x5de784(0x108)]),'python':new Set([_0x5de784(0xf4),'None',_0x5de784(0x160),'and','as','assert',_0x5de784(0x1f2),_0x5de784(0x108),'break','class','continue',_0x5de784(0x198),_0x5de784(0x153),_0x5de784(0xb9),'else',_0x5de784(0x18a),_0x5de784(0x154),_0x5de784(0x1e3),'from',_0x5de784(0x179),'if',_0x5de784(0xc7),'in','is','lambda',_0x5de784(0x217),_0x5de784(0x106),'or',_0x5de784(0x21a),_0x5de784(0x13a),'return',_0x5de784(0xda),'while','with','yield']),'java':new Set([_0x5de784(0x1a8),_0x5de784(0x22e),'boolean','break',_0x5de784(0xbe),_0x5de784(0x152),_0x5de784(0x170),_0x5de784(0x221),_0x5de784(0x124),_0x5de784(0x22b),_0x5de784(0x240),_0x5de784(0x1ad),'do',_0x5de784(0x175),'else',_0x5de784(0x210),'extends',_0x5de784(0x234),_0x5de784(0x154),_0x5de784(0x249),_0x5de784(0x1e3),'goto','if',_0x5de784(0x9b),_0x5de784(0xc7),'instanceof',_0x5de784(0x14f),_0x5de784(0x15b),'long','native',_0x5de784(0x1c7),_0x5de784(0x255),'private','protected',_0x5de784(0x14d),_0x5de784(0xc1),_0x5de784(0x1cb),_0x5de784(0x176),_0x5de784(0xdc),_0x5de784(0x1dd),_0x5de784(0x142),_0x5de784(0xc3),_0x5de784(0x225),_0x5de784(0x168),_0x5de784(0x18c),_0x5de784(0xff),'try','void',_0x5de784(0x18d),_0x5de784(0xe4)]),'golang':new Set(['break',_0x5de784(0x152),_0x5de784(0x12f),_0x5de784(0x22b),_0x5de784(0x240),'default',_0x5de784(0x11d),_0x5de784(0x242),_0x5de784(0x211),'for',_0x5de784(0x9f),'go',_0x5de784(0xd0),'if',_0x5de784(0xc7),_0x5de784(0x15b),'map','package','range',_0x5de784(0xc1),'select',_0x5de784(0xd8),_0x5de784(0x142),_0x5de784(0x20e),_0x5de784(0xfc)]),'c':new Set(['auto','break','case',_0x5de784(0x221),'const','continue','default','do','double','else','enum',_0x5de784(0x13d),_0x5de784(0x249),_0x5de784(0x1e3),'goto','if',_0x5de784(0x14f),_0x5de784(0x157),'register',_0x5de784(0xc1),'short',_0x5de784(0x164),'sizeof',_0x5de784(0x176),'struct',_0x5de784(0x142),'typedef',_0x5de784(0x1a7),_0x5de784(0x110),'void',_0x5de784(0x18d),_0x5de784(0xe4)]),'cpp':new Set([_0x5de784(0x136),'alignof','and','auto',_0x5de784(0x1c5),_0x5de784(0x150),_0x5de784(0x152),_0x5de784(0x170),_0x5de784(0x124),'const',_0x5de784(0x1b0),'continue',_0x5de784(0x10b),'do','double','else','enum',_0x5de784(0x1f1),_0x5de784(0xcc),_0x5de784(0x13d),_0x5de784(0x251),_0x5de784(0x249),_0x5de784(0x1e3),_0x5de784(0xab),'if','inline',_0x5de784(0x14f),'long','mutable',_0x5de784(0x9c),_0x5de784(0x1c7),_0x5de784(0x122),_0x5de784(0x1ae),'operator','private',_0x5de784(0x17f),_0x5de784(0x14d),_0x5de784(0xc1),_0x5de784(0x1cb),'signed',_0x5de784(0xdb),_0x5de784(0x176),_0x5de784(0xd8),'switch','template',_0x5de784(0x225),_0x5de784(0x168),_0x5de784(0x163),_0x5de784(0xda),'typedef',_0x5de784(0x140),_0x5de784(0x1a7),_0x5de784(0x110),'using',_0x5de784(0x9a),'void','while']),'php':new Set([_0x5de784(0x1a8),_0x5de784(0x14e),'array','as','break','callable',_0x5de784(0x152),_0x5de784(0x170),'class',_0x5de784(0x107),_0x5de784(0x22b),'continue',_0x5de784(0x1cd),'default','do','echo','else',_0x5de784(0xdf),'empty','enddeclare','endfor',_0x5de784(0x19a),_0x5de784(0x104),'endswitch',_0x5de784(0x1ec),_0x5de784(0x1f4),_0x5de784(0x234),_0x5de784(0x154),'fn','for',_0x5de784(0x190),_0x5de784(0x196),'global','goto','if',_0x5de784(0x9b),'include',_0x5de784(0x243),_0x5de784(0x194),'interface','match',_0x5de784(0x9c),_0x5de784(0x1c7),'null','or','private','protected','public',_0x5de784(0x1e6),_0x5de784(0x200),_0x5de784(0xc1),'static',_0x5de784(0x142),_0x5de784(0x168),'trait',_0x5de784(0xda),_0x5de784(0xf3),_0x5de784(0xfc),'while',_0x5de784(0x1e7)]),'rust':new Set(['as','break',_0x5de784(0x22b),'continue',_0x5de784(0x231),'else','enum',_0x5de784(0x13d),_0x5de784(0x251),'fn',_0x5de784(0x1e3),'if',_0x5de784(0x111),'in',_0x5de784(0x165),_0x5de784(0x1b8),_0x5de784(0x233),_0x5de784(0x247),_0x5de784(0xb7),'mut','pub',_0x5de784(0xdd),_0x5de784(0xc1),_0x5de784(0x1b4),_0x5de784(0x1dc),_0x5de784(0x176),'struct',_0x5de784(0x1dd),'trait',_0x5de784(0x163),'type',_0x5de784(0xea),'use',_0x5de784(0xbf),_0x5de784(0xe4)]),'html':new Set([_0x5de784(0x258),'head',_0x5de784(0x22f),'div',_0x5de784(0x10e),'p','a','img',_0x5de784(0x18b),_0x5de784(0x1c0),'script',_0x5de784(0x1c3),'link',_0x5de784(0xae),_0x5de784(0xee),'input',_0x5de784(0x1f0),'table','tr','td','th','ul','ol','li','section',_0x5de784(0x212),_0x5de784(0x205),_0x5de784(0x118),_0x5de784(0xb0),'main']),'bash':new Set(['if','then','else',_0x5de784(0xb9),'fi','for',_0x5de784(0xe4),'do',_0x5de784(0x1d7),_0x5de784(0x152),_0x5de784(0x204),_0x5de784(0x196),'in',_0x5de784(0x1a0),_0x5de784(0x1c8),_0x5de784(0x150),'continue',_0x5de784(0xc1),_0x5de784(0xcc),_0x5de784(0xa8),_0x5de784(0xaa),_0x5de784(0x1cd)]),'markdown':new Set(['#','##','###',_0x5de784(0x1de),_0x5de784(0xcb),_0x5de784(0x1aa)])};if(!_0x238526||_0x238526==='txt'||_0x238526===_0x5de784(0x1b7)||_0x238526===_0x5de784(0xe3))return{'codeBlock':[{'codeContent':_0x25c0ec,'highlightType':0x0}],'unified_codeBlock':[{'content':_0x25c0ec,'type':_0x5de784(0x100)}]};const _0x247f78={0x0:'DEFAULT',0x1:'KEYWORD',0x2:_0x5de784(0x1d2),0x3:_0x5de784(0xb3),0x4:_0x5de784(0x20f),0x5:_0x5de784(0xf7)},_0x2e0afb=_0x29db9a[_0x238526['toLowerCase']()]||new Set(),_0xd92ae9=[];let _0x4657e1=0x0;const _0x242c1f=(_0x335708,_0x406832)=>{const _0x43267b=_0x5de784;if(!_0x335708)return;const _0x41492f=_0xd92ae9[_0xd92ae9['length']-0x1];_0x41492f&&_0x41492f[_0x43267b(0x1b2)]===_0x406832?_0x41492f[_0x43267b(0x23b)]+=_0x335708:_0xd92ae9['push']({'codeContent':_0x335708,'highlightType':_0x406832});},_0x26ef7b=_0x58b311=>{const _0x397d55=_0x5de784;switch(_0x238526[_0x397d55(0x187)]()){case _0x397d55(0x148):return/[a-zA-Z0-9_$-]/['test'](_0x58b311);case _0x397d55(0x258):return/[a-zA-Z0-9_$:-]/[_0x397d55(0x254)](_0x58b311);default:return/[a-zA-Z0-9_$]/['test'](_0x58b311);}};while(_0x4657e1<_0x25c0ec[_0x5de784(0x20a)]){const _0x226299=_0x25c0ec[_0x4657e1];if(/\s/[_0x5de784(0x254)](_0x226299)){let _0x1a26b8=_0x4657e1;while(_0x4657e1<_0x25c0ec[_0x5de784(0x20a)]&&/\s/[_0x5de784(0x254)](_0x25c0ec[_0x4657e1])){_0x4657e1++;}_0x242c1f(_0x25c0ec[_0x5de784(0x1c6)](_0x1a26b8,_0x4657e1),0x0);continue;}if(_0x226299==='/'&&_0x25c0ec[_0x4657e1+0x1]==='/'||_0x226299==='#'&&[_0x5de784(0x15c),_0x5de784(0x1d3)][_0x5de784(0x13c)](_0x238526)){let _0x48b8df=_0x4657e1;while(_0x4657e1<_0x25c0ec['length']&&_0x25c0ec[_0x4657e1]!=='\x0a'){_0x4657e1++;}_0x242c1f(_0x25c0ec[_0x5de784(0x1c6)](_0x48b8df,_0x4657e1),0x5);continue;}if(_0x226299==='\x22'||_0x226299==='\x27'||_0x226299==='`'){let _0x57160f=_0x4657e1;const _0x10f0e4=_0x226299;_0x4657e1++;while(_0x4657e1<_0x25c0ec[_0x5de784(0x20a)]){if(_0x25c0ec[_0x4657e1]==='\x5c'&&_0x4657e1+0x1<_0x25c0ec['length'])_0x4657e1+=0x2;else{if(_0x25c0ec[_0x4657e1]===_0x10f0e4){_0x4657e1++;break;}else _0x4657e1++;}}_0x242c1f(_0x25c0ec[_0x5de784(0x1c6)](_0x57160f,_0x4657e1),0x3);continue;}if(/[0-9]/[_0x5de784(0x254)](_0x226299)){let _0x24d03a=_0x4657e1;while(_0x4657e1<_0x25c0ec['length']&&/[0-9._]/['test'](_0x25c0ec[_0x4657e1])){_0x4657e1++;}_0x242c1f(_0x25c0ec['slice'](_0x24d03a,_0x4657e1),0x4);continue;}if(/[a-zA-Z_$]/[_0x5de784(0x254)](_0x226299)){let _0x1d1943=_0x4657e1;while(_0x4657e1<_0x25c0ec[_0x5de784(0x20a)]&&_0x26ef7b(_0x25c0ec[_0x4657e1])){_0x4657e1++;}const _0x2bcfd9=_0x25c0ec['slice'](_0x1d1943,_0x4657e1);let _0x3ce4a9=0x0;if(_0x2e0afb[_0x5de784(0x222)](_0x2bcfd9))_0x3ce4a9=0x1;else{if(_0x238526==='css'){let _0x457fe2=_0x4657e1;while(_0x457fe2<_0x25c0ec[_0x5de784(0x20a)]&&/\s/['test'](_0x25c0ec[_0x457fe2])){_0x457fe2++;}_0x25c0ec[_0x457fe2]===':'&&(_0x3ce4a9=0x1);}else{if(_0x238526===_0x5de784(0x258)){let _0x5d0d00=_0x1d1943-0x1;while(_0x5d0d00>=0x0&&/\s/[_0x5de784(0x254)](_0x25c0ec[_0x5d0d00])){_0x5d0d00--;}(_0x25c0ec[_0x5d0d00]==='<'||_0x25c0ec[_0x5d0d00]==='/'&&_0x25c0ec[_0x5d0d00-0x1]==='<')&&(_0x3ce4a9=0x1);}}}if(_0x3ce4a9===0x0){let _0x1bf0d6=_0x4657e1;while(_0x1bf0d6<_0x25c0ec['length']&&/\s/[_0x5de784(0x254)](_0x25c0ec[_0x1bf0d6])){_0x1bf0d6++;}_0x25c0ec[_0x1bf0d6]==='('&&(_0x3ce4a9=0x2);}_0x242c1f(_0x2bcfd9,_0x3ce4a9);continue;}_0x242c1f(_0x226299,0x0),_0x4657e1++;}return{'codeBlock':_0xd92ae9,'unified_codeBlock':_0xd92ae9['map'](_0x36b9c1=>({'content':_0x36b9c1['codeContent'],'type':_0x247f78[_0x36b9c1[_0x5de784(0x1b2)]]}))};}static[a0_0x591ce3(0x16d)](_0x1007a8,{hyperlink:hyperlink=!![],citation:citation=!![],latex:latex=!![]}={}){const _0x4dc251=a0_0x591ce3;if(!Array['isArray'](_0x1007a8)||!_0x1007a8[_0x4dc251(0x19c)](_0xcea181=>Array[_0x4dc251(0x1bc)](_0xcea181)&&_0xcea181[_0x4dc251(0x19c)](_0x1984c4=>typeof _0x1984c4==='string')))throw new TypeError(_0x4dc251(0x112));const [_0x3286e0,..._0x22df37]=_0x1007a8,_0xea6392=Math[_0x4dc251(0x1a1)](_0x3286e0[_0x4dc251(0x20a)],..._0x22df37['map'](_0xe83ced=>_0xe83ced[_0x4dc251(0x20a)])),_0x132744=_0x17dcc9=>[..._0x17dcc9,...Array(_0xea6392-_0x17dcc9['length'])[_0x4dc251(0x174)]('')],_0x551f73=[{'is_header':!![],'cells':_0x132744(_0x3286e0)},..._0x22df37['map'](_0x52f7de=>({'is_header':![],'cells':_0x132744(_0x52f7de)}))][_0x4dc251(0x1d0)](_0x5e9832=>{const _0x28d363=_0x4dc251,_0x59c6a5=_0x5e9832[_0x28d363(0x220)][_0x28d363(0x1d0)](_0x28e4ef=>{const _0x5b3277=_0x28d363,_0x29a3cd=extractIE(_0x28e4ef,{'hyperlink':hyperlink,'citation':citation,'latex':latex});return{'text':_0x29a3cd[_0x5b3277(0x1b7)],..._0x29a3cd[_0x5b3277(0x1ba)][_0x5b3277(0x20a)]?{'inline_entities':_0x29a3cd['inline_entities']}:{}};});return{..._0x5e9832,..._0x59c6a5[_0x28d363(0x18f)](_0x22fb58=>_0x22fb58['inline_entities']?.[_0x28d363(0x20a)])?{'markdown_cells':_0x59c6a5}:{}};}),_0x2cf8c9=_0x551f73[_0x4dc251(0x1d0)](_0x5b71ce=>({'items':_0x5b71ce['cells'],..._0x5b71ce['is_header']?{'isHeading':!![]}:{}}));return{'title':'','rows':_0x2cf8c9,'unified_rows':_0x551f73};}}export{VERSION,Button,ButtonV2,Carousel,AIRich,Toolkit,sendHtmlView};
+import { generateWAMessageFromContent, prepareWAMessageMedia } from "@whiskeysockets/baileys";
+import crypto from "crypto";
+import sharp from "sharp";
+import { PassThrough, Readable } from "stream";
+import fs from "node:fs";
+
+const VERSION = "4.6";
+
+const CACHE_PATH = "./temporary/latex_dimensions.json";
+let latexCache = new Map();
+try {
+  if (fs.existsSync(CACHE_PATH)) {
+    latexCache = new Map(JSON.parse(fs.readFileSync(CACHE_PATH, "utf-8")));
+  }
+} catch (e) {}
+
+/**
+ * Sends a self-contained HTML/CSS/JS mini-app inline inside a chat bubble, using
+ * the same internal `richResponseMessage` primitive Meta AI uses for its own
+ * generative-UI answers inside WhatsApp.
+ *
+ * Read this before relying on it:
+ * - Undocumented and unstable. The type is literally named
+ *   `FOAHtmlPrimitiveDemoDONOTUSE` in Meta's own protocol — an internal/demo
+ *   flag, not a published API. It can change or be pulled with any WhatsApp
+ *   client update, with no notice and no fallback from Baileys.
+ * - Sandboxed, one-way, client-side only. `trusted_sources: []` means the
+ *   WebView can't fetch external resources, and there's no bridge back into
+ *   the chat — the HTML cannot message the bot or update server-side state.
+ *   Anything interactive has to be entirely self-contained in the HTML/JS
+ *   (game logic, "AI" opponent, scoring — all run and settle locally).
+ * - Size-limited. Payloads above roughly 2-3MB tend to silently fail to
+ *   render (no error, the message just never appears). Keep it lean: no
+ *   embedded images/fonts/large libraries.
+ *
+ * @param {object} sock - the Baileys socket
+ * @param {string} jid - chat to send to
+ * @param {string} html - full self-contained <html>...</html> document
+ * @param {object} [opts]
+ * @param {object} [opts.quoted] - best-effort reply context (support for this
+ *   message type is unverified; omit if it doesn't render as expected)
+ */
+async function sendHtmlView(sock, jid, html, { quoted } = {}) {
+  const payload = html.trim();
+  const approxBytes = Buffer.byteLength(payload, "utf8");
+  if (approxBytes > 1_500_000) {
+    console.warn(
+      `[sendHtmlView] payload is ~${(approxBytes / 1024 / 1024).toFixed(2)}MB — ` +
+      `WhatsApp tends to silently drop these past ~2-3MB. Trim assets/scripts.`,
+    );
+  }
+
+  const contextInfo = { isForwarded: true, forwardOrigin: 4 };
+  if (quoted?.key && quoted?.message) {
+    contextInfo.stanzaId = quoted.key.id;
+    contextInfo.participant = quoted.key.participant || quoted.key.remoteJid;
+    contextInfo.quotedMessage = quoted.message;
+  }
+
+  const content = {
+    botForwardedMessage: {
+      message: {
+        richResponseMessage: {
+          messageType: 1,
+          unifiedResponse: {
+            data: Buffer.from(
+              JSON.stringify({
+                __typename: "GenAIUnifiedResponse",
+                response_id: crypto.randomUUID(),
+                sections: [
+                  {
+                    __typename: "GenAIUnifiedResponseSection",
+                    view_model: {
+                      __typename: "GenAISingleLayoutViewModel",
+                      primitive: {
+                        __typename: "FOAHtmlPrimitiveDemoDONOTUSE",
+                        trusted_sources: [],
+                        payload,
+                      },
+                    },
+                  },
+                ],
+              }),
+            ).toString("base64"),
+          },
+          contextInfo,
+        },
+      },
+    },
+  };
+
+  if (!sock || typeof sock.relayMessage !== "function") {
+    throw new TypeError("sendHtmlView requires an active Baileys socket with relayMessage()");
+  }
+
+  // Supply the logged-in JID just like the bot's other interactive-message
+  // builders. Some Baileys builds need it to construct a valid outgoing key.
+  const msg = generateWAMessageFromContent(jid, content, {
+    userJid: sock.user?.id || "",
+  });
+  if (!msg?.key?.id || !msg?.message) {
+    throw new Error("Baileys could not build the HTML mini-app message");
+  }
+
+  return sock.relayMessage(jid, msg.message, { messageId: msg.key.id });
+}
+
+function saveCache() {
+  try {
+    fs.writeFileSync(
+      CACHE_PATH,
+      JSON.stringify([...latexCache.entries()]),
+      "utf-8",
+    );
+  } catch (e) {}
+}
+
+function createIE(type, ie) {
+  if (type == "hyperlink") {
+    return {
+      key: ie.key,
+      metadata: {
+        display_name: ie.text,
+        is_trusted: ie.is_trusted ?? true,
+        url: ie.url,
+        __typename: "GenAIInlineLinkItem",
+      },
+    };
+  }
+  if (type == "citation") {
+    return {
+      key: ie.key,
+      metadata: {
+        reference_id: ie.reference_id,
+        reference_url: ie.url,
+        reference_title: ie.url,
+        reference_display_name: ie.url,
+        sources: [],
+        __typename: "GenAISearchCitationItem",
+      },
+    };
+  }
+  if (type == "latex") {
+    let fh = Number(ie.font_height) || 50;
+    const lines = ie.text ? ie.text.split(/\\\\/g) : [""];
+    const textLen = Math.max(...lines.map((l) => l.trim().length)) || 1;
+
+    // Dynamically scale down font_height for long equations to prevent cropping on narrow screens (max width ~280)
+    const estimatedWidth = textLen * (fh / 1.8);
+    if (estimatedWidth > 280) {
+      fh = Math.max(10, Math.floor((280 * 1.8) / textLen));
+    }
+
+    const meta = {
+      latex_expression: ie.text,
+      font_height: fh,
+      padding: Number(ie.padding) || 8,
+      __typename: "GenAILatexItem",
+    };
+
+    if (ie.width && ie.height) {
+      const w = Number(ie.width) || 100;
+      const h = Number(ie.height) || 50;
+      meta.latex_image = {
+        url: ie.url,
+        width: Math.max(10, Math.round((w / h) * fh)),
+        height: fh,
+      };
+    } else {
+      meta.latex_image = Toolkit.resolveLatexDimensions(ie.url, fh);
+    }
+
+    return {
+      key: ie.key,
+      metadata: meta,
+    };
+  }
+}
+
+function extractIE(
+  text,
+  { extract = true, hyperlink = true, citation = true, latex = true } = {},
+) {
+  if (!extract) {
+    return {
+      text,
+      ie: [],
+      inline_entities: [],
+    };
+  }
+  let ie = [],
+    inline_entities = [],
+    result = "",
+    last = 0,
+    citation_index = 1,
+    hyperlink_index = 0,
+    latex_index = 0,
+    stack = [];
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] == "[" && text[i - 1] != "\\") {
+      stack.push(i);
+    } else if (text[i] == "]" && text[i - 1] != "\\") {
+      if (text[i + 1] == "(" || text[i + 1] == "<") {
+        let start = stack.pop();
+        if (start == null) continue;
+        let open = text[i + 1],
+          close = open == "(" ? ")" : ">",
+          type = open == "(" ? "link" : "latex",
+          end = i + 2,
+          depth = 1;
+        while (end < text.length && depth) {
+          if (text[end] == open && text[end - 1] != "\\") depth++;
+          else if (text[end] == close && text[end - 1] != "\\") depth--;
+          end++;
+        }
+        if (depth) continue;
+        let raw = text.slice(start + 1, i).trim(),
+          url = text.slice(i + 2, end - 1).trim(),
+          key,
+          tag,
+          data;
+        if (type == "latex") {
+          if (!latex) continue;
+          let txt = raw;
+          let width = null,
+            height = null,
+            font_height = 50,
+            padding = 8;
+
+          const match = raw.match(
+            /^(.*?)(?:\|(\d+)\|(\d+)(?:\|(\d+)(?:\|(\d+))?)?)?$/,
+          );
+          if (match && match[2] && match[3]) {
+            txt = match[1];
+            width = Number(match[2]);
+            height = Number(match[3]);
+            if (match[4]) font_height = Number(match[4]);
+            if (match[5]) padding = Number(match[5]);
+          }
+
+          let cleanUrl = url;
+          try {
+            const hashIdx = url.indexOf("#");
+            if (hashIdx !== -1) {
+              const params = new URLSearchParams(url.substring(hashIdx + 1));
+              if (params.has("width")) width = Number(params.get("width"));
+              if (params.has("height")) height = Number(params.get("height"));
+              if (params.has("font_height"))
+                font_height = Number(params.get("font_height"));
+              if (params.has("padding"))
+                padding = Number(params.get("padding"));
+              cleanUrl = url.substring(0, hashIdx);
+            }
+          } catch (e) {}
+
+          key = `KARL_LATEX_${latex_index++}`;
+          tag = `{{${key}}}${txt || "image"}{{/${key}}}`;
+          data = {
+            type: "latex",
+            ie: {
+              key,
+              text: txt,
+              url: cleanUrl,
+              width,
+              height,
+              font_height,
+              padding,
+            },
+          };
+        } else if (raw) {
+          if (!hyperlink) continue;
+          const trusted = !url.startsWith("!");
+          if (!trusted) {
+            url = url.slice(1);
+          }
+          key = `KARL_HYPERLINK_${hyperlink_index++}`;
+          tag = `{{${key}}}${raw}{{/${key}}}`;
+          data = {
+            type: "hyperlink",
+            ie: {
+              key,
+              text: raw,
+              url,
+              is_trusted: trusted,
+            },
+          };
+        } else {
+          if (!citation) continue;
+          key = `KARL_CITATION_${citation_index - 1}`;
+          tag = `{{${key}}}${url}{{/${key}}}`;
+          data = {
+            type: "citation",
+            ie: {
+              reference_id: citation_index++,
+              key,
+              text: "",
+              url,
+            },
+          };
+        }
+        result += text.slice(last, start) + tag;
+        last = end;
+        ie.push(data);
+
+        const entity = createIE(data.type, data.ie);
+        if (entity) {
+          inline_entities.push(entity);
+        }
+
+        i = end - 1;
+      } else {
+        stack.pop();
+      }
+    }
+  }
+  result += text.slice(last);
+  return {
+    text: result,
+    ie,
+    inline_entities,
+  };
+}
+
+async function waitAllPromises(input) {
+  const isPromise = (v) => v && typeof v.then === "function";
+  const isObject = (v) => v && typeof v === "object";
+
+  const deep = async (v) => {
+    if (isPromise(v)) return deep(await v);
+    if (Array.isArray(v)) return Promise.all(v.map(deep));
+    if (isObject(v)) {
+      const entries = await Promise.all(
+        Object.entries(v).map(async ([k, val]) => [k, await deep(val)]),
+      );
+      return Object.fromEntries(entries);
+    }
+    return v;
+  };
+
+  return deep(await input);
+}
+
+class Toolkit {
+  constructor() {}
+
+  static extractIE(
+    text,
+    { extract = true, hyperlink = true, citation = true, latex = true } = {},
+  ) {
+    return extractIE(text, { extract, hyperlink, citation, latex });
+  }
+
+  static async resize(buffer, x, y, fit = "cover") {
+    return await sharp(buffer)
+      .resize(x, y, {
+        fit,
+        position: "center",
+        background: { r: 0, g: 0, b: 0, alpha: 0 },
+      })
+      .png()
+      .toBuffer();
+  }
+
+  static async waitAllPromises(input) {
+    return await waitAllPromises(input);
+  }
+
+  static async fetchBuffer(url, options = {}, config = {}) {
+    try {
+      let response = await fetch(url, options);
+      if (!response.ok) throw Error(`HTTP ${response.status}`);
+      return Buffer.from(await response.arrayBuffer());
+    } catch (error) {
+      if (config.silent ?? true) return Buffer.alloc(0);
+      throw error;
+    }
+  }
+
+  static async resolveLatexDimensions(url, font_height) {
+    const fh = font_height || 45;
+    if (latexCache.has(url)) {
+      const cached = latexCache.get(url);
+      const w = cached.width || 100;
+      const h = cached.height || 50;
+      return {
+        url,
+        width: Math.max(10, Math.round((w / h) * fh)),
+        height: fh,
+      };
+    }
+
+    try {
+      const response = await fetch(url, { signal: AbortSignal.timeout(3000) });
+      if (response.ok) {
+        const arrayBuffer = await response.arrayBuffer();
+        const buffer = Buffer.from(arrayBuffer);
+        const metaData = await sharp(buffer).metadata();
+        const w = metaData.width || 100;
+        const h = metaData.height || 50;
+
+        latexCache.set(url, { width: w, height: h });
+        saveCache();
+
+        return {
+          url,
+          width: Math.max(10, Math.round((w / h) * fh)),
+          height: fh,
+        };
+      }
+    } catch (e) {
+      console.error(
+        "[latex] Fetch dimensions failed, using estimation:",
+        e.message,
+      );
+    }
+
+    let formula = "";
+    try {
+      const parsedUrl = new URL(url);
+      if (parsedUrl.hostname === "latex.codecogs.com") {
+        const query = parsedUrl.search || "";
+        formula = decodeURIComponent(query.replace(/^\?/, ""));
+        formula = formula
+          .replace(/\\dpi\{\d+\}/g, "")
+          .replace(/\\bg\{[a-zA-Z0-9#_]+\}/g, "")
+          .replace(/\\color\{[a-zA-Z0-9#_]+\}/g, "")
+          .replace(/\\space\s+/g, "")
+          .trim();
+      }
+    } catch (e) {}
+
+    if (!formula) {
+      formula = url.split("/").pop() || "";
+    }
+
+    const cleanExpr = formula.replace(/\\[a-zA-Z]+/g, " ");
+    const charCount = Math.max(5, cleanExpr.length);
+    const estWidth = Math.max(30, charCount * 8.5);
+    const estHeight =
+      formula.includes("\\frac") ||
+      formula.includes("\\sum") ||
+      formula.includes("\\int")
+        ? 32
+        : 20;
+
+    return {
+      url,
+      width: Math.max(10, Math.round((estWidth / estHeight) * fh)),
+      height: fh,
+    };
+  }
+
+  static async toUrl(_client, path, mediaType = "document") {
+    if (!path) throw new Error("Url or buffer needed");
+
+    const media = await prepareWAMessageMedia(
+      {
+        [mediaType]: Buffer.isBuffer(path) ? path : { url: path },
+      },
+      {
+        upload: _client.waUploadToServer,
+        jid: "\u0040\u006e\u0065\u0077\u0073\u006c\u0065\u0074\u0074\u0065\u0072",
+      },
+    );
+
+    return Object.values(media)[0]?.url;
+  }
+
+  static async resolveMedia(
+    _client,
+    media,
+    mediaType = "image",
+    {
+      resolveUrl = false,
+      resolveWAUrl = false,
+      result = "url",
+      resize = false,
+      width = 300,
+      height = 300,
+    } = {},
+  ) {
+    const isUrl = (str) => /^https?:\/\/.+/i.test(str);
+    const isWAUrl = (str) => /^https?:\/\/[^/]*\.whatsapp\.net\//i.test(str);
+
+    if (Array.isArray(media)) {
+      return Promise.all(
+        media.map((item) =>
+          Toolkit.resolveMedia(_client, item, mediaType, {
+            resolveUrl,
+            resolveWAUrl,
+            result,
+            resize,
+            width,
+            height,
+          }),
+        ),
+      );
+    }
+
+    const originalIsBuffer = Buffer.isBuffer(media);
+
+    if (typeof media === "string" && isUrl(media)) {
+      if (isWAUrl(media)) {
+        if (resolveWAUrl) {
+          media = await Toolkit.fetchBuffer(media, {}, { silent: true });
+        } else if (!resolveUrl) {
+          if (result === "url") return media;
+          media = await Toolkit.fetchBuffer(media, {}, { silent: true });
+        }
+      } else {
+        if (!resolveUrl) {
+          if (result === "url") return media;
+          media = await Toolkit.fetchBuffer(media, {}, { silent: true });
+        } else {
+          media = await Toolkit.fetchBuffer(media, {}, { silent: true });
+        }
+      }
+    }
+
+    if (typeof media === "string" && !isUrl(media)) {
+      media = Buffer.from(media, "base64");
+    }
+
+    if (!Buffer.isBuffer(media) || !media.length) {
+      return;
+    }
+
+    if (resize && Buffer.isBuffer(media)) {
+      media = await Toolkit.resize(media, width, height);
+    }
+
+    if (result === "buffer") {
+      return media;
+    }
+
+    if (result === "base64") {
+      return media.toString("base64");
+    }
+
+    return Toolkit.toUrl(_client, media, mediaType);
+  }
+
+  static getMp4Duration(buffer, { silent = true } = {}) {
+    try {
+      if (!Buffer.isBuffer(buffer) || buffer.length < 8) {
+        if (silent) return 0;
+        throw new Error("Invalid buffer");
+      }
+
+      let offset = 0;
+
+      while (offset < buffer.length - 8) {
+        const size = buffer.readUInt32BE(offset);
+
+        if (size < 8 || offset + size > buffer.length) {
+          if (silent) return 0;
+          throw new Error("Invalid atom size");
+        }
+
+        const type = buffer.toString("ascii", offset + 4, offset + 8);
+
+        if (type === "moov") {
+          let moovOffset = offset + 8;
+          const moovEnd = offset + size;
+
+          while (moovOffset < moovEnd - 8) {
+            const childSize = buffer.readUInt32BE(moovOffset);
+
+            if (childSize < 8 || moovOffset + childSize > moovEnd) {
+              if (silent) return 0;
+              throw new Error("Invalid child atom size");
+            }
+
+            const childType = buffer.toString(
+              "ascii",
+              moovOffset + 4,
+              moovOffset + 8,
+            );
+
+            if (childType === "mvhd") {
+              const version = buffer.readUInt8(moovOffset + 8);
+
+              if (version === 0) {
+                const timescale = buffer.readUInt32BE(moovOffset + 20);
+                const duration = buffer.readUInt32BE(moovOffset + 24);
+
+                if (!timescale) {
+                  if (silent) return 0;
+                  throw new Error("Invalid timescale");
+                }
+
+                return duration / timescale;
+              }
+
+              if (version === 1) {
+                const timescale = buffer.readUInt32BE(moovOffset + 32);
+                const duration = Number(
+                  buffer.readBigUInt64BE(moovOffset + 36),
+                );
+
+                if (!timescale) {
+                  if (silent) return 0;
+                  throw new Error("Invalid timescale");
+                }
+
+                return duration / timescale;
+              }
+            }
+
+            moovOffset += childSize;
+          }
+        }
+
+        offset += size;
+      }
+
+      if (silent) return 0;
+      throw new Error("No mvhd found!");
+    } catch (err) {
+      if (silent) return 0;
+      throw err;
+    }
+  }
+
+  static getMp4Preview(
+    videoBuffer,
+    {
+      time,
+      result = "buffer",
+      resize = true,
+      width = 300,
+      height = 300,
+      silent = true,
+    } = {},
+  ) {
+    return new Promise(async (resolve, reject) => {
+      const fail = (err) => {
+        if (silent) {
+          return resolve(result === "base64" ? "" : Buffer.alloc(0));
+        }
+        return reject(err);
+      };
+
+      try {
+        if (!Buffer.isBuffer(videoBuffer) || !videoBuffer.length) {
+          return fail(new Error("videoBuffer tidak valid atau kosong"));
+        }
+
+        const ffmpeg = await import("fluent-ffmpeg")
+          .then((m) => m.default)
+          .catch(() => null);
+        if (!ffmpeg) {
+          return fail(new Error("fluent-ffmpeg is not installed"));
+        }
+
+        const inputStream = new Readable({ read() {} });
+        inputStream.push(videoBuffer);
+        inputStream.push(null);
+
+        const outputStream = new PassThrough();
+        const chunks = [];
+
+        outputStream.on("data", (chunk) => chunks.push(chunk));
+
+        outputStream.on("end", async () => {
+          try {
+            let output = Buffer.concat(chunks);
+
+            if (!output.length) {
+              return fail(
+                new Error("Output kosong — cek format atau timestamp video"),
+              );
+            }
+
+            if (resize) {
+              output = await Toolkit.resize(output, width, height);
+            }
+
+            return resolve(
+              result === "base64" ? output.toString("base64") : output,
+            );
+          } catch (err) {
+            return fail(err);
+          }
+        });
+
+        outputStream.on("error", fail);
+
+        time ??= Math.min(Toolkit.getMp4Duration(videoBuffer) * 0.2, 10);
+
+        ffmpeg(inputStream)
+          .outputOptions([
+            `-ss ${time}`,
+            "-vframes 1",
+            "-vcodec png",
+            "-f image2pipe",
+          ])
+          .on("error", (err) => fail(new Error(`ffmpeg error: ${err.message}`)))
+          .pipe(outputStream, { end: true });
+      } catch (err) {
+        return fail(err);
+      }
+    });
+  }
+}
+
+class BaseBuilder {
+  constructor() {
+    this._title = "";
+    this._subtitle = "";
+    this._body = "";
+    this._footer = "𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃";
+    this._contextInfo = {};
+    this._extraPayload = {};
+  }
+
+  setTitle(title) {
+    if (typeof title !== "string") {
+      throw new TypeError("Title must be a string");
+    }
+    this._title = title;
+    return this;
+  }
+
+  setSubtitle(subtitle) {
+    if (typeof subtitle !== "string") {
+      throw new TypeError("Subtitle must be a string");
+    }
+    this._subtitle = subtitle;
+    return this;
+  }
+
+  setBody(body) {
+    if (typeof body !== "string") {
+      throw new TypeError("Body must be a string");
+    }
+    this._body = body;
+    return this;
+  }
+
+  setFooter(footer) {
+    if (typeof footer !== "string") {
+      throw new TypeError("Footer must be a string");
+    }
+    this._footer = footer;
+    return this;
+  }
+
+  setContextInfo(obj) {
+    if (typeof obj !== "object" || obj === null || Array.isArray(obj)) {
+      throw new TypeError("ContextInfo must be a plain object");
+    }
+
+    this._contextInfo = obj;
+    return this;
+  }
+
+  addPayload(obj) {
+    if (typeof obj !== "object" || obj === null || Array.isArray(obj)) {
+      throw new TypeError("Payload must be a plain object");
+    }
+
+    Object.assign(this._extraPayload, obj);
+
+    return this;
+  }
+
+  static async resize(buffer, x, y, fit = "cover") {
+    return await Toolkit.resize(buffer, x, y, fit);
+  }
+
+  static async fetchBuffer(url, options = {}, config = {}) {
+    return await Toolkit.fetchBuffer(url, options, config);
+  }
+}
+
+class Button extends BaseBuilder {
+  #client;
+
+  constructor(client) {
+    super();
+    if (!client) {
+      throw new Error("Socket is required");
+    }
+    this.#client = client;
+
+    this._buttons = [];
+    this._data;
+    this._currentSelectionIndex = -1;
+    this._currentSectionIndex = -1;
+    this._params = {};
+  }
+
+  setVideo(path, options = {}) {
+    if (!path) throw new Error("Url or buffer needed");
+    Buffer.isBuffer(path)
+      ? (this._data = { video: path, ...options })
+      : (this._data = { video: { url: path }, ...options });
+    return this;
+  }
+
+  setImage(path, options = {}) {
+    if (!path) throw new Error("Url or buffer needed");
+    Buffer.isBuffer(path)
+      ? (this._data = { image: path, ...options })
+      : (this._data = { image: { url: path }, ...options });
+    return this;
+  }
+
+  setDocument(path, options = {}) {
+    if (!path) throw new Error("Url or buffer needed");
+    Buffer.isBuffer(path)
+      ? (this._data = { document: path, ...options })
+      : (this._data = { document: { url: path }, ...options });
+    return this;
+  }
+
+  setMedia(obj) {
+    if (typeof obj !== "object" || obj === null || Array.isArray(obj)) {
+      throw new TypeError("Media must be a plain object");
+    }
+
+    this._data = obj;
+    return this;
+  }
+
+  async setLocation(thumbnail, name = "", address = "") {
+    let jpegThumbnail = null;
+    if (thumbnail) {
+      const buf = Buffer.isBuffer(thumbnail)
+        ? thumbnail
+        : await BaseBuilder.fetchBuffer(thumbnail, {}, { silent: true });
+      if (buf.length > 0) {
+        jpegThumbnail = await BaseBuilder.resize(buf, 300, 300);
+      }
+    }
+    this._data = {
+      headerType: 6,
+      locationMessage: {
+        degreesLatitude: 0,
+        degreesLongitude: 0,
+        name,
+        address,
+        jpegThumbnail,
+      },
+    };
+    return this;
+  }
+
+  clearButtons() {
+    this._buttons = [];
+    return this;
+  }
+
+  setParams(obj) {
+    this._params = obj;
+    return this;
+  }
+
+  addButton(name, params) {
+    this._buttons.push({
+      name,
+      buttonParamsJson:
+        typeof params === "string" ? params : JSON.stringify(params),
+    });
+
+    return this;
+  }
+
+  makeRow(header = "", title = "", description = "", id = "") {
+    if (
+      this._currentSelectionIndex === -1 ||
+      this._currentSectionIndex === -1
+    ) {
+      throw new Error("You need to create a selection and a section first");
+    }
+    const buttonParams = JSON.parse(
+      this._buttons[this._currentSelectionIndex].buttonParamsJson,
+    );
+    buttonParams.sections[this._currentSectionIndex].rows.push({
+      header,
+      title,
+      description,
+      id,
+    });
+    this._buttons[this._currentSelectionIndex].buttonParamsJson =
+      JSON.stringify(buttonParams);
+    return this;
+  }
+
+  makeSection(title = "", highlight_label = "") {
+    if (this._currentSelectionIndex === -1) {
+      throw new Error("You need to create a selection first");
+    }
+    const buttonParams = JSON.parse(
+      this._buttons[this._currentSelectionIndex].buttonParamsJson,
+    );
+    buttonParams.sections.push({ title, highlight_label, rows: [] });
+    this._currentSectionIndex = buttonParams.sections.length - 1;
+    this._buttons[this._currentSelectionIndex].buttonParamsJson =
+      JSON.stringify(buttonParams);
+    return this;
+  }
+
+  addSelection(title, options = {}) {
+    this._buttons.push({
+      ...options,
+      name: "single_select",
+      buttonParamsJson: JSON.stringify({ title, sections: [] }),
+    });
+    this._currentSelectionIndex = this._buttons.length - 1;
+    this._currentSectionIndex = -1;
+    return this;
+  }
+
+  addReply(display_text = "", id = "", options = {}) {
+    this._buttons.push({
+      name: "quick_reply",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        id,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  addCall(display_text = "", id = "", options = {}) {
+    this._buttons.push({
+      name: "cta_call",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        id,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  addReminder(display_text = "", id = "", options = {}) {
+    this._buttons.push({
+      name: "cta_reminder",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        id,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  addCancelReminder(display_text = "", id = "", options = {}) {
+    this._buttons.push({
+      name: "cta_cancel_reminder",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        id,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  addAddress(display_text = "", id = "", options = {}) {
+    this._buttons.push({
+      name: "address_message",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        id,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  addLocation(options = {}) {
+    this._buttons.push({
+      name: "send_location",
+      buttonParamsJson: JSON.stringify(options),
+    });
+    return this;
+  }
+
+  addUrl(
+    display_text = "",
+    url = "",
+    webview_interaction = false,
+    options = {},
+  ) {
+    this._buttons.push({
+      ...options,
+      name: "cta_url",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        url,
+        webview_interaction,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  addCopy(display_text = "", copy_code = "", options = {}) {
+    this._buttons.push({
+      name: "cta_copy",
+      buttonParamsJson: JSON.stringify({
+        display_text,
+        copy_code,
+        ...options,
+      }),
+    });
+    return this;
+  }
+
+  static paramsList = {
+    limited_time_offer: {
+      text: "string",
+      url: "string",
+      copy_code: "string",
+      expiration_time: "number",
+    },
+    bottom_sheet: {
+      in_thread_buttons_limit: "number",
+      divider_indices: ["number"],
+      list_title: "string",
+      button_title: "string",
+    },
+    tap_target_configuration: {
+      title: "string",
+      description: "string",
+      canonical_url: "string",
+      domain: "string",
+      buttonIndex: "number",
+    },
+  };
+
+  async toCard() {
+    return {
+      body: {
+        text: this._body,
+      },
+      footer: {
+        text: this._footer,
+      },
+      header: {
+        title: this._title,
+        subtitle: this._subtitle,
+        hasMediaAttachment: !!this._data,
+        ...(this._data
+          ? await prepareWAMessageMedia(this._data, {
+              upload: this.#client.waUploadToServer,
+            }).catch((e) => {
+              if (String(e).includes("Invalid media type")) return this._data;
+              throw e;
+            })
+          : {}),
+      },
+      nativeFlowMessage: {
+        messageParamsJson: JSON.stringify(this._params),
+        buttons: this._buttons,
+      },
+    };
+  }
+
+  async build(jid, { mentions, ...options } = {}) {
+    const message = await this.toCard();
+    const contextInfo = { ...this._contextInfo };
+    if (mentions?.length) contextInfo.mentionedJid = mentions;
+
+    return generateWAMessageFromContent(
+      jid,
+      {
+        ...this._extraPayload,
+        interactiveMessage: {
+          ...message,
+          contextInfo,
+        },
+      },
+      { ...options },
+    );
+  }
+
+  async send(jid, { ...options } = {}) {
+    const msg = await this.build(jid, options);
+
+    await this.#client.relayMessage(msg.key.remoteJid, msg.message, {
+      messageId: msg.key.id,
+      additionalNodes: [
+        {
+          tag: "biz",
+          attrs: {},
+          content: [
+            {
+              tag: "interactive",
+              attrs: { type: "native_flow", v: "1" },
+              content: [
+                { tag: "native_flow", attrs: { v: "9", name: "mixed" } },
+              ],
+            },
+          ],
+        },
+      ],
+      ...options,
+    });
+    return msg;
+  }
+
+  setButton(name, params) {
+    return this.addButton(name, params);
+  }
+
+  async run(jid, sock, options = {}) {
+    return this.send(jid, options);
+  }
+}
+
+class ButtonV2 extends BaseBuilder {
+  #client;
+
+  constructor(client) {
+    super();
+    if (!client) {
+      throw new Error("Socket is required");
+    }
+
+    this.#client = client;
+    this._image;
+    this._data;
+    this._buttons = [];
+  }
+
+  addButton(displayText = "", buttonId = crypto.randomUUID()) {
+    this._buttons.push({
+      buttonId,
+      buttonText: { displayText },
+      type: 1,
+    });
+    return this;
+  }
+
+  addRawButton(obj) {
+    if (typeof obj !== "object" || obj === null || Array.isArray(obj)) {
+      throw new TypeError("Buttons must be a plain object");
+    }
+
+    this._buttons.push(obj);
+    return this;
+  }
+
+  setThumbnail(path) {
+    if (!path) throw new Error("Url or buffer needed");
+    this._image = path;
+    return this;
+  }
+
+  setMedia(obj) {
+    if (typeof obj !== "object" || obj === null || Array.isArray(obj)) {
+      throw new TypeError("Media must be a plain object");
+    }
+
+    this._data = obj;
+    return this;
+  }
+
+  async setLocation(thumbnail, name = "", address = "") {
+    let jpegThumbnail = null;
+    if (thumbnail) {
+      const buf = Buffer.isBuffer(thumbnail)
+        ? thumbnail
+        : await BaseBuilder.fetchBuffer(thumbnail, {}, { silent: true });
+      if (buf.length > 0) {
+        jpegThumbnail = await BaseBuilder.resize(buf, 300, 300);
+      }
+    }
+    this._title = name;
+    this._subtitle = address;
+    this._image = jpegThumbnail;
+    return this;
+  }
+
+  async build(jid, { mentions, ...options } = {}) {
+    let _thumbnail = this._image
+      ? await BaseBuilder.resize(
+          Buffer.isBuffer(this._image)
+            ? this._image
+            : await BaseBuilder.fetchBuffer(this._image, {}, { silent: true }),
+          300,
+          300,
+        )
+      : null;
+    const contextInfo = { ...this._contextInfo };
+    if (mentions?.length) contextInfo.mentionedJid = mentions;
+
+    const msg = generateWAMessageFromContent(
+      jid,
+      {
+        ...this._extraPayload,
+        buttonsMessage: {
+          contentText: this._body,
+          footerText: this._footer,
+          ...(this._data
+            ? this._data
+            : {
+                headerType: 6,
+                locationMessage: {
+                  degreesLatitude: 0,
+                  degreesLongitude: 0,
+                  name: this._title,
+                  address: this._subtitle,
+                  jpegThumbnail: _thumbnail,
+                },
+              }),
+          viewOnce: true,
+          contextInfo,
+          buttons: [...this._buttons],
+        },
+      },
+      { ...options },
+    );
+    return msg;
+  }
+
+  async send(jid, { ...options } = {}) {
+    if (this._buttons.length < 1)
+      throw new Error("ButtonV2 requires at least one button");
+    const msg = await this.build(jid, options);
+
+    await this.#client.relayMessage(msg.key.remoteJid, msg.message, {
+      messageId: msg.key.id,
+      additionalNodes: [
+        {
+          tag: "biz",
+          attrs: {},
+          content: [
+            {
+              tag: "interactive",
+              attrs: { type: "native_flow", v: "1" },
+              content: [
+                { tag: "native_flow", attrs: { v: "9", name: "mixed" } },
+              ],
+            },
+          ],
+        },
+      ],
+      ...options,
+    });
+    return msg;
+  }
+
+  async run(jid, sock, options = {}) {
+    return this.send(jid, options);
+  }
+}
+
+class Carousel extends BaseBuilder {
+  #client;
+
+  constructor(client) {
+    super();
+    if (!client) {
+      throw new Error("Socket is required");
+    }
+
+    this.#client = client;
+    this._cards = [];
+  }
+
+  addCard(card) {
+    const cards = Array.isArray(card) ? card : [card];
+    const baseIndex = this._cards.length;
+
+    for (const [index, c] of cards.entries()) {
+      if (!c?.header?.hasMediaAttachment) {
+        throw new Error(
+          `Card [${baseIndex + index}] must include an image or video in header`,
+        );
+      }
+    }
+
+    this._cards.push(...cards);
+    return this;
+  }
+
+  build(jid, { ...options } = {}) {
+    return generateWAMessageFromContent(
+      jid,
+      {
+        ...this._extraPayload,
+        interactiveMessage: {
+          header: {
+            hasMediaAttachment: false,
+          },
+          body: { text: this._body },
+          footer: { text: this._footer },
+          contextInfo: this._contextInfo,
+          carouselMessage: {
+            cards: this._cards,
+          },
+        },
+      },
+      { ...options },
+    );
+  }
+
+  async send(jid, { ...options } = {}) {
+    const msg = this.build(jid, options);
+
+    await this.#client.relayMessage(msg.key.remoteJid, msg.message, {
+      messageId: msg.key.id,
+      additionalNodes: [
+        {
+          tag: "biz",
+          attrs: {},
+          content: [
+            {
+              tag: "interactive",
+              attrs: { type: "native_flow", v: "1" },
+              content: [
+                { tag: "native_flow", attrs: { v: "9", name: "mixed" } },
+              ],
+            },
+          ],
+        },
+      ],
+      ...options,
+    });
+    return msg;
+  }
+
+  async run(jid, sock, options = {}) {
+    return this.send(jid, options);
+  }
+}
+
+class AIRich extends BaseBuilder {
+  #client;
+
+  constructor(client) {
+    if (!client) {
+      throw new Error("Socket is required");
+    }
+
+    super();
+    this.#client = client;
+    this._contextInfo = {};
+    this._submessages = [];
+    this._sections = [];
+    this._richResponseSources = [];
+    this._pendingUploads = [];
+  }
+
+  static newLayout(name, data, extra = {}) {
+    return {
+      ...extra,
+      view_model: {
+        [Array.isArray(data) ? "primitives" : "primitive"]: data,
+        __typename: `GenAI${name}LayoutViewModel`,
+      },
+    };
+  }
+
+  addSubmessage(submessage) {
+    const items = Array.isArray(submessage) ? submessage : [submessage];
+
+    for (const item of items) {
+      if (typeof item !== "object" || item === null || Array.isArray(item)) {
+        throw new TypeError(
+          "Submessage must be a plain object or array of plain objects",
+        );
+      }
+
+      this._submessages.push(item);
+    }
+
+    return this;
+  }
+
+  addSection(section) {
+    const items = Array.isArray(section) ? section : [section];
+
+    for (const item of items) {
+      if (typeof item !== "object" || item === null || Array.isArray(item)) {
+        throw new TypeError(
+          "Section must be a plain object or array of plain objects",
+        );
+      }
+
+      this._sections.push(item);
+    }
+
+    return this;
+  }
+
+  addText(text, { hyperlink = true, citation = true, latex = true } = {}) {
+    if (typeof text != "string") {
+      throw new TypeError("Text must be a string");
+    }
+
+    const extractedIE = extractIE(text, {
+      hyperlink,
+      citation,
+      latex,
+    });
+
+    this._submessages.push({
+      messageType: 2,
+      messageText: extractedIE.text,
+    });
+
+    // Auto-insert spacing if previous section was a non-text layout (code, table, image, video, product, reels, etc.)
+    if (this._sections.length > 0) {
+      const last = this._sections[this._sections.length - 1];
+      const lastType = last?.view_model?.primitive?.__typename;
+      const lastText = last?.view_model?.primitive?.text;
+      if (
+        lastType &&
+        lastType !== "GenAIMarkdownTextUXPrimitive" &&
+        lastText !== " "
+      ) {
+        this._sections.push(
+          AIRich.newLayout("Single", {
+            text: " ",
+            __typename: "GenAIMarkdownTextUXPrimitive",
+          }),
+        );
+      }
+    }
+
+    this._sections.push(
+      AIRich.newLayout("Single", {
+        text: extractedIE.text,
+        ...(extractedIE.inline_entities.length && {
+          inline_entities: extractedIE.inline_entities,
+        }),
+        __typename: "GenAIMarkdownTextUXPrimitive",
+      }),
+    );
+
+    return this;
+  }
+
+  addCode(language, code) {
+    if (typeof language !== "string" || typeof code !== "string") {
+      throw new TypeError("Language and code must be a string");
+    }
+
+    const cleanCode = code.replace(/^[\r\n]+|[\r\n]+$/g, "");
+    const meta = AIRich.tokenizer(cleanCode, language);
+
+    this._submessages.push({
+      messageType: 5,
+      codeMetadata: {
+        codeLanguage: language,
+        codeBlocks: meta.codeBlock,
+      },
+    });
+
+    // No auto-inserted spacing
+
+    this._sections.push(
+      AIRich.newLayout("Single", {
+        language,
+        code_blocks: meta.unified_codeBlock,
+        __typename: "GenAICodeUXPrimitive",
+      }),
+    );
+
+    return this;
+  }
+
+  addTable(table, { hyperlink = true, citation = true, latex = true } = {}) {
+    if (!Array.isArray(table)) {
+      throw new TypeError("Table must be an array");
+    }
+
+    const meta = AIRich.toTableMetadata(table, { hyperlink, citation, latex });
+
+    this._submessages.push({
+      messageType: 4,
+      tableMetadata: {
+        title: meta.title,
+        rows: meta.rows,
+      },
+    });
+
+    // No auto-inserted spacing
+
+    this._sections.push(
+      AIRich.newLayout("Single", {
+        rows: meta.unified_rows,
+        __typename: "GenATableUXPrimitive",
+      }),
+    );
+
+    return this;
+  }
+
+  addSource(sources = []) {
+    if (
+      !(
+        Array.isArray(sources) &&
+        (sources.every((item) => typeof item === "string") ||
+          sources.every(
+            (item) =>
+              Array.isArray(item) && item.every((v) => typeof v === "string"),
+          ))
+      )
+    ) {
+      throw new TypeError(
+        "Sources must be a string array or an array of string arrays",
+      );
+    }
+
+    if (sources.every((item) => typeof item === "string")) {
+      sources = [sources];
+    }
+
+    const source = sources.map(([icon, url, text]) => ({
+      source_type: "THIRD_PARTY",
+      source_display_name: text ?? "",
+      source_subtitle: "AI",
+      source_url: url ?? "",
+      favicon: {
+        url: Toolkit.resolveMedia(this.#client, icon ?? "", "image"),
+        mime_type: "image/jpeg",
+        width: 16,
+        height: 16,
+      },
+    }));
+
+    this._sections.push(
+      AIRich.newLayout("Single", {
+        sources: source,
+        __typename: "GenAISearchResultPrimitive",
+      }),
+    );
+
+    return this;
+  }
+
+  addReels(reelsItems = []) {
+    if (
+      !(
+        (reelsItems &&
+          typeof reelsItems === "object" &&
+          !Array.isArray(reelsItems)) ||
+        (Array.isArray(reelsItems) &&
+          reelsItems.every(
+            (item) => item && typeof item === "object" && !Array.isArray(item),
+          ))
+      )
+    ) {
+      throw new TypeError(
+        "Reels items must be an object or an array of objects",
+      );
+    }
+
+    if (!Array.isArray(reelsItems)) {
+      reelsItems = [reelsItems];
+    }
+
+    const reels = reelsItems.map((item) => ({
+      ...item,
+      _avatar: Toolkit.resolveMedia(
+        this.#client,
+        item.profileIconUrl ?? item.profile_url ?? item.profile ?? "",
+        "image",
+      ),
+      _thumbnail: Toolkit.resolveMedia(
+        this.#client,
+        item.thumbnailUrl ?? item.thumbnail ?? "",
+        "image",
+      ),
+    }));
+
+    this._submessages.push({
+      messageType: 9,
+      contentItemsMetadata: {
+        contentType: 1,
+        itemsMetadata: reels.map((item) => ({
+          reelItem: {
+            title: item.username ?? "",
+            profileIconUrl: item._avatar,
+            thumbnailUrl: item._thumbnail,
+            videoUrl: item.videoUrl ?? item.url ?? "",
+          },
+        })),
+      },
+    });
+
+    reels.forEach((item, idx) => {
+      this._richResponseSources.push({
+        provider: "KARL",
+        thumbnailCDNURL: item._thumbnail,
+        sourceProviderURL: item.videoUrl ?? item.url ?? "",
+        sourceQuery: "",
+        faviconCDNURL: item._avatar,
+        citationNumber: idx + 1,
+        sourceTitle: item.username ?? "",
+      });
+    });
+
+    this._sections.push(
+      AIRich.newLayout(
+        "HScroll",
+        reels.map((item) => ({
+          reels_url: item.videoUrl ?? item.url ?? "",
+          thumbnail_url: item._thumbnail,
+          creator: item.username ?? item.title ?? "",
+          avatar_url: item._avatar,
+          reels_title: item.reels_title ?? item.title ?? "",
+          likes_count: item.likes_count ?? item.like ?? 0,
+          shares_count: item.shares_count ?? item.share ?? 0,
+          view_count: item.view_count ?? item.view ?? 0,
+          reel_source: item.reel_source ?? item.source ?? "IG",
+          is_verified: !!(item.is_verified || item.verified),
+          __typename: "GenAIReelPrimitive",
+        })),
+      ),
+    );
+
+    return this;
+  }
+
+  addImage(imageUrl, { resolveUrl = false } = {}) {
+    if (
+      !(
+        typeof imageUrl === "string" ||
+        Buffer.isBuffer(imageUrl) ||
+        (Array.isArray(imageUrl) &&
+          imageUrl.every((v) => typeof v === "string" || Buffer.isBuffer(v)))
+      )
+    ) {
+      throw new TypeError(
+        "imageUrl must be string | buffer | array of string/buffer",
+      );
+    }
+
+    // No auto-inserted spacing
+
+    const list = Array.isArray(imageUrl)
+      ? imageUrl.map((v) => {
+          const url = Toolkit.resolveMedia(this.#client, v, "image", {
+            resolveUrl,
+          });
+          return {
+            imagePreviewUrl: url,
+            imageHighResUrl: url,
+            sourceUrl: url,
+          };
+        })
+      : (() => {
+          const url = Toolkit.resolveMedia(this.#client, imageUrl, "image", {
+            resolveUrl,
+          });
+          return [
+            {
+              imagePreviewUrl: url,
+              imageHighResUrl: url,
+              sourceUrl: url,
+            },
+          ];
+        })();
+
+    this._submessages.push({
+      messageType: 1,
+      gridImageMetadata: {
+        gridImageUrl: {
+          imagePreviewUrl: list[0]?.imagePreviewUrl,
+        },
+        imageUrls: list,
+      },
+    });
+
+    list.forEach(({ imagePreviewUrl }) => {
+      this._sections.push(
+        AIRich.newLayout("Single", {
+          media: {
+            url: imagePreviewUrl,
+            mime_type: "image/png",
+          },
+          imagine_type: "IMAGE",
+          status: { status: "READY" },
+          __typename: "GenAIImaginePrimitive",
+        }),
+      );
+    });
+
+    return this;
+  }
+
+  addVideo(videoUrl, { autoFill = true } = {}) {
+    const isObjectVideo = (v) => v && typeof v === "object" && v.url;
+
+    const isValidPrimitive =
+      typeof videoUrl === "string" ||
+      Buffer.isBuffer(videoUrl) ||
+      isObjectVideo(videoUrl) ||
+      (Array.isArray(videoUrl) &&
+        videoUrl.every(
+          (v) =>
+            typeof v === "string" || Buffer.isBuffer(v) || isObjectVideo(v),
+        ));
+
+    if (!isValidPrimitive) {
+      throw new TypeError("videoUrl must be string | buffer | object | array");
+    }
+
+    // No auto-inserted spacing
+
+    const items = Array.isArray(videoUrl) ? videoUrl : [videoUrl];
+
+    this._submessages.push({
+      messageType: 2,
+      messageText: "[ CANNOT_LOAD_VIDEO ]",
+    });
+
+    items.forEach((item) => {
+      const isObject = isObjectVideo(item);
+
+      const url = isObject
+        ? Toolkit.resolveMedia(this.#client, item.url ?? "", "video")
+        : Toolkit.resolveMedia(this.#client, item, "video");
+
+      const bufferPromise = autoFill
+        ? Promise.resolve(url).then((u) => Toolkit.fetchBuffer(u))
+        : null;
+
+      const file_length =
+        isObject && item.file_length != null
+          ? item.file_length
+          : autoFill
+            ? bufferPromise.then((b) => b?.length ?? 0)
+            : 0;
+
+      const duration =
+        isObject && item.duration != null
+          ? item.duration
+          : autoFill
+            ? bufferPromise.then((b) =>
+                Toolkit.getMp4Duration(b, {
+                  silent: true,
+                }),
+              )
+            : 0;
+
+      const thumbnail =
+        isObject && item.thumbnail
+          ? Toolkit.resolveMedia(this.#client, item.thumbnail, "image", {
+              result: "base64",
+              resize: true,
+              width: 300,
+              height: 300,
+            })
+          : autoFill
+            ? bufferPromise
+              ? bufferPromise.then((b) =>
+                  Toolkit.getMp4Preview(b, {
+                    time: 0,
+                    result: "base64",
+                  }),
+                )
+              : null
+            : null;
+
+      this._sections.push(
+        AIRich.newLayout("Single", {
+          media: {
+            url,
+            mime_type: isObject ? (item.mime_type ?? "video/mp4") : "video/mp4",
+            file_length,
+            duration,
+          },
+          imagine_type: "ANIMATE",
+          status: { status: "READY" },
+          thumbnail: {
+            raw_media: thumbnail,
+          },
+          __typename: "GenAIImaginePrimitive",
+        }),
+      );
+    });
+
+    return this;
+  }
+
+  addProduct(data = {}) {
+    if (
+      !(
+        (data && typeof data === "object" && !Array.isArray(data)) ||
+        (Array.isArray(data) &&
+          data.every(
+            (item) => item && typeof item === "object" && !Array.isArray(item),
+          ))
+      )
+    ) {
+      throw new TypeError(
+        "Product items must be an object or an array of objects",
+      );
+    }
+
+    this._submessages.push({
+      messageType: 2,
+      messageText: "[ CANNOT_LOAD_PRODUCT ]",
+    });
+
+    const items = Array.isArray(data) ? data : [data];
+
+    const product = items.map((item) => ({
+      title: item.title,
+      brand: item.brand,
+      price: item.price,
+      sale_price: item.sale_price,
+      product_url: item.product_url ?? item.url,
+      image: {
+        url: Toolkit.resolveMedia(
+          this.#client,
+          item.image_url ?? item.image,
+          "image",
+        ),
+      },
+      additional_images: [
+        {
+          url: Toolkit.resolveMedia(
+            this.#client,
+            item.icon_url ?? item.icon,
+            "image",
+          ),
+        },
+      ],
+      __typename: "GenAIProductItemCardPrimitive",
+    }));
+
+    // Add spacing before product if there is a previous section
+    if (this._sections.length > 0) {
+      this._sections.push(
+        AIRich.newLayout("Single", {
+          text: " ",
+          __typename: "GenAIMarkdownTextUXPrimitive",
+        }),
+      );
+    }
+
+    this._sections.push(
+      AIRich.newLayout(
+        Array.isArray(data) ? "HScroll" : "Single",
+        Array.isArray(data) ? product : product[0],
+      ),
+    );
+
+    return this;
+  }
+
+  addPost(data = {}) {
+    if (
+      !(
+        (data && typeof data === "object" && !Array.isArray(data)) ||
+        (Array.isArray(data) &&
+          data.every(
+            (item) => item && typeof item === "object" && !Array.isArray(item),
+          ))
+      )
+    ) {
+      throw new TypeError(
+        "Post items must be an object or an array of objects",
+      );
+    }
+
+    const posts = Array.isArray(data) ? data : [data];
+
+    this._submessages.push({
+      messageType: 2,
+      messageText: "[ CANNOT_LOAD_POST ]",
+    });
+
+    const primitives = posts.map((p) => ({
+      title: p.title ?? "",
+      subtitle: p.subtitle ?? "",
+      username: p.username ?? "",
+      profile_picture_url: Toolkit.resolveMedia(
+        this.#client,
+        p.profile_picture_url ?? p.profile_url ?? p.profile ?? "",
+        "image",
+      ),
+      is_verified: !!(p.is_verified || p.verified),
+      thumbnail_url: Toolkit.resolveMedia(
+        this.#client,
+        p.thumbnail_url ?? p.thumbnail ?? "",
+        "image",
+      ),
+      post_caption: p.post_caption ?? p.caption ?? "",
+      likes_count: p.likes_count ?? p.like ?? 0,
+      comments_count: p.comments_count ?? p.comment ?? 0,
+      shares_count: p.shares_count ?? p.share ?? 0,
+      post_url: p.post_url ?? p.url ?? "",
+      post_deeplink: p.post_deeplink ?? p.deeplink ?? "",
+      source_app: p.source_app || p.source || "INSTAGRAM",
+      footer_label: p.footer_label ?? p.footer ?? "",
+      footer_icon: Toolkit.resolveMedia(
+        this.#client,
+        p.footer_icon ?? p.icon ?? "",
+        "image",
+      ),
+      is_carousel: posts.length > 1,
+      orientation: p.orientation ?? "LANDSCAPE",
+      post_type: p.post_type ?? "VIDEO",
+      __typename: "GenAIPostPrimitive",
+    }));
+
+    this._sections.push(AIRich.newLayout("HScroll", primitives));
+
+    return this;
+  }
+
+  addTip(text) {
+    this._submessages.push({
+      messageType: 2,
+      messageText: text,
+    });
+
+    this._sections.push(
+      AIRich.newLayout("Single", {
+        text,
+        __typename: "GenAIMetadataTextPrimitive",
+      }),
+    );
+
+    return this;
+  }
+
+  addSuggest(suggestion, { scroll = true, layout } = {}) {
+    if (
+      !(
+        typeof suggestion === "string" ||
+        (Array.isArray(suggestion) &&
+          suggestion.every((v) => typeof v === "string"))
+      )
+    ) {
+      throw new TypeError("Suggestion must be a string or array of strings");
+    }
+
+    const suggest = Array.isArray(suggestion)
+      ? suggestion.map((text) => ({
+          prompt_text: text,
+          prompt_type: "SUGGESTED_PROMPT",
+          __typename: "GenAIFollowUpSuggestionPillPrimitive",
+        }))
+      : [
+          {
+            prompt_text: suggestion,
+            prompt_type: "SUGGESTED_PROMPT",
+            __typename: "GenAIFollowUpSuggestionPillPrimitive",
+          },
+        ];
+
+    const type =
+      layout ??
+      (suggest.length === 1 ? "Single" : scroll ? "HScroll" : "ActionRow");
+
+    this._sections.push(
+      AIRich.newLayout(type, type === "Single" ? suggest[0] : suggest, {
+        __typename: "GenAIUnifiedResponseSection",
+      }),
+    );
+
+    return this;
+  }
+
+  async build({
+    forwarded = true,
+    notification = false,
+    includesUnifiedResponse = true,
+    includesSubmessages = true,
+    quoted,
+    quotedParticipant,
+    ...options
+  } = {}) {
+    const forward = forwarded
+      ? {
+          forwardingScore: 1,
+          isForwarded: true,
+          forwardedAiBotMessageInfo: { botJid: "0@bot" },
+          forwardOrigin: 4,
+        }
+      : {};
+
+    const notif = notification
+      ? {
+          sessionTransparencyMetadata: {
+            disclaimerText: "~ Ahmad tumbuh kembang",
+            hcaId: `hca_${Date.now()}`,
+            sessionTransparencyType: 1,
+          },
+        }
+      : {};
+
+    const qObj = quoted
+      ? {
+          stanzaId: quoted?.key?.id || quoted?.id,
+          participant:
+            quotedParticipant ||
+            quoted?.key?.participant ||
+            quoted?.key?.remoteJid,
+          quotedType: 0,
+          quotedMessage:
+            typeof quoted === "object" && quoted !== null
+              ? (quoted.message ?? quoted)
+              : undefined,
+        }
+      : {};
+
+    const sections = this._footer
+      ? [
+          ...(await waitAllPromises(this._sections)),
+          AIRich.newLayout("Single", {
+            text: this._footer,
+            __typename: "GenAIMetadataTextPrimitive",
+          }),
+        ]
+      : [...(await waitAllPromises(this._sections))];
+
+    const richResponseSources = await waitAllPromises(
+      this._richResponseSources,
+    );
+
+    return {
+      messageContextInfo: {
+        deviceListMetadata: {},
+        deviceListMetadataVersion: 2,
+        botMetadata: {
+          messageDisclaimerText: this._title,
+          richResponseSourcesMetadata: {
+            sources: richResponseSources,
+          },
+          ...notif,
+        },
+      },
+      ...this._extraPayload,
+      botForwardedMessage: {
+        message: {
+          richResponseMessage: {
+            messageType: 1,
+            submessages: includesSubmessages
+              ? await waitAllPromises(this._submessages)
+              : [],
+            unifiedResponse: {
+              data: includesUnifiedResponse
+                ? Buffer.from(
+                    JSON.stringify({
+                      response_id: crypto.randomUUID(),
+                      sections,
+                    }),
+                  ).toString("base64")
+                : "",
+            },
+            contextInfo: {
+              ...forward,
+              ...qObj,
+              ...this._contextInfo,
+            },
+          },
+        },
+      },
+    };
+  }
+
+  async send(
+    jid,
+    {
+      forwarded,
+      notification,
+      includesUnifiedResponse,
+      includesSubmessages,
+      ...options
+    } = {},
+  ) {
+    const msg = await this.build({
+      forwarded,
+      notification,
+      includesUnifiedResponse,
+      includesSubmessages,
+      ...options,
+    });
+
+    return await this.#client.relayMessage(jid, msg, { ...options });
+  }
+
+  async run(jid, sock, options = {}) {
+    return this.send(jid, options);
+  }
+
+  static tokenizer(code, lang = "javascript") {
+    const keywordsMap = {
+      javascript: new Set([
+        "break",
+        "case",
+        "catch",
+        "continue",
+        "debugger",
+        "delete",
+        "do",
+        "else",
+        "finally",
+        "for",
+        "function",
+        "if",
+        "in",
+        "instanceof",
+        "new",
+        "return",
+        "switch",
+        "this",
+        "throw",
+        "try",
+        "typeof",
+        "var",
+        "void",
+        "while",
+        "with",
+        "true",
+        "false",
+        "null",
+        "undefined",
+        "class",
+        "const",
+        "let",
+        "super",
+        "extends",
+        "export",
+        "import",
+        "yield",
+        "static",
+        "constructor",
+        "async",
+        "await",
+        "get",
+        "set",
+      ]),
+
+      typescript: new Set([
+        "abstract",
+        "any",
+        "as",
+        "asserts",
+        "bigint",
+        "boolean",
+        "declare",
+        "enum",
+        "implements",
+        "infer",
+        "interface",
+        "is",
+        "keyof",
+        "module",
+        "namespace",
+        "never",
+        "readonly",
+        "require",
+        "number",
+        "object",
+        "override",
+        "private",
+        "protected",
+        "public",
+        "satisfies",
+        "string",
+        "symbol",
+        "type",
+        "unknown",
+        "using",
+        "from",
+        "break",
+        "case",
+        "catch",
+        "continue",
+        "do",
+        "else",
+        "finally",
+        "for",
+        "function",
+        "if",
+        "new",
+        "return",
+        "switch",
+        "this",
+        "throw",
+        "try",
+        "var",
+        "void",
+        "while",
+        "class",
+        "const",
+        "let",
+        "extends",
+        "import",
+        "export",
+        "async",
+        "await",
+      ]),
+
+      python: new Set([
+        "False",
+        "None",
+        "True",
+        "and",
+        "as",
+        "assert",
+        "async",
+        "await",
+        "break",
+        "class",
+        "continue",
+        "def",
+        "del",
+        "elif",
+        "else",
+        "except",
+        "finally",
+        "for",
+        "from",
+        "global",
+        "if",
+        "import",
+        "in",
+        "is",
+        "lambda",
+        "nonlocal",
+        "not",
+        "or",
+        "pass",
+        "raise",
+        "return",
+        "try",
+        "while",
+        "with",
+        "yield",
+      ]),
+
+      java: new Set([
+        "abstract",
+        "assert",
+        "boolean",
+        "break",
+        "byte",
+        "case",
+        "catch",
+        "char",
+        "class",
+        "const",
+        "continue",
+        "default",
+        "do",
+        "double",
+        "else",
+        "enum",
+        "extends",
+        "final",
+        "finally",
+        "float",
+        "for",
+        "goto",
+        "if",
+        "implements",
+        "import",
+        "instanceof",
+        "int",
+        "interface",
+        "long",
+        "native",
+        "new",
+        "package",
+        "private",
+        "protected",
+        "public",
+        "return",
+        "short",
+        "static",
+        "strictfp",
+        "super",
+        "switch",
+        "synchronized",
+        "this",
+        "throw",
+        "throws",
+        "transient",
+        "try",
+        "void",
+        "volatile",
+        "while",
+      ]),
+
+      golang: new Set([
+        "break",
+        "case",
+        "chan",
+        "const",
+        "continue",
+        "default",
+        "defer",
+        "else",
+        "fallthrough",
+        "for",
+        "func",
+        "go",
+        "goto",
+        "if",
+        "import",
+        "interface",
+        "map",
+        "package",
+        "range",
+        "return",
+        "select",
+        "struct",
+        "switch",
+        "type",
+        "var",
+      ]),
+
+      c: new Set([
+        "auto",
+        "break",
+        "case",
+        "char",
+        "const",
+        "continue",
+        "default",
+        "do",
+        "double",
+        "else",
+        "enum",
+        "extern",
+        "float",
+        "for",
+        "goto",
+        "if",
+        "int",
+        "long",
+        "register",
+        "return",
+        "short",
+        "signed",
+        "sizeof",
+        "static",
+        "struct",
+        "switch",
+        "typedef",
+        "union",
+        "unsigned",
+        "void",
+        "volatile",
+        "while",
+      ]),
+
+      cpp: new Set([
+        "alignas",
+        "alignof",
+        "and",
+        "auto",
+        "bool",
+        "break",
+        "case",
+        "catch",
+        "class",
+        "const",
+        "constexpr",
+        "continue",
+        "delete",
+        "do",
+        "double",
+        "else",
+        "enum",
+        "explicit",
+        "export",
+        "extern",
+        "false",
+        "float",
+        "for",
+        "friend",
+        "if",
+        "inline",
+        "int",
+        "long",
+        "mutable",
+        "namespace",
+        "new",
+        "noexcept",
+        "nullptr",
+        "operator",
+        "private",
+        "protected",
+        "public",
+        "return",
+        "short",
+        "signed",
+        "sizeof",
+        "static",
+        "struct",
+        "switch",
+        "template",
+        "this",
+        "throw",
+        "true",
+        "try",
+        "typedef",
+        "typename",
+        "union",
+        "unsigned",
+        "using",
+        "virtual",
+        "void",
+        "while",
+      ]),
+
+      php: new Set([
+        "abstract",
+        "and",
+        "array",
+        "as",
+        "break",
+        "callable",
+        "case",
+        "catch",
+        "class",
+        "clone",
+        "const",
+        "continue",
+        "declare",
+        "default",
+        "do",
+        "echo",
+        "else",
+        "elseif",
+        "empty",
+        "enddeclare",
+        "endfor",
+        "endforeach",
+        "endif",
+        "endswitch",
+        "endwhile",
+        "extends",
+        "final",
+        "finally",
+        "fn",
+        "for",
+        "foreach",
+        "function",
+        "global",
+        "goto",
+        "if",
+        "implements",
+        "include",
+        "include_once",
+        "instanceof",
+        "interface",
+        "match",
+        "namespace",
+        "new",
+        "null",
+        "or",
+        "private",
+        "protected",
+        "public",
+        "require",
+        "require_once",
+        "return",
+        "static",
+        "switch",
+        "throw",
+        "trait",
+        "try",
+        "use",
+        "var",
+        "while",
+        "yield",
+      ]),
+
+      rust: new Set([
+        "as",
+        "break",
+        "const",
+        "continue",
+        "crate",
+        "else",
+        "enum",
+        "extern",
+        "false",
+        "fn",
+        "for",
+        "if",
+        "impl",
+        "in",
+        "let",
+        "loop",
+        "match",
+        "mod",
+        "move",
+        "mut",
+        "pub",
+        "ref",
+        "return",
+        "self",
+        "Self",
+        "static",
+        "struct",
+        "super",
+        "trait",
+        "true",
+        "type",
+        "unsafe",
+        "use",
+        "where",
+        "while",
+      ]),
+
+      html: new Set([
+        "html",
+        "head",
+        "body",
+        "div",
+        "span",
+        "p",
+        "a",
+        "img",
+        "video",
+        "audio",
+        "script",
+        "style",
+        "link",
+        "meta",
+        "form",
+        "input",
+        "button",
+        "table",
+        "tr",
+        "td",
+        "th",
+        "ul",
+        "ol",
+        "li",
+        "section",
+        "article",
+        "header",
+        "footer",
+        "nav",
+        "main",
+      ]),
+
+      bash: new Set([
+        "if",
+        "then",
+        "else",
+        "elif",
+        "fi",
+        "for",
+        "while",
+        "do",
+        "done",
+        "case",
+        "esac",
+        "function",
+        "in",
+        "select",
+        "until",
+        "break",
+        "continue",
+        "return",
+        "export",
+        "readonly",
+        "local",
+        "declare",
+      ]),
+
+      markdown: new Set(["#", "##", "###", "####", "#####", "######"]),
+    };
+
+    if (!lang || lang === "txt" || lang === "text" || lang === "plaintext") {
+      return {
+        codeBlock: [
+          {
+            codeContent: code,
+            highlightType: 0,
+          },
+        ],
+        unified_codeBlock: [
+          {
+            content: code,
+            type: "DEFAULT",
+          },
+        ],
+      };
+    }
+
+    const TYPE_MAP = {
+      0: "DEFAULT",
+      1: "KEYWORD",
+      2: "METHOD",
+      3: "STR",
+      4: "NUMBER",
+      5: "COMMENT",
+    };
+
+    const keywords = keywordsMap[lang.toLowerCase()] || new Set();
+    const tokens = [];
+
+    let i = 0;
+
+    const push = (content, type) => {
+      if (!content) return;
+      const last = tokens[tokens.length - 1];
+      if (last && last.highlightType === type) {
+        last.codeContent += content;
+      } else {
+        tokens.push({
+          codeContent: content,
+          highlightType: type,
+        });
+      }
+    };
+
+    const isIdentifier = (char) => {
+      switch (lang.toLowerCase()) {
+        case "css":
+          return /[a-zA-Z0-9_$-]/.test(char);
+        case "html":
+          return /[a-zA-Z0-9_$:-]/.test(char);
+        default:
+          return /[a-zA-Z0-9_$]/.test(char);
+      }
+    };
+
+    while (i < code.length) {
+      const c = code[i];
+
+      if (/\s/.test(c)) {
+        let s = i;
+        while (i < code.length && /\s/.test(code[i])) {
+          i++;
+        }
+        push(code.slice(s, i), 0);
+        continue;
+      }
+
+      if (
+        (c === "/" && code[i + 1] === "/") ||
+        (c === "#" && ["python", "bash"].includes(lang))
+      ) {
+        let s = i;
+        while (i < code.length && code[i] !== "\n") {
+          i++;
+        }
+        push(code.slice(s, i), 5);
+        continue;
+      }
+
+      if (c === '"' || c === "'" || c === "`") {
+        let s = i;
+        const q = c;
+        i++;
+        while (i < code.length) {
+          if (code[i] === "\\" && i + 1 < code.length) {
+            i += 2;
+          } else if (code[i] === q) {
+            i++;
+            break;
+          } else {
+            i++;
+          }
+        }
+        push(code.slice(s, i), 3);
+        continue;
+      }
+
+      if (/[0-9]/.test(c)) {
+        let s = i;
+        while (i < code.length && /[0-9._]/.test(code[i])) {
+          i++;
+        }
+        push(code.slice(s, i), 4);
+        continue;
+      }
+
+      if (/[a-zA-Z_$]/.test(c)) {
+        let s = i;
+        while (i < code.length && isIdentifier(code[i])) {
+          i++;
+        }
+        const word = code.slice(s, i);
+
+        let type = 0;
+        if (keywords.has(word)) {
+          type = 1;
+        } else if (lang === "css") {
+          let j = i;
+          while (j < code.length && /\s/.test(code[j])) {
+            j++;
+          }
+          if (code[j] === ":") {
+            type = 1;
+          }
+        } else if (lang === "html") {
+          let p = s - 1;
+          while (p >= 0 && /\s/.test(code[p])) {
+            p--;
+          }
+          if (code[p] === "<" || (code[p] === "/" && code[p - 1] === "<")) {
+            type = 1;
+          }
+        }
+
+        if (type === 0) {
+          let j = i;
+          while (j < code.length && /\s/.test(code[j])) {
+            j++;
+          }
+          if (code[j] === "(") {
+            type = 2;
+          }
+        }
+
+        push(word, type);
+        continue;
+      }
+
+      push(c, 0);
+      i++;
+    }
+
+    return {
+      codeBlock: tokens,
+      unified_codeBlock: tokens.map((t) => ({
+        content: t.codeContent,
+        type: TYPE_MAP[t.highlightType],
+      })),
+    };
+  }
+
+  static toTableMetadata(
+    arr,
+    { hyperlink = true, citation = true, latex = true } = {},
+  ) {
+    if (
+      !Array.isArray(arr) ||
+      !arr.every(
+        (row) =>
+          Array.isArray(row) && row.every((cell) => typeof cell === "string"),
+      )
+    ) {
+      throw new TypeError("Table must be a nested array of strings");
+    }
+
+    const [header, ...rows] = arr;
+
+    const maxLen = Math.max(header.length, ...rows.map((r) => r.length));
+
+    const normalize = (r) => [...r, ...Array(maxLen - r.length).fill("")];
+
+    const unified_rows = [
+      {
+        is_header: true,
+        cells: normalize(header),
+      },
+      ...rows.map((r) => ({
+        is_header: false,
+        cells: normalize(r),
+      })),
+    ].map((row) => {
+      const markdown_cells = row.cells.map((cell) => {
+        const extracted = extractIE(cell, { hyperlink, citation, latex });
+
+        return {
+          text: extracted.text,
+          ...(extracted.inline_entities.length
+            ? { inline_entities: extracted.inline_entities }
+            : {}),
+        };
+      });
+
+      return {
+        ...row,
+        ...(markdown_cells.some((c) => c.inline_entities?.length)
+          ? { markdown_cells }
+          : {}),
+      };
+    });
+
+    const rowsMeta = unified_rows.map((r) => ({
+      items: r.cells,
+      ...(r.is_header ? { isHeading: true } : {}),
+    }));
+
+    return {
+      title: "",
+      rows: rowsMeta,
+      unified_rows,
+    };
+  }
+}
+
+export { VERSION, Button, ButtonV2, Carousel, AIRich, Toolkit, sendHtmlView };

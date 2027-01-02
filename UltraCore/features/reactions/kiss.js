@@ -1,1 +1,69 @@
-const a0_0x2eafdf=a0_0x1a94;(function(_0x5d4506,_0x1527ef){const _0x6ef1b6=a0_0x1a94,_0x3b8946=_0x5d4506();while(!![]){try{const _0x44e15b=-parseInt(_0x6ef1b6(0x133))/0x1+-parseInt(_0x6ef1b6(0x139))/0x2*(parseInt(_0x6ef1b6(0x137))/0x3)+-parseInt(_0x6ef1b6(0x14b))/0x4+parseInt(_0x6ef1b6(0x14d))/0x5*(parseInt(_0x6ef1b6(0x136))/0x6)+parseInt(_0x6ef1b6(0x12c))/0x7*(-parseInt(_0x6ef1b6(0x138))/0x8)+-parseInt(_0x6ef1b6(0x132))/0x9*(-parseInt(_0x6ef1b6(0x13d))/0xa)+parseInt(_0x6ef1b6(0x14c))/0xb;if(_0x44e15b===_0x1527ef)break;else _0x3b8946['push'](_0x3b8946['shift']());}catch(_0x1e1caa){_0x3b8946['push'](_0x3b8946['shift']());}}}(a0_0xf57f,0x8acf3));import{getBuffer}from'../../libraries/botFunctions.js';import a0_0x3bb6b6 from'./links.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const getTarget=_0x429da8=>{const _0x523b5b=a0_0x1a94,_0x3131cc=_0x429da8[_0x523b5b(0x141)]&&_0x429da8[_0x523b5b(0x141)][0x0]||_0x429da8[_0x523b5b(0x134)]&&_0x429da8[_0x523b5b(0x134)][_0x523b5b(0x13e)]||null;if(!_0x3131cc)return null;if(!_0x3131cc['includes']('@s.whatsapp.net')&&!_0x3131cc['includes'](_0x523b5b(0x14a)))return null;return _0x3131cc;};function resolveDisplayJid(_0x243b81){const _0x1380bc=a0_0x1a94;if(!_0x243b81)return _0x243b81;if(!_0x243b81['endsWith']('@lid'))return _0x243b81;if(globalThis['resolvePhoneFromLid']){const _0x505b58=globalThis['resolvePhoneFromLid'](_0x243b81);if(_0x505b58)return _0x505b58+_0x1380bc(0x146);}if(globalThis['lidPhoneCache']){const _0x4cd320=_0x243b81[_0x1380bc(0x140)]('@')[0x0]['split'](':')[0x0],_0x404c67=globalThis['lidPhoneCache'][_0x1380bc(0x12d)](_0x4cd320);if(_0x404c67)return _0x404c67+_0x1380bc(0x146);}return _0x243b81;}export default{'name':a0_0x2eafdf(0x13b),'aliases':['smooch',a0_0x2eafdf(0x12a)],'description':a0_0x2eafdf(0x135),'run':async _0x261cc2=>{const _0x33637f=a0_0x2eafdf,{client:_0x1dcf01,m:_0x2e4bd9}=_0x261cc2;await _0x1dcf01['sendMessage'](_0x2e4bd9[_0x33637f(0x13c)],{'react':{'text':'⌛','key':_0x2e4bd9[_0x33637f(0x13f)]}}),await _0x1dcf01[_0x33637f(0x131)](_0x2e4bd9['chat'],{'react':{'text':'💋','key':_0x2e4bd9[_0x33637f(0x13f)]}});try{const _0x4e2926=getTarget(_0x2e4bd9);await _0x1dcf01[_0x33637f(0x131)](_0x2e4bd9[_0x33637f(0x13c)],{'react':{'text':'⌛','key':_0x2e4bd9['reactKey']}});if(!_0x4e2926)return await _0x1dcf01['sendMessage'](_0x2e4bd9[_0x33637f(0x13c)],{'react':{'text':'❌','key':_0x2e4bd9[_0x33637f(0x13f)]}})[_0x33637f(0x145)](()=>{}),sendInteractive(_0x1dcf01,_0x2e4bd9,_0x33637f(0x142));const _0x47376e=resolveDisplayJid(_0x4e2926),_0x2a5626=_0x47376e['split']('@')[0x0],_0xad1613=resolveDisplayJid(_0x2e4bd9[_0x33637f(0x13e)])[_0x33637f(0x140)]('@')[0x0];if(a0_0x3bb6b6[_0x33637f(0x13b)])try{const _0x2634d3=await getBuffer(a0_0x3bb6b6['kiss']);await _0x1dcf01[_0x33637f(0x131)](_0x2e4bd9[_0x33637f(0x13c)],{'sticker':_0x2634d3}),await _0x1dcf01[_0x33637f(0x131)](_0x2e4bd9['chat'],{'text':'@'+_0xad1613+_0x33637f(0x13a)+_0x2a5626+_0x33637f(0x130),'mentions':[_0x2e4bd9['sender'],_0x47376e]});return;}catch{}const _0x260a16=['@'+_0xad1613+'\x20kissed\x20@'+_0x2a5626+_0x33637f(0x12e),'@'+_0xad1613+_0x33637f(0x12b)+_0x2a5626+'.\x20Bold\x20move.\x20😘','@'+_0xad1613+_0x33637f(0x13a)+_0x2a5626+_0x33637f(0x143)];await _0x1dcf01[_0x33637f(0x131)](_0x2e4bd9[_0x33637f(0x13c)],{'text':_0x33637f(0x12f)+_0x260a16[Math[_0x33637f(0x147)](Math[_0x33637f(0x149)]()*_0x260a16[_0x33637f(0x148)])]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','mentions':[_0x2e4bd9[_0x33637f(0x13e)],_0x47376e]});}catch{await sendInteractive(_0x1dcf01,_0x2e4bd9,_0x33637f(0x144));}}};function a0_0x1a94(_0x3073ac,_0x1105c2){_0x3073ac=_0x3073ac-0x12a;const _0xf57f84=a0_0xf57f();let _0x1a9450=_0xf57f84[_0x3073ac];return _0x1a9450;}function a0_0xf57f(){const _0x409944=['24jHAOKy','8SDSsVz','13976ayqjOL','\x20kissed\x20@','kiss','chat','2410kfKQXY','sender','reactKey','split','mentionedJid','╭─❏\x20「\x20KISS\x20」\x0a│\x20Tag\x20or\x20quote\x20someone\x20to\x20kiss.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','.\x20The\x20group\x20just\x20got\x20awkward.\x20💋','╭─❏\x20「\x20KISS\x20」\x0a│\x20Kiss\x20failed.\x20Try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','@s.whatsapp.net','floor','length','random','@lid','1382484VBJYgZ','25796584roIqQg','5MazMcf','peck','\x20planted\x20one\x20right\x20on\x20@','4770038tSqUmO','get','\x20and\x20nobody\x20asked.\x20💋','╭─❏\x20「\x20KISS\x20」\x0a│\x20','\x20💋','sendMessage','117vJPssJ','1008709KCwLVX','quoted','Kiss\x20a\x20tagged\x20or\x20quoted\x20user','1871724SrlDCb'];a0_0xf57f=function(){return _0x409944;};return a0_0xf57f();}
+import { getBuffer } from '../../libraries/botFunctions.js';
+import links from './links.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const getTarget = (m) => {
+    const jid = (m.mentionedJid && m.mentionedJid[0]) || (m.quoted && m.quoted.sender) || null;
+    if (!jid) return null;
+    if (!jid.includes('@s.whatsapp.net') && !jid.includes('@lid')) return null;
+    return jid;
+};
+
+function resolveDisplayJid(jid) {
+    if (!jid) return jid;
+    if (!jid.endsWith('@lid')) return jid;
+    if (globalThis.resolvePhoneFromLid) {
+        const phone = globalThis.resolvePhoneFromLid(jid);
+        if (phone) return phone + '@s.whatsapp.net';
+    }
+    if (globalThis.lidPhoneCache) {
+        const lid = jid.split('@')[0].split(':')[0];
+        const phone = globalThis.lidPhoneCache.get(lid);
+        if (phone) return phone + '@s.whatsapp.net';
+    }
+    return jid;
+}
+
+export default {
+    name: 'kiss',
+    aliases: ['smooch', 'peck'],
+    description: 'Kiss a tagged or quoted user',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '💋', key: m.reactKey } });
+        try {
+            const target = getTarget(m);
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            if (!target) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 KISS 」
+│ Tag or quote someone to kiss.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            const resolvedTarget = resolveDisplayJid(target);
+            const tNum = resolvedTarget.split('@')[0];
+            const sNum = resolveDisplayJid(m.sender).split('@')[0];
+            if (links.kiss) {
+                try {
+                    const buf = await getBuffer(links.kiss);
+                    await client.sendMessage(m.chat, { sticker: buf });
+                    await client.sendMessage(m.chat, { text: `@${sNum} kissed @${tNum} 💋`, mentions: [m.sender, resolvedTarget] });
+                    return;
+                } catch {}
+            }
+            const lines = [
+                `@${sNum} kissed @${tNum} and nobody asked. 💋`,
+                `@${sNum} planted one right on @${tNum}. Bold move. 😘`,
+                `@${sNum} kissed @${tNum}. The group just got awkward. 💋`,
+            ];
+            await client.sendMessage(m.chat, {
+                text: `╭─❏ 「 KISS 」
+│ ${lines[Math.floor(Math.random() * lines.length)]}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                mentions: [m.sender, resolvedTarget]
+            });
+        } catch {
+            await sendInteractive(client, m, `╭─❏ 「 KISS 」
+│ Kiss failed. Try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

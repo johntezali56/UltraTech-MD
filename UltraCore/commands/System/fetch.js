@@ -1,1 +1,9 @@
-const a0_0x1ab2fd=a0_0x3d5f;(function(_0x501a36,_0x50dc88){const _0x2d1c66=a0_0x3d5f,_0x16715a=_0x501a36();while(!![]){try{const _0x36e78d=-parseInt(_0x2d1c66(0x7b))/0x1+parseInt(_0x2d1c66(0x77))/0x2*(-parseInt(_0x2d1c66(0x7e))/0x3)+-parseInt(_0x2d1c66(0x7a))/0x4*(parseInt(_0x2d1c66(0x82))/0x5)+-parseInt(_0x2d1c66(0x83))/0x6*(-parseInt(_0x2d1c66(0x7f))/0x7)+-parseInt(_0x2d1c66(0x7d))/0x8*(-parseInt(_0x2d1c66(0x78))/0x9)+parseInt(_0x2d1c66(0x74))/0xa*(-parseInt(_0x2d1c66(0x79))/0xb)+parseInt(_0x2d1c66(0x7c))/0xc;if(_0x36e78d===_0x50dc88)break;else _0x16715a['push'](_0x16715a['shift']());}catch(_0x54cdcc){_0x16715a['push'](_0x16715a['shift']());}}}(a0_0x1197,0x8c8b4));import*as a0_0x390e65 from'../../features/general/fetch.js';function a0_0x1197(){const _0x37051e=['6865579QCpvHz','object','isArray','150WnvuGv','6UdEgns','19510swrQkk','default','General\x20Menu','48984HiYxFg','5193jCYCLY','3883kEEbyY','41892GWRNmP','873382eJxupo','14583660vEjoqX','9320WnSarf','51YalmcW'];a0_0x1197=function(){return _0x37051e;};return a0_0x1197();}function a0_0x3d5f(_0x53d694,_0x32bb8d){_0x53d694=_0x53d694-0x74;const _0x1197db=a0_0x1197();let _0x3d5f88=_0x1197db[_0x53d694];return _0x3d5f88;}const sourcePlugin=a0_0x390e65[a0_0x1ab2fd(0x75)]??a0_0x390e65,legacyCategory=a0_0x1ab2fd(0x76),wrappedPlugin=Array[a0_0x1ab2fd(0x81)](sourcePlugin)?sourcePlugin['map'](_0x3f9aeb=>_0x3f9aeb&&typeof _0x3f9aeb===a0_0x1ab2fd(0x80)?{..._0x3f9aeb,'__legacyCategory':legacyCategory}:_0x3f9aeb):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/general/fetch.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "General Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

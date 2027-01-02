@@ -1,1 +1,51 @@
-const a0_0x30389a=a0_0x1997;(function(_0x4e0fb8,_0x3944a6){const _0x38d721=a0_0x1997,_0x13066a=_0x4e0fb8();while(!![]){try{const _0x2f40bf=parseInt(_0x38d721(0xd9))/0x1*(parseInt(_0x38d721(0xde))/0x2)+parseInt(_0x38d721(0xda))/0x3+-parseInt(_0x38d721(0xd2))/0x4*(-parseInt(_0x38d721(0xe8))/0x5)+-parseInt(_0x38d721(0xd5))/0x6*(parseInt(_0x38d721(0xe4))/0x7)+-parseInt(_0x38d721(0xcf))/0x8+parseInt(_0x38d721(0xe2))/0x9*(parseInt(_0x38d721(0xd0))/0xa)+-parseInt(_0x38d721(0xe9))/0xb*(parseInt(_0x38d721(0xce))/0xc);if(_0x2f40bf===_0x3944a6)break;else _0x13066a['push'](_0x13066a['shift']());}catch(_0x15c18f){_0x13066a['push'](_0x13066a['shift']());}}}(a0_0x5533,0x722e7));import{sendInteractive}from'../../libraries/sendInteractive.js';function fmt(_0x119665,_0x4964d8){const _0xb8c509=a0_0x1997;return(_0x119665/0x400/0x400)[_0xb8c509(0xdb)](0x1)+'\x20MB'+(_0x4964d8?'\x20'+_0x4964d8:'');}function a0_0x5533(){const _0x154985=['platform','uptime','memory','round','│\x20📊\x20Heap\x20Total:\x20','\x20MB\x0a','heapTotal','1284CHZBIx','849784DUAqHM','21050uDzoXz','ram','4WmTeUe','│\x20🔌\x20External:\x20\x20\x20','memoryUsage','156KaFHLx','floor','mem','botstats','578905dfbHal','1168482SZzUMD','toFixed','memorystats','│\x20[','2mPMYdM','botmemory','rss','version','117TVrLNq','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','95067aySelq','memstats','╰───────────────\x0a','repeat','4341790wLjejw','96338DcFnaA','heapUsed','╭─❏\x20「\x20BOT\x20MEMORY\x20」\x0a'];a0_0x5533=function(){return _0x154985;};return a0_0x5533();}function a0_0x1997(_0x4d1bae,_0x563951){_0x4d1bae=_0x4d1bae-0xcb;const _0x5533e1=a0_0x5533();let _0x199731=_0x5533e1[_0x4d1bae];return _0x199731;}function bar(_0x164725,_0x3236ed,_0x4acc4f=0x14){const _0x4eabe0=a0_0x1997,_0x3fefb6=Math[_0x4eabe0(0xef)](_0x164725/_0x3236ed*_0x4acc4f);return'█'[_0x4eabe0(0xe7)](_0x3fefb6)+'░'[_0x4eabe0(0xe7)](_0x4acc4f-_0x3fefb6)+'\x20'+Math['round'](_0x164725/_0x3236ed*0x64)+'%';}export default{'name':a0_0x30389a(0xee),'aliases':[a0_0x30389a(0xd7),a0_0x30389a(0xdf),a0_0x30389a(0xdc),a0_0x30389a(0xd1),a0_0x30389a(0xe5),a0_0x30389a(0xd8)],'description':'Show\x20bot\x20memory\x20usage','run':async _0x30721b=>{const _0x1b670f=a0_0x30389a,{client:_0x47f8cd,m:_0x3e06ba}=_0x30721b,_0x5dfd67=process[_0x1b670f(0xd4)](),_0x5b20b7=process[_0x1b670f(0xed)]()*0x3e8,_0x52d4d2=Math['floor'](_0x5b20b7/0x5265c00),_0x86f722=Math[_0x1b670f(0xd6)](_0x5b20b7%0x5265c00/0x36ee80),_0x4cc2a6=Math[_0x1b670f(0xd6)](_0x5b20b7%0x36ee80/0xea60),_0x30b4f5=Math['floor'](_0x5b20b7%0xea60/0x3e8),_0x417d7a=_0x52d4d2?_0x52d4d2+'d\x20'+_0x86f722+'h\x20'+_0x4cc2a6+'m':_0x86f722?_0x86f722+'h\x20'+_0x4cc2a6+'m\x20'+_0x30b4f5+'s':_0x4cc2a6+'m\x20'+_0x30b4f5+'s',_0x1d0912=(_0x5dfd67[_0x1b670f(0xea)]/0x400/0x400)['toFixed'](0x1),_0x4c033e=(_0x5dfd67[_0x1b670f(0xcd)]/0x400/0x400)[_0x1b670f(0xdb)](0x1),_0x385722=(_0x5dfd67[_0x1b670f(0xe0)]/0x400/0x400)[_0x1b670f(0xdb)](0x1),_0xf71417=(_0x5dfd67['external']/0x400/0x400)['toFixed'](0x1),_0x4ce32a=bar(_0x5dfd67[_0x1b670f(0xea)],_0x5dfd67[_0x1b670f(0xcd)]),_0x2eb568=_0x1b670f(0xeb)+('│\x20📦\x20Heap\x20Used:\x20\x20'+_0x1d0912+_0x1b670f(0xcc))+(_0x1b670f(0xcb)+_0x4c033e+'\x20MB\x0a')+(_0x1b670f(0xdd)+_0x4ce32a+']\x0a')+'│\x0a'+('│\x20💾\x20RSS:\x20\x20\x20\x20\x20\x20\x20\x20'+_0x385722+_0x1b670f(0xcc))+(_0x1b670f(0xd3)+_0xf71417+_0x1b670f(0xcc))+'│\x0a'+('│\x20⏱\x20Uptime:\x20\x20\x20\x20\x20'+_0x417d7a+'\x0a')+('│\x20🟢\x20Node:\x20\x20\x20\x20\x20\x20\x20'+process[_0x1b670f(0xe1)]+'\x0a')+('│\x20💻\x20Platform:\x20\x20\x20'+process[_0x1b670f(0xec)]+'\x0a')+_0x1b670f(0xe6)+_0x1b670f(0xe3);await sendInteractive(_0x47f8cd,_0x3e06ba,_0x2eb568);}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  function fmt(n, unit) {
+      return (n / 1024 / 1024).toFixed(1) + ' MB' + (unit ? ' ' + unit : '');
+  }
+
+  function bar(used, total, len = 20) {
+      const fill = Math.round((used / total) * len);
+      return '█'.repeat(fill) + '░'.repeat(len - fill) + ' ' + Math.round((used / total) * 100) + '%';
+  }
+
+  export default {
+      name: 'memory',
+      aliases: ['mem', 'botmemory', 'memorystats', 'ram', 'memstats', 'botstats'],
+      description: 'Show bot memory usage',
+      run: async (context) => {
+          const { client, m } = context;
+          const mu = process.memoryUsage();
+          const upMs = process.uptime() * 1000;
+          const days = Math.floor(upMs / 86400000);
+          const hrs  = Math.floor((upMs % 86400000) / 3600000);
+          const mins = Math.floor((upMs % 3600000) / 60000);
+          const secs = Math.floor((upMs % 60000) / 1000);
+          const uptimeStr = days ? days + 'd ' + hrs + 'h ' + mins + 'm' : hrs ? hrs + 'h ' + mins + 'm ' + secs + 's' : mins + 'm ' + secs + 's';
+
+          const heapUsed  = (mu.heapUsed  / 1024 / 1024).toFixed(1);
+          const heapTotal = (mu.heapTotal / 1024 / 1024).toFixed(1);
+          const rss       = (mu.rss       / 1024 / 1024).toFixed(1);
+          const external  = (mu.external  / 1024 / 1024).toFixed(1);
+
+          const heapBar = bar(mu.heapUsed, mu.heapTotal);
+
+          const msg =
+              `╭─❏ 「 BOT MEMORY 」\n` +
+              `│ 📦 Heap Used:  ${heapUsed} MB\n` +
+              `│ 📊 Heap Total: ${heapTotal} MB\n` +
+              `│ [${heapBar}]\n` +
+              `│\n` +
+              `│ 💾 RSS:        ${rss} MB\n` +
+              `│ 🔌 External:   ${external} MB\n` +
+              `│\n` +
+              `│ ⏱ Uptime:     ${uptimeStr}\n` +
+              `│ 🟢 Node:       ${process.version}\n` +
+              `│ 💻 Platform:   ${process.platform}\n` +
+              `╰───────────────\n` +
+              `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+          await sendInteractive(client, m, msg);
+      }
+  };
+  

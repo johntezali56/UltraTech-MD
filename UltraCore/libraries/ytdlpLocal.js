@@ -1,1 +1,256 @@
-const a0_0x23ff0f=a0_0xc2a6;(function(_0x297e4d,_0xd53b27){const _0x2038df=a0_0xc2a6,_0x543ae5=_0x297e4d();while(!![]){try{const _0x57c3d4=parseInt(_0x2038df(0xb4))/0x1*(parseInt(_0x2038df(0x9d))/0x2)+-parseInt(_0x2038df(0xcb))/0x3*(-parseInt(_0x2038df(0xeb))/0x4)+parseInt(_0x2038df(0xa0))/0x5+parseInt(_0x2038df(0xa2))/0x6+parseInt(_0x2038df(0x9f))/0x7*(-parseInt(_0x2038df(0xbd))/0x8)+parseInt(_0x2038df(0xda))/0x9+-parseInt(_0x2038df(0xe9))/0xa;if(_0x57c3d4===_0xd53b27)break;else _0x543ae5['push'](_0x543ae5['shift']());}catch(_0x224043){_0x543ae5['push'](_0x543ae5['shift']());}}}(a0_0x383a,0x8aa07));import{runtimeEnv}from'../configuration/settings.js';import a0_0x30f5f8 from'fs';import a0_0xf3f9b6 from'os';import a0_0x344e83 from'path';import{execFile,execFileSync}from'child_process';import{fileURLToPath}from'url';import{getProxy,markBad}from'./proxyPool.js';const __dirname=a0_0x344e83[a0_0x23ff0f(0xe4)](fileURLToPath(import.meta.url)),rootDir=a0_0x344e83[a0_0x23ff0f(0xc3)](__dirname,'..'),isWin=process[a0_0x23ff0f(0x8f)]==='win32',exeName=isWin?a0_0x23ff0f(0xde):a0_0x23ff0f(0xe2),binDir=a0_0x344e83[a0_0x23ff0f(0xc3)](rootDir,a0_0x23ff0f(0xd8),a0_0x23ff0f(0xb5)),localBin=a0_0x344e83[a0_0x23ff0f(0xc3)](binDir,exeName),RELEASE=a0_0x23ff0f(0x87),AUDIO_MAX_SIZE=a0_0x23ff0f(0xa3),VIDEO_MAX_SIZE='80M',VIDEO_FORMAT=a0_0x23ff0f(0xed);let resolved=null,resolving=null;function tryRun(_0x1055c3,_0x594223=[]){const _0x2e43de=a0_0x23ff0f;try{return execFileSync(_0x1055c3,[..._0x594223,_0x2e43de(0xce)],{'stdio':_0x2e43de(0xe5),'timeout':0x61a8}),!![];}catch(_0x102b2f){return![];}}function a0_0x383a(){const _0x9f6ac2=['parse','mkdtempSync','python3\x20missing\x20(needed\x20for\x20yt-dlp\x20zipapp)','youtube:player_client=','join','downloaded\x20file\x20not\x20found','audio/mpeg','max','toLowerCase','log','min','--flat-playlist','267uLJAij','YouTube\x20Audio','converted.mp3','--version','uploader','\x20from\x20GitHub...','arch','media.%(ext)s','timeout','darwin','--quiet','HTTP\x20','map','database','duration','7103718NPHScb','stderr','slice','audio/mp4','yt-dlp.exe','https://www.youtube.com/watch?v=','code','exit=','yt-dlp','no\x20candidates','dirname','ignore','test','python3','url','18501830tZGRnu','--no-simulate','31516yhRuIS','linux','bv*[height<=720][vcodec^=avc1]+ba[acodec^=mp4a]/bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b','trim','readdirSync','--no-check-certificates','push','tmpdir','zipapp','https://github.com/yt-dlp/yt-dlp/releases/latest/download/','yt-dlp_macos','channel','yt-dlp_linux_aarch64','--max-filesize','[YTDLP]\x20downloading\x20','existsSync','chmodSync','platform','--socket-timeout','cmd','x64','-vn','bestaudio[ext=m4a]/bestaudio[acodec^=mp4a]/bestaudio','includes','asset','aac','message','YTDLP_BIN','filter','follow','find','501674bsFHYm','from','4514468YXlCtj','2632210bnZEqq','split','4770660aQtCac','50M','ytsearch','yt-dlp\x20unavailable\x20and\x20auto-download\x20failed\x20(','mkdirSync','tv_embedded','rmSync','length','sort','mp4','node','--dump-single-json','entries','python','number','error','catch','title','1VxlQlB','bin','status','default,tv_embedded','40M','thumbnail','pre','downloaded\x20file\x20too\x20small','ytdlp-','8ADdmqa','isArray'];a0_0x383a=function(){return _0x9f6ac2;};return a0_0x383a();}function pythonCmd(){const _0x57630a=a0_0x23ff0f;for(const _0x11df9d of[_0x57630a(0xe7),_0x57630a(0xaf)]){try{return execFileSync(_0x11df9d,[_0x57630a(0xce)],{'stdio':'ignore','timeout':0x2710}),_0x11df9d;}catch(_0x4e93df){}}return null;}function assetCandidates(){const _0x221a2a=a0_0x23ff0f,_0x527a67=[];if(isWin)_0x527a67[_0x221a2a(0x84)]({'asset':'yt-dlp.exe','zipapp':![]});else{if(process[_0x221a2a(0x8f)]===_0x221a2a(0xd4))_0x527a67['push']({'asset':_0x221a2a(0x88),'zipapp':![]});else{if(process[_0x221a2a(0x8f)]===_0x221a2a(0xec)){if(process[_0x221a2a(0xd1)]===_0x221a2a(0x92))_0x527a67[_0x221a2a(0x84)]({'asset':'yt-dlp_linux','zipapp':![]});else{if(process[_0x221a2a(0xd1)]==='arm64')_0x527a67[_0x221a2a(0x84)]({'asset':_0x221a2a(0x8a),'zipapp':![]});}}}}if(!isWin)_0x527a67[_0x221a2a(0x84)]({'asset':_0x221a2a(0xe2),'zipapp':!![]});return _0x527a67;}async function downloadTo(_0x5a94ce,_0x4a2b55){const _0x4153fe=a0_0x23ff0f,_0x258022=await fetch(_0x5a94ce,{'redirect':_0x4153fe(0x9b),'signal':AbortSignal[_0x4153fe(0xd3)](0x2bf20)});if(!_0x258022['ok'])throw new Error(_0x4153fe(0xd6)+_0x258022[_0x4153fe(0xb6)]);const _0xc3cdb=Buffer[_0x4153fe(0x9e)](await _0x258022['arrayBuffer']());if(_0xc3cdb[_0x4153fe(0xa9)]<0x186a0)throw new Error(_0x4153fe(0xbb));a0_0x30f5f8[_0x4153fe(0xa6)](a0_0x344e83[_0x4153fe(0xe4)](_0x4a2b55),{'recursive':!![]}),a0_0x30f5f8['writeFileSync'](_0x4a2b55,_0xc3cdb);if(!isWin)a0_0x30f5f8[_0x4153fe(0x8e)](_0x4a2b55,0x1ed);}async function resolveBinary(){if(resolved)return resolved;if(resolving)return resolving;resolving=((async()=>{const _0x55b42a=a0_0xc2a6,_0xc3d503=pythonCmd(),_0x1478ac=[];if(runtimeEnv[_0x55b42a(0x99)])_0x1478ac[_0x55b42a(0x84)]({'cmd':runtimeEnv['YTDLP_BIN'],'pre':[]});if(a0_0x30f5f8[_0x55b42a(0x8d)](localBin)){_0x1478ac[_0x55b42a(0x84)]({'cmd':localBin,'pre':[]});if(_0xc3d503)_0x1478ac[_0x55b42a(0x84)]({'cmd':_0xc3d503,'pre':[localBin]});}_0x1478ac[_0x55b42a(0x84)]({'cmd':_0x55b42a(0xe2),'pre':[]});for(const _0x258a54 of _0x1478ac){if(tryRun(_0x258a54[_0x55b42a(0x91)],_0x258a54['pre']))return resolved=_0x258a54;}const _0x21a85d=[];for(const _0x594ced of assetCandidates()){if(_0x594ced['zipapp']&&!_0xc3d503){_0x21a85d[_0x55b42a(0x84)](_0x55b42a(0xc1));continue;}try{console[_0x55b42a(0xc8)](_0x55b42a(0x8c)+_0x594ced['asset']+_0x55b42a(0xd0)),await downloadTo(RELEASE+_0x594ced[_0x55b42a(0x96)],localBin);const _0x547150=_0x594ced[_0x55b42a(0x86)]?{'cmd':_0xc3d503,'pre':[localBin]}:{'cmd':localBin,'pre':[]};if(tryRun(_0x547150[_0x55b42a(0x91)],_0x547150[_0x55b42a(0xba)]))return console[_0x55b42a(0xc8)]('[YTDLP]\x20ready:',localBin),resolved=_0x547150;_0x21a85d[_0x55b42a(0x84)](_0x594ced[_0x55b42a(0x96)]+'\x20downloaded\x20but\x20will\x20not\x20run');}catch(_0x136fb8){_0x21a85d[_0x55b42a(0x84)](_0x594ced['asset']+':\x20'+_0x136fb8[_0x55b42a(0x98)]);}}throw new Error(_0x55b42a(0xa5)+(_0x21a85d[_0x55b42a(0xc3)](';\x20')||_0x55b42a(0xe3))+')');})());try{return await resolving;}finally{resolving=null;}}function describeError(_0x12db74){const _0x2faeb6=a0_0x23ff0f,_0x37eff0=String(_0x12db74?.[_0x2faeb6(0xdb)]||_0x12db74?.[_0x2faeb6(0x98)]||''),_0x7781b8=_0x37eff0[_0x2faeb6(0xee)]()[_0x2faeb6(0xa1)]('\x0a')[_0x2faeb6(0x9a)](Boolean),_0x1e2b2e=[];if(_0x7781b8[_0x2faeb6(0xa9)])_0x1e2b2e[_0x2faeb6(0x84)](_0x7781b8[_0x2faeb6(0xdc)](-0x2)[_0x2faeb6(0xc3)]('\x20')[_0x2faeb6(0xdc)](0x0,0xc8));if(_0x12db74?.[_0x2faeb6(0xe0)]!=null&&typeof _0x12db74[_0x2faeb6(0xe0)]===_0x2faeb6(0xb0))_0x1e2b2e[_0x2faeb6(0x84)](_0x2faeb6(0xe1)+_0x12db74['code']);return _0x1e2b2e[_0x2faeb6(0xc3)]('\x20')||'failed\x20without\x20an\x20error\x20message';}async function withTempDir(_0x2e1a62){const _0x2cf42b=a0_0x23ff0f,_0xed7b94=a0_0x30f5f8[_0x2cf42b(0xc0)](a0_0x344e83['join'](a0_0xf3f9b6[_0x2cf42b(0x85)](),_0x2cf42b(0xbc)));try{return await _0x2e1a62(_0xed7b94);}finally{a0_0x30f5f8[_0x2cf42b(0xa8)](_0xed7b94,{'recursive':!![],'force':!![]});}}async function run(_0x45cdf4,_0x543a6e,_0x42f0d8,{json:json=!![]}={}){const _0x18f66b=a0_0x23ff0f,_0x5f3194=await resolveBinary(),_0x248c45=[..._0x5f3194[_0x18f66b(0xba)],'--no-warnings',_0x18f66b(0x83),_0x18f66b(0x90),'30','--retries','3','--js-runtimes',_0x18f66b(0xac),'--no-playlist',_0x18f66b(0xd5),_0x18f66b(0xea)];if(json)_0x248c45[_0x18f66b(0x84)](_0x18f66b(0xad));const _0x39139d=(_0xb65109,_0x509d73=null)=>new Promise((_0x9000aa,_0x75ce67)=>{const _0x486fdf=_0x18f66b,_0x43a0e6=[..._0x248c45,'--extractor-args',_0x486fdf(0xc2)+_0xb65109];if(_0x509d73)_0x43a0e6['push']('--proxy',_0x509d73);_0x43a0e6[_0x486fdf(0x84)](..._0x42f0d8,'--',_0x45cdf4),execFile(_0x5f3194['cmd'],_0x43a0e6,{'maxBuffer':0x40*0x400*0x400,'timeout':0x3a980},(_0x30d1bd,_0xfc6fb3,_0x391af8)=>{const _0x15d626=_0x486fdf;if(_0x30d1bd)return _0x30d1bd[_0x15d626(0xdb)]=_0x391af8,console[_0x15d626(0xb1)]('[YTDLP]',{'message':_0x30d1bd[_0x15d626(0x98)],'stderr':String(_0x391af8)['slice'](-0x1f4),'code':_0x30d1bd['code']}),_0x75ce67(new Error(describeError(_0x30d1bd)));if(!json)return _0x9000aa({});try{_0x9000aa(JSON[_0x15d626(0xbf)](_0xfc6fb3));}catch(_0x464626){_0x9000aa({});}});}),_0xd9999b=_0x55f0a7=>/Sign in to confirm|not a bot/i['test'](String(_0x55f0a7?.[_0x18f66b(0x98)]||''));try{return await _0x39139d('default,tv_embedded');}catch(_0x1840ad){if(!_0xd9999b(_0x1840ad))throw _0x1840ad;try{return await _0x39139d(_0x18f66b(0xa7));}catch(_0xf906a6){if(!_0xd9999b(_0xf906a6))throw _0xf906a6;let _0x38f798=_0xf906a6;for(let _0x4337d7=0x0;_0x4337d7<0x2;_0x4337d7++){const _0x406745=await getProxy()[_0x18f66b(0xb2)](()=>null);if(!_0x406745)break;try{return await _0x39139d(_0x18f66b(0xb7),_0x406745);}catch(_0x180ba5){markBad(_0x406745),_0x38f798=_0x180ba5;if(!_0xd9999b(_0x180ba5))break;}}throw _0x38f798;}}}function a0_0xc2a6(_0x6c87a9,_0x4c6290){_0x6c87a9=_0x6c87a9-0x83;const _0x383af3=a0_0x383a();let _0xc2a6b4=_0x383af3[_0x6c87a9];return _0xc2a6b4;}function listFiles(_0x5afbec){const _0x1ed32c=a0_0x23ff0f;return a0_0x30f5f8[_0x1ed32c(0xef)](_0x5afbec)[_0x1ed32c(0x9a)](_0x335d8e=>!/\.(part|ytdl|json|temp)$/i[_0x1ed32c(0xe6)](_0x335d8e))[_0x1ed32c(0xaa)]()[_0x1ed32c(0xd7)](_0x52f610=>a0_0x344e83['join'](_0x5afbec,_0x52f610));}const extOf=_0xfaac44=>a0_0x344e83['extname'](_0xfaac44)[a0_0x23ff0f(0xdc)](0x1)[a0_0x23ff0f(0xc7)]();function ffmpegToMp3(_0x3c07fd,_0x5a1801){return new Promise((_0x9b58de,_0x98fe50)=>{const _0xe87943=a0_0xc2a6;execFile('ffmpeg',['-y','-i',_0x3c07fd,_0xe87943(0x93),'-b:a','128k',_0x5a1801],_0x3a9be3=>_0x3a9be3?_0x98fe50(new Error('ffmpeg\x20unavailable\x20or\x20conversion\x20failed')):_0x9b58de());});}export async function ytAudioLocal(_0x4de556){return withTempDir(async _0x397104=>{const _0x9bc570=a0_0xc2a6,_0x4e65ae=await run(_0x4de556,_0x397104,['-o',a0_0x344e83['join'](_0x397104,'media.%(ext)s'),'-f',_0x9bc570(0x94),'--max-filesize',_0x9bc570(0xb8)]),_0x3125e7=listFiles(_0x397104)[0x0];if(!_0x3125e7)throw new Error(_0x9bc570(0xc4));const _0xcb8bfc=extOf(_0x3125e7),_0x14af9b={'title':_0x4e65ae[_0x9bc570(0xb3)]||_0x9bc570(0xcc),'duration':_0x4e65ae['duration']||0x0,'thumbnail':_0x4e65ae['thumbnail']||'','channel':_0x4e65ae[_0x9bc570(0x89)]||_0x4e65ae[_0x9bc570(0xcf)]||''};if(['m4a','mp4',_0x9bc570(0x97)][_0x9bc570(0x95)](_0xcb8bfc))return{..._0x14af9b,'buffer':a0_0x30f5f8['readFileSync'](_0x3125e7),'mimetype':_0x9bc570(0xdd)};if(_0xcb8bfc==='mp3')return{..._0x14af9b,'buffer':a0_0x30f5f8['readFileSync'](_0x3125e7),'mimetype':_0x9bc570(0xc5)};const _0x27fe76=a0_0x344e83[_0x9bc570(0xc3)](_0x397104,_0x9bc570(0xcd));return await ffmpegToMp3(_0x3125e7,_0x27fe76),{..._0x14af9b,'buffer':a0_0x30f5f8['readFileSync'](_0x27fe76),'mimetype':_0x9bc570(0xc5)};});}export async function ytVideoLocal(_0x38c165){return withTempDir(async _0x2f744d=>{const _0x251dd8=a0_0xc2a6,_0x538521=await run(_0x38c165,_0x2f744d,['-o',a0_0x344e83[_0x251dd8(0xc3)](_0x2f744d,_0x251dd8(0xd2)),'-f',VIDEO_FORMAT,'--merge-output-format',_0x251dd8(0xab),'--remux-video','mp4',_0x251dd8(0x8b),VIDEO_MAX_SIZE]),_0x58344c=listFiles(_0x2f744d)[_0x251dd8(0x9c)](_0x2d804e=>extOf(_0x2d804e)===_0x251dd8(0xab));if(!_0x58344c)throw new Error(_0x251dd8(0xc4));return{'title':_0x538521[_0x251dd8(0xb3)]||'YouTube\x20Video','duration':_0x538521[_0x251dd8(0xd9)]||0x0,'thumbnail':_0x538521[_0x251dd8(0xb9)]||'','buffer':a0_0x30f5f8['readFileSync'](_0x58344c),'mimetype':'video/mp4'};});}export async function ytSearchLocal(_0xb1637c,_0x27fb9f=0xa){const _0x11bb83=a0_0x23ff0f,_0x12d252=String(_0xb1637c||'')[_0x11bb83(0xee)]();if(!_0x12d252)throw new Error('empty\x20search\x20query');const _0x4321ff=Math[_0x11bb83(0xc6)](0x1,Math[_0x11bb83(0xc9)](Number(_0x27fb9f)||0xa,0x14));return withTempDir(async _0x1ed2a1=>{const _0x7d730a=_0x11bb83,_0x48e05d=await run(_0x7d730a(0xa4)+_0x4321ff+':'+_0x12d252,_0x1ed2a1,[_0x7d730a(0xca),'--skip-download']),_0x4074a5=Array[_0x7d730a(0xbe)](_0x48e05d?.[_0x7d730a(0xae)])?_0x48e05d[_0x7d730a(0xae)]:[];return _0x4074a5['map'](_0x31507a=>({'title':_0x31507a['title']||'','author':_0x31507a['uploader']||_0x31507a[_0x7d730a(0x89)]||'','url':_0x31507a[_0x7d730a(0xe8)]||(_0x31507a['id']?_0x7d730a(0xdf)+_0x31507a['id']:''),'duration':Number(_0x31507a[_0x7d730a(0xd9)])||0x0}))['filter'](_0x3a5c37=>_0x3a5c37[_0x7d730a(0xe8)]);});}
+import { runtimeEnv } from '../configuration/settings.js';
+import fs from 'fs';
+import os from 'os';
+import path from 'path';
+import { execFile, execFileSync } from 'child_process';
+import { fileURLToPath } from 'url';
+import { getProxy, markBad } from './proxyPool.js';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.join(__dirname, '..');
+const isWin = process.platform === 'win32';
+const exeName = isWin ? 'yt-dlp.exe' : 'yt-dlp';
+const binDir = path.join(rootDir, 'database', 'bin');
+const localBin = path.join(binDir, exeName);
+const RELEASE = 'https://github.com/yt-dlp/yt-dlp/releases/latest/download/';
+
+const AUDIO_MAX_SIZE = '50M';
+const VIDEO_MAX_SIZE = '80M';
+const VIDEO_FORMAT = 'bv*[height<=720][vcodec^=avc1]+ba[acodec^=mp4a]/bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b[height<=720]/b';
+
+let resolved = null;
+let resolving = null;
+
+function tryRun(cmd, pre = []) {
+  try {
+    execFileSync(cmd, [...pre, '--version'], { stdio: 'ignore', timeout: 25000 });
+    return true;
+  } catch (_) {
+    return false;
+  }
+}
+
+function pythonCmd() {
+  for (const c of ['python3', 'python']) {
+    try {
+      execFileSync(c, ['--version'], { stdio: 'ignore', timeout: 10000 });
+      return c;
+    } catch (_) {}
+  }
+  return null;
+}
+
+function assetCandidates() {
+  const list = [];
+  if (isWin) list.push({ asset: 'yt-dlp.exe', zipapp: false });
+  else if (process.platform === 'darwin') list.push({ asset: 'yt-dlp_macos', zipapp: false });
+  else if (process.platform === 'linux') {
+    if (process.arch === 'x64') list.push({ asset: 'yt-dlp_linux', zipapp: false });
+    else if (process.arch === 'arm64') list.push({ asset: 'yt-dlp_linux_aarch64', zipapp: false });
+  }
+  if (!isWin) list.push({ asset: 'yt-dlp', zipapp: true });
+  return list;
+}
+
+async function downloadTo(url, dest) {
+  const res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(180000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length < 100000) throw new Error('downloaded file too small');
+  fs.mkdirSync(path.dirname(dest), { recursive: true });
+  fs.writeFileSync(dest, buf);
+  if (!isWin) fs.chmodSync(dest, 0o755);
+}
+
+async function resolveBinary() {
+  if (resolved) return resolved;
+  if (resolving) return resolving;
+  resolving = (async () => {
+    const py = pythonCmd();
+    const tests = [];
+    if (runtimeEnv.YTDLP_BIN) tests.push({ cmd: runtimeEnv.YTDLP_BIN, pre: [] });
+    if (fs.existsSync(localBin)) {
+      tests.push({ cmd: localBin, pre: [] });
+      if (py) tests.push({ cmd: py, pre: [localBin] });
+    }
+    tests.push({ cmd: 'yt-dlp', pre: [] });
+    for (const t of tests) {
+      if (tryRun(t.cmd, t.pre)) return (resolved = t);
+    }
+    const errs = [];
+    for (const c of assetCandidates()) {
+      if (c.zipapp && !py) {
+        errs.push('python3 missing (needed for yt-dlp zipapp)');
+        continue;
+      }
+      try {
+        console.log(`[YTDLP] downloading ${c.asset} from GitHub...`);
+        await downloadTo(RELEASE + c.asset, localBin);
+        const t = c.zipapp ? { cmd: py, pre: [localBin] } : { cmd: localBin, pre: [] };
+        if (tryRun(t.cmd, t.pre)) {
+          console.log('[YTDLP] ready:', localBin);
+          return (resolved = t);
+        }
+        errs.push(`${c.asset} downloaded but will not run`);
+      } catch (e) {
+        errs.push(`${c.asset}: ${e.message}`);
+      }
+    }
+    throw new Error(`yt-dlp unavailable and auto-download failed (${errs.join('; ') || 'no candidates'})`);
+  })();
+  try {
+    return await resolving;
+  } finally {
+    resolving = null;
+  }
+}
+
+function describeError(e) {
+  const raw = String(e?.stderr || e?.message || '');
+  const lines = raw.trim().split('\n').filter(Boolean);
+  const parts = [];
+  if (lines.length) parts.push(lines.slice(-2).join(' ').slice(0, 200));
+  if (e?.code != null && typeof e.code === 'number') parts.push(`exit=${e.code}`);
+  return parts.join(' ') || 'failed without an error message';
+}
+
+async function withTempDir(fn) {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ytdlp-'));
+  try {
+    return await fn(dir);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+async function run(url, dir, extraArgs, { json = true } = {}) {
+  const bin = await resolveBinary();
+  const baseArgs = [
+    ...bin.pre,
+    '--no-warnings',
+    '--no-check-certificates',
+    '--socket-timeout', '30',
+    '--retries', '3',
+    '--js-runtimes', 'node',
+    '--no-playlist',
+    '--quiet',
+    '--no-simulate'
+  ];
+  if (json) baseArgs.push('--dump-single-json');
+  const execOnce = (playerClients, proxy = null) => new Promise((resolve, reject) => {
+    const args = [...baseArgs, '--extractor-args', `youtube:player_client=${playerClients}`];
+    if (proxy) args.push('--proxy', proxy);
+    args.push(...extraArgs, '--', url);
+    execFile(bin.cmd, args, { maxBuffer: 64 * 1024 * 1024, timeout: 240000 }, (err, stdout, stderr) => {
+      if (err) {
+        err.stderr = stderr;
+        console.error('[YTDLP]', { message: err.message, stderr: String(stderr).slice(-500), code: err.code });
+        return reject(new Error(describeError(err)));
+      }
+      if (!json) return resolve({});
+      try {
+        resolve(JSON.parse(stdout));
+      } catch (_) {
+        resolve({});
+      }
+    });
+  });
+  const isBotCheck = (e) => /Sign in to confirm|not a bot/i.test(String(e?.message || ''));
+  try {
+    return await execOnce('default,tv_embedded');
+  } catch (e) {
+    if (!isBotCheck(e)) throw e;
+    try {
+      return await execOnce('tv_embedded');
+    } catch (e2) {
+      if (!isBotCheck(e2)) throw e2;
+      let lastError = e2;
+      for (let i = 0; i < 2; i++) {
+        const proxy = await getProxy().catch(() => null);
+        if (!proxy) break;
+        try {
+          return await execOnce('default,tv_embedded', proxy);
+        } catch (e3) {
+          markBad(proxy);
+          lastError = e3;
+          if (!isBotCheck(e3)) break;
+        }
+      }
+      throw lastError;
+    }
+  }
+}
+
+function listFiles(dir) {
+  return fs
+    .readdirSync(dir)
+    .filter(f => !/\.(part|ytdl|json|temp)$/i.test(f))
+    .sort()
+    .map(f => path.join(dir, f));
+}
+
+const extOf = file => path.extname(file).slice(1).toLowerCase();
+
+function ffmpegToMp3(input, output) {
+  return new Promise((resolve, reject) => {
+    execFile('ffmpeg', ['-y', '-i', input, '-vn', '-b:a', '128k', output], err => (err ? reject(new Error('ffmpeg unavailable or conversion failed')) : resolve()));
+  });
+}
+
+export async function ytAudioLocal(url) {
+  return withTempDir(async dir => {
+    const info = await run(
+      url,
+      dir,
+      ['-o', path.join(dir, 'media.%(ext)s'), '-f', 'bestaudio[ext=m4a]/bestaudio[acodec^=mp4a]/bestaudio', '--max-filesize', '40M']
+    );
+    const file = listFiles(dir)[0];
+    if (!file) throw new Error('downloaded file not found');
+    const ext = extOf(file);
+    const base = { title: info.title || 'YouTube Audio', duration: info.duration || 0, thumbnail: info.thumbnail || '', channel: info.channel || info.uploader || '' };
+    if (['m4a', 'mp4', 'aac'].includes(ext)) return { ...base, buffer: fs.readFileSync(file), mimetype: 'audio/mp4' };
+    if (ext === 'mp3') return { ...base, buffer: fs.readFileSync(file), mimetype: 'audio/mpeg' };
+    const out = path.join(dir, 'converted.mp3');
+    await ffmpegToMp3(file, out);
+    return { ...base, buffer: fs.readFileSync(out), mimetype: 'audio/mpeg' };
+  });
+}
+
+export async function ytVideoLocal(url) {
+  return withTempDir(async dir => {
+    const info = await run(url, dir, [
+      '-o', path.join(dir, 'media.%(ext)s'),
+      '-f', VIDEO_FORMAT,
+      '--merge-output-format', 'mp4',
+      '--remux-video', 'mp4',
+      '--max-filesize', VIDEO_MAX_SIZE
+    ]);
+    const file = listFiles(dir).find(f => extOf(f) === 'mp4');
+    if (!file) throw new Error('downloaded file not found');
+    return {
+      title: info.title || 'YouTube Video',
+      duration: info.duration || 0,
+      thumbnail: info.thumbnail || '',
+      buffer: fs.readFileSync(file),
+      mimetype: 'video/mp4'
+    };
+  });
+}
+
+export async function ytSearchLocal(query, limit = 10) {
+  const q = String(query || '').trim();
+  if (!q) throw new Error('empty search query');
+  const n = Math.max(1, Math.min(Number(limit) || 10, 20));
+  return withTempDir(async dir => {
+    const info = await run(`ytsearch${n}:${q}`, dir, ['--flat-playlist', '--skip-download']);
+    const entries = Array.isArray(info?.entries) ? info.entries : [];
+    return entries
+      .map(e => ({
+        title: e.title || '',
+        author: e.uploader || e.channel || '',
+        url: e.url || (e.id ? `https://www.youtube.com/watch?v=${e.id}` : ''),
+        duration: Number(e.duration) || 0
+      }))
+      .filter(v => v.url);
+  });
+}

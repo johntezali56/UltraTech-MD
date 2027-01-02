@@ -1,1 +1,42 @@
-const a0_0x3a73c9=a0_0x841b;(function(_0x3eed3c,_0xcfceb8){const _0x1181ea=a0_0x841b,_0x3e1156=_0x3eed3c();while(!![]){try{const _0x1aa586=parseInt(_0x1181ea(0x107))/0x1*(-parseInt(_0x1181ea(0x117))/0x2)+parseInt(_0x1181ea(0x10f))/0x3*(parseInt(_0x1181ea(0x11c))/0x4)+parseInt(_0x1181ea(0x122))/0x5*(-parseInt(_0x1181ea(0x121))/0x6)+parseInt(_0x1181ea(0x114))/0x7+-parseInt(_0x1181ea(0x10b))/0x8*(parseInt(_0x1181ea(0x118))/0x9)+-parseInt(_0x1181ea(0x11a))/0xa*(-parseInt(_0x1181ea(0x11d))/0xb)+-parseInt(_0x1181ea(0x108))/0xc;if(_0x1aa586===_0xcfceb8)break;else _0x3e1156['push'](_0x3e1156['shift']());}catch(_0xc83afd){_0x3e1156['push'](_0x3e1156['shift']());}}}(a0_0x15fc,0x382fd));import a0_0x2b0ad8 from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x15fc(){const _0x19ca8b=['temp','9430oFDiRq','current_condition','3508pmVQHX','1991pigjuz','chat','No\x20data','reactKey','6yJDzMi','430970UDRuzz','https://wttr.in/','temp_C','°C\x20(Feels\x20','4702HtxpYm','2245644GUidLw','get','\x20km\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1736sBDPVc','sendMessage','╭─❏\x20「\x20Wᴇᴀᴛʜᴇʀ」\x0a│\x0a│\x20Give\x20me\x20a\x20city\x20name.\x0a│\x20Usage:\x20.weather\x20Nairobi\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Get\x20current\x20weather\x20for\x20any\x20city','906xnwHIB','value','data','weatherDesc','windspeedKmph','2730763qEZdrq','weather','\x20km/h\x0a│\x20👁️\x20Visibility:\x20','8PWDWoA','12582mBfGBn'];a0_0x15fc=function(){return _0x19ca8b;};return a0_0x15fc();}function a0_0x841b(_0x59d6e8,_0x434d51){_0x59d6e8=_0x59d6e8-0x105;const _0x15fcf1=a0_0x15fc();let _0x841b4f=_0x15fcf1[_0x59d6e8];return _0x841b4f;}export default{'name':a0_0x3a73c9(0x115),'aliases':['wthr','forecast',a0_0x3a73c9(0x119)],'description':a0_0x3a73c9(0x10e),'run':async _0x116c1c=>{const _0x56f91a=a0_0x3a73c9,{client:_0x466e4e,m:_0x12ee5f,text:_0x33ccef}=_0x116c1c;await _0x466e4e[_0x56f91a(0x10c)](_0x12ee5f[_0x56f91a(0x11e)],{'react':{'text':'⌛','key':_0x12ee5f[_0x56f91a(0x120)]}});const _0x3affae=(_0x33ccef||'')['trim']();if(!_0x3affae)return sendInteractive(_0x466e4e,_0x12ee5f,_0x56f91a(0x10d));try{await _0x466e4e[_0x56f91a(0x10c)](_0x12ee5f['chat'],{'react':{'text':'⌛','key':_0x12ee5f['reactKey']}});const _0x19e1cb=await a0_0x2b0ad8[_0x56f91a(0x109)](_0x56f91a(0x123)+encodeURIComponent(_0x3affae)+'?format=j1',{'timeout':0x2710}),_0x5b1d9d=_0x19e1cb[_0x56f91a(0x111)][_0x56f91a(0x11b)]?.[0x0],_0x209254=_0x19e1cb[_0x56f91a(0x111)]['nearest_area']?.[0x0];if(!_0x5b1d9d)throw new Error(_0x56f91a(0x11f));const _0x524190=_0x209254?.['areaName']?.[0x0]?.['value']||_0x3affae,_0x2faac6=_0x209254?.['country']?.[0x0]?.[_0x56f91a(0x110)]||'',_0x575e27=_0x5b1d9d[_0x56f91a(0x112)]?.[0x0]?.['value']||'',_0x1ae981=_0x5b1d9d[_0x56f91a(0x105)]||'?',_0xda3e6e=_0x5b1d9d['FeelsLikeC']||'?',_0x10791a=_0x5b1d9d['humidity']||'?',_0x1ba9d5=_0x5b1d9d[_0x56f91a(0x113)]||'?',_0x48e63e=_0x5b1d9d['visibility']||'?';return await _0x466e4e['sendMessage'](_0x12ee5f[_0x56f91a(0x11e)],{'react':{'text':'✅','key':_0x12ee5f[_0x56f91a(0x120)]}}),sendInteractive(_0x466e4e,_0x12ee5f,'╭─❏\x20「\x20Wᴇᴀᴛʜᴇʀ」\x0a│\x0a│\x20📍\x20'+_0x524190+',\x20'+_0x2faac6+'\x0a│\x20☁️\x20'+_0x575e27+'\x0a│\x20🌡️\x20Temp:\x20'+_0x1ae981+_0x56f91a(0x106)+_0xda3e6e+'°C)\x0a│\x20💧\x20Humidity:\x20'+_0x10791a+'%\x0a│\x20💨\x20Wind:\x20'+_0x1ba9d5+_0x56f91a(0x116)+_0x48e63e+_0x56f91a(0x10a));}catch(_0x1e8e0d){return await _0x466e4e['sendMessage'](_0x12ee5f['chat'],{'react':{'text':'❌','key':_0x12ee5f[_0x56f91a(0x120)]}}),sendInteractive(_0x466e4e,_0x12ee5f,'╭─❏\x20「\x20Wᴇᴀᴛʜᴇʀ」\x0a│\x0a│\x20Weather\x20API\x20is\x20throwing\x20a\x20tantrum.\x20Try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'weather',
+    aliases: ['wthr', 'forecast', 'temp'],
+    description: 'Get current weather for any city',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const city = (text || '').trim();
+        if (!city) {
+            return sendInteractive(client, m, `╭─❏ 「 Wᴇᴀᴛʜᴇʀ」
+│
+│ Give me a city name.\n│ Usage: .weather Nairobi\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const res = await axios.get(`https://wttr.in/${encodeURIComponent(city)}?format=j1`, { timeout: 10000 });
+            const w = res.data.current_condition?.[0];
+            const area = res.data.nearest_area?.[0];
+            if (!w) throw new Error('No data');
+            const areaName = area?.areaName?.[0]?.value || city;
+            const country = area?.country?.[0]?.value || '';
+            const desc = w.weatherDesc?.[0]?.value || '';
+            const tempC = w.temp_C || '?';
+            const feelsC = w.FeelsLikeC || '?';
+            const humidity = w.humidity || '?';
+            const wind = w.windspeedKmph || '?';
+            const visibility = w.visibility || '?';
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Wᴇᴀᴛʜᴇʀ」
+│
+│ 📍 ${areaName}, ${country}\n│ ☁️ ${desc}\n│ 🌡️ Temp: ${tempC}°C (Feels ${feelsC}°C)\n│ 💧 Humidity: ${humidity}%\n│ 💨 Wind: ${wind} km/h\n│ 👁️ Visibility: ${visibility} km\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Wᴇᴀᴛʜᴇʀ」
+│
+│ Weather API is throwing a tantrum. Try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

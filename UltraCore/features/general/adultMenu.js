@@ -1,1 +1,54 @@
-const a0_0x45406d=a0_0x5ead;(function(_0x450d6f,_0x52397f){const _0x142359=a0_0x5ead,_0x3a16b3=_0x450d6f();while(!![]){try{const _0x5329b1=parseInt(_0x142359(0x9d))/0x1*(parseInt(_0x142359(0x9f))/0x2)+parseInt(_0x142359(0xa7))/0x3+parseInt(_0x142359(0xa4))/0x4+-parseInt(_0x142359(0x99))/0x5*(parseInt(_0x142359(0x9e))/0x6)+parseInt(_0x142359(0xa0))/0x7+-parseInt(_0x142359(0xae))/0x8+-parseInt(_0x142359(0x9a))/0x9;if(_0x5329b1===_0x52397f)break;else _0x3a16b3['push'](_0x3a16b3['shift']());}catch(_0x99a045){_0x3a16b3['push'](_0x3a16b3['shift']());}}}(a0_0x490c,0xc14b8));function a0_0x5ead(_0xa7d3a1,_0x41410f){_0xa7d3a1=_0xa7d3a1-0x98;const _0x490ce7=a0_0x490c();let _0x5ead11=_0x490ce7[_0xa7d3a1];return _0x5ead11;}import{DateTime}from'luxon';import{getSettings}from'../../database/config.js';function a0_0x490c(){const _0x42b4ee=['nsfwmenu','sendMessage','split','+18','https://github.com/johntezali56/UltraTech-MD','prefix','9147376mdDBmr','toLowerCase','23830UrFNJx','16377471jVWvWg','chat','map','7475CnerdN','1356ozKvKs','244plxefX','9380609MuUOsd','toUpperCase','join','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','6173052puElWC','reactKey','UltraTech-MD\x20WA\x20bot','3110079thDTxE'];a0_0x490c=function(){return _0x42b4ee;};return a0_0x490c();}import{getAdultMenuCommands,formatCommandList,formatMenuHeader,formatMenuFooter}from'../../libraries/menuCommands.js';export default{'name':a0_0x45406d(0xa8),'aliases':[],'description':'Displays\x20only\x20the\x20+18\x20menu','run':async _0x1dfe72=>{const _0x1ac5af=a0_0x45406d,{client:_0x5022da,m:_0x383ba2,pict:_0x404aa5}=_0x1dfe72;await _0x5022da[_0x1ac5af(0xa9)](_0x383ba2[_0x1ac5af(0x9b)],{'react':{'text':'⌛','key':_0x383ba2[_0x1ac5af(0xa5)]}});const _0x306eab=_0x1ac5af(0xa3),_0x21dd4c=await getSettings(),_0x5bb29c=_0x21dd4c[_0x1ac5af(0xad)]||'',_0x3e103e=(_0x2439d3,_0x3365a9=![])=>{const _0x403f6f=_0x1ac5af,_0x4f0d12={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x3365a9?_0x2439d3[_0x403f6f(0xa1)]():_0x2439d3[_0x403f6f(0x98)]())[_0x403f6f(0xaa)]('')[_0x403f6f(0x9c)](_0x573a17=>_0x4f0d12[_0x573a17]||_0x573a17)[_0x403f6f(0xa2)]('');};let _0x32da44=await formatMenuHeader(_0x1ac5af(0xab),_0x5bb29c);const _0x19acfa=await getAdultMenuCommands();_0x32da44+=await formatCommandList(_0x19acfa)+'\x0a',_0x32da44+=await formatMenuFooter(),_0x32da44+='>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',await _0x5022da[_0x1ac5af(0xa9)](_0x383ba2['chat'],{'react':{'text':'⌛','key':_0x383ba2[_0x1ac5af(0xa5)]}}),await _0x5022da[_0x1ac5af(0xa9)](_0x383ba2['chat'],{'text':_0x32da44,'contextInfo':{'externalAdReply':{'showAdAttribution':![],'title':_0x1ac5af(0xa6),'body':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','thumbnail':_0x404aa5,'sourceUrl':_0x1ac5af(0xac),'mediaType':0x1,'renderLargerThumbnail':!![]}}});}};
+import { DateTime } from 'luxon';
+import { getSettings } from '../../database/config.js';
+import { getAdultMenuCommands, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'nsfwmenu',
+  aliases: [],
+  description: 'Displays only the +18 menu',
+  run: async (context) => {
+    const { client, m, pict } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const botname = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = await formatMenuHeader('+18', effectivePrefix);
+
+    const commandFiles = await getAdultMenuCommands();
+    menuText += (await formatCommandList(commandFiles)) + '\n';
+
+    menuText += await formatMenuFooter();
+    menuText += `> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    await client.sendMessage(m.chat, {
+      text: menuText,
+      contextInfo: {
+        externalAdReply: {
+          showAdAttribution: false,
+          title: `UltraTech-MD WA bot`,
+          body: `𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+          thumbnail: pict,
+          sourceUrl: `https://github.com/johntezali56/UltraTech-MD`,
+          mediaType: 1,
+          renderLargerThumbnail: true
+        }
+      }
+    });
+  }
+};

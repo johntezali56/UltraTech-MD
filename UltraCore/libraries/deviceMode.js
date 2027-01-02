@@ -1,1 +1,13 @@
-(function(_0x30bebc,_0x4a7e99){const _0x30a636=a0_0x7aff,_0x526840=_0x30bebc();while(!![]){try{const _0x39fa12=parseInt(_0x30a636(0xee))/0x1*(-parseInt(_0x30a636(0xf3))/0x2)+-parseInt(_0x30a636(0xed))/0x3+parseInt(_0x30a636(0xec))/0x4+parseInt(_0x30a636(0xf0))/0x5+parseInt(_0x30a636(0xf8))/0x6*(-parseInt(_0x30a636(0xf7))/0x7)+-parseInt(_0x30a636(0xf4))/0x8+-parseInt(_0x30a636(0xf6))/0x9*(-parseInt(_0x30a636(0xf2))/0xa);if(_0x39fa12===_0x4a7e99)break;else _0x526840['push'](_0x526840['shift']());}catch(_0x521a63){_0x526840['push'](_0x526840['shift']());}}}(a0_0x34a3,0xcf3bd));function a0_0x7aff(_0x126cf5,_0x547f9f){_0x126cf5=_0x126cf5-0xe9;const _0x34a320=a0_0x34a3();let _0x7aff92=_0x34a320[_0x126cf5];return _0x7aff92;}function a0_0x34a3(){const _0x3cd813=['1866684reLWAA','1574049XcdKPw','DEVICE','4127085Gyjsrf','android','510yiJeQP','2pDyURK','10261824qykqBn','default','775044aGTEsu','7VQFPTI','8227230pQxbSi','device','ios','toLowerCase','1926824AAGhbw'];a0_0x34a3=function(){return _0x3cd813;};return a0_0x34a3();}import{runtimeEnv}from'../configuration/settings.js';import{getCachedSettings}from'./settingsCache.js';export async function getDeviceMode(){const _0x241143=a0_0x7aff;try{const _0x28b6c4=await getCachedSettings(),_0x40028b=(_0x28b6c4?.[_0x241143(0xe9)]||runtimeEnv['DEVICE']||'default')[_0x241143(0xeb)]()['trim']();return _0x40028b===_0x241143(0xea)?'ios':_0x241143(0xf1);}catch{const _0x45e68a=(runtimeEnv[_0x241143(0xef)]||_0x241143(0xf5))[_0x241143(0xeb)]()['trim']();return _0x45e68a===_0x241143(0xea)?'ios':_0x241143(0xf1);}}
+import { runtimeEnv } from '../configuration/settings.js';
+import { getCachedSettings } from './settingsCache.js';
+
+export async function getDeviceMode() {
+    try {
+        const settings = await getCachedSettings();
+        const val = (settings?.device || runtimeEnv.DEVICE || 'default').toLowerCase().trim();
+        return val === 'ios' ? 'ios' : 'android';
+    } catch {
+        const envVal = (runtimeEnv.DEVICE || 'default').toLowerCase().trim();
+        return envVal === 'ios' ? 'ios' : 'android';
+    }
+}

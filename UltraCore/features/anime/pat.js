@@ -1,1 +1,25 @@
-function a0_0x45b2(_0x2ab338,_0x3f54ed){_0x2ab338=_0x2ab338-0x179;const _0x5761c4=a0_0x5761();let _0x45b2a3=_0x5761c4[_0x2ab338];return _0x45b2a3;}const a0_0x502136=a0_0x45b2;function a0_0x5761(){const _0x4e6c14=['pat','8Orxytu','136543NcMdgy','Send\x20a\x20headpat\x20anime\x20gif','2019800fDmxzW','2505979aQmozp','336914gtJsPX','6HGcxdY','reactKey','6623433wlGTiH','18vSKgNp','430RZFdvj','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20No\x20pats\x20available!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20Pᴀᴛ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','sendMessage','265566ugLaaE','2636268kPjuhx'];a0_0x5761=function(){return _0x4e6c14;};return a0_0x5761();}(function(_0x3f390c,_0x2752a3){const _0x39d775=a0_0x45b2,_0x1ad101=_0x3f390c();while(!![]){try{const _0x5034de=parseInt(_0x39d775(0x180))/0x1+-parseInt(_0x39d775(0x184))/0x2*(parseInt(_0x39d775(0x18a))/0x3)+parseInt(_0x39d775(0x179))/0x4+parseInt(_0x39d775(0x17e))/0x5+-parseInt(_0x39d775(0x181))/0x6*(parseInt(_0x39d775(0x17f))/0x7)+-parseInt(_0x39d775(0x17b))/0x8*(-parseInt(_0x39d775(0x183))/0x9)+-parseInt(_0x39d775(0x185))/0xa*(parseInt(_0x39d775(0x17c))/0xb);if(_0x5034de===_0x2752a3)break;else _0x1ad101['push'](_0x1ad101['shift']());}catch(_0x28103a){_0x1ad101['push'](_0x1ad101['shift']());}}}(a0_0x5761,0x6d3c0));import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x502136(0x17a),'aliases':['headpat','animepat'],'description':a0_0x502136(0x17d),'run':async _0x75d609=>{const _0x29b299=a0_0x502136,{client:_0x15d1c7,m:_0x3a78ca}=_0x75d609;try{await _0x15d1c7[_0x29b299(0x189)](_0x3a78ca[_0x29b299(0x188)],{'react':{'text':'⌛','key':_0x3a78ca[_0x29b299(0x182)]}});const _0x5b4c71=await getAnime('pat');await _0x15d1c7[_0x29b299(0x189)](_0x3a78ca[_0x29b299(0x188)],{'react':{'text':'✅','key':_0x3a78ca[_0x29b299(0x182)]}}),await _0x15d1c7[_0x29b299(0x189)](_0x3a78ca[_0x29b299(0x188)],{'image':{'url':_0x5b4c71},'caption':_0x29b299(0x187)});}catch(_0x33bd58){await _0x15d1c7[_0x29b299(0x189)](_0x3a78ca['chat'],{'react':{'text':'❌','key':_0x3a78ca[_0x29b299(0x182)]}}),await sendInteractive(_0x15d1c7,_0x3a78ca,_0x29b299(0x186));}}};
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'pat',
+    aliases: ['headpat', 'animepat'],
+    description: 'Send a headpat anime gif',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('pat');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Pᴀᴛ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ No pats available!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

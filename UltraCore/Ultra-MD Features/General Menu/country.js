@@ -1,1 +1,42 @@
-const a0_0x1b859a=a0_0x5070;function a0_0x5070(_0x426adc,_0x261590){_0x426adc=_0x426adc-0x79;const _0x47685e=a0_0x4768();let _0x507031=_0x47685e[_0x426adc];return _0x507031;}function a0_0x4768(){const _0x202247=['\x0a│\x20🏙️\x20Capital:\x20','not\x20found','name','flag','54okITuZ','map','Get\x20information\x20about\x20a\x20country','╭─❏\x20「\x20Cᴏᴜɴᴛʀʏ\x20Iɴғᴏ」\x0a│\x0a│\x20','240MyOrFh','subregion','2264416WBUMwW','╭─❏\x20「\x20Cᴏᴜɴᴛʀʏ\x20Iɴғᴏ」\x0a│\x0a│\x20Usage:\x20.country\x20Kenya\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','12tAVMzp','1587957iapGRa','400jMBisj','448129yIhqUg','reactKey','official','languages','population','chat','\x20/\x20','941854VlbtvY','currencies','sendMessage','2673372KBYEVs','\x0a│\x20👥\x20Population:\x20','data','9MCCrOe','\x0a│\x20🗣️\x20Language(s):\x20','capital','1266735CcccVY','6oGoJca','1297331QGmISI'];a0_0x4768=function(){return _0x202247;};return a0_0x4768();}(function(_0x1dd899,_0x166c9b){const _0x28be51=a0_0x5070,_0x4fb584=_0x1dd899();while(!![]){try{const _0x9dd4bb=parseInt(_0x28be51(0x87))/0x1+parseInt(_0x28be51(0x7c))/0x2*(parseInt(_0x28be51(0x82))/0x3)+-parseInt(_0x28be51(0x95))/0x4*(parseInt(_0x28be51(0x85))/0x5)+-parseInt(_0x28be51(0x86))/0x6*(parseInt(_0x28be51(0x96))/0x7)+-parseInt(_0x28be51(0x92))/0x8*(-parseInt(_0x28be51(0x8c))/0x9)+parseInt(_0x28be51(0x97))/0xa*(parseInt(_0x28be51(0x98))/0xb)+parseInt(_0x28be51(0x90))/0xc*(-parseInt(_0x28be51(0x7f))/0xd);if(_0x9dd4bb===_0x166c9b)break;else _0x4fb584['push'](_0x4fb584['shift']());}catch(_0x31f773){_0x4fb584['push'](_0x4fb584['shift']());}}}(a0_0x4768,0xe50e4));import a0_0x370f5d from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'country','aliases':['countryinfo','nation',a0_0x1b859a(0x8b)],'description':a0_0x1b859a(0x8e),'run':async _0x4ecd00=>{const _0x1288bd=a0_0x1b859a,{client:_0x3da447,m:_0x3a97f2,text:_0x3a74be}=_0x4ecd00;await _0x3da447[_0x1288bd(0x7e)](_0x3a97f2[_0x1288bd(0x7a)],{'react':{'text':'⌛','key':_0x3a97f2[_0x1288bd(0x99)]}});const _0x246687=(_0x3a74be||'')['trim']();if(!_0x246687)return sendInteractive(_0x3da447,_0x3a97f2,_0x1288bd(0x93));try{await _0x3da447[_0x1288bd(0x7e)](_0x3a97f2[_0x1288bd(0x7a)],{'react':{'text':'⌛','key':_0x3a97f2[_0x1288bd(0x99)]}});const _0x141d15=await a0_0x370f5d['get']('https://restcountries.com/v3.1/name/'+encodeURIComponent(_0x246687)+'?fullText=true',{'timeout':0x1f40}),_0x366beb=_0x141d15[_0x1288bd(0x81)]?.[0x0];if(!_0x366beb)throw new Error(_0x1288bd(0x89));const _0x19de1f=_0x366beb[_0x1288bd(0x8a)]?.['common']||_0x246687,_0x574617=_0x366beb[_0x1288bd(0x8a)]?.[_0x1288bd(0x9a)]||'',_0x4759fe=(_0x366beb[_0x1288bd(0x84)]||['?'])[0x0],_0x3f08bc=_0x366beb['region']||'?',_0x1490d9=_0x366beb[_0x1288bd(0x91)]||'',_0x22d1ac=(_0x366beb[_0x1288bd(0x79)]||0x0)['toLocaleString'](),_0x3a7363=Object['values'](_0x366beb[_0x1288bd(0x7d)]||{})[_0x1288bd(0x8d)](_0x3a81ce=>_0x3a81ce[_0x1288bd(0x8a)]+'\x20('+(_0x3a81ce['symbol']||'?')+')')[_0x1288bd(0x94)](',\x20')||'?',_0xcece5f=Object['values'](_0x366beb[_0x1288bd(0x9b)]||{})[_0x1288bd(0x94)](',\x20')||'?',_0x34ed89=_0x366beb[_0x1288bd(0x8b)]||'';return await _0x3da447[_0x1288bd(0x7e)](_0x3a97f2[_0x1288bd(0x7a)],{'react':{'text':'✅','key':_0x3a97f2[_0x1288bd(0x99)]}}),sendInteractive(_0x3da447,_0x3a97f2,_0x1288bd(0x8f)+_0x34ed89+'\x20'+_0x19de1f+'\x0a│\x20📋\x20Official:\x20'+_0x574617+_0x1288bd(0x88)+_0x4759fe+'\x0a│\x20🌍\x20Region:\x20'+_0x3f08bc+(_0x1490d9?_0x1288bd(0x7b)+_0x1490d9:'')+_0x1288bd(0x80)+_0x22d1ac+'\x0a│\x20💰\x20Currency:\x20'+_0x3a7363+_0x1288bd(0x83)+_0xcece5f+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch{return await _0x3da447[_0x1288bd(0x7e)](_0x3a97f2['chat'],{'react':{'text':'❌','key':_0x3a97f2['reactKey']}}),sendInteractive(_0x3da447,_0x3a97f2,'╭─❏\x20「\x20Cᴏᴜɴᴛʀʏ\x20Iɴғᴏ」\x0a│\x0a│\x20Country\x20not\x20found.\x20Did\x20you\x20make\x20it\x20up?\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'country',
+    aliases: ['countryinfo', 'nation', 'flag'],
+    description: 'Get information about a country',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const query = (text || '').trim();
+        if (!query) {
+            return sendInteractive(client, m, `╭─❏ 「 Cᴏᴜɴᴛʀʏ Iɴғᴏ」
+│
+│ Usage: .country Kenya\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const res = await axios.get(`https://restcountries.com/v3.1/name/${encodeURIComponent(query)}?fullText=true`, { timeout: 8000 });
+            const c = res.data?.[0];
+            if (!c) throw new Error('not found');
+            const name = c.name?.common || query;
+            const official = c.name?.official || '';
+            const capital = (c.capital || ['?'])[0];
+            const region = c.region || '?';
+            const sub = c.subregion || '';
+            const pop = (c.population || 0).toLocaleString();
+            const currencies = Object.values(c.currencies || {}).map(cu => `${cu.name} (${cu.symbol || '?'})`).join(', ') || '?';
+            const langs = Object.values(c.languages || {}).join(', ') || '?';
+            const flag = c.flag || '';
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Cᴏᴜɴᴛʀʏ Iɴғᴏ」
+│
+│ ${flag} ${name}\n│ 📋 Official: ${official}\n│ 🏙️ Capital: ${capital}\n│ 🌍 Region: ${region}${sub ? ' / ' + sub : ''}\n│ 👥 Population: ${pop}\n│ 💰 Currency: ${currencies}\n│ 🗣️ Language(s): ${langs}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Cᴏᴜɴᴛʀʏ Iɴғᴏ」
+│
+│ Country not found. Did you make it up?\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

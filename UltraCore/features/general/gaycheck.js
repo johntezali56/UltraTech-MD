@@ -1,1 +1,288 @@
-(function(_0x42b732,_0x49231e){const _0x2b52e5=a0_0x3331,_0x3e7582=_0x42b732();while(!![]){try{const _0x2a046c=-parseInt(_0x2b52e5(0x1d5))/0x1*(-parseInt(_0x2b52e5(0x19f))/0x2)+-parseInt(_0x2b52e5(0x19d))/0x3*(-parseInt(_0x2b52e5(0x1c4))/0x4)+-parseInt(_0x2b52e5(0x1cb))/0x5*(parseInt(_0x2b52e5(0x1da))/0x6)+parseInt(_0x2b52e5(0x1a2))/0x7+-parseInt(_0x2b52e5(0x1a7))/0x8*(-parseInt(_0x2b52e5(0x1bd))/0x9)+-parseInt(_0x2b52e5(0x197))/0xa*(parseInt(_0x2b52e5(0x1b5))/0xb)+-parseInt(_0x2b52e5(0x1a1))/0xc;if(_0x2a046c===_0x49231e)break;else _0x3e7582['push'](_0x3e7582['shift']());}catch(_0x5bb61e){_0x3e7582['push'](_0x3e7582['shift']());}}}(a0_0x9563,0xbbf06));function a0_0x3331(_0x1f4208,_0x373c0){_0x1f4208=_0x1f4208-0x18c;const _0x95633f=a0_0x9563();let _0x3331ac=_0x95633f[_0x1f4208];return _0x3331ac;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'gaycheck','aliases':['gaymeter','gcheck','howgay'],'description':'Checks\x20gay\x20percentage\x20with\x20ultratech,\x20violent,\x20and\x20realistic\x20roasts','run':async _0x1486c4=>{const _0x18e0b3=a0_0x3331,{client:_0x12006d,m:_0x37fe7c}=_0x1486c4;await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c[_0x18e0b3(0x1d8)],{'react':{'text':'⌛','key':_0x37fe7c['reactKey']}});try{let _0x13c597=null,_0x36b6ef=null;console[_0x18e0b3(0x1d0)](_0x18e0b3(0x1e8)+_0x37fe7c[_0x18e0b3(0x194)]+_0x18e0b3(0x1ed)+JSON[_0x18e0b3(0x1dd)](_0x37fe7c['mentionedJid'])+',\x20quotedSender='+(_0x37fe7c[_0x18e0b3(0x1d7)]?.['sender']||_0x18e0b3(0x1bc)));if(_0x37fe7c[_0x18e0b3(0x194)]&&_0x37fe7c[_0x18e0b3(0x192)]&&_0x37fe7c[_0x18e0b3(0x192)][_0x18e0b3(0x1ec)]>0x0)console[_0x18e0b3(0x1d0)](_0x18e0b3(0x1de)+JSON[_0x18e0b3(0x1dd)](_0x37fe7c[_0x18e0b3(0x192)])),_0x13c597=_0x37fe7c[_0x18e0b3(0x192)][0x0];else _0x37fe7c[_0x18e0b3(0x1d7)]&&_0x37fe7c[_0x18e0b3(0x1d7)]['sender']?(console[_0x18e0b3(0x1d0)]('Quoted\x20sender:\x20'+_0x37fe7c[_0x18e0b3(0x1d7)][_0x18e0b3(0x18e)]),_0x13c597=_0x37fe7c[_0x18e0b3(0x1d7)][_0x18e0b3(0x18e)]):(console[_0x18e0b3(0x1d0)](_0x18e0b3(0x19e)+_0x37fe7c['sender']),_0x13c597=_0x37fe7c[_0x18e0b3(0x18e)]);if(!_0x13c597||typeof _0x13c597!==_0x18e0b3(0x1c8)||!_0x13c597[_0x18e0b3(0x1d4)](_0x18e0b3(0x1ac))&&!_0x13c597['includes'](_0x18e0b3(0x1b3)))return console[_0x18e0b3(0x1ba)](_0x18e0b3(0x1d9)+JSON[_0x18e0b3(0x1dd)](_0x13c597)),await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c[_0x18e0b3(0x1d8)],{'react':{'text':'⌛','key':_0x37fe7c['reactKey']}}),await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c[_0x18e0b3(0x1d8)],{'react':{'text':'❌','key':_0x37fe7c['reactKey']}})[_0x18e0b3(0x1e0)](()=>{}),sendInteractive(_0x12006d,_0x37fe7c,_0x18e0b3(0x18d));_0x36b6ef=_0x13c597[_0x18e0b3(0x1bf)]('@')[0x0];if(!_0x36b6ef)return console['error']('Failed\x20to\x20extract\x20target\x20number\x20from\x20JID:\x20'+_0x13c597),await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c[_0x18e0b3(0x1d8)],{'react':{'text':'❌','key':_0x37fe7c['reactKey']}})[_0x18e0b3(0x1e0)](()=>{}),sendInteractive(_0x12006d,_0x37fe7c,_0x18e0b3(0x198));const _0x3e2ccc=await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c['chat'],{'text':_0x18e0b3(0x1b6)+_0x36b6ef+_0x18e0b3(0x196),'mentions':[_0x13c597]});await new Promise(_0x162f41=>setTimeout(_0x162f41,0x3e8+Math['random']()*0x7d0));const _0x546ee4=Math[_0x18e0b3(0x1b0)](Math[_0x18e0b3(0x1e6)]()*0x65);let _0xb1f873,_0x3c4e15;if(_0x546ee4===0x0)_0xb1f873='STRAIGHTER\x20THAN\x20A\x20FUCKING\x20RULER!\x20You\x27re\x20so\x20dull\x20you\x20make\x20cardboard\x20look\x20spicy,\x20you\x20basic-ass\x20rock!',_0x3c4e15=_0x18e0b3(0x1c9);else{if(_0x546ee4<=0x2)_0xb1f873=_0x18e0b3(0x1d6),_0x3c4e15='📏';else{if(_0x546ee4<=0x4)_0xb1f873='ZERO\x20SPARKS!\x20You\x27re\x20straighter\x20than\x20a\x20flatline,\x20you\x20boring-ass\x20zombie!',_0x3c4e15='😴';else{if(_0x546ee4<=0x6)_0xb1f873=_0x18e0b3(0x1c3),_0x3c4e15='🪨';else{if(_0x546ee4<=0x8)_0xb1f873=_0x18e0b3(0x1e5),_0x3c4e15='👀';else{if(_0x546ee4<=0xa)_0xb1f873=_0x18e0b3(0x1c2),_0x3c4e15='💡';else{if(_0x546ee4<=0xc)_0xb1f873=_0x18e0b3(0x1ca),_0x3c4e15='🤫';else{if(_0x546ee4<=0xe)_0xb1f873=_0x18e0b3(0x1c6),_0x3c4e15='😢';else{if(_0x546ee4<=0x10)_0xb1f873=_0x18e0b3(0x1a3),_0x3c4e15='🧐';else{if(_0x546ee4<=0x12)_0xb1f873='CAUGHT\x20IN\x204K!\x20You\x27re\x20pretending\x20it\x27s\x20just\x20\x27vibes,\x27\x20but\x20we\x20all\x20see\x20through\x20you,\x20you\x20lying\x20prick!',_0x3c4e15='📸';else{if(_0x546ee4<=0x14)_0xb1f873='TEETERING\x20ON\x20THE\x20EDGE!\x20You\x27re\x20one\x20rom-com\x20away\x20from\x20a\x20full\x20identity\x20crisis,\x20you\x20chaotic\x20dumbass!',_0x3c4e15='🧭';else{if(_0x546ee4<=0x16)_0xb1f873='RAINBOW\x20DUST\x20SPOTTED!\x20You\x27ve\x20tried\x20on\x20someone\x27s\x20glitter\x20and\x20liked\x20it,\x20you\x20sneaky\x20bastard!',_0x3c4e15='✨';else{if(_0x546ee4<=0x18)_0xb1f873='HALFWAY\x20TO\x20FABULOUS!\x20You\x27re\x20dipping\x20toes\x20in\x20the\x20gay\x20pool\x20but\x20too\x20scared\x20to\x20dive,\x20you\x20cowardly\x20twink!',_0x3c4e15='🏊';else{if(_0x546ee4<=0x1a)_0xb1f873=_0x18e0b3(0x1f0),_0x3c4e15='🍹';else{if(_0x546ee4<=0x1c)_0xb1f873=_0x18e0b3(0x1e4),_0x3c4e15='🚨';else{if(_0x546ee4<=0x1e)_0xb1f873='VIBING\x20HARD!\x20You\x27ve\x20got\x20a\x20secret\x20Pinterest\x20board\x20for\x20\x27aesthetic\x27\x20boys,\x20you\x20shady\x20queer!',_0x3c4e15='📌';else{if(_0x546ee4<=0x20)_0xb1f873=_0x18e0b3(0x1ef),_0x3c4e15='🌈';else{if(_0x546ee4<=0x22)_0xb1f873=_0x18e0b3(0x1eb),_0x3c4e15='⚖️';else{if(_0x546ee4<=0x24)_0xb1f873=_0x18e0b3(0x1be),_0x3c4e15=_0x18e0b3(0x1db);else{if(_0x546ee4<=0x26)_0xb1f873=_0x18e0b3(0x1ee),_0x3c4e15='🎭';else{if(_0x546ee4<=0x28)_0xb1f873=_0x18e0b3(0x1e3),_0x3c4e15='😉';else{if(_0x546ee4<=0x2a)_0xb1f873='GAYDAR\x20SCREAMING!\x20You\x27re\x20vibing\x20harder\x20than\x20a\x20drag\x20show\x20finale,\x20you\x20fabulous\x20menace!',_0x3c4e15='🔊';else{if(_0x546ee4<=0x2c)_0xb1f873=_0x18e0b3(0x1d3),_0x3c4e15='🪞';else{if(_0x546ee4<=0x2e)_0xb1f873='RAINBOW\x20IN\x20TRAINING!\x20You\x27re\x20practicing\x20your\x20strut\x20for\x20the\x20parade,\x20you\x20wannabe\x20icon!',_0x3c4e15=_0x18e0b3(0x1a6);else{if(_0x546ee4<=0x30)_0xb1f873=_0x18e0b3(0x1ea),_0x3c4e15='💄';else{if(_0x546ee4<=0x32)_0xb1f873='PERFECTLY\x20BALANCED\x20MESS!\x20You\x27re\x2050/50\x20and\x20causing\x20chaos\x20everywhere,\x20you\x20unhinged\x20bisexual\x20disaster!',_0x3c4e15='⚖️';else{if(_0x546ee4<=0x34)_0xb1f873='TIPPING\x20INTO\x20GAYNESS!\x20You\x27re\x20leaning\x20so\x20hard\x20you\x27re\x20about\x20to\x20fall\x20into\x20a\x20rainbow,\x20you\x20clumsy\x20fuck!',_0x3c4e15='🌈';else{if(_0x546ee4<=0x36)_0xb1f873='GAY\x20VIBES\x20CONFIRMED!\x20You\x27re\x20out\x20here\x20stealing\x20hearts\x20and\x20lying\x20about\x20it,\x20you\x20sneaky\x20slut!',_0x3c4e15='💖';else{if(_0x546ee4<=0x38)_0xb1f873=_0x18e0b3(0x19c),_0x3c4e15=_0x18e0b3(0x1db);else{if(_0x546ee4<=0x3a)_0xb1f873='GLITTER\x20IN\x20YOUR\x20BLOOD!\x20You\x27re\x20gayer\x20than\x20a\x20unicorn\x27s\x20fever\x20dream,\x20you\x20sparkling\x20freak!',_0x3c4e15='🦄';else{if(_0x546ee4<=0x3c)_0xb1f873=_0x18e0b3(0x193),_0x3c4e15='👑';else{if(_0x546ee4<=0x3e)_0xb1f873='FABULOUS\x20AND\x20UNHINGED!\x20You\x27re\x20so\x20gay\x20you\x20make\x20rainbows\x20look\x20basic,\x20you\x20chaotic\x20icon!',_0x3c4e15='🌈🔥';else{if(_0x546ee4<=0x40)_0xb1f873='GAY\x20AS\x20A\x20DISCO\x20BALL!\x20You\x27re\x20shining\x20so\x20bright\x20you\x27re\x20blinding\x20us,\x20you\x20radiant\x20slut!',_0x3c4e15='🪩';else{if(_0x546ee4<=0x42)_0xb1f873=_0x18e0b3(0x1af),_0x3c4e15='🎉';else{if(_0x546ee4<=0x44)_0xb1f873='GAY\x20OVERDRIVE!\x20You\x27re\x20so\x20queer\x20you\x27re\x20rewriting\x20the\x20laws\x20of\x20fabulousness,\x20you\x20untouchable\x20legend!',_0x3c4e15='⚡';else{if(_0x546ee4<=0x46)_0xb1f873=_0x18e0b3(0x195),_0x3c4e15=_0x18e0b3(0x18c);else{if(_0x546ee4<=0x48)_0xb1f873='GAY\x20ICON\x20IN\x20TRAINING!\x20You\x27re\x20one\x20wig\x20away\x20from\x20stealing\x20the\x20spotlight,\x20you\x20rising\x20star!',_0x3c4e15='🌟';else{if(_0x546ee4<=0x4a)_0xb1f873=_0x18e0b3(0x1a8),_0x3c4e15='🍾';else{if(_0x546ee4<=0x4c)_0xb1f873='QUEER\x20LEGEND\x20VIBES!\x20You\x27re\x20so\x20gay\x20you\x20make\x20the\x20rainbow\x20jealous,\x20you\x20radiant\x20bastard!',_0x3c4e15='🏳️‍🌈🔥';else{if(_0x546ee4<=0x4e)_0xb1f873=_0x18e0b3(0x1cc),_0x3c4e15='✨';else{if(_0x546ee4<=0x50)_0xb1f873=_0x18e0b3(0x1df),_0x3c4e15='🌌';else{if(_0x546ee4<=0x52)_0xb1f873=_0x18e0b3(0x1b1),_0x3c4e15='🔥🏳️‍🌈';else{if(_0x546ee4<=0x54)_0xb1f873='GAY\x20TRANSCENDENCE!\x20You\x27re\x20so\x20queer\x20you\x27re\x20rewriting\x20the\x20spectrum,\x20you\x20ethereal\x20legend!',_0x3c4e15='🪐';else{if(_0x546ee4<=0x56)_0xb1f873=_0x18e0b3(0x1a0),_0x3c4e15='💥';else{if(_0x546ee4<=0x58)_0xb1f873=_0x18e0b3(0x1cf),_0x3c4e15='🌠';else{if(_0x546ee4<=0x5a)_0xb1f873='RAINBOW\x20OVERLORD!\x20You\x27re\x20ruling\x20the\x20gay\x20multiverse\x20with\x20an\x20iron\x20glitter\x20fist,\x20you\x20supreme\x20diva!',_0x3c4e15=_0x18e0b3(0x1ae);else{if(_0x546ee4<=0x5c)_0xb1f873=_0x18e0b3(0x191),_0x3c4e15='🛐';else{if(_0x546ee4<=0x5e)_0xb1f873=_0x18e0b3(0x1d1),_0x3c4e15=_0x18e0b3(0x1e2);else{if(_0x546ee4<=0x60)_0xb1f873='GAY\x20APOCALYPSE\x20TRIGGER!\x20You\x27re\x20so\x20queer\x20you\x27re\x20ending\x20straightness\x20forever,\x20you\x20cataclysmic\x20legend!',_0x3c4e15=_0x18e0b3(0x1c0);else _0x546ee4<=0x62?(_0xb1f873=_0x18e0b3(0x19a),_0x3c4e15='🪐🔥'):(_0xb1f873=_0x18e0b3(0x1e1),_0x3c4e15=_0x18e0b3(0x1ad));}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}}let _0x5cb827='';if(_0x546ee4<0x14)_0x5cb827=_0x18e0b3(0x1b9);else{if(_0x546ee4>0x50)_0x5cb827='\x20The\x20universe\x20bows\x20to\x20your\x20fabulousness,\x20you\x20untouchable\x20rainbow\x20deity!';else{const _0x10ea1b=[_0x18e0b3(0x1a9),_0x18e0b3(0x1e9),_0x18e0b3(0x18f),_0x18e0b3(0x1b2),_0x18e0b3(0x1f1),_0x18e0b3(0x1ce),_0x18e0b3(0x1c1),_0x18e0b3(0x1b8),_0x18e0b3(0x19b),_0x18e0b3(0x1cd),'\x20Your\x20life\x27s\x20a\x20bigger\x20mess\x20than\x20a\x20clown\x27s\x20makeup!',_0x18e0b3(0x190),_0x18e0b3(0x1c7),_0x18e0b3(0x1d2),'\x20Your\x20face\x20is\x20a\x20war\x20crime\x20against\x20aesthetics!','\x20You\x27re\x20so\x20dull\x20you\x20make\x20spreadsheets\x20cry!',_0x18e0b3(0x1b4),_0x18e0b3(0x1c5),'\x20Your\x20life\x27s\x20a\x20bigger\x20tragedy\x20than\x20a\x20soap\x20opera!','\x20You\x27re\x20the\x20human\x20equivalent\x20of\x20a\x20wet\x20sock!'];_0x5cb827=_0x10ea1b[Math[_0x18e0b3(0x1b0)](Math['random']()*_0x10ea1b['length'])];}}const _0x5b9788=_0x18e0b3(0x1aa)+_0x36b6ef+_0x18e0b3(0x1ab)+_0x546ee4+'%\x20'+_0x3c4e15+_0x18e0b3(0x199)+_0xb1f873+_0x5cb827+_0x18e0b3(0x1e7);await _0x12006d['sendMessage'](_0x37fe7c['chat'],{'text':_0x5b9788,'mentions':[_0x13c597]});if(_0x3e2ccc&&_0x3e2ccc[_0x18e0b3(0x1bb)])try{await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c[_0x18e0b3(0x1d8)],{'delete':_0x3e2ccc['key']});}catch(_0x4a7ad1){await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c[_0x18e0b3(0x1d8)],{'react':{'text':'❌','key':_0x37fe7c[_0x18e0b3(0x1dc)]}})[_0x18e0b3(0x1e0)](()=>{}),console['error'](_0x18e0b3(0x1a5)+_0x4a7ad1[_0x18e0b3(0x1f2)]);}}catch(_0x14decd){await _0x12006d[_0x18e0b3(0x1a4)](_0x37fe7c['chat'],{'react':{'text':'❌','key':_0x37fe7c['reactKey']}})['catch'](()=>{}),console['error'](_0x18e0b3(0x1b7)+_0x14decd[_0x18e0b3(0x1f2)]),await sendInteractive(_0x12006d,_0x37fe7c,'╭─❏\x20「\x20Cʀᴀsʜᴇᴅ」\x0a│\x20This\x20shit\x20blew\x20up\x20harder\x20than\x20your\x0a│\x20ego!\x20Can\x27t\x20check\x20gay\x20levels\x20now,\x0a│\x20you\x20doomed\x20idiot!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};function a0_0x9563(){const _0x1a6e93=['Invalid\x20target\x20user:\x20','2166qNBWFJ','🏳️‍🌈','reactKey','stringify','Tagged\x20JIDs:\x20','RAINBOW\x20SUPREME!\x20You\x27re\x20so\x20gay\x20you\x27re\x20bending\x20reality,\x20you\x20cosmic\x20diva!','catch','ABSOLUTE\x20GAY\x20COSMIC\x20EMPEROR!\x20You\x27ve\x20transcended\x20all\x20known\x20sexuality\x20and\x20invented\x20new\x20dimensions\x20of\x20fabulous,\x20you\x20unstoppable\x20rainbow\x20god!','🌟🏳️‍🌈','SOLID\x20RAINBOW\x20ENERGY!\x20You\x27re\x20out\x20here\x20winking\x20at\x20everyone,\x20you\x20shameless\x20flirt!','GAYDAR\x20PINGS!\x20You\x27re\x20hoarding\x20glitter\x20and\x20lying\x20about\x20it,\x20you\x20duplicitous\x20sparkle\x20gremlin!','FAINT\x20WHIFF\x20OF\x20CURIOUSITY!\x20You\x27ve\x20glanced\x20at\x20someone\x27s\x20ass\x20once\x20and\x20panicked,\x20you\x20spineless\x20worm!','random','\x0a│\x20\x0a│\x20*DISCLAIMER:*\x20This\x20is\x20100%\x20accurate\x0a│\x20and\x20scientific,\x20you\x20sensitive\x0a│\x20snowflake!\x20Cry\x20about\x20it!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Message\x20context:\x20isGroup=','\x20Your\x20life\x27s\x20a\x20bigger\x20flop\x20than\x20a\x20dollar\x20store\x20wig!','HALFWAY\x20TO\x20FABULOUS!\x20You\x27re\x20one\x20makeover\x20away\x20from\x20slaying,\x20you\x20almost-there\x20queen!','HALF\x20A\x20QUEER!\x20You\x27re\x20so\x20confused\x20you\x27re\x20flipping\x20coins\x20to\x20pick\x20a\x20team,\x20you\x20indecisive\x20disaster!','length',',\x20mentionedJid=','NOT\x20EVEN\x20TRYING\x20TO\x20HIDE\x20IT!\x20Your\x20straight\x20act\x20is\x20crumbling\x20like\x20your\x20dignity,\x20you\x20pathetic\x20poser!','RAINBOW\x20TENDENCIES!\x20You\x27re\x20pretending\x20it\x27s\x20just\x20\x27fashion\x20sense,\x27\x20you\x20delusional\x20diva!','BI-CURIOUS\x20CHAOS!\x20You\x27re\x20one\x20tequila\x20shot\x20from\x20kissing\x20your\x20bestie,\x20you\x20reckless\x20fuck!','\x20Your\x20personality\x27s\x20a\x20certified\x20dumpster\x20dive!','stack','🗡️','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Who\x20the\x20fuck\x20am\x20I\x20torching?\x0a│\x20Tag\x20someone\x20or\x20I\x27ll\x20roast\x20your\x0a│\x20sorry\x20ass\x20to\x20ashes!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sender','\x20Even\x20your\x20shadow\x20thinks\x20you\x27re\x20a\x20loser!','\x20You\x20make\x20bad\x20decisions\x20look\x20like\x20an\x20art\x20form!','GAY\x20DEITY\x20STATUS!\x20You\x27re\x20so\x20fabulous\x20you\x27re\x20rewriting\x20creation,\x20you\x20godly\x20queer!','mentionedJid','RAINBOW\x20ROYALTY!\x20You\x27re\x20ruling\x20the\x20queer\x20scene\x20with\x20zero\x20chill,\x20you\x20majestic\x20bastard!','isGroup','RAINBOW\x20WARRIOR!\x20You\x27re\x20out\x20here\x20slaying\x20with\x20every\x20step,\x20you\x20unstoppable\x20diva!','\x27s\x20soul\x0a│\x20for\x20gay\x20vibes...\x0a│\x20This\x20is\x20gonna\x20hurt\x20like\x20hell,\x0a│\x20you\x20weakling!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1726500aqqYaH','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20This\x20user\x27s\x20ID\x20is\x20fucked\x20beyond\x0a│\x20repair.\x20Try\x20again,\x20you\x20brainless\x20twit!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a│\x20\x0a│\x20*VERDICT:*\x20','ULTIMATE\x20QUEER\x20TITAN!\x20You\x27re\x20so\x20gay\x20you\x27re\x20rewriting\x20reality\x20itself,\x20you\x20universe-shattering\x20diva!','\x20Your\x20vibe\x20screams\x20\x27I\x20cry\x20in\x20parking\x20lots\x27!','FULL-ON\x20PRIDE\x20MODE!\x20You\x27re\x20waving\x20the\x20flag\x20but\x20calling\x20it\x20a\x20towel,\x20you\x20delusional\x20diva!','6MDOGhE','No\x20tags\x20or\x20quoted\x20message,\x20using\x20sender:\x20','2umvEnM','FABULOUS\x20BEYOND\x20MEASURE!\x20You\x27re\x20a\x20walking\x20pride\x20apocalypse,\x20you\x20radiant\x20disaster!','4506660ZHwHFD','6337695RideBC','GETTING\x20SUSSY!\x20You\x27ve\x20had\x20a\x20\x27what\x20if\x20I\x27m\x20not\x20straight\x27\x20Google\x20search,\x20you\x20anxious\x20mess!','sendMessage','Failed\x20to\x20delete\x20checking\x20message:\x20','🚶‍♂️','7529928BbtzJp','FABULOUSNESS\x20OVERLOAD!\x20You\x27re\x20gayer\x20than\x20a\x20drag\x20brunch\x20on\x20steroids,\x20you\x20iconic\x20mess!','\x20You\x27re\x20a\x20walking\x20trash\x20fire!','╭─❏\x20「\x20GAY\x20METER」\x0a│\x20*TARGET:*\x20@','\x0a│\x20*GAY\x20PERCENTAGE:*\x20','@s.whatsapp.net','🌌👑💥','👑🌈','PRIDE\x20PARADE\x20CAPTAIN!\x20You\x27re\x20leading\x20the\x20charge\x20with\x20glitter\x20cannons,\x20you\x20fearless\x20queen!','floor','ULTIMATE\x20QUEER\x20VIBES!\x20You\x27re\x20gayer\x20than\x20a\x20pride\x20float\x20on\x20fire,\x20you\x20unstoppable\x20force!','\x20You\x20make\x20roadkill\x20look\x20charismatic!','@lid','\x20Your\x20entire\x20vibe\x20is\x20a\x20404\x20error!','22MfXgwf','╭─❏\x20「\x20Sᴄᴀɴɴɪɴɢ」\x0a│\x20Cracking\x20open\x20@','Gaycheck\x20command\x20detonated:\x20','\x20You\x27re\x20so\x20lame\x20you\x20make\x20beige\x20look\x20exciting!','\x20Go\x20choke\x20on\x20your\x20boring\x20life,\x20you\x20irrelevant\x20speck\x20of\x20lint!','error','key','none','9cWwCZE','GAY\x20VIBES\x20RISING!\x20You\x27re\x20one\x20pride\x20flag\x20away\x20from\x20a\x20full\x20glow-up,\x20you\x20half-baked\x20queen!','split','🌈💥','\x20Your\x20existence\x20is\x20a\x20cosmic\x20typo!','TINY\x20FLICKER!\x20You\x27ve\x20thought\x20\x27nice\x20jawline\x27\x20and\x20then\x20cried\x20about\x20it,\x20you\x20repressed\x20fuck!','BARELY\x20A\x20PULSE!\x20You\x27re\x20so\x20straight\x20you\x27d\x20trip\x20over\x20a\x20rainbow\x20and\x20sue\x20it,\x20you\x20pathetic\x20drone!','1607644phbPEO','\x20You\x20make\x20elevator\x20music\x20sound\x20thrilling!','MINOR\x20VIBES\x20DETECTED!\x20You\x27d\x20sob\x20at\x20a\x20gay\x20love\x20story\x20but\x20swear\x20it\x27s\x20allergies,\x20you\x20fake-ass\x20fraud!','\x20Your\x20aura\x27s\x20giving\x20\x27I\x20peaked\x20at\x2012\x27!','string','🚫🏳️‍🌈','SLIGHT\x20TREMOR!\x20You\x27ve\x20stared\x20a\x20bit\x20too\x20long\x20at\x20a\x20bro\x27s\x20abs,\x20you\x20sneaky\x20little\x20shit!','18220jMGwTq','GAY\x20GOD\x20ENERGY!\x20You\x27re\x20out\x20here\x20creating\x20new\x20shades\x20of\x20fabulous,\x20you\x20divine\x20queer!','\x20You\x27re\x20a\x20discount\x20knockoff\x20of\x20a\x20real\x20person!','\x20You\x27re\x20the\x20human\x20equivalent\x20of\x20expired\x20milk!','GAY\x20SINGULARITY\x20ACHIEVED!\x20You\x27re\x20so\x20queer\x20you\x27re\x20collapsing\x20the\x20straight\x20universe,\x20you\x20cosmic\x20queen!','log','BEYOND\x20FABULOUS!\x20You\x27re\x20gayer\x20than\x20the\x20concept\x20of\x20rainbows,\x20you\x20celestial\x20icon!','\x20You\x27re\x20the\x20reason\x20people\x20hate\x20group\x20chats!','YOU\x27RE\x20NOT\x20FOOLING\x20US!\x20Your\x20closet\x27s\x20made\x20of\x20glass,\x20you\x20transparent\x20twink!','includes','155689HNDSwe','NOT\x20A\x20HINT\x20OF\x20GAY!\x20You\x27re\x20so\x20straight\x20you\x27d\x20get\x20lost\x20in\x20a\x20pride\x20parade,\x20you\x20clueless\x20troglodyte!','quoted','chat'];a0_0x9563=function(){return _0x1a6e93;};return a0_0x9563();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+export default {
+  name: 'gaycheck',
+  aliases: ['gaymeter', 'gcheck', 'howgay'],
+  description: 'Checks gay percentage with ultratech, violent, and realistic roasts',
+  run: async (context) => {
+    const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+    
+      let targetUser = null;
+      let targetNumber = null;
+
+     
+      console.log(`Message context: isGroup=${m.isGroup}, mentionedJid=${JSON.stringify(m.mentionedJid)}, quotedSender=${m.quoted?.sender || 'none'}`);
+
+      if (m.isGroup && m.mentionedJid && m.mentionedJid.length > 0) {
+        console.log(`Tagged JIDs: ${JSON.stringify(m.mentionedJid)}`);
+        targetUser = m.mentionedJid[0];
+      } else if (m.quoted && m.quoted.sender) {
+        console.log(`Quoted sender: ${m.quoted.sender}`);
+        targetUser = m.quoted.sender;
+      } else {
+        console.log(`No tags or quoted message, using sender: ${m.sender}`);
+        targetUser = m.sender;
+      }
+
+      if (
+        !targetUser ||
+        typeof targetUser !== 'string' ||
+        (!targetUser.includes('@s.whatsapp.net') && !targetUser.includes('@lid'))
+      ) {
+        console.error(`Invalid target user: ${JSON.stringify(targetUser)}`);
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Who the fuck am I torching?\n│ Tag someone or I'll roast your\n│ sorry ass to ashes!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+      targetNumber = targetUser.split('@')[0];
+      if (!targetNumber) {
+        console.error(`Failed to extract target number from JID: ${targetUser}`);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ This user's ID is fucked beyond\n│ repair. Try again, you brainless twit!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+    
+      const checkingMsg = await client.sendMessage(
+        m.chat,
+        {
+          text: `╭─❏ 「 Sᴄᴀɴɴɪɴɢ」
+│ Cracking open @${targetNumber}'s soul\n│ for gay vibes...\n│ This is gonna hurt like hell,\n│ you weakling!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+          mentions: [targetUser] }
+      );
+
+     
+      await new Promise((resolve) => setTimeout(resolve, 1000 + Math.random() * 2000));
+
+     
+      const percentage = Math.floor(Math.random() * 101);
+
+     
+      let roast;
+      let emoji;
+
+      if (percentage === 0) {
+        roast = "STRAIGHTER THAN A FUCKING RULER! You're so dull you make cardboard look spicy, you basic-ass rock!";
+        emoji = "🚫🏳️‍🌈";
+      } else if (percentage <= 2) {
+        roast = "NOT A HINT OF GAY! You're so straight you'd get lost in a pride parade, you clueless troglodyte!";
+        emoji = "📏";
+      } else if (percentage <= 4) {
+        roast = "ZERO SPARKS! You're straighter than a flatline, you boring-ass zombie!";
+        emoji = "😴";
+      } else if (percentage <= 6) {
+        roast = "BARELY A PULSE! You're so straight you'd trip over a rainbow and sue it, you pathetic drone!";
+        emoji = "🪨";
+      } else if (percentage <= 8) {
+        roast = "FAINT WHIFF OF CURIOUSITY! You've glanced at someone's ass once and panicked, you spineless worm!";
+        emoji = "👀";
+      } else if (percentage <= 10) {
+        roast = "TINY FLICKER! You've thought 'nice jawline' and then cried about it, you repressed fuck!";
+        emoji = "💡";
+      } else if (percentage <= 12) {
+        roast = "SLIGHT TREMOR! You've stared a bit too long at a bro's abs, you sneaky little shit!";
+        emoji = "🤫";
+      } else if (percentage <= 14) {
+        roast = "MINOR VIBES DETECTED! You'd sob at a gay love story but swear it's allergies, you fake-ass fraud!";
+        emoji = "😢";
+      } else if (percentage <= 16) {
+        roast = "GETTING SUSSY! You've had a 'what if I'm not straight' Google search, you anxious mess!";
+        emoji = "🧐";
+      } else if (percentage <= 18) {
+        roast = "CAUGHT IN 4K! You're pretending it's just 'vibes,' but we all see through you, you lying prick!";
+        emoji = "📸";
+      } else if (percentage <= 20) {
+        roast = "TEETERING ON THE EDGE! You're one rom-com away from a full identity crisis, you chaotic dumbass!";
+        emoji = "🧭";
+      } else if (percentage <= 22) {
+        roast = "RAINBOW DUST SPOTTED! You've tried on someone's glitter and liked it, you sneaky bastard!";
+        emoji = "✨";
+      } else if (percentage <= 24) {
+        roast = "HALFWAY TO FABULOUS! You're dipping toes in the gay pool but too scared to dive, you cowardly twink!";
+        emoji = "🏊";
+      } else if (percentage <= 26) {
+        roast = "BI-CURIOUS CHAOS! You're one tequila shot from kissing your bestie, you reckless fuck!";
+        emoji = "🍹";
+      } else if (percentage <= 28) {
+        roast = "GAYDAR PINGS! You're hoarding glitter and lying about it, you duplicitous sparkle gremlin!";
+        emoji = "🚨";
+      } else if (percentage <= 30) {
+        roast = "VIBING HARD! You've got a secret Pinterest board for 'aesthetic' boys, you shady queer!";
+        emoji = "📌";
+      } else if (percentage <= 32) {
+        roast = "RAINBOW TENDENCIES! You're pretending it's just 'fashion sense,' you delusional diva!";
+        emoji = "🌈";
+      } else if (percentage <= 34) {
+        roast = "HALF A QUEER! You're so confused you're flipping coins to pick a team, you indecisive disaster!";
+        emoji = "⚖️";
+      } else if (percentage <= 36) {
+        roast = "GAY VIBES RISING! You're one pride flag away from a full glow-up, you half-baked queen!";
+        emoji = "🏳️‍🌈";
+      } else if (percentage <= 38) {
+        roast = "NOT EVEN TRYING TO HIDE IT! Your straight act is crumbling like your dignity, you pathetic poser!";
+        emoji = "🎭";
+      } else if (percentage <= 40) {
+        roast = "SOLID RAINBOW ENERGY! You're out here winking at everyone, you shameless flirt!";
+        emoji = "😉";
+      } else if (percentage <= 42) {
+        roast = "GAYDAR SCREAMING! You're vibing harder than a drag show finale, you fabulous menace!";
+        emoji = "🔊";
+      } else if (percentage <= 44) {
+        roast = "YOU'RE NOT FOOLING US! Your closet's made of glass, you transparent twink!";
+        emoji = "🪞";
+      } else if (percentage <= 46) {
+        roast = "RAINBOW IN TRAINING! You're practicing your strut for the parade, you wannabe icon!";
+        emoji = "🚶‍♂️";
+      } else if (percentage <= 48) {
+        roast = "HALFWAY TO FABULOUS! You're one makeover away from slaying, you almost-there queen!";
+        emoji = "💄";
+      } else if (percentage <= 50) {
+        roast = "PERFECTLY BALANCED MESS! You're 50/50 and causing chaos everywhere, you unhinged bisexual disaster!";
+        emoji = "⚖️";
+      } else if (percentage <= 52) {
+        roast = "TIPPING INTO GAYNESS! You're leaning so hard you're about to fall into a rainbow, you clumsy fuck!";
+        emoji = "🌈";
+      } else if (percentage <= 54) {
+        roast = "GAY VIBES CONFIRMED! You're out here stealing hearts and lying about it, you sneaky slut!";
+        emoji = "💖";
+      } else if (percentage <= 56) {
+        roast = "FULL-ON PRIDE MODE! You're waving the flag but calling it a towel, you delusional diva!";
+        emoji = "🏳️‍🌈";
+      } else if (percentage <= 58) {
+        roast = "GLITTER IN YOUR BLOOD! You're gayer than a unicorn's fever dream, you sparkling freak!";
+        emoji = "🦄";
+      } else if (percentage <= 60) {
+        roast = "RAINBOW ROYALTY! You're ruling the queer scene with zero chill, you majestic bastard!";
+        emoji = "👑";
+      } else if (percentage <= 62) {
+        roast = "FABULOUS AND UNHINGED! You're so gay you make rainbows look basic, you chaotic icon!";
+        emoji = "🌈🔥";
+      } else if (percentage <= 64) {
+        roast = "GAY AS A DISCO BALL! You're shining so bright you're blinding us, you radiant slut!";
+        emoji = "🪩";
+      } else if (percentage <= 66) {
+        roast = "PRIDE PARADE CAPTAIN! You're leading the charge with glitter cannons, you fearless queen!";
+        emoji = "🎉";
+      } else if (percentage <= 68) {
+        roast = "GAY OVERDRIVE! You're so queer you're rewriting the laws of fabulousness, you untouchable legend!";
+        emoji = "⚡";
+      } else if (percentage <= 70) {
+        roast = "RAINBOW WARRIOR! You're out here slaying with every step, you unstoppable diva!";
+        emoji = "🗡️";
+      } else if (percentage <= 72) {
+        roast = "GAY ICON IN TRAINING! You're one wig away from stealing the spotlight, you rising star!";
+        emoji = "🌟";
+      } else if (percentage <= 74) {
+        roast = "FABULOUSNESS OVERLOAD! You're gayer than a drag brunch on steroids, you iconic mess!";
+        emoji = "🍾";
+      } else if (percentage <= 76) {
+        roast = "QUEER LEGEND VIBES! You're so gay you make the rainbow jealous, you radiant bastard!";
+        emoji = "🏳️‍🌈🔥";
+      } else if (percentage <= 78) {
+        roast = "GAY GOD ENERGY! You're out here creating new shades of fabulous, you divine queer!";
+        emoji = "✨";
+      } else if (percentage <= 80) {
+        roast = "RAINBOW SUPREME! You're so gay you're bending reality, you cosmic diva!";
+        emoji = "🌌";
+      } else if (percentage <= 82) {
+        roast = "ULTIMATE QUEER VIBES! You're gayer than a pride float on fire, you unstoppable force!";
+        emoji = "🔥🏳️‍🌈";
+      } else if (percentage <= 84) {
+        roast = "GAY TRANSCENDENCE! You're so queer you're rewriting the spectrum, you ethereal legend!";
+        emoji = "🪐";
+      } else if (percentage <= 86) {
+        roast = "FABULOUS BEYOND MEASURE! You're a walking pride apocalypse, you radiant disaster!";
+        emoji = "💥";
+      } else if (percentage <= 88) {
+        roast = "GAY SINGULARITY ACHIEVED! You're so queer you're collapsing the straight universe, you cosmic queen!";
+        emoji = "🌠";
+      } else if (percentage <= 90) {
+        roast = "RAINBOW OVERLORD! You're ruling the gay multiverse with an iron glitter fist, you supreme diva!";
+        emoji = "👑🌈";
+      } else if (percentage <= 92) {
+        roast = "GAY DEITY STATUS! You're so fabulous you're rewriting creation, you godly queer!";
+        emoji = "🛐";
+      } else if (percentage <= 94) {
+        roast = "BEYOND FABULOUS! You're gayer than the concept of rainbows, you celestial icon!";
+        emoji = "🌟🏳️‍🌈";
+      } else if (percentage <= 96) {
+        roast = "GAY APOCALYPSE TRIGGER! You're so queer you're ending straightness forever, you cataclysmic legend!";
+        emoji = "🌈💥";
+      } else if (percentage <= 98) {
+        roast = "ULTIMATE QUEER TITAN! You're so gay you're rewriting reality itself, you universe-shattering diva!";
+        emoji = "🪐🔥";
+      } else {
+        roast = "ABSOLUTE GAY COSMIC EMPEROR! You've transcended all known sexuality and invented new dimensions of fabulous, you unstoppable rainbow god!";
+        emoji = "🌌👑💥";
+      }
+
+      let insult = "";
+      if (percentage < 20) {
+        insult = " Go choke on your boring life, you irrelevant speck of lint!";
+      } else if (percentage > 80) {
+        insult = " The universe bows to your fabulousness, you untouchable rainbow deity!";
+      } else {
+        const insults = [
+          " You're a walking trash fire!",
+          " Your life's a bigger flop than a dollar store wig!",
+          " Even your shadow thinks you're a loser!",
+          " You make roadkill look charismatic!",
+          " Your personality's a certified dumpster dive!",
+          " You're the human equivalent of expired milk!",
+          " Your existence is a cosmic typo!",
+          " You're so lame you make beige look exciting!",
+          " Your vibe screams 'I cry in parking lots'!",
+          " You're a discount knockoff of a real person!",
+          " Your life's a bigger mess than a clown's makeup!",
+          " You make bad decisions look like an art form!",
+          " Your aura's giving 'I peaked at 12'!",
+          " You're the reason people hate group chats!",
+          " Your face is a war crime against aesthetics!",
+          " You're so dull you make spreadsheets cry!",
+          " Your entire vibe is a 404 error!",
+          " You make elevator music sound thrilling!",
+          " Your life's a bigger tragedy than a soap opera!",
+          " You're the human equivalent of a wet sock!",
+        ];
+        insult = insults[Math.floor(Math.random() * insults.length)];
+      }
+
+      const resultMsg = `╭─❏ 「 GAY METER」
+│ *TARGET:* @${targetNumber}
+│ *GAY PERCENTAGE:* ${percentage}% ${emoji}
+│ 
+│ *VERDICT:* ${roast}${insult}
+│ 
+│ *DISCLAIMER:* This is 100% accurate
+│ and scientific, you sensitive
+│ snowflake! Cry about it!
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+      await client.sendMessage(
+        m.chat,
+        {
+          text: resultMsg,
+          mentions: [targetUser] }
+      );
+
+      if (checkingMsg && checkingMsg.key) {
+        try {
+          await client.sendMessage(m.chat, {
+            delete: checkingMsg.key });
+        } catch (deleteError) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          console.error(`Failed to delete checking message: ${deleteError.stack}`);
+        }
+      }
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error(`Gaycheck command detonated: ${error.stack}`);
+      await sendInteractive(client, m, `╭─❏ 「 Cʀᴀsʜᴇᴅ」
+│ This shit blew up harder than your\n│ ego! Can't check gay levels now,\n│ you doomed idiot!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+  } };

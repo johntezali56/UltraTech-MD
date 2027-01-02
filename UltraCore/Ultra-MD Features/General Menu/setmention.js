@@ -1,1 +1,81 @@
-const a0_0xf491d3=a0_0x5044;(function(_0x3d3d78,_0x3eefe1){const _0xfca7be=a0_0x5044,_0x1ccb3f=_0x3d3d78();while(!![]){try{const _0x1c1ff1=-parseInt(_0xfca7be(0x1e0))/0x1*(parseInt(_0xfca7be(0x1ec))/0x2)+parseInt(_0xfca7be(0x1fa))/0x3+-parseInt(_0xfca7be(0x1df))/0x4*(-parseInt(_0xfca7be(0x1fe))/0x5)+parseInt(_0xfca7be(0x1ee))/0x6+parseInt(_0xfca7be(0x1e3))/0x7*(parseInt(_0xfca7be(0x20e))/0x8)+parseInt(_0xfca7be(0x1e5))/0x9*(parseInt(_0xfca7be(0x209))/0xa)+-parseInt(_0xfca7be(0x207))/0xb;if(_0x1c1ff1===_0x3eefe1)break;else _0x1ccb3f['push'](_0x1ccb3f['shift']());}catch(_0x4031f3){_0x1ccb3f['push'](_0x1ccb3f['shift']());}}}(a0_0x3cd9,0x1e9b7));import{setMention,removeMention}from'../../libraries/mentionStore.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x5044(_0x7650a0,_0x3ae4a9){_0x7650a0=_0x7650a0-0x1df;const _0x3cd967=a0_0x3cd9();let _0x50447c=_0x3cd967[_0x7650a0];return _0x50447c;}import a0_0x36c9a7 from'../../utilities/botUtil/ownerAccess.js';const STRUCT_KEYS=[a0_0xf491d3(0x1ed),a0_0xf491d3(0x20f),'viewOnceMessageV2',a0_0xf491d3(0x20a),a0_0xf491d3(0x202),a0_0xf491d3(0x212),a0_0xf491d3(0x1e9),'futureProofMessage',a0_0xf491d3(0x1fc),a0_0xf491d3(0x1e1),a0_0xf491d3(0x1f7),'associatedChildMessage'],unwrap=_0xd82886=>{const _0x144b7c=a0_0xf491d3;let _0x4719bb=_0xd82886,_0x12f12e=0x0;while(_0x4719bb&&_0x12f12e<0x19){const _0x1277dd=STRUCT_KEYS[_0x144b7c(0x206)](_0x251038=>_0x4719bb[_0x251038]);if(!_0x1277dd)break;_0x4719bb=_0x4719bb[_0x1277dd][_0x144b7c(0x1f1)]||_0x4719bb[_0x1277dd],_0x12f12e++;}return _0x4719bb;},encode=_0xf76213=>{const _0x323044=a0_0xf491d3;if(_0xf76213===null||_0xf76213===undefined)return _0xf76213;if(Buffer[_0x323044(0x205)](_0xf76213))return{'b64':_0xf76213[_0x323044(0x211)](_0x323044(0x200))};if(_0xf76213 instanceof Uint8Array)return{'b64':Buffer[_0x323044(0x1f3)](_0xf76213)['toString'](_0x323044(0x200))};if(Array['isArray'](_0xf76213))return _0xf76213['map'](encode);if(typeof _0xf76213===_0x323044(0x1f8)){if(_0xf76213['type']===_0x323044(0x20c)&&Array['isArray'](_0xf76213[_0x323044(0x1f6)]))return{'b64':Buffer[_0x323044(0x1f3)](_0xf76213[_0x323044(0x1f6)])[_0x323044(0x211)](_0x323044(0x200))};const _0xcd315d={};for(const [_0x59a08f,_0x1eb6d4]of Object[_0x323044(0x1e8)](_0xf76213))_0xcd315d[_0x59a08f]=encode(_0x1eb6d4);return _0xcd315d;}return _0xf76213;};function a0_0x3cd9(){const _0x429fa1=['split','1287mvwGth','trim','user','entries','deviceSentMessage','Saved.\x20I\x20will\x20send\x20this\x20whenever\x20someone\x20mentions\x20the\x20bot\x20in\x20a\x20group.','stop','332012IwLuEv','ephemeralMessage','1269708tFrXuU','chat','catch','message','clear','from','text','reactKey','data','botForwardedMessage','object','Bot\x20mention\x20auto-reply\x20has\x20been\x20removed.','212814OFnFAT','none','commentMessage','delete','445tktIts','Could\x20not\x20determine\x20bot\x20number.\x20Try\x20again.','base64','json','documentWithCaptionMessage','╭─❏\x20「\x20SETMENTION」\x0a│\x20','That\x20media\x20is\x20too\x20large\x20to\x20save.\x20Try\x20a\x20smaller\x20one\x20or\x20use\x20text.','isBuffer','find','4678916IyrZOo','quoted','10990YNoOEq','viewOnceMessageV2Extension','length','Buffer','contextInfo','40hOcvCv','viewOnceMessage','Reply\x20to\x20a\x20message,\x20sticker\x20or\x20image\x20with\x20.setmention,\x20or\x20type\x20.setmention\x20<text>.\x0a│\x20This\x20sets\x20the\x20bot\x27s\x20auto-reply\x20when\x20mentioned.\x0a│\x20Use\x20.setmention\x20off\x20to\x20clear\x20it.','toString','editedMessage','8076mzindh','1bpyKjO','botInvokeMessage','sendMessage','136255IuKNdk'];a0_0x3cd9=function(){return _0x429fa1;};return a0_0x3cd9();}export default async _0x3cbda5=>{await a0_0x36c9a7(_0x3cbda5,async()=>{const _0x5de122=a0_0x5044,{client:_0x3321fb,m:_0x5a1d6c,text:_0x144814}=_0x3cbda5;await _0x3321fb['sendMessage'](_0x5a1d6c['chat'],{'react':{'text':'⌛','key':_0x5a1d6c[_0x5de122(0x1f5)]}});const _0x4ce82a=_0x19e855=>_0x5de122(0x203)+_0x19e855+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_0x4315fe=(_0x3321fb[_0x5de122(0x1e7)]?.['id']||'')[_0x5de122(0x1e4)]('@')[0x0]['split'](':')[0x0];if(!_0x4315fe)return await _0x3321fb[_0x5de122(0x1e2)](_0x5a1d6c[_0x5de122(0x1ef)],{'react':{'text':'❌','key':_0x5a1d6c['reactKey']}})[_0x5de122(0x1f0)](()=>{}),sendInteractive(_0x3321fb,_0x5a1d6c,_0x4ce82a(_0x5de122(0x1ff)));const _0x575a3a=(_0x144814||'')[_0x5de122(0x1e6)]();if(['off','remove',_0x5de122(0x1f2),_0x5de122(0x1fd),_0x5de122(0x1fb),_0x5de122(0x1eb)]['includes'](_0x575a3a['toLowerCase']()))return removeMention(_0x4315fe),await _0x3321fb['sendMessage'](_0x5a1d6c['chat'],{'react':{'text':'❌','key':_0x5a1d6c['reactKey']}})['catch'](()=>{}),sendInteractive(_0x3321fb,_0x5a1d6c,_0x4ce82a(_0x5de122(0x1f9)));let _0x3ff60b=null;if(_0x5a1d6c[_0x5de122(0x208)]){const _0x436be0=_0x5a1d6c['quoted']?.['fakeObj']?.[_0x5de122(0x1f1)]||_0x5a1d6c['msg']?.[_0x5de122(0x20d)]?.['quotedMessage']||null;if(_0x436be0){const _0x281078=unwrap(_0x436be0)||_0x436be0,_0x33ae85=encode(_0x281078);if(JSON['stringify'](_0x33ae85)[_0x5de122(0x20b)]>0x2dc6c0)return await _0x3321fb[_0x5de122(0x1e2)](_0x5a1d6c[_0x5de122(0x1ef)],{'react':{'text':'❌','key':_0x5a1d6c[_0x5de122(0x1f5)]}})['catch'](()=>{}),sendInteractive(_0x3321fb,_0x5a1d6c,_0x4ce82a(_0x5de122(0x204)));_0x3ff60b={'kind':_0x5de122(0x201),'data':_0x33ae85};}}!_0x3ff60b&&_0x575a3a&&(_0x3ff60b={'kind':_0x5de122(0x1f4),'text':_0x575a3a});if(!_0x3ff60b)return await _0x3321fb[_0x5de122(0x1e2)](_0x5a1d6c['chat'],{'react':{'text':'❌','key':_0x5a1d6c[_0x5de122(0x1f5)]}})[_0x5de122(0x1f0)](()=>{}),sendInteractive(_0x3321fb,_0x5a1d6c,_0x4ce82a(_0x5de122(0x210)));return setMention(_0x4315fe,_0x3ff60b),await _0x3321fb['sendMessage'](_0x5a1d6c['chat'],{'react':{'text':'✅','key':_0x5a1d6c[_0x5de122(0x1f5)]}}),sendInteractive(_0x3321fb,_0x5a1d6c,_0x4ce82a(_0x5de122(0x1ea)));});};
+import { setMention, removeMention } from '../../libraries/mentionStore.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+
+const STRUCT_KEYS = ['ephemeralMessage', 'viewOnceMessage', 'viewOnceMessageV2', 'viewOnceMessageV2Extension', 'documentWithCaptionMessage', 'editedMessage', 'deviceSentMessage', 'futureProofMessage', 'commentMessage', 'botInvokeMessage', 'botForwardedMessage', 'associatedChildMessage'];
+
+const unwrap = (msg) => {
+    let cur = msg;
+    let guard = 0;
+    while (cur && guard < 25) {
+        const k = STRUCT_KEYS.find((key) => cur[key]);
+        if (!k) break;
+        cur = cur[k].message || cur[k];
+        guard++;
+    }
+    return cur;
+};
+
+const encode = (val) => {
+    if (val === null || val === undefined) return val;
+    if (Buffer.isBuffer(val)) return { b64: val.toString('base64') };
+    if (val instanceof Uint8Array) return { b64: Buffer.from(val).toString('base64') };
+    if (Array.isArray(val)) return val.map(encode);
+    if (typeof val === 'object') {
+        if (val.type === 'Buffer' && Array.isArray(val.data)) return { b64: Buffer.from(val.data).toString('base64') };
+        const out = {};
+        for (const [k, v] of Object.entries(val)) out[k] = encode(v);
+        return out;
+    }
+    return val;
+};
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 SETMENTION」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        const botNum = (client.user?.id || '').split('@')[0].split(':')[0];
+        if (!botNum) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Could not determine bot number. Try again.'));
+        }
+
+        const arg = (text || '').trim();
+        if (['off', 'remove', 'clear', 'delete', 'none', 'stop'].includes(arg.toLowerCase())) {
+            removeMention(botNum);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Bot mention auto-reply has been removed.'));
+        }
+
+        let entry = null;
+
+        if (m.quoted) {
+            const raw = m.quoted?.fakeObj?.message || m.msg?.contextInfo?.quotedMessage || null;
+            if (raw) {
+                const core = unwrap(raw) || raw;
+                const data = encode(core);
+                if (JSON.stringify(data).length > 3000000) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt('That media is too large to save. Try a smaller one or use text.'));
+                }
+                entry = { kind: 'json', data };
+            }
+        }
+
+        if (!entry && arg) {
+            entry = { kind: 'text', text: arg };
+        }
+
+        if (!entry) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Reply to a message, sticker or image with .setmention, or type .setmention <text>.\n│ This sets the bot\'s auto-reply when mentioned.\n│ Use .setmention off to clear it.'));
+        }
+
+        setMention(botNum, entry);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return sendInteractive(client, m, fmt('Saved. I will send this whenever someone mentions the bot in a group.'));
+    });
+};

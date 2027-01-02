@@ -1,1 +1,140 @@
-const a0_0x243cee=a0_0x1d74;(function(_0x3b19d7,_0x5e6b53){const _0x409531=a0_0x1d74,_0xb55f66=_0x3b19d7();while(!![]){try{const _0x14fe84=parseInt(_0x409531(0x133))/0x1+-parseInt(_0x409531(0x146))/0x2*(-parseInt(_0x409531(0x157))/0x3)+parseInt(_0x409531(0x14b))/0x4+-parseInt(_0x409531(0x15b))/0x5*(-parseInt(_0x409531(0x166))/0x6)+-parseInt(_0x409531(0x150))/0x7+parseInt(_0x409531(0x165))/0x8*(-parseInt(_0x409531(0x15d))/0x9)+parseInt(_0x409531(0x142))/0xa*(-parseInt(_0x409531(0x12a))/0xb);if(_0x14fe84===_0x5e6b53)break;else _0xb55f66['push'](_0xb55f66['shift']());}catch(_0x3151fd){_0xb55f66['push'](_0xb55f66['shift']());}}}(a0_0x1db7,0x42fc4));function a0_0x1d74(_0x55415c,_0x2e18eb){_0x55415c=_0x55415c-0x12a;const _0x1db7bb=a0_0x1db7();let _0x1d7427=_0x1db7bb[_0x55415c];return _0x1d7427;}import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x4bfb6c=>'╭─❏\x20「\x20APPROVE\x20」\x0a│\x20'+_0x4bfb6c+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_num=_0x52e14a=>(_0x52e14a||'')[a0_0x243cee(0x159)]('@')[0x0][a0_0x243cee(0x159)](':')[0x0][a0_0x243cee(0x12c)](/\D/g,'');async function _requestPhone(_0x5e7f8c,_0x11d902){const _0x477573=a0_0x243cee,_0x3ee1e9=_0x11d902['phone_number']||_0x11d902[_0x477573(0x167)]||_0x11d902['pn']||'';if(_0x3ee1e9){const _0x56df84=_num(_0x3ee1e9);if(_0x56df84)return _0x56df84;}const _0x2c7fb6=_0x11d902[_0x477573(0x13d)]||'';if(_0x2c7fb6[_0x477573(0x13c)](_0x477573(0x132)))return _num(_0x2c7fb6);if(_0x2c7fb6[_0x477573(0x13c)]('@lid')&&_0x5e7f8c[_0x477573(0x148)]?.[_0x477573(0x13a)]?.['getPNForLID'])try{const _0x5dd422=await _0x5e7f8c[_0x477573(0x148)][_0x477573(0x13a)][_0x477573(0x134)](_0x2c7fb6);if(_0x5dd422)return _num(_0x5dd422);}catch{}return'';}const _idsOf=_0x3cbe03=>{const _0x121e10=a0_0x243cee,_0x28bb18=new Set();for(const _0x7e10d of[_0x3cbe03?.[_0x121e10(0x167)],_0x3cbe03?.[_0x121e10(0x143)],_0x3cbe03?.['pn'],_0x3cbe03?.['id'],_0x3cbe03?.[_0x121e10(0x13d)],_0x3cbe03?.[_0x121e10(0x152)]]){const _0x214e70=_num(_0x7e10d);if(_0x214e70)_0x28bb18[_0x121e10(0x151)](_0x214e70);}return _0x28bb18;};async function _botIsAdmin(_0x58ae63,_0x433c74){const _0x340b53=a0_0x243cee;try{const _0x5db658=await _0x58ae63[_0x340b53(0x15f)](_0x433c74),_0x30d419=new Set([_0x58ae63[_0x340b53(0x12e)]?.['id'],_0x58ae63[_0x340b53(0x12e)]?.[_0x340b53(0x152)]][_0x340b53(0x14d)](_num)[_0x340b53(0x14f)](Boolean));return(_0x5db658[_0x340b53(0x131)]||[])['some'](_0x343550=>(_0x343550[_0x340b53(0x15e)]===_0x340b53(0x15e)||_0x343550[_0x340b53(0x15e)]==='superadmin')&&[..._idsOf(_0x343550)]['some'](_0x207761=>_0x30d419[_0x340b53(0x155)](_0x207761)));}catch{return![];}}const _shuffle=_0x5f4e27=>{const _0x39c8ee=a0_0x243cee,_0x5aa794=[..._0x5f4e27];for(let _0x4fc47f=_0x5aa794[_0x39c8ee(0x12f)]-0x1;_0x4fc47f>0x0;_0x4fc47f--){const _0x2386b1=Math['floor'](Math[_0x39c8ee(0x13f)]()*(_0x4fc47f+0x1));[_0x5aa794[_0x4fc47f],_0x5aa794[_0x2386b1]]=[_0x5aa794[_0x2386b1],_0x5aa794[_0x4fc47f]];}return _0x5aa794;};export default{'name':a0_0x243cee(0x137),'aliases':['approvenum',a0_0x243cee(0x14c)],'description':a0_0x243cee(0x161),'run':async _0x3de982=>{const _0x57b566=a0_0x243cee,{client:_0x2e269d,m:_0x253930,args:_0x17d2d7,prefix:_0xd03a20,isBotAdmin:_0x27dd6f,isAdmin:_0xbd50c3}=_0x3de982;await _0x2e269d[_0x57b566(0x12d)](_0x253930[_0x57b566(0x141)],{'react':{'text':'⌛','key':_0x253930[_0x57b566(0x138)]}});if(!_0x253930[_0x57b566(0x144)])return await _0x2e269d[_0x57b566(0x12d)](_0x253930[_0x57b566(0x141)],{'react':{'text':'❌','key':_0x253930[_0x57b566(0x138)]}})[_0x57b566(0x156)](()=>{}),sendInteractive(_0x2e269d,_0x253930,fmt(_0x57b566(0x136)));if(!_0xbd50c3)return await _0x2e269d['sendMessage'](_0x253930[_0x57b566(0x141)],{'react':{'text':'❌','key':_0x253930['reactKey']}})[_0x57b566(0x156)](()=>{}),sendInteractive(_0x2e269d,_0x253930,fmt(_0x57b566(0x130)));if(!_0x27dd6f&&!await _botIsAdmin(_0x2e269d,_0x253930['chat']))return await _0x2e269d[_0x57b566(0x12d)](_0x253930[_0x57b566(0x141)],{'react':{'text':'❌','key':_0x253930[_0x57b566(0x138)]}})[_0x57b566(0x156)](()=>{}),sendInteractive(_0x2e269d,_0x253930,fmt('Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.'));const _0x541a39=parseInt(String((_0x17d2d7||[])[0x0]||'')[_0x57b566(0x12c)](/\D/g,''),0xa);if(!_0x541a39||_0x541a39<0x1)return await _0x2e269d[_0x57b566(0x12d)](_0x253930['chat'],{'react':{'text':'📋','key':_0x253930['reactKey']}})[_0x57b566(0x156)](()=>{}),sendInteractive(_0x2e269d,_0x253930,fmt(_0x57b566(0x15a)+_0xd03a20+_0x57b566(0x163)+_0xd03a20+_0x57b566(0x160)+_0xd03a20+_0x57b566(0x147)+_0xd03a20+'approve-all*\x20for\x20everybody.'));const _0x580286=await _0x2e269d['groupRequestParticipantsList'](_0x253930[_0x57b566(0x141)]);if(!_0x580286[_0x57b566(0x12f)])return await _0x2e269d[_0x57b566(0x12d)](_0x253930[_0x57b566(0x141)],{'react':{'text':'❌','key':_0x253930['reactKey']}})[_0x57b566(0x156)](()=>{}),sendInteractive(_0x2e269d,_0x253930,fmt('No\x20pending\x20join\x20requests.\x20Quiet\x20group.'));const _0x55511b=_shuffle(_0x580286)[_0x57b566(0x153)](0x0,_0x541a39);let _0x41cd8d=0x0,_0x228c18=0x0;const _0x2026de=[],_0x40f6a7=0x32;for(let _0x533b09=0x0;_0x533b09<_0x55511b['length'];_0x533b09+=_0x40f6a7){const _0x146518=_0x55511b['slice'](_0x533b09,_0x533b09+_0x40f6a7);let _0x1c0f65=null;try{_0x1c0f65=await _0x2e269d[_0x57b566(0x15c)](_0x253930[_0x57b566(0x141)],_0x146518[_0x57b566(0x14d)](_0xb69151=>_0xb69151['jid']),_0x57b566(0x12b));}catch{}if(Array[_0x57b566(0x13b)](_0x1c0f65)){const _0x44b52d=new Map(_0x1c0f65['map'](_0x2185c8=>[_0x2185c8[_0x57b566(0x13d)],_0x2185c8[_0x57b566(0x154)]]));for(const _0x4c3a40 of _0x146518){const _0x39fc50=_0x44b52d[_0x57b566(0x14e)](_0x4c3a40['jid']);if(_0x39fc50&&_0x39fc50!==_0x57b566(0x135)){_0x228c18++;continue;}_0x41cd8d++,_0x2026de[_0x57b566(0x162)](_0x4c3a40);}}else for(const _0x39e3e0 of _0x146518){try{const _0x3bed13=await _0x2e269d[_0x57b566(0x15c)](_0x253930[_0x57b566(0x141)],[_0x39e3e0[_0x57b566(0x13d)]],'approve'),_0x4d7659=_0x3bed13?.[0x0]?.[_0x57b566(0x154)];if(_0x4d7659&&_0x4d7659!==_0x57b566(0x135)){_0x228c18++;continue;}_0x41cd8d++,_0x2026de[_0x57b566(0x162)](_0x39e3e0);}catch{_0x228c18++;}}}const _0x50a3ad=await Promise[_0x57b566(0x13e)](_0x2026de[_0x57b566(0x153)](0x0,0xa)['map'](_0x13ec8e=>_requestPhone(_0x2e269d,_0x13ec8e)[_0x57b566(0x156)](()=>''))),_0x5b153a=_0x50a3ad[_0x57b566(0x14f)](Boolean)['map'](_0x574670=>'+'+_0x574670);await _0x2e269d['sendMessage'](_0x253930[_0x57b566(0x141)],{'react':{'text':_0x41cd8d?'✅':'❌','key':_0x253930['reactKey']}})[_0x57b566(0x156)](()=>{});const _0x58ff31=_0x580286[_0x57b566(0x12f)]-_0x41cd8d,_0x245f01=_0x5b153a,_0x6f5efd=_0x41cd8d>_0x245f01[_0x57b566(0x12f)]?'\x0a│\x20…and\x20'+(_0x41cd8d-_0x245f01['length'])+_0x57b566(0x140):'';return sendInteractive(_0x2e269d,_0x253930,fmt(_0x57b566(0x149)+_0x41cd8d+'*\x20random\x20request'+(_0x41cd8d===0x1?'':'s')+(_0x245f01[_0x57b566(0x12f)]?_0x57b566(0x164)+_0x245f01[_0x57b566(0x139)](_0x57b566(0x145))+_0x6f5efd:'')+(_0x228c18?'\x0a│\x20❌\x20'+_0x228c18+_0x57b566(0x158):'')+(_0x58ff31>0x0?'\x0a│\x20⏳\x20'+_0x58ff31+_0x57b566(0x14a):'')));}};function a0_0x1db7(){const _0x4682f7=['push','approverandom\x20300*\x20→\x20approves\x20300\x20random\x20requests\x0a│\x20*',':\x0a│\x20','102104uOcyRZ','6hckhsK','phoneNumber','3223YOdjPf','approve','replace','sendMessage','user','length','You’re\x20not\x20the\x20owner\x20or\x20a\x20group\x20admin.\x20This\x20command\x20is\x20admins\x20only.\x20Nice\x20try\x20though.','participants','@s.whatsapp.net','148900fJtlDQ','getPNForLID','200','This\x20command\x20is\x20for\x20groups\x20only.','approverandom','reactKey','join','lidMapping','isArray','endsWith','jid','all','random','\x20more','chat','8170ARnQFW','phone_number','isGroup','\x0a│\x20','38IrAlLD','approve\x20<code>*\x20for\x20a\x20country,\x20or\x20*','signalRepository','✅\x20Approved\x20*','\x20still\x20pending','421704FWjqIv','bulkapprove','map','get','filter','1908984wHRlZv','add','lid','slice','status','has','catch','78135bslilu','\x20failed\x20to\x20approve','split','Approve\x20a\x20set\x20number\x20of\x20*random*\x20join\x20requests.\x0a│\x20\x0a│\x20Usage:\x0a│\x20*','824570xkmXYL','groupRequestParticipantsUpdate','90lqhaNO','admin','groupMetadata','approverandom\x2050*\x20→\x20approves\x2050\x20random\x20requests\x0a│\x20\x0a│\x20The\x20rest\x20stay\x20pending.\x0a│\x20Use\x20*','Approve\x20a\x20set\x20number\x20of\x20random\x20join\x20requests.\x20Usage:\x20.approverandom\x20300'];a0_0x1db7=function(){return _0x4682f7;};return a0_0x1db7();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 APPROVE 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+async function _requestPhone(client, req) {
+    const direct = req.phone_number || req.phoneNumber || req.pn || '';
+    if (direct) {
+        const n = _num(direct);
+        if (n) return n;
+    }
+    const jid = req.jid || '';
+    if (jid.endsWith('@s.whatsapp.net')) return _num(jid);
+    if (jid.endsWith('@lid') && client.signalRepository?.lidMapping?.getPNForLID) {
+        try {
+            const pn = await client.signalRepository.lidMapping.getPNForLID(jid);
+            if (pn) return _num(pn);
+        } catch {}
+    }
+    return '';
+}
+
+const _idsOf = (p) => {
+    const ids = new Set();
+    for (const v of [p?.phoneNumber, p?.phone_number, p?.pn, p?.id, p?.jid, p?.lid]) {
+        const n = _num(v);
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+
+async function _botIsAdmin(client, chat) {
+    try {
+        const meta = await client.groupMetadata(chat);
+        const botIds = new Set([client.user?.id, client.user?.lid].map(_num).filter(Boolean));
+        return (meta.participants || []).some(p =>
+            (p.admin === 'admin' || p.admin === 'superadmin') && [..._idsOf(p)].some(n => botIds.has(n)));
+    } catch {
+        return false;
+    }
+}
+
+const _shuffle = (arr) => {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+};
+
+export default {
+    name: 'approverandom',
+    aliases: ['approvenum', 'bulkapprove'],
+    description: 'Approve a set number of random join requests. Usage: .approverandom 300',
+    run: async (context) => {
+        const { client, m, args, prefix, isBotAdmin, isAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('This command is for groups only.'));
+        }
+
+        if (!isAdmin) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('You’re not the owner or a group admin. This command is admins only. Nice try though.'));
+        }
+
+        if (!isBotAdmin && !(await _botIsAdmin(client, m.chat))) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Promote the bot to admin to execute this command.'));
+        }
+
+        const count = parseInt(String((args || [])[0] || '').replace(/\D/g, ''), 10);
+
+        if (!count || count < 1) {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(
+                `Approve a set number of *random* join requests.\n│ \n│ Usage:\n│ *${prefix}approverandom 300* → approves 300 random requests\n│ *${prefix}approverandom 50* → approves 50 random requests\n│ \n│ The rest stay pending.\n│ Use *${prefix}approve <code>* for a country, or *${prefix}approve-all* for everybody.`
+            ));
+        }
+
+        const responseList = await client.groupRequestParticipantsList(m.chat);
+
+        if (!responseList.length) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('No pending join requests. Quiet group.'));
+        }
+
+        const picks = _shuffle(responseList).slice(0, count);
+
+        let approved = 0;
+        let failed = 0;
+        const approvedReqs = [];
+
+        const BATCH = 50;
+        for (let i = 0; i < picks.length; i += BATCH) {
+            const chunk = picks.slice(i, i + BATCH);
+            let results = null;
+            try {
+                results = await client.groupRequestParticipantsUpdate(m.chat, chunk.map(req => req.jid), 'approve');
+            } catch {}
+            if (Array.isArray(results)) {
+                const byJid = new Map(results.map(r => [r.jid, r.status]));
+                for (const req of chunk) {
+                    const status = byJid.get(req.jid);
+                    if (status && status !== '200') { failed++; continue; }
+                    approved++;
+                    approvedReqs.push(req);
+                }
+            } else {
+                for (const req of chunk) {
+                    try {
+                        const res = await client.groupRequestParticipantsUpdate(m.chat, [req.jid], 'approve');
+                        const status = res?.[0]?.status;
+                        if (status && status !== '200') { failed++; continue; }
+                        approved++;
+                        approvedReqs.push(req);
+                    } catch {
+                        failed++;
+                    }
+                }
+            }
+        }
+
+        const phones = await Promise.all(approvedReqs.slice(0, 10).map(req => _requestPhone(client, req).catch(() => '')));
+        const approvedList = phones.filter(Boolean).map(p => '+' + p);
+
+        await client.sendMessage(m.chat, { react: { text: approved ? '✅' : '❌', key: m.reactKey } }).catch(() => {});
+
+        const remaining = responseList.length - approved;
+        const shown = approvedList;
+        const extra = approved > shown.length ? `\n│ …and ${approved - shown.length} more` : '';
+        return sendInteractive(client, m, fmt(
+            `✅ Approved *${approved}* random request${approved === 1 ? '' : 's'}${shown.length ? `:\n│ ${shown.join('\n│ ')}${extra}` : ''}${failed ? `\n│ ❌ ${failed} failed to approve` : ''}${remaining > 0 ? `\n│ ⏳ ${remaining} still pending` : ''}`
+        ));
+    }
+};

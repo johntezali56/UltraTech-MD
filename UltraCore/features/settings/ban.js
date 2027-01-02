@@ -1,1 +1,106 @@
-(function(_0x58d4be,_0x20cbcf){const _0x1692e7=a0_0x18a9,_0x24ec46=_0x58d4be();while(!![]){try{const _0x51774c=parseInt(_0x1692e7(0x13e))/0x1+-parseInt(_0x1692e7(0x133))/0x2+-parseInt(_0x1692e7(0x12f))/0x3*(-parseInt(_0x1692e7(0x124))/0x4)+-parseInt(_0x1692e7(0x137))/0x5*(-parseInt(_0x1692e7(0x122))/0x6)+-parseInt(_0x1692e7(0x13b))/0x7+-parseInt(_0x1692e7(0x138))/0x8*(parseInt(_0x1692e7(0x120))/0x9)+parseInt(_0x1692e7(0x139))/0xa;if(_0x51774c===_0x20cbcf)break;else _0x24ec46['push'](_0x24ec46['shift']());}catch(_0x2f8aa2){_0x24ec46['push'](_0x24ec46['shift']());}}}(a0_0x2aac,0x8360a));import{config}from'../../configuration/settings.js';import a0_0xc4effb from'../../utilities/botUtil/ownerAccess.js';import{getSettings,banUser,getBannedUsers,getSudoUsers}from'../../database/config.js';import{resolveTargetJid,resolveSenderJid,resolveQuotedJid}from'../../libraries/lidResolver.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x18a9(_0x33c065,_0x1101be){_0x33c065=_0x33c065-0x120;const _0x2aac98=a0_0x2aac();let _0x18a93b=_0x2aac98[_0x33c065];return _0x18a93b;}export default async _0x357691=>{await a0_0xc4effb(_0x357691,async()=>{const _0x174cf0=a0_0x18a9,{client:_0x2d8de9,m:_0x18cf74,args:_0x17775a,store:_0x35d083}=_0x357691;await _0x2d8de9[_0x174cf0(0x130)](_0x18cf74[_0x174cf0(0x123)],{'react':{'text':'⌛','key':_0x18cf74['reactKey']}});let _0x2d5d40=await getSettings();if(!_0x2d5d40)return await _0x2d8de9[_0x174cf0(0x130)](_0x18cf74[_0x174cf0(0x123)],{'react':{'text':'❌','key':_0x18cf74[_0x174cf0(0x128)]}})['catch'](()=>{}),await sendInteractive(_0x2d8de9,_0x18cf74,_0x174cf0(0x132));const _0x562c4b=await getSudoUsers();let _0x1e26b8=[];if(_0x18cf74['chat']&&_0x18cf74[_0x174cf0(0x123)][_0x174cf0(0x134)](_0x174cf0(0x136)))try{const _0x5918fe=await _0x2d8de9['groupMetadata'](_0x18cf74['chat']);_0x1e26b8=_0x5918fe[_0x174cf0(0x126)]||[];}catch{}if(!_0x1e26b8[_0x174cf0(0x121)])_0x1e26b8=_0x357691['participants']||[];let _0x1ccedf,_0x3d7458,_0xb569ca=![];const _0x1c832d=_0x174cf0(0x13d);if(_0x18cf74['quoted'])_0x3d7458=await resolveQuotedJid(_0x18cf74[_0x174cf0(0x125)]['sender'],{'chatJid':_0x18cf74[_0x174cf0(0x123)],'quotedChatJid':_0x18cf74['quoted'][_0x174cf0(0x123)],'quotedId':_0x18cf74['quoted']['id'],'isGroup':!!_0x18cf74[_0x174cf0(0x12b)],'client':_0x2d8de9,'store':_0x35d083})['catch'](()=>null),(!_0x3d7458||String(_0x3d7458)[_0x174cf0(0x134)](_0x174cf0(0x140)))&&(_0x3d7458=resolveTargetJid(_0x18cf74['quoted'][_0x174cf0(0x13c)],_0x1e26b8)),!_0x3d7458||String(_0x3d7458)[_0x174cf0(0x134)](_0x174cf0(0x140))?_0xb569ca=!![]:_0x1ccedf=_0x3d7458[_0x174cf0(0x129)]('@')[0x0][_0x174cf0(0x131)](/\D/g,'');else{if(_0x18cf74[_0x174cf0(0x135)]&&_0x18cf74['mentionedJid'][_0x174cf0(0x121)]>0x0){_0x3d7458=resolveTargetJid(_0x18cf74[_0x174cf0(0x135)][0x0],_0x1e26b8);if(_0x3d7458&&String(_0x3d7458)[_0x174cf0(0x134)](_0x174cf0(0x140)))try{const _0x28e95e=await Promise[_0x174cf0(0x12d)]([resolveSenderJid(_0x18cf74[_0x174cf0(0x135)][0x0],_0x18cf74[_0x174cf0(0x123)],_0x2d8de9)['catch'](()=>null),new Promise(_0x16e8ea=>setTimeout(()=>_0x16e8ea(null),0x9c4))]);if(_0x28e95e&&!String(_0x28e95e)['endsWith'](_0x174cf0(0x140)))_0x3d7458=_0x28e95e;}catch{}!_0x3d7458||String(_0x3d7458)['endsWith'](_0x174cf0(0x140))?_0xb569ca=!![]:_0x1ccedf=_0x3d7458[_0x174cf0(0x129)]('@')[0x0]['replace'](/\D/g,'');}else _0x1ccedf=(_0x17775a[0x0]||'')[_0x174cf0(0x131)](/[^0-9]/g,'');}if(_0xb569ca||!_0x1ccedf){await _0x2d8de9[_0x174cf0(0x130)](_0x18cf74[_0x174cf0(0x123)],{'react':{'text':'❌','key':_0x18cf74['reactKey']}})['catch'](()=>{});if(_0xb569ca)return await sendInteractive(_0x2d8de9,_0x18cf74,_0x1c832d);return await sendInteractive(_0x2d8de9,_0x18cf74,'╭─❏\x20「\x20BAN」\x0a│\x20Please\x20provide\x20a\x20valid\x20number\x20or\x20quote\x20a\x20user.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}if(_0x1ccedf['length']>0xf)return await _0x2d8de9[_0x174cf0(0x130)](_0x18cf74['chat'],{'react':{'text':'❌','key':_0x18cf74[_0x174cf0(0x128)]}})[_0x174cf0(0x13a)](()=>{}),await sendInteractive(_0x2d8de9,_0x18cf74,_0x1c832d);const _0x5a5b35=config['ownerNumber'],_0x1b5aeb=(_0x357691[_0x174cf0(0x12c)]?.['user']?.['id']||'')[_0x174cf0(0x129)](':')[0x0]['split']('@')[0x0][_0x174cf0(0x131)](/\D/g,'');if(_0x1ccedf===_0x5a5b35||_0x1b5aeb&&_0x1ccedf===_0x1b5aeb)return await _0x2d8de9['sendMessage'](_0x18cf74['chat'],{'react':{'text':'❌','key':_0x18cf74['reactKey']}})[_0x174cf0(0x13a)](()=>{}),await sendInteractive(_0x2d8de9,_0x18cf74,_0x174cf0(0x12a));if(_0x562c4b[_0x174cf0(0x127)](_0x1ccedf))return await _0x2d8de9[_0x174cf0(0x130)](_0x18cf74[_0x174cf0(0x123)],{'react':{'text':'❌','key':_0x18cf74['reactKey']}})[_0x174cf0(0x13a)](()=>{}),await sendInteractive(_0x2d8de9,_0x18cf74,'╭─❏\x20「\x20BAN」\x0a│\x20You\x20cannot\x20ban\x20a\x20Sudo\x20user.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x1b6213=await getBannedUsers();if(_0x1b6213['includes'](_0x1ccedf))return await _0x2d8de9['sendMessage'](_0x18cf74[_0x174cf0(0x123)],{'react':{'text':'❌','key':_0x18cf74['reactKey']}})['catch'](()=>{}),await sendInteractive(_0x2d8de9,_0x18cf74,_0x174cf0(0x12e));await banUser(_0x1ccedf),await _0x2d8de9[_0x174cf0(0x130)](_0x18cf74[_0x174cf0(0x123)],{'react':{'text':'✅','key':_0x18cf74[_0x174cf0(0x128)]}}),await sendInteractive(_0x2d8de9,_0x18cf74,'╭─❏\x20「\x20BAN」\x0a│\x20'+_0x1ccedf+_0x174cf0(0x13f));});};function a0_0x2aac(){const _0x5820f8=['1732162rzUwmt','endsWith','mentionedJid','@g.us','62630KEPtlv','5146896rAkyCJ','5312930yjfOrx','catch','5275452mluRBi','sender','╭─❏\x20「\x20BAN」\x0a│\x20Couldn\x27t\x20resolve\x20that\x20user\x27s\x20phone\x20number\x20(LID\x20address).\x0a│\x20Ask\x20them\x20to\x20send\x20a\x20message\x20first\x20so\x20the\x20bot\x20can\x20map\x20them.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1066350QbEnTd','\x20has\x20been\x20banned.\x20Get\x20wrecked!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','@lid','9HznLSv','length','138jicRPm','chat','112aTyWIH','quoted','participants','includes','reactKey','split','╭─❏\x20「\x20BAN」\x0a│\x20That\x20command\x20cannot\x20be\x20used\x20on\x20the\x20dev\x20or\x20the\x20bot.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','isGroup','client','race','╭─❏\x20「\x20BAN」\x0a│\x20This\x20user\x20is\x20already\x20banned.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','98085jGxfOG','sendMessage','replace','╭─❏\x20「\x20BAN」\x0a│\x20Settings\x20not\x20found,\x20you\x20broke\x20something.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0x2aac=function(){return _0x5820f8;};return a0_0x2aac();}
+import { config } from '../../configuration/settings.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getSettings, banUser, getBannedUsers, getSudoUsers } from '../../database/config.js';
+import { resolveTargetJid, resolveSenderJid, resolveQuotedJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, store } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let settings = await getSettings();
+        if (!settings) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 BAN」
+│ Settings not found, you broke something.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const sudoUsers = await getSudoUsers();
+
+        let freshParticipants = [];
+        if (m.chat && m.chat.endsWith('@g.us')) {
+            try {
+                const freshMeta = await client.groupMetadata(m.chat);
+                freshParticipants = freshMeta.participants || [];
+            } catch {}
+        }
+        if (!freshParticipants.length) freshParticipants = context.participants || [];
+
+        let numberToBan;
+        let resolvedJid;
+        let targetWasUnresolvedLid = false;
+
+        const unresolvedLidMessage = `╭─❏ 「 BAN」
+│ Couldn't resolve that user's phone number (LID address).\n│ Ask them to send a message first so the bot can map them.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        if (m.quoted) {
+            resolvedJid = await resolveQuotedJid(m.quoted.sender, { chatJid: m.chat, quotedChatJid: m.quoted.chat, quotedId: m.quoted.id, isGroup: !!m.isGroup, client, store }).catch(() => null);
+            if (!resolvedJid || String(resolvedJid).endsWith('@lid')) {
+                resolvedJid = resolveTargetJid(m.quoted.sender, freshParticipants);
+            }
+            if (!resolvedJid || String(resolvedJid).endsWith('@lid')) {
+                targetWasUnresolvedLid = true;
+            } else {
+                numberToBan = resolvedJid.split('@')[0].replace(/\D/g, '');
+            }
+        } else if (m.mentionedJid && m.mentionedJid.length > 0) {
+            resolvedJid = resolveTargetJid(m.mentionedJid[0], freshParticipants);
+            if (resolvedJid && String(resolvedJid).endsWith('@lid')) {
+                try {
+                    const _asyncResolved = await Promise.race([
+                        resolveSenderJid(m.mentionedJid[0], m.chat, client).catch(() => null),
+                        new Promise(r => setTimeout(() => r(null), 2500))
+                    ]);
+                    if (_asyncResolved && !String(_asyncResolved).endsWith('@lid')) resolvedJid = _asyncResolved;
+                } catch {}
+            }
+            if (!resolvedJid || String(resolvedJid).endsWith('@lid')) {
+                targetWasUnresolvedLid = true;
+            } else {
+                numberToBan = resolvedJid.split('@')[0].replace(/\D/g, '');
+            }
+        } else {
+            numberToBan = (args[0] || '').replace(/[^0-9]/g, '');
+        }
+
+        if (targetWasUnresolvedLid || !numberToBan) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            if (targetWasUnresolvedLid) return await sendInteractive(client, m, unresolvedLidMessage);
+            return await sendInteractive(client, m, `╭─❏ 「 BAN」
+│ Please provide a valid number or quote a user.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (numberToBan.length > 15) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, unresolvedLidMessage);
+        }
+
+        const _devNum = config.ownerNumber;
+        const _botNum = (context.client?.user?.id || '').split(':')[0].split('@')[0].replace(/\D/g, '');
+        if (numberToBan === _devNum || (_botNum && numberToBan === _botNum)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 BAN」
+│ That command cannot be used on the dev or the bot.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (sudoUsers.includes(numberToBan)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 BAN」
+│ You cannot ban a Sudo user.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const bannedUsers = await getBannedUsers();
+
+        if (bannedUsers.includes(numberToBan)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 BAN」
+│ This user is already banned.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await banUser(numberToBan);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 BAN」
+│ ${numberToBan} has been banned. Get wrecked!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    });
+};

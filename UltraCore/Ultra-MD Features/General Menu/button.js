@@ -1,1 +1,43 @@
-function a0_0x5767(_0x35df77,_0x5e9202){_0x35df77=_0x35df77-0xdf;const _0x5c5421=a0_0x5c54();let _0x576726=_0x5c5421[_0x35df77];return _0x576726;}const a0_0x1609da=a0_0x5767;(function(_0x5e3a26,_0xe22aec){const _0x5941c7=a0_0x5767,_0x143815=_0x5e3a26();while(!![]){try{const _0x3d9a0b=parseInt(_0x5941c7(0xe8))/0x1+-parseInt(_0x5941c7(0xec))/0x2*(parseInt(_0x5941c7(0xf7))/0x3)+parseInt(_0x5941c7(0xe6))/0x4*(-parseInt(_0x5941c7(0xf4))/0x5)+parseInt(_0x5941c7(0xf5))/0x6*(-parseInt(_0x5941c7(0xf3))/0x7)+-parseInt(_0x5941c7(0xdf))/0x8+parseInt(_0x5941c7(0xed))/0x9+parseInt(_0x5941c7(0xf8))/0xa;if(_0x3d9a0b===_0xe22aec)break;else _0x143815['push'](_0x143815['shift']());}catch(_0x57683e){_0x143815['push'](_0x143815['shift']());}}}(a0_0x5c54,0x54050));function a0_0x5c54(){const _0x494184=['214838WgSNoP','Open\x20Menu','buttonz','Help','4046DkmIuH','6081525fGoruy','Ping','chat','error','Joke','catch','313677oXxlUy','10yaBrvH','12chYErN','Fun\x20Commands','6xCPpMf','1941650mtZqQi','Info','.info','4682848OPanZS','reactKey','Random\x20Fact','sendMessage','Menu\x20command\x20error:\x20','General\x20Commands','.ping','123120kjPqdp','╭─❏\x20「\x20Mᴇɴᴜ」\x0a│\x20Choose\x20an\x20option\x20from\x20the\x20list:\x0a╰───────────────\x0a>\x20𝐔𝐋𝐓𝐑𝐀-𝐌𝐃'];a0_0x5c54=function(){return _0x494184;};return a0_0x5c54();}import a0_0x3aefd5 from'@whiskeysockets/baileys';export default{'name':a0_0x1609da(0xea),'aliases':['btn'],'description':'Displays\x20a\x20list\x20selection\x20menu','run':async _0x384e66=>{const _0x75c77b=a0_0x1609da,{client:_0x566e52,m:_0x25fa54}=_0x384e66;try{await _0x566e52[_0x75c77b(0xe2)](_0x25fa54[_0x75c77b(0xef)],{'react':{'text':'⌛','key':_0x25fa54[_0x75c77b(0xe0)]}}),await _0x566e52[_0x75c77b(0xe2)](_0x25fa54['chat'],{'text':_0x75c77b(0xe7),'footer':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sections':[{'title':_0x75c77b(0xe4),'rows':[{'title':_0x75c77b(0xeb),'rowId':'.help'},{'title':_0x75c77b(0xee),'rowId':_0x75c77b(0xe5)},{'title':_0x75c77b(0xf9),'rowId':_0x75c77b(0xfa)}]},{'title':_0x75c77b(0xf6),'rows':[{'title':_0x75c77b(0xe1),'rowId':'.fact'},{'title':_0x75c77b(0xf1),'rowId':'.joke'}]}],'buttonText':_0x75c77b(0xe9),'headerType':0x1,'viewOnce':!![]});}catch(_0x124262){await _0x566e52['sendMessage'](_0x25fa54[_0x75c77b(0xef)],{'react':{'text':'❌','key':_0x25fa54[_0x75c77b(0xe0)]}})[_0x75c77b(0xf2)](()=>{}),console[_0x75c77b(0xf0)](_0x75c77b(0xe3)+_0x124262['stack']);}}};
+import makeWASocket from '@whiskeysockets/baileys';
+
+export default {
+  name: 'buttonz',
+  aliases: ['btn'],
+  description: 'Displays a list selection menu',
+  run: async (context) => {
+    const { client, m } = context;
+
+    try {
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+      await client.sendMessage(m.chat, {
+        text: `╭─❏ 「 Mᴇɴᴜ」
+│ Choose an option from the list:\n╰───────────────\n> 𝐔𝐋𝐓𝐑𝐀-𝐌𝐃`,
+        footer: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',
+        sections: [
+          {
+            title: 'General Commands',
+            rows: [
+              { title: 'Help', rowId: '.help' },
+              { title: 'Ping', rowId: '.ping' },
+              { title: 'Info', rowId: '.info' }
+            ]
+          },
+          {
+            title: 'Fun Commands',
+            rows: [
+              { title: 'Random Fact', rowId: '.fact' },
+              { title: 'Joke', rowId: '.joke' }
+            ]
+          }
+        ],
+        buttonText: 'Open Menu',
+        headerType: 1,
+        viewOnce: true
+      });
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error(`Menu command error: ${error.stack}`);
+    }
+  }
+};

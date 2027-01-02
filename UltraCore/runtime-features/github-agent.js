@@ -1,1 +1,117 @@
-(function(_0x5ac103,_0x170045){const _0x17e3fa=a0_0x176b,_0x44da8d=_0x5ac103();while(!![]){try{const _0x303e64=parseInt(_0x17e3fa(0x18f))/0x1+-parseInt(_0x17e3fa(0x19a))/0x2*(-parseInt(_0x17e3fa(0x19f))/0x3)+-parseInt(_0x17e3fa(0x1a8))/0x4*(parseInt(_0x17e3fa(0x194))/0x5)+-parseInt(_0x17e3fa(0x1a9))/0x6*(-parseInt(_0x17e3fa(0x1b1))/0x7)+-parseInt(_0x17e3fa(0x1b3))/0x8+-parseInt(_0x17e3fa(0x181))/0x9+-parseInt(_0x17e3fa(0x1b0))/0xa*(-parseInt(_0x17e3fa(0x18d))/0xb);if(_0x303e64===_0x170045)break;else _0x44da8d['push'](_0x44da8d['shift']());}catch(_0x19ba1b){_0x44da8d['push'](_0x44da8d['shift']());}}}(a0_0x5af2,0x61bb1));const API_BASE='https://api.github.com';function getConfig(_0x44ff77={}){const _0x5a8539=a0_0x176b,_0xdcc106=String(_0x44ff77[_0x5a8539(0x197)]||process.env.GITHUB_TOKEN||process.env.GH_TOKEN||'')[_0x5a8539(0x192)](),_0xd07409=String(process.env.GITHUB_AGENT_DEFAULT_REPO||process.env.GITHUB_REPO||_0x5a8539(0x19b))[_0x5a8539(0x192)](),_0x359be1=String(_0x44ff77['repo']||_0xd07409)[_0x5a8539(0x192)](),_0x5ce325=String(_0x44ff77[_0x5a8539(0x18e)]||process.env.GITHUB_BRANCH||_0x5a8539(0x18a))['trim'](),[_0x5af790,_0x14d8dd]=_0xd07409[_0x5a8539(0x189)]('/'),[_0x2827ee,_0x2003dc]=_0x359be1[_0x5a8539(0x187)]('/')?_0x359be1[_0x5a8539(0x189)]('/'):[_0x5af790,_0x359be1||_0x14d8dd];if(!_0x2827ee||!_0x2003dc||_0x2827ee[_0x5a8539(0x187)]('/')||_0x2003dc[_0x5a8539(0x187)]('/'))throw new Error('Invalid\x20GitHub\x20repository.\x20Use\x20owner/repository.');if(!_0xdcc106)throw new Error(_0x5a8539(0x184));return{'token':_0xdcc106,'owner':_0x2827ee,'name':_0x2003dc,'branch':_0x5ce325};}function validatePath(_0x4daf8c){const _0x20dd65=a0_0x176b,_0x17cd4a=String(_0x4daf8c||'')[_0x20dd65(0x192)]()['replace'](/^\/+/,'');if(!_0x17cd4a||_0x17cd4a[_0x20dd65(0x189)]('/')[_0x20dd65(0x1b2)](_0x243405=>!_0x243405||_0x243405==='.'||_0x243405==='..'))throw new Error('A\x20valid\x20repository-relative\x20file\x20path\x20is\x20required.');return _0x17cd4a;}function apiUrl(_0x540c9b,_0x30b476,_0x3b325e){const _0x1fdc8b=a0_0x176b,_0x217bdf=_0x3b325e[_0x1fdc8b(0x189)]('/')[_0x1fdc8b(0x188)](encodeURIComponent)[_0x1fdc8b(0x182)]('/');return API_BASE+'/repos/'+encodeURIComponent(_0x540c9b)+'/'+encodeURIComponent(_0x30b476)+_0x1fdc8b(0x17a)+_0x217bdf;}async function request(_0x25d434,_0xb955c8,_0x1ef9d7={}){const _0x1ca7f0=a0_0x176b,_0x25125d=await fetch(_0x25d434,{..._0x1ef9d7,'headers':{'Accept':_0x1ca7f0(0x1af),'Authorization':_0x1ca7f0(0x185)+_0xb955c8,'X-GitHub-Api-Version':_0x1ca7f0(0x193),'User-Agent':_0x1ca7f0(0x191),..._0x1ef9d7[_0x1ca7f0(0x1ae)]||{}},'signal':AbortSignal['timeout'](0x4e20)}),_0x4fbc2a=await _0x25125d[_0x1ca7f0(0x1a6)]()['catch'](()=>({}));if(!_0x25125d['ok']){const _0x5c1216=new Error(_0x4fbc2a[_0x1ca7f0(0x18c)]||_0x1ca7f0(0x17b)+_0x25125d['status']);_0x5c1216['status']=_0x25125d[_0x1ca7f0(0x17e)];throw _0x5c1216;}return _0x4fbc2a;}export async function getFileFromGit(_0x3aeb00,_0x14086d={}){const _0x15315a=a0_0x176b,{token:_0x2c9c4f,owner:_0x5c66cd,name:_0x4e6e9e,branch:_0x57d6c5}=getConfig(_0x14086d),_0x198e7d=validatePath(_0x3aeb00),_0x32501e=await request(apiUrl(_0x5c66cd,_0x4e6e9e,_0x198e7d)+_0x15315a(0x1b4)+encodeURIComponent(_0x57d6c5),_0x2c9c4f);if(Array[_0x15315a(0x1ac)](_0x32501e))return{'type':_0x15315a(0x1a0),'repository':_0x5c66cd+'/'+_0x4e6e9e,'path':_0x198e7d,'entries':_0x32501e[_0x15315a(0x188)](_0x3c2c4d=>({'name':_0x3c2c4d['name'],'type':_0x3c2c4d['type'],'path':_0x3c2c4d['path'],'url':_0x3c2c4d[_0x15315a(0x190)]}))};if(_0x32501e[_0x15315a(0x1ad)]!==_0x15315a(0x19c)||!_0x32501e['content'])throw new Error(_0x15315a(0x178));if(_0x32501e['encoding']!==_0x15315a(0x1a1))throw new Error(_0x15315a(0x177)+(_0x32501e[_0x15315a(0x17d)]||_0x15315a(0x198)));const _0x3a249e=Buffer[_0x15315a(0x1a2)](_0x32501e[_0x15315a(0x1aa)][_0x15315a(0x1a5)](/\s/g,''),_0x15315a(0x1a1))['toString'](_0x15315a(0x186));return{'type':_0x15315a(0x19c),'repository':_0x5c66cd+'/'+_0x4e6e9e,'branch':_0x57d6c5,'path':_0x198e7d,'sha':_0x32501e['sha'],'content':_0x3a249e,'url':_0x32501e['html_url']};}function a0_0x176b(_0x11084d,_0x45f091){_0x11084d=_0x11084d-0x177;const _0x5af2ed=a0_0x5af2();let _0x176b50=_0x5af2ed[_0x11084d];return _0x176b50;}function a0_0x5af2(){const _0x2a17a1=['127177mxaoul','html_url','UltraTech-MD-GitHub-Agent','trim','2022-11-28','220HEgyaU','The\x20target\x20path\x20is\x20not\x20a\x20file.','PUT','token','unknown','created','46xYuNob','johntezali56/UltraTech-MD','file','string','updated','85704bvaUyS','directory','base64','from','length','stringify','replace','json','File\x20is\x20too\x20large\x20for\x20this\x20GitHub\x20Contents\x20API\x20operation.','11812ElOLHp','42VUXOGK','content','Update\x20','isArray','type','headers','application/vnd.github+json','36220dPfvgh','706517PKclGu','some','3787200hexrRD','?ref=','Unsupported\x20GitHub\x20content\x20encoding:\x20','The\x20requested\x20path\x20is\x20not\x20a\x20readable\x20text\x20file.','toString','/contents/','GitHub\x20API\x20returned\x20HTTP\x20','application/json','encoding','status','commit','\x20via\x20UltraTechAI','6405165lNkBgw','join','sha','GitHub\x20token\x20is\x20not\x20configured.\x20Set\x20GITHUB_TOKEN\x20or\x20GH_TOKEN.','Bearer\x20','utf8','includes','map','split','main','slice','message','682HPoxyF','branch'];a0_0x5af2=function(){return _0x2a17a1;};return a0_0x5af2();}export async function updateFileInGit(_0x4c5161,_0x2d566a,_0x7a5064,_0x1c2e0b={}){const _0x470f82=a0_0x176b,{token:_0x2eebc5,owner:_0x261c96,name:_0x58b691,branch:_0x2b19e1}=getConfig(_0x1c2e0b),_0x5a2be4=validatePath(_0x4c5161);if(typeof _0x2d566a!==_0x470f82(0x19d))throw new Error('File\x20content\x20must\x20be\x20a\x20string.');if(_0x2d566a[_0x470f82(0x1a3)]>0xdbba0)throw new Error(_0x470f82(0x1a7));const _0x1361de=apiUrl(_0x261c96,_0x58b691,_0x5a2be4);let _0x1bd0c9;try{const _0x583169=await request(_0x1361de+'?ref='+encodeURIComponent(_0x2b19e1),_0x2eebc5);if(Array[_0x470f82(0x1ac)](_0x583169)||!_0x583169[_0x470f82(0x183)])throw new Error(_0x470f82(0x195));_0x1bd0c9=_0x583169[_0x470f82(0x183)];}catch(_0x8f829d){if(_0x8f829d[_0x470f82(0x17e)]!==0x194)throw _0x8f829d;}const _0x1cc433={'message':String(_0x7a5064||_0x470f82(0x1ab)+_0x5a2be4+_0x470f82(0x180))[_0x470f82(0x18b)](0x0,0xc8),'content':Buffer[_0x470f82(0x1a2)](_0x2d566a,_0x470f82(0x186))[_0x470f82(0x179)](_0x470f82(0x1a1)),'branch':_0x2b19e1};if(_0x1bd0c9)_0x1cc433['sha']=_0x1bd0c9;const _0x5671b8=await request(_0x1361de,_0x2eebc5,{'method':_0x470f82(0x196),'headers':{'Content-Type':_0x470f82(0x17c)},'body':JSON[_0x470f82(0x1a4)](_0x1cc433)});return{'action':_0x1bd0c9?_0x470f82(0x19e):_0x470f82(0x199),'repository':_0x261c96+'/'+_0x58b691,'branch':_0x2b19e1,'path':_0x5a2be4,'commit':_0x5671b8[_0x470f82(0x17f)]?.['sha']||null,'url':_0x5671b8[_0x470f82(0x1aa)]?.[_0x470f82(0x190)]||null};}
+const API_BASE = 'https://api.github.com';
+
+function getConfig(options = {}) {
+    const token = String(options.token || process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '').trim();
+    const fallbackRepo = String(process.env.GITHUB_AGENT_DEFAULT_REPO || process.env.GITHUB_REPO || 'johntezali56/UltraTech-MD').trim();
+    const repo = String(options.repo || fallbackRepo).trim();
+    const branch = String(options.branch || process.env.GITHUB_BRANCH || 'main').trim();
+    const [defaultOwner, defaultName] = fallbackRepo.split('/');
+    const [owner, name] = repo.includes('/') ? repo.split('/') : [defaultOwner, repo || defaultName];
+    if (!owner || !name || owner.includes('/') || name.includes('/')) {
+        throw new Error('Invalid GitHub repository. Use owner/repository.');
+    }
+    if (!token) throw new Error('GitHub token is not configured. Set GITHUB_TOKEN or GH_TOKEN.');
+    return { token, owner, name, branch };
+}
+
+function validatePath(filePath) {
+    const value = String(filePath || '').trim().replace(/^\/+/, '');
+    if (!value || value.split('/').some(part => !part || part === '.' || part === '..')) {
+        throw new Error('A valid repository-relative file path is required.');
+    }
+    return value;
+}
+
+function apiUrl(owner, repo, filePath) {
+    const encodedPath = filePath.split('/').map(encodeURIComponent).join('/');
+    return `${API_BASE}/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${encodedPath}`;
+}
+
+async function request(url, token, options = {}) {
+    const response = await fetch(url, {
+        ...options,
+        headers: {
+            'Accept': 'application/vnd.github+json',
+            'Authorization': `Bearer ${token}`,
+            'X-GitHub-Api-Version': '2022-11-28',
+            'User-Agent': 'UltraTech-MD-GitHub-Agent',
+            ...(options.headers || {})
+        },
+        signal: AbortSignal.timeout(20000)
+    });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok) {
+        const error = new Error(data.message || `GitHub API returned HTTP ${response.status}`);
+        error.status = response.status;
+        throw error;
+    }
+    return data;
+}
+
+export async function getFileFromGit(filePath, options = {}) {
+    const { token, owner, name, branch } = getConfig(options);
+    const cleanPath = validatePath(filePath);
+    const data = await request(`${apiUrl(owner, name, cleanPath)}?ref=${encodeURIComponent(branch)}`, token);
+    if (Array.isArray(data)) {
+        return {
+            type: 'directory',
+            repository: `${owner}/${name}`,
+            path: cleanPath,
+            entries: data.map(item => ({ name: item.name, type: item.type, path: item.path, url: item.html_url }))
+        };
+    }
+    if (data.type !== 'file' || !data.content) {
+        throw new Error('The requested path is not a readable text file.');
+    }
+    if (data.encoding !== 'base64') {
+        throw new Error(`Unsupported GitHub content encoding: ${data.encoding || 'unknown'}`);
+    }
+    const content = Buffer.from(data.content.replace(/\s/g, ''), 'base64').toString('utf8');
+    return {
+        type: 'file',
+        repository: `${owner}/${name}`,
+        branch,
+        path: cleanPath,
+        sha: data.sha,
+        content,
+        url: data.html_url
+    };
+}
+
+export async function updateFileInGit(filePath, newContent, commitMessage, options = {}) {
+    const { token, owner, name, branch } = getConfig(options);
+    const cleanPath = validatePath(filePath);
+    if (typeof newContent !== 'string') throw new Error('File content must be a string.');
+    if (newContent.length > 900000) throw new Error('File is too large for this GitHub Contents API operation.');
+
+    const url = apiUrl(owner, name, cleanPath);
+    let existingSha;
+    try {
+        const existing = await request(`${url}?ref=${encodeURIComponent(branch)}`, token);
+        if (Array.isArray(existing) || !existing.sha) throw new Error('The target path is not a file.');
+        existingSha = existing.sha;
+    } catch (error) {
+        if (error.status !== 404) throw error;
+    }
+
+    const payload = {
+        message: String(commitMessage || `Update ${cleanPath} via UltraTechAI`).slice(0, 200),
+        content: Buffer.from(newContent, 'utf8').toString('base64'),
+        branch
+    };
+    if (existingSha) payload.sha = existingSha;
+
+    const result = await request(url, token, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+    });
+    return {
+        action: existingSha ? 'updated' : 'created',
+        repository: `${owner}/${name}`,
+        branch,
+        path: cleanPath,
+        commit: result.commit?.sha || null,
+        url: result.content?.html_url || null
+    };
+}

@@ -1,1 +1,51 @@
-const a0_0x122d1e=a0_0x35a7;(function(_0x2af466,_0x509737){const _0x3c893c=a0_0x35a7,_0x5a1ac9=_0x2af466();while(!![]){try{const _0x1409b1=parseInt(_0x3c893c(0x10b))/0x1*(-parseInt(_0x3c893c(0x107))/0x2)+parseInt(_0x3c893c(0x103))/0x3+parseInt(_0x3c893c(0xff))/0x4+parseInt(_0x3c893c(0x100))/0x5+parseInt(_0x3c893c(0xfe))/0x6*(parseInt(_0x3c893c(0x111))/0x7)+parseInt(_0x3c893c(0x112))/0x8*(parseInt(_0x3c893c(0x10e))/0x9)+parseInt(_0x3c893c(0x101))/0xa*(-parseInt(_0x3c893c(0x10d))/0xb);if(_0x1409b1===_0x509737)break;else _0x5a1ac9['push'](_0x5a1ac9['shift']());}catch(_0x47e1fa){_0x5a1ac9['push'](_0x5a1ac9['shift']());}}}(a0_0x10b3,0x52d85));import{uploadToUrl}from'../../libraries/toUrl.js';import{makeRC}from'../../libraries/ultratechApi.js';function a0_0x35a7(_0x211057,_0xb3b49c){_0x211057=_0x211057-0xfe;const _0x10b3be=a0_0x10b3();let _0x35a763=_0x10b3be[_0x211057];return _0x35a763;}import{getSettings}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x10b3(){const _0x300f36=['33olaGLi','6086619DqpWEY','quoted','rcedit','3291582hmylCL','8gjzqVB','6jxQzQE','1734572OgIsFI','2348370mnWVvP','6083860ZgoXCD','airc','1453101lfDBXd','download','sendMessage','reactKey','369710oqNVBG','rc\x20make\x20it\x20look\x20like\x20night\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','text','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20RC\x20edit\x20failed.\x20Try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2bTXsVE','chat'];a0_0x10b3=function(){return _0x300f36;};return a0_0x10b3();}export default{'name':'rc','aliases':[a0_0x122d1e(0x102),a0_0x122d1e(0x110)],'description':'AI\x20image\x20edit\x20using\x20RC\x20model','category':'Editing','run':async _0xfb6b5c=>{const _0x15fa0f=a0_0x122d1e,{client:_0x2ac9ed,m:_0x465b3d}=_0xfb6b5c;await _0x2ac9ed['sendMessage'](_0x465b3d[_0x15fa0f(0x10c)],{'react':{'text':'⌛','key':_0x465b3d[_0x15fa0f(0x106)]}});const _0x2cdc8a=await getSettings(),_0x10f16e=_0x2cdc8a['prefix']||'.',_0x5dc73c=_0x465b3d[_0x15fa0f(0x10f)]?_0x465b3d[_0x15fa0f(0x10f)]:null,_0x43d9b5=_0x5dc73c?.['mimetype']||'',_0xac3132=(_0x465b3d[_0x15fa0f(0x109)]||'')['replace'](/^\S+\s*/,'')['trim']();if(!_0x5dc73c||!/image/['test'](_0x43d9b5))return sendInteractive(_0x2ac9ed,_0x465b3d,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Reply\x20to\x20an\x20image\x20with\x20a\x20prompt.\x0a│\x20Example:\x20'+_0x10f16e+_0x15fa0f(0x108));if(!_0xac3132)return sendInteractive(_0x2ac9ed,_0x465b3d,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Tell\x20me\x20what\x20to\x20do\x20with\x20the\x20image.\x0a│\x20Example:\x20'+_0x10f16e+'rc\x20make\x20it\x20look\x20like\x20night\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');await _0x2ac9ed[_0x15fa0f(0x105)](_0x465b3d[_0x15fa0f(0x10c)],{'react':{'text':'⌛','key':_0x465b3d[_0x15fa0f(0x106)]}});try{const _0x4c4edc=await _0x5dc73c[_0x15fa0f(0x104)](),_0x3dbd85=await uploadToUrl(_0x4c4edc),_0x1534bb=await makeRC(_0x3dbd85,_0xac3132);await _0x2ac9ed[_0x15fa0f(0x105)](_0x465b3d[_0x15fa0f(0x10c)],{'react':{'text':'✅','key':_0x465b3d['reactKey']}}),await _0x2ac9ed['sendMessage'](_0x465b3d['chat'],{'image':{'url':_0x1534bb},'caption':'╭─❏\x20「\x20RC\x20Eᴅɪᴛ」\x0a│\x20Prompt:\x20'+_0xac3132+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch{await _0x2ac9ed[_0x15fa0f(0x105)](_0x465b3d['chat'],{'react':{'text':'❌','key':_0x465b3d['reactKey']}}),await sendInteractive(_0x2ac9ed,_0x465b3d,_0x15fa0f(0x10a));}}};
+import { uploadToUrl } from '../../libraries/toUrl.js';
+  import { makeRC } from '../../libraries/ultratechApi.js';
+    import { getSettings } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  export default {
+      name: 'rc',
+      aliases: ['airc', 'rcedit'],
+      description: 'AI image edit using RC model',
+      category: 'Editing',
+      run: async (context) => {
+          const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+          const settings = await getSettings();
+          const prefix = settings.prefix || '.';
+
+          const quoted = m.quoted ? m.quoted : null;
+          const mime = quoted?.mimetype || '';
+          const prompt = (m.text || '').replace(/^\S+\s*/, '').trim();
+
+          if (!quoted || !/image/.test(mime)) {
+              return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Reply to an image with a prompt.\n│ Example: ${prefix}rc make it look like night\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+
+          if (!prompt) {
+              return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Tell me what to do with the image.\n│ Example: ${prefix}rc make it look like night\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+
+          await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+          try {
+              const media = await quoted.download();
+              const imgUrl = await uploadToUrl(media);
+              const resultUrl = await makeRC(imgUrl, prompt);
+
+              await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+              await client.sendMessage(m.chat, {
+                  image: { url: resultUrl },
+                  caption: `╭─❏ 「 RC Eᴅɪᴛ」
+│ Prompt: ${prompt}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+              });
+          } catch {
+              await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+              await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ RC edit failed. Try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+      }
+  };
+  

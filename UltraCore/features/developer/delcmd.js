@@ -1,1 +1,68 @@
-function a0_0x528f(){const _0x26c3ad=['.js','╭─❏\x20「\x20DELCMD」\x0a│\x20','9295nrMwUN','\x22\x20is\x20protected\x20so\x20you\x20can\x20always\x20recover.','reactKey','filter','addcmd','toLowerCase','name','readdir','isDirectory','1064TAqmqo','trim','\x20→\x20','\x22\x20was\x20not\x20found\x20in\x20any\x20folder.','5482830flYghY','44DPvfbl','Deleted\x20\x22','unlink','chat','.js\x22\x20from\x20','959310mKHPpW','Usage:\x20delcmd\x20<name\x20or\x20alias>','114087KnreVP','8204KeSMzF','slice','358038NGigWG','5677CcKgXP','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a│\x20Alias:\x20','342PWcEbQ','join','sendMessage','catch','replace'];a0_0x528f=function(){return _0x26c3ad;};return a0_0x528f();}const a0_0x17e1fe=a0_0x2077;(function(_0x34fe11,_0xb5a162){const _0x46f8a9=a0_0x2077,_0x34f70d=_0x34fe11();while(!![]){try{const _0x4c8a41=parseInt(_0x46f8a9(0x11a))/0x1+parseInt(_0x46f8a9(0x119))/0x2+-parseInt(_0x46f8a9(0x139))/0x3*(-parseInt(_0x46f8a9(0x132))/0x4)+-parseInt(_0x46f8a9(0x124))/0x5*(parseInt(_0x46f8a9(0x11d))/0x6)+parseInt(_0x46f8a9(0x117))/0x7*(parseInt(_0x46f8a9(0x12d))/0x8)+parseInt(_0x46f8a9(0x137))/0x9+-parseInt(_0x46f8a9(0x131))/0xa;if(_0x4c8a41===_0xb5a162)break;else _0x34f70d['push'](_0x34f70d['shift']());}catch(_0x2c25b9){_0x34f70d['push'](_0x34f70d['shift']());}}}(a0_0x528f,0x33923));import{fileURLToPath}from'url';function a0_0x2077(_0x5718bd,_0x22fb19){_0x5718bd=_0x5718bd-0x117;const _0x528f20=a0_0x528f();let _0x2077dd=_0x528f20[_0x5718bd];return _0x2077dd;}import{dirname}from'path';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import{promises as a0_0x411224}from'fs';import a0_0x2fb925 from'path';import a0_0x592197 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{aliases}from'../../handlers/commandHandler.js';const PLUGINS_DIR=a0_0x2fb925[a0_0x17e1fe(0x11e)](__dirname,'..'),PROTECTED=[a0_0x17e1fe(0x128),'delcmd'],resolveAlias=_0x392d25=>{try{if(aliases&&aliases[_0x392d25['toLowerCase']()])return aliases[_0x392d25['toLowerCase']()];}catch{}return _0x392d25;},sanitizeName=_0x4921c1=>(_0x4921c1||'')[a0_0x17e1fe(0x129)]()[a0_0x17e1fe(0x121)](/\.js$/i,'')[a0_0x17e1fe(0x121)](/[^a-z0-9_-]/g,'')[a0_0x17e1fe(0x118)](0x0,0x28);export default async _0x3f4c11=>{await a0_0x592197(_0x3f4c11,async()=>{const _0x58d2c7=a0_0x2077,{client:_0x3d2186,m:_0x585430,text:_0x4ba20e}=_0x3f4c11;await _0x3d2186[_0x58d2c7(0x11f)](_0x585430[_0x58d2c7(0x135)],{'react':{'text':'⌛','key':_0x585430[_0x58d2c7(0x126)]}});const _0x5531f6=_0xbb17d0=>_0x58d2c7(0x123)+_0xbb17d0+_0x58d2c7(0x11b),_0x585e10=sanitizeName((_0x4ba20e||'')[_0x58d2c7(0x12e)]());if(!_0x585e10)return await _0x3d2186['sendMessage'](_0x585430[_0x58d2c7(0x135)],{'react':{'text':'❌','key':_0x585430[_0x58d2c7(0x126)]}})[_0x58d2c7(0x120)](()=>{}),sendInteractive(_0x3d2186,_0x585430,_0x5531f6(_0x58d2c7(0x138)));const _0x4d18d8=sanitizeName(resolveAlias(_0x585e10)),_0x466b3f=_0x4d18d8!==_0x585e10?_0x58d2c7(0x11c)+_0x585e10+_0x58d2c7(0x12f)+_0x4d18d8:'';if(PROTECTED['includes'](_0x4d18d8))return await _0x3d2186['sendMessage'](_0x585430[_0x58d2c7(0x135)],{'react':{'text':'❌','key':_0x585430[_0x58d2c7(0x126)]}})[_0x58d2c7(0x120)](()=>{}),sendInteractive(_0x3d2186,_0x585430,_0x5531f6('\x22'+_0x4d18d8+_0x58d2c7(0x125)+_0x466b3f));let _0x4da6fe=[];try{const _0x1bf540=await a0_0x411224[_0x58d2c7(0x12b)](PLUGINS_DIR,{'withFileTypes':!![]});_0x4da6fe=_0x1bf540[_0x58d2c7(0x127)](_0x147e65=>_0x147e65[_0x58d2c7(0x12c)]())['map'](_0xe39962=>_0xe39962[_0x58d2c7(0x12a)]);}catch{}let _0xb06030=null;for(const _0x3d6242 of _0x4da6fe){const _0x3e17f3=a0_0x2fb925['join'](PLUGINS_DIR,_0x3d6242,_0x4d18d8+_0x58d2c7(0x122));try{await a0_0x411224['access'](_0x3e17f3),await a0_0x411224[_0x58d2c7(0x134)](_0x3e17f3),_0xb06030=_0x3d6242;break;}catch{}}if(!_0xb06030)return await _0x3d2186[_0x58d2c7(0x11f)](_0x585430['chat'],{'react':{'text':'❌','key':_0x585430['reactKey']}})[_0x58d2c7(0x120)](()=>{}),sendInteractive(_0x3d2186,_0x585430,_0x5531f6('\x22'+_0x585e10+_0x58d2c7(0x130)+_0x466b3f));await _0x3d2186['sendMessage'](_0x585430['chat'],{'react':{'text':'✅','key':_0x585430[_0x58d2c7(0x126)]}}),await sendInteractive(_0x3d2186,_0x585430,_0x5531f6(_0x58d2c7(0x133)+_0x4d18d8+_0x58d2c7(0x136)+_0xb06030+'.'+_0x466b3f+'\x0a│\x20Restarting\x20to\x20apply...')),setTimeout(()=>{process['exit'](0x0);},0x7d0);});};
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { promises as fs } from 'fs';
+import path from 'path';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { aliases } from '../../handlers/commandHandler.js';
+
+const PLUGINS_DIR = path.join(__dirname, '..');
+const PROTECTED = ['addcmd', 'delcmd'];
+
+const resolveAlias = (input) => {
+    try { if (aliases && aliases[input.toLowerCase()]) return aliases[input.toLowerCase()]; } catch {}
+    return input;
+};
+
+const sanitizeName = (s) => (s || '').toLowerCase().replace(/\.js$/i, '').replace(/[^a-z0-9_-]/g, '').slice(0, 40);
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 DELCMD」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        const rawInput = sanitizeName((text || '').trim());
+        if (!rawInput) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Usage: delcmd <name or alias>'));
+        }
+
+        const commandName = sanitizeName(resolveAlias(rawInput));
+        const aliasNote = commandName !== rawInput ? `\n│ Alias: ${rawInput} → ${commandName}` : '';
+
+        if (PROTECTED.includes(commandName)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`"${commandName}" is protected so you can always recover.${aliasNote}`));
+        }
+
+        let categories = [];
+        try {
+            const entries = await fs.readdir(PLUGINS_DIR, { withFileTypes: true });
+            categories = entries.filter(e => e.isDirectory()).map(e => e.name);
+        } catch {}
+
+        let deletedFrom = null;
+        for (const category of categories) {
+            const filePath = path.join(PLUGINS_DIR, category, `${commandName}.js`);
+            try {
+                await fs.access(filePath);
+                await fs.unlink(filePath);
+                deletedFrom = category;
+                break;
+            } catch {}
+        }
+
+        if (!deletedFrom) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`"${rawInput}" was not found in any folder.${aliasNote}`));
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await sendInteractive(client, m, fmt(`Deleted "${commandName}.js" from ${deletedFrom}.${aliasNote}\n│ Restarting to apply...`));
+        setTimeout(() => { process.exit(0); }, 2000);
+    });
+};

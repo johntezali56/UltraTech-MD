@@ -1,1 +1,46 @@
-function a0_0x51ac(_0x2d7e00,_0x29ac6c){_0x2d7e00=_0x2d7e00-0xb9;const _0x4d2284=a0_0x4d22();let _0x51ac37=_0x4d2284[_0x2d7e00];return _0x51ac37;}const a0_0x5a4452=a0_0x51ac;(function(_0x4ea5b5,_0x1815e0){const _0x1af40e=a0_0x51ac,_0x20f6c7=_0x4ea5b5();while(!![]){try{const _0x11ce1a=-parseInt(_0x1af40e(0xd9))/0x1*(-parseInt(_0x1af40e(0xcc))/0x2)+parseInt(_0x1af40e(0xc0))/0x3+parseInt(_0x1af40e(0xb9))/0x4*(-parseInt(_0x1af40e(0xbf))/0x5)+-parseInt(_0x1af40e(0xd2))/0x6*(-parseInt(_0x1af40e(0xc4))/0x7)+-parseInt(_0x1af40e(0xd1))/0x8+-parseInt(_0x1af40e(0xcf))/0x9*(-parseInt(_0x1af40e(0xc2))/0xa)+-parseInt(_0x1af40e(0xda))/0xb*(parseInt(_0x1af40e(0xbe))/0xc);if(_0x11ce1a===_0x1815e0)break;else _0x20f6c7['push'](_0x20f6c7['shift']());}catch(_0x4e9a0a){_0x20f6c7['push'](_0x20f6c7['shift']());}}}(a0_0x4d22,0xe7bfc));import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveLeague,leagueHelp,getScoreboard,getFixtures,formatMatch}from'../../libraries/sportsApi.js';export default{'name':a0_0x5a4452(0xc3),'aliases':[a0_0x5a4452(0xba),a0_0x5a4452(0xc7),a0_0x5a4452(0xd3)],'description':'Live\x20scores\x20and\x20today\x27s\x20matches\x20for\x20a\x20league','run':async _0x5c8fc4=>{const _0x42f2d6=a0_0x5a4452,{client:_0x357dd9,m:_0x46bbce,text:_0x3ffbcb}=_0x5c8fc4;await _0x357dd9[_0x42f2d6(0xcd)](_0x46bbce['chat'],{'react':{'text':'⌛','key':_0x46bbce[_0x42f2d6(0xca)]}});try{const _0x248d17=resolveLeague((_0x3ffbcb||'')['trim']());if(!_0x248d17)return await _0x357dd9['sendMessage'](_0x46bbce['chat'],{'react':{'text':'❌','key':_0x46bbce[_0x42f2d6(0xca)]}})[_0x42f2d6(0xd5)](()=>{}),sendInteractive(_0x357dd9,_0x46bbce,_0x42f2d6(0xbc)+leagueHelp()+'\x0a│\x20Example:\x20.livescore\x20epl\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x4610ee=await getScoreboard(_0x248d17);if(!_0x4610ee[_0x42f2d6(0xc1)]){const _0x1bc398=await getFixtures(_0x248d17);await _0x357dd9[_0x42f2d6(0xcd)](_0x46bbce[_0x42f2d6(0xc5)],{'react':{'text':'✅','key':_0x46bbce['reactKey']}})[_0x42f2d6(0xd5)](()=>{});let _0x10cd0e='│\x20No\x20'+_0x248d17['name']+_0x42f2d6(0xd6);return _0x1bc398['length']&&(_0x10cd0e+=_0x42f2d6(0xcb),_0x1bc398[_0x42f2d6(0xc9)](0x0,0x5)['forEach'](_0xcd4e0d=>{_0x10cd0e+='│\x20'+formatMatch(_0xcd4e0d)+'\x0a';})),sendInteractive(_0x357dd9,_0x46bbce,_0x42f2d6(0xd8)+_0x10cd0e+_0x42f2d6(0xc8));}const _0x4ff112={'in':0x0,'pre':0x1,'post':0x2};_0x4610ee[_0x42f2d6(0xc6)]((_0x29f1d8,_0x20fad6)=>(_0x4ff112[_0x29f1d8[_0x42f2d6(0xd0)]]??0x1)-(_0x4ff112[_0x20fad6[_0x42f2d6(0xd0)]]??0x1));let _0x1b8a9d='│\x20'+_0x248d17[_0x42f2d6(0xbb)]+_0x42f2d6(0xdb);return _0x4610ee[_0x42f2d6(0xc9)](0x0,0xf)[_0x42f2d6(0xbd)](_0x332306=>{_0x1b8a9d+='│\x20'+formatMatch(_0x332306)+'\x0a';}),await _0x357dd9['sendMessage'](_0x46bbce[_0x42f2d6(0xc5)],{'react':{'text':'✅','key':_0x46bbce['reactKey']}})[_0x42f2d6(0xd5)](()=>{}),sendInteractive(_0x357dd9,_0x46bbce,_0x42f2d6(0xd8)+_0x1b8a9d+'╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x54f7b3){return console[_0x42f2d6(0xd7)](_0x42f2d6(0xce),_0x54f7b3['message']),await _0x357dd9['sendMessage'](_0x46bbce[_0x42f2d6(0xc5)],{'react':{'text':'❌','key':_0x46bbce[_0x42f2d6(0xca)]}})['catch'](()=>{}),sendInteractive(_0x357dd9,_0x46bbce,_0x42f2d6(0xd4));}}};function a0_0x4d22(){const _0x3e06c4=['15924LWZOoO','scores','name','╭─❏\x20「\x20LIVE\x20SCORE」\x0a│\x20Unknown\x20league.\x20Try\x20one\x20of\x20these:\x0a│\x20','forEach','90456oDjZjy','395BxQgGN','921054vqiDSg','length','41970EQRFtw','livescore','22463AcieJD','chat','sort','score','╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','slice','reactKey','│\x20Next\x20up:\x0a','2npDvIX','sendMessage','LiveScore\x20error:','1557nsfiNh','state','11036488HRQyNy','1428TlpReF','live','╭─❏\x20「\x20LIVE\x20SCORE」\x0a│\x20Scores\x20are\x20unreachable\x20right\x20now.\x0a│\x20Try\x20again\x20in\x20a\x20bit.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','\x20matches\x20today.\x0a','error','╭─❏\x20「\x20LIVE\x20SCORE」\x0a','1547497LmWEoL','1023DqlRWM','\x0a│\x20\x0a'];a0_0x4d22=function(){return _0x3e06c4;};return a0_0x4d22();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveLeague, leagueHelp, getScoreboard, getFixtures, formatMatch } from '../../libraries/sportsApi.js';
+
+export default {
+    name: 'livescore',
+    aliases: ['scores', 'score', 'live'],
+    description: 'Live scores and today\'s matches for a league',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            const league = resolveLeague((text || '').trim());
+            if (!league) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 LIVE SCORE」
+│ Unknown league. Try one of these:\n│ ${leagueHelp()}\n│ Example: .livescore epl\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const matches = await getScoreboard(league);
+            if (!matches.length) {
+                const next = await getFixtures(league);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                let body = `│ No ${league.name} matches today.\n`;
+                if (next.length) {
+                    body += `│ Next up:\n`;
+                    next.slice(0, 5).forEach(mt => { body += `│ ${formatMatch(mt)}\n`; });
+                }
+                return sendInteractive(client, m, `╭─❏ 「 LIVE SCORE」
+${body}╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const order = { in: 0, pre: 1, post: 2 };
+            matches.sort((a, b) => (order[a.state] ?? 1) - (order[b.state] ?? 1));
+            let body = `│ ${league.name}\n│ \n`;
+            matches.slice(0, 15).forEach(mt => { body += `│ ${formatMatch(mt)}\n`; });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 LIVE SCORE」
+${body}╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (err) {
+            console.error('LiveScore error:', err.message);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 LIVE SCORE」
+│ Scores are unreachable right now.\n│ Try again in a bit.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

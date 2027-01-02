@@ -1,1 +1,27 @@
-function a0_0x42b0(){const _0x263ad6=['filesize','570905KgbRAu','title','43636ddxSUU','That\x27s\x20not\x20a\x20Terabox\x20link.','terabox\x20https://terabox.com/s/xxxxx','2CblLrr','size','reactKey','221262BkOSqr','339HTxXYn','/downloader/terabox','filename','slice','chat','119GtdUir','18790940qAbZuS','523593Bzjvvh','6621408AfyPji','terabox\x20error:','raw','sendMessage','test','2880940pjFtux','╭─❏\x20「\x20TERABOX」\x0a│\x20','message','catch'];a0_0x42b0=function(){return _0x263ad6;};return a0_0x42b0();}function a0_0x366f(_0x31d16c,_0x55b7ae){_0x31d16c=_0x31d16c-0x182;const _0x42b0be=a0_0x42b0();let _0x366fa5=_0x42b0be[_0x31d16c];return _0x366fa5;}(function(_0x5d49a4,_0x8dde8c){const _0x3cad67=a0_0x366f,_0x28e8b1=_0x5d49a4();while(!![]){try{const _0x1cb8a3=-parseInt(_0x3cad67(0x189))/0x1*(-parseInt(_0x3cad67(0x18e))/0x2)+parseInt(_0x3cad67(0x192))/0x3*(-parseInt(_0x3cad67(0x18b))/0x4)+-parseInt(_0x3cad67(0x184))/0x5+-parseInt(_0x3cad67(0x191))/0x6*(parseInt(_0x3cad67(0x197))/0x7)+parseInt(_0x3cad67(0x19a))/0x8+-parseInt(_0x3cad67(0x199))/0x9+parseInt(_0x3cad67(0x198))/0xa;if(_0x1cb8a3===_0x8dde8c)break;else _0x28e8b1['push'](_0x28e8b1['shift']());}catch(_0x20b9d4){_0x28e8b1['push'](_0x28e8b1['shift']());}}}(a0_0x42b0,0xbf544));import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveNexrayDownload,mediaBuffer}from'../../libraries/downloaderChain.js';export default async _0x2c0d80=>{const _0x468692=a0_0x366f,{client:_0x2585ae,m:_0x3b1216,text:_0x385e04,prefix:_0x479f2c}=_0x2c0d80;await _0x2585ae[_0x468692(0x182)](_0x3b1216['chat'],{'react':{'text':'⌛','key':_0x3b1216[_0x468692(0x190)]}})['catch'](()=>{});const _0x532409=_0x4ca4b4=>_0x468692(0x185)+_0x4ca4b4+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x385e04)return await _0x2585ae['sendMessage'](_0x3b1216['chat'],{'react':{'text':'❌','key':_0x3b1216[_0x468692(0x190)]}})[_0x468692(0x187)](()=>{}),sendInteractive(_0x2585ae,_0x3b1216,_0x532409('Example:\x20'+_0x479f2c+_0x468692(0x18d)));if(!/terabox|1024tera|mirrobox|freeterabox/i[_0x468692(0x183)](_0x385e04))return await _0x2585ae[_0x468692(0x182)](_0x3b1216['chat'],{'react':{'text':'❌','key':_0x3b1216[_0x468692(0x190)]}})[_0x468692(0x187)](()=>{}),sendInteractive(_0x2585ae,_0x3b1216,_0x532409(_0x468692(0x18c)));try{const _0x6e223=await resolveNexrayDownload(_0x468692(0x193),_0x385e04['trim'](),{'timeout':0x15f90}),_0x5d4c12=await mediaBuffer(_0x6e223),_0x6b80bd=(_0x6e223[_0x468692(0x19c)]?.['name']||_0x6e223[_0x468692(0x19c)]?.[_0x468692(0x194)]||_0x6e223['raw']?.['file_name']||_0x6e223[_0x468692(0x18a)]||'terabox-file')[_0x468692(0x195)](0x0,0x50);await _0x2585ae[_0x468692(0x182)](_0x3b1216['chat'],{'document':_0x5d4c12,'fileName':_0x6b80bd,'mimetype':'application/octet-stream','caption':_0x532409(''+_0x6b80bd+(_0x6e223[_0x468692(0x19c)]?.[_0x468692(0x18f)]||_0x6e223['raw']?.['filesize']?'\x0a│\x20Size:\x20'+(_0x6e223['raw'][_0x468692(0x18f)]||_0x6e223[_0x468692(0x19c)][_0x468692(0x188)]):''))}),await _0x2585ae['sendMessage'](_0x3b1216[_0x468692(0x196)],{'react':{'text':'✅','key':_0x3b1216['reactKey']}})['catch'](()=>{});}catch(_0x1d03ce){console['error'](_0x468692(0x19b),_0x1d03ce),await _0x2585ae['sendMessage'](_0x3b1216[_0x468692(0x196)],{'react':{'text':'❌','key':_0x3b1216['reactKey']}})[_0x468692(0x187)](()=>{}),sendInteractive(_0x2585ae,_0x3b1216,_0x532409('Failed:\x20'+_0x1d03ce[_0x468692(0x186)]));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveNexrayDownload, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 TERABOX」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}terabox https://terabox.com/s/xxxxx`));
+  }
+  if (!/terabox|1024tera|mirrobox|freeterabox/i.test(text)) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not a Terabox link."));
+  }
+  try {
+    const media = await resolveNexrayDownload('/downloader/terabox', text.trim(), { timeout: 90000 });
+    const buf = await mediaBuffer(media);
+    const name = (media.raw?.name || media.raw?.filename || media.raw?.file_name || media.title || 'terabox-file').slice(0, 80);
+    await client.sendMessage(m.chat, { document: buf, fileName: name, mimetype: 'application/octet-stream', caption: fmt(`${name}${media.raw?.size || media.raw?.filesize ? `\n│ Size: ${media.raw.size || media.raw.filesize}` : ''}`) });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('terabox error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

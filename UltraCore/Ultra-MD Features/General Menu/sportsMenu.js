@@ -1,1 +1,39 @@
-const a0_0x37ffff=a0_0x3970;(function(_0x361d51,_0x3b0aa4){const _0x51f42a=a0_0x3970,_0x461f9e=_0x361d51();while(!![]){try{const _0x3bea19=-parseInt(_0x51f42a(0xa5))/0x1*(parseInt(_0x51f42a(0x94))/0x2)+-parseInt(_0x51f42a(0xa0))/0x3*(-parseInt(_0x51f42a(0xa2))/0x4)+parseInt(_0x51f42a(0x96))/0x5*(-parseInt(_0x51f42a(0x91))/0x6)+parseInt(_0x51f42a(0x93))/0x7*(parseInt(_0x51f42a(0xa1))/0x8)+-parseInt(_0x51f42a(0x98))/0x9*(parseInt(_0x51f42a(0x9f))/0xa)+parseInt(_0x51f42a(0x9e))/0xb+parseInt(_0x51f42a(0x92))/0xc;if(_0x3bea19===_0x3b0aa4)break;else _0x461f9e['push'](_0x461f9e['shift']());}catch(_0x203932){_0x461f9e['push'](_0x461f9e['shift']());}}}(a0_0x3ad7,0x63ca2));import{getSettings}from'../../database/config.js';function a0_0x3ad7(){const _0x28c59c=['\x0a│\x20\x0a','toLowerCase','map','chat','sportsmenu','find','96BgfYHb','18027540vIOzQu','49ukUnpB','31858OtxnZw','sendMessage','98765UIXEGu','key','59553CbVvsb','commands','prefix','Displays\x20only\x20the\x20Sports\x20menu','split','toUpperCase','4235418CilsLD','1110zAQfpx','6aITqUm','47368uqOIPL','48584YcKnph','│\x20\x0a│\x20Leagues:\x20epl,\x20laliga,\x20seriea,\x0a│\x20bundesliga,\x20ligue1,\x20ucl,\x20kpl,\x20nba\x0a│\x20Example:\x20.livescore\x20kpl\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','31HhMdtj'];a0_0x3ad7=function(){return _0x28c59c;};return a0_0x3ad7();}import{getCommandCategories,formatCommandList}from'../../libraries/menuCommands.js';function a0_0x3970(_0x2960d0,_0x1f221f){_0x2960d0=_0x2960d0-0x91;const _0x3ad7e4=a0_0x3ad7();let _0x397045=_0x3ad7e4[_0x2960d0];return _0x397045;}export default{'name':a0_0x37ffff(0xaa),'aliases':[],'description':a0_0x37ffff(0x9b),'run':async _0x3e3952=>{const _0x19df34=a0_0x37ffff,{client:_0x69079a,m:_0x17d998}=_0x3e3952;await _0x69079a['sendMessage'](_0x17d998[_0x19df34(0xa9)],{'react':{'text':'⌛','key':_0x17d998['reactKey']}});const _0x2aa8fe=await getSettings(),_0x867cde=_0x2aa8fe[_0x19df34(0x9a)]||'',_0x4be423=(_0x1b6845,_0x67502d=![])=>{const _0x1e38b5=_0x19df34,_0x872523={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x67502d?_0x1b6845[_0x1e38b5(0x9d)]():_0x1b6845[_0x1e38b5(0xa7)]())[_0x1e38b5(0x9c)]('')[_0x1e38b5(0xa8)](_0x287f69=>_0x872523[_0x287f69]||_0x287f69)[_0x1e38b5(0xa4)]('');};let _0x1b9734='╭─❏\x20「\x20SPORTS\x20MENU」\x0a│\x20Prefix:\x20'+(_0x867cde||'None')+_0x19df34(0xa6);const {categories:_0x47d676}=await getCommandCategories(),_0xe2c86c=_0x47d676[_0x19df34(0xab)](_0x1b02ae=>_0x1b02ae[_0x19df34(0x97)]==='Sports\x20Menu')?.[_0x19df34(0x99)]||[];_0x1b9734+=await formatCommandList(_0xe2c86c)+'\x0a',_0x1b9734+=_0x19df34(0xa3),await _0x69079a[_0x19df34(0x95)](_0x17d998[_0x19df34(0xa9)],{'text':_0x1b9734}),await _0x69079a[_0x19df34(0x95)](_0x17d998[_0x19df34(0xa9)],{'react':{'text':'✅','key':_0x17d998['reactKey']}})['catch'](()=>{});}};
+import { getSettings } from '../../database/config.js';
+import { getCommandCategories, formatCommandList } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'sportsmenu',
+  aliases: [],
+  description: 'Displays only the Sports menu',
+  run: async (context) => {
+    const { client, m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = `╭─❏ 「 SPORTS MENU」\n│ Prefix: ${effectivePrefix || 'None'}\n│ \n`;
+
+    const { categories } = await getCommandCategories();
+    const commandFiles = categories.find(category => category.key === 'Sports Menu')?.commands || [];
+    menuText += (await formatCommandList(commandFiles)) + '\n';
+
+    menuText += `│ \n│ Leagues: epl, laliga, seriea,\n│ bundesliga, ligue1, ucl, kpl, nba\n│ Example: .livescore kpl\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    await client.sendMessage(m.chat, { text: menuText });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  }
+};

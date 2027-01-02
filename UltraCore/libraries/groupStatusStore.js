@@ -1,1 +1,201 @@
-const a0_0x280825=a0_0xa2eb;(function(_0x15b6b5,_0x155895){const _0x1e5620=a0_0xa2eb,_0x42a4b1=_0x15b6b5();while(!![]){try{const _0x348fa8=parseInt(_0x1e5620(0xd6))/0x1*(parseInt(_0x1e5620(0xc2))/0x2)+-parseInt(_0x1e5620(0xc0))/0x3*(parseInt(_0x1e5620(0xbf))/0x4)+-parseInt(_0x1e5620(0xe5))/0x5*(parseInt(_0x1e5620(0xd8))/0x6)+-parseInt(_0x1e5620(0xc7))/0x7*(-parseInt(_0x1e5620(0xdb))/0x8)+-parseInt(_0x1e5620(0xbc))/0x9*(parseInt(_0x1e5620(0xd9))/0xa)+-parseInt(_0x1e5620(0xc8))/0xb*(parseInt(_0x1e5620(0xb7))/0xc)+parseInt(_0x1e5620(0xbe))/0xd*(parseInt(_0x1e5620(0xb1))/0xe);if(_0x348fa8===_0x155895)break;else _0x42a4b1['push'](_0x42a4b1['shift']());}catch(_0x4b80b9){_0x42a4b1['push'](_0x42a4b1['shift']());}}}(a0_0x1cf2,0x27ac6));import a0_0x1ac303 from'fs';import a0_0x23a973 from'path';import{fileURLToPath}from'url';function a0_0x1cf2(){const _0x544b2b=['3NbDBnF','number','514370HIIrmi','toString','high','sort','unsigned','2149LPkLJK','140338eGlFvl','slice','writeFileSync','data','fileLength','fromMe','object','assign','mediaKey','isArray','groupStatuses.json','thumbnailEncSha256','thumbnailDirectPath','isAnimated','1xrxWNp','length','6cHEPaB','2566610VtnuEe','map','7064kkwcpz','thumbnailHeight','pageCount','fileEncSha256','push','text','low','__b64','keys','thumbnailWidth','655195PgKoIk','from','Buffer','mkdirSync','base64','duration','caption','stringify','has','channelPosts.json','title','readFileSync','url','join','1096074AQygDn','string','participant','some','mediaKeyTimestamp','sender','168lmHIqg','type','fileName','filter','isGif','9HFyvdK','parse','78iMhDde','1076792tJKrVz'];a0_0x1cf2=function(){return _0x544b2b;};return a0_0x1cf2();}const __dirname=a0_0x23a973['dirname'](fileURLToPath(import.meta.url)),storeFile=a0_0x23a973['join'](__dirname,'..',a0_0x280825(0xcb),a0_0x280825(0xd2)),channelFile=a0_0x23a973[a0_0x280825(0xb0)](__dirname,'..','data',a0_0x280825(0xac)),TTL_MS=0x18*0x3c*0x3c*0x3e8,MAX_PER_GROUP=0xc8;let cache=null,channelCache=null;function _isByteObject(_0x25f8b3){const _0x362e72=a0_0x280825;if(!_0x25f8b3||typeof _0x25f8b3!==_0x362e72(0xce)||Array['isArray'](_0x25f8b3))return![];const _0x2592b1=Object['keys'](_0x25f8b3);return _0x2592b1[_0x362e72(0xd7)]>=0x10&&_0x2592b1['every'](_0x3afe4a=>/^\d+$/['test'](_0x3afe4a)&&typeof _0x25f8b3[_0x3afe4a]===_0x362e72(0xc1)&&_0x25f8b3[_0x3afe4a]>=0x0&&_0x25f8b3[_0x3afe4a]<=0xff);}function _bytesToBase64(_0x468932){const _0x235297=a0_0x280825;if(_0x468932 instanceof Uint8Array)return Buffer[_0x235297(0xe6)](_0x468932)[_0x235297(0xc3)](_0x235297(0xe9));if(_0x468932&&_0x468932[_0x235297(0xb8)]==='Buffer'&&Array[_0x235297(0xd1)](_0x468932['data']))return Buffer[_0x235297(0xe6)](_0x468932[_0x235297(0xcb)])[_0x235297(0xc3)]('base64');if(_isByteObject(_0x468932)){const _0x1c4903=Object['keys'](_0x468932)[_0x235297(0xc5)]((_0x4a9083,_0x11c97e)=>Number(_0x4a9083)-Number(_0x11c97e));return Buffer[_0x235297(0xe6)](_0x1c4903[_0x235297(0xda)](_0x518dbd=>_0x468932[_0x518dbd]))[_0x235297(0xc3)](_0x235297(0xe9));}return null;}function _jsonReplacer(_0x5eb6e3,_0x47229d){const _0x60dd48=a0_0x280825;if(_0x47229d&&typeof _0x47229d==='object'){const _0x1f8325=_bytesToBase64(_0x47229d);if(_0x1f8325!==null)return{'__b64':_0x1f8325};if(typeof _0x47229d['low']==='number'&&typeof _0x47229d['high']===_0x60dd48(0xc1)&&_0x60dd48(0xc6)in _0x47229d)return _0x47229d[_0x60dd48(0xe1)]+_0x47229d[_0x60dd48(0xc4)]*0x100000000;}return _0x47229d;}function _jsonReviver(_0x4415c6,_0x20a163){const _0x1fc2fb=a0_0x280825;if(_0x20a163&&typeof _0x20a163==='object'&&!Array[_0x1fc2fb(0xd1)](_0x20a163)){if(typeof _0x20a163[_0x1fc2fb(0xe2)]===_0x1fc2fb(0xb2))return Buffer[_0x1fc2fb(0xe6)](_0x20a163[_0x1fc2fb(0xe2)],_0x1fc2fb(0xe9));if(_0x20a163['type']===_0x1fc2fb(0xe7)&&Array['isArray'](_0x20a163[_0x1fc2fb(0xcb)]))return Buffer[_0x1fc2fb(0xe6)](_0x20a163[_0x1fc2fb(0xcb)]);if(typeof _0x20a163['low']==='number'&&typeof _0x20a163[_0x1fc2fb(0xc4)]===_0x1fc2fb(0xc1)&&_0x1fc2fb(0xc6)in _0x20a163)return _0x20a163[_0x1fc2fb(0xe1)]+_0x20a163[_0x1fc2fb(0xc4)]*0x100000000;if(_isByteObject(_0x20a163)){const _0xd7382d=Object[_0x1fc2fb(0xe3)](_0x20a163)['sort']((_0xb42f3c,_0x540d17)=>Number(_0xb42f3c)-Number(_0x540d17));return Buffer[_0x1fc2fb(0xe6)](_0xd7382d[_0x1fc2fb(0xda)](_0x2062e0=>_0x20a163[_0x2062e0]));}}return _0x20a163;}function load(){const _0x55add7=a0_0x280825;if(cache)return cache;try{cache=JSON[_0x55add7(0xbd)](a0_0x1ac303[_0x55add7(0xae)](storeFile,'utf8'),_jsonReviver);if(!cache||typeof cache!==_0x55add7(0xce))cache={};}catch{cache={};}return cache;}function save(){const _0x4fa913=a0_0x280825;try{a0_0x1ac303[_0x4fa913(0xe8)](a0_0x23a973['dirname'](storeFile),{'recursive':!![]}),a0_0x1ac303[_0x4fa913(0xca)](storeFile,JSON[_0x4fa913(0xec)](cache,_jsonReplacer));}catch{}}function loadChannels(){const _0x583769=a0_0x280825;if(channelCache)return channelCache;try{channelCache=JSON['parse'](a0_0x1ac303['readFileSync'](channelFile,'utf8'),_jsonReviver);if(!channelCache||typeof channelCache!==_0x583769(0xce))channelCache={};}catch{channelCache={};}return channelCache;}function saveChannels(){const _0x4053a3=a0_0x280825;try{a0_0x1ac303['mkdirSync'](a0_0x23a973['dirname'](channelFile),{'recursive':!![]}),a0_0x1ac303[_0x4053a3(0xca)](channelFile,JSON[_0x4053a3(0xec)](channelCache,_jsonReplacer));}catch{}}function pruneGroup(_0x44d0e1){const _0x3e419c=a0_0x280825,_0x3c62e4=Date['now']()-TTL_MS;return _0x44d0e1[_0x3e419c(0xba)](_0xfe4ef8=>_0xfe4ef8&&_0xfe4ef8['id']&&(_0xfe4ef8['ts']||0x0)>_0x3c62e4)[_0x3e419c(0xc9)](-MAX_PER_GROUP);}const MEDIA_FIELDS=[a0_0x280825(0xaf),'directPath',a0_0x280825(0xd0),'fileSha256',a0_0x280825(0xde),a0_0x280825(0xb5),'mimetype',a0_0x280825(0xcc),'seconds','width','height',a0_0x280825(0xeb),'ptt','gifPlayback',a0_0x280825(0xd5),'viewOnce',a0_0x280825(0xb9),a0_0x280825(0xad),a0_0x280825(0xdd),a0_0x280825(0xd4),'thumbnailSha256',a0_0x280825(0xd3),a0_0x280825(0xdc),a0_0x280825(0xe4),a0_0x280825(0xbb),'static',a0_0x280825(0xea)];export function pickMediaFields(_0x2f91ac){const _0x6b1296=a0_0x280825;if(!_0x2f91ac||typeof _0x2f91ac!==_0x6b1296(0xce))return null;const _0x25e990={};for(const _0x7f8583 of MEDIA_FIELDS){if(_0x2f91ac[_0x7f8583]!==undefined)_0x25e990[_0x7f8583]=_0x2f91ac[_0x7f8583];}return Object[_0x6b1296(0xe3)](_0x25e990)[_0x6b1296(0xd7)]?_0x25e990:null;}export function recordGroupStatus(_0x4cf257,_0x209a3e){const _0x5da39d=a0_0x280825;if(!_0x4cf257||!_0x209a3e?.['id'])return;const _0x504ae7=load(),_0x401214=pruneGroup(Array[_0x5da39d(0xd1)](_0x504ae7[_0x4cf257])?_0x504ae7[_0x4cf257]:[]);!_0x401214[_0x5da39d(0xb4)](_0x30b1d0=>_0x30b1d0['id']===_0x209a3e['id'])&&_0x401214['push']({'id':_0x209a3e['id'],'participant':_0x209a3e[_0x5da39d(0xb3)]||'','fromMe':!!_0x209a3e['fromMe'],'ts':_0x209a3e['ts']||Date['now'](),'type':_0x209a3e[_0x5da39d(0xb8)]||'','media':_0x209a3e['media']||null,'text':_0x209a3e[_0x5da39d(0xe0)]||'','sender':_0x209a3e[_0x5da39d(0xb6)]||''}),_0x504ae7[_0x4cf257]=_0x401214,save();}export function listGroupStatuses(_0x738a1b){const _0x57661d=a0_0x280825,_0x45716a=load(),_0x123657=pruneGroup(Array['isArray'](_0x45716a[_0x738a1b])?_0x45716a[_0x738a1b]:[]);return _0x45716a[_0x738a1b]&&_0x123657[_0x57661d(0xd7)]!==_0x45716a[_0x738a1b][_0x57661d(0xd7)]&&(_0x45716a[_0x738a1b]=_0x123657,save()),_0x123657;}export function removeGroupStatuses(_0x5ed474,_0x3a3378){const _0x40b298=a0_0x280825,_0x12e54c=load();if(!Array[_0x40b298(0xd1)](_0x12e54c[_0x5ed474]))return;const _0x572c77=new Set(_0x3a3378);_0x12e54c[_0x5ed474]=_0x12e54c[_0x5ed474][_0x40b298(0xba)](_0x4ee60a=>!_0x572c77[_0x40b298(0xed)](_0x4ee60a['id']));if(!_0x12e54c[_0x5ed474]['length'])delete _0x12e54c[_0x5ed474];save();}export function recordChannelPost(_0xedd6fd,_0x5e8514){const _0x293a68=a0_0x280825;if(!_0xedd6fd||!_0x5e8514?.['id'])return;const _0x790e73=loadChannels(),_0x4d2f53=pruneGroup(Array[_0x293a68(0xd1)](_0x790e73[_0xedd6fd])?_0x790e73[_0xedd6fd]:[]);!_0x4d2f53['some'](_0x54883d=>_0x54883d['id']===_0x5e8514['id'])&&_0x4d2f53[_0x293a68(0xdf)]({'id':_0x5e8514['id'],'serverId':_0x5e8514['serverId']||'','participant':_0x5e8514[_0x293a68(0xb3)]||'','fromMe':!!_0x5e8514[_0x293a68(0xcd)],'ts':_0x5e8514['ts']||Date['now'](),'type':_0x5e8514[_0x293a68(0xb8)]||'','media':_0x5e8514['media']||null,'text':_0x5e8514[_0x293a68(0xe0)]||'','sender':_0x5e8514['sender']||''}),_0x790e73[_0xedd6fd]=_0x4d2f53,saveChannels();}export function listChannelPosts(_0x378cc4){const _0x8f55e8=a0_0x280825,_0x4fac4b=loadChannels(),_0x606f6c=pruneGroup(Array[_0x8f55e8(0xd1)](_0x4fac4b[_0x378cc4])?_0x4fac4b[_0x378cc4]:[]);return _0x4fac4b[_0x378cc4]&&_0x606f6c[_0x8f55e8(0xd7)]!==_0x4fac4b[_0x378cc4]['length']&&(_0x4fac4b[_0x378cc4]=_0x606f6c,saveChannels()),_0x606f6c;}export function removeChannelPosts(_0x715e83,_0x2cd6b3){const _0x19df90=a0_0x280825,_0x1704c0=loadChannels();if(!Array[_0x19df90(0xd1)](_0x1704c0[_0x715e83]))return;const _0x3b9c75=new Set(_0x2cd6b3);_0x1704c0[_0x715e83]=_0x1704c0[_0x715e83][_0x19df90(0xba)](_0x45200d=>!_0x3b9c75[_0x19df90(0xed)](_0x45200d['id']));if(!_0x1704c0[_0x715e83][_0x19df90(0xd7)])delete _0x1704c0[_0x715e83];saveChannels();}function a0_0xa2eb(_0x4a2408,_0x56946c){_0x4a2408=_0x4a2408-0xac;const _0x1cf206=a0_0x1cf2();let _0xa2eb79=_0x1cf206[_0x4a2408];return _0xa2eb79;}export function updateChannelPost(_0x5eaf36,_0x3a5134,_0x221e22){const _0x4c4cd5=a0_0x280825,_0x23c846=loadChannels();if(!Array[_0x4c4cd5(0xd1)](_0x23c846[_0x5eaf36]))return;const _0xfc2d88=_0x23c846[_0x5eaf36]['find'](_0x4fc6ff=>_0x4fc6ff['id']===_0x3a5134);if(!_0xfc2d88)return;Object[_0x4c4cd5(0xcf)](_0xfc2d88,_0x221e22),saveChannels();}
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const storeFile = path.join(__dirname, '..', 'data', 'groupStatuses.json');
+const channelFile = path.join(__dirname, '..', 'data', 'channelPosts.json');
+const TTL_MS = 24 * 60 * 60 * 1000;
+const MAX_PER_GROUP = 200;
+
+let cache = null;
+let channelCache = null;
+
+function _isByteObject(value) {
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+  const keys = Object.keys(value);
+  return keys.length >= 16 && keys.every(k => /^\d+$/.test(k) && typeof value[k] === 'number' && value[k] >= 0 && value[k] <= 255);
+}
+
+function _bytesToBase64(value) {
+  if (value instanceof Uint8Array) return Buffer.from(value).toString('base64');
+  if (value && value.type === 'Buffer' && Array.isArray(value.data)) return Buffer.from(value.data).toString('base64');
+  if (_isByteObject(value)) {
+    const keys = Object.keys(value).sort((a, b) => Number(a) - Number(b));
+    return Buffer.from(keys.map(k => value[k])).toString('base64');
+  }
+  return null;
+}
+
+function _jsonReplacer(key, value) {
+  if (value && typeof value === 'object') {
+    const b64 = _bytesToBase64(value);
+    if (b64 !== null) return { __b64: b64 };
+    if (typeof value.low === 'number' && typeof value.high === 'number' && 'unsigned' in value) {
+      return value.low + value.high * 4294967296;
+    }
+  }
+  return value;
+}
+
+function _jsonReviver(key, value) {
+  if (value && typeof value === 'object' && !Array.isArray(value)) {
+    if (typeof value.__b64 === 'string') return Buffer.from(value.__b64, 'base64');
+    if (value.type === 'Buffer' && Array.isArray(value.data)) return Buffer.from(value.data);
+    if (typeof value.low === 'number' && typeof value.high === 'number' && 'unsigned' in value) {
+      return value.low + value.high * 4294967296;
+    }
+    if (_isByteObject(value)) {
+      const keys = Object.keys(value).sort((a, b) => Number(a) - Number(b));
+      return Buffer.from(keys.map(k => value[k]));
+    }
+  }
+  return value;
+}
+
+function load() {
+  if (cache) return cache;
+  try {
+    cache = JSON.parse(fs.readFileSync(storeFile, 'utf8'), _jsonReviver);
+    if (!cache || typeof cache !== 'object') cache = {};
+  } catch {
+    cache = {};
+  }
+  return cache;
+}
+
+function save() {
+  try {
+    fs.mkdirSync(path.dirname(storeFile), { recursive: true });
+    fs.writeFileSync(storeFile, JSON.stringify(cache, _jsonReplacer));
+  } catch {}
+}
+
+function loadChannels() {
+  if (channelCache) return channelCache;
+  try {
+    channelCache = JSON.parse(fs.readFileSync(channelFile, 'utf8'), _jsonReviver);
+    if (!channelCache || typeof channelCache !== 'object') channelCache = {};
+  } catch {
+    channelCache = {};
+  }
+  return channelCache;
+}
+
+function saveChannels() {
+  try {
+    fs.mkdirSync(path.dirname(channelFile), { recursive: true });
+    fs.writeFileSync(channelFile, JSON.stringify(channelCache, _jsonReplacer));
+  } catch {}
+}
+
+function pruneGroup(list) {
+  const cutoff = Date.now() - TTL_MS;
+  return list.filter(e => e && e.id && (e.ts || 0) > cutoff).slice(-MAX_PER_GROUP);
+}
+
+const MEDIA_FIELDS = [
+  'url', 'directPath', 'mediaKey', 'fileSha256', 'fileEncSha256',
+  'mediaKeyTimestamp', 'mimetype', 'fileLength', 'seconds', 'width',
+  'height', 'caption', 'ptt', 'gifPlayback', 'isAnimated', 'viewOnce',
+  'fileName', 'title', 'pageCount', 'thumbnailDirectPath', 'thumbnailSha256',
+  'thumbnailEncSha256', 'thumbnailHeight', 'thumbnailWidth', 'isGif',
+  'static', 'duration'
+];
+
+export function pickMediaFields(mediaMsg) {
+  if (!mediaMsg || typeof mediaMsg !== 'object') return null;
+  const out = {};
+  for (const k of MEDIA_FIELDS) {
+    if (mediaMsg[k] !== undefined) out[k] = mediaMsg[k];
+  }
+  return Object.keys(out).length ? out : null;
+}
+
+export function recordGroupStatus(jid, entry) {
+  if (!jid || !entry?.id) return;
+  const store = load();
+  const list = pruneGroup(Array.isArray(store[jid]) ? store[jid] : []);
+  if (!list.some(e => e.id === entry.id)) {
+    list.push({
+      id: entry.id,
+      participant: entry.participant || '',
+      fromMe: !!entry.fromMe,
+      ts: entry.ts || Date.now(),
+      type: entry.type || '',
+      media: entry.media || null,
+      text: entry.text || '',
+      sender: entry.sender || ''
+    });
+  }
+  store[jid] = list;
+  save();
+}
+
+export function listGroupStatuses(jid) {
+  const store = load();
+  const list = pruneGroup(Array.isArray(store[jid]) ? store[jid] : []);
+  if (store[jid] && list.length !== store[jid].length) {
+    store[jid] = list;
+    save();
+  }
+  return list;
+}
+
+export function removeGroupStatuses(jid, ids) {
+  const store = load();
+  if (!Array.isArray(store[jid])) return;
+  const drop = new Set(ids);
+  store[jid] = store[jid].filter(e => !drop.has(e.id));
+  if (!store[jid].length) delete store[jid];
+  save();
+}
+
+export function recordChannelPost(jid, entry) {
+  if (!jid || !entry?.id) return;
+  const store = loadChannels();
+  const list = pruneGroup(Array.isArray(store[jid]) ? store[jid] : []);
+  if (!list.some(e => e.id === entry.id)) {
+    list.push({
+      id: entry.id,
+      serverId: entry.serverId || '',
+      participant: entry.participant || '',
+      fromMe: !!entry.fromMe,
+      ts: entry.ts || Date.now(),
+      type: entry.type || '',
+      media: entry.media || null,
+      text: entry.text || '',
+      sender: entry.sender || ''
+    });
+  }
+  store[jid] = list;
+  saveChannels();
+}
+
+export function listChannelPosts(jid) {
+  const store = loadChannels();
+  const list = pruneGroup(Array.isArray(store[jid]) ? store[jid] : []);
+  if (store[jid] && list.length !== store[jid].length) {
+    store[jid] = list;
+    saveChannels();
+  }
+  return list;
+}
+
+export function removeChannelPosts(jid, ids) {
+  const store = loadChannels();
+  if (!Array.isArray(store[jid])) return;
+  const drop = new Set(ids);
+  store[jid] = store[jid].filter(e => !drop.has(e.id));
+  if (!store[jid].length) delete store[jid];
+  saveChannels();
+}
+
+export function updateChannelPost(jid, id, patch) {
+  const store = loadChannels();
+  if (!Array.isArray(store[jid])) return;
+  const entry = store[jid].find(e => e.id === id);
+  if (!entry) return;
+  Object.assign(entry, patch);
+  saveChannels();
+}

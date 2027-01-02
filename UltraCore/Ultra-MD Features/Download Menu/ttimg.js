@@ -1,1 +1,46 @@
-const a0_0xc92feb=a0_0x59bd;(function(_0x48651c,_0x4fc725){const _0x5e48b2=a0_0x59bd,_0x21f654=_0x48651c();while(!![]){try{const _0x1258eb=-parseInt(_0x5e48b2(0xb7))/0x1*(parseInt(_0x5e48b2(0xb5))/0x2)+parseInt(_0x5e48b2(0xa2))/0x3+-parseInt(_0x5e48b2(0x9a))/0x4*(-parseInt(_0x5e48b2(0xa4))/0x5)+parseInt(_0x5e48b2(0xb4))/0x6*(parseInt(_0x5e48b2(0x9c))/0x7)+parseInt(_0x5e48b2(0x9f))/0x8*(parseInt(_0x5e48b2(0x9d))/0x9)+parseInt(_0x5e48b2(0xa5))/0xa+-parseInt(_0x5e48b2(0xa1))/0xb;if(_0x1258eb===_0x4fc725)break;else _0x21f654['push'](_0x21f654['shift']());}catch(_0x2a3456){_0x21f654['push'](_0x21f654['shift']());}}}(a0_0x1b27,0xa9c86));function a0_0x1b27(){const _0x5b8dae=['TIKTOK\x20IMAGES','sendMessage','reactKey','ttimg\x20error:','56924OsCGqc','TikTok\x20fetch\x20failed','7FQNKph','427068pBAhSt','isArray','72jrAfWL','&hd=1','15324969rFydNr','1585854sgANXZ','msg','35YnBJhg','3119970CWeVAM','https://www.tikwm.com/api/?url=','unique_id','json','test','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','images','error','chat','」\x0a│\x20','tiktokimg','catch','trim','author','╭─❏\x20「\x20','5480022ERWtHV','96014gPuDEs','\x0a│\x20Author:\x20@','4dCNkpx','data','length'];a0_0x1b27=function(){return _0x5b8dae;};return a0_0x1b27();}function a0_0x59bd(_0x573b41,_0x387708){_0x573b41=_0x573b41-0x94;const _0x1b277a=a0_0x1b27();let _0x59bd45=_0x1b277a[_0x573b41];return _0x59bd45;}import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x856e20,_0x31cd5f)=>a0_0xc92feb(0xb3)+_0x856e20+a0_0xc92feb(0xae)+_0x31cd5f+a0_0xc92feb(0xaa);export default{'name':'ttimg','aliases':[a0_0xc92feb(0xaf),'ttslide'],'description':'Download\x20TikTok\x20slideshow/photo\x20post\x20images','run':async _0xde4ffc=>{const _0x5d9ac7=a0_0xc92feb,{client:_0x7e2a8f,m:_0x3fd7fd,text:_0x22c4b5}=_0xde4ffc;await _0x7e2a8f['sendMessage'](_0x3fd7fd[_0x5d9ac7(0xad)],{'react':{'text':'⌛','key':_0x3fd7fd[_0x5d9ac7(0x98)]}})[_0x5d9ac7(0xb0)](()=>{});if(!_0x22c4b5||!/tiktok\.com/i[_0x5d9ac7(0xa9)](_0x22c4b5))return await _0x7e2a8f['sendMessage'](_0x3fd7fd['chat'],{'react':{'text':'❌','key':_0x3fd7fd['reactKey']}})[_0x5d9ac7(0xb0)](()=>{}),sendInteractive(_0x7e2a8f,_0x3fd7fd,box(_0x5d9ac7(0x96),'Give\x20me\x20a\x20TikTok\x20photo/slideshow\x20link.\x0a│\x20Example:\x20.ttimg\x20https://vt.tiktok.com/xxxx/'));try{const _0x1b90cc=await fetch(_0x5d9ac7(0xa6)+encodeURIComponent(_0x22c4b5[_0x5d9ac7(0xb1)]())+_0x5d9ac7(0xa0),{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36'},'signal':AbortSignal['timeout'](0xafc8)}),_0x34fb59=await _0x1b90cc[_0x5d9ac7(0xa8)]();if(_0x34fb59['code']!==0x0||!_0x34fb59['data'])throw new Error(_0x34fb59[_0x5d9ac7(0xa3)]||_0x5d9ac7(0x9b));const _0x145042=Array[_0x5d9ac7(0x9e)](_0x34fb59[_0x5d9ac7(0x94)]['images'])?_0x34fb59['data'][_0x5d9ac7(0xab)]:[];if(!_0x145042[_0x5d9ac7(0x95)])return await _0x7e2a8f[_0x5d9ac7(0x97)](_0x3fd7fd['chat'],{'react':{'text':'❌','key':_0x3fd7fd[_0x5d9ac7(0x98)]}})[_0x5d9ac7(0xb0)](()=>{}),sendInteractive(_0x7e2a8f,_0x3fd7fd,box('TIKTOK\x20IMAGES','That\x20post\x20has\x20no\x20photos.\x20Use\x20.tiktok\x20for\x20videos.'));await _0x7e2a8f[_0x5d9ac7(0x97)](_0x3fd7fd[_0x5d9ac7(0xad)],{'react':{'text':'✅','key':_0x3fd7fd[_0x5d9ac7(0x98)]}})[_0x5d9ac7(0xb0)](()=>{});for(let _0x402efe=0x0;_0x402efe<_0x145042[_0x5d9ac7(0x95)];_0x402efe++){await _0x7e2a8f[_0x5d9ac7(0x97)](_0x3fd7fd[_0x5d9ac7(0xad)],{'image':{'url':_0x145042[_0x402efe]},'caption':_0x402efe===0x0?box(_0x5d9ac7(0x96),'Total\x20photos:\x20'+_0x145042[_0x5d9ac7(0x95)]+_0x5d9ac7(0xb6)+(_0x34fb59[_0x5d9ac7(0x94)][_0x5d9ac7(0xb2)]?.[_0x5d9ac7(0xa7)]||'unknown')):undefined});if(_0x402efe<_0x145042[_0x5d9ac7(0x95)]-0x1)await new Promise(_0x7a76b3=>setTimeout(_0x7a76b3,0x3e8));}}catch(_0x4d6e94){return console[_0x5d9ac7(0xac)](_0x5d9ac7(0x99),_0x4d6e94),await _0x7e2a8f[_0x5d9ac7(0x97)](_0x3fd7fd[_0x5d9ac7(0xad)],{'react':{'text':'❌','key':_0x3fd7fd['reactKey']}})[_0x5d9ac7(0xb0)](()=>{}),sendInteractive(_0x7e2a8f,_0x3fd7fd,box(_0x5d9ac7(0x96),'Failed:\x20'+(_0x4d6e94['message']||_0x4d6e94)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'ttimg',
+  aliases: ['tiktokimg', 'ttslide'],
+  description: 'Download TikTok slideshow/photo post images',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text || !/tiktok\.com/i.test(text)) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('TIKTOK IMAGES', 'Give me a TikTok photo/slideshow link.\n│ Example: .ttimg https://vt.tiktok.com/xxxx/'));
+    }
+
+    try {
+      const res = await fetch(`https://www.tikwm.com/api/?url=${encodeURIComponent(text.trim())}&hd=1`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(45000)
+      });
+      const data = await res.json();
+      if (data.code !== 0 || !data.data) throw new Error(data.msg || 'TikTok fetch failed');
+
+      const images = Array.isArray(data.data.images) ? data.data.images : [];
+      if (!images.length) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, box('TIKTOK IMAGES', 'That post has no photos. Use .tiktok for videos.'));
+      }
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      for (let i = 0; i < images.length; i++) {
+        await client.sendMessage(m.chat, {
+          image: { url: images[i] },
+          caption: i === 0 ? box('TIKTOK IMAGES', `Total photos: ${images.length}\n│ Author: @${data.data.author?.unique_id || 'unknown'}`) : undefined
+        });
+        if (i < images.length - 1) await new Promise(r => setTimeout(r, 1000));
+      }
+    } catch (e) {
+      console.error('ttimg error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('TIKTOK IMAGES', `Failed: ${e.message || e}`));
+    }
+  }
+};

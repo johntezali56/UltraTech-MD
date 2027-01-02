@@ -1,1 +1,593 @@
-(function(_0x5da024,_0x532378){const _0x4e624b=a0_0x1b64,_0x5263b7=_0x5da024();while(!![]){try{const _0x23d9a5=-parseInt(_0x4e624b(0x13b))/0x1*(parseInt(_0x4e624b(0x151))/0x2)+-parseInt(_0x4e624b(0x126))/0x3+-parseInt(_0x4e624b(0x14a))/0x4+-parseInt(_0x4e624b(0x14e))/0x5*(parseInt(_0x4e624b(0x11b))/0x6)+-parseInt(_0x4e624b(0x10f))/0x7+parseInt(_0x4e624b(0x136))/0x8+parseInt(_0x4e624b(0x150))/0x9*(parseInt(_0x4e624b(0x104))/0xa);if(_0x23d9a5===_0x532378)break;else _0x5263b7['push'](_0x5263b7['shift']());}catch(_0x1ab090){_0x5263b7['push'](_0x5263b7['shift']());}}}(a0_0xddc3,0xacde7));const USERNAME_TTL=0x6*0x3c*0x3c*0x3e8,NEGATIVE_TTL=0xf*0x3c*0x3e8,QUERY_TIMEOUT=0x1f40,MAX_CACHE=0x1f40,CHUNK_SIZE=0x40,MAX_PARALLEL_CHUNKS=0x4,MAX_SCAN=0x400,usernameByJid=new Map(),jidByUsername=new Map(),inFlight=new Map(),primed=new Map();let usyncCtor=null,usyncCtorLoaded=![];async function loadUSyncQuery(){const _0x2aa2e3=a0_0x1b64;if(usyncCtorLoaded)return usyncCtor;usyncCtorLoaded=!![];try{const _0x581add=await import('@whiskeysockets/baileys');usyncCtor=_0x581add[_0x2aa2e3(0x149)]||_0x581add[_0x2aa2e3(0x12e)]?.['USyncQuery']||null;}catch{usyncCtor=null;}return usyncCtor;}function capMap(_0x1c03c3){const _0x1dc6a6=a0_0x1b64;while(_0x1c03c3[_0x1dc6a6(0x116)]>MAX_CACHE){const _0x5f054f=_0x1c03c3['keys']()['next']()[_0x1dc6a6(0x146)];if(_0x5f054f===undefined)break;_0x1c03c3['delete'](_0x5f054f);}}function a0_0x1b64(_0x32ea03,_0x117603){_0x32ea03=_0x32ea03-0x103;const _0xddc3f6=a0_0xddc3();let _0x1b643a=_0xddc3f6[_0x32ea03];return _0x1b643a;}function digits(_0x4f0a8b){const _0x98c791=a0_0x1b64;if(!_0x4f0a8b)return'';return String(_0x4f0a8b)[_0x98c791(0x10a)]('@')[0x0]['split'](':')[0x0]['replace'](/\D/g,'');}function isLid(_0x3e5b7f){const _0x54c377=a0_0x1b64;return typeof _0x3e5b7f==='string'&&_0x3e5b7f[_0x54c377(0x11f)](_0x54c377(0x108));}function idKey(_0x5470f5){const _0x356bfc=a0_0x1b64;if(!_0x5470f5)return'';const _0xd8c07a=digits(_0x5470f5);if(!_0xd8c07a)return'';return(isLid(_0x5470f5)?_0x356bfc(0x12c):'pn:')+_0xd8c07a;}function normalizeId(_0x46e4e3){const _0x314dc5=a0_0x1b64;if(!_0x46e4e3)return'';const _0x2c82e3=digits(_0x46e4e3);if(!_0x2c82e3)return'';if(isLid(_0x46e4e3))return _0x2c82e3+_0x314dc5(0x108);return _0x2c82e3+_0x314dc5(0x115);}function normalizeUsername(_0x54d3b5){const _0x5181a5=a0_0x1b64;if(!_0x54d3b5)return'';let _0x44d30d=String(_0x54d3b5)['trim']()['toLowerCase']();_0x44d30d=_0x44d30d[_0x5181a5(0x147)](/^@+/,'')['replace'](/@.*$/,'')[_0x5181a5(0x117)]();if(!_0x44d30d)return'';if(!/^[a-z0-9._-]{3,30}$/[_0x5181a5(0x137)](_0x44d30d))return'';if(/^[0-9.\-_]+$/[_0x5181a5(0x137)](_0x44d30d))return'';return _0x44d30d;}function fresh(_0x101f1d,_0x309b1f){const _0x5c22a7=a0_0x1b64;return!!_0x101f1d&&Date[_0x5c22a7(0x10d)]()-_0x101f1d[_0x5c22a7(0x132)]<_0x309b1f;}function cacheUsername(_0x3b5569,_0x29a7cb){const _0x15d62e=a0_0x1b64,_0x5c211c=idKey(_0x3b5569);if(!_0x5c211c)return;const _0x17f825=normalizeUsername(_0x29a7cb);if(!_0x17f825){const _0x3fb997=usernameByJid[_0x15d62e(0x11c)](_0x5c211c);if(_0x3fb997&&_0x3fb997[_0x15d62e(0x129)])return;usernameByJid['set'](_0x5c211c,{'username':null,'time':Date[_0x15d62e(0x10d)]()}),capMap(usernameByJid);return;}usernameByJid['set'](_0x5c211c,{'username':_0x17f825,'time':Date['now']()}),jidByUsername[_0x15d62e(0x127)](_0x17f825,{'id':normalizeId(_0x3b5569),'time':Date[_0x15d62e(0x10d)]()}),capMap(usernameByJid),capMap(jidByUsername);}function getCachedUsername(_0x1e91fd){const _0x21bf10=a0_0x1b64,_0x17cd9e=idKey(_0x1e91fd);if(!_0x17cd9e)return null;const _0x4677dc=usernameByJid[_0x21bf10(0x11c)](_0x17cd9e);if(!_0x4677dc)return null;if(_0x4677dc[_0x21bf10(0x129)]&&fresh(_0x4677dc,USERNAME_TTL))return _0x4677dc[_0x21bf10(0x129)];if(!_0x4677dc[_0x21bf10(0x129)]&&fresh(_0x4677dc,NEGATIVE_TTL))return null;return _0x4677dc[_0x21bf10(0x129)]&&fresh(_0x4677dc,USERNAME_TTL)?_0x4677dc['username']:null;}function isKnown(_0x2d0cb2){const _0x65513d=a0_0x1b64,_0xc2a9e7=idKey(_0x2d0cb2);if(!_0xc2a9e7)return!![];const _0x25c815=usernameByJid[_0x65513d(0x11c)](_0xc2a9e7);if(!_0x25c815)return![];if(_0x25c815[_0x65513d(0x129)])return fresh(_0x25c815,USERNAME_TTL);return fresh(_0x25c815,NEGATIVE_TTL);}function getCachedJidForUsername(_0xe4f21c){const _0x4364a6=a0_0x1b64,_0x5c85fb=normalizeUsername(_0xe4f21c);if(!_0x5c85fb)return null;const _0x327e03=jidByUsername[_0x4364a6(0x11c)](_0x5c85fb);if(_0x327e03&&fresh(_0x327e03,USERNAME_TTL))return _0x327e03['id'];return null;}function withTimeout(_0x5199d4,_0x3a6c04){const _0x1104e0=a0_0x1b64;return Promise[_0x1104e0(0x14b)]([Promise[_0x1104e0(0x140)](_0x5199d4),new Promise(_0x19edfb=>setTimeout(()=>_0x19edfb(null),_0x3a6c04))]);}function parseUsyncNode(_0x7431e8){const _0x237f70=a0_0x1b64;if(_0x7431e8===null||_0x7431e8===undefined)return null;if(typeof _0x7431e8===_0x237f70(0x13f))return _0x7431e8;if(Buffer[_0x237f70(0x125)](_0x7431e8))return _0x7431e8[_0x237f70(0x123)]();const _0x310ce3=_0x7431e8[_0x237f70(0x113)]!==undefined?_0x7431e8['content']:_0x7431e8;if(_0x310ce3===null||_0x310ce3===undefined)return null;if(typeof _0x310ce3===_0x237f70(0x13f))return _0x310ce3;if(Buffer['isBuffer'](_0x310ce3))return _0x310ce3['toString']();if(Array['isArray'](_0x310ce3)){for(const _0x39bfdb of _0x310ce3){const _0x39451f=parseUsyncNode(_0x39bfdb);if(_0x39451f)return _0x39451f;}return null;}if(_0x310ce3[_0x237f70(0x12d)])return Buffer['from'](_0x310ce3['data'])[_0x237f70(0x123)]();if(_0x310ce3[_0x237f70(0x129)])return String(_0x310ce3[_0x237f70(0x129)]);return null;}async function rawUsernameQuery(_0x2b5cc2,_0xf85c76){const _0x51cdb4=a0_0x1b64;if(!_0x2b5cc2||typeof _0x2b5cc2[_0x51cdb4(0x134)]!==_0x51cdb4(0x13e))return[];const _0x5ab785=await loadUSyncQuery();if(!_0x5ab785)return[];const _0xad1c20=_0xf85c76[_0x51cdb4(0x14d)](normalizeId)[_0x51cdb4(0x124)](Boolean);if(_0xad1c20[_0x51cdb4(0x110)]===0x0)return[];try{const _0x5b2341=new _0x5ab785();_0x5b2341[_0x51cdb4(0x142)]['push']({'name':'username','getQueryElement':()=>({'tag':_0x51cdb4(0x129),'attrs':{}}),'getUserElement':()=>null,'parser':_0x408d2c=>parseUsyncNode(_0x408d2c)});for(const _0x3e952c of _0xad1c20)_0x5b2341[_0x51cdb4(0x11e)]['push']({'id':_0x3e952c});const _0x49297d=await withTimeout(_0x2b5cc2[_0x51cdb4(0x134)](_0x5b2341),QUERY_TIMEOUT),_0xc5dd7=_0x49297d?.[_0x51cdb4(0x120)];if(!Array[_0x51cdb4(0x114)](_0xc5dd7))return[];return _0xc5dd7;}catch{return[];}}async function getUsernames(_0x4703c5,_0x4929d5){const _0x410e30=a0_0x1b64,_0x4af1f6=new Map(),_0x379b71=[],_0x1d77f7=new Set();for(const _0x5d55c3 of _0x4929d5||[]){const _0x33dc95=idKey(_0x5d55c3);if(!_0x33dc95||_0x1d77f7['has'](_0x33dc95))continue;_0x1d77f7['add'](_0x33dc95);const _0x2df981=getCachedUsername(_0x5d55c3);if(_0x2df981){_0x4af1f6[_0x410e30(0x127)](_0x33dc95,_0x2df981);continue;}if(isKnown(_0x5d55c3))continue;_0x379b71[_0x410e30(0x128)](_0x5d55c3);}if(_0x379b71[_0x410e30(0x110)]===0x0)return _0x4af1f6;const _0x1b4e6e=[];for(let _0x7018fe=0x0;_0x7018fe<_0x379b71['length'];_0x7018fe+=CHUNK_SIZE)_0x1b4e6e[_0x410e30(0x128)](_0x379b71['slice'](_0x7018fe,_0x7018fe+CHUNK_SIZE));for(let _0x5a2e57=0x0;_0x5a2e57<_0x1b4e6e['length'];_0x5a2e57+=MAX_PARALLEL_CHUNKS){const _0x171e65=_0x1b4e6e[_0x410e30(0x12b)](_0x5a2e57,_0x5a2e57+MAX_PARALLEL_CHUNKS),_0x3d0904=await Promise[_0x410e30(0x135)](_0x171e65[_0x410e30(0x14d)](_0x20669a=>rawUsernameQuery(_0x4703c5,_0x20669a)));_0x3d0904['forEach']((_0x296a02,_0x778c7a)=>{const _0x449e5a=_0x410e30,_0x562e5a=_0x171e65[_0x778c7a],_0xe3849a=new Set();for(const _0x3eb21a of _0x296a02||[]){const _0x392e44=_0x3eb21a?.['id']||_0x3eb21a?.[_0x449e5a(0x11a)]||'',_0x385947=normalizeUsername(_0x3eb21a?.['username']);if(!_0x392e44)continue;_0xe3849a[_0x449e5a(0x109)](idKey(_0x392e44)),cacheUsername(_0x392e44,_0x385947);if(_0x385947)_0x4af1f6[_0x449e5a(0x127)](idKey(_0x392e44),_0x385947);}for(const _0x506a2f of _0x562e5a){const _0x24a9c8=idKey(_0x506a2f);if(!_0xe3849a['has'](_0x24a9c8))cacheUsername(_0x506a2f,null);}});}return _0x4af1f6;}async function getUsername(_0x18a6d6,_0x16f375){const _0x38dbee=a0_0x1b64,_0x31ac72=normalizeId(_0x16f375)||_0x16f375,_0x34ba9c=getCachedUsername(_0x31ac72);if(_0x34ba9c)return{'id':_0x31ac72,'username':_0x34ba9c};const _0x1ae21d=idKey(_0x31ac72);if(!_0x1ae21d)return{'id':_0x31ac72,'username':null};if(inFlight['has'](_0x1ae21d))return inFlight[_0x38dbee(0x11c)](_0x1ae21d);const _0x32cbd2=(async()=>{const _0x492752=_0x38dbee,_0x368a56=await rawUsernameQuery(_0x18a6d6,[_0x31ac72]),_0x19b550=_0x368a56?.[0x0],_0x48c44f=normalizeUsername(_0x19b550?.[_0x492752(0x129)]);return cacheUsername(_0x19b550?.['id']||_0x31ac72,_0x48c44f),{'id':_0x19b550?.['id']||_0x31ac72,'username':_0x48c44f||null};})()[_0x38dbee(0x148)](()=>inFlight[_0x38dbee(0x133)](_0x1ae21d));return inFlight['set'](_0x1ae21d,_0x32cbd2),_0x32cbd2;}function participantIds(_0x7b845e){const _0xbbde5d=a0_0x1b64,_0x1208ba=[];for(const _0xc1938f of _0x7b845e||[]){const _0x58bc9a=_0xc1938f?.['id']||_0xc1938f?.['jid']||'';if(_0x58bc9a)_0x1208ba[_0xbbde5d(0x128)](_0x58bc9a);const _0x5be81c=_0xc1938f?.[_0xbbde5d(0x143)]||'';if(_0x5be81c&&idKey(_0x5be81c)!==idKey(_0x58bc9a))_0x1208ba['push'](_0x5be81c);const _0x5b75ca=_0xc1938f?.[_0xbbde5d(0x10b)]||_0xc1938f?.[_0xbbde5d(0x130)]||_0xc1938f?.['pn']||'';if(_0x5b75ca&&idKey(_0x5b75ca)!==idKey(_0x58bc9a))_0x1208ba[_0xbbde5d(0x128)](normalizeId(_0x5b75ca));}return _0x1208ba[_0xbbde5d(0x12b)](0x0,MAX_SCAN);}function participantUsername(_0x1f3f6f){const _0x3ddced=a0_0x1b64,_0x52ac68=normalizeUsername(_0x1f3f6f?.['username']||_0x1f3f6f?.[_0x3ddced(0x103)]||_0x1f3f6f?.['user_name']||'');if(_0x52ac68)return _0x52ac68;return null;}async function primeGroupUsernames(_0x1d9f16,_0x142db4,_0x648447={}){const _0x47c5a8=a0_0x1b64,_0x5f6956=Array['isArray'](_0x142db4)?_0x142db4:_0x142db4?.['participants']||[];if(!_0x5f6956||_0x5f6956[_0x47c5a8(0x110)]===0x0)return;const _0xd72bb7=Array[_0x47c5a8(0x114)](_0x142db4)?_0x648447[_0x47c5a8(0x131)]||'':_0x142db4?.['id']||_0x648447[_0x47c5a8(0x131)]||'';if(_0xd72bb7){const _0x6fc85c=primed['get'](_0xd72bb7);if(_0x6fc85c&&Date[_0x47c5a8(0x10d)]()-_0x6fc85c<USERNAME_TTL&&!_0x648447[_0x47c5a8(0x144)])return;primed[_0x47c5a8(0x127)](_0xd72bb7,Date['now']());}for(const _0x4f9262 of _0x5f6956){const _0x3a6b34=participantUsername(_0x4f9262);if(_0x3a6b34)cacheUsername(_0x4f9262['id']||_0x4f9262[_0x47c5a8(0x11a)]||'',_0x3a6b34);}const _0x109f3c=participantIds(_0x5f6956)[_0x47c5a8(0x124)](_0x54358a=>!isKnown(_0x54358a));if(_0x109f3c[_0x47c5a8(0x110)]===0x0)return;await getUsernames(_0x1d9f16,_0x109f3c)[_0x47c5a8(0x145)](()=>{});}function findParticipant(_0x47420f,_0x1d1970){const _0x196e67=a0_0x1b64;if(!_0x1d1970)return null;const _0x6512be=digits(_0x1d1970),_0x2959c7=isLid(_0x1d1970)?_0x6512be:'';for(const _0x4d8fd8 of _0x47420f||[]){const _0x553f99=_0x4d8fd8?.['id']||_0x4d8fd8?.[_0x196e67(0x11a)]||'',_0x5bf4cb=_0x4d8fd8?.[_0x196e67(0x143)]||'',_0x1bcbd7=digits(_0x4d8fd8?.['phoneNumber']||_0x4d8fd8?.['phone_number']||_0x4d8fd8?.['pn']||''),_0x448995=digits(_0x553f99),_0x3f6598=isLid(_0x553f99)?_0x448995:digits(isLid(_0x5bf4cb)?_0x5bf4cb:'');if(_0x2959c7&&_0x3f6598&&_0x2959c7===_0x3f6598)return _0x4d8fd8;if(!_0x2959c7){if(_0x1bcbd7&&(_0x1bcbd7===_0x6512be||_0x6512be[_0x196e67(0x110)]>=0x7&&(_0x1bcbd7[_0x196e67(0x11f)](_0x6512be)||_0x6512be[_0x196e67(0x11f)](_0x1bcbd7))))return _0x4d8fd8;if(!isLid(_0x553f99)&&_0x448995&&(_0x448995===_0x6512be||_0x6512be['length']>=0x7&&(_0x448995[_0x196e67(0x11f)](_0x6512be)||_0x6512be[_0x196e67(0x11f)](_0x448995))))return _0x4d8fd8;}if(!_0x2959c7&&_0x3f6598&&_0x3f6598===_0x6512be)return _0x4d8fd8;}return null;}function participantPhone(_0x4861d8){const _0x34ee21=a0_0x1b64;if(!_0x4861d8)return'';const _0x2ccf42=digits(_0x4861d8['phoneNumber']||_0x4861d8[_0x34ee21(0x130)]||_0x4861d8['pn']||'');if(_0x2ccf42)return _0x2ccf42;const _0x34f83e=_0x4861d8['id']||_0x4861d8[_0x34ee21(0x11a)]||'';if(_0x34f83e&&!isLid(_0x34f83e))return digits(_0x34f83e);const _0x5b1e27=_0x4861d8[_0x34ee21(0x143)]||'';if(_0x5b1e27&&!isLid(_0x5b1e27))return digits(_0x5b1e27);return'';}function lidPhoneFromCache(_0x5bde84){const _0x5b7020=a0_0x1b64;if(!isLid(_0x5bde84))return'';const _0x3f88de=digits(_0x5bde84);if(!_0x3f88de)return'';if(globalThis[_0x5b7020(0x12a)]){const _0x490ae5=globalThis[_0x5b7020(0x12a)]['get'](_0x3f88de);if(_0x490ae5)return digits(_0x490ae5);}if(typeof globalThis[_0x5b7020(0x111)]===_0x5b7020(0x13e)){const _0x220b10=globalThis[_0x5b7020(0x111)](_0x5bde84);if(_0x220b10){const _0x2c1964=digits(_0x220b10);if(_0x2c1964&&_0x2c1964!==_0x3f88de)return _0x2c1964;}}return'';}function pickActionableJid(_0x4370fe,_0x5ee093){const _0x33dc44=a0_0x1b64;if(!_0x4370fe)return null;const _0x19b29e=findParticipant(_0x5ee093,_0x4370fe);if(_0x19b29e){const _0x39e2d4=_0x19b29e['id']||_0x19b29e['jid']||'';if(_0x39e2d4)return _0x39e2d4;}if(isLid(_0x4370fe)){const _0x4bedbc=lidPhoneFromCache(_0x4370fe);if(_0x4bedbc)return _0x4bedbc+_0x33dc44(0x115);return digits(_0x4370fe)+_0x33dc44(0x108);}const _0x288487=digits(_0x4370fe);if(!_0x288487)return null;return _0x288487+'@s.whatsapp.net';}async function resolveUsernameToJid(_0x53c38f,_0x49d843,_0x1fc0b0={}){const _0x38392c=a0_0x1b64,_0x3b24b4=normalizeUsername(_0x49d843);if(!_0x3b24b4)return null;const _0x125b7a=getCachedJidForUsername(_0x3b24b4);if(_0x125b7a){const _0x434e23=pickActionableJid(_0x125b7a,_0x1fc0b0['participants']||[]);if(_0x434e23)return _0x434e23;}let _0x3aa701=_0x1fc0b0['participants']||[];const _0x1b3430=_0x1fc0b0[_0x38392c(0x131)]||'';if((!_0x3aa701||_0x3aa701['length']===0x0)&&_0x1b3430[_0x38392c(0x11f)](_0x38392c(0x119))&&_0x53c38f)try{const _0x3dd93c=await _0x53c38f[_0x38392c(0x11d)](_0x1b3430);_0x3aa701=_0x3dd93c?.['participants']||[];}catch{_0x3aa701=[];}for(const _0x5bb810 of _0x3aa701||[]){if(participantUsername(_0x5bb810)===_0x3b24b4){const _0x1b042d=_0x5bb810['id']||_0x5bb810[_0x38392c(0x11a)]||'';if(_0x1b042d)return cacheUsername(_0x1b042d,_0x3b24b4),_0x1b042d;}}if(_0x3aa701&&_0x3aa701[_0x38392c(0x110)]>0x0){for(const _0x37a1b6 of _0x3aa701){const _0x2579bb=_0x37a1b6['id']||_0x37a1b6[_0x38392c(0x11a)]||'',_0x259e4b=getCachedUsername(_0x2579bb);if(_0x259e4b===_0x3b24b4)return _0x2579bb;}await primeGroupUsernames(_0x53c38f,_0x3aa701,{'chat':_0x1b3430})['catch'](()=>{});for(const _0x48048b of _0x3aa701){const _0x5224ce=_0x48048b['id']||_0x48048b['jid']||'',_0xbe6f7f=getCachedUsername(_0x5224ce);if(_0xbe6f7f===_0x3b24b4)return _0x5224ce;const _0x5b029b=_0x48048b[_0x38392c(0x143)]||'';if(_0x5b029b&&getCachedUsername(_0x5b029b)===_0x3b24b4&&_0x5224ce)return _0x5224ce;const _0xfaec60=participantPhone(_0x48048b);if(_0xfaec60&&getCachedUsername(_0xfaec60+'@s.whatsapp.net')===_0x3b24b4&&_0x5224ce)return _0x5224ce;}}const _0x1b79c8=getCachedJidForUsername(_0x3b24b4);if(_0x1b79c8)return pickActionableJid(_0x1b79c8,_0x3aa701);if(_0x53c38f&&typeof _0x53c38f[_0x38392c(0x141)]===_0x38392c(0x13e)){const _0x2cab85=['@'+_0x3b24b4,_0x3b24b4];for(const _0x2fcb14 of _0x2cab85){try{const _0xf42bf7=await withTimeout(_0x53c38f[_0x38392c(0x141)](_0x2fcb14),QUERY_TIMEOUT),_0x3fb3dc=Array[_0x38392c(0x114)](_0xf42bf7)?_0xf42bf7[_0x38392c(0x118)](_0x1188eb=>_0x1188eb?.['exists']!==![]&&(_0x1188eb?.[_0x38392c(0x11a)]||_0x1188eb?.[_0x38392c(0x143)])):null,_0x3324f7=_0x3fb3dc?.[_0x38392c(0x11a)]||_0x3fb3dc?.['lid'];if(_0x3324f7)return cacheUsername(_0x3324f7,_0x3b24b4),pickActionableJid(_0x3324f7,_0x3aa701);}catch{}}}return null;}function extractUsernameToken(_0x20db46){const _0x995746=a0_0x1b64;if(!_0x20db46)return'';const _0x452143=Array[_0x995746(0x114)](_0x20db46)?_0x20db46[_0x995746(0x14f)]('\x20'):String(_0x20db46),_0x85576e=_0x452143[_0x995746(0x117)]()['split'](/\s+/)[_0x995746(0x124)](Boolean);for(const _0x59cabd of _0x85576e){if(_0x59cabd[_0x995746(0x13d)]('@s.whatsapp.net')||_0x59cabd['includes']('@lid')||_0x59cabd['includes'](_0x995746(0x119)))continue;const _0x5401f9=normalizeUsername(_0x59cabd);if(_0x5401f9)return _0x5401f9;}return'';}function extractNumberToken(_0x471575){const _0x20d330=a0_0x1b64;if(!_0x471575)return'';const _0x16e179=Array['isArray'](_0x471575)?_0x471575[_0x20d330(0x14f)]('\x20'):String(_0x471575),_0x1f28c1=_0x16e179[_0x20d330(0x117)]()['split'](/\s+/)[_0x20d330(0x124)](Boolean);for(const _0x58c23d of _0x1f28c1){if(_0x58c23d['includes'](_0x20d330(0x119)))continue;if(_0x58c23d['includes']('@lid')){const _0x399702=digits(_0x58c23d);if(_0x399702)return _0x399702+_0x20d330(0x108);}const _0x1fe7ef=digits(_0x58c23d);if(_0x1fe7ef[_0x20d330(0x110)]>=0x7)return _0x1fe7ef+_0x20d330(0x115);}return'';}async function describeTarget(_0x33e24a,_0x15c1a8,_0x19711c){const _0x622208=a0_0x1b64,_0x3c6675=findParticipant(_0x19711c,_0x15c1a8),_0x10056e=participantPhone(_0x3c6675)||(isLid(_0x15c1a8)?lidPhoneFromCache(_0x15c1a8):digits(_0x15c1a8));let _0x173983=getCachedUsername(_0x15c1a8);!_0x173983&&_0x3c6675&&(_0x173983=participantUsername(_0x3c6675)||getCachedUsername(_0x3c6675['id']||_0x3c6675[_0x622208(0x11a)]||''));if(!_0x173983&&_0x10056e)_0x173983=getCachedUsername(_0x10056e+_0x622208(0x115));if(!_0x173983&&_0x33e24a){const _0x307a8e=await getUsername(_0x33e24a,_0x15c1a8)[_0x622208(0x145)](()=>null);if(_0x307a8e?.[_0x622208(0x129)])_0x173983=_0x307a8e[_0x622208(0x129)];}return{'jid':_0x15c1a8,'phone':_0x10056e||'','username':_0x173983||null,'participant':_0x3c6675||null,'tag':digits(_0x15c1a8)||_0x15c1a8[_0x622208(0x10a)]('@')[0x0],'label':_0x173983?'@'+_0x173983:'@'+(_0x10056e||digits(_0x15c1a8))};}async function resolveTarget(_0x4fb5fa,_0x35f556={},_0x5b4742={}){const _0xc6cbb3=a0_0x1b64,_0x1f7321=_0x5b4742['m']||_0x35f556['m']||{},_0x4f972a=_0x5b4742[_0xc6cbb3(0x131)]||_0x1f7321['chat']||'';let _0x1dfadb=_0x5b4742[_0xc6cbb3(0x12f)]||_0x35f556[_0xc6cbb3(0x12f)]||_0x35f556['groupMetadata']?.[_0xc6cbb3(0x12f)]||_0x1f7321[_0xc6cbb3(0x106)]?.[_0xc6cbb3(0x12f)]||[];if((!_0x1dfadb||_0x1dfadb['length']===0x0)&&_0x4f972a[_0xc6cbb3(0x11f)]('@g.us')&&_0x4fb5fa)try{const _0x4d88f0=await _0x4fb5fa['groupMetadata'](_0x4f972a);_0x1dfadb=_0x4d88f0?.[_0xc6cbb3(0x12f)]||[];}catch{_0x1dfadb=[];}const _0x20e661=_0x5b4742[_0xc6cbb3(0x13a)]||[_0xc6cbb3(0x122),_0xc6cbb3(0x138),_0xc6cbb3(0x112)],_0x44de80=_0x5b4742[_0xc6cbb3(0x112)]!==undefined?_0x5b4742[_0xc6cbb3(0x112)]:_0x35f556['text']||(Array[_0xc6cbb3(0x114)](_0x35f556['args'])?_0x35f556[_0xc6cbb3(0x14c)][_0xc6cbb3(0x14f)]('\x20'):'');for(const _0x4b0260 of _0x20e661){if(_0x4b0260===_0xc6cbb3(0x122)){const _0x15f6b5=_0x1f7321[_0xc6cbb3(0x13c)]||[];for(const _0x2c1687 of _0x15f6b5){if(!_0x2c1687)continue;const _0x1df2c2=pickActionableJid(_0x2c1687,_0x1dfadb);if(_0x1df2c2){const _0x18edcd=await describeTarget(_0x4fb5fa,_0x1df2c2,_0x1dfadb);return{..._0x18edcd,'raw':_0x2c1687,'source':_0xc6cbb3(0x122),'participants':_0x1dfadb};}}}if(_0x4b0260===_0xc6cbb3(0x138)){const _0x437ee2=_0x1f7321['quoted']?.[_0xc6cbb3(0x121)]||_0x1f7321[_0xc6cbb3(0x138)]?.['participant']||'';if(_0x437ee2){const _0xc71fd1=pickActionableJid(_0x437ee2,_0x1dfadb);if(_0xc71fd1){const _0x5a2544=await describeTarget(_0x4fb5fa,_0xc71fd1,_0x1dfadb);return{..._0x5a2544,'raw':_0x437ee2,'source':_0xc6cbb3(0x138),'participants':_0x1dfadb};}}}if(_0x4b0260===_0xc6cbb3(0x112)){const _0x26e64c=extractUsernameToken(_0x44de80);if(_0x26e64c){const _0x185005=await resolveUsernameToJid(_0x4fb5fa,_0x26e64c,{'participants':_0x1dfadb,'chat':_0x4f972a});if(_0x185005){const _0x2589b5=await describeTarget(_0x4fb5fa,_0x185005,_0x1dfadb);return{..._0x2589b5,'username':_0x2589b5['username']||_0x26e64c,'label':'@'+(_0x2589b5['username']||_0x26e64c),'raw':'@'+_0x26e64c,'source':_0xc6cbb3(0x129),'participants':_0x1dfadb};}}const _0x173ea1=extractNumberToken(_0x44de80);if(_0x173ea1){const _0xfd9062=pickActionableJid(_0x173ea1,_0x1dfadb);if(_0xfd9062){const _0x287f40=await describeTarget(_0x4fb5fa,_0xfd9062,_0x1dfadb);return{..._0x287f40,'raw':_0x173ea1,'source':_0xc6cbb3(0x107),'participants':_0x1dfadb};}}}}return null;}function usernameTokens(_0xf96ce8){const _0x3b58e2=a0_0x1b64,_0x19c403=String(_0xf96ce8||''),_0x3a8483=[],_0x4d4997=new Set(),_0x4255e8=/@([A-Za-z0-9._-]{2,30})/g;let _0x3f579d;while((_0x3f579d=_0x4255e8[_0x3b58e2(0x139)](_0x19c403))!==null){const _0x15d310=_0x3f579d[0x1];if(/^\d+$/[_0x3b58e2(0x137)](_0x15d310))continue;if(_0x15d310[_0x3b58e2(0x13d)]('.')&&/^(s|g|c)$/[_0x3b58e2(0x137)](_0x15d310[_0x3b58e2(0x10a)]('.')[0x0]))continue;const _0x22b1fe=normalizeUsername(_0x15d310);_0x22b1fe&&!_0x4d4997['has'](_0x22b1fe)&&(_0x4d4997[_0x3b58e2(0x109)](_0x22b1fe),_0x3a8483['push'](_0x22b1fe));}if(_0x3a8483[_0x3b58e2(0x110)]===0x0){const _0x270603=_0x19c403[_0x3b58e2(0x117)]()[_0x3b58e2(0x10a)](/\s+/)[_0x3b58e2(0x12b)](0x1);for(const _0x520712 of _0x270603){if(_0x520712[_0x3b58e2(0x10c)]('@')||_0x520712[_0x3b58e2(0x13d)]('@'))continue;if(/^\d+$/[_0x3b58e2(0x137)](_0x520712))continue;const _0x19f814=normalizeUsername(_0x520712);if(_0x19f814&&_0x19f814[_0x3b58e2(0x110)]>=0x3&&!_0x4d4997['has'](_0x19f814)){_0x4d4997['add'](_0x19f814),_0x3a8483[_0x3b58e2(0x128)](_0x19f814);break;}}}return _0x3a8483;}function a0_0xddc3(){const _0x26653f=['filter','isBuffer','195789RKZyay','set','push','username','lidPhoneCache','slice','lid:','data','default','participants','phone_number','chat','time','delete','executeUSyncQuery','all','4313136fFAtoQ','test','quoted','exec','order','50FbKOSh','mentionedJid','includes','function','string','resolve','onWhatsApp','protocols','lid','force','catch','value','replace','finally','USyncQuery','4178464LFcVWg','race','args','map','830vWqBBL','join','36VtxHJs','27042ejIRrb','userName','5599910HlIoWJ','timeout','metadata','number','@lid','add','split','phoneNumber','startsWith','now','max','1085896brpPbU','length','resolvePhoneFromLid','text','content','isArray','@s.whatsapp.net','size','trim','find','@g.us','jid','4698IbnOLQ','get','groupMetadata','users','endsWith','list','sender','mention','toString'];a0_0xddc3=function(){return _0x26653f;};return a0_0xddc3();}async function resolveMentionsFromText(_0x39a4d4,_0x1f7ce2,_0x339076={}){const _0x24cef1=a0_0x1b64,_0x3874b4=usernameTokens(_0x1f7ce2);if(_0x3874b4[_0x24cef1(0x110)]===0x0)return[];const _0x53c736=_0x339076[_0x24cef1(0x12f)]||[],_0x3a1302=_0x339076['chat']||'',_0xccde21=_0x339076[_0x24cef1(0x105)]||0xfa0,_0x388ba9=[],_0x5a1bcc=new Set(_0x339076['existing']||[]),_0x4794c4=Date[_0x24cef1(0x10d)]()+_0xccde21;for(const _0x359699 of _0x3874b4){if(Date[_0x24cef1(0x10d)]()>_0x4794c4)break;const _0x42515e=await withTimeout(resolveUsernameToJid(_0x39a4d4,_0x359699,{'participants':_0x53c736,'chat':_0x3a1302}),Math[_0x24cef1(0x10e)](0x1f4,_0x4794c4-Date['now']()))['catch'](()=>null);_0x42515e&&!_0x5a1bcc['has'](_0x42515e)&&(_0x5a1bcc['add'](_0x42515e),_0x388ba9['push'](_0x42515e));}return _0x388ba9;}function mentionTag(_0x2c8534){const _0xc7b1c9=a0_0x1b64;if(!_0x2c8534)return'';if(typeof _0x2c8534==='string')return'@'+(digits(_0x2c8534)||_0x2c8534[_0xc7b1c9(0x10a)]('@')[0x0]);return'@'+(_0x2c8534['tag']||digits(_0x2c8534[_0xc7b1c9(0x11a)]));}export{getUsername,getUsernames,getCachedUsername,getCachedJidForUsername,cacheUsername,normalizeUsername,extractUsernameToken,extractNumberToken,primeGroupUsernames,resolveUsernameToJid,resolveTarget,describeTarget,pickActionableJid,findParticipant,participantPhone,mentionTag,usernameTokens,resolveMentionsFromText};
+const USERNAME_TTL = 6 * 60 * 60 * 1000;
+const NEGATIVE_TTL = 15 * 60 * 1000;
+const QUERY_TIMEOUT = 8000;
+const MAX_CACHE = 8000;
+const CHUNK_SIZE = 64;
+const MAX_PARALLEL_CHUNKS = 4;
+const MAX_SCAN = 1024;
+
+const usernameByJid = new Map();
+const jidByUsername = new Map();
+const inFlight = new Map();
+const primed = new Map();
+
+let usyncCtor = null;
+let usyncCtorLoaded = false;
+
+async function loadUSyncQuery() {
+    if (usyncCtorLoaded) return usyncCtor;
+    usyncCtorLoaded = true;
+    try {
+        const baileys = await import('@whiskeysockets/baileys');
+        usyncCtor = baileys.USyncQuery || baileys.default?.USyncQuery || null;
+    } catch {
+        usyncCtor = null;
+    }
+    return usyncCtor;
+}
+
+function capMap(map) {
+    while (map.size > MAX_CACHE) {
+        const first = map.keys().next().value;
+        if (first === undefined) break;
+        map.delete(first);
+    }
+}
+
+function digits(value) {
+    if (!value) return '';
+    return String(value).split('@')[0].split(':')[0].replace(/\D/g, '');
+}
+
+function isLid(value) {
+    return typeof value === 'string' && (value.endsWith('@lid') || value.endsWith('@hosted.lid'));
+}
+
+function idKey(id) {
+    if (!id) return '';
+    const num = digits(id);
+    if (!num) return '';
+    return (isLid(id) ? 'lid:' : 'pn:') + num;
+}
+
+function normalizeId(id) {
+    if (!id) return '';
+    const num = digits(id);
+    if (!num) return '';
+    if (isLid(id)) return num + '@lid';
+    return num + '@s.whatsapp.net';
+}
+
+function normalizeUsername(value) {
+    if (!value) return '';
+    let v = String(value).trim().toLowerCase();
+    v = v.replace(/^@+/, '').replace(/@.*$/, '').trim();
+    if (!v) return '';
+    if (!/^[a-z0-9._-]{3,30}$/.test(v)) return '';
+    if (/^[0-9.\-_]+$/.test(v)) return '';
+    return v;
+}
+
+function fresh(entry, ttl) {
+    return !!entry && (Date.now() - entry.time) < ttl;
+}
+
+function cacheUsername(id, username) {
+    const key = idKey(id);
+    if (!key) return;
+    const clean = normalizeUsername(username);
+    if (!clean) {
+        const prev = usernameByJid.get(key);
+        if (prev && prev.username) return;
+        usernameByJid.set(key, { username: null, time: Date.now() });
+        capMap(usernameByJid);
+        return;
+    }
+    usernameByJid.set(key, { username: clean, time: Date.now() });
+    jidByUsername.set(clean, { id: normalizeId(id), time: Date.now() });
+    capMap(usernameByJid);
+    capMap(jidByUsername);
+}
+
+function getCachedUsername(id) {
+    const key = idKey(id);
+    if (!key) return null;
+    const entry = usernameByJid.get(key);
+    if (!entry) return null;
+    if (entry.username && fresh(entry, USERNAME_TTL)) return entry.username;
+    if (!entry.username && fresh(entry, NEGATIVE_TTL)) return null;
+    return entry.username && fresh(entry, USERNAME_TTL) ? entry.username : null;
+}
+
+function isKnown(id) {
+    const key = idKey(id);
+    if (!key) return true;
+    const entry = usernameByJid.get(key);
+    if (!entry) return false;
+    if (entry.username) return fresh(entry, USERNAME_TTL);
+    return fresh(entry, NEGATIVE_TTL);
+}
+
+function getCachedJidForUsername(username) {
+    const clean = normalizeUsername(username);
+    if (!clean) return null;
+    const entry = jidByUsername.get(clean);
+    if (entry && fresh(entry, USERNAME_TTL)) return entry.id;
+    return null;
+}
+
+function withTimeout(promise, ms) {
+    return Promise.race([
+        Promise.resolve(promise),
+        new Promise(resolve => setTimeout(() => resolve(null), ms))
+    ]);
+}
+
+function parseUsyncNode(node) {
+    if (node === null || node === undefined) return null;
+    if (typeof node === 'string') return node;
+    if (Buffer.isBuffer(node)) return node.toString();
+    const content = node.content !== undefined ? node.content : node;
+    if (content === null || content === undefined) return null;
+    if (typeof content === 'string') return content;
+    if (Buffer.isBuffer(content)) return content.toString();
+    if (Array.isArray(content)) {
+        for (const child of content) {
+            const parsed = parseUsyncNode(child);
+            if (parsed) return parsed;
+        }
+        return null;
+    }
+    if (content.data) return Buffer.from(content.data).toString();
+    if (content.username) return String(content.username);
+    return null;
+}
+
+async function rawUsernameQuery(client, ids) {
+    if (!client || typeof client.executeUSyncQuery !== 'function') return [];
+    const USyncQuery = await loadUSyncQuery();
+    if (!USyncQuery) return [];
+    const targets = ids.map(normalizeId).filter(Boolean);
+    if (targets.length === 0) return [];
+    try {
+        const query = new USyncQuery();
+        query.protocols.push({
+            name: 'username',
+            getQueryElement: () => ({ tag: 'username', attrs: {} }),
+            getUserElement: () => null,
+            parser: node => parseUsyncNode(node)
+        });
+        for (const id of targets) query.users.push({ id });
+        const result = await withTimeout(client.executeUSyncQuery(query), QUERY_TIMEOUT);
+        const list = result?.list;
+        if (!Array.isArray(list)) return [];
+        return list;
+    } catch {
+        return [];
+    }
+}
+
+async function getUsernames(client, ids) {
+    const out = new Map();
+    const wanted = [];
+    const seen = new Set();
+    for (const id of ids || []) {
+        const key = idKey(id);
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        const cached = getCachedUsername(id);
+        if (cached) {
+            out.set(key, cached);
+            continue;
+        }
+        if (isKnown(id)) continue;
+        wanted.push(id);
+    }
+    if (wanted.length === 0) return out;
+
+    const chunks = [];
+    for (let i = 0; i < wanted.length; i += CHUNK_SIZE) chunks.push(wanted.slice(i, i + CHUNK_SIZE));
+
+    for (let i = 0; i < chunks.length; i += MAX_PARALLEL_CHUNKS) {
+        const slice = chunks.slice(i, i + MAX_PARALLEL_CHUNKS);
+        const results = await Promise.all(slice.map(chunk => rawUsernameQuery(client, chunk)));
+        results.forEach((list, index) => {
+            const chunk = slice[index];
+            const answered = new Set();
+            for (const item of list || []) {
+                const itemId = item?.id || item?.jid || '';
+                const username = normalizeUsername(item?.username);
+                if (!itemId) continue;
+                answered.add(idKey(itemId));
+                cacheUsername(itemId, username);
+                if (username) out.set(idKey(itemId), username);
+            }
+            for (const id of chunk) {
+                const key = idKey(id);
+                if (!answered.has(key)) cacheUsername(id, null);
+            }
+        });
+    }
+    return out;
+}
+
+async function getUsername(client, id) {
+    const target = normalizeId(id) || id;
+    const cached = getCachedUsername(target);
+    if (cached) return { id: target, username: cached };
+    const key = idKey(target);
+    if (!key) return { id: target, username: null };
+    if (inFlight.has(key)) return inFlight.get(key);
+    const task = (async () => {
+        const list = await rawUsernameQuery(client, [target]);
+        const first = list?.[0];
+        const username = normalizeUsername(first?.username);
+        cacheUsername(first?.id || target, username);
+        return { id: first?.id || target, username: username || null };
+    })().finally(() => inFlight.delete(key));
+    inFlight.set(key, task);
+    return task;
+}
+
+function participantIds(participants) {
+    const ids = [];
+    for (const p of participants || []) {
+        const base = p?.id || p?.jid || '';
+        if (base) ids.push(base);
+        const alt = p?.lid || '';
+        if (alt && idKey(alt) !== idKey(base)) ids.push(alt);
+        const phone = p?.phoneNumber || p?.phone_number || p?.pn || '';
+        if (phone && idKey(phone) !== idKey(base)) ids.push(normalizeId(phone));
+    }
+    return ids.slice(0, MAX_SCAN);
+}
+
+function participantUsername(p) {
+    const direct = normalizeUsername(p?.username || p?.userName || p?.user_name || '');
+    if (direct) return direct;
+    return null;
+}
+
+async function primeGroupUsernames(client, source, options = {}) {
+    const participants = Array.isArray(source) ? source : (source?.participants || []);
+    if (!participants || participants.length === 0) return;
+    const cacheKey = Array.isArray(source) ? (options.chat || '') : (source?.id || options.chat || '');
+    if (cacheKey) {
+        const last = primed.get(cacheKey);
+        if (last && (Date.now() - last) < USERNAME_TTL && !options.force) return;
+        primed.set(cacheKey, Date.now());
+    }
+    for (const p of participants) {
+        const direct = participantUsername(p);
+        if (direct) cacheUsername(p.id || p.jid || '', direct);
+    }
+    const ids = participantIds(participants).filter(id => !isKnown(id));
+    if (ids.length === 0) return;
+    await getUsernames(client, ids).catch(() => {});
+}
+
+function findParticipant(participants, target) {
+    if (!target) return null;
+    const num = digits(target);
+    const lidTarget = isLid(target) ? num : '';
+    for (const p of participants || []) {
+        const base = p?.id || p?.jid || '';
+        const lidField = p?.lid || '';
+        const phone = digits(p?.phoneNumber || p?.phone_number || p?.pn || '');
+        const baseNum = digits(base);
+        const lidNum = isLid(base) ? baseNum : digits(isLid(lidField) ? lidField : '');
+        if (lidTarget && lidNum && lidTarget === lidNum) return p;
+        if (!lidTarget) {
+            if (phone && (phone === num || (num.length >= 7 && (phone.endsWith(num) || num.endsWith(phone))))) return p;
+            if (!isLid(base) && baseNum && (baseNum === num || (num.length >= 7 && (baseNum.endsWith(num) || num.endsWith(baseNum))))) return p;
+        }
+        if (!lidTarget && lidNum && lidNum === num) return p;
+    }
+    return null;
+}
+
+function participantPhone(p) {
+    if (!p) return '';
+    const phone = digits(p.phoneNumber || p.phone_number || p.pn || '');
+    if (phone) return phone;
+    const base = p.id || p.jid || '';
+    if (base && !isLid(base)) return digits(base);
+    const lidField = p.lid || '';
+    if (lidField && !isLid(lidField)) return digits(lidField);
+    return '';
+}
+
+function lidPhoneFromCache(target) {
+    if (!isLid(target)) return '';
+    const num = digits(target);
+    if (!num) return '';
+    if (globalThis.lidPhoneCache) {
+        const hit = globalThis.lidPhoneCache.get(num);
+        if (hit) return digits(hit);
+    }
+    if (typeof globalThis.resolvePhoneFromLid === 'function') {
+        const hit = globalThis.resolvePhoneFromLid(target);
+        if (hit) {
+            const clean = digits(hit);
+            if (clean && clean !== num) return clean;
+        }
+    }
+    return '';
+}
+
+function pickActionableJid(target, participants) {
+    if (!target) return null;
+    const participant = findParticipant(participants, target);
+    if (participant) {
+        const base = participant.id || participant.jid || '';
+        if (base) return base;
+    }
+    if (isLid(target)) {
+        const phone = lidPhoneFromCache(target);
+        if (phone) return phone + '@s.whatsapp.net';
+        return digits(target) + '@lid';
+    }
+    const num = digits(target);
+    if (!num) return null;
+    return num + '@s.whatsapp.net';
+}
+
+async function resolveUsernameToJid(client, rawUsername, options = {}) {
+    const username = normalizeUsername(rawUsername);
+    if (!username) return null;
+
+    const cached = getCachedJidForUsername(username);
+    if (cached) {
+        const actionable = pickActionableJid(cached, options.participants || []);
+        if (actionable) return actionable;
+    }
+
+    let participants = options.participants || [];
+    const chat = options.chat || '';
+    if ((!participants || participants.length === 0) && chat.endsWith('@g.us') && client) {
+        try {
+            const meta = await client.groupMetadata(chat);
+            participants = meta?.participants || [];
+        } catch {
+            participants = [];
+        }
+    }
+
+    for (const p of participants || []) {
+        if (participantUsername(p) === username) {
+            const base = p.id || p.jid || '';
+            if (base) {
+                cacheUsername(base, username);
+                return base;
+            }
+        }
+    }
+
+    if (participants && participants.length > 0) {
+        for (const p of participants) {
+            const base = p.id || p.jid || '';
+            const known = getCachedUsername(base);
+            if (known === username) return base;
+        }
+        await primeGroupUsernames(client, participants, { chat }).catch(() => {});
+        for (const p of participants) {
+            const base = p.id || p.jid || '';
+            const known = getCachedUsername(base);
+            if (known === username) return base;
+            const lidField = p.lid || '';
+            if (lidField && getCachedUsername(lidField) === username && base) return base;
+            const phone = participantPhone(p);
+            if (phone && getCachedUsername(phone + '@s.whatsapp.net') === username && base) return base;
+        }
+    }
+
+    const hit = getCachedJidForUsername(username);
+    if (hit) return pickActionableJid(hit, participants);
+
+    if (client && typeof client.onWhatsApp === 'function') {
+        const probes = ['@' + username, username];
+        for (const probe of probes) {
+            try {
+                const result = await withTimeout(client.onWhatsApp(probe), QUERY_TIMEOUT);
+                const entry = Array.isArray(result) ? result.find(r => r?.exists !== false && (r?.jid || r?.lid)) : null;
+                const found = entry?.jid || entry?.lid;
+                if (found) {
+                    cacheUsername(found, username);
+                    return pickActionableJid(found, participants);
+                }
+            } catch {}
+        }
+    }
+
+    return null;
+}
+
+function extractUsernameToken(input) {
+    if (!input) return '';
+    const raw = Array.isArray(input) ? input.join(' ') : String(input);
+    const parts = raw.trim().split(/\s+/).filter(Boolean);
+    for (const part of parts) {
+        if (part.includes('@s.whatsapp.net') || part.includes('@lid') || part.includes('@g.us')) continue;
+        const clean = normalizeUsername(part);
+        if (clean) return clean;
+    }
+    return '';
+}
+
+function extractNumberToken(input) {
+    if (!input) return '';
+    const raw = Array.isArray(input) ? input.join(' ') : String(input);
+    const parts = raw.trim().split(/\s+/).filter(Boolean);
+    for (const part of parts) {
+        if (part.includes('@g.us')) continue;
+        if (part.includes('@lid')) {
+            const num = digits(part);
+            if (num) return num + '@lid';
+        }
+        const num = digits(part);
+        if (num.length >= 7) return num + '@s.whatsapp.net';
+    }
+    return '';
+}
+
+async function describeTarget(client, jid, participants) {
+    const participant = findParticipant(participants, jid);
+    const phone = participantPhone(participant) || (isLid(jid) ? lidPhoneFromCache(jid) : digits(jid));
+    let username = getCachedUsername(jid);
+    if (!username && participant) {
+        username = participantUsername(participant) || getCachedUsername(participant.id || participant.jid || '');
+    }
+    if (!username && phone) username = getCachedUsername(phone + '@s.whatsapp.net');
+    if (!username && client) {
+        const info = await getUsername(client, jid).catch(() => null);
+        if (info?.username) username = info.username;
+    }
+    return {
+        jid,
+        phone: phone || '',
+        username: username || null,
+        participant: participant || null,
+        tag: digits(jid) || jid.split('@')[0],
+        label: username ? '@' + username : '@' + (phone || digits(jid))
+    };
+}
+
+async function resolveTarget(client, context = {}, options = {}) {
+    const m = options.m || context.m || {};
+    const chat = options.chat || m.chat || '';
+    let participants = options.participants || context.participants || context.groupMetadata?.participants || m.metadata?.participants || [];
+    if ((!participants || participants.length === 0) && chat.endsWith('@g.us') && client) {
+        try {
+            const meta = await client.groupMetadata(chat);
+            participants = meta?.participants || [];
+        } catch {
+            participants = [];
+        }
+    }
+
+    const order = options.order || ['mention', 'quoted', 'text'];
+    const textSource = options.text !== undefined ? options.text : (context.text || (Array.isArray(context.args) ? context.args.join(' ') : ''));
+
+    for (const source of order) {
+        if (source === 'mention') {
+            const mentions = m.mentionedJid || [];
+            for (const mention of mentions) {
+                if (!mention) continue;
+                const actionable = pickActionableJid(mention, participants);
+                if (actionable) {
+                    const info = await describeTarget(client, actionable, participants);
+                    return { ...info, raw: mention, source: 'mention', participants };
+                }
+            }
+        }
+        if (source === 'quoted') {
+            const quotedSender = m.quoted?.sender || m.quoted?.participant || '';
+            if (quotedSender) {
+                const actionable = pickActionableJid(quotedSender, participants);
+                if (actionable) {
+                    const info = await describeTarget(client, actionable, participants);
+                    return { ...info, raw: quotedSender, source: 'quoted', participants };
+                }
+            }
+        }
+        if (source === 'text') {
+            const username = extractUsernameToken(textSource);
+            if (username) {
+                const resolved = await resolveUsernameToJid(client, username, { participants, chat });
+                if (resolved) {
+                    const info = await describeTarget(client, resolved, participants);
+                    return { ...info, username: info.username || username, label: '@' + (info.username || username), raw: '@' + username, source: 'username', participants };
+                }
+            }
+            const numeric = extractNumberToken(textSource);
+            if (numeric) {
+                const actionable = pickActionableJid(numeric, participants);
+                if (actionable) {
+                    const info = await describeTarget(client, actionable, participants);
+                    return { ...info, raw: numeric, source: 'number', participants };
+                }
+            }
+        }
+    }
+
+    return null;
+}
+
+function usernameTokens(text) {
+    const raw = String(text || '');
+    const out = [];
+    const seen = new Set();
+    const re = /@([A-Za-z0-9._-]{2,30})/g;
+    let match;
+    while ((match = re.exec(raw)) !== null) {
+        const token = match[1];
+        if (/^\d+$/.test(token)) continue;
+        if (token.includes('.') && /^(s|g|c)$/.test(token.split('.')[0])) continue;
+        const clean = normalizeUsername(token);
+        if (clean && !seen.has(clean)) {
+            seen.add(clean);
+            out.push(clean);
+        }
+    }
+    if (out.length === 0) {
+        const parts = raw.trim().split(/\s+/).slice(1);
+        for (const part of parts) {
+            if (part.startsWith('@') || part.includes('@')) continue;
+            if (/^\d+$/.test(part)) continue;
+            const clean = normalizeUsername(part);
+            if (clean && clean.length >= 3 && !seen.has(clean)) {
+                seen.add(clean);
+                out.push(clean);
+                break;
+            }
+        }
+    }
+    return out;
+}
+
+async function resolveMentionsFromText(client, text, options = {}) {
+    const tokens = usernameTokens(text);
+    if (tokens.length === 0) return [];
+    const participants = options.participants || [];
+    const chat = options.chat || '';
+    const budget = options.timeout || 4000;
+    const results = [];
+    const seen = new Set(options.existing || []);
+    const deadline = Date.now() + budget;
+    for (const token of tokens) {
+        if (Date.now() > deadline) break;
+        const jid = await withTimeout(resolveUsernameToJid(client, token, { participants, chat }), Math.max(500, deadline - Date.now())).catch(() => null);
+        if (jid && !seen.has(jid)) {
+            seen.add(jid);
+            results.push(jid);
+        }
+    }
+    return results;
+}
+
+function mentionTag(target) {
+    if (!target) return '';
+    if (typeof target === 'string') return '@' + (digits(target) || target.split('@')[0]);
+    return '@' + (target.tag || digits(target.jid));
+}
+
+export {
+    getUsername,
+    getUsernames,
+    getCachedUsername,
+    getCachedJidForUsername,
+    cacheUsername,
+    normalizeUsername,
+    extractUsernameToken,
+    extractNumberToken,
+    primeGroupUsernames,
+    resolveUsernameToJid,
+    resolveTarget,
+    describeTarget,
+    pickActionableJid,
+    findParticipant,
+    participantPhone,
+    mentionTag,
+    usernameTokens,
+    resolveMentionsFromText
+};

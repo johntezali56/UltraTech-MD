@@ -1,1 +1,48 @@
-(function(_0x3b55f3,_0x1d0d2f){const _0x14e0de=a0_0x3b86,_0x54ad1d=_0x3b55f3();while(!![]){try{const _0x164bac=parseInt(_0x14e0de(0x129))/0x1+parseInt(_0x14e0de(0x11d))/0x2+parseInt(_0x14e0de(0x118))/0x3*(-parseInt(_0x14e0de(0x125))/0x4)+-parseInt(_0x14e0de(0x110))/0x5*(parseInt(_0x14e0de(0x10c))/0x6)+-parseInt(_0x14e0de(0x124))/0x7*(parseInt(_0x14e0de(0x10f))/0x8)+parseInt(_0x14e0de(0x11a))/0x9+-parseInt(_0x14e0de(0x128))/0xa;if(_0x164bac===_0x1d0d2f)break;else _0x54ad1d['push'](_0x54ad1d['shift']());}catch(_0x366e74){_0x54ad1d['push'](_0x54ad1d['shift']());}}}(a0_0xead3,0x5eec7));function a0_0x3b86(_0x10776f,_0x2f7c0b){_0x10776f=_0x10776f-0x10a;const _0xead3be=a0_0xead3();let _0x3b8656=_0xead3be[_0x10776f];return _0x3b8656;}import a0_0x9b7798 from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';const QUERY='query\x20($page:\x20Int)\x20{\x20Page(page:\x20$page,\x20perPage:\x201)\x20{\x20media(type:\x20ANIME,\x20sort:\x20POPULARITY_DESC)\x20{\x20title\x20{\x20romaji\x20english\x20}\x20coverImage\x20{\x20large\x20}\x20averageScore\x20episodes\x20status\x20format\x20seasonYear\x20description\x20siteUrl\x20}\x20}\x20}';function a0_0xead3(){const _0x202028=['108dOTqgD','data','\x0a│\x20Status:\x20','4446920nxseap','676158hkHgFM','╭─❏\x20「\x20Rᴀɴᴅᴏᴍ\x20Aɴɪᴍᴇ」\x0a│\x20Title:\x20','reactKey','media','episodes','2023194cbLBsw','siteUrl','title','1472104cqWhVR','5ncJtMU','post','\x0a│\x20URL:\x20','sendMessage','description','Page','romaji','averageScore','46419LKKzRX','Unknown','5259420wmbAjx','coverImage','status','1391914GZofeP','trim','No\x20synopsis\x20available.','catch','random','chat','large','14bGyNTf'];a0_0xead3=function(){return _0x202028;};return a0_0xead3();}export default async _0x2b9cef=>{const _0x2665c1=a0_0x3b86,{client:_0x4e3777,m:_0x522c43}=_0x2b9cef;await _0x4e3777[_0x2665c1(0x113)](_0x522c43[_0x2665c1(0x122)],{'react':{'text':'⌛','key':_0x522c43['reactKey']}});try{const _0x3763c3=Math['floor'](Math[_0x2665c1(0x121)]()*0x12c)+0x1,_0x58a83d=await a0_0x9b7798[_0x2665c1(0x111)]('https://graphql.anilist.co',{'query':QUERY,'variables':{'page':_0x3763c3}},{'headers':{'Content-Type':'application/json','Accept':'application/json'},'timeout':0x4e20}),_0x5c3806=_0x58a83d[_0x2665c1(0x126)]?.[_0x2665c1(0x126)]?.[_0x2665c1(0x115)]?.[_0x2665c1(0x10a)]?.[0x0];if(!_0x5c3806)throw new Error('No\x20anime\x20returned');const _0x5e91cf=_0x5c3806['title']?.['english']||_0x5c3806[_0x2665c1(0x10e)]?.[_0x2665c1(0x116)]||_0x2665c1(0x119),_0x243c4a=(_0x5c3806[_0x2665c1(0x114)]||_0x2665c1(0x11f))['replace'](/<[^>]*>/g,'')[_0x2665c1(0x11e)](),_0x32f40b=_0x5c3806[_0x2665c1(0x11b)]?.[_0x2665c1(0x123)],_0xf7abfd=_0x5c3806[_0x2665c1(0x10b)]??_0x2665c1(0x119),_0x36ee96=_0x5c3806[_0x2665c1(0x11c)]||'Unknown',_0x36c04d=_0x5c3806[_0x2665c1(0x117)]?_0x5c3806['averageScore']+'%':'Unknown',_0x32ddef=_0x2665c1(0x12a)+_0x5e91cf+'\x0a│\x20Episodes:\x20'+_0xf7abfd+_0x2665c1(0x127)+_0x36ee96+'\x0a│\x20Score:\x20'+_0x36c04d+'\x0a│\x20Synopsis:\x20'+_0x243c4a+_0x2665c1(0x112)+_0x5c3806[_0x2665c1(0x10d)]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';_0x32f40b?await _0x4e3777['sendMessage'](_0x522c43[_0x2665c1(0x122)],{'image':{'url':_0x32f40b},'caption':_0x32ddef}):await _0x4e3777[_0x2665c1(0x113)](_0x522c43['chat'],{'text':_0x32ddef}),await _0x4e3777[_0x2665c1(0x113)](_0x522c43[_0x2665c1(0x122)],{'react':{'text':'✅','key':_0x522c43[_0x2665c1(0x12b)]}})['catch'](()=>{});}catch(_0x4b281f){await _0x4e3777['sendMessage'](_0x522c43[_0x2665c1(0x122)],{'react':{'text':'❌','key':_0x522c43[_0x2665c1(0x12b)]}})[_0x2665c1(0x120)](()=>{}),sendInteractive(_0x4e3777,_0x522c43,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20An\x20error\x20occurred\x20fetching\x20anime.\x0a│\x20Try\x20again,\x20weeb.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const QUERY = `query ($page: Int) { Page(page: $page, perPage: 1) { media(type: ANIME, sort: POPULARITY_DESC) { title { romaji english } coverImage { large } averageScore episodes status format seasonYear description siteUrl } } }`;
+
+export default async (context) => {
+    const { client, m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+        const page = Math.floor(Math.random() * 300) + 1;
+        const response = await axios.post('https://graphql.anilist.co', {
+            query: QUERY,
+            variables: { page }
+        }, { headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, timeout: 20000 });
+
+        const data = response.data?.data?.Page?.media?.[0];
+        if (!data) throw new Error('No anime returned');
+
+        const title = data.title?.english || data.title?.romaji || 'Unknown';
+        const synopsis = (data.description || 'No synopsis available.').replace(/<[^>]*>/g, '').trim();
+        const imageUrl = data.coverImage?.large;
+        const episodes = data.episodes ?? 'Unknown';
+        const status = data.status || 'Unknown';
+        const score = data.averageScore ? `${data.averageScore}%` : 'Unknown';
+
+        const message = `╭─❏ 「 Rᴀɴᴅᴏᴍ Aɴɪᴍᴇ」
+│ Title: ${title}
+│ Episodes: ${episodes}
+│ Status: ${status}
+│ Score: ${score}
+│ Synopsis: ${synopsis}
+│ URL: ${data.siteUrl}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        if (imageUrl) {
+            await client.sendMessage(m.chat, { image: { url: imageUrl }, caption: message });
+        } else {
+            await client.sendMessage(m.chat, { text: message });
+        }
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    } catch (error) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ An error occurred fetching anime.\n│ Try again, weeb.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

@@ -1,1 +1,92 @@
-const a0_0x49dfc0=a0_0x4697;(function(_0x5df970,_0x4527b5){const _0x395b31=a0_0x4697,_0x3cf6e4=_0x5df970();while(!![]){try{const _0x133947=parseInt(_0x395b31(0x10e))/0x1*(-parseInt(_0x395b31(0x123))/0x2)+-parseInt(_0x395b31(0x121))/0x3*(parseInt(_0x395b31(0x11e))/0x4)+parseInt(_0x395b31(0x126))/0x5+-parseInt(_0x395b31(0x134))/0x6+parseInt(_0x395b31(0x13a))/0x7+-parseInt(_0x395b31(0x106))/0x8*(parseInt(_0x395b31(0x100))/0x9)+-parseInt(_0x395b31(0x12a))/0xa*(-parseInt(_0x395b31(0x111))/0xb);if(_0x133947===_0x4527b5)break;else _0x3cf6e4['push'](_0x3cf6e4['shift']());}catch(_0x4b04c7){_0x3cf6e4['push'](_0x3cf6e4['shift']());}}}(a0_0x3231,0x678eb));import a0_0x8a4535 from'../../utilities/botUtil/groupAdminAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=(_0x134e08,_0x371d2a)=>a0_0x49dfc0(0x11c)+_0x134e08+a0_0x49dfc0(0x110)+_0x371d2a+a0_0x49dfc0(0x127),nameHandler=async _0x305746=>{await a0_0x8a4535(_0x305746,async()=>{const _0x1fec55=a0_0x4697,{client:_0x2c5b9c,m:_0x45ee8b,text:_0x22463a,prefix:_0x231e9c}=_0x305746;await _0x2c5b9c[_0x1fec55(0x12f)](_0x45ee8b['chat'],{'react':{'text':'⌛','key':_0x45ee8b[_0x1fec55(0x129)]}});const _0x4c52a7=(_0x22463a||'')[_0x1fec55(0x11b)]();if(!_0x4c52a7)return await _0x2c5b9c['sendMessage'](_0x45ee8b['chat'],{'react':{'text':'❌','key':_0x45ee8b['reactKey']}})[_0x1fec55(0x109)](()=>{}),_0x45ee8b[_0x1fec55(0x13b)](fmt('USAGE',_0x1fec55(0x103)+_0x231e9c+'setgroupname\x20<name>'));if(_0x4c52a7[_0x1fec55(0xff)]>0x64)return await _0x2c5b9c[_0x1fec55(0x12f)](_0x45ee8b[_0x1fec55(0x10f)],{'react':{'text':'❌','key':_0x45ee8b[_0x1fec55(0x129)]}})['catch'](()=>{}),_0x45ee8b['reply'](fmt('ERROR','Name\x20can\x27t\x20exceed\x20100\x20characters.'));try{await _0x2c5b9c[_0x1fec55(0x12d)](_0x45ee8b[_0x1fec55(0x10f)],_0x4c52a7),await _0x2c5b9c['sendMessage'](_0x45ee8b[_0x1fec55(0x10f)],{'react':{'text':'✅','key':_0x45ee8b[_0x1fec55(0x129)]}}),await sendInteractive(_0x2c5b9c,_0x45ee8b,fmt('UPDATED',_0x1fec55(0x122)+_0x4c52a7+'\x22.'));}catch{await _0x2c5b9c[_0x1fec55(0x12f)](_0x45ee8b[_0x1fec55(0x10f)],{'react':{'text':'❌','key':_0x45ee8b['reactKey']}})['catch'](()=>{}),await sendInteractive(_0x2c5b9c,_0x45ee8b,fmt('FAILED','Couldn\x27t\x20update\x20group\x20name.\x20Am\x20I\x20an\x20admin?'));}});},descHandler=async _0x2b06c5=>{await a0_0x8a4535(_0x2b06c5,async()=>{const _0x3ee93c=a0_0x4697,{client:_0x2059e0,m:_0x39abf7,text:_0x1d743d,prefix:_0x271031}=_0x2b06c5;await _0x2059e0['sendMessage'](_0x39abf7[_0x3ee93c(0x10f)],{'react':{'text':'⌛','key':_0x39abf7['reactKey']}});const _0x16f1ee=(_0x1d743d||'')[_0x3ee93c(0x11b)]();if(!_0x16f1ee)return await _0x2059e0['sendMessage'](_0x39abf7['chat'],{'react':{'text':'❌','key':_0x39abf7[_0x3ee93c(0x129)]}})[_0x3ee93c(0x109)](()=>{}),_0x39abf7[_0x3ee93c(0x13b)](fmt('USAGE',_0x3ee93c(0x13c)+_0x271031+_0x3ee93c(0x117)));try{await _0x2059e0['groupUpdateDescription'](_0x39abf7['chat'],_0x16f1ee),await _0x2059e0[_0x3ee93c(0x12f)](_0x39abf7[_0x3ee93c(0x10f)],{'react':{'text':'✅','key':_0x39abf7['reactKey']}}),await sendInteractive(_0x2059e0,_0x39abf7,fmt('UPDATED',_0x3ee93c(0x118)));}catch{await _0x2059e0['sendMessage'](_0x39abf7[_0x3ee93c(0x10f)],{'react':{'text':'❌','key':_0x39abf7[_0x3ee93c(0x129)]}})[_0x3ee93c(0x109)](()=>{}),await sendInteractive(_0x2059e0,_0x39abf7,fmt('FAILED',_0x3ee93c(0x12c)));}});},restrictHandler=async _0x17558f=>{await a0_0x8a4535(_0x17558f,async()=>{const _0x4fa31e=a0_0x4697,{client:_0x42599a,m:_0x5ee724,args:_0x2116ea,prefix:_0x55da04}=_0x17558f;await _0x42599a[_0x4fa31e(0x12f)](_0x5ee724['chat'],{'react':{'text':'⌛','key':_0x5ee724[_0x4fa31e(0x129)]}});const _0x12e227=new Set(['on',_0x4fa31e(0x10a),_0x4fa31e(0x11f),'enable','enabled',_0x4fa31e(0x139),'1','yes',_0x4fa31e(0x11a)]),_0x16913a=new Set([_0x4fa31e(0x133),_0x4fa31e(0x136),'unlocked',_0x4fa31e(0x10d),'disabled',_0x4fa31e(0x104),'0','no','everyone']),_0x2a4df2=(_0x2116ea[0x0]||'')['toLowerCase']();if(!_0x12e227[_0x4fa31e(0x13e)](_0x2a4df2)&&!_0x16913a['has'](_0x2a4df2))return await _0x42599a[_0x4fa31e(0x12f)](_0x5ee724[_0x4fa31e(0x10f)],{'react':{'text':'❌','key':_0x5ee724[_0x4fa31e(0x129)]}})['catch'](()=>{}),_0x5ee724[_0x4fa31e(0x13b)](fmt(_0x4fa31e(0x131),_0x4fa31e(0x108)+_0x55da04+_0x4fa31e(0x11d)));try{const _0x548a25=_0x12e227['has'](_0x2a4df2);await _0x42599a[_0x4fa31e(0x125)](_0x5ee724['chat'],_0x548a25?_0x4fa31e(0x11f):_0x4fa31e(0x13f)),await _0x42599a[_0x4fa31e(0x12f)](_0x5ee724[_0x4fa31e(0x10f)],{'react':{'text':'✅','key':_0x5ee724[_0x4fa31e(0x129)]}}),await sendInteractive(_0x42599a,_0x5ee724,fmt(_0x4fa31e(0x12e),_0x4fa31e(0x102)+(_0x548a25?_0x4fa31e(0x128):'open\x20to\x20all\x20members')+'.'));}catch{await _0x42599a['sendMessage'](_0x5ee724[_0x4fa31e(0x10f)],{'react':{'text':'❌','key':_0x5ee724['reactKey']}})[_0x4fa31e(0x109)](()=>{}),await sendInteractive(_0x42599a,_0x5ee724,fmt(_0x4fa31e(0x124),_0x4fa31e(0x120)));}});};function a0_0x4697(_0x280f62,_0x4bad7e){_0x280f62=_0x280f62-0xfd;const _0x3231f0=a0_0x3231();let _0x4697a3=_0x3231f0[_0x280f62];return _0x4697a3;}export default[{'name':a0_0x49dfc0(0x101),'aliases':['groupname','changename',a0_0x49dfc0(0x132),a0_0x49dfc0(0x116),a0_0x49dfc0(0x115),a0_0x49dfc0(0x112),'renamegroup','changegcname'],'description':a0_0x49dfc0(0x107),'run':nameHandler},{'name':a0_0x49dfc0(0x138),'aliases':['gcdesc','gdesc',a0_0x49dfc0(0x130),a0_0x49dfc0(0x137),a0_0x49dfc0(0x114),a0_0x49dfc0(0x12b),'groupdescription',a0_0x49dfc0(0x113),a0_0x49dfc0(0x105),a0_0x49dfc0(0xfe)],'description':a0_0x49dfc0(0x13d),'run':descHandler},{'name':'setgrouprestrict','aliases':['gcrestrict','restrict',a0_0x49dfc0(0x10b),a0_0x49dfc0(0x119),a0_0x49dfc0(0x135),'grouplock',a0_0x49dfc0(0x10c),a0_0x49dfc0(0xfd),'editlock'],'description':'Lock\x20or\x20unlock\x20group\x20settings\x20to\x20admins\x20only','run':restrictHandler}];function a0_0x3231(){const _0x5c05a6=['Group\x20description\x20updated.','unlockgc','adminsonly','trim','╭─❏\x20「\x20','setgrouprestrict\x20on\x20|\x20off','12aTTQXB','locked','Couldn\x27t\x20update\x20group\x20settings.\x20Am\x20I\x20an\x20admin?','786399xFJifp','Group\x20name\x20set\x20to\x20\x22','10dAaEmH','FAILED','groupSettingUpdate','583555pxxoIi','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','locked\x20to\x20admins\x20only','reactKey','10590RGuZLT','changedescription','Couldn\x27t\x20update\x20description.\x20Am\x20I\x20an\x20admin?','groupUpdateSubject','UPDATED','sendMessage','groupdesc','USAGE','renamegc','off','4197594ReIoqJ','gclock','unlock','changedesc','setgroupdesc','true','5566729akWYRg','reply','Provide\x20a\x20new\x20description.\x0a│\x20Usage:\x20','Change\x20the\x20group\x20description','has','unlocked','unlocksettings','updatedesc','length','9bncuLZ','setgroupname','Group\x20editing\x20now\x20','Provide\x20a\x20new\x20group\x20name.\x0a│\x20Usage:\x20','false','editdesc','2804344YbISHb','Change\x20the\x20group\x20name/subject','Usage:\x20','catch','lock','lockgc','locksettings','disable','62987GsAQPv','chat','」\x0a│\x20','17281LLeFcf','groupsubject','desc','setdesc','gcsubject','setname','setgroupdesc\x20<description>'];a0_0x3231=function(){return _0x5c05a6;};return a0_0x3231();}
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const nameHandler = async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, text, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const newName = (text || '').trim();
+        if (!newName) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return m.reply(fmt('USAGE', `Provide a new group name.\n│ Usage: ${prefix}setgroupname <name>`));
+        }
+        if (newName.length > 100) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return m.reply(fmt('ERROR', `Name can't exceed 100 characters.`));
+        }
+        try {
+            await client.groupUpdateSubject(m.chat, newName);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await sendInteractive(client, m, fmt('UPDATED', `Group name set to "${newName}".`));
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt('FAILED', `Couldn't update group name. Am I an admin?`));
+        }
+    });
+};
+
+const descHandler = async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, text, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const newDesc = (text || '').trim();
+        if (!newDesc) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return m.reply(fmt('USAGE', `Provide a new description.\n│ Usage: ${prefix}setgroupdesc <description>`));
+        }
+        try {
+            await client.groupUpdateDescription(m.chat, newDesc);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await sendInteractive(client, m, fmt('UPDATED', `Group description updated.`));
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt('FAILED', `Couldn't update description. Am I an admin?`));
+        }
+    });
+};
+
+const restrictHandler = async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const _ON = new Set(['on','lock','locked','enable','enabled','true','1','yes','adminsonly']);
+        const _OFF = new Set(['off','unlock','unlocked','disable','disabled','false','0','no','everyone']);
+        const val = (args[0] || '').toLowerCase();
+        if (!_ON.has(val) && !_OFF.has(val)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return m.reply(fmt('USAGE', `Usage: ${prefix}setgrouprestrict on | off`));
+        }
+        try {
+            const lock = _ON.has(val);
+            await client.groupSettingUpdate(m.chat, lock ? 'locked' : 'unlocked');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await sendInteractive(client, m, fmt('UPDATED', `Group editing now ${lock ? 'locked to admins only' : 'open to all members'}.`));
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt('FAILED', `Couldn't update group settings. Am I an admin?`));
+        }
+    });
+};
+
+export default [
+    {
+        name: 'setgroupname',
+        aliases: ['groupname', 'changename', 'renamegc', 'setname', 'gcsubject', 'groupsubject', 'renamegroup', 'changegcname'],
+        description: 'Change the group name/subject',
+        run: nameHandler
+    },
+    {
+        name: 'setgroupdesc',
+        aliases: ['gcdesc', 'gdesc', 'groupdesc', 'changedesc', 'setdesc', 'changedescription', 'groupdescription', 'desc', 'editdesc', 'updatedesc'],
+        description: 'Change the group description',
+        run: descHandler
+    },
+    {
+        name: 'setgrouprestrict',
+        aliases: ['gcrestrict', 'restrict', 'lockgc', 'unlockgc', 'gclock', 'grouplock', 'locksettings', 'unlocksettings', 'editlock'],
+        description: 'Lock or unlock group settings to admins only',
+        run: restrictHandler
+    }
+];

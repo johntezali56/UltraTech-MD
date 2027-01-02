@@ -1,1 +1,47 @@
-function a0_0xeb9f(){const _0x2a866e=['Online\x20privacy\x20updated\x20to:\x20*','setBody','╭─❏\x20「\x20ONLINE\x20PRIVACY」\x0a│\x20','7572ZzLUHZ','chat','online\x20match_last_seen','228dmODXK','Failed:\x20','all','sendMessage','Who\x20can\x20see\x20when\x20you\x27re\x20online?\x0a\x0a│\x20','slice','includes','150605WFIxhB','6695931JTOBxi','online\x20all\x0a│\x20','Match\x20Last\x20Seen\x20🕒','8110PtstFg','1557vXfSsR','22025RqLsbL','reactKey','1976192rngyHm','577wmwpWq','reply','732MOPknS','updateOnlinePrivacy','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','addButton','90qoPnin','All\x20✅'];a0_0xeb9f=function(){return _0x2a866e;};return a0_0xeb9f();}(function(_0x46389b,_0x54dd3e){const _0x10cf33=a0_0x593b,_0x54c7d4=_0x46389b();while(!![]){try{const _0x41c94c=parseInt(_0x10cf33(0x147))/0x1*(parseInt(_0x10cf33(0x149))/0x2)+parseInt(_0x10cf33(0x155))/0x3*(parseInt(_0x10cf33(0x152))/0x4)+-parseInt(_0x10cf33(0x144))/0x5*(-parseInt(_0x10cf33(0x14d))/0x6)+-parseInt(_0x10cf33(0x15c))/0x7+parseInt(_0x10cf33(0x146))/0x8+-parseInt(_0x10cf33(0x143))/0x9*(-parseInt(_0x10cf33(0x142))/0xa)+-parseInt(_0x10cf33(0x15d))/0xb;if(_0x41c94c===_0x54dd3e)break;else _0x54c7d4['push'](_0x54c7d4['shift']());}catch(_0x25fc19){_0x54c7d4['push'](_0x54c7d4['shift']());}}}(a0_0xeb9f,0x2b828));import a0_0x34f404 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';function a0_0x593b(_0x54858c,_0x53be09){_0x54858c=_0x54858c-0x140;const _0xeb9f05=a0_0xeb9f();let _0x593b7a=_0xeb9f05[_0x54858c];return _0x593b7a;}import{sendInteractive}from'../../libraries/sendInteractive.js';import{ButtonV2}from'@whiskeysockets/baileys';export default async _0x31bb9e=>{await a0_0x34f404(_0x31bb9e,async()=>{const _0x22a34d=a0_0x593b,{client:_0x3dab58,m:_0x1cb5cf,args:_0xf487e4,prefix:_0x4abaf2}=_0x31bb9e;await _0x3dab58['sendMessage'](_0x1cb5cf[_0x22a34d(0x153)],{'react':{'text':'⌛','key':_0x1cb5cf[_0x22a34d(0x145)]}});const _0x4fd23e=_0x16a1df=>_0x22a34d(0x151)+_0x16a1df+_0x22a34d(0x14b),_0x240c7a=[_0x22a34d(0x157),'match_last_seen'],_0x5a2a9c=(_0xf487e4[0x0]||'')['toLowerCase']();if(_0x240c7a[_0x22a34d(0x15b)](_0x5a2a9c))try{return await _0x3dab58[_0x22a34d(0x158)](_0x1cb5cf[_0x22a34d(0x153)],{'react':{'text':'⌛','key':_0x1cb5cf['reactKey']}}),await _0x3dab58[_0x22a34d(0x14a)](_0x5a2a9c),await _0x3dab58[_0x22a34d(0x158)](_0x1cb5cf[_0x22a34d(0x153)],{'react':{'text':'✅','key':_0x1cb5cf[_0x22a34d(0x145)]}}),_0x1cb5cf[_0x22a34d(0x148)](_0x4fd23e(_0x22a34d(0x14f)+_0x5a2a9c+'*'));}catch(_0x4134e5){return await _0x3dab58[_0x22a34d(0x158)](_0x1cb5cf['chat'],{'react':{'text':'❌','key':_0x1cb5cf['reactKey']}}),_0x1cb5cf[_0x22a34d(0x148)](_0x4fd23e(_0x22a34d(0x156)+_0x4134e5['message']?.[_0x22a34d(0x15a)](0x0,0x3c)));}const _0x5abc46=_0x4fd23e(_0x22a34d(0x159)+_0x4abaf2+_0x22a34d(0x140)+_0x4abaf2+'online\x20match_last_seen'),_0x452e5b=await getDeviceMode();if(_0x452e5b==='ios')return await _0x3dab58[_0x22a34d(0x158)](_0x1cb5cf[_0x22a34d(0x153)],{'react':{'text':'📋','key':_0x1cb5cf[_0x22a34d(0x145)]}}),await sendInteractive(_0x3dab58,_0x1cb5cf,_0x5abc46);try{const _0x2367e0=new ButtonV2(_0x3dab58);_0x2367e0[_0x22a34d(0x150)](_0x5abc46)[_0x22a34d(0x14c)](_0x22a34d(0x14e),_0x4abaf2+'online\x20all')[_0x22a34d(0x14c)](_0x22a34d(0x141),_0x4abaf2+_0x22a34d(0x154)),await _0x2367e0['send'](_0x1cb5cf['chat'],{'userJid':_0x3dab58['user']?.['id']||''}),await _0x3dab58[_0x22a34d(0x158)](_0x1cb5cf['chat'],{'react':{'text':'✅','key':_0x1cb5cf['reactKey']}});}catch{await sendInteractive(_0x3dab58,_0x1cb5cf,_0x5abc46),await _0x3dab58['sendMessage'](_0x1cb5cf['chat'],{'react':{'text':'✅','key':_0x1cb5cf[_0x22a34d(0x145)]}});}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 ONLINE PRIVACY」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        const options = ['all', 'match_last_seen'];
+        const value = (args[0] || '').toLowerCase();
+
+        if (options.includes(value)) {
+            try {
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                await client.updateOnlinePrivacy(value);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return m.reply(fmt(`Online privacy updated to: *${value}*`));
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                return m.reply(fmt(`Failed: ${e.message?.slice(0, 60)}`));
+            }
+        }
+
+        const bodyText = fmt(`Who can see when you're online?\n\n│ ${prefix}online all\n│ ${prefix}online match_last_seen`);
+        const _devMode = await getDeviceMode();
+        if (_devMode === 'ios') {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+            return await sendInteractive(client, m, bodyText);
+        }
+
+        try {
+            const btnV2 = new ButtonV2(client);
+            btnV2.setBody(bodyText)
+
+                .addButton('All ✅', `${prefix}online all`)
+                .addButton('Match Last Seen 🕒', `${prefix}online match_last_seen`);
+            await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch {
+            await sendInteractive(client, m, bodyText);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        }
+    });
+};

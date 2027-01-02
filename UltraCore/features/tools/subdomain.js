@@ -1,1 +1,30 @@
-function a0_0x2f61(_0x27ea1e,_0x55b8da){_0x27ea1e=_0x27ea1e-0x1df;const _0x4f52dd=a0_0x4f52();let _0x2f61a1=_0x4f52dd[_0x27ea1e];return _0x2f61a1;}(function(_0x19fe63,_0x42029e){const _0x1619fc=a0_0x2f61,_0x33ebea=_0x19fe63();while(!![]){try{const _0x4a9fc1=parseInt(_0x1619fc(0x1e0))/0x1+-parseInt(_0x1619fc(0x1e2))/0x2*(parseInt(_0x1619fc(0x1fa))/0x3)+-parseInt(_0x1619fc(0x1e9))/0x4+parseInt(_0x1619fc(0x1f5))/0x5*(parseInt(_0x1619fc(0x1ee))/0x6)+parseInt(_0x1619fc(0x1df))/0x7*(parseInt(_0x1619fc(0x1f8))/0x8)+-parseInt(_0x1619fc(0x1ea))/0x9+parseInt(_0x1619fc(0x1f7))/0xa;if(_0x4a9fc1===_0x42029e)break;else _0x33ebea['push'](_0x33ebea['shift']());}catch(_0x476470){_0x33ebea['push'](_0x33ebea['shift']());}}}(a0_0x4f52,0x90ea2));import{sendInteractive}from'../../libraries/sendInteractive.js';import{nexrayGet}from'../../libraries/downloaderChain.js';export default async _0x55186e=>{const _0x4d20d9=a0_0x2f61,{client:_0xaed28,m:_0x169a72,text:_0x3d2959,prefix:_0x2fc18a}=_0x55186e;await _0xaed28[_0x4d20d9(0x1f1)](_0x169a72[_0x4d20d9(0x1ef)],{'react':{'text':'⌛','key':_0x169a72[_0x4d20d9(0x1f2)]}})['catch'](()=>{});const _0x2458d4=_0x5e0b1b=>_0x4d20d9(0x1f9)+_0x5e0b1b+_0x4d20d9(0x1f0);if(!_0x3d2959)return await _0xaed28[_0x4d20d9(0x1f1)](_0x169a72[_0x4d20d9(0x1ef)],{'react':{'text':'❌','key':_0x169a72[_0x4d20d9(0x1f2)]}})[_0x4d20d9(0x1fb)](()=>{}),sendInteractive(_0xaed28,_0x169a72,_0x2458d4('Example:\x20'+_0x2fc18a+'subdomain\x20google.com'));try{const _0x391255=_0x3d2959['trim']()[_0x4d20d9(0x1ec)](/^https?:\/\//i,'')[_0x4d20d9(0x1ec)](/\/.*$/,''),_0x36f97a=await nexrayGet(_0x4d20d9(0x1f3),{'domain':_0x391255},0x15f90),_0x123558=Array[_0x4d20d9(0x1e8)](_0x36f97a)?_0x36f97a:[];if(!_0x123558['length'])throw new Error(_0x4d20d9(0x1e3));const _0x1752bd=['🔎\x20Domain:\x20'+_0x391255,_0x4d20d9(0x1e7)+_0x123558['length']];_0x123558['slice'](0x0,0x1e)['forEach']((_0x25209e,_0x5a74d8)=>{const _0x2e29e2=_0x4d20d9;_0x1752bd[_0x2e29e2(0x1e1)]('│\x20'+(_0x5a74d8+0x1)+'.\x20'+(_0x25209e[_0x2e29e2(0x1e5)]||_0x25209e));if(_0x25209e['ip'])_0x1752bd[_0x2e29e2(0x1e1)](_0x2e29e2(0x1e4)+_0x25209e['ip']+'\x20|\x20Cloudflare:\x20'+(_0x25209e[_0x2e29e2(0x1e6)]?'Yes':'No'));});if(_0x123558[_0x4d20d9(0x1ed)]>0x1e)_0x1752bd[_0x4d20d9(0x1e1)](_0x4d20d9(0x1f4)+(_0x123558[_0x4d20d9(0x1ed)]-0x1e)+'\x20more');await sendInteractive(_0xaed28,_0x169a72,_0x2458d4(_0x1752bd[_0x4d20d9(0x1eb)]('\x0a'))),await _0xaed28['sendMessage'](_0x169a72[_0x4d20d9(0x1ef)],{'react':{'text':'✅','key':_0x169a72['reactKey']}})['catch'](()=>{});}catch(_0x3d1447){console['error'](_0x4d20d9(0x1f6),_0x3d1447),await _0xaed28[_0x4d20d9(0x1f1)](_0x169a72[_0x4d20d9(0x1ef)],{'react':{'text':'❌','key':_0x169a72[_0x4d20d9(0x1f2)]}})['catch'](()=>{}),sendInteractive(_0xaed28,_0x169a72,_0x2458d4('Failed:\x20'+_0x3d1447['message']));}};function a0_0x4f52(){const _0x43b31c=['no\x20subdomains\x20found','│\x20\x20\x20\x20IP:\x20','subdomain','cloudflare','│\x20Found:\x20','isArray','2406996tZbUlh','1053252XqLJOR','join','replace','length','6crutwv','chat','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','reactKey','/tools/subdomainfinder','│\x20...and\x20','2133245ooDbcN','subdomain\x20error:','7325530PlXivx','2637496RENpJF','╭─❏\x20「\x20SUBDOMAIN\x20FINDER」\x0a│\x20','142158giaswP','catch','7QGgdhK','486862sAwuxK','push','28HQKHag'];a0_0x4f52=function(){return _0x43b31c;};return a0_0x4f52();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { nexrayGet } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 SUBDOMAIN FINDER」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}subdomain google.com`));
+  }
+  try {
+    const domain = text.trim().replace(/^https?:\/\//i, '').replace(/\/.*$/, '');
+    const d = await nexrayGet('/tools/subdomainfinder', { domain }, 90000);
+    const list = Array.isArray(d) ? d : [];
+    if (!list.length) throw new Error('no subdomains found');
+    const lines = [`🔎 Domain: ${domain}`, `│ Found: ${list.length}`];
+    list.slice(0, 30).forEach((item, i) => {
+      lines.push(`│ ${i + 1}. ${item.subdomain || item}`);
+      if (item.ip) lines.push(`│    IP: ${item.ip} | Cloudflare: ${item.cloudflare ? 'Yes' : 'No'}`);
+    });
+    if (list.length > 30) lines.push(`│ ...and ${list.length - 30} more`);
+    await sendInteractive(client, m, fmt(lines.join('\n')));
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('subdomain error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

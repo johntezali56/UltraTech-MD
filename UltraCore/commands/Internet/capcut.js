@@ -1,1 +1,9 @@
-const a0_0x2ce062=a0_0x494a;(function(_0x58ef28,_0x14f677){const _0x13c832=a0_0x494a,_0x515bad=_0x58ef28();while(!![]){try{const _0x23ce06=parseInt(_0x13c832(0x1da))/0x1+parseInt(_0x13c832(0x1d8))/0x2+parseInt(_0x13c832(0x1d6))/0x3+-parseInt(_0x13c832(0x1de))/0x4+-parseInt(_0x13c832(0x1d9))/0x5+-parseInt(_0x13c832(0x1db))/0x6+parseInt(_0x13c832(0x1dd))/0x7*(parseInt(_0x13c832(0x1d7))/0x8);if(_0x23ce06===_0x14f677)break;else _0x515bad['push'](_0x515bad['shift']());}catch(_0x2df246){_0x515bad['push'](_0x515bad['shift']());}}}(a0_0x1bb9,0x969f3));import*as a0_0x10a168 from'../../features/downloads/capcut.js';function a0_0x1bb9(){const _0x1601c4=['2472615uURBDT','206765sGedwN','6974922bnZsaB','object','7882rxHZmF','4708352mjJktz','map','1191825Orbaib','13864ZjwFKI','1791294MQJxts'];a0_0x1bb9=function(){return _0x1601c4;};return a0_0x1bb9();}function a0_0x494a(_0x351294,_0x167e40){_0x351294=_0x351294-0x1d5;const _0x1bb9f6=a0_0x1bb9();let _0x494a27=_0x1bb9f6[_0x351294];return _0x494a27;}const sourcePlugin=a0_0x10a168['default']??a0_0x10a168,legacyCategory='Download\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x2ce062(0x1d5)](_0x4441bf=>_0x4441bf&&typeof _0x4441bf===a0_0x2ce062(0x1dc)?{..._0x4441bf,'__legacyCategory':legacyCategory}:_0x4441bf):sourcePlugin&&typeof sourcePlugin===a0_0x2ce062(0x1dc)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/downloads/capcut.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Download Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

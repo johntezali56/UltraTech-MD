@@ -1,1 +1,43 @@
-const a0_0x354ad4=a0_0x35e1;(function(_0x13ff94,_0x37b2d7){const _0x43f565=a0_0x35e1,_0x102bff=_0x13ff94();while(!![]){try{const _0x3915e3=-parseInt(_0x43f565(0xce))/0x1+-parseInt(_0x43f565(0xcd))/0x2*(parseInt(_0x43f565(0xcf))/0x3)+parseInt(_0x43f565(0xc9))/0x4*(-parseInt(_0x43f565(0xc1))/0x5)+parseInt(_0x43f565(0xbc))/0x6+-parseInt(_0x43f565(0xc5))/0x7+parseInt(_0x43f565(0xc0))/0x8+parseInt(_0x43f565(0xb7))/0x9;if(_0x3915e3===_0x37b2d7)break;else _0x102bff['push'](_0x102bff['shift']());}catch(_0x2465ca){_0x102bff['push'](_0x102bff['shift']());}}}(a0_0x1d2c,0xb099d));function a0_0x35e1(_0x45ba5b,_0x38dea0){_0x45ba5b=_0x45ba5b-0xb7;const _0x1d2c72=a0_0x1d2c();let _0x35e1c4=_0x1d2c72[_0x45ba5b];return _0x35e1c4;}import{makePDF}from'../../libraries/ultratechApi.js';import{getSettings}from'../../database/config.js';function a0_0x1d2c(){const _0x197b9c=['1590ouwgqZ','198043FZmEre','1959WTAhLE','now','pdf\x20Hello\x20world\x20this\x20is\x20my\x20document\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','7687881qVrGeG','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Give\x20me\x20some\x20text\x20to\x20convert.\x0a│\x20Example:\x20','application/pdf','text','pdf','3983508hymMeU','Create\x20a\x20PDF\x20from\x20text','topdf','replace','648992ddfJfv','2665wYNInq','sendMessage','reactKey','╭─❏\x20「\x20PDF\x20Cʀᴇᴀᴛᴇᴅ」\x0a│\x20Here\x27s\x20your\x20document.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1069971gMwutP','createpdf','General','makepdf','44kpoeMq','.pdf','prefix','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20PDF\x20creation\x20failed.\x20Try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0x1d2c=function(){return _0x197b9c;};return a0_0x1d2c();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x354ad4(0xbb),'aliases':[a0_0x354ad4(0xbe),a0_0x354ad4(0xc6),a0_0x354ad4(0xc8)],'description':a0_0x354ad4(0xbd),'category':a0_0x354ad4(0xc7),'run':async _0x18e074=>{const _0x200a5c=a0_0x354ad4,{client:_0x5bf279,m:_0xc30d7f}=_0x18e074;await _0x5bf279['sendMessage'](_0xc30d7f[_0x200a5c(0xd2)],{'react':{'text':'⌛','key':_0xc30d7f[_0x200a5c(0xc3)]}});const _0x188abe=await getSettings(),_0x5df159=_0x188abe[_0x200a5c(0xcb)]||'.',_0x509900=(_0xc30d7f[_0x200a5c(0xba)]||'')[_0x200a5c(0xbf)](/^\S+\s*/,'')['trim']();if(!_0x509900)return sendInteractive(_0x5bf279,_0xc30d7f,_0x200a5c(0xb8)+_0x5df159+_0x200a5c(0xd1));await _0x5bf279[_0x200a5c(0xc2)](_0xc30d7f['chat'],{'react':{'text':'⌛','key':_0xc30d7f[_0x200a5c(0xc3)]}});try{const _0x587109=await makePDF(_0x509900);await _0x5bf279[_0x200a5c(0xc2)](_0xc30d7f['chat'],{'react':{'text':'✅','key':_0xc30d7f[_0x200a5c(0xc3)]}}),await _0x5bf279['sendMessage'](_0xc30d7f[_0x200a5c(0xd2)],{'document':_0x587109,'mimetype':_0x200a5c(0xb9),'fileName':'document_'+Date[_0x200a5c(0xd0)]()+_0x200a5c(0xca),'caption':_0x200a5c(0xc4)});}catch{await _0x5bf279[_0x200a5c(0xc2)](_0xc30d7f['chat'],{'react':{'text':'❌','key':_0xc30d7f[_0x200a5c(0xc3)]}}),await sendInteractive(_0x5bf279,_0xc30d7f,_0x200a5c(0xcc));}}};
+import { makePDF } from '../../libraries/ultratechApi.js';
+    import { getSettings } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  export default {
+      name: 'pdf',
+      aliases: ['topdf', 'createpdf', 'makepdf'],
+      description: 'Create a PDF from text',
+      category: 'General',
+      run: async (context) => {
+          const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+          const settings = await getSettings();
+          const prefix = settings.prefix || '.';
+
+          const query = (m.text || '').replace(/^\S+\s*/, '').trim();
+
+          if (!query) {
+              return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Give me some text to convert.\n│ Example: ${prefix}pdf Hello world this is my document\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+
+          await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+          try {
+              const pdfBuf = await makePDF(query);
+
+              await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+              await client.sendMessage(m.chat, {
+                  document: pdfBuf,
+                  mimetype: 'application/pdf',
+                  fileName: `document_${Date.now()}.pdf`,
+                  caption: `╭─❏ 「 PDF Cʀᴇᴀᴛᴇᴅ」
+│ Here's your document.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+              });
+          } catch {
+              await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+              await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ PDF creation failed. Try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+      }
+  };
+  

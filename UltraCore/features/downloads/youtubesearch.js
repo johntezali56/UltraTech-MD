@@ -1,1 +1,48 @@
-(function(_0x10b79d,_0x1849b4){const _0x1c2f9d=a0_0x431c,_0x2f27da=_0x10b79d();while(!![]){try{const _0x8281f=parseInt(_0x1c2f9d(0xbd))/0x1*(parseInt(_0x1c2f9d(0xb2))/0x2)+parseInt(_0x1c2f9d(0xb1))/0x3*(-parseInt(_0x1c2f9d(0xac))/0x4)+parseInt(_0x1c2f9d(0xc0))/0x5+parseInt(_0x1c2f9d(0xc9))/0x6+parseInt(_0x1c2f9d(0xc4))/0x7*(-parseInt(_0x1c2f9d(0xad))/0x8)+parseInt(_0x1c2f9d(0xbf))/0x9+parseInt(_0x1c2f9d(0xb3))/0xa;if(_0x8281f===_0x1849b4)break;else _0x2f27da['push'](_0x2f27da['shift']());}catch(_0x2abce1){_0x2f27da['push'](_0x2f27da['shift']());}}}(a0_0x1438,0x6d9f9));function a0_0x1438(){const _0x1183bd=['96732MuFQTj','13304XhKgJU','sendMessage','🎬\x20First\x20result:\x20*','trim','78HNPbls','4XATAbz','2528690KMufYJ','Unknown','Drop\x20a\x20search\x20term.\x20Ex:\x20.yts\x20Alan\x20Walker\x20Alone','Search:\x20*','videos','\x20·\x20👁\x20','catch','url','length','push','98779frnBId','message','935964UQTlVR','4032555uactgz','╭─❏\x20「\x20YTS\x20」\x0a│\x20','chat','join','3388uZCcCR','title','name','slice','reactKey','3130398MnBrLB'];a0_0x1438=function(){return _0x1183bd;};return a0_0x1438();}function a0_0x431c(_0x179ac4,_0x556783){_0x179ac4=_0x179ac4-0xac;const _0x143806=a0_0x1438();let _0x431ce1=_0x143806[_0x179ac4];return _0x431ce1;}import a0_0x5af032 from'yt-search';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x3968f3=>{const _0x5e2a5e=a0_0x431c,{client:_0x5d8396,m:_0x34f943,text:_0xf1352d}=_0x3968f3;await _0x5d8396[_0x5e2a5e(0xae)](_0x34f943[_0x5e2a5e(0xc2)],{'react':{'text':'⌛','key':_0x34f943['reactKey']}})[_0x5e2a5e(0xb9)](()=>{});const _0x3716fd=_0x42c902=>_0x5e2a5e(0xc1)+_0x42c902+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0xf1352d)return await _0x5d8396['sendMessage'](_0x34f943['chat'],{'react':{'text':'❌','key':_0x34f943[_0x5e2a5e(0xc8)]}})[_0x5e2a5e(0xb9)](()=>{}),sendInteractive(_0x5d8396,_0x34f943,_0x3716fd(_0x5e2a5e(0xb5)));try{const _0x5b5d1f=await a0_0x5af032(_0xf1352d);if(!_0x5b5d1f?.[_0x5e2a5e(0xb7)]?.[_0x5e2a5e(0xbb)])return await _0x5d8396[_0x5e2a5e(0xae)](_0x34f943['chat'],{'react':{'text':'❌','key':_0x34f943[_0x5e2a5e(0xc8)]}})[_0x5e2a5e(0xb9)](()=>{}),sendInteractive(_0x5d8396,_0x34f943,_0x3716fd('No\x20YouTube\x20results\x20found.\x20Try\x20another\x20search.'));const _0x4018cc=_0x5b5d1f['videos'][_0x5e2a5e(0xc7)](0x0,0x5);let _0x1c3c45=[_0x5e2a5e(0xb6)+_0xf1352d+'*',''];for(let _0x514ff7=0x0;_0x514ff7<_0x4018cc[_0x5e2a5e(0xbb)];_0x514ff7++){const _0x3c9627=_0x4018cc[_0x514ff7];_0x1c3c45['push']('*'+(_0x514ff7+0x1)+'.\x20'+_0x3c9627[_0x5e2a5e(0xc5)]+'*'),_0x1c3c45[_0x5e2a5e(0xbc)]('📎\x20'+_0x3c9627[_0x5e2a5e(0xba)]),_0x1c3c45[_0x5e2a5e(0xbc)]('👤\x20'+(_0x3c9627['author']?.[_0x5e2a5e(0xc6)]||_0x5e2a5e(0xb4))+_0x5e2a5e(0xb8)+((_0x3c9627['views']||0x0)['toLocaleString']?.()||_0x3c9627['views'])+'\x20·\x20⏳\x20'+(_0x3c9627['timestamp']||'')),_0x1c3c45['push']('');}const _0x516928=_0x1c3c45[_0x5e2a5e(0xc3)]('\x0a')[_0x5e2a5e(0xb0)]();await sendInteractive(_0x5d8396,_0x34f943,_0x3716fd(_0x516928));const _0x2257fb=_0x4018cc[0x0];await _0x5d8396['sendMessage'](_0x34f943['chat'],{'image':{'url':_0x2257fb['thumbnail']},'caption':_0x3716fd(_0x5e2a5e(0xaf)+_0x2257fb[_0x5e2a5e(0xc5)]+'*\x0a📎\x20'+_0x2257fb[_0x5e2a5e(0xba)])}),await _0x5d8396[_0x5e2a5e(0xae)](_0x34f943[_0x5e2a5e(0xc2)],{'react':{'text':'✅','key':_0x34f943[_0x5e2a5e(0xc8)]}})[_0x5e2a5e(0xb9)](()=>{});}catch(_0x11bbdf){await _0x5d8396['sendMessage'](_0x34f943[_0x5e2a5e(0xc2)],{'react':{'text':'❌','key':_0x34f943['reactKey']}})[_0x5e2a5e(0xb9)](()=>{}),await sendInteractive(_0x5d8396,_0x34f943,_0x3716fd('Error:\x20'+_0x11bbdf[_0x5e2a5e(0xbe)]));}};
+import yts from 'yt-search';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  const { client, m, text } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+  const fmt = (message) =>
+`╭─❏ 「 YTS 」
+│ ${message}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("Drop a search term. Ex: .yts Alan Walker Alone"));
+  }
+
+  try {
+    const searchResult = await yts(text);
+    if (!searchResult?.videos?.length) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, fmt("No YouTube results found. Try another search."));
+    }
+
+    const videos = searchResult.videos.slice(0, 5);
+    let lines = [`Search: *${text}*`, ''];
+    for (let i = 0; i < videos.length; i++) {
+      const v = videos[i];
+      lines.push(`*${i + 1}. ${v.title}*`);
+      lines.push(`📎 ${v.url}`);
+      lines.push(`👤 ${v.author?.name || 'Unknown'} · 👁 ${(v.views || 0).toLocaleString?.() || v.views} · ⏳ ${v.timestamp || ''}`);
+      lines.push('');
+    }
+    const body = lines.join('\n').trim();
+    await sendInteractive(client, m, fmt(body));
+
+    const first = videos[0];
+    await client.sendMessage(m.chat, {
+      image: { url: first.thumbnail },
+      caption: fmt(`🎬 First result: *${first.title}*\n📎 ${first.url}`)
+    });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    await sendInteractive(client, m, fmt(`Error: ${error.message}`));
+  }
+};

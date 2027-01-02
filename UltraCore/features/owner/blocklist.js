@@ -1,1 +1,25 @@
-(function(_0x55b016,_0x38b92d){const _0x579431=a0_0x14dc,_0x311788=_0x55b016();while(!![]){try{const _0x165ac5=parseInt(_0x579431(0x77))/0x1+-parseInt(_0x579431(0x78))/0x2+parseInt(_0x579431(0x7b))/0x3+-parseInt(_0x579431(0x79))/0x4+-parseInt(_0x579431(0x82))/0x5+parseInt(_0x579431(0x73))/0x6+parseInt(_0x579431(0x7c))/0x7*(-parseInt(_0x579431(0x74))/0x8);if(_0x165ac5===_0x38b92d)break;else _0x311788['push'](_0x311788['shift']());}catch(_0x5bb0ca){_0x311788['push'](_0x311788['shift']());}}}(a0_0x5d9b,0x5b7a4));import a0_0x25125b from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x5d9b(){const _0x1b3edb=['message','╭─❏\x20「\x20BLOCK\x20LIST」\x0a│\x20Blocked\x20(','╭─❏\x20「\x20BLOCK\x20LIST」\x0a│\x20No\x20blocked\x20contacts.\x20Clean\x20slate!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','│\x20Failed\x20to\x20fetch\x20blocklist:\x20','398455XLyKNc','length','split','reactKey','4413630nMSHPt','3826392bQmjNz','slice','chat','744524fLRopl','866914WvlBot','1368724qtKTGR','sendMessage','684573fTYoxm','7mNLlpO'];a0_0x5d9b=function(){return _0x1b3edb;};return a0_0x5d9b();}function a0_0x14dc(_0x1f5bf1,_0x8cc04c){_0x1f5bf1=_0x1f5bf1-0x70;const _0x5d9b0b=a0_0x5d9b();let _0x14dc13=_0x5d9b0b[_0x1f5bf1];return _0x14dc13;}export default async _0x17fd88=>{await a0_0x25125b(_0x17fd88,async()=>{const _0x2beb76=a0_0x14dc,{client:_0x4e6147,m:_0x213a06}=_0x17fd88;await _0x4e6147[_0x2beb76(0x7a)](_0x213a06['chat'],{'react':{'text':'⌛','key':_0x213a06[_0x2beb76(0x72)]}});try{const _0x46208b=await _0x4e6147['fetchBlocklist']();if(!_0x46208b||_0x46208b['length']===0x0)return await _0x4e6147[_0x2beb76(0x7a)](_0x213a06[_0x2beb76(0x76)],{'react':{'text':'✅','key':_0x213a06['reactKey']}}),sendInteractive(_0x4e6147,_0x213a06,_0x2beb76(0x7f));const _0x2e5bf1=_0x46208b['map']((_0xfb0b1f,_0xe99acc)=>'│\x20'+(_0xe99acc+0x1)+'.\x20+'+_0xfb0b1f[_0x2beb76(0x71)]('@')[0x0])['join']('\x0a');return await _0x4e6147['sendMessage'](_0x213a06[_0x2beb76(0x76)],{'react':{'text':'✅','key':_0x213a06['reactKey']}}),sendInteractive(_0x4e6147,_0x213a06,_0x2beb76(0x7e)+_0x46208b[_0x2beb76(0x70)]+'):\x0a'+_0x2e5bf1+_0x2beb76(0x80));}catch(_0x2fab36){return await _0x4e6147[_0x2beb76(0x7a)](_0x213a06[_0x2beb76(0x76)],{'react':{'text':'❌','key':_0x213a06[_0x2beb76(0x72)]}})['catch'](()=>{}),sendInteractive(_0x4e6147,_0x213a06,_0x2beb76(0x81)+_0x2fab36[_0x2beb76(0x7d)]?.[_0x2beb76(0x75)](0x0,0x3c)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const blocked = await client.fetchBlocklist();
+            if (!blocked || blocked.length === 0) {
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, `╭─❏ 「 BLOCK LIST」
+│ No blocked contacts. Clean slate!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            const list = blocked.map((jid, i) => `│ ${i + 1}. +${jid.split('@')[0]}`).join('\n');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 BLOCK LIST」
+│ Blocked (${blocked.length}):\n${list}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `│ Failed to fetch blocklist: ${e.message?.slice(0, 60)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

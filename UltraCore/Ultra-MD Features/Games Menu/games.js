@@ -1,1 +1,10 @@
-const a0_0xfb6a8d=a0_0x53d6;(function(_0x46d822,_0x3f07e5){const _0x3d8abc=a0_0x53d6,_0x484c49=_0x46d822();while(!![]){try{const _0x5185cd=-parseInt(_0x3d8abc(0x1a4))/0x1*(parseInt(_0x3d8abc(0x19d))/0x2)+-parseInt(_0x3d8abc(0x19b))/0x3+parseInt(_0x3d8abc(0x19c))/0x4+parseInt(_0x3d8abc(0x1a6))/0x5+parseInt(_0x3d8abc(0x1a2))/0x6+parseInt(_0x3d8abc(0x1a1))/0x7*(parseInt(_0x3d8abc(0x198))/0x8)+-parseInt(_0x3d8abc(0x19e))/0x9;if(_0x5185cd===_0x3f07e5)break;else _0x484c49['push'](_0x484c49['shift']());}catch(_0x436411){_0x484c49['push'](_0x484c49['shift']());}}}(a0_0xdd37,0x92ca6));function a0_0xdd37(){const _0x2f2a07=['4361340vDVDWN','158896eUxXlh','gameslist','List\x20available\x20live\x20mini-app\x20games','836124JBRbMk','2602208advIsQ','536302EvDLSg','15776946cYlGbu','chat','arcade','378VOQXRP','5052246PCZCcC','sendMessage','3rfxsTD','╭─❏\x20「\x20ARCADE\x20」\x0a│\x20❌⭕\x20'];a0_0xdd37=function(){return _0x2f2a07;};return a0_0xdd37();}function a0_0x53d6(_0x176085,_0x2f49a9){_0x176085=_0x176085-0x198;const _0xdd37e7=a0_0xdd37();let _0x53d66e=_0xdd37e7[_0x176085];return _0x53d66e;}export default{'name':'games','aliases':[a0_0xfb6a8d(0x199),a0_0xfb6a8d(0x1a0)],'description':a0_0xfb6a8d(0x19a),'run':async _0x197093=>{const _0x3c2722=a0_0xfb6a8d,{client:_0x1642ed,m:_0x53e034,prefix:_0x187eb8}=_0x197093,_0x1db350=_0x3c2722(0x1a5)+_0x187eb8+'ttt\x20—\x20Tic\x20Tac\x20Toe\x20vs\x20an\x20unbeatable\x20bot\x0a│\x20🏃\x20'+_0x187eb8+'runner\x20—\x20Endless\x20runner,\x20tap\x20to\x20jump\x0a╰───────────────';await _0x1642ed[_0x3c2722(0x1a3)](_0x53e034[_0x3c2722(0x19f)],{'text':_0x1db350});}};
+export default {
+  name: 'games',
+  aliases: ['gameslist', 'arcade'],
+  description: 'List available live mini-app games',
+  run: async (context) => {
+    const { client, m, prefix } = context;
+    const text = `╭─❏ 「 ARCADE 」\n│ ❌⭕ ${prefix}ttt — Tic Tac Toe vs an unbeatable bot\n│ 🏃 ${prefix}runner — Endless runner, tap to jump\n╰───────────────`;
+    await client.sendMessage(m.chat, { text });
+  }
+};

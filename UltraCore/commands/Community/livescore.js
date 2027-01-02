@@ -1,1 +1,9 @@
-const a0_0x327456=a0_0x5823;(function(_0x6c3aaf,_0x1b7fbe){const _0x3e5878=a0_0x5823,_0x5506e6=_0x6c3aaf();while(!![]){try{const _0x434f67=parseInt(_0x3e5878(0x14b))/0x1*(parseInt(_0x3e5878(0x14e))/0x2)+-parseInt(_0x3e5878(0x149))/0x3*(parseInt(_0x3e5878(0x146))/0x4)+parseInt(_0x3e5878(0x150))/0x5*(parseInt(_0x3e5878(0x156))/0x6)+-parseInt(_0x3e5878(0x153))/0x7*(parseInt(_0x3e5878(0x154))/0x8)+-parseInt(_0x3e5878(0x14a))/0x9+parseInt(_0x3e5878(0x152))/0xa*(parseInt(_0x3e5878(0x14d))/0xb)+parseInt(_0x3e5878(0x14f))/0xc;if(_0x434f67===_0x1b7fbe)break;else _0x5506e6['push'](_0x5506e6['shift']());}catch(_0x48532e){_0x5506e6['push'](_0x5506e6['shift']());}}}(a0_0x2bf6,0xc9557));function a0_0x2bf6(){const _0x1f755c=['269590iRxtIU','2093469biSIis','8uHQhIN','object','9691338pDhyoW','40SpDPBY','isArray','Sports\x20Menu','407235aieuCR','8694396vjeall','148065LcQIRQ','default','33VGdOpu','8OccTXS','13906368GbEuAK','5fOfSah','map'];a0_0x2bf6=function(){return _0x1f755c;};return a0_0x2bf6();}function a0_0x5823(_0x2afb1c,_0x373e30){_0x2afb1c=_0x2afb1c-0x146;const _0x2bf6e2=a0_0x2bf6();let _0x5823a4=_0x2bf6e2[_0x2afb1c];return _0x5823a4;}import*as a0_0x2fbb2e from'../../features/sports/livescore.js';const sourcePlugin=a0_0x2fbb2e[a0_0x327456(0x14c)]??a0_0x2fbb2e,legacyCategory=a0_0x327456(0x148),wrappedPlugin=Array[a0_0x327456(0x147)](sourcePlugin)?sourcePlugin[a0_0x327456(0x151)](_0x16c85a=>_0x16c85a&&typeof _0x16c85a===a0_0x327456(0x155)?{..._0x16c85a,'__legacyCategory':legacyCategory}:_0x16c85a):sourcePlugin&&typeof sourcePlugin===a0_0x327456(0x155)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/sports/livescore.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Sports Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

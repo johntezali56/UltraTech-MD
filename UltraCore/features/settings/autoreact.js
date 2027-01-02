@@ -1,1 +1,77 @@
-const a0_0x48f93b=a0_0x1aed;function a0_0x35f0(){const _0x1e8019=['autoreact\x20gc\x20|\x20','all','group','false','╭─❏\x20「\x20','enabled','catch','entries','direct','2494112mlTJfR','autoreact\x20dm\x20|\x20','toLowerCase','」\x0a│\x20','yes','message','chat','14368347ugbZlk','No\x20more\x20auto\x20reactions.','private','off','233178DrpEzq','696557cLpVnE','I\x20will\x20only\x20react\x20to\x20group\x20messages\x20with\x20a\x20different\x20emoji.\x20😈','2LIeTnV','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','stop','autoreact\x20on\x20|\x20','ALL','GC\x20ONLY','OFF\x20❌','autoreact','I\x20will\x20react\x20to\x20every\x20message\x20with\x20a\x20different\x20emoji.\x20😈','\x0a│\x20\x0a│\x20React\x20everywhere:\x20\x20','autoreact\x20off','includes','dms','deactivated','5ptEPao','Autoreact\x20','AUTOREACT','\x0a│\x20\x0a│\x20📌\x20Usage:\x20','activated','autoreact\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','ON\x20(','sendMessage','deactivate','2602719ByXkxD','autoreact\x20gc\x0a│\x20Turn\x20OFF:\x20','disabled','371204pntrpQ','Try\x20again\x20later.','1844703adbXTh','activate','reactKey'];a0_0x35f0=function(){return _0x1e8019;};return a0_0x35f0();}(function(_0x2b6bc0,_0x1852bd){const _0x1c36cb=a0_0x1aed,_0x4aef90=_0x2b6bc0();while(!![]){try{const _0x1dd413=-parseInt(_0x1c36cb(0x193))/0x1*(-parseInt(_0x1c36cb(0x195))/0x2)+parseInt(_0x1c36cb(0x1b2))/0x3+parseInt(_0x1c36cb(0x1b0))/0x4*(parseInt(_0x1c36cb(0x1a3))/0x5)+parseInt(_0x1c36cb(0x192))/0x6+parseInt(_0x1c36cb(0x1ad))/0x7+parseInt(_0x1c36cb(0x187))/0x8+-parseInt(_0x1c36cb(0x18e))/0x9;if(_0x1dd413===_0x1852bd)break;else _0x4aef90['push'](_0x4aef90['shift']());}catch(_0x55d9e0){_0x4aef90['push'](_0x4aef90['shift']());}}}(a0_0x35f0,0x8172c));import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';import{getSettings,updateSetting}from'../../database/config.js';import{getCachedSettings}from'../../libraries/settingsCache.js';import a0_0x27f6d1 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x1aed(_0x5393df,_0x2a4ff3){_0x5393df=_0x5393df-0x181;const _0x35f06c=a0_0x35f0();let _0x1aed22=_0x35f06c[_0x5393df];return _0x1aed22;}const MODES={'all':['on',a0_0x48f93b(0x1b6),'everywhere','enable',a0_0x48f93b(0x183),a0_0x48f93b(0x1b3),a0_0x48f93b(0x1a7),'true','1',a0_0x48f93b(0x18b),'start'],'dm':['dm',a0_0x48f93b(0x1a1),a0_0x48f93b(0x190),'pm',a0_0x48f93b(0x186)],'gc':['gc',a0_0x48f93b(0x1b7),'groups','groupchat'],'off':[a0_0x48f93b(0x191),'disable',a0_0x48f93b(0x1af),a0_0x48f93b(0x1ac),a0_0x48f93b(0x1a2),a0_0x48f93b(0x181),'0','no',a0_0x48f93b(0x197)]},LABEL={'all':a0_0x48f93b(0x199),'dm':'DM\x20ONLY','gc':a0_0x48f93b(0x19a),'off':'OFF'},DESC={'all':a0_0x48f93b(0x19d),'dm':'I\x20will\x20only\x20react\x20to\x20DM\x20messages\x20with\x20a\x20different\x20emoji.\x20😈','gc':a0_0x48f93b(0x194),'off':a0_0x48f93b(0x18f)},modeOf=_0x3cbed=>{const _0x3a95ef=a0_0x48f93b,_0x219104=String(_0x3cbed||'')['toLowerCase']()['trim']();for(const [_0x58c7f0,_0x331c01]of Object[_0x3a95ef(0x185)](MODES)){if(_0x331c01[_0x3a95ef(0x1a0)](_0x219104))return _0x58c7f0;}return null;},currentMode=_0x5a091e=>{const _0x3fae46=a0_0x48f93b,_0x375e34=_0x5a091e?.[_0x3fae46(0x19c)];if(_0x375e34===!![]||_0x375e34===0x1)return _0x3fae46(0x1b6);if(typeof _0x375e34==='string'){const _0x163510=_0x375e34[_0x3fae46(0x189)]()['trim']();if(_0x163510==='true'||_0x163510==='1'||_0x163510==='on'||_0x163510==='all')return'all';if(_0x163510==='dm')return'dm';if(_0x163510==='gc')return'gc';}return _0x3fae46(0x191);},statusLine=_0x144182=>_0x144182===a0_0x48f93b(0x191)?a0_0x48f93b(0x19b):a0_0x48f93b(0x1aa)+LABEL[_0x144182]+')\x20✅';export default async _0x357337=>{await a0_0x27f6d1(_0x357337,async()=>{const _0x121376=a0_0x1aed,{client:_0x20c2ec,m:_0x1d806e,args:_0x5f39bc,prefix:_0x3b36e9}=_0x357337;await _0x20c2ec[_0x121376(0x1ab)](_0x1d806e[_0x121376(0x18d)],{'react':{'text':'⌛','key':_0x1d806e[_0x121376(0x1b4)]}});const _0x2d2d11=(_0x7277bc,_0x13e718)=>_0x121376(0x182)+_0x7277bc+_0x121376(0x18a)+_0x13e718+_0x121376(0x196);try{const _0x4915d5=await getSettings(),_0xb8a5f5=_0x5f39bc[_0x121376(0x1a9)]('\x20')['toLowerCase'](),_0x3d818b=modeOf(_0xb8a5f5);if(_0x3d818b){if(currentMode(_0x4915d5)===_0x3d818b)return await _0x20c2ec['sendMessage'](_0x1d806e[_0x121376(0x18d)],{'react':{'text':'❌','key':_0x1d806e[_0x121376(0x1b4)]}})[_0x121376(0x184)](()=>{}),await sendInteractive(_0x20c2ec,_0x1d806e,_0x2d2d11('AUTOREACT','Autoreact\x20is\x20already\x20'+LABEL[_0x3d818b]+'.\x0a│\x20\x0a│\x20📌\x20Usage:\x20'+_0x3b36e9+_0x121376(0x198)+_0x3b36e9+_0x121376(0x188)+_0x3b36e9+'autoreact\x20gc\x20|\x20'+_0x3b36e9+_0x121376(0x19f)));return await updateSetting(_0x121376(0x19c),_0x3d818b===_0x121376(0x191)?![]:_0x3d818b),await getCachedSettings(),await _0x20c2ec[_0x121376(0x1ab)](_0x1d806e['chat'],{'react':{'text':'✅','key':_0x1d806e[_0x121376(0x1b4)]}}),await sendInteractive(_0x20c2ec,_0x1d806e,_0x2d2d11(_0x121376(0x1a5),_0x121376(0x1a4)+LABEL[_0x3d818b]+'!\x20'+DESC[_0x3d818b]+_0x121376(0x1a6)+_0x3b36e9+_0x121376(0x198)+_0x3b36e9+_0x121376(0x188)+_0x3b36e9+_0x121376(0x1b5)+_0x3b36e9+_0x121376(0x19f)));}await _0x20c2ec[_0x121376(0x1ab)](_0x1d806e['chat'],{'react':{'text':'📋','key':_0x1d806e['reactKey']}}),await sendInteractive(_0x20c2ec,_0x1d806e,'╭─❏\x20「\x20AUTOREACT」\x0a│\x20Status:\x20'+statusLine(currentMode(_0x4915d5))+_0x121376(0x19e)+_0x3b36e9+'autoreact\x20on\x0a│\x20React\x20in\x20DMs\x20only:\x20\x20\x20'+_0x3b36e9+'autoreact\x20dm\x0a│\x20React\x20in\x20groups\x20only:\x20'+_0x3b36e9+_0x121376(0x1ae)+_0x3b36e9+_0x121376(0x1a8));}catch(_0x3a2ea4){await _0x20c2ec['sendMessage'](_0x1d806e[_0x121376(0x18d)],{'react':{'text':'❌','key':_0x1d806e['reactKey']}})[_0x121376(0x184)](()=>{}),await sendInteractive(_0x20c2ec,_0x1d806e,_0x2d2d11(_0x121376(0x1a5),'Something\x20broke:\x20'+(_0x3a2ea4[_0x121376(0x18c)]||_0x121376(0x1b1))));}});};
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import { getCachedSettings } from '../../libraries/settingsCache.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const MODES = {
+    all: ['on', 'all', 'everywhere', 'enable', 'enabled', 'activate', 'activated', 'true', '1', 'yes', 'start'],
+    dm: ['dm', 'dms', 'private', 'pm', 'direct'],
+    gc: ['gc', 'group', 'groups', 'groupchat'],
+    off: ['off', 'disable', 'disabled', 'deactivate', 'deactivated', 'false', '0', 'no', 'stop']
+};
+
+const LABEL = { all: 'ALL', dm: 'DM ONLY', gc: 'GC ONLY', off: 'OFF' };
+const DESC = {
+    all: 'I will react to every message with a different emoji. 😈',
+    dm: 'I will only react to DM messages with a different emoji. 😈',
+    gc: 'I will only react to group messages with a different emoji. 😈',
+    off: 'No more auto reactions.'
+};
+
+const modeOf = (value) => {
+    const v = String(value || '').toLowerCase().trim();
+    for (const [mode, words] of Object.entries(MODES)) {
+        if (words.includes(v)) return mode;
+    }
+    return null;
+};
+
+const currentMode = (settings) => {
+    const v = settings?.autoreact;
+    if (v === true || v === 1) return 'all';
+    if (typeof v === 'string') {
+        const s = v.toLowerCase().trim();
+        if (s === 'true' || s === '1' || s === 'on' || s === 'all') return 'all';
+        if (s === 'dm') return 'dm';
+        if (s === 'gc') return 'gc';
+    }
+    return 'off';
+};
+
+const statusLine = (mode) => mode === 'off' ? 'OFF ❌' : `ON (${LABEL[mode]}) ✅`;
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (title, msg) =>
+            `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            const settings = await getSettings();
+            const value = args.join(' ').toLowerCase();
+            const mode = modeOf(value);
+
+            if (mode) {
+                if (currentMode(settings) === mode) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return await sendInteractive(client, m, fmt('AUTOREACT', `Autoreact is already ${LABEL[mode]}.\n│ \n│ 📌 Usage: ${prefix}autoreact on | ${prefix}autoreact dm | ${prefix}autoreact gc | ${prefix}autoreact off`));
+                }
+                await updateSetting('autoreact', mode === 'off' ? false : mode);
+                await getCachedSettings(); // Refresh the hot cache so runtime autoreact can stay non-blocking.
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return await sendInteractive(client, m, fmt('AUTOREACT', `Autoreact ${LABEL[mode]}! ${DESC[mode]}\n│ \n│ 📌 Usage: ${prefix}autoreact on | ${prefix}autoreact dm | ${prefix}autoreact gc | ${prefix}autoreact off`));
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 AUTOREACT」\n│ Status: ${statusLine(currentMode(settings))}\n│ \n│ React everywhere:  ${prefix}autoreact on\n│ React in DMs only:   ${prefix}autoreact dm\n│ React in groups only: ${prefix}autoreact gc\n│ Turn OFF: ${prefix}autoreact off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt('AUTOREACT', `Something broke: ${error.message || 'Try again later.'}`));
+        }
+    });
+};

@@ -1,1 +1,40 @@
-function a0_0x5132(){const _0x1f5a6b=['10QcQORU','╭─❏\x20「\x20PLAY」\x0a│\x20🎵\x20','catch','slice','20cksDTW','sendMessage','194173qMFVzp','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','play','Play\x20failed:\x20','318VjAGjp','duration','error','91973409DhqEby','1622yvJxhK','11946960IsWKVV','1884nJoeyK','1085616HIfLho','Downloads\x20songs\x20from\x20YouTube\x20and\x20sends\x20audio','chat','message','ply','14594913llzIfr','1004415grNlKm','Give\x20a\x20song\x20name\x20OR\x20a\x20YouTube\x20link.\x0a│\x20Example:\x20.play\x20harlem\x20shake\x0a│\x20Example:\x20.play\x20https://youtu.be/xxxx','reactKey'];a0_0x5132=function(){return _0x1f5a6b;};return a0_0x5132();}const a0_0x119ebb=a0_0x5b73;(function(_0x345b5e,_0x516642){const _0x1c9cb4=a0_0x5b73,_0x811b17=_0x345b5e();while(!![]){try{const _0x5c8702=parseInt(_0x1c9cb4(0x16e))/0x1*(-parseInt(_0x1c9cb4(0x16c))/0x2)+-parseInt(_0x1c9cb4(0x16f))/0x3+parseInt(_0x1c9cb4(0x17c))/0x4*(-parseInt(_0x1c9cb4(0x175))/0x5)+-parseInt(_0x1c9cb4(0x183))/0x6*(parseInt(_0x1c9cb4(0x17e))/0x7)+-parseInt(_0x1c9cb4(0x16d))/0x8+-parseInt(_0x1c9cb4(0x174))/0x9+-parseInt(_0x1c9cb4(0x178))/0xa*(-parseInt(_0x1c9cb4(0x16b))/0xb);if(_0x5c8702===_0x516642)break;else _0x811b17['push'](_0x811b17['shift']());}catch(_0x56a50c){_0x811b17['push'](_0x811b17['shift']());}}}(a0_0x5132,0xd7496));import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveYoutubeAudio,mediaBuffer}from'../../libraries/downloaderChain.js';import{sendAudioSafe}from'../../libraries/sendAudioSafe.js';function a0_0x5b73(_0x1d86f4,_0x1da3eb){_0x1d86f4=_0x1d86f4-0x16a;const _0x51321a=a0_0x5132();let _0x5b73f3=_0x51321a[_0x1d86f4];return _0x5b73f3;}export default{'name':a0_0x119ebb(0x181),'aliases':[a0_0x119ebb(0x173),'playy','pl'],'description':a0_0x119ebb(0x170),'run':async _0x341197=>{const _0x181ad7=a0_0x119ebb,{client:_0x2020fa,m:_0xd6f970,text:_0x51cbfa}=_0x341197;await _0x2020fa['sendMessage'](_0xd6f970[_0x181ad7(0x171)],{'react':{'text':'⌛','key':_0xd6f970[_0x181ad7(0x177)]}})['catch'](()=>{});const _0x2d96d8=_0x5f54b8=>'╭─❏\x20「\x20PLAY」\x0a│\x20'+_0x5f54b8+_0x181ad7(0x17f);try{const _0x5daa70=(_0x51cbfa||'')['trim']();if(!_0x5daa70)return await _0x2020fa['sendMessage'](_0xd6f970[_0x181ad7(0x171)],{'react':{'text':'❌','key':_0xd6f970['reactKey']}})[_0x181ad7(0x17a)](()=>{}),sendInteractive(_0x2020fa,_0xd6f970,_0x2d96d8(_0x181ad7(0x176)));const _0x1444af=await resolveYoutubeAudio(_0x5daa70),_0x391d25=await mediaBuffer(_0x1444af),_0x46a0ba=(_0x1444af['title']||_0x5daa70||'audio')[_0x181ad7(0x17b)](0x0,0x50),_0x203744=[_0x1444af['channel'],_0x1444af[_0x181ad7(0x184)]]['filter'](Boolean)[_0x181ad7(0x180)]('\x20·\x20'),_0xbd1ad9=_0x181ad7(0x179)+_0x46a0ba+(_0x203744?'\x0a│\x20'+_0x203744:'')+_0x181ad7(0x17f);await sendAudioSafe(_0x2020fa,_0xd6f970[_0x181ad7(0x171)],_0x391d25,{'title':_0x46a0ba,'quoted':_0xd6f970,'caption':_0xbd1ad9}),await _0x2020fa[_0x181ad7(0x17d)](_0xd6f970[_0x181ad7(0x171)],{'react':{'text':'✅','key':_0xd6f970['reactKey']}})['catch'](()=>{});}catch(_0x1e9738){console[_0x181ad7(0x16a)]('play\x20error:',_0x1e9738),await _0x2020fa['sendMessage'](_0xd6f970[_0x181ad7(0x171)],{'react':{'text':'❌','key':_0xd6f970[_0x181ad7(0x177)]}})[_0x181ad7(0x17a)](()=>{}),await sendInteractive(_0x2020fa,_0xd6f970,_0x2d96d8(_0x181ad7(0x182)+(_0x1e9738[_0x181ad7(0x172)]||_0x1e9738)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveYoutubeAudio, mediaBuffer } from '../../libraries/downloaderChain.js';
+import { sendAudioSafe } from '../../libraries/sendAudioSafe.js';
+
+export default {
+  name: 'play',
+  aliases: ['ply', 'playy', 'pl'],
+  description: 'Downloads songs from YouTube and sends audio',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+    const fmt = (msg) => `╭─❏ 「 PLAY」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    try {
+      const query = (text || '').trim();
+      if (!query) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt('Give a song name OR a YouTube link.\n│ Example: .play harlem shake\n│ Example: .play https://youtu.be/xxxx'));
+      }
+
+      const media = await resolveYoutubeAudio(query);
+      const buf = await mediaBuffer(media);
+      const title = (media.title || query || 'audio').slice(0, 80);
+      const meta = [media.channel, media.duration].filter(Boolean).join(' · ');
+      const caption = `╭─❏ 「 PLAY」\n│ 🎵 ${title}${meta ? `\n│ ${meta}` : ''}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+      await sendAudioSafe(client, m.chat, buf, {
+        title,
+        quoted: m,
+        caption
+      });
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    } catch (error) {
+      console.error('play error:', error);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await sendInteractive(client, m, fmt(`Play failed: ${error.message || error}`));
+    }
+  }
+};

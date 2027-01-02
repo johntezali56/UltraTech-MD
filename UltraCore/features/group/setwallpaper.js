@@ -1,1 +1,122 @@
-function a0_0x28b5(_0x2030d4,_0x4349d7){_0x2030d4=_0x2030d4-0x17b;const _0x1d2a33=a0_0x1d2a();let _0x28b5f4=_0x1d2a33[_0x2030d4];return _0x28b5f4;}const a0_0x23fc18=a0_0x28b5;(function(_0x13f209,_0x2b8548){const _0xfde5a9=a0_0x28b5,_0xf667d7=_0x13f209();while(!![]){try{const _0x285a3d=parseInt(_0xfde5a9(0x1b2))/0x1+parseInt(_0xfde5a9(0x1b0))/0x2+parseInt(_0xfde5a9(0x1a5))/0x3+-parseInt(_0xfde5a9(0x1ae))/0x4+-parseInt(_0xfde5a9(0x17f))/0x5+parseInt(_0xfde5a9(0x195))/0x6+parseInt(_0xfde5a9(0x1a8))/0x7*(-parseInt(_0xfde5a9(0x180))/0x8);if(_0x285a3d===_0x2b8548)break;else _0xf667d7['push'](_0xf667d7['shift']());}catch(_0x155e2e){_0xf667d7['push'](_0xf667d7['shift']());}}}(a0_0x1d2a,0x81ea2));import a0_0x18734a from'sharp';function a0_0x1d2a(){const _0x43f687=['setwallpaper,\x20or\x20reply\x20to\x20an\x20image\x20with\x20','3379480FhVtwS','5416TdBSRU','@g.us','replace','restrict','That\x20group\x20link\x20didn\x27t\x20work.\x20Check\x20it\x20and\x20try\x20again.','quoted','chat','mimetype','\x20for\x20this\x20chat','admin','Wallpaper\x20set','image/','WhatsApp\x20will\x20drop\x20this\x20wallpaper\x20in\x20this\x20group\x20—\x20only\x20admins\x20can\x20edit\x20group\x20info\x20here,\x20and\x20the\x20bot\x20is\x20not\x20an\x20admin.\x20Make\x20the\x20bot\x20an\x20admin,\x20or\x20set\x20\x22Edit\x20group\x20info\x22\x20to\x20all\x20participants,\x20then\x20run\x20the\x20command\x20again.','split','SetWallpaper\x20error:','download','lid','round','pathname','error','toBuffer','1708026keiPAs','resize','msg','startsWith','message','\x20for\x20*','Failed\x20to\x20set\x20the\x20wallpaper.\x20Try\x20again.','includes','groupMetadata','metadata','function','abs','imageMessage','cover','catch','endsWith','1403496xsBlyu','I\x27m\x20not\x20in\x20that\x20group,\x20so\x20I\x20can\x27t\x20set\x20its\x20wallpaper.\x20Add\x20me\x20first.','find','5047rOCnnU','superadmin','Set\x20a\x20chat\x20wallpaper\x20from\x20an\x20image','sendMessage','participants','reactKey','119288XuNIQZ','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1068786TySgiw','mtype','439069OqJXJn','height','inside','width','match','body'];a0_0x1d2a=function(){return _0x43f687;};return a0_0x1d2a();}import{setGroupWallpaper}from'../../libraries/setGroupWallpaper.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const formatStylishReply=_0x5ce0f1=>{const _0x3eca07=a0_0x28b5;return'╭─❏\x20「\x20SETWALLPAPER\x20」\x0a│\x20\x0a│\x20'+_0x5ce0f1+_0x3eca07(0x1af);};async function fitWallpaper(_0x3b865c){const _0x5282fe=a0_0x28b5;try{const _0x3d99fe=0x438,_0x17f638=0x780,_0x273b14=await a0_0x18734a(_0x3b865c)[_0x5282fe(0x19e)]();if(!_0x273b14['width']||!_0x273b14['height'])return _0x3b865c;const _0x1ddee6=_0x273b14[_0x5282fe(0x17b)]/_0x273b14[_0x5282fe(0x1b3)];if(Math[_0x5282fe(0x1a0)](_0x1ddee6-_0x3d99fe/_0x17f638)<0.05)return _0x3b865c;const _0x5b2823=await a0_0x18734a(_0x3b865c)[_0x5282fe(0x196)](_0x3d99fe,_0x17f638,{'fit':_0x5282fe(0x1a2)})['blur'](0x1e)[_0x5282fe(0x194)](),_0x5492bb=await a0_0x18734a(_0x3b865c)['resize'](_0x3d99fe,_0x17f638,{'fit':_0x5282fe(0x1b4)})['toBuffer'](),_0x3f1c2b=await a0_0x18734a(_0x5492bb)[_0x5282fe(0x19e)]();return await a0_0x18734a(_0x5b2823)['composite']([{'input':_0x5492bb,'top':Math['round']((_0x17f638-(_0x3f1c2b[_0x5282fe(0x1b3)]||_0x17f638))/0x2),'left':Math[_0x5282fe(0x191)]((_0x3d99fe-(_0x3f1c2b[_0x5282fe(0x17b)]||_0x3d99fe))/0x2)}])['jpeg']({'quality':0x58})[_0x5282fe(0x194)]();}catch{return _0x3b865c;}}const themeBlocked=async(_0x179324,_0x4fe9c2)=>{const _0x55776d=a0_0x28b5;if(!_0x4fe9c2||!_0x4fe9c2[_0x55776d(0x1a4)](_0x55776d(0x181)))return![];try{const _0x1a8914=await _0x179324[_0x55776d(0x19d)](_0x4fe9c2);if(!_0x1a8914?.[_0x55776d(0x183)])return![];const _0x346667=[_0x179324['user']?.['id'],_0x179324['user']?.['lid']]['filter'](Boolean)['map'](_0x561f57=>String(_0x561f57)[_0x55776d(0x18d)]('@')[0x0]['split'](':')[0x0]),_0x26c25c=(_0x1a8914[_0x55776d(0x1ac)]||[])[_0x55776d(0x1a7)](_0x2bec76=>_0x346667[_0x55776d(0x19c)](String(_0x2bec76['id']||'')[_0x55776d(0x18d)]('@')[0x0]['split'](':')[0x0])||_0x346667[_0x55776d(0x19c)](String(_0x2bec76[_0x55776d(0x190)]||'')['split']('@')[0x0][_0x55776d(0x18d)](':')[0x0]));return!(_0x26c25c&&(_0x26c25c[_0x55776d(0x189)]===_0x55776d(0x189)||_0x26c25c['admin']===_0x55776d(0x1a9)));}catch{return![];}};export default{'name':'setwallpaper','aliases':['setwall'],'description':a0_0x23fc18(0x1aa),'run':async _0x51f2ad=>{const _0x2aad69=a0_0x23fc18,{client:_0x30ef3f,m:_0x1f4327,prefix:_0x1730c6}=_0x51f2ad,_0x4c660f=_0x51f2ad['quoted']||_0x1f4327[_0x2aad69(0x185)],_0x31536a=_0x1730c6||'.',_0x2f5816=async _0x1dfe8e=>{const _0x57d01d=_0x2aad69;return await _0x30ef3f[_0x57d01d(0x1ab)](_0x1f4327[_0x57d01d(0x186)],{'react':{'text':'❌','key':_0x1f4327[_0x57d01d(0x1ad)]}})[_0x57d01d(0x1a3)](()=>{}),sendInteractive(_0x30ef3f,_0x1f4327,formatStylishReply(_0x1dfe8e));};try{await _0x30ef3f['sendMessage'](_0x1f4327['chat'],{'react':{'text':'⌛','key':_0x1f4327[_0x2aad69(0x1ad)]}});let _0x1e9645=null;if(_0x4c660f&&(_0x4c660f[_0x2aad69(0x187)]?.[_0x2aad69(0x198)]('image/')||_0x4c660f['mtype']===_0x2aad69(0x1a1)||_0x4c660f[_0x2aad69(0x197)]?.[_0x2aad69(0x187)]?.['startsWith'](_0x2aad69(0x18b))||_0x4c660f[_0x2aad69(0x199)]?.[_0x2aad69(0x1a1)]))_0x1e9645=await _0x4c660f['download']()['catch'](()=>null);else(_0x1f4327['message']?.[_0x2aad69(0x1a1)]||_0x1f4327[_0x2aad69(0x1b1)]===_0x2aad69(0x1a1))&&(_0x1e9645=await _0x1f4327[_0x2aad69(0x18f)]()[_0x2aad69(0x1a3)](()=>null));if(!_0x1e9645)return _0x2f5816('Send\x20an\x20image\x20with\x20the\x20caption\x20'+_0x31536a+_0x2aad69(0x17e)+_0x31536a+'setwallpaper');const _0x4a0fc4=(_0x1f4327[_0x2aad69(0x17d)]||'')['trim']();let _0x25003b=null;const _0x12f86c=_0x4a0fc4[_0x2aad69(0x17c)](/\d+@g\.us/),_0x3aac00=_0x4a0fc4[_0x2aad69(0x17c)](/https?:\/\/chat\.whatsapp\.com\/[^\s]+/i);if(_0x12f86c)_0x25003b=_0x12f86c[0x0];else{if(_0x3aac00)try{const _0x48af85=new URL(_0x3aac00[0x0]),_0x27568c=_0x48af85[_0x2aad69(0x192)][_0x2aad69(0x182)](/^\/+/,''),_0x509398=await _0x30ef3f['groupGetInviteInfo'](_0x27568c);_0x25003b=_0x509398['id'];}catch{return _0x2f5816(_0x2aad69(0x184));}else _0x25003b=_0x1f4327['chat'];}let _0x285ea4=null;if(_0x25003b[_0x2aad69(0x1a4)]('@g.us')){let _0x1442ef=null;try{_0x1442ef=await _0x30ef3f[_0x2aad69(0x19d)](_0x25003b);}catch{_0x1442ef=null;}if(!_0x1442ef)return _0x2f5816(_0x2aad69(0x1a6));_0x285ea4=_0x1442ef['subject'];if(await themeBlocked(_0x30ef3f,_0x25003b))return _0x2f5816(_0x2aad69(0x18c));}const _0xf2e483=await fitWallpaper(_0x1e9645);return typeof _0x30ef3f['setChatWallpaper']===_0x2aad69(0x19f)?await _0x30ef3f['setChatWallpaper'](_0x25003b,_0xf2e483):await setGroupWallpaper(_0x30ef3f,_0x25003b,_0xf2e483),await _0x30ef3f[_0x2aad69(0x1ab)](_0x1f4327[_0x2aad69(0x186)],{'react':{'text':'✅','key':_0x1f4327['reactKey']}})[_0x2aad69(0x1a3)](()=>{}),sendInteractive(_0x30ef3f,_0x1f4327,formatStylishReply(_0x2aad69(0x18a)+(_0x285ea4?_0x2aad69(0x19a)+_0x285ea4+'*':_0x2aad69(0x188))));}catch(_0x435c47){return console[_0x2aad69(0x193)](_0x2aad69(0x18e),_0x435c47),_0x2f5816(_0x2aad69(0x19b));}}};
+import sharp from 'sharp';
+import { setGroupWallpaper } from '../../libraries/setGroupWallpaper.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const formatStylishReply = (message) => {
+    return `╭─❏ 「 SETWALLPAPER 」\n│ \n│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+async function fitWallpaper(buffer) {
+    try {
+        const W = 1080;
+        const H = 1920;
+        const meta = await sharp(buffer).metadata();
+        if (!meta.width || !meta.height) return buffer;
+        const ratio = meta.width / meta.height;
+        if (Math.abs(ratio - W / H) < 0.05) return buffer;
+        const background = await sharp(buffer).resize(W, H, { fit: 'cover' }).blur(30).toBuffer();
+        const foreground = await sharp(buffer).resize(W, H, { fit: 'inside' }).toBuffer();
+        const fgMeta = await sharp(foreground).metadata();
+        return await sharp(background)
+            .composite([{ input: foreground, top: Math.round((H - (fgMeta.height || H)) / 2), left: Math.round((W - (fgMeta.width || W)) / 2) }])
+            .jpeg({ quality: 88 })
+            .toBuffer();
+    } catch {
+        return buffer;
+    }
+}
+
+const themeBlocked = async (client, jid) => {
+    if (!jid || !jid.endsWith('@g.us')) return false;
+    try {
+        const meta = await client.groupMetadata(jid);
+        if (!meta?.restrict) return false;
+        const botIds = [client.user?.id, client.user?.lid]
+            .filter(Boolean)
+            .map((x) => String(x).split('@')[0].split(':')[0]);
+        const me = (meta.participants || []).find((p) =>
+            botIds.includes(String(p.id || '').split('@')[0].split(':')[0]) ||
+            botIds.includes(String(p.lid || '').split('@')[0].split(':')[0]));
+        return !(me && (me.admin === 'admin' || me.admin === 'superadmin'));
+    } catch {
+        return false;
+    }
+};
+
+export default {
+    name: 'setwallpaper',
+    aliases: ['setwall'],
+    description: 'Set a chat wallpaper from an image',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        const quoted = context.quoted || m.quoted;
+        const pfx = prefix || '.';
+
+        const fail = async (text) => {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, formatStylishReply(text));
+        };
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            let imageBuffer = null;
+            if (quoted && (quoted.mimetype?.startsWith('image/') || quoted.mtype === 'imageMessage' || quoted.msg?.mimetype?.startsWith('image/') || quoted.message?.imageMessage)) {
+                imageBuffer = await quoted.download().catch(() => null);
+            } else if (m.message?.imageMessage || m.mtype === 'imageMessage') {
+                imageBuffer = await m.download().catch(() => null);
+            }
+            if (!imageBuffer) {
+                return fail(`Send an image with the caption ${pfx}setwallpaper, or reply to an image with ${pfx}setwallpaper`);
+            }
+
+            const body = (m.body || '').trim();
+            let targetJid = null;
+            const jidMatch = body.match(/\d+@g\.us/);
+            const linkMatch = body.match(/https?:\/\/chat\.whatsapp\.com\/[^\s]+/i);
+            if (jidMatch) {
+                targetJid = jidMatch[0];
+            } else if (linkMatch) {
+                try {
+                    const url = new URL(linkMatch[0]);
+                    const code = url.pathname.replace(/^\/+/, '');
+                    const info = await client.groupGetInviteInfo(code);
+                    targetJid = info.id;
+                } catch {
+                    return fail("That group link didn't work. Check it and try again.");
+                }
+            } else {
+                targetJid = m.chat;
+            }
+
+            let subject = null;
+            if (targetJid.endsWith('@g.us')) {
+                let meta = null;
+                try {
+                    meta = await client.groupMetadata(targetJid);
+                } catch {
+                    meta = null;
+                }
+                if (!meta) {
+                    return fail("I'm not in that group, so I can't set its wallpaper. Add me first.");
+                }
+                subject = meta.subject;
+                if (await themeBlocked(client, targetJid)) {
+                    return fail('WhatsApp will drop this wallpaper in this group — only admins can edit group info here, and the bot is not an admin. Make the bot an admin, or set "Edit group info" to all participants, then run the command again.');
+                }
+            }
+
+            const fitted = await fitWallpaper(imageBuffer);
+            if (typeof client.setChatWallpaper === 'function') {
+                await client.setChatWallpaper(targetJid, fitted);
+            } else {
+                await setGroupWallpaper(client, targetJid, fitted);
+            }
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, formatStylishReply(`Wallpaper set${subject ? ` for *${subject}*` : ' for this chat'}`));
+        } catch (error) {
+            console.error('SetWallpaper error:', error);
+            return fail('Failed to set the wallpaper. Try again.');
+        }
+    }
+};

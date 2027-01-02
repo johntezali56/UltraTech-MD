@@ -1,1 +1,9 @@
-function a0_0x24d7(_0x2c3e34,_0x47bf3d){_0x2c3e34=_0x2c3e34-0xac;const _0x241ddb=a0_0x241d();let _0x24d750=_0x241ddb[_0x2c3e34];return _0x24d750;}const a0_0x3f810f=a0_0x24d7;(function(_0x108e92,_0x1b51fc){const _0x1b9849=a0_0x24d7,_0x25280b=_0x108e92();while(!![]){try{const _0x3867f5=-parseInt(_0x1b9849(0xb1))/0x1+-parseInt(_0x1b9849(0xb0))/0x2+-parseInt(_0x1b9849(0xb3))/0x3*(-parseInt(_0x1b9849(0xb8))/0x4)+parseInt(_0x1b9849(0xb5))/0x5*(parseInt(_0x1b9849(0xad))/0x6)+parseInt(_0x1b9849(0xb6))/0x7+-parseInt(_0x1b9849(0xae))/0x8+-parseInt(_0x1b9849(0xb7))/0x9*(parseInt(_0x1b9849(0xaf))/0xa);if(_0x3867f5===_0x1b51fc)break;else _0x25280b['push'](_0x25280b['shift']());}catch(_0x2e573e){_0x25280b['push'](_0x25280b['shift']());}}}(a0_0x241d,0x7a258));function a0_0x241d(){const _0x10a678=['6121514EgcYNM','405IlTJiT','3477592xCjmqy','default','18846iXAylg','2527776kKNhiY','204700szfXiV','58720miIwHe','33644tIVTYL','isArray','3EwIyRO','object','90StQMaS'];a0_0x241d=function(){return _0x10a678;};return a0_0x241d();}import*as a0_0x119f7a from'../../features/search/robloxstalk.js';const sourcePlugin=a0_0x119f7a[a0_0x3f810f(0xac)]??a0_0x119f7a,legacyCategory='Search\x20Menu',wrappedPlugin=Array[a0_0x3f810f(0xb2)](sourcePlugin)?sourcePlugin['map'](_0x424e2b=>_0x424e2b&&typeof _0x424e2b===a0_0x3f810f(0xb4)?{..._0x424e2b,'__legacyCategory':legacyCategory}:_0x424e2b):sourcePlugin&&typeof sourcePlugin===a0_0x3f810f(0xb4)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/search/robloxstalk.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Search Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

@@ -1,1 +1,36 @@
-const a0_0x2d5496=a0_0xf078;(function(_0xafa115,_0x26287d){const _0x1529ee=a0_0xf078,_0x1b14b9=_0xafa115();while(!![]){try{const _0x2a83bd=-parseInt(_0x1529ee(0x89))/0x1*(-parseInt(_0x1529ee(0x8c))/0x2)+parseInt(_0x1529ee(0x76))/0x3+-parseInt(_0x1529ee(0x8f))/0x4+-parseInt(_0x1529ee(0x7c))/0x5+parseInt(_0x1529ee(0x7e))/0x6+parseInt(_0x1529ee(0x81))/0x7*(-parseInt(_0x1529ee(0x8e))/0x8)+-parseInt(_0x1529ee(0x7d))/0x9*(-parseInt(_0x1529ee(0x78))/0xa);if(_0x2a83bd===_0x26287d)break;else _0x1b14b9['push'](_0x1b14b9['shift']());}catch(_0x2dd36b){_0x1b14b9['push'](_0x1b14b9['shift']());}}}(a0_0x1be0,0xbcc9b));import'./loadEnvironment.js';export const runtimeEnv=Object[a0_0x2d5496(0x86)]({...process.env});const cleanNumber=_0x4d9de5=>{const _0x4d71d1=a0_0x2d5496,_0x5f00d1=String(_0x4d9de5||'')[_0x4d71d1(0x75)]();if(!_0x5f00d1||/[xX]/[_0x4d71d1(0x87)](_0x5f00d1))return'';return _0x5f00d1['replace'](/\D/g,'')['slice'](-0xf);},validModes=new Set(['public',a0_0x2d5496(0x8b)]),validPresence=new Set([a0_0x2d5496(0x80),a0_0x2d5496(0x73),a0_0x2d5496(0x90),a0_0x2d5496(0x7b)]),modeInput=String(process.env.MODE||a0_0x2d5496(0x8b))[a0_0x2d5496(0x85)](),presenceInput=String(process.env.PRESENCE||a0_0x2d5496(0x80))['toLowerCase']();export const config=Object[a0_0x2d5496(0x86)]({'session':String(process.env.SESSION||'')['trim'](),'ownerNumber':cleanNumber(process.env.NUMBER||process.env.OWNER_NUMBER||a0_0x2d5496(0x93)),'ownerName':String(process.env.NAME||process.env.OWNER_NAME||'Ali')[a0_0x2d5496(0x75)](),'mode':validModes['has'](modeInput)?modeInput:a0_0x2d5496(0x8b),'presence':validPresence[a0_0x2d5496(0x8d)](presenceInput)?presenceInput:a0_0x2d5496(0x80),'prefix':String(process.env.PREFIX||'.'),'botName':String(process.env.BOT_NAME||process.env.BOTNAME||a0_0x2d5496(0x8a))[a0_0x2d5496(0x75)](),'port':Math[a0_0x2d5496(0x82)](0x1,Math[a0_0x2d5496(0x77)](0xffff,Number[a0_0x2d5496(0x94)](process.env.PORT||a0_0x2d5496(0x74),0xa)||0x4f77)),'device':String(process.env.DEVICE||'default'),'packName':String(process.env.PACKNAME||a0_0x2d5496(0x8a)),'author':String(process.env.AUTHOR||process.env.NAME||a0_0x2d5496(0x91)),'alwaysOnline':String(process.env.ALWAYS_ONLINE||a0_0x2d5496(0x83))[a0_0x2d5496(0x85)]()===a0_0x2d5496(0x7a),'herokuAppName':String(process.env.HEROKU_APP_NAME||''),'githubRepo':String(process.env.GITHUB_REPO||'johntezali56/UltraTech-MD'),'timezone':String(process.env.BOT_TIMEZONE||process.env.TZ||'Africa/Nairobi')['trim']()});const session=config[a0_0x2d5496(0x92)],mycode=String(process.env.CODE||config[a0_0x2d5496(0x79)][a0_0x2d5496(0x84)](0x0,0x3)||a0_0x2d5496(0x7f)),botname=config['botName'],herokuAppName=config[a0_0x2d5496(0x88)];function a0_0x1be0(){const _0x105c56=['parseInt','typing','20343','trim','3490986vIUFAB','min','2510iFqDNV','ownerNumber','true','off','3575200WbSrWu','23778spQgVx','2219484pvVJiQ','254','online','77uFcPEs','max','false','slice','toLowerCase','freeze','test','herokuAppName','3221jOLSyU','UltraTech-MD','private','666fpgRVk','has','966664VYcbqk','1807332xDLHyJ','recording','Ali','session','254XXXXXXXXX'];a0_0x1be0=function(){return _0x105c56;};return a0_0x1be0();}function a0_0xf078(_0x2e5047,_0x3e12e1){_0x2e5047=_0x2e5047-0x73;const _0x1be0b5=a0_0x1be0();let _0xf07837=_0x1be0b5[_0x2e5047];return _0xf07837;}function getHerokuApiKey(){return process.env.HEROKU_API_KEY||'';}export{session,mycode,botname,herokuAppName,getHerokuApiKey};
+import './loadEnvironment.js';
+
+export const runtimeEnv = Object.freeze({ ...process.env });
+
+const cleanNumber = (value) => { const raw = String(value || '').trim(); if (!raw || /[xX]/.test(raw)) return ''; return raw.replace(/\D/g, '').slice(-15); };
+const validModes = new Set(['public', 'private']);
+const validPresence = new Set(['online', 'typing', 'recording', 'off']);
+const modeInput = String(process.env.MODE || 'private').toLowerCase();
+const presenceInput = String(process.env.PRESENCE || 'online').toLowerCase();
+
+export const config = Object.freeze({
+  session: String(process.env.SESSION || '').trim(),
+  ownerNumber: cleanNumber(process.env.NUMBER || process.env.OWNER_NUMBER || '254XXXXXXXXX'),
+  ownerName: String(process.env.NAME || process.env.OWNER_NAME || 'Ali').trim(),
+  mode: validModes.has(modeInput) ? modeInput : 'private',
+  presence: validPresence.has(presenceInput) ? presenceInput : 'online',
+  aiProviderPriority: String(process.env.AI_PROVIDER_PRIORITY || process.env.AI_PROVIDER || 'cloudflare,gemini,grok,groq').trim(),
+  prefix: String(process.env.PREFIX || '.'),
+  botName: String(process.env.BOT_NAME || process.env.BOTNAME || 'UltraTech-MD').trim(),
+  port: Math.max(1, Math.min(65535, Number.parseInt(process.env.PORT || '20343', 10) || 20343)),
+  device: String(process.env.DEVICE || 'default'),
+  packName: String(process.env.PACKNAME || 'UltraTech-MD'),
+  author: String(process.env.AUTHOR || process.env.NAME || 'Ali'),
+  alwaysOnline: String(process.env.ALWAYS_ONLINE || 'false').toLowerCase() === 'true',
+  herokuAppName: String(process.env.HEROKU_APP_NAME || ''),
+  githubRepo: String(process.env.GITHUB_REPO || 'johntezali56/UltraTech-MD'),
+  timezone: String(process.env.BOT_TIMEZONE || process.env.TZ || 'Africa/Nairobi').trim(),
+});
+
+const session = config.session;
+const mycode = String(process.env.CODE || config.ownerNumber.slice(0, 3) || '254');
+const botname = config.botName;
+const herokuAppName = config.herokuAppName;
+function getHerokuApiKey() { return process.env.HEROKU_API_KEY || ''; }
+
+export { session, mycode, botname, herokuAppName, getHerokuApiKey };

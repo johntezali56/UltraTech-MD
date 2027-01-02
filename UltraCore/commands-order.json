@@ -359,6 +359,7 @@
   "Settings/anticall.js",
   "Settings/antidelete.js",
   "Settings/antidemote.js",
+  "Settings/antidm.js",
   "Settings/antiedit.js",
   "Settings/antiforeign.js",
   "Settings/antipromote.js",
@@ -433,6 +434,5 @@
   "Toolkit/web2zip.js",
   "Admin/bot/status.js",
   "Adult/publicSearch.js",
-  "Internet/brave.js",
-  "Settings/antidm.js"
+  "Internet/brave.js"
 ]

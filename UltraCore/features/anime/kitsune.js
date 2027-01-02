@@ -1,1 +1,25 @@
-const a0_0x1a62cd=a0_0x1984;(function(_0x54797a,_0x800824){const _0x1bc037=a0_0x1984,_0x571944=_0x54797a();while(!![]){try{const _0x2ad632=-parseInt(_0x1bc037(0x1e8))/0x1*(parseInt(_0x1bc037(0x1e3))/0x2)+-parseInt(_0x1bc037(0x1de))/0x3+parseInt(_0x1bc037(0x1e5))/0x4+-parseInt(_0x1bc037(0x1e9))/0x5+-parseInt(_0x1bc037(0x1e1))/0x6+parseInt(_0x1bc037(0x1dc))/0x7*(-parseInt(_0x1bc037(0x1e4))/0x8)+parseInt(_0x1bc037(0x1e2))/0x9;if(_0x2ad632===_0x800824)break;else _0x571944['push'](_0x571944['shift']());}catch(_0x42314e){_0x571944['push'](_0x571944['shift']());}}}(a0_0x3e22,0xe47a3));function a0_0x1984(_0x5f591d,_0x348c16){_0x5f591d=_0x5f591d-0x1db;const _0x3e2251=a0_0x3e22();let _0x1984e0=_0x3e2251[_0x5f591d];return _0x1984e0;}import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3e22(){const _0x29aaf2=['1541292YJoUdX','49022145WLpvxr','2VJLKwO','8FnwHPO','1940084WqbPcD','Get\x20a\x20random\x20kitsune\x20(fox\x20girl)\x20anime\x20image','chat','1589849uRIFOX','8002920SvfljY','kitsuneani','278054JTwcBf','reactKey','4527138LPMVfj','sendMessage','kitsune'];a0_0x3e22=function(){return _0x29aaf2;};return a0_0x3e22();}export default{'name':a0_0x1a62cd(0x1e0),'aliases':['foxgirl',a0_0x1a62cd(0x1db)],'description':a0_0x1a62cd(0x1e6),'run':async _0x5beb73=>{const _0x3649ce=a0_0x1a62cd,{client:_0x4ff2ad,m:_0x347c80}=_0x5beb73;try{await _0x4ff2ad[_0x3649ce(0x1df)](_0x347c80['chat'],{'react':{'text':'⌛','key':_0x347c80['reactKey']}});const _0x43538d=await getAnime('kitsune');await _0x4ff2ad[_0x3649ce(0x1df)](_0x347c80[_0x3649ce(0x1e7)],{'react':{'text':'✅','key':_0x347c80[_0x3649ce(0x1dd)]}}),await _0x4ff2ad['sendMessage'](_0x347c80[_0x3649ce(0x1e7)],{'image':{'url':_0x43538d},'caption':'╭─❏\x20「\x20Kɪᴛsᴜɴᴇ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x5eab45){await _0x4ff2ad['sendMessage'](_0x347c80[_0x3649ce(0x1e7)],{'react':{'text':'❌','key':_0x347c80['reactKey']}}),await sendInteractive(_0x4ff2ad,_0x347c80,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Kitsune\x20escaped!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'kitsune',
+    aliases: ['foxgirl', 'kitsuneani'],
+    description: 'Get a random kitsune (fox girl) anime image',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('kitsune');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Kɪᴛsᴜɴᴇ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Kitsune escaped!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

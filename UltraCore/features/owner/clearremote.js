@@ -1,1 +1,105 @@
-function a0_0x1568(){const _0x1d83cf=['15805970eNmCvg','4Icecxj','isArray','@lid','groupId','872262CEfPNw','CLEARED','replace','79398JKjbOh','output','startsWith','@g.us','App\x20state\x20still\x20syncing\x20after\x20connect.\x0a│\x20Wait\x20a\x20few\x20seconds\x20then\x20try\x20again.','messages','endsWith','Cannot\x20clear\x20this\x20type\x20of\x20chat.','keepstarred','key','split','messageTimestamp','11HyQPUB','sendMessage','@s.whatsapp.net','chatModify','array','myAppStateKey','pathname','trim','app-state','241672CCKhsq','gid','chat','now','this\x20chat','https://whatsapp.com','CLEAR','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Failed\x20to\x20clear\x20chat:\x20','error','7451514aayFQI','some','14316237xwUpsk','map','No\x20cached\x20message\x20found\x20for\x20that\x20chat.\x0a│\x20Send\x20or\x20receive\x20a\x20message\x20there\x20first,\x20or\x20use\x20.clear\x20here','here','8RKFvvH','ERROR','join','reactKey','test','@newsletter','includes','toLowerCase','catch','3737900DEySfK'];a0_0x1568=function(){return _0x1d83cf;};return a0_0x1568();}function a0_0x46d0(_0x113e49,_0x22dcea){_0x113e49=_0x113e49-0xdc;const _0x1568e8=a0_0x1568();let _0x46d0ac=_0x1568e8[_0x113e49];return _0x46d0ac;}(function(_0x3f3dce,_0x3cbac9){const _0x4eda88=a0_0x46d0,_0x6d5ac8=_0x3f3dce();while(!![]){try{const _0x160d6c=parseInt(_0x4eda88(0x10c))/0x1*(parseInt(_0x4eda88(0xde))/0x2)+parseInt(_0x4eda88(0x100))/0x3*(-parseInt(_0x4eda88(0xf9))/0x4)+parseInt(_0x4eda88(0xf7))/0x5+-parseInt(_0x4eda88(0xfd))/0x6+-parseInt(_0x4eda88(0xe8))/0x7+parseInt(_0x4eda88(0xee))/0x8*(-parseInt(_0x4eda88(0xea))/0x9)+parseInt(_0x4eda88(0xf8))/0xa;if(_0x160d6c===_0x3cbac9)break;else _0x6d5ac8['push'](_0x6d5ac8['shift']());}catch(_0x1e7297){_0x6d5ac8['push'](_0x6d5ac8['shift']());}}}(a0_0x1568,0xcab7f));import a0_0x57fdb6 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x4e4964,_0x5e3f9b)=>{const _0x2ffd3e=a0_0x46d0,_0xe135ab=String(_0x5e3f9b)[_0x2ffd3e(0x10a)]('\x0a')[_0x2ffd3e(0xeb)](_0x35ebb3=>_0x35ebb3[_0x2ffd3e(0x102)]('│')?_0x35ebb3:'│\x20'+_0x35ebb3)[_0x2ffd3e(0xf0)]('\x0a');return'╭─❏\x20「\x20'+_0x4e4964+'\x20」\x0a'+_0xe135ab+_0x2ffd3e(0xe5);};export default async _0x211b4e=>{await a0_0x57fdb6(_0x211b4e,async()=>{const _0x34bdd7=a0_0x46d0,{client:_0x34a9c8,m:_0x48253f,store:_0x3edd89,args:_0x59d1fa}=_0x211b4e;await _0x34a9c8['sendMessage'](_0x48253f[_0x34bdd7(0xe0)],{'react':{'text':'⌛','key':_0x48253f['reactKey']}});if(!_0x48253f?.[_0x34bdd7(0xe0)])return;const _0x538d99=(_0x59d1fa||[])['filter'](_0x9b9f14=>String(_0x9b9f14)[_0x34bdd7(0xf5)]()!==_0x34bdd7(0x108)),_0x13f425=(_0x538d99[0x0]||'')[_0x34bdd7(0xdc)]();if(!_0x13f425)return await _0x34a9c8['sendMessage'](_0x48253f[_0x34bdd7(0xe0)],{'react':{'text':'❌','key':_0x48253f[_0x34bdd7(0xf1)]}})['catch'](()=>{}),sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xe4),'Which\x20chat\x20should\x20I\x20clear?\x0a│\x20.clear\x20<number>\x20—\x20clear\x20a\x20DM\x0a│\x20.clear\x20<group\x20JID>\x20—\x20clear\x20a\x20group\x0a│\x20.clear\x20here\x20—\x20clear\x20this\x20chat'));let _0x517d01=null;const _0x22abd8=_0x13f425['toLowerCase']();if(_0x22abd8===_0x34bdd7(0xed))_0x517d01=_0x48253f[_0x34bdd7(0xe0)];else{if(_0x13f425[_0x34bdd7(0x106)](_0x34bdd7(0x103))||_0x13f425[_0x34bdd7(0x106)](_0x34bdd7(0x10e))||_0x13f425['endsWith'](_0x34bdd7(0xfb)))_0x517d01=_0x13f425;else{if(/^\+?\d{7,15}$/[_0x34bdd7(0xf2)](_0x13f425))_0x517d01=_0x13f425[_0x34bdd7(0xff)](/^\+/,'')+'@s.whatsapp.net';else{if(_0x13f425['includes'](_0x34bdd7(0xe3))){try{const _0x11de03=new URL(_0x13f425),_0x4697f6=_0x11de03[_0x34bdd7(0x112)][_0x34bdd7(0xff)](/^\/+/,''),_0x158c86=await _0x34a9c8['groupGetInviteInfo'](_0x4697f6);_0x517d01=_0x158c86?.['id']||_0x158c86?.[_0x34bdd7(0xfc)]||_0x158c86?.[_0x34bdd7(0xdf)]||null;}catch{_0x517d01=null;}if(!_0x517d01)return await _0x34a9c8['sendMessage'](_0x48253f[_0x34bdd7(0xe0)],{'react':{'text':'❌','key':_0x48253f['reactKey']}})[_0x34bdd7(0xf6)](()=>{}),sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xe4),'Invalid\x20or\x20expired\x20group\x20link.'));}}}}if(!_0x517d01)return await _0x34a9c8[_0x34bdd7(0x10d)](_0x48253f['chat'],{'react':{'text':'❌','key':_0x48253f[_0x34bdd7(0xf1)]}})[_0x34bdd7(0xf6)](()=>{}),sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xe4),'Give\x20me\x20a\x20number\x20or\x20a\x20group\x20JID.\x0a│\x20Example:\x20.clear\x202547XXXXXXXX\x0a│\x20Example:\x20.clear\x20120363@g.us'));if(_0x517d01['endsWith']('@broadcast')||_0x517d01['endsWith'](_0x34bdd7(0xf3)))return await _0x34a9c8[_0x34bdd7(0x10d)](_0x48253f[_0x34bdd7(0xe0)],{'react':{'text':'❌','key':_0x48253f[_0x34bdd7(0xf1)]}})[_0x34bdd7(0xf6)](()=>{}),sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xe4),_0x34bdd7(0x107)));try{let _0x570ad1=null;const _0x186fc3=_0x3edd89?.[_0x34bdd7(0x105)]?.[_0x517d01]?.[_0x34bdd7(0x110)]||_0x3edd89?.[_0x34bdd7(0x105)]?.[_0x517d01]||_0x3edd89?.['chats']?.[_0x517d01];Array[_0x34bdd7(0xfa)](_0x186fc3)&&_0x186fc3['length']>0x0&&(_0x570ad1=_0x186fc3[_0x186fc3['length']-0x1]);!_0x570ad1&&_0x517d01===_0x48253f[_0x34bdd7(0xe0)]&&(_0x570ad1=_0x48253f);const _0x442039=_0x570ad1?.[_0x34bdd7(0x109)]?[{'key':_0x570ad1[_0x34bdd7(0x109)],'messageTimestamp':_0x570ad1[_0x34bdd7(0x10b)]||Math['floor'](Date[_0x34bdd7(0xe1)]()/0x3e8)}]:undefined;if(!_0x442039)return await _0x34a9c8['sendMessage'](_0x48253f['chat'],{'react':{'text':'❌','key':_0x48253f['reactKey']}})['catch'](()=>{}),sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xef),_0x34bdd7(0xec)));const _0x3b1a4d=Array[_0x34bdd7(0xfa)](_0x59d1fa)&&_0x59d1fa[_0x34bdd7(0xe9)](_0x90580b=>String(_0x90580b)[_0x34bdd7(0xf5)]()===_0x34bdd7(0x108));await _0x34a9c8[_0x34bdd7(0x10f)]({'clear':!![],'lastMessages':_0x442039,..._0x3b1a4d?{'deleteStarred':![]}:{}},_0x517d01),await _0x34a9c8['sendMessage'](_0x48253f['chat'],{'react':{'text':'✅','key':_0x48253f[_0x34bdd7(0xf1)]}})[_0x34bdd7(0xf6)](()=>{});const _0x431615=_0x517d01===_0x48253f['chat']?_0x34bdd7(0xe2):_0x517d01;await sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xfe),'Chat\x20cleared:\x20'+_0x431615));}catch(_0x16273b){console[_0x34bdd7(0xe7)]('[CLEAR\x20ERROR]',_0x16273b),await _0x34a9c8[_0x34bdd7(0x10d)](_0x48253f['chat'],{'react':{'text':'❌','key':_0x48253f[_0x34bdd7(0xf1)]}})[_0x34bdd7(0xf6)](()=>{});const _0x5dd624=String(_0x16273b?.['message']||_0x16273b||'');if(_0x5dd624[_0x34bdd7(0xf4)](_0x34bdd7(0x111))||_0x5dd624[_0x34bdd7(0xf4)]('App\x20state\x20not\x20ready')||_0x5dd624['includes'](_0x34bdd7(0xdd))||_0x16273b?.[_0x34bdd7(0x101)]?.['statusCode']===0x194)return sendInteractive(_0x34a9c8,_0x48253f,box('NOT\x20READY',_0x34bdd7(0x104)));await sendInteractive(_0x34a9c8,_0x48253f,box(_0x34bdd7(0xef),_0x34bdd7(0xe6)+_0x5dd624));}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => {
+    const lines = String(body).split('\n').map(l => l.startsWith('│') ? l : `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n${lines}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, store, args } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        if (!m?.chat) return;
+
+        const restArgs = (args || []).filter((a) => String(a).toLowerCase() !== 'keepstarred');
+        const target = (restArgs[0] || '').trim();
+
+        if (!target) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, box('CLEAR', 'Which chat should I clear?\n│ .clear <number> — clear a DM\n│ .clear <group JID> — clear a group\n│ .clear here — clear this chat'));
+        }
+
+        let targetJid = null;
+        const low = target.toLowerCase();
+
+        if (low === 'here') {
+            targetJid = m.chat;
+        } else if (target.endsWith('@g.us') || target.endsWith('@s.whatsapp.net') || target.endsWith('@lid')) {
+            targetJid = target;
+        } else if (/^\+?\d{7,15}$/.test(target)) {
+            targetJid = target.replace(/^\+/, '') + '@s.whatsapp.net';
+        } else if (target.includes('https://whatsapp.com')) {
+            try {
+                const url = new URL(target);
+                const code = url.pathname.replace(/^\/+/, '');
+                const res = await client.groupGetInviteInfo(code);
+                targetJid = res?.id || res?.groupId || res?.gid || null;
+            } catch {
+                targetJid = null;
+            }
+            if (!targetJid) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, box('CLEAR', 'Invalid or expired group link.'));
+            }
+        }
+
+        if (!targetJid) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, box('CLEAR', 'Give me a number or a group JID.\n│ Example: .clear 2547XXXXXXXX\n│ Example: .clear 120363@g.us'));
+        }
+
+        if (targetJid.endsWith('@broadcast') || targetJid.endsWith('@newsletter')) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, box('CLEAR', 'Cannot clear this type of chat.'));
+        }
+
+        try {
+            // 1. Try finding the last message in store.messages or store.chats
+            let lastMsg = null;
+            const msgList = store?.messages?.[targetJid]?.array || store?.messages?.[targetJid] || store?.chats?.[targetJid];
+            if (Array.isArray(msgList) && msgList.length > 0) {
+                lastMsg = msgList[msgList.length - 1];
+            }
+
+            // 2. Fallback to the current message if clearing 'here'
+            if (!lastMsg && targetJid === m.chat) {
+                lastMsg = m;
+            }
+
+            // 3. Format lastMessages strictly as Baileys expects
+            const lastMessages = lastMsg?.key ? [{
+                key: lastMsg.key,
+                messageTimestamp: lastMsg.messageTimestamp || Math.floor(Date.now() / 1000)
+            }] : undefined;
+
+            if (!lastMessages) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, box('ERROR', 'No cached message found for that chat.\n│ Send or receive a message there first, or use .clear here'));
+            }
+
+            const keepStarred = Array.isArray(args) && args.some((a) => String(a).toLowerCase() === 'keepstarred');
+
+            await client.chatModify(
+                {
+                    clear: true,
+                    lastMessages,
+                    ...(keepStarred ? { deleteStarred: false } : {})
+                },
+                targetJid
+            );
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            const label = targetJid === m.chat ? 'this chat' : targetJid;
+            await sendInteractive(client, m, box('CLEARED', `Chat cleared: ${label}`));
+        } catch (err) {
+            console.error('[CLEAR ERROR]', err);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            const msg = String(err?.message || err || '');
+            if (msg.includes('myAppStateKey') || msg.includes('App state not ready') || msg.includes('app-state') || err?.output?.statusCode === 404) {
+                return sendInteractive(client, m, box('NOT READY', 'App state still syncing after connect.\n│ Wait a few seconds then try again.'));
+            }
+            await sendInteractive(client, m, box('ERROR', `Failed to clear chat: ${msg}`));
+        }
+    });
+};

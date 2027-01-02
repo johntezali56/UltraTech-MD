@@ -1,1 +1,54 @@
-const a0_0x49d0a7=a0_0x4ba8;(function(_0x27a5e9,_0x4d01f9){const _0x246f25=a0_0x4ba8,_0x1a397f=_0x27a5e9();while(!![]){try{const _0x25d91c=-parseInt(_0x246f25(0xfb))/0x1*(parseInt(_0x246f25(0xf4))/0x2)+parseInt(_0x246f25(0xe4))/0x3+parseInt(_0x246f25(0xfe))/0x4+-parseInt(_0x246f25(0xff))/0x5+-parseInt(_0x246f25(0xf9))/0x6*(parseInt(_0x246f25(0xe0))/0x7)+parseInt(_0x246f25(0xf0))/0x8+parseInt(_0x246f25(0xe7))/0x9;if(_0x25d91c===_0x4d01f9)break;else _0x1a397f['push'](_0x1a397f['shift']());}catch(_0xdfb231){_0x1a397f['push'](_0x1a397f['shift']());}}}(a0_0xbd46,0xc0ea1));import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x49d0a7(0xee),'aliases':[a0_0x49d0a7(0xea),a0_0x49d0a7(0xe2),a0_0x49d0a7(0xf7)],'description':a0_0x49d0a7(0xec),'run':async _0x437ebf=>{const _0x462a1b=a0_0x49d0a7,{client:_0x22c198,m:_0xb57692,text:_0x39e416}=_0x437ebf;await _0x22c198[_0x462a1b(0xe1)](_0xb57692['chat'],{'react':{'text':'⌛','key':_0xb57692[_0x462a1b(0xf3)]}});let _0x21652e=(_0x39e416||'')[_0x462a1b(0xf1)]();!_0x21652e&&_0xb57692[_0x462a1b(0xf6)]&&(_0x21652e=(_0xb57692['quoted']['text']||_0xb57692[_0x462a1b(0xf6)][_0x462a1b(0xe9)]||_0xb57692['quoted']['message']?.['conversation']||_0xb57692[_0x462a1b(0xf6)]['message']?.[_0x462a1b(0xf2)]?.['text']||'')[_0x462a1b(0xf1)]());if(!_0x21652e)return await _0x22c198[_0x462a1b(0xe1)](_0xb57692['chat'],{'react':{'text':'❌','key':_0xb57692['reactKey']}}),sendInteractive(_0x22c198,_0xb57692,_0x462a1b(0xfa));const _0x32c6e3=Buffer[_0x462a1b(0xf8)](_0x21652e,'utf8')['toString']('base64');await _0x22c198[_0x462a1b(0xe1)](_0xb57692[_0x462a1b(0x100)],{'react':{'text':'✅','key':_0xb57692['reactKey']}});const _0x5c2996='╭─❏\x20「\x20Bᴀsᴇ64\x20Eɴᴄᴏᴅᴇ」\x0a│\x20📥\x20Input:\x0a│\x20'+_0x21652e[_0x462a1b(0xeb)](0x0,0x50)+(_0x21652e[_0x462a1b(0xfd)]>0x50?_0x462a1b(0xe6):'')+'\x0a│\x20\x0a│\x20📤\x20Encoded:\x0a│\x20\x0a'+_0x32c6e3+_0x462a1b(0xed);try{const _0x33dc6f=await generateWAMessageFromContent(_0xb57692[_0x462a1b(0x100)],proto[_0x462a1b(0xe8)]['fromObject']({'interactiveMessage':{'body':{'text':_0x5c2996},'footer':{'text':_0x462a1b(0xef)},'nativeFlowMessage':{'buttons':[{'name':'cta_copy','buttonParamsJson':JSON[_0x462a1b(0xfc)]({'display_text':_0x462a1b(0xe5),'copy_code':_0x32c6e3})}],'messageParamsJson':''}}}),{'userJid':_0x22c198['user']['id']});await _0x22c198[_0x462a1b(0xe1)](_0xb57692[_0x462a1b(0x100)],{'react':{'text':'✅','key':_0xb57692['reactKey']}}),await _0x22c198[_0x462a1b(0xf5)](_0xb57692['chat'],_0x33dc6f[_0x462a1b(0xe3)],{'messageId':_0x33dc6f['key']['id']});}catch{await sendInteractive(_0x22c198,_0xb57692,_0x5c2996);}}};function a0_0x4ba8(_0xba61d4,_0x3b5d75){_0xba61d4=_0xba61d4-0xe0;const _0xbd46f7=a0_0xbd46();let _0x4ba8cb=_0xbd46f7[_0xba61d4];return _0x4ba8cb;}function a0_0xbd46(){const _0x330fc0=['240LdMnlU','╭─❏\x20「\x20Bᴀsᴇ64\x20Eɴᴄᴏᴅᴇ」\x0a│\x20You\x20gave\x20me\x20nothing.\x20Brilliant.\x0a│\x20Usage:\x20.base64\x20Hello\x20World\x0a│\x20\x20\x20\x20\x20\x20\x20\x20.tobase64\x20[reply\x20to\x20text]\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','21oMoEZk','stringify','length','2240624zBMzij','7400555eacjrK','chat','147665oBnppt','sendMessage','b64encode','message','3304230vMuNEE','📋\x20Copy\x20Encoded','...','6554790tFtKyk','Message','body','tobase64','slice','Encodes\x20text\x20to\x20Base64.\x20Reply\x20to\x20text\x20or\x20provide\x20it\x20after\x20the\x20command.','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','base64','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','7746864AtlhJM','trim','extendedTextMessage','reactKey','23252TxHdzw','relayMessage','quoted','encode64','from'];a0_0xbd46=function(){return _0x330fc0;};return a0_0xbd46();}
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'base64',
+    aliases: ['tobase64', 'b64encode', 'encode64'],
+    description: 'Encodes text to Base64. Reply to text or provide it after the command.',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let input = (text || '').trim();
+        if (!input && m.quoted) {
+            input = (
+                m.quoted.text || m.quoted.body ||
+                m.quoted.message?.conversation ||
+                m.quoted.message?.extendedTextMessage?.text || ''
+            ).trim();
+        }
+
+        if (!input) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Bᴀsᴇ64 Eɴᴄᴏᴅᴇ」
+│ You gave me nothing. Brilliant.\n│ Usage: .base64 Hello World\n│        .tobase64 [reply to text]\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const encoded = Buffer.from(input, 'utf8').toString('base64');
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        const resultText = `╭─❏ 「 Bᴀsᴇ64 Eɴᴄᴏᴅᴇ」
+│ 📥 Input:\n│ ${input.slice(0, 80)}${input.length > 80 ? '...' : ''}\n│ \n│ 📤 Encoded:\n│ \n${encoded}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            const msg = await generateWAMessageFromContent(m.chat, proto.Message.fromObject({
+                interactiveMessage: {
+                    body: { text: resultText },
+                    footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                    nativeFlowMessage: {
+                        buttons: [{
+                            name: 'cta_copy',
+                            buttonParamsJson: JSON.stringify({ display_text: '📋 Copy Encoded', copy_code: encoded })
+                        }],
+                        messageParamsJson: ''
+                    }
+                }
+            }), { userJid: client.user.id });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+        } catch {
+            await sendInteractive(client, m, resultText);
+        }
+    }
+};

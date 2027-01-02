@@ -1,1 +1,225 @@
-function a0_0x33dc(_0x2402c2,_0x4d81c9){_0x2402c2=_0x2402c2-0x105;const _0x43b036=a0_0x43b0();let _0x33dc4d=_0x43b036[_0x2402c2];return _0x33dc4d;}const a0_0x3c1e81=a0_0x33dc;(function(_0x450eae,_0x414425){const _0x2acbd9=a0_0x33dc,_0x29e095=_0x450eae();while(!![]){try{const _0xcd2a02=parseInt(_0x2acbd9(0x134))/0x1+parseInt(_0x2acbd9(0x150))/0x2*(parseInt(_0x2acbd9(0x149))/0x3)+parseInt(_0x2acbd9(0x13e))/0x4+parseInt(_0x2acbd9(0x126))/0x5*(-parseInt(_0x2acbd9(0x12d))/0x6)+parseInt(_0x2acbd9(0x139))/0x7+parseInt(_0x2acbd9(0x145))/0x8+parseInt(_0x2acbd9(0x165))/0x9*(-parseInt(_0x2acbd9(0x166))/0xa);if(_0xcd2a02===_0x414425)break;else _0x29e095['push'](_0x29e095['shift']());}catch(_0x48fd6b){_0x29e095['push'](_0x29e095['shift']());}}}(a0_0x43b0,0x87b01));function a0_0x43b0(){const _0x2e53f7=['endsWith','📅\x207\x20Days','filter','ginfo','admin','16392ZpyEnK','🚫\x20Off','❌\x20Use\x20this\x20inside\x20a\x20group.','lidPhoneCache','en-GB','toLocaleDateString','trim','937356sYPnQX','ephemeralDuration','Unknown','gcinfo','gcvanish','5316633SQoixG','❌\x20Owner\x20only\x20command.','...','groupMetadata','aiGroupAddBot','1446948OXkcGe','slice','groupInviteCode','header','gcmeta','\x20\x20📅\x207d\x20\x20—\x207\x20days','ERROR','180360HQTAHH','DISAPPEARING\x20MESSAGES','addButton','🔗\x20*JID:*\x20','21NEazWx','setFooter','sendMessage','\x20\x20⏰\x2024h\x20—\x2024\x20hours','GROUP\x20INFO','\x20\x20🗓️\x2090d\x20—\x2090\x20days','groupcreate','304578fBOCxa','description','participants','creategroup','None','USAGE','📋\x20.ngc\x20<group\x20name>','creation','📌\x20Tag\x20members\x20to\x20add\x20them','ephemeral','Set\x20disappearing\x20messages.\x20No\x20args\x20=\x20show\x20picker.','title','」\x0a├','⏳\x20Pick\x20a\x20timer\x20for\x20this\x20group:','\x20\x20.ngc\x20UltraTech\x20Squad\x20@user','Set\x20Timer','90\x20days','creategc','📅\x20*Created:*\x20','dsp','\x20\x20.newgc\x20My\x20Group','16339635jYEAni','10HIVDzb','message','timer','24\x20hours','get','7\x20days','\x0a│\x0a','desc','Off','user','Add\x20the\x20WhatsApp\x20AI\x20bot\x20to\x20this\x20group','╭─❏\x20「\x20','GROUP\x20CREATED','🛡️\x20*Admins:*\x20','resolvePhoneFromLidAsync','send','disap','catch','https://chat.whatsapp.com/','chat','vanish','reactKey','ios','addaibot','⏰\x2024\x20Hours','disappearing\x2024h','gcaibot','groupinfo','🔑\x20*Link:*\x20','addwhatsappbot','✅\x20*Name:*\x20','length','⏳\x20*Disappearing:*\x20','groupmeta','addwabot','isGroup','groupToggleEphemeral','1420PcPLKx','split'];a0_0x43b0=function(){return _0x2e53f7;};return a0_0x43b0();}import a0_0x4e861c from'../../utilities/botUtil/groupAdminAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{ButtonV2}from'@whiskeysockets/baileys';const H=_0x4752db=>a0_0x3c1e81(0x10c)+_0x4752db+a0_0x3c1e81(0x15c),F='╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',box=(_0x4570e7,_0x54b262)=>H(_0x4570e7)+'\x0a'+_0x54b262['map'](_0x13e78b=>'│\x20'+_0x13e78b)['join']('\x0a')+a0_0x3c1e81(0x107)+F;async function sendSelectButtons(_0x568c8a,_0x36bffb,_0x471220,_0x426804,_0x8c60c0,_0x5d0b7e){const _0x461b50=a0_0x3c1e81,_0x35a964=await getDeviceMode();if(_0x35a964===_0x461b50(0x117))return _0x568c8a[_0x461b50(0x14b)](_0x36bffb[_0x461b50(0x114)],{'text':_0x426804});try{const _0x249dc0=new ButtonV2(_0x568c8a);_0x249dc0['setBody'](_0x426804)[_0x461b50(0x14a)]('>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');for(const _0x4b126c of _0x5d0b7e[_0x461b50(0x13f)](0x0,0x3)){_0x249dc0[_0x461b50(0x147)](_0x4b126c[_0x461b50(0x141)]||_0x4b126c[_0x461b50(0x15b)],_0x4b126c['id']);}await _0x249dc0[_0x461b50(0x110)](_0x36bffb[_0x461b50(0x114)],{'userJid':_0x568c8a[_0x461b50(0x10a)]?.['id']||''});}catch{await _0x568c8a[_0x461b50(0x14b)](_0x36bffb[_0x461b50(0x114)],{'text':_0x426804});}}export default[{'name':'newgroup','aliases':['newgc',a0_0x3c1e81(0x14f),a0_0x3c1e81(0x161),a0_0x3c1e81(0x153),'ngc'],'description':'Create\x20a\x20new\x20WhatsApp\x20group','run':async _0x29f0d8=>{const _0x14c4da=a0_0x3c1e81,{client:_0x4404f8,m:_0x3ec096,text:_0x4ea21e,isOwner:_0x4dfe95,isSudo:_0x283711}=_0x29f0d8;if(!_0x4dfe95&&!_0x283711)return _0x4404f8['sendMessage'](_0x3ec096[_0x14c4da(0x114)],{'text':box('ERROR',[_0x14c4da(0x13a)])});const _0x4b5b08=_0x4ea21e?.[_0x14c4da(0x133)]();if(!_0x4b5b08)return _0x4404f8['sendMessage'](_0x3ec096['chat'],{'text':box(_0x14c4da(0x155),[_0x14c4da(0x156),_0x14c4da(0x158),'',_0x14c4da(0x15e),_0x14c4da(0x164)])});await _0x4404f8[_0x14c4da(0x14b)](_0x3ec096[_0x14c4da(0x114)],{'react':{'text':'⌛','key':_0x3ec096[_0x14c4da(0x116)]}});try{const _0x89f3ab=_0x3ec096['mentionedJid']?.['filter'](_0x1bbe47=>_0x1bbe47!==_0x4404f8[_0x14c4da(0x10a)]?.['id'])||[],_0x38cd45=await _0x4404f8['groupCreate'](_0x4b5b08,_0x89f3ab),_0x4fbce6=_0x38cd45?.['id']||_0x38cd45?.['gid']||'';let _0x38251f='';if(_0x4fbce6)try{const _0x3bcc9a=await _0x4404f8[_0x14c4da(0x140)](_0x4fbce6);if(_0x3bcc9a)_0x38251f=_0x14c4da(0x113)+_0x3bcc9a;}catch{}await _0x4404f8[_0x14c4da(0x14b)](_0x3ec096[_0x14c4da(0x114)],{'react':{'text':'✅','key':_0x3ec096['reactKey']}}),await _0x4404f8[_0x14c4da(0x14b)](_0x3ec096['chat'],{'text':box(_0x14c4da(0x10d),[_0x14c4da(0x11f)+_0x4b5b08,'👥\x20*Members\x20added:*\x20'+_0x89f3ab['length'],_0x14c4da(0x148)+_0x4fbce6,..._0x38251f?[_0x14c4da(0x11d)+_0x38251f]:[]])});}catch(_0x4737e2){await _0x4404f8[_0x14c4da(0x14b)](_0x3ec096[_0x14c4da(0x114)],{'react':{'text':'❌','key':_0x3ec096['reactKey']}})[_0x14c4da(0x112)](()=>{}),await _0x4404f8['sendMessage'](_0x3ec096['chat'],{'text':box(_0x14c4da(0x144),['❌\x20'+_0x4737e2[_0x14c4da(0x167)]])});}}},{'name':a0_0x3c1e81(0x12b),'aliases':[a0_0x3c1e81(0x11c),a0_0x3c1e81(0x137),a0_0x3c1e81(0x122),'gmetadata',a0_0x3c1e81(0x142)],'description':'Show\x20group\x20info\x20and\x20metadata','run':async _0x1c2a86=>{await a0_0x4e861c(_0x1c2a86,async()=>{const _0x515e28=a0_0x33dc,{client:_0x228189,m:_0x4e4095}=_0x1c2a86;if(!_0x4e4095['isGroup'])return _0x228189[_0x515e28(0x14b)](_0x4e4095[_0x515e28(0x114)],{'text':box(_0x515e28(0x144),[_0x515e28(0x12f)])});await _0x228189[_0x515e28(0x14b)](_0x4e4095[_0x515e28(0x114)],{'react':{'text':'⌛','key':_0x4e4095[_0x515e28(0x116)]}});try{const _0x3e69f6=await _0x228189[_0x515e28(0x13c)](_0x4e4095[_0x515e28(0x114)]),_0x3e1bd2=_0x3e69f6?.['subject']||_0x515e28(0x136),_0x2f840d=_0x3e69f6?.[_0x515e28(0x108)]||_0x3e69f6?.[_0x515e28(0x151)]||_0x515e28(0x154),_0x528be=_0x3e69f6?.['owner']||'';let _0x1fe85c=_0x515e28(0x136);if(_0x528be){if(_0x528be[_0x515e28(0x128)]('@lid')){const _0x20ea35=_0x528be['split']('@')[0x0][_0x515e28(0x127)](':')[0x0],_0x28568f=globalThis[_0x515e28(0x130)]?.[_0x515e28(0x105)](_0x20ea35);if(_0x28568f)_0x1fe85c='+'+_0x28568f;else{const _0x364591=globalThis['resolvePhoneFromLidAsync']?await globalThis[_0x515e28(0x10f)](_0x528be)['catch'](()=>null):null;_0x1fe85c=_0x364591?'+'+_0x364591:'+'+_0x20ea35;}}else _0x1fe85c='+'+_0x528be['split']('@')[0x0];}const _0x103950=_0x3e69f6?.[_0x515e28(0x157)]?new Date(_0x3e69f6['creation']*0x3e8)[_0x515e28(0x132)](_0x515e28(0x131)):'Unknown',_0x5e1c98=_0x3e69f6?.[_0x515e28(0x152)]?.[_0x515e28(0x120)]??0x0,_0x112329=(_0x3e69f6?.[_0x515e28(0x152)]||[])[_0x515e28(0x12a)](_0x57584e=>_0x57584e[_0x515e28(0x12c)])[_0x515e28(0x120)],_0x530064=_0x3e69f6?.[_0x515e28(0x135)],_0x25dad4=_0x530064?_0x530064===0x15180?_0x515e28(0x169):_0x530064===0x93a80?_0x515e28(0x106):_0x530064===0x76a700?_0x515e28(0x160):_0x530064+'s':_0x515e28(0x109);await _0x228189['sendMessage'](_0x4e4095[_0x515e28(0x114)],{'react':{'text':'📋','key':_0x4e4095[_0x515e28(0x116)]}}),await _0x228189[_0x515e28(0x14b)](_0x4e4095[_0x515e28(0x114)],{'text':box(_0x515e28(0x14d),['📛\x20*Name:*\x20'+_0x3e1bd2,'👑\x20*Owner:*\x20'+_0x1fe85c,_0x515e28(0x162)+_0x103950,'👥\x20*Members:*\x20'+_0x5e1c98,_0x515e28(0x10e)+_0x112329,_0x515e28(0x121)+_0x25dad4,'📝\x20*Desc:*\x20'+_0x2f840d[_0x515e28(0x13f)](0x0,0x50)+(_0x2f840d[_0x515e28(0x120)]>0x50?_0x515e28(0x13b):'')])});}catch(_0x3a731d){await _0x228189[_0x515e28(0x14b)](_0x4e4095[_0x515e28(0x114)],{'react':{'text':'❌','key':_0x4e4095['reactKey']}})[_0x515e28(0x112)](()=>{}),await _0x228189[_0x515e28(0x14b)](_0x4e4095[_0x515e28(0x114)],{'text':box(_0x515e28(0x144),['❌\x20'+_0x3a731d['message']])});}});}},{'name':'wabot','aliases':[a0_0x3c1e81(0x118),a0_0x3c1e81(0x123),a0_0x3c1e81(0x11b),a0_0x3c1e81(0x11e)],'description':a0_0x3c1e81(0x10b),'run':async _0x4a26e5=>{const _0xd4e898=a0_0x3c1e81,{client:_0x34e39e,m:_0x38d3eb,isOwner:_0xf738c6,isSudo:_0x3f8b90}=_0x4a26e5;if(!_0xf738c6&&!_0x3f8b90)return _0x34e39e[_0xd4e898(0x14b)](_0x38d3eb[_0xd4e898(0x114)],{'text':box(_0xd4e898(0x144),[_0xd4e898(0x13a)])});if(!_0x38d3eb[_0xd4e898(0x124)])return _0x34e39e[_0xd4e898(0x14b)](_0x38d3eb['chat'],{'text':box('ERROR',[_0xd4e898(0x12f)])});await _0x34e39e['sendMessage'](_0x38d3eb[_0xd4e898(0x114)],{'react':{'text':'⌛','key':_0x38d3eb['reactKey']}});try{await _0x34e39e[_0xd4e898(0x13d)](_0x38d3eb[_0xd4e898(0x114)]),await _0x34e39e[_0xd4e898(0x14b)](_0x38d3eb[_0xd4e898(0x114)],{'react':{'text':'✅','key':_0x38d3eb[_0xd4e898(0x116)]}}),await _0x34e39e['sendMessage'](_0x38d3eb['chat'],{'text':box('AI\x20BOT\x20ADDED',['✅\x20WhatsApp\x20AI\x20bot\x20has\x20been\x20added\x20to\x20this\x20group!'])});}catch(_0x2f6bc1){await _0x34e39e[_0xd4e898(0x14b)](_0x38d3eb['chat'],{'react':{'text':'❌','key':_0x38d3eb[_0xd4e898(0x116)]}})[_0xd4e898(0x112)](()=>{}),await _0x34e39e[_0xd4e898(0x14b)](_0x38d3eb[_0xd4e898(0x114)],{'text':box(_0xd4e898(0x144),['❌\x20'+_0x2f6bc1[_0xd4e898(0x167)]])});}}},{'name':'disappearing','aliases':['disappear',a0_0x3c1e81(0x111),a0_0x3c1e81(0x163),'gvanish',a0_0x3c1e81(0x168),a0_0x3c1e81(0x159),a0_0x3c1e81(0x115),a0_0x3c1e81(0x138)],'description':a0_0x3c1e81(0x15a),'run':async _0x3604f3=>{await a0_0x4e861c(_0x3604f3,async()=>{const _0x2e39ab=a0_0x33dc,{client:_0x37e28c,m:_0x5f3a22,args:_0x5284d4,prefix:_0x7489d8}=_0x3604f3;if(!_0x5f3a22[_0x2e39ab(0x124)])return _0x37e28c[_0x2e39ab(0x14b)](_0x5f3a22[_0x2e39ab(0x114)],{'text':box(_0x2e39ab(0x144),['❌\x20Use\x20this\x20inside\x20a\x20group.'])});const _0xa96d9b={'off':0x0,'0':0x0,'no':0x0,'none':0x0,'disable':0x0,'24h':0x15180,'24':0x15180,'1d':0x15180,'day':0x15180,'7d':0x93a80,'7':0x93a80,'week':0x93a80,'1w':0x93a80,'90d':0x76a700,'90':0x76a700,'3m':0x76a700,'month':0x76a700},_0x345a9c=(_0x5284d4?.[0x0]||'')['toLowerCase']();if(!_0x345a9c||!(_0x345a9c in _0xa96d9b)){const _0xc2a898=_0x7489d8||'.',_0x4d5e28=box(_0x2e39ab(0x146),[_0x2e39ab(0x15d),'','\x20\x20🚫\x20off\x20\x20—\x20Disable',_0x2e39ab(0x14c),_0x2e39ab(0x143),_0x2e39ab(0x14e)]);return sendSelectButtons(_0x37e28c,_0x5f3a22,null,_0x4d5e28,_0x2e39ab(0x15f),[{'header':_0x2e39ab(0x12e),'title':'Disable\x20disappearing\x20messages','id':_0xc2a898+'disappearing\x20off'},{'header':_0x2e39ab(0x119),'title':'Messages\x20vanish\x20after\x2024h','id':_0xc2a898+_0x2e39ab(0x11a)},{'header':_0x2e39ab(0x129),'title':'Messages\x20vanish\x20after\x207\x20days','id':_0xc2a898+'disappearing\x207d'}]);}const _0x3c7b22=_0xa96d9b[_0x345a9c],_0x574bf2=_0x3c7b22===0x0?_0x2e39ab(0x109):_0x3c7b22===0x15180?_0x2e39ab(0x169):_0x3c7b22===0x93a80?'7\x20days':'90\x20days';await _0x37e28c[_0x2e39ab(0x14b)](_0x5f3a22['chat'],{'react':{'text':'⌛','key':_0x5f3a22['reactKey']}});try{await _0x37e28c[_0x2e39ab(0x125)](_0x5f3a22['chat'],_0x3c7b22),await _0x37e28c[_0x2e39ab(0x14b)](_0x5f3a22['chat'],{'react':{'text':'✅','key':_0x5f3a22[_0x2e39ab(0x116)]}}),await _0x37e28c[_0x2e39ab(0x14b)](_0x5f3a22[_0x2e39ab(0x114)],{'text':box(_0x2e39ab(0x146),['⏳\x20*Set\x20to:*\x20'+_0x574bf2])});}catch(_0x44747a){await _0x37e28c[_0x2e39ab(0x14b)](_0x5f3a22['chat'],{'react':{'text':'❌','key':_0x5f3a22[_0x2e39ab(0x116)]}})['catch'](()=>{}),await _0x37e28c[_0x2e39ab(0x14b)](_0x5f3a22['chat'],{'text':box(_0x2e39ab(0x144),['❌\x20'+_0x44747a['message']])});}});}}];
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+const H = (title) => `╭─❏ 「 ${title}」\n├`;
+const F = `╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+const box = (title, lines) => `${H(title)}\n${lines.map(l => `│ ${l}`).join('\n')}\n│\n${F}`;
+
+async function sendSelectButtons(client, m, fq, bodyText, title, rows) {
+    const _dev = await getDeviceMode();
+    if (_dev === 'ios') {
+        return client.sendMessage(m.chat, { text: bodyText });
+    }
+    try {
+        const btnV2 = new ButtonV2(client);
+        btnV2.setBody(bodyText).setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');
+        for (const row of rows.slice(0, 3)) {
+            btnV2.addButton(row.header || row.title, row.id);
+        }
+        await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+    } catch {
+        await client.sendMessage(m.chat, { text: bodyText });
+    }
+}
+
+export default [
+
+    {
+        name: 'newgroup',
+        aliases: ['newgc', 'groupcreate', 'creategc', 'creategroup', 'ngc'],
+        description: 'Create a new WhatsApp group',
+        run: async (context) => {
+            const { client, m, text, isOwner, isSudo } = context;
+            if (!isOwner && !isSudo) {
+                return client.sendMessage(m.chat, { text: box('ERROR', ['❌ Owner only command.']) });
+            }
+            const name = text?.trim();
+            if (!name) {
+                return client.sendMessage(m.chat, {
+                    text: box('USAGE', [
+                        '📋 .ngc <group name>',
+                        '📌 Tag members to add them',
+                        '',
+                        '  .ngc UltraTech Squad @user',
+                        '  .newgc My Group',
+                    ])
+                });
+            }
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            try {
+                const mentioned = m.mentionedJid?.filter(j => j !== client.user?.id) || [];
+                const group = await client.groupCreate(name, mentioned);
+                const gid = group?.id || group?.gid || '';
+                let inviteLink = '';
+                if (gid) {
+                    try {
+                        const code = await client.groupInviteCode(gid);
+                        if (code) inviteLink = `https://chat.whatsapp.com/${code}`;
+                    } catch {}
+                }
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await client.sendMessage(m.chat, {
+                    text: box('GROUP CREATED', [
+                        `✅ *Name:* ${name}`,
+                        `👥 *Members added:* ${mentioned.length}`,
+                        `🔗 *JID:* ${gid}`,
+                        ...(inviteLink ? [`🔑 *Link:* ${inviteLink}`] : []),
+                    ])
+                });
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                await client.sendMessage(m.chat, { text: box('ERROR', [`❌ ${e.message}`]) });
+            }
+        }
+    },
+
+    {
+        name: 'ginfo',
+        aliases: ['groupinfo', 'gcinfo', 'groupmeta', 'gmetadata', 'gcmeta'],
+        description: 'Show group info and metadata',
+        run: async (context) => {
+            await groupAdminGuard(context, async () => {
+                const { client, m } = context;
+                if (!m.isGroup) {
+                    return client.sendMessage(m.chat, { text: box('ERROR', ['❌ Use this inside a group.']) });
+                }
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                try {
+                    const meta = await client.groupMetadata(m.chat);
+                    const name    = meta?.subject || 'Unknown';
+                    const desc    = meta?.desc || meta?.description || 'None';
+                    const rawOwner = meta?.owner || '';
+                    let ownerDisplay = 'Unknown';
+                    if (rawOwner) {
+                        if (rawOwner.endsWith('@lid')) {
+                            const lidNum = rawOwner.split('@')[0].split(':')[0];
+                            const cached = globalThis.lidPhoneCache?.get(lidNum);
+                            if (cached) {
+                                ownerDisplay = `+${cached}`;
+                            } else {
+                                const resolved = globalThis.resolvePhoneFromLidAsync
+                                    ? await globalThis.resolvePhoneFromLidAsync(rawOwner).catch(() => null)
+                                    : null;
+                                ownerDisplay = resolved ? `+${resolved}` : `+${lidNum}`;
+                            }
+                        } else {
+                            ownerDisplay = `+${rawOwner.split('@')[0]}`;
+                        }
+                    }
+                    const created = meta?.creation
+                        ? new Date(meta.creation * 1000).toLocaleDateString('en-GB')
+                        : 'Unknown';
+                    const members = meta?.participants?.length ?? 0;
+                    const admins  = (meta?.participants || []).filter(p => p.admin).length;
+                    const ephDur  = meta?.ephemeralDuration;
+                    const eph     = ephDur
+                        ? (ephDur === 86400 ? '24 hours' : ephDur === 604800 ? '7 days' : ephDur === 7776000 ? '90 days' : `${ephDur}s`)
+                        : 'Off';
+                    await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+                    await client.sendMessage(m.chat, {
+                        text: box('GROUP INFO', [
+                            `📛 *Name:* ${name}`,
+                            `👑 *Owner:* ${ownerDisplay}`,
+                            `📅 *Created:* ${created}`,
+                            `👥 *Members:* ${members}`,
+                            `🛡️ *Admins:* ${admins}`,
+                            `⏳ *Disappearing:* ${eph}`,
+                            `📝 *Desc:* ${desc.slice(0, 80)}${desc.length > 80 ? '...' : ''}`,
+                        ])
+                    });
+                } catch (e) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    await client.sendMessage(m.chat, { text: box('ERROR', [`❌ ${e.message}`]) });
+                }
+            });
+        }
+    },
+
+    {
+        name: 'wabot',
+        aliases: ['addaibot', 'addwabot', 'gcaibot', 'addwhatsappbot'],
+        description: 'Add the WhatsApp AI bot to this group',
+        run: async (context) => {
+            const { client, m, isOwner, isSudo } = context;
+            if (!isOwner && !isSudo) {
+                return client.sendMessage(m.chat, { text: box('ERROR', ['❌ Owner only command.']) });
+            }
+            if (!m.isGroup) {
+                return client.sendMessage(m.chat, { text: box('ERROR', ['❌ Use this inside a group.']) });
+            }
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            try {
+                await client.aiGroupAddBot(m.chat);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await client.sendMessage(m.chat, {
+                    text: box('AI BOT ADDED', ['✅ WhatsApp AI bot has been added to this group!'])
+                });
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                await client.sendMessage(m.chat, { text: box('ERROR', [`❌ ${e.message}`]) });
+            }
+        }
+    },
+
+    {
+        name: 'disappearing',
+        aliases: ['disappear', 'disap', 'dsp', 'gvanish', 'timer', 'ephemeral', 'vanish', 'gcvanish'],
+        description: 'Set disappearing messages. No args = show picker.',
+        run: async (context) => {
+            await groupAdminGuard(context, async () => {
+                const { client, m, args, prefix } = context;
+                if (!m.isGroup) {
+                    return client.sendMessage(m.chat, { text: box('ERROR', ['❌ Use this inside a group.']) });
+                }
+
+                const MAP = {
+                    'off': 0, '0': 0, 'no': 0, 'none': 0, 'disable': 0,
+                    '24h': 86400, '24': 86400, '1d': 86400, 'day': 86400,
+                    '7d': 604800, '7': 604800, 'week': 604800, '1w': 604800,
+                    '90d': 7776000, '90': 7776000, '3m': 7776000, 'month': 7776000 };
+
+                const arg = (args?.[0] || '').toLowerCase();
+
+                if (!arg || !(arg in MAP)) {
+                    const p = prefix || '.';
+                    const bodyText = box('DISAPPEARING MESSAGES', [
+                        '⏳ Pick a timer for this group:',
+                        '',
+                        `  🚫 off  — Disable`,
+                        `  ⏰ 24h — 24 hours`,
+                        `  📅 7d  — 7 days`,
+                        `  🗓️ 90d — 90 days`,
+                    ]);
+                    return sendSelectButtons(
+                        client, m, null,
+                        bodyText,
+                        'Set Timer',
+                        [
+                            { header: '🚫 Off',      title: 'Disable disappearing messages', id: `${p}disappearing off` },
+                            { header: '⏰ 24 Hours', title: 'Messages vanish after 24h',      id: `${p}disappearing 24h` },
+                            { header: '📅 7 Days',   title: 'Messages vanish after 7 days',   id: `${p}disappearing 7d`  },
+                        ]
+                    );
+                }
+
+                const seconds = MAP[arg];
+                const label   = seconds === 0 ? 'Off' : seconds === 86400 ? '24 hours' : seconds === 604800 ? '7 days' : '90 days';
+
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                try {
+                    await client.groupToggleEphemeral(m.chat, seconds);
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    await client.sendMessage(m.chat, {
+                        text: box('DISAPPEARING MESSAGES', [`⏳ *Set to:* ${label}`])
+                    });
+                } catch (e) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    await client.sendMessage(m.chat, { text: box('ERROR', [`❌ ${e.message}`]) });
+                }
+            });
+        }
+    },
+
+];

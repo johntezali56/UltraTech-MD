@@ -1,1 +1,48 @@
-const a0_0x436330=a0_0x66f5;(function(_0x1f912d,_0x2e0245){const _0x4874ed=a0_0x66f5,_0xec450=_0x1f912d();while(!![]){try{const _0x51c0b1=-parseInt(_0x4874ed(0x15d))/0x1*(parseInt(_0x4874ed(0x153))/0x2)+parseInt(_0x4874ed(0x16c))/0x3+parseInt(_0x4874ed(0x176))/0x4*(parseInt(_0x4874ed(0x162))/0x5)+parseInt(_0x4874ed(0x171))/0x6+-parseInt(_0x4874ed(0x152))/0x7*(-parseInt(_0x4874ed(0x166))/0x8)+-parseInt(_0x4874ed(0x16a))/0x9*(-parseInt(_0x4874ed(0x158))/0xa)+-parseInt(_0x4874ed(0x172))/0xb;if(_0x51c0b1===_0x2e0245)break;else _0xec450['push'](_0xec450['shift']());}catch(_0x20bc50){_0xec450['push'](_0xec450['shift']());}}}(a0_0x1382,0xa612b));import{getAnime}from'../../libraries/ultratechApi.js';function a0_0x66f5(_0x290d23,_0x217494){_0x290d23=_0x290d23-0x151;const _0x138245=a0_0x1382();let _0x66f576=_0x138245[_0x290d23];return _0x66f576;}const ROASTS=[a0_0x436330(0x163),a0_0x436330(0x15f),'I\x27ve\x20seen\x20better\x20decisions\x20made\x20by\x20a\x20coin\x20flip.',a0_0x436330(0x167),a0_0x436330(0x16e),a0_0x436330(0x154),'You\x27re\x20the\x20human\x20equivalent\x20of\x20a\x20loading\x20screen\x20that\x20never\x20ends.',a0_0x436330(0x177),a0_0x436330(0x15b),'Your\x20common\x20sense\x20must\x20be\x20on\x20airplane\x20mode\x20—\x20permanently.','You\x20could\x20get\x20lost\x20in\x20a\x20one-room\x20apartment.',a0_0x436330(0x165),a0_0x436330(0x155),a0_0x436330(0x156),a0_0x436330(0x17c),a0_0x436330(0x15c),a0_0x436330(0x161),a0_0x436330(0x17b),a0_0x436330(0x179),a0_0x436330(0x169)];export default{'name':'roast','aliases':[a0_0x436330(0x15a),a0_0x436330(0x160),a0_0x436330(0x17d),a0_0x436330(0x15e)],'description':a0_0x436330(0x16d),'run':async _0x5441f1=>{const _0x519f4b=a0_0x436330,{client:_0x103518,m:_0x18711e,prefix:_0x71181c}=_0x5441f1;await _0x103518[_0x519f4b(0x151)](_0x18711e[_0x519f4b(0x164)],{'react':{'text':'⌛','key':_0x18711e['reactKey']}});const _0x5e9330=_0x18711e[_0x519f4b(0x173)]?.[_0x519f4b(0x175)]?_0x18711e['mentionedJid'][0x0]:_0x18711e[_0x519f4b(0x16f)]?.['sender']?_0x18711e[_0x519f4b(0x16f)][_0x519f4b(0x16b)]:_0x18711e[_0x519f4b(0x16b)],_0x2b260d='@'+_0x5e9330[_0x519f4b(0x170)]('@')[0x0][_0x519f4b(0x170)](':')[0x0],_0x3f5ae1=ROASTS[Math['floor'](Math[_0x519f4b(0x17a)]()*ROASTS['length'])];await _0x103518[_0x519f4b(0x151)](_0x18711e[_0x519f4b(0x164)],{'react':{'text':'⌛','key':_0x18711e[_0x519f4b(0x168)]}}),await _0x103518['sendMessage'](_0x18711e[_0x519f4b(0x164)],{'react':{'text':'🔥','key':_0x18711e[_0x519f4b(0x168)]}}),await _0x103518[_0x519f4b(0x151)](_0x18711e[_0x519f4b(0x164)],{'react':{'text':'✅','key':_0x18711e[_0x519f4b(0x168)]}})[_0x519f4b(0x178)](()=>{}),await _0x103518[_0x519f4b(0x151)](_0x18711e[_0x519f4b(0x164)],{'text':_0x519f4b(0x157)+_0x2b260d+_0x519f4b(0x174)+_0x3f5ae1+_0x519f4b(0x159),'mentions':[_0x5e9330]});}};function a0_0x1382(){const _0x1ab336=['reactKey','Even\x20autocorrect\x20gave\x20up\x20on\x20fixing\x20your\x20messages.','12357LrBQTP','sender','332205BnxrAK','Roast\x20someone\x20(or\x20yourself)\x20with\x20a\x20savage\x20line','Your\x20personality\x20has\x20the\x20energy\x20of\x20a\x20dead\x20phone\x20battery.','quoted','split','4231200CWlxQH','29211050LsvhBQ','mentionedJid','\x0a│\x20\x0a│\x20','length','788tEOhEx','People\x20slow\x20clap\x20for\x20you\x20sarcastically\x20and\x20you\x20think\x20it\x27s\x20real.','catch','You\x27re\x20a\x20walking\x20\x27could\x27ve\x20been\x27\x20story.','random','Your\x20confidence\x20is\x20impressive\x20considering\x20your\x20track\x20record.','You\x27re\x20the\x20type\x20to\x20reply\x20\x27k\x27\x20and\x20think\x20you\x27re\x20deep.','ultratechroast','sendMessage','812nWgpKf','4428JXAtcD','Even\x20Google\x20can\x27t\x20find\x20a\x20reason\x20to\x20be\x20impressed\x20by\x20you.','You\x27re\x20about\x20as\x20useful\x20as\x20a\x20screen\x20door\x20on\x20a\x20submarine.','You\x20think\x20\x27lol\x27\x20is\x20a\x20proper\x20response\x20to\x20everything.\x20Tragic.','╭─❏\x20「\x20Rᴏᴀsᴛ」\x0a│\x20🎯\x20Target:\x20','4670zkwATA','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','insult','You\x20peaked\x20at\x20birth,\x20and\x20even\x20that\x27s\x20debatable.','If\x20stupidity\x20had\x20a\x20mascot,\x20it\x27d\x20call\x20in\x20sick\x20and\x20send\x20you\x20instead.','39kziSAo','flame','You\x27re\x20the\x20reason\x20shampoo\x20bottles\x20say\x20\x27lather,\x20rinse,\x20repeat\x27\x20—\x20because\x20some\x20people\x20need\x20extra\x20instructions.','savage','You\x27re\x20giving\x20main\x20character\x20energy\x20in\x20a\x20deleted\x20scene.','30165iXYLFu','Your\x20WiFi\x20password\x20is\x20probably\x20\x27password123\x27.\x20Clown\x20behaviour.','chat','Your\x20brain\x20cells\x20have\x20a\x20restraining\x20order\x20against\x20each\x20other.','53552yUmMaS','You\x20type\x20with\x20one\x20finger.\x20That\x20explains\x20everything.'];a0_0x1382=function(){return _0x1ab336;};return a0_0x1382();}
+import { getAnime } from '../../libraries/ultratechApi.js';
+
+const ROASTS = [
+    "Your WiFi password is probably 'password123'. Clown behaviour.",
+    "You're the reason shampoo bottles say 'lather, rinse, repeat' — because some people need extra instructions.",
+    "I've seen better decisions made by a coin flip.",
+    "You type with one finger. That explains everything.",
+    "Your personality has the energy of a dead phone battery.",
+    "Even Google can't find a reason to be impressed by you.",
+    "You're the human equivalent of a loading screen that never ends.",
+    "People slow clap for you sarcastically and you think it's real.",
+    "You peaked at birth, and even that's debatable.",
+    "Your common sense must be on airplane mode — permanently.",
+    "You could get lost in a one-room apartment.",
+    "Your brain cells have a restraining order against each other.",
+    "You're about as useful as a screen door on a submarine.",
+    "You think 'lol' is a proper response to everything. Tragic.",
+    "You're the type to reply 'k' and think you're deep.",
+    "If stupidity had a mascot, it'd call in sick and send you instead.",
+    "You're giving main character energy in a deleted scene.",
+    "Your confidence is impressive considering your track record.",
+    "You're a walking 'could've been' story.",
+    "Even autocorrect gave up on fixing your messages.",
+];
+
+export default {
+    name: 'roast',
+    aliases: ['insult', 'savage', 'ultratechroast', 'flame'],
+    description: 'Roast someone (or yourself) with a savage line',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const mentioned = m.mentionedJid?.length ? m.mentionedJid[0]
+            : m.quoted?.sender ? m.quoted.sender
+            : m.sender;
+        const target = `@${mentioned.split('@')[0].split(':')[0]}`;
+        const roast = ROASTS[Math.floor(Math.random() * ROASTS.length)];
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '🔥', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        await client.sendMessage(m.chat, {
+            text: `╭─❏ 「 Rᴏᴀsᴛ」
+│ 🎯 Target: ${target}\n│ \n│ ${roast}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+            mentions: [mentioned]
+        });
+    }
+};

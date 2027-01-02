@@ -1,1 +1,46 @@
-(function(_0x4e9fa2,_0x578d5d){const _0xa7011c=a0_0x3b65,_0x166ce3=_0x4e9fa2();while(!![]){try{const _0x2585b0=parseInt(_0xa7011c(0xe4))/0x1+-parseInt(_0xa7011c(0xe1))/0x2*(-parseInt(_0xa7011c(0xea))/0x3)+-parseInt(_0xa7011c(0xe8))/0x4+parseInt(_0xa7011c(0xed))/0x5*(parseInt(_0xa7011c(0xef))/0x6)+parseInt(_0xa7011c(0xd5))/0x7+-parseInt(_0xa7011c(0xdd))/0x8*(-parseInt(_0xa7011c(0xf1))/0x9)+-parseInt(_0xa7011c(0xde))/0xa;if(_0x2585b0===_0x578d5d)break;else _0x166ce3['push'](_0x166ce3['shift']());}catch(_0x67bbdc){_0x166ce3['push'](_0x166ce3['shift']());}}}(a0_0x3ee3,0xcdcad));import a0_0x48009f from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3ee3(){const _0x1f80ce=['[LEAVE-ERROR]\x20Couldn\x27t\x20ditch\x20the\x20group:\x20','181178ebjJUi','groupLeave','╭─❏\x20「\x20LEAVEGC\x20」\x0a│\x20\x0a│\x20Something\x20went\x20wrong.\x20Please\x20tell\x20your\x20dev.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','reactKey','837620MejkGv','╭─❏\x20「\x20LEAVEGC\x20」\x0a│\x20\x0a│\x20Bot\x27s\x20broken.\x20No\x20owner\x20in\x20context.\x0a│\x20Go\x20cry\x20to\x20the\x20dev.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3eVLHjy','\x20is\x20leaving\x20this\x20group.\x20Goodbye.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','15CDoZuJ','log','235890stcARg','sendMessage','7299EhnNhD','length','slice','error','.\x20Please\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','10067477TeuPQR','stack','[LEAVE-DEBUG]\x20Leaving\x20group\x20','map','╭─❏\x20「\x20LEAVING」\x0a│\x20','╭─❏\x20「\x20ERROR」\x0a│\x20Something\x20broke.\x20Can\x27t\x20leave\x20this\x20group:\x20','isGroup','\x20participants','128xzJoGq','17650940lmrPHz','catch','Botname\x20not\x20set,\x20you\x20incompetent\x20fuck.','2134228peyIBz','chat'];a0_0x3ee3=function(){return _0x1f80ce;};return a0_0x3ee3();}function a0_0x3b65(_0x3cd003,_0x406919){_0x3cd003=_0x3cd003-0xd2;const _0x3ee3cb=a0_0x3ee3();let _0x3b6591=_0x3ee3cb[_0x3cd003];return _0x3b6591;}export default async _0x48f511=>{await a0_0x48009f(_0x48f511,async()=>{const _0x1a27cc=a0_0x3b65,{client:_0x1892bc,m:_0xd6eaee,Owner:_0x2bf5bb,participants:_0x25abc6,botname:_0x4a2af5}=_0x48f511;await _0x1892bc[_0x1a27cc(0xf0)](_0xd6eaee[_0x1a27cc(0xe2)],{'react':{'text':'⌛','key':_0xd6eaee[_0x1a27cc(0xe7)]}});if(!_0x4a2af5)return console['error'](_0x1a27cc(0xe0)),await _0x1892bc['sendMessage'](_0xd6eaee['chat'],{'react':{'text':'❌','key':_0xd6eaee[_0x1a27cc(0xe7)]}})['catch'](()=>{}),sendInteractive(_0x1892bc,_0xd6eaee,_0x1a27cc(0xe6));if(!_0x2bf5bb)return console[_0x1a27cc(0xd3)]('Owner\x20not\x20set,\x20you\x20brain-dead\x20moron.'),await _0x1892bc[_0x1a27cc(0xf0)](_0xd6eaee['chat'],{'react':{'text':'❌','key':_0xd6eaee['reactKey']}})[_0x1a27cc(0xdf)](()=>{}),sendInteractive(_0x1892bc,_0xd6eaee,_0x1a27cc(0xe9));if(!_0xd6eaee[_0x1a27cc(0xdb)])return await _0x1892bc[_0x1a27cc(0xf0)](_0xd6eaee['chat'],{'react':{'text':'❌','key':_0xd6eaee[_0x1a27cc(0xe7)]}})[_0x1a27cc(0xdf)](()=>{}),sendInteractive(_0x1892bc,_0xd6eaee,'╭─❏\x20「\x20LEAVEGC\x20」\x0a│\x20\x0a│\x20This\x20is\x20for\x20groups\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{const _0x51fc17=0x32,_0x13d6ba=_0x25abc6[_0x1a27cc(0xd2)](0x0,_0x51fc17)[_0x1a27cc(0xd8)](_0x467969=>_0x467969['id']);await _0x1892bc[_0x1a27cc(0xf0)](_0xd6eaee['chat'],{'text':_0x1a27cc(0xd9)+_0x4a2af5+_0x1a27cc(0xeb),'mentions':_0x13d6ba}),console[_0x1a27cc(0xee)](_0x1a27cc(0xd7)+_0xd6eaee['chat']+',\x20mentioned\x20'+_0x13d6ba[_0x1a27cc(0xf2)]+_0x1a27cc(0xdc)),await _0x1892bc[_0x1a27cc(0xe5)](_0xd6eaee['chat']);}catch(_0x2d7425){await _0x1892bc[_0x1a27cc(0xf0)](_0xd6eaee['chat'],{'react':{'text':'❌','key':_0xd6eaee[_0x1a27cc(0xe7)]}})['catch'](()=>{}),console['error'](_0x1a27cc(0xe3)+_0x2d7425[_0x1a27cc(0xd6)]),await sendInteractive(_0x1892bc,_0xd6eaee,_0x1a27cc(0xda)+_0x2d7425[_0x1a27cc(0xec)]+_0x1a27cc(0xd4));}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js'; 
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, Owner, participants, botname } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!botname) {
+            console.error(`Botname not set, you incompetent fuck.`);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 LEAVEGC 」
+│ \n│ Something went wrong. Please tell your dev.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (!Owner) {
+            console.error(`Owner not set, you brain-dead moron.`);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 LEAVEGC 」
+│ \n│ Bot's broken. No owner in context.\n│ Go cry to the dev.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 LEAVEGC 」
+│ \n│ This is for groups only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            const maxMentions = 50;
+            const mentions = participants.slice(0, maxMentions).map(a => a.id);
+            await client.sendMessage(m.chat, { 
+                text: `╭─❏ 「 LEAVING」
+│ ${botname} is leaving this group. Goodbye.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`, 
+                mentions 
+            });
+            console.log(`[LEAVE-DEBUG] Leaving group ${m.chat}, mentioned ${mentions.length} participants`);
+            await client.groupLeave(m.chat);
+        } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            console.error(`[LEAVE-ERROR] Couldn't ditch the group: ${error.stack}`);
+            await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Something broke. Can't leave this group: ${error.message}. Please try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

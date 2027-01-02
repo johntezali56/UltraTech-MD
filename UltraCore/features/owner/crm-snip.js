@@ -1,1 +1,143 @@
-const a0_0x4aba37=a0_0x55b6;(function(_0x1b5160,_0x3c0e20){const _0x1dbdce=a0_0x55b6,_0x1612d5=_0x1b5160();while(!![]){try{const _0x275043=-parseInt(_0x1dbdce(0x8f))/0x1+parseInt(_0x1dbdce(0xb9))/0x2+-parseInt(_0x1dbdce(0xb2))/0x3+-parseInt(_0x1dbdce(0xac))/0x4*(parseInt(_0x1dbdce(0xa0))/0x5)+parseInt(_0x1dbdce(0xba))/0x6+parseInt(_0x1dbdce(0xb0))/0x7*(parseInt(_0x1dbdce(0xbd))/0x8)+-parseInt(_0x1dbdce(0xaf))/0x9*(-parseInt(_0x1dbdce(0x8d))/0xa);if(_0x275043===_0x3c0e20)break;else _0x1612d5['push'](_0x1612d5['shift']());}catch(_0x33c8f1){_0x1612d5['push'](_0x1612d5['shift']());}}}(a0_0x22e8,0x649a7));import a0_0x27f421 from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x55b6(_0x2170d5,_0x93816a){_0x2170d5=_0x2170d5-0x88;const _0x22e865=a0_0x22e8();let _0x55b6f0=_0x22e865[_0x2170d5];return _0x55b6f0;}const STRUCT_KEYS=[a0_0x4aba37(0xa6),a0_0x4aba37(0xb8),a0_0x4aba37(0x94),a0_0x4aba37(0x8a),a0_0x4aba37(0xbb),a0_0x4aba37(0xa1),a0_0x4aba37(0x91),'futureProofMessage','commentMessage',a0_0x4aba37(0xa2),a0_0x4aba37(0x99),a0_0x4aba37(0x9c)],unwrap=_0x40c62e=>{const _0x34b66f=a0_0x4aba37;let _0x1ee4e8=_0x40c62e,_0x48a18e=0x0;while(_0x1ee4e8&&_0x48a18e<0x19){const _0x428dea=STRUCT_KEYS[_0x34b66f(0xbe)](_0x1188cc=>_0x1ee4e8[_0x1188cc]);if(!_0x428dea)break;_0x1ee4e8=_0x1ee4e8[_0x428dea][_0x34b66f(0xad)]||_0x1ee4e8[_0x428dea],_0x48a18e++;}return _0x1ee4e8;},encode=_0x253a0d=>{const _0x255316=a0_0x4aba37;if(_0x253a0d===null||_0x253a0d===undefined)return _0x253a0d;if(Buffer[_0x255316(0xa7)](_0x253a0d))return{'__b64__':_0x253a0d[_0x255316(0xb5)](_0x255316(0x96))};if(_0x253a0d instanceof Uint8Array)return{'__b64__':Buffer['from'](_0x253a0d)[_0x255316(0xb5)](_0x255316(0x96))};if(Array['isArray'](_0x253a0d))return _0x253a0d['map'](encode);if(typeof _0x253a0d===_0x255316(0xbf)){if(_0x253a0d[_0x255316(0xb7)]===_0x255316(0xc1)&&Array[_0x255316(0xc3)](_0x253a0d['data']))return{'__b64__':Buffer['from'](_0x253a0d[_0x255316(0x93)])['toString']('base64')};if(_0x253a0d['constructor']?.['name']==='Long')return _0x253a0d['toNumber']?.()??_0x253a0d['low']??0x0;const _0xfd2dc5={};for(const [_0x100568,_0x4666f5]of Object[_0x255316(0x98)](_0x253a0d))_0xfd2dc5[_0x100568]=encode(_0x4666f5);return _0xfd2dc5;}return _0x253a0d;},deepGetMessage=(_0x5517eb,_0x3103ee)=>{const _0x40fc5a=a0_0x4aba37,_0x4757ae=[()=>_0x5517eb[_0x40fc5a(0xa5)]?.['fakeObj']?.[_0x40fc5a(0xad)],()=>_0x5517eb['msg']?.[_0x40fc5a(0xa3)]?.[_0x40fc5a(0xaa)],()=>_0x5517eb[_0x40fc5a(0xa5)]?.[_0x40fc5a(0xad)],()=>{const _0x4d79f2=_0x40fc5a;if(!_0x3103ee?.[_0x4d79f2(0xae)]?.[_0x5517eb['chat']])return null;const _0x565b49=_0x3103ee['messages'][_0x5517eb['chat']];return _0x565b49['get']?.({'id':_0x5517eb[_0x4d79f2(0xa5)]?.['id']})?.[_0x4d79f2(0xad)]||null;},()=>_0x5517eb['quoted']?.[_0x40fc5a(0x8e)]];for(const _0x2ca480 of _0x4757ae){try{const _0x21d045=_0x2ca480();if(_0x21d045&&typeof _0x21d045===_0x40fc5a(0xbf)&&Object['keys'](_0x21d045)[_0x40fc5a(0xb3)]>0x0)return _0x21d045;}catch{}}return null;},sendRichCode=async(_0x38e1c6,_0x48118f,_0x31b726,_0x258a6a,_0x2ece53=a0_0x4aba37(0xc0))=>{const _0x4e48da=a0_0x4aba37,_0x2fa5b0=Math[_0x4e48da(0x9f)]()[_0x4e48da(0xb5)](0x24)[_0x4e48da(0xb6)](0x2),_0x116294=Buffer['from'](JSON['stringify']({'response_id':_0x2fa5b0,'sections':[{'view_model':{'primitive':{'text':_0x31b726,'__typename':_0x4e48da(0xc2)},'__typename':_0x4e48da(0xab)}},{'view_model':{'primitive':{'language':_0x2ece53,'code_blocks':[{'content':_0x258a6a,'type':'DEFAULT'}],'__typename':_0x4e48da(0x8b)},'__typename':'GenAISingleLayoutViewModel'}}]}))['toString'](_0x4e48da(0x96)),_0x38a036={'messageContextInfo':{'threadId':[],'deviceListMetadata':{'senderKeyIndexes':[],'recipientKeyIndexes':[]},'deviceListMetadataVersion':0x2,'botMetadata':{'pluginMetadata':{},'richResponseSourcesMetadata':{'sources':[]}}},'botForwardedMessage':{'message':{'richResponseMessage':{'submessages':[{'messageType':0x2,'messageText':_0x31b726},{'messageType':0x3,'codeMetadata':{'codeLanguage':_0x2ece53,'codeBlocks':[{'highlightType':0x0,'codeContent':_0x258a6a}]}}],'messageType':0x1,'unifiedResponse':{'data':_0x116294},'contextInfo':{'mentionedJid':[],'groupMentions':[],'statusAttributions':[],'forwardingScore':0x2e7,'isForwarded':!![],'forwardedAiBotMessageInfo':{'botJid':_0x4e48da(0x97)},'forwardOrigin':0x4}}}}};await _0x38e1c6[_0x4e48da(0x92)](_0x48118f[_0x4e48da(0x88)],_0x38a036,{});};function a0_0x22e8(){const _0x341d62=['messageContextInfo','451340QbPbjb','fakeObj','501057tPEoPs','keys','deviceSentMessage','relayMessage','data','viewOnceMessageV2','await\x20client.relayMessage(m.chat,\x20revive(capture.message),\x20{});\x0a','base64','867051314767696@bot','entries','botForwardedMessage','reactKey','sendMessage','associatedChildMessage','const\x20capture\x20=\x20','const\x20revive\x20=\x20(x)\x20=>\x20{\x20if\x20(x\x20===\x20null\x20||\x20x\x20===\x20undefined)\x20return\x20x;\x20if\x20(Array.isArray(x))\x20return\x20x.map(revive);\x20if\x20(typeof\x20x\x20===\x20\x22object\x22)\x20{\x20if\x20(typeof\x20x.__b64__\x20===\x20\x22string\x22)\x20return\x20Buffer.from(x.__b64__,\x20\x22base64\x22);\x20if\x20(typeof\x20x.b64\x20===\x20\x22string\x22)\x20return\x20Buffer.from(x.b64,\x20\x22base64\x22);\x20return\x20Object.fromEntries(Object.entries(x).map(([k,\x20v])\x20=>\x20[k,\x20revive(v)]));\x20}\x20return\x20x;\x20};\x0a','random','891985EQBLOB','editedMessage','botInvokeMessage','contextInfo','msg','quoted','ephemeralMessage','isBuffer','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Compiled\x20snip\x20dn\x20(','quotedMessage','GenAISingleLayoutViewModel','16zIzwzM','message','messages','126hUsPeX','119tOrAGk','Could\x20not\x20read\x20that\x20message.\x20Reply\x20directly\x20to\x20it\x20and\x20try\x20again.','412116rSgpGx','length','\x20chars)\x0aSvv.\x0aUse\x20Done✅','toString','substring','type','viewOnceMessage','1329462TbEPbJ','2788464EqNzJK','documentWithCaptionMessage','Failed\x20to\x20compile:\x20','1288YsQfjL','find','object','javascript','Buffer','GenAIMarkdownTextUXPrimitive','isArray','chat','catch','viewOnceMessageV2Extension','GenAICodeUXPrimitive'];a0_0x22e8=function(){return _0x341d62;};return a0_0x22e8();}export default async _0x1ac5db=>{await a0_0x27f421(_0x1ac5db,async()=>{const _0x2a9528=a0_0x55b6,{client:_0x233ce3,m:_0x5d8032,store:_0x348aa0}=_0x1ac5db;await _0x233ce3[_0x2a9528(0x9b)](_0x5d8032[_0x2a9528(0x88)],{'react':{'text':'⌛','key':_0x5d8032['reactKey']}});const _0x7f4745=_0x26fd21=>'╭─❏\x20「\x20CRM-SNIP」\x0a│\x20'+_0x26fd21+_0x2a9528(0xa8);if(!_0x5d8032[_0x2a9528(0xa5)])return await _0x233ce3[_0x2a9528(0x9b)](_0x5d8032[_0x2a9528(0x88)],{'react':{'text':'❌','key':_0x5d8032[_0x2a9528(0x9a)]}})[_0x2a9528(0x89)](()=>{}),sendInteractive(_0x233ce3,_0x5d8032,_0x7f4745('Reply\x20to\x20a\x20msg😠'));try{const _0x501546=[()=>_0x5d8032[_0x2a9528(0xa5)]?.[_0x2a9528(0x8e)]?.[_0x2a9528(0xad)],()=>_0x5d8032['msg']?.[_0x2a9528(0xa3)]?.[_0x2a9528(0xaa)],()=>_0x5d8032[_0x2a9528(0xa5)]?.[_0x2a9528(0xad)],()=>_0x5d8032[_0x2a9528(0xa5)]?.[_0x2a9528(0x8e)]];let _0x42acae=null;for(const _0x24ec1c of _0x501546){try{const _0x19708b=_0x24ec1c();if(_0x19708b&&typeof _0x19708b===_0x2a9528(0xbf)&&Object[_0x2a9528(0x90)](_0x19708b)[_0x2a9528(0xb3)]>0x0){_0x42acae=_0x19708b;break;}}catch{}}if(!_0x42acae)return await _0x233ce3[_0x2a9528(0x9b)](_0x5d8032[_0x2a9528(0x88)],{'react':{'text':'❌','key':_0x5d8032[_0x2a9528(0x9a)]}})[_0x2a9528(0x89)](()=>{}),sendInteractive(_0x233ce3,_0x5d8032,_0x7f4745(_0x2a9528(0xb1)));const _0x11d476=unwrap(_0x42acae)||_0x42acae,_0x51bc46=_0x5d8032[_0x2a9528(0xa4)]?.['contextInfo']||_0x5d8032[_0x2a9528(0xa5)]?.['contextInfo']||null,_0x3f726d=_0x42acae?.[_0x2a9528(0x8c)]||_0x5d8032[_0x2a9528(0xa5)]?.['fakeObj']?.['messageContextInfo']||null,_0x54c3d4={'message':encode(_0x11d476),..._0x51bc46?{'capturedContextInfo':encode(_0x51bc46)}:{},..._0x3f726d?{'messageContextInfo':encode(_0x3f726d)}:{}},_0x139989=JSON['stringify'](_0x54c3d4,null,0x2),_0x21364b=_0x2a9528(0x9d)+_0x139989+';\x0a'+_0x2a9528(0x9e)+_0x2a9528(0x95),_0x57ae3d=_0x7f4745(_0x2a9528(0xa9)+_0x21364b['length']+_0x2a9528(0xb4));await sendRichCode(_0x233ce3,_0x5d8032,_0x57ae3d,_0x21364b,'javascript'),await _0x233ce3[_0x2a9528(0x9b)](_0x5d8032['chat'],{'react':{'text':'✅','key':_0x5d8032['reactKey']}});}catch(_0x4211fe){await _0x233ce3[_0x2a9528(0x9b)](_0x5d8032['chat'],{'react':{'text':'❌','key':_0x5d8032['reactKey']}})[_0x2a9528(0x89)](()=>{}),await sendInteractive(_0x233ce3,_0x5d8032,_0x7f4745(_0x2a9528(0xbc)+(_0x4211fe?.['message']||_0x4211fe)));}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const STRUCT_KEYS = ['ephemeralMessage', 'viewOnceMessage', 'viewOnceMessageV2', 'viewOnceMessageV2Extension', 'documentWithCaptionMessage', 'editedMessage', 'deviceSentMessage', 'futureProofMessage', 'commentMessage', 'botInvokeMessage', 'botForwardedMessage', 'associatedChildMessage'];
+
+const unwrap = (msg) => {
+    let cur = msg;
+    let guard = 0;
+    while (cur && guard < 25) {
+        const k = STRUCT_KEYS.find((key) => cur[key]);
+        if (!k) break;
+        cur = cur[k].message || cur[k];
+        guard++;
+    }
+    return cur;
+};
+
+const encode = (val) => {
+    if (val === null || val === undefined) return val;
+    if (Buffer.isBuffer(val)) return { __b64__: val.toString('base64') };
+    if (val instanceof Uint8Array) return { __b64__: Buffer.from(val).toString('base64') };
+    if (Array.isArray(val)) return val.map(encode);
+    if (typeof val === 'object') {
+        if (val.type === 'Buffer' && Array.isArray(val.data)) return { __b64__: Buffer.from(val.data).toString('base64') };
+        if (val.constructor?.name === 'Long') return val.toNumber?.() ?? val.low ?? 0;
+        const out = {};
+        for (const [k, v] of Object.entries(val)) out[k] = encode(v);
+        return out;
+    }
+    return val;
+};
+
+const deepGetMessage = (m, store) => {
+    const sources = [
+        () => m.quoted?.fakeObj?.message,
+        () => m.msg?.contextInfo?.quotedMessage,
+        () => m.quoted?.message,
+        () => {
+            if (!store?.messages?.[m.chat]) return null;
+            const msgs = store.messages[m.chat];
+            return msgs.get?.({ id: m.quoted?.id })?.message || null;
+        },
+        () => m.quoted?.fakeObj,
+    ];
+    for (const fn of sources) {
+        try {
+            const r = fn();
+            if (r && typeof r === 'object' && Object.keys(r).length > 0) return r;
+        } catch {}
+    }
+    return null;
+};
+
+const sendRichCode = async (client, m, introText, code, language = 'javascript') => {
+    const responseId = Math.random().toString(36).substring(2);
+    const encodedData = Buffer.from(JSON.stringify({
+        response_id: responseId,
+        sections: [
+            { view_model: { primitive: { text: introText, __typename: 'GenAIMarkdownTextUXPrimitive' }, __typename: 'GenAISingleLayoutViewModel' } },
+            { view_model: { primitive: { language, code_blocks: [{ content: code, type: 'DEFAULT' }], __typename: 'GenAICodeUXPrimitive' }, __typename: 'GenAISingleLayoutViewModel' } }
+        ]
+    })).toString('base64');
+
+    const content = {
+        messageContextInfo: {
+            threadId: [],
+            deviceListMetadata: { senderKeyIndexes: [], recipientKeyIndexes: [] },
+            deviceListMetadataVersion: 2,
+            botMetadata: { pluginMetadata: {}, richResponseSourcesMetadata: { sources: [] } }
+        },
+        botForwardedMessage: {
+            message: {
+                richResponseMessage: {
+                    submessages: [
+                        { messageType: 2, messageText: introText },
+                        { messageType: 3, codeMetadata: { codeLanguage: language, codeBlocks: [{ highlightType: 0, codeContent: code }] } }
+                    ],
+                    messageType: 1,
+                    unifiedResponse: { data: encodedData },
+                    contextInfo: { mentionedJid: [], groupMentions: [], statusAttributions: [], forwardingScore: 743, isForwarded: true, forwardedAiBotMessageInfo: { botJid: '867051314767696@bot' }, forwardOrigin: 4 }
+                }
+            }
+        }
+    };
+    await client.relayMessage(m.chat, content, {});
+};
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, store } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 CRM-SNIP」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        if (!m.quoted) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('Reply to a msg😠'));
+        }
+
+        try {
+            const sources = [
+                () => m.quoted?.fakeObj?.message,
+                () => m.msg?.contextInfo?.quotedMessage,
+                () => m.quoted?.message,
+                () => m.quoted?.fakeObj,
+            ];
+            let raw = null;
+            for (const fn of sources) {
+                try { const r = fn(); if (r && typeof r === 'object' && Object.keys(r).length > 0) { raw = r; break; } } catch {}
+            }
+
+            if (!raw) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Could not read that message. Reply directly to it and try again.'));
+            }
+
+            const core = unwrap(raw) || raw;
+            const contextInfo = m.msg?.contextInfo || m.quoted?.contextInfo || null;
+            const messageContextInfo = raw?.messageContextInfo || m.quoted?.fakeObj?.messageContextInfo || null;
+
+            const capture = {
+                message: encode(core),
+                ...(contextInfo ? { capturedContextInfo: encode(contextInfo) } : {}),
+                ...(messageContextInfo ? { messageContextInfo: encode(messageContextInfo) } : {}),
+            };
+
+            const payload = JSON.stringify(capture, null, 2);
+
+            const fileBody =
+                'const capture = ' + payload + ';\n' +
+                'const revive = (x) => { if (x === null || x === undefined) return x; if (Array.isArray(x)) return x.map(revive); if (typeof x === "object") { if (typeof x.__b64__ === "string") return Buffer.from(x.__b64__, "base64"); if (typeof x.b64 === "string") return Buffer.from(x.b64, "base64"); return Object.fromEntries(Object.entries(x).map(([k, v]) => [k, revive(v)])); } return x; };\n' +
+                'await client.relayMessage(m.chat, revive(capture.message), {});\n';
+
+            const introText = fmt(`Compiled snip dn (${fileBody.length} chars)\nSvv.\nUse Done✅`);
+
+            await sendRichCode(client, m, introText, fileBody, 'javascript');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, fmt('Failed to compile: ' + (e?.message || e)));
+        }
+    });
+};

@@ -1,1 +1,72 @@
-(function(_0x5252d1,_0x35013d){const _0x5b3b08=a0_0x41bc,_0x859323=_0x5252d1();while(!![]){try{const _0x43b4f8=-parseInt(_0x5b3b08(0xea))/0x1+-parseInt(_0x5b3b08(0xf1))/0x2*(-parseInt(_0x5b3b08(0xef))/0x3)+-parseInt(_0x5b3b08(0xf0))/0x4*(parseInt(_0x5b3b08(0xee))/0x5)+parseInt(_0x5b3b08(0xe4))/0x6+parseInt(_0x5b3b08(0xec))/0x7+parseInt(_0x5b3b08(0xf2))/0x8+parseInt(_0x5b3b08(0xe3))/0x9*(parseInt(_0x5b3b08(0xe9))/0xa);if(_0x43b4f8===_0x35013d)break;else _0x859323['push'](_0x859323['shift']());}catch(_0x288a61){_0x859323['push'](_0x859323['shift']());}}}(a0_0x2e3c,0x36c21));function a0_0x41bc(_0x55b6ba,_0x480664){_0x55b6ba=_0x55b6ba-0xe3;const _0x2e3c1b=a0_0x2e3c();let _0x41bc26=_0x2e3c1b[_0x55b6ba];return _0x41bc26;}function a0_0x2e3c(){const _0x4bdf6e=['161987uvoSup','╭─❏\x20「\x20ERROR\x20」\x0a│\x20Screenshot\x20failed.\x20Probably\x20your\x20garbage\x20link.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3930KSbrfd','15ouXTKA','2232zdwiHg','119618PhvlGm','633928scvLPc','8793mricQu','9342SbghAy','chat','╭─❏\x20「\x20USAGE\x20」\x0a│\x20Provide\x20a\x20website\x20link\x20to\x20screenshot.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','reactKey','catch','6610JNDPXX','385904eqHFvc','╭─❏\x20「\x20SCREENSHOT」\x0a│\x20Screenshot\x20by\x20'];a0_0x2e3c=function(){return _0x4bdf6e;};return a0_0x2e3c();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x3f2f98=>{const _0x1cd490=a0_0x41bc,{client:_0x2a4a29,m:_0x5cc450,text:_0x353769,botname:_0x1be9af}=_0x3f2f98;await _0x2a4a29['sendMessage'](_0x5cc450[_0x1cd490(0xe5)],{'react':{'text':'⌛','key':_0x5cc450[_0x1cd490(0xe7)]}});try{let _0x2eaf5c=_0x1cd490(0xeb)+_0x1be9af+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x353769)return await _0x2a4a29['sendMessage'](_0x5cc450['chat'],{'react':{'text':'❌','key':_0x5cc450['reactKey']}})[_0x1cd490(0xe8)](()=>{}),sendInteractive(_0x2a4a29,_0x5cc450,_0x1cd490(0xe6));const _0x57bd28=/^https?:\/\//i['test'](_0x353769)?_0x353769:'https://'+_0x353769,_0x3545d0='https://image.thum.io/get/fullpage/'+_0x57bd28;await _0x2a4a29['sendMessage'](_0x5cc450[_0x1cd490(0xe5)],{'image':{'url':_0x3545d0},'caption':_0x2eaf5c});}catch(_0x4a7d31){await _0x2a4a29['sendMessage'](_0x5cc450['chat'],{'react':{'text':'❌','key':_0x5cc450[_0x1cd490(0xe7)]}})['catch'](()=>{}),sendInteractive(_0x2a4a29,_0x5cc450,_0x1cd490(0xed));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+// Providers tried in order. thum.io (the existing primary) is unchanged when
+// it works. s.wordpress.com/mshots is a separate, keyless, widely-used free
+// screenshot service used only as a fallback when the primary fails or times out.
+// Previously the bot just handed WhatsApp a URL and trusted it to load; now we
+// fetch and validate the image ourselves so a dead provider can actually be
+// detected and the next one tried, instead of WhatsApp silently failing to render it.
+async function fetchScreenshot(url) {
+  const providers = [
+    { name: 'image.thum.io', build: (u) => `https://image.thum.io/get/fullpage/${u}` },
+    { name: 's.wordpress.com/mshots', build: (u) => `https://s.wordpress.com/mshots/v1/${encodeURIComponent(u)}?w=1280` },
+  ];
+
+  let lastErr = null;
+  for (const provider of providers) {
+    const shotUrl = provider.build(url);
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 20000);
+    try {
+      const res = await fetch(shotUrl, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)' },
+        signal: controller.signal
+      });
+      if (!res.ok) throw new Error(`${provider.name} returned ${res.status}`);
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.startsWith('image/')) throw new Error(`${provider.name} did not return an image (${contentType || 'unknown content-type'})`);
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (!buf || buf.length < 500) throw new Error(`${provider.name} returned an empty/too-small image`);
+      return { buffer: buf, provider: provider.name };
+    } catch (e) {
+      lastErr = e;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw lastErr || new Error('All screenshot providers failed');
+}
+
+export default async (context) => {
+
+const { client, m, text, botname } = context;
+await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+
+
+try {
+let cap = `╭─❏ 「 SCREENSHOT」
+│ Screenshot by ${botname}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+
+if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 USAGE 」
+│ Provide a website link to screenshot.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+}
+
+const url = /^https?:\/\//i.test(text) ? text : `https://${text}`;
+const { buffer } = await fetchScreenshot(url);
+
+await client.sendMessage(m.chat, { image: buffer, caption: cap});
+await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+
+
+} catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+sendInteractive(client, m, `╭─❏ 「 ERROR 」
+│ Screenshot failed on both providers. Probably your garbage link.\n│ ${error.message || ''}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+
+}
+
+}

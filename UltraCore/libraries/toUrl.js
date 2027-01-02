@@ -1,1 +1,165 @@
-(function(_0x28b907,_0x141bd5){const _0x14a328=a0_0x49c0,_0x358582=_0x28b907();while(!![]){try{const _0x2b557d=-parseInt(_0x14a328(0x1d4))/0x1*(-parseInt(_0x14a328(0x1c3))/0x2)+parseInt(_0x14a328(0x1d5))/0x3*(parseInt(_0x14a328(0x1c1))/0x4)+parseInt(_0x14a328(0x1d1))/0x5*(parseInt(_0x14a328(0x1cd))/0x6)+-parseInt(_0x14a328(0x1b6))/0x7+-parseInt(_0x14a328(0x1d7))/0x8*(-parseInt(_0x14a328(0x19d))/0x9)+parseInt(_0x14a328(0x19f))/0xa*(-parseInt(_0x14a328(0x1c2))/0xb)+-parseInt(_0x14a328(0x1c6))/0xc;if(_0x2b557d===_0x141bd5)break;else _0x358582['push'](_0x358582['shift']());}catch(_0x1570de){_0x358582['push'](_0x358582['shift']());}}}(a0_0x42ec,0xaf3de));import a0_0x1861ec from'axios';import a0_0x17924f from'form-data';import a0_0x2ed74b from'file-type';function a0_0x49c0(_0x3991c8,_0x3aa06f){_0x3991c8=_0x3991c8-0x19a;const _0x42ec44=a0_0x42ec();let _0x49c0e4=_0x42ec44[_0x3991c8];return _0x49c0e4;}import a0_0x5a671b from'fs';import*as a0_0x3df627 from'cheerio';const {fromBuffer}=a0_0x2ed74b;async function _getExt(_0x37c020,_0x42967e){const _0x474571=a0_0x49c0;let _0xd17f68=_0x42967e||'';if(_0xd17f68&&_0xd17f68[_0x474571(0x1b9)]('.'))_0xd17f68=_0xd17f68[_0x474571(0x1cf)]('.')['pop']()[_0x474571(0x1cf)]('?')[0x0];if(!_0xd17f68||_0xd17f68[_0x474571(0x1b1)]>0xa)try{const _0x3f50b5=await fromBuffer(_0x37c020);if(_0x3f50b5)_0xd17f68=_0x3f50b5[_0x474571(0x1af)];}catch{}return _0xd17f68||_0x474571(0x1c7);}async function uploadToUrl(_0x8ecb4b,_0x24ad62){const _0x204bc3=a0_0x49c0,_0x2c0e7d=Buffer[_0x204bc3(0x1aa)](_0x8ecb4b)?_0x8ecb4b:Buffer[_0x204bc3(0x1a7)](_0x8ecb4b),_0x19180d=await _getExt(_0x2c0e7d,_0x24ad62),_0x5db26b=_0x204bc3(0x1bc)+Date[_0x204bc3(0x1da)]()+'.'+_0x19180d,_0x5b46b5=[];try{const _0x150f13=new a0_0x17924f();_0x150f13['append']('files[]',_0x2c0e7d,{'filename':_0x5db26b,'contentType':_0x204bc3(0x1ce)});const _0x113951=await a0_0x1861ec[_0x204bc3(0x1ab)]('https://qu.ax/upload.php',_0x150f13,{'headers':_0x150f13[_0x204bc3(0x1a1)](),'timeout':0x7530,'maxContentLength':0x100*0x400*0x400}),_0x51778a=_0x113951[_0x204bc3(0x1a5)]?.[_0x204bc3(0x1b5)]?.[0x0]?.[_0x204bc3(0x1be)];if(_0x51778a&&_0x51778a[_0x204bc3(0x1bd)](_0x204bc3(0x1a3)))return _0x51778a;throw new Error(_0x204bc3(0x1c5));}catch(_0x176869){_0x5b46b5['push']('qu.ax:\x20'+_0x176869[_0x204bc3(0x1c0)]);}try{const _0xd707f0=new a0_0x17924f();_0xd707f0[_0x204bc3(0x1ca)](_0x204bc3(0x19b),_0x2c0e7d,{'filename':_0x5db26b,'contentType':_0x204bc3(0x1ce)});const _0x311ed3=await a0_0x1861ec[_0x204bc3(0x1ab)](_0x204bc3(0x1d3),_0xd707f0,{'headers':_0xd707f0[_0x204bc3(0x1a1)](),'timeout':0x7530}),_0x85e5ba=_0x311ed3['data']?.[_0x204bc3(0x1b5)]?.[0x0]?.[_0x204bc3(0x1be)];if(_0x85e5ba&&_0x85e5ba[_0x204bc3(0x1bd)](_0x204bc3(0x1a3)))return _0x85e5ba;throw new Error(_0x204bc3(0x19c));}catch(_0x14a6d6){_0x5b46b5[_0x204bc3(0x1cb)](_0x204bc3(0x1a0)+_0x14a6d6[_0x204bc3(0x1c0)]);}try{const _0x36ed17=new a0_0x17924f();_0x36ed17[_0x204bc3(0x1ca)](_0x204bc3(0x1d9),_0x204bc3(0x1c4)),_0x36ed17[_0x204bc3(0x1ca)]('time',_0x204bc3(0x1a8)),_0x36ed17[_0x204bc3(0x1ca)](_0x204bc3(0x1d8),_0x2c0e7d,{'filename':_0x5db26b,'contentType':_0x204bc3(0x1ce)});const _0x43935c=await a0_0x1861ec['post'](_0x204bc3(0x1b4),_0x36ed17,{'headers':_0x36ed17[_0x204bc3(0x1a1)](),'timeout':0x7530}),_0x4e41c2=typeof _0x43935c[_0x204bc3(0x1a5)]==='string'?_0x43935c[_0x204bc3(0x1a5)]['trim']():'';if(_0x4e41c2[_0x204bc3(0x1bd)]('http'))return _0x4e41c2;throw new Error('bad\x20response:\x20'+_0x4e41c2[_0x204bc3(0x1b3)](0x0,0x3c));}catch(_0x46a3d8){_0x5b46b5[_0x204bc3(0x1cb)](_0x204bc3(0x1a4)+_0x46a3d8['message']);}throw new Error(_0x204bc3(0x1cc)+_0x5b46b5[_0x204bc3(0x1ba)](_0x204bc3(0x1b7)));}async function uploadTempUrl(_0x1d7387,_0x514dc0){const _0x5b5fec=a0_0x49c0,_0x57e51c=Buffer[_0x5b5fec(0x1aa)](_0x1d7387)?_0x1d7387:Buffer[_0x5b5fec(0x1a7)](_0x1d7387),_0xa1f72a=await _getExt(_0x57e51c,_0x514dc0),_0x2b7dfb=_0x5b5fec(0x1b2)+Date[_0x5b5fec(0x1da)]()+'.'+_0xa1f72a,_0x4a492c=[];try{const _0x525f66=new a0_0x17924f();_0x525f66['append'](_0x5b5fec(0x19b),_0x57e51c,{'filename':_0x2b7dfb,'contentType':'application/octet-stream'});const _0x5d6b8c=await a0_0x1861ec[_0x5b5fec(0x1ab)](_0x5b5fec(0x19a),_0x525f66,{'headers':_0x525f66[_0x5b5fec(0x1a1)](),'timeout':0x4e20}),_0x1dd8ee=_0x5d6b8c['data']?.[_0x5b5fec(0x1b5)]?.[0x0]?.[_0x5b5fec(0x1be)];if(_0x1dd8ee&&_0x1dd8ee[_0x5b5fec(0x1bd)](_0x5b5fec(0x1a3)))return _0x1dd8ee;throw new Error(_0x5b5fec(0x19c));}catch(_0x124d95){_0x4a492c[_0x5b5fec(0x1cb)](_0x5b5fec(0x1b0)+_0x124d95[_0x5b5fec(0x1c0)]);}try{const _0x2e571c=new a0_0x17924f();_0x2e571c[_0x5b5fec(0x1ca)]('files[]',_0x57e51c,{'filename':_0x2b7dfb,'contentType':_0x5b5fec(0x1ce)});const _0x245749=await a0_0x1861ec[_0x5b5fec(0x1ab)](_0x5b5fec(0x1d3),_0x2e571c,{'headers':_0x2e571c[_0x5b5fec(0x1a1)](),'timeout':0x4e20}),_0x31a499=_0x245749[_0x5b5fec(0x1a5)]?.['files']?.[0x0]?.[_0x5b5fec(0x1be)];if(_0x31a499&&_0x31a499[_0x5b5fec(0x1bd)]('http'))return _0x31a499;throw new Error('no\x20url');}catch(_0x21998d){_0x4a492c[_0x5b5fec(0x1cb)]('uguu.se:\x20'+_0x21998d['message']);}try{const _0x94bc63=new a0_0x17924f();_0x94bc63['append'](_0x5b5fec(0x1d9),_0x5b5fec(0x1c4)),_0x94bc63['append']('time',_0x5b5fec(0x1a8)),_0x94bc63[_0x5b5fec(0x1ca)](_0x5b5fec(0x1d8),_0x57e51c,{'filename':_0x2b7dfb,'contentType':_0x5b5fec(0x1ce)});const _0x1908dc=await a0_0x1861ec[_0x5b5fec(0x1ab)](_0x5b5fec(0x1b4),_0x94bc63,{'headers':_0x94bc63['getHeaders'](),'timeout':0x4e20}),_0x4c7fc3=typeof _0x1908dc['data']==='string'?_0x1908dc[_0x5b5fec(0x1a5)][_0x5b5fec(0x1c9)]():'';if(_0x4c7fc3[_0x5b5fec(0x1bd)](_0x5b5fec(0x1a3)))return _0x4c7fc3;throw new Error('bad\x20response');}catch(_0x2a8151){_0x4a492c['push'](_0x5b5fec(0x1a4)+_0x2a8151[_0x5b5fec(0x1c0)]);}return uploadToUrl(_0x1d7387,_0x514dc0);}function webp2mp4File(_0x88d4f2){return new Promise((_0x4dd2ec,_0x41e091)=>{const _0x1386ac=a0_0x49c0,_0x1f0a35=new a0_0x17924f();_0x1f0a35['append'](_0x1386ac(0x1a2),''),_0x1f0a35[_0x1386ac(0x1ca)](_0x1386ac(0x1d2),a0_0x5a671b[_0x1386ac(0x1ad)](_0x88d4f2)),a0_0x1861ec({'method':_0x1386ac(0x1ab),'url':_0x1386ac(0x1ac),'data':_0x1f0a35,'headers':{'Content-Type':'multipart/form-data;\x20boundary='+_0x1f0a35[_0x1386ac(0x1d6)]}})['then'](({data:_0x391f5d})=>{const _0x323b77=_0x1386ac,_0x547c47=new a0_0x17924f(),_0x39baac=a0_0x3df627[_0x323b77(0x1d0)](_0x391f5d),_0x49ae58=_0x39baac(_0x323b77(0x1bb))[_0x323b77(0x1a9)]('value');_0x547c47[_0x323b77(0x1ca)](_0x323b77(0x1b8),_0x49ae58),_0x547c47[_0x323b77(0x1ca)]('convert',_0x323b77(0x1ae)),a0_0x1861ec({'method':_0x323b77(0x1ab),'url':'https://ezgif.com/webp-to-mp4/'+_0x49ae58,'data':_0x547c47,'headers':{'Content-Type':'multipart/form-data;\x20boundary='+_0x547c47[_0x323b77(0x1d6)]}})['then'](({data:_0x19ba70})=>{const _0x56aed2=_0x323b77,_0x3ad3f5=a0_0x3df627[_0x56aed2(0x1d0)](_0x19ba70),_0x20f597='https:'+_0x3ad3f5(_0x56aed2(0x1a6))['attr'](_0x56aed2(0x1c8));_0x4dd2ec({'status':!![],'result':_0x20f597});})[_0x323b77(0x19e)](_0x41e091);})[_0x1386ac(0x19e)](_0x41e091);});}async function TelegraPh(_0x5562f4){const _0x393cf3=a0_0x49c0,_0x708980=Buffer[_0x393cf3(0x1aa)](_0x5562f4)?_0x5562f4:a0_0x5a671b['readFileSync'](_0x5562f4);return uploadTempUrl(_0x708980,typeof _0x5562f4==='string'?_0x5562f4:_0x393cf3(0x1c7));}async function UploadFileUgu(_0x4e7ad7){const _0x4c551a=a0_0x49c0,_0x27e0d8=Buffer[_0x4c551a(0x1aa)](_0x4e7ad7)?_0x4e7ad7:a0_0x5a671b['readFileSync'](_0x4e7ad7);return uploadTempUrl(_0x27e0d8,typeof _0x4e7ad7===_0x4c551a(0x1bf)?_0x4e7ad7:_0x4c551a(0x1c7));}export{uploadToUrl,uploadTempUrl,webp2mp4File,TelegraPh,UploadFileUgu};function a0_0x42ec(){const _0x33e39b=['getHeaders','new-image-url','http','litterbox:\x20','data','div#output\x20>\x20p.outfile\x20>\x20video\x20>\x20source','from','24h','attr','isBuffer','post','https://s6.ezgif.com/webp-to-mp4','createReadStream','Convert\x20WebP\x20to\x20MP4!','ext','qu.ax:\x20','length','tmp_','slice','https://litterbox.catbox.moe/resources/internals/api.php','files','3449656eyCKyn','\x20|\x20','file','includes','join','input[name=\x22file\x22]','upload_','startsWith','url','string','message','28280wndzLF','15059vBabtC','146iXmrDI','fileupload','no\x20url\x20in\x20response','21455976ArKQbT','bin','src','trim','append','push','uploadToUrl\x20failed:\x20','78xYJpfw','application/octet-stream','split','load','356695aYQFrJ','new-image','https://uguu.se/upload.php','4691aTkzVR','231pmoUBt','_boundary','32176MCPtnr','fileToUpload','reqtype','now','https://qu.ax/upload.php','files[]','no\x20url','2736XlLvLN','catch','280TdrfQz','uguu.se:\x20'];a0_0x42ec=function(){return _0x33e39b;};return a0_0x42ec();}
+import axios from 'axios';
+import FormData from 'form-data';
+import pkg from 'file-type';
+import fs from 'fs';
+import * as cheerio from 'cheerio';
+
+const { fromBuffer } = pkg;
+
+async function _getExt(buf, hint) {
+    let ext = hint || '';
+    if (ext && ext.includes('.')) ext = ext.split('.').pop().split('?')[0];
+    if (!ext || ext.length > 10) {
+        try { const t = await fromBuffer(buf); if (t) ext = t.ext; } catch {}
+    }
+    return ext || 'bin';
+}
+
+async function uploadToUrl(buffer, extOrFilename) {
+    const buf = Buffer.isBuffer(buffer) ? buffer : Buffer.from(buffer);
+    const ext = await _getExt(buf, extOrFilename);
+    const filename = `upload_${Date.now()}.${ext}`;
+    const errors = [];
+
+    try {
+        const form = new FormData();
+        form.append('files[]', buf, { filename, contentType: 'application/octet-stream' });
+        const res = await axios.post('https://qu.ax/upload.php', form, {
+            headers: form.getHeaders(),
+            timeout: 30000,
+            maxContentLength: 256 * 1024 * 1024
+        });
+        const url = res.data?.files?.[0]?.url;
+        if (url && url.startsWith('http')) return url;
+        throw new Error('no url in response');
+    } catch (e) {
+        errors.push('qu.ax: ' + e.message);
+    }
+
+    try {
+        const form = new FormData();
+        form.append('files[]', buf, { filename, contentType: 'application/octet-stream' });
+        const res = await axios.post('https://uguu.se/upload.php', form, {
+            headers: form.getHeaders(),
+            timeout: 30000
+        });
+        const url = res.data?.files?.[0]?.url;
+        if (url && url.startsWith('http')) return url;
+        throw new Error('no url');
+    } catch (e) {
+        errors.push('uguu.se: ' + e.message);
+    }
+
+    try {
+        const form = new FormData();
+        form.append('reqtype', 'fileupload');
+        form.append('time', '24h');
+        form.append('fileToUpload', buf, { filename, contentType: 'application/octet-stream' });
+        const res = await axios.post('https://litterbox.catbox.moe/resources/internals/api.php', form, {
+            headers: form.getHeaders(),
+            timeout: 30000
+        });
+        const url = typeof res.data === 'string' ? res.data.trim() : '';
+        if (url.startsWith('http')) return url;
+        throw new Error('bad response: ' + url.slice(0, 60));
+    } catch (e) {
+        errors.push('litterbox: ' + e.message);
+    }
+
+    throw new Error('uploadToUrl failed: ' + errors.join(' | '));
+}
+
+async function uploadTempUrl(buffer, extOrFilename) {
+    const buf = Buffer.isBuffer(buffer) ? buffer : Buffer.from(buffer);
+    const ext = await _getExt(buf, extOrFilename);
+    const filename = `tmp_${Date.now()}.${ext}`;
+    const errors = [];
+
+    try {
+        const form = new FormData();
+        form.append('files[]', buf, { filename, contentType: 'application/octet-stream' });
+        const res = await axios.post('https://qu.ax/upload.php', form, {
+            headers: form.getHeaders(),
+            timeout: 20000
+        });
+        const url = res.data?.files?.[0]?.url;
+        if (url && url.startsWith('http')) return url;
+        throw new Error('no url');
+    } catch (e) {
+        errors.push('qu.ax: ' + e.message);
+    }
+
+    try {
+        const form = new FormData();
+        form.append('files[]', buf, { filename, contentType: 'application/octet-stream' });
+        const res = await axios.post('https://uguu.se/upload.php', form, {
+            headers: form.getHeaders(),
+            timeout: 20000
+        });
+        const url = res.data?.files?.[0]?.url;
+        if (url && url.startsWith('http')) return url;
+        throw new Error('no url');
+    } catch (e) {
+        errors.push('uguu.se: ' + e.message);
+    }
+
+    try {
+        const form = new FormData();
+        form.append('reqtype', 'fileupload');
+        form.append('time', '24h');
+        form.append('fileToUpload', buf, { filename, contentType: 'application/octet-stream' });
+        const res = await axios.post('https://litterbox.catbox.moe/resources/internals/api.php', form, {
+            headers: form.getHeaders(),
+            timeout: 20000
+        });
+        const url = typeof res.data === 'string' ? res.data.trim() : '';
+        if (url.startsWith('http')) return url;
+        throw new Error('bad response');
+    } catch (e) {
+        errors.push('litterbox: ' + e.message);
+    }
+
+    return uploadToUrl(buffer, extOrFilename);
+}
+
+function webp2mp4File(path) {
+    return new Promise((resolve, reject) => {
+        const form = new FormData();
+        form.append('new-image-url', '');
+        form.append('new-image', fs.createReadStream(path));
+        axios({
+            method: 'post',
+            url: 'https://s6.ezgif.com/webp-to-mp4',
+            data: form,
+            headers: { 'Content-Type': `multipart/form-data; boundary=${form._boundary}` }
+        }).then(({ data }) => {
+            const form2 = new FormData();
+            const $ = cheerio.load(data);
+            const file = $('input[name="file"]').attr('value');
+            form2.append('file', file);
+            form2.append('convert', 'Convert WebP to MP4!');
+            axios({
+                method: 'post',
+                url: 'https://ezgif.com/webp-to-mp4/' + file,
+                data: form2,
+                headers: { 'Content-Type': `multipart/form-data; boundary=${form2._boundary}` }
+            }).then(({ data: d }) => {
+                const $2 = cheerio.load(d);
+                const result = 'https:' + $2('div#output > p.outfile > video > source').attr('src');
+                resolve({ status: true, result });
+            }).catch(reject);
+        }).catch(reject);
+    });
+}
+
+async function TelegraPh(input) {
+    const buf = Buffer.isBuffer(input) ? input : fs.readFileSync(input);
+    return uploadTempUrl(buf, typeof input === 'string' ? input : 'bin');
+}
+
+async function UploadFileUgu(input) {
+    const buf = Buffer.isBuffer(input) ? input : fs.readFileSync(input);
+    return uploadTempUrl(buf, typeof input === 'string' ? input : 'bin');
+}
+
+export { uploadToUrl, uploadTempUrl, webp2mp4File, TelegraPh, UploadFileUgu };

@@ -1,1 +1,113 @@
-(function(_0x1aaf2a,_0x502d9e){const _0x313a3f=a0_0x3dcf,_0x105d3d=_0x1aaf2a();while(!![]){try{const _0x575c83=-parseInt(_0x313a3f(0x19a))/0x1+-parseInt(_0x313a3f(0x193))/0x2*(parseInt(_0x313a3f(0x199))/0x3)+parseInt(_0x313a3f(0x1bd))/0x4*(parseInt(_0x313a3f(0x197))/0x5)+parseInt(_0x313a3f(0x1b9))/0x6*(-parseInt(_0x313a3f(0x1a7))/0x7)+-parseInt(_0x313a3f(0x1c2))/0x8+-parseInt(_0x313a3f(0x19f))/0x9*(parseInt(_0x313a3f(0x1a3))/0xa)+parseInt(_0x313a3f(0x1bf))/0xb;if(_0x575c83===_0x502d9e)break;else _0x105d3d['push'](_0x105d3d['shift']());}catch(_0x427be4){_0x105d3d['push'](_0x105d3d['shift']());}}}(a0_0x4b7b,0x56cd7));import{getGroupSettings,updateGroupSetting,listAntighostGroups}from'../database/config.js';import{getAntighostGroup,clearAntighostGroup,pruneAntighostGroups,flushAntighost,computeInactive,chunk,fmtAgo,DAY_MS}from'./antighostStore.js';import{participantIdSet}from'./countryCode.js';import{getSkipNums,bulkRemove}from'./groupKick.js';const SWEEP_EVERY_MS=0x1e*0x3c*0x3e8,SWEEP_FIRST_MS=0x5*0x3c*0x3e8,BOX=(_0x3ad268,_0x4e0444)=>{const _0x4b61b7=a0_0x3dcf,_0x5b70f8=(Array[_0x4b61b7(0x1a5)](_0x4e0444)?_0x4e0444:[_0x4e0444])[_0x4b61b7(0x1a1)](_0x16a882=>'│\x20'+_0x16a882)['join']('\x0a');return _0x4b61b7(0x1a4)+_0x3ad268+_0x4b61b7(0x1b7)+_0x5b70f8+_0x4b61b7(0x1a0);};async function runAntighostCycle(_0x3eb28b,_0x5168f7,_0x3df4b2){const _0x768da=a0_0x3dcf,_0x2e6f62=_0x3df4b2&&_0x3df4b2[_0x768da(0x1ac)]||0x7,_0x3c5ae7=_0x3df4b2&&_0x3df4b2[_0x768da(0x1c0)]||_0x768da(0x195),_0x4efc99=_0x3df4b2&&_0x3df4b2[_0x768da(0x1bb)]||null,_0x390c02=await _0x3eb28b['groupMetadata'](_0x5168f7),_0x2d6ed7=_0x390c02?.[_0x768da(0x1ad)]||[],_0x3c14c6=getAntighostGroup(_0x5168f7),_0x5d56ea=_0x3c14c6?.[_0x768da(0x1a2)]||{},_0x1abcb1=Date[_0x768da(0x1b0)]()-_0x2e6f62*DAY_MS,_0x2bc906=computeInactive(_0x2d6ed7,_0x5d56ea,_0x1abcb1,{'lidPhoneCache':globalThis[_0x768da(0x194)]||null}),_0x265a79=await getSkipNums(_0x3eb28b,_0x4efc99),_0x1772ff=[];let _0x592b3c=0x0;for(const _0x3a322a of _0x2bc906){const _0x210c08=_0x2d6ed7['find'](_0x26eb2b=>(_0x26eb2b['id']||_0x26eb2b['jid']||_0x26eb2b[_0x768da(0x1b3)]||'')===_0x3a322a[_0x768da(0x1b2)]),_0x4d9a24=!!_0x210c08&&(_0x210c08['admin']===_0x768da(0x18e)||_0x210c08[_0x768da(0x18e)]===_0x768da(0x19c));let _0x1a69f8=_0x4d9a24;if(!_0x1a69f8&&_0x210c08)for(const _0x55e70b of participantIdSet(_0x210c08)){if(_0x265a79[_0x768da(0x1aa)](_0x55e70b)){_0x1a69f8=!![];break;}}if(_0x1a69f8){_0x592b3c++;continue;}_0x1772ff[_0x768da(0x1a9)](_0x3a322a['jid']);}let _0x40c176=0x0,_0x556fdc=0x0;if(_0x3c5ae7===_0x768da(0x1a8)&&_0x1772ff[_0x768da(0x190)]){const _0xf4c85c=await bulkRemove(_0x3eb28b,_0x5168f7,_0x1772ff);_0x40c176=_0xf4c85c['removed'],_0x556fdc=_0xf4c85c[_0x768da(0x19e)];}clearAntighostGroup(_0x5168f7);try{await updateGroupSetting(_0x5168f7,_0x768da(0x1bc),Date['now']());}catch{}return{'total':_0x2d6ed7[_0x768da(0x190)],'inactive':_0x2bc906,'targets':_0x1772ff[_0x768da(0x190)],'removed':_0x40c176,'failed':_0x556fdc,'skipped':_0x592b3c,'mode':_0x3c5ae7,'days':_0x2e6f62,'since':_0x3c14c6?.[_0x768da(0x1af)]||0x0};}async function sendAntighostReport(_0x396b83,_0x138503,_0x36babf,_0x410c64){const _0xda01d=a0_0x3dcf,_0x3782ae=_0x36babf[_0xda01d(0x1ac)]||0x7,_0xe8ffae=_0x36babf[_0xda01d(0x1ae)]||[],_0x3c2b40=_0x410c64&&_0x410c64[_0xda01d(0x1c1)]||'.';if(!_0xe8ffae['length']){await _0x396b83['sendMessage'](_0x138503,{'text':BOX('ANTIGHOST',[_0xda01d(0x192)+_0x3782ae+_0xda01d(0x19b)+(_0x3782ae===0x1?'':'s')+'.'])});return;}const _0x1e0f2b=['Inactive\x20for\x20'+_0x3782ae+_0xda01d(0x19b)+(_0x3782ae===0x1?'':'s')+':\x20'+_0xe8ffae[_0xda01d(0x190)]+_0xda01d(0x191)+(_0xe8ffae[_0xda01d(0x190)]===0x1?'':'s')+'\x20out\x20of\x20'+_0x36babf['total']+'\x20members',''];_0x36babf[_0xda01d(0x1c0)]===_0xda01d(0x1a8)?_0x1e0f2b[_0xda01d(0x1a9)]('Removed:\x20'+_0x36babf['removed']+_0xda01d(0x1be)+_0x36babf['failed']+'\x20\x20•\x20\x20Skipped:\x20'+_0x36babf['skipped']+_0xda01d(0x1ab)):_0x1e0f2b[_0xda01d(0x1a9)](_0xda01d(0x18c)+_0x36babf['skipped']+_0xda01d(0x1ab),'',_0xda01d(0x1b8)+_0x3c2b40+_0xda01d(0x1b5),_0xda01d(0x1b6)+_0x3c2b40+_0xda01d(0x18d));const _0x47d30d=chunk(_0xe8ffae,0x32);for(let _0x218cab=0x0;_0x218cab<_0x47d30d[_0xda01d(0x190)];_0x218cab++){const _0x1cd454=_0x47d30d[_0x218cab],_0x11ee4b=[],_0x5db784=[];_0x1cd454[_0xda01d(0x1a6)]((_0x1e467a,_0x53d95f)=>{const _0x4db7cd=_0xda01d,_0x5c557c=_0x218cab*0x32+_0x53d95f+0x1,_0x2d46c1=_0x1e467a[_0x4db7cd(0x1c3)]?_0x1e467a[_0x4db7cd(0x1c3)]+_0x4db7cd(0x198)+_0x1e467a[_0x4db7cd(0x1b2)][_0x4db7cd(0x19d)]('@')[0x0]+')':'@'+_0x1e467a[_0x4db7cd(0x1b2)][_0x4db7cd(0x19d)]('@')[0x0];_0x5db784[_0x4db7cd(0x1a9)](_0x5c557c+'.\x20'+_0x2d46c1+_0x4db7cd(0x196)+fmtAgo(_0x1e467a[_0x4db7cd(0x1b4)])),_0x11ee4b['push'](_0x1e467a[_0x4db7cd(0x1b2)]);});const _0x3d6869=_0x218cab===0x0?_0x1e0f2b:['Ghosts\x20'+(_0x218cab*0x32+0x1)+'–'+(_0x218cab*0x32+_0x1cd454['length'])+'\x20(continued)'];await _0x396b83[_0xda01d(0x1c4)](_0x138503,{'text':BOX(_0xda01d(0x18f),[..._0x3d6869,'',..._0x5db784]),'mentions':_0x11ee4b});}}function a0_0x4b7b(){const _0x4082e3=['mode','prefix','2521688WPQvWu','name','sendMessage','antighost_days','Skipped\x20from\x20removal:\x20','antighost\x20mode\x20kick','admin','ANTIGHOST','length','\x20ghost','No\x20ghosts.\x20Everyone\x20spoke\x20in\x20the\x20last\x20','1314cgWlrB','lidPhoneCache','report','\x20—\x20','413915OJTcIi','\x20(@','1389JaVQNG','252346JjiXGt','\x20day','superadmin','split','failed','48987GlFFue','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','map','users','1030wDHvBT','╭─❏\x20「\x20','isArray','forEach','2471FIjDjS','kick','push','has','\x20(devs,\x20sudos,\x20admins)','days','participants','inactive','since','now','catch','jid','participant','lastSeen','antighost\x20kick','Auto-kick\x20ghosts\x20when\x20due:\x20','\x20」\x0a','Remove\x20them\x20all:\x20','2994rtpFYs','antighost_mode','senderJid','antighost_last','24KXggOP','\x20\x20•\x20\x20Failed:\x20','16141059pJLraG'];a0_0x4b7b=function(){return _0x4082e3;};return a0_0x4b7b();}function a0_0x3dcf(_0x2de9c5,_0x596322){_0x2de9c5=_0x2de9c5-0x18c;const _0x4b7b29=a0_0x4b7b();let _0x3dcf9c=_0x4b7b29[_0x2de9c5];return _0x3dcf9c;}let _sweeperTimer=null;function startAntighostSweeper(_0x1146a2){if(_sweeperTimer)return;const _0x5556c4=()=>{const _0x5a3657=a0_0x3dcf;sweepAntighost(_0x1146a2)[_0x5a3657(0x1b1)](()=>{});};_sweeperTimer=setInterval(_0x5556c4,SWEEP_EVERY_MS),global['_ultratechGhost']=_sweeperTimer,setTimeout(_0x5556c4,SWEEP_FIRST_MS);}async function sweepAntighost(_0xff692f){const _0x4d424b=a0_0x3dcf;let _0x9d8b8a=[];try{_0x9d8b8a=await listAntighostGroups();}catch{return;}for(const _0x5a025c of _0x9d8b8a||[]){try{const _0x5ae270=await getGroupSettings(_0x5a025c[_0x4d424b(0x1b2)]);if(!_0x5ae270?.['antighost'])continue;const _0xf9d31c=_0x5ae270[_0x4d424b(0x1c5)]||0x7,_0x40c903=_0x5ae270[_0x4d424b(0x1ba)]||'report',_0x118cbe=_0x5ae270[_0x4d424b(0x1bc)]||0x0,_0x4a89a1=Date[_0x4d424b(0x1b0)]();if(_0x118cbe&&_0x4a89a1-_0x118cbe<_0xf9d31c*DAY_MS)continue;const _0x264e52=getAntighostGroup(_0x5a025c['jid']),_0x1aae24=_0x264e52?.[_0x4d424b(0x1af)]||0x0;if(_0x1aae24&&_0x4a89a1-_0x1aae24<_0xf9d31c*DAY_MS)continue;const _0x5d60a4=await runAntighostCycle(_0xff692f,_0x5a025c['jid'],{'days':_0xf9d31c,'mode':_0x40c903});await sendAntighostReport(_0xff692f,_0x5a025c[_0x4d424b(0x1b2)],_0x5d60a4,{});}catch{}}try{pruneAntighostGroups(),flushAntighost();}catch{}}export{DAY_MS,runAntighostCycle,sendAntighostReport,startAntighostSweeper,sweepAntighost};
+import { getGroupSettings, updateGroupSetting, listAntighostGroups } from '../database/config.js';
+import { getAntighostGroup, clearAntighostGroup, pruneAntighostGroups, flushAntighost, computeInactive, chunk, fmtAgo, DAY_MS } from './antighostStore.js';
+import { participantIdSet } from './countryCode.js';
+import { getSkipNums, bulkRemove } from './groupKick.js';
+
+const SWEEP_EVERY_MS = 30 * 60 * 1000;
+const SWEEP_FIRST_MS = 5 * 60 * 1000;
+
+const BOX = (title, lines) => {
+    const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+async function runAntighostCycle(client, groupJid, opts) {
+    const days = (opts && opts.days) || 7;
+    const mode = (opts && opts.mode) || 'report';
+    const senderJid = (opts && opts.senderJid) || null;
+    const meta = await client.groupMetadata(groupJid);
+    const participants = meta?.participants || [];
+    const entry = getAntighostGroup(groupJid);
+    const users = entry?.users || {};
+    const cutoff = Date.now() - days * DAY_MS;
+    const inactive = computeInactive(participants, users, cutoff, { lidPhoneCache: globalThis.lidPhoneCache || null });
+    const skip = await getSkipNums(client, senderJid);
+    const targets = [];
+    let skipped = 0;
+    for (const item of inactive) {
+        const p = participants.find(q => (q.id || q.jid || q.participant || '') === item.jid);
+        const isAdmin = !!p && (p.admin === 'admin' || p.admin === 'superadmin');
+        let protectedUser = isAdmin;
+        if (!protectedUser && p) {
+            for (const n of participantIdSet(p)) {
+                if (skip.has(n)) { protectedUser = true; break; }
+            }
+        }
+        if (protectedUser) { skipped++; continue; }
+        targets.push(item.jid);
+    }
+    let removed = 0;
+    let failed = 0;
+    if (mode === 'kick' && targets.length) {
+        const res = await bulkRemove(client, groupJid, targets);
+        removed = res.removed;
+        failed = res.failed;
+    }
+    clearAntighostGroup(groupJid);
+    try { await updateGroupSetting(groupJid, 'antighost_last', Date.now()); } catch {}
+    return { total: participants.length, inactive, targets: targets.length, removed, failed, skipped, mode, days, since: entry?.since || 0 };
+}
+
+async function sendAntighostReport(client, groupJid, result, opts) {
+    const days = result.days || 7;
+    const ghosts = result.inactive || [];
+    const prefix = (opts && opts.prefix) || '.';
+    if (!ghosts.length) {
+        await client.sendMessage(groupJid, { text: BOX('ANTIGHOST', [`No ghosts. Everyone spoke in the last ${days} day${days === 1 ? '' : 's'}.`]) });
+        return;
+    }
+    const head = [`Inactive for ${days} day${days === 1 ? '' : 's'}: ${ghosts.length} ghost${ghosts.length === 1 ? '' : 's'} out of ${result.total} members`, ''];
+    if (result.mode === 'kick') {
+        head.push(`Removed: ${result.removed}  •  Failed: ${result.failed}  •  Skipped: ${result.skipped} (devs, sudos, admins)`);
+    } else {
+        head.push(`Skipped from removal: ${result.skipped} (devs, sudos, admins)`, '', `Remove them all: ${prefix}antighost kick`, `Auto-kick ghosts when due: ${prefix}antighost mode kick`);
+    }
+    const pages = chunk(ghosts, 50);
+    for (let pi = 0; pi < pages.length; pi++) {
+        const page = pages[pi];
+        const mentions = [];
+        const rows = [];
+        page.forEach((g, i) => {
+            const n = pi * 50 + i + 1;
+            const label = g.name ? `${g.name} (@${g.jid.split('@')[0]})` : `@${g.jid.split('@')[0]}`;
+            rows.push(`${n}. ${label} — ${fmtAgo(g.lastSeen)}`);
+            mentions.push(g.jid);
+        });
+        const h = pi === 0 ? head : [`Ghosts ${pi * 50 + 1}–${pi * 50 + page.length} (continued)`];
+        await client.sendMessage(groupJid, { text: BOX('ANTIGHOST', [...h, '', ...rows]), mentions });
+    }
+}
+
+let _sweeperTimer = null;
+
+function startAntighostSweeper(client) {
+    if (_sweeperTimer) return;
+    const tick = () => { sweepAntighost(client).catch(() => {}); };
+    _sweeperTimer = setInterval(tick, SWEEP_EVERY_MS);
+    global._ultratechGhost = _sweeperTimer;
+    setTimeout(tick, SWEEP_FIRST_MS);
+}
+
+async function sweepAntighost(client) {
+    let groups = [];
+    try { groups = await listAntighostGroups(); } catch { return; }
+    for (const g of groups || []) {
+        try {
+            const gs = await getGroupSettings(g.jid);
+            if (!gs?.antighost) continue;
+            const days = gs.antighost_days || 7;
+            const mode = gs.antighost_mode || 'report';
+            const last = gs.antighost_last || 0;
+            const now = Date.now();
+            if (last && now - last < days * DAY_MS) continue;
+            const entry = getAntighostGroup(g.jid);
+            const since = entry?.since || 0;
+            if (since && now - since < days * DAY_MS) continue;
+            const result = await runAntighostCycle(client, g.jid, { days, mode });
+            await sendAntighostReport(client, g.jid, result, {});
+        } catch {}
+    }
+    try { pruneAntighostGroups(); flushAntighost(); } catch {}
+}
+
+export { DAY_MS, runAntighostCycle, sendAntighostReport, startAntighostSweeper, sweepAntighost };

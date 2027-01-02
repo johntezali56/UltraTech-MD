@@ -1,1 +1,71 @@
-const a0_0x1acfad=a0_0x24e5;function a0_0x24e5(_0x49138a,_0x48d08a){_0x49138a=_0x49138a-0x1d4;const _0x346d14=a0_0x346d();let _0x24e570=_0x346d14[_0x49138a];return _0x24e570;}function a0_0x346d(){const _0x8ae218=['28FYASfc','\x0a```\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','.js\x0a│\x20Size:\x20','trim','getfunc\x20<name>\x0a│\x20\x0a│\x20Available\x20features:\x0a','from','╭─❏\x20「\x20FEATURE\x20FILE」\x0a│\x20File:\x20','chat','38855rLfOyh','application/javascript','.js','╭─❏\x20「\x20GETFUNC\x20」\x0a│\x20📄\x20','replace','880668tjcOLU','ownerNumber','message','map','7712ysNMor','split','readdir','slice','join','╭─❏\x20「\x20GETFUNC\x20」\x0a│\x20•\x20','\x20chars\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','@s.whatsapp.net','4770292OjHYRC','\x22\x20not\x20found\x20in\x20features/.\x0a│\x20\x0a│\x20Available:\x0a','utf8','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','6805WUBeCZ','5844vDcIrb','sendMessage','207102URfxmR','6318120GiejPJ','filter','│\x20(none\x20found)','4186kLeLsJ','reactKey','length','╭─❏\x20「\x20GETFUNC」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x20Usage:\x20','readFile','endsWith'];a0_0x346d=function(){return _0x8ae218;};return a0_0x346d();}(function(_0xb7ec3b,_0x25f55c){const _0x4ad39c=a0_0x24e5,_0x1df271=_0xb7ec3b();while(!![]){try{const _0x1145fa=parseInt(_0x4ad39c(0x1dc))/0x1+parseInt(_0x4ad39c(0x1d4))/0x2*(parseInt(_0x4ad39c(0x1f4))/0x3)+-parseInt(_0x4ad39c(0x1ed))/0x4+-parseInt(_0x4ad39c(0x1f1))/0x5*(-parseInt(_0x4ad39c(0x1f2))/0x6)+parseInt(_0x4ad39c(0x1f8))/0x7*(parseInt(_0x4ad39c(0x1e5))/0x8)+-parseInt(_0x4ad39c(0x1e1))/0x9+-parseInt(_0x4ad39c(0x1f5))/0xa;if(_0x1145fa===_0x25f55c)break;else _0x1df271['push'](_0x1df271['shift']());}catch(_0x283f01){_0x1df271['push'](_0x1df271['shift']());}}}(a0_0x346d,0xf085c));import{config}from'../../configuration/settings.js';import{promises as a0_0x38bbe1}from'fs';import a0_0x404738 from'path';import{fileURLToPath}from'url';import{dirname}from'path';import{sendInteractive}from'../../libraries/sendInteractive.js';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename),normalizeNumber=_0x24609d=>{const _0x9311bf=a0_0x24e5;if(!_0x24609d)return'';return _0x24609d[_0x9311bf(0x1e6)]('@')[0x0]['split'](':')[0x0][_0x9311bf(0x1e0)](/\D/g,'')+_0x9311bf(0x1ec);},DEVELOPER=normalizeNumber(config[a0_0x1acfad(0x1e2)]),FEATURES_DIR=a0_0x404738[a0_0x1acfad(0x1e9)](__dirname,'..','..','features');export default async _0x3d74cd=>{const _0x4922a9=a0_0x1acfad,{client:_0x27b7c0,m:_0x3359ee,text:_0x5d1862,prefix:_0x105ea5}=_0x3d74cd;await _0x27b7c0[_0x4922a9(0x1f3)](_0x3359ee[_0x4922a9(0x1db)],{'react':{'text':'🔍','key':_0x3359ee[_0x4922a9(0x1f9)]}});if(normalizeNumber(_0x3359ee['sender'])!==DEVELOPER)return await _0x27b7c0[_0x4922a9(0x1f3)](_0x3359ee[_0x4922a9(0x1db)],{'react':{'text':'⌛','key':_0x3359ee[_0x4922a9(0x1f9)]}}),await sendInteractive(_0x27b7c0,_0x3359ee,'╭─❏\x20「\x20ACCESS\x20DENIED」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x20This\x20command\x20is\x20restricted\x20to\x20the\x20bot\x20owner.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(!_0x5d1862){let _0x1d022e=[];try{const _0xd752ef=await a0_0x38bbe1['readdir'](FEATURES_DIR);_0x1d022e=_0xd752ef[_0x4922a9(0x1f6)](_0x551b65=>_0x551b65['endsWith']('.js'));}catch{}const _0x587cbc=_0x1d022e[_0x4922a9(0x1e4)](_0x3fff26=>_0x4922a9(0x1ea)+_0x3fff26[_0x4922a9(0x1e0)]('.js',''))['join']('\x0a');return await sendInteractive(_0x27b7c0,_0x3359ee,_0x4922a9(0x1fb)+_0x105ea5+_0x4922a9(0x1d8)+(_0x587cbc||_0x4922a9(0x1f7))+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}const _0x1bd79f=_0x5d1862['trim']()['endsWith']('.js')?_0x5d1862[_0x4922a9(0x1d7)]()[_0x4922a9(0x1e8)](0x0,-0x3):_0x5d1862['trim'](),_0x4bbf2c=a0_0x404738[_0x4922a9(0x1e9)](FEATURES_DIR,_0x1bd79f+_0x4922a9(0x1de));try{const _0x2ca389=await a0_0x38bbe1[_0x4922a9(0x1fc)](_0x4bbf2c,'utf8'),_0x545d9c=Buffer[_0x4922a9(0x1d9)](_0x2ca389,_0x4922a9(0x1ef));await sendInteractive(_0x27b7c0,_0x3359ee,_0x4922a9(0x1da)+_0x1bd79f+_0x4922a9(0x1d6)+_0x2ca389[_0x4922a9(0x1fa)]+'\x20chars\x0a│\x20\x0a```javascript\x0a'+_0x2ca389+_0x4922a9(0x1d5)),await _0x27b7c0['sendMessage'](_0x3359ee[_0x4922a9(0x1db)],{'document':_0x545d9c,'fileName':_0x1bd79f+_0x4922a9(0x1de),'mimetype':_0x4922a9(0x1dd),'caption':_0x4922a9(0x1df)+_0x1bd79f+'.js\x0a│\x20Folder:\x20features/\x0a│\x20Size:\x20'+_0x2ca389[_0x4922a9(0x1fa)]+_0x4922a9(0x1eb)});}catch(_0x304e62){if(_0x304e62['code']==='ENOENT'){let _0x55b9cb=[];try{const _0x5d910c=await a0_0x38bbe1[_0x4922a9(0x1e7)](FEATURES_DIR);_0x55b9cb=_0x5d910c[_0x4922a9(0x1f6)](_0x47878d=>_0x47878d[_0x4922a9(0x1fd)](_0x4922a9(0x1de)));}catch{}const _0xd764a3=_0x55b9cb[_0x4922a9(0x1e4)](_0x1ae5d6=>_0x4922a9(0x1ea)+_0x1ae5d6[_0x4922a9(0x1e0)](_0x4922a9(0x1de),''))[_0x4922a9(0x1e9)]('\x0a');return await sendInteractive(_0x27b7c0,_0x3359ee,'╭─❏\x20「\x20NOT\x20FOUND」\x0a\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x20\x22'+_0x1bd79f+_0x4922a9(0x1ee)+(_0xd764a3||'│\x20(none\x20found)')+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}return await sendInteractive(_0x27b7c0,_0x3359ee,'╭─❏\x20「\x20ERROR」\x0a\x20\x20\x20\x20\x20\x20\x20\x20await\x20client.sendMessage(m.chat,\x20{\x20react:\x20{\x20text:\x20\x27✅\x27,\x20key:\x20m.reactKey\x20}\x20}).catch(()\x20=>\x20{});\x0a│\x20Error\x20reading\x20file:\x20'+_0x304e62[_0x4922a9(0x1e3)]+_0x4922a9(0x1f0));}};
+import { config } from '../../configuration/settings.js';
+import { promises as fs } from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+const normalizeNumber = (jid) => {
+    if (!jid) return '';
+    return jid.split('@')[0].split(':')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+};
+
+const DEVELOPER = normalizeNumber(config.ownerNumber);
+const FEATURES_DIR = path.join(__dirname, '..', '..', 'features');
+
+export default async (context) => {
+    const { client, m, text, prefix } = context;
+    await client.sendMessage(m.chat, { react: { text: '🔍', key: m.reactKey } });
+
+    if (normalizeNumber(m.sender) !== DEVELOPER) {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        return await sendInteractive(client, m, `╭─❏ 「 ACCESS DENIED」
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│ This command is restricted to the bot owner.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    if (!text) {
+        let files = [];
+        try { const entries = await fs.readdir(FEATURES_DIR); files = entries.filter(f => f.endsWith('.js')); } catch {}
+        const fileList = files.map(f => `╭─❏ 「 GETFUNC 」
+│ • ${f.replace('.js', '')}`).join('\n');
+        return await sendInteractive(client, m, `╭─❏ 「 GETFUNC」
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│ Usage: ${prefix}getfunc <name>\n│ \n│ Available features:\n${fileList || '│ (none found)'}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    const funcName = text.trim().endsWith('.js') ? text.trim().slice(0, -3) : text.trim();
+    const filePath = path.join(FEATURES_DIR, `${funcName}.js`);
+
+    try {
+        const data = await fs.readFile(filePath, 'utf8');
+        const fileBuffer = Buffer.from(data, 'utf8');
+
+        await sendInteractive(client, m, `╭─❏ 「 FEATURE FILE」
+│ File: ${funcName}.js\n│ Size: ${data.length} chars\n│ \n\`\`\`javascript\n${data}\n\`\`\`\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        await client.sendMessage(m.chat, {
+            document: fileBuffer,
+            fileName: `${funcName}.js`,
+            mimetype: 'application/javascript',
+            caption: `╭─❏ 「 GETFUNC 」
+│ 📄 ${funcName}.js\n│ Folder: features/\n│ Size: ${data.length} chars\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        });
+
+    } catch (err) {
+        if (err.code === 'ENOENT') {
+            let files = [];
+            try { const entries = await fs.readdir(FEATURES_DIR); files = entries.filter(f => f.endsWith('.js')); } catch {}
+            const fileList = files.map(f => `╭─❏ 「 GETFUNC 」
+│ • ${f.replace('.js', '')}`).join('\n');
+            return await sendInteractive(client, m, `╭─❏ 「 NOT FOUND」
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│ "${funcName}" not found in features/.\n│ \n│ Available:\n${fileList || '│ (none found)'}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        return await sendInteractive(client, m, `╭─❏ 「 ERROR」
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+│ Error reading file: ${err.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

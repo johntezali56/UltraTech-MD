@@ -1,1 +1,155 @@
-const a0_0x2adbfe=a0_0x5788;function a0_0x26a8(){const _0xd2792b=['12888GtAIQf','280oUhCkQ','selectedId','deviceSentMessage','327JziwSb','nativeFlowResponseMessage','chat','reactKey','7053414CjpuMU','viewOnceMessageV2','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20That\x20mail\x20session\x20expired.\x20Create\x20a\x20new\x20one\x20with\x20tempmail.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Copy\x20Email','190737UQLYTb','relayMessage','╭─❏\x20「\x20Tᴇᴍᴘ\x20Mᴀɪʟ」\x0a│\x20TEMPORARY\x20EMAIL\x20CREATED!\x0a│\x20\x0a│\x20YOUR\x20EMAIL:\x0a│\x20','tempmailcreate','4014595hctXOf','\x0a│\x20\x0a│\x20Tap\x20Check\x20Inbox\x20below\x20to\x20view\x20your\x20mails\x0a╰───────────────','has','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20','message','user','Invalid\x20session','44bbUCKR','sendMessage','stringify','templateButtonReplyMessage','ephemeralMessage','TempMail\x20error:','11OiRFat','tempemail','Check\x20Inbox','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','cta_copy','23638ctVQnp','paramsJson','string','key','viewOnceMessageV2Extension','messages.upsert','16968910ClMOqB','2387756SvDktN','remoteJid','includes','tempinbox_','viewOnceMessage','tempmail'];a0_0x26a8=function(){return _0xd2792b;};return a0_0x26a8();}(function(_0xbb69f8,_0x3f4dd1){const _0xed56e5=a0_0x5788,_0x2d7bd0=_0xbb69f8();while(!![]){try{const _0x23d9ae=parseInt(_0xed56e5(0x15f))/0x1*(parseInt(_0xed56e5(0x16a))/0x2)+parseInt(_0xed56e5(0x17b))/0x3*(parseInt(_0xed56e5(0x177))/0x4)+-parseInt(_0xed56e5(0x158))/0x5+parseInt(_0xed56e5(0x17f))/0x6+parseInt(_0xed56e5(0x171))/0x7+parseInt(_0xed56e5(0x178))/0x8*(parseInt(_0xed56e5(0x154))/0x9)+-parseInt(_0xed56e5(0x170))/0xa*(parseInt(_0xed56e5(0x165))/0xb);if(_0x23d9ae===_0x3f4dd1)break;else _0x2d7bd0['push'](_0x2d7bd0['shift']());}catch(_0x1fea14){_0x2d7bd0['push'](_0x2d7bd0['shift']());}}}(a0_0x26a8,0x99c60));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';import{createTempMail,checkTempInbox,formatInboxText,registerSessionCode,resolveSessionCode}from'../../libraries/tempMail.js';const handledTaps=new Set();let tapListenerRegistered=![];const unwrapContent=_0x389cbd=>{const _0x505d02=a0_0x5788;let _0x52240c=_0x389cbd?.[_0x505d02(0x15c)];while(_0x52240c){if(_0x52240c[_0x505d02(0x17a)]?.['message']){_0x52240c=_0x52240c['deviceSentMessage'][_0x505d02(0x15c)];continue;}if(_0x52240c['ephemeralMessage']?.['message']){_0x52240c=_0x52240c[_0x505d02(0x163)]['message'];continue;}if(_0x52240c[_0x505d02(0x175)]?.['message']){_0x52240c=_0x52240c[_0x505d02(0x175)][_0x505d02(0x15c)];continue;}if(_0x52240c[_0x505d02(0x151)]?.[_0x505d02(0x15c)]){_0x52240c=_0x52240c[_0x505d02(0x151)]['message'];continue;}if(_0x52240c[_0x505d02(0x16e)]?.[_0x505d02(0x15c)]){_0x52240c=_0x52240c[_0x505d02(0x16e)][_0x505d02(0x15c)];continue;}break;}return _0x52240c;},registerTapListener=_0x1999a7=>{const _0xc95027=a0_0x5788;if(tapListenerRegistered)return;tapListenerRegistered=!![],_0x1999a7['ev']['on'](_0xc95027(0x16f),async _0x1eff36=>{const _0x46d872=_0xc95027;try{for(const _0x18265e of _0x1eff36['messages']||[]){try{if(!_0x18265e[_0x46d872(0x15c)])continue;if(handledTaps[_0x46d872(0x15a)](_0x18265e[_0x46d872(0x16d)]['id']))continue;const _0x218fb2=unwrapContent(_0x18265e);let _0x58a03f='';const _0x346431=_0x218fb2?.['interactiveResponseMessage']?.[_0x46d872(0x17c)];if(_0x346431)try{const _0x15a7fa=typeof _0x346431[_0x46d872(0x16b)]===_0x46d872(0x16c)?JSON['parse'](_0x346431['paramsJson']||'{}'):_0x346431[_0x46d872(0x16b)]||{};_0x58a03f=_0x15a7fa['id']||_0x15a7fa[_0x46d872(0x179)]||'';}catch{}!_0x58a03f&&_0x218fb2?.[_0x46d872(0x162)]?.[_0x46d872(0x179)]&&(_0x58a03f=_0x218fb2['templateButtonReplyMessage'][_0x46d872(0x179)]);const _0x149d22=typeof _0x58a03f==='string'?_0x58a03f['match'](/^tempinbox_([a-z0-9]+)$/):null;if(!_0x149d22)continue;handledTaps['add'](_0x18265e[_0x46d872(0x16d)]['id']);const _0x509951=_0x18265e[_0x46d872(0x16d)][_0x46d872(0x172)],_0xc23446=resolveSessionCode(_0x149d22[0x1]);if(!_0xc23446){await _0x1999a7[_0x46d872(0x160)](_0x509951,{'text':_0x46d872(0x152)});continue;}try{const {total:_0x2cd775,emails:_0x272a9f}=await checkTempInbox(_0xc23446);await _0x1999a7[_0x46d872(0x160)](_0x509951,{'text':formatInboxText(_0x2cd775,_0x272a9f)});}catch(_0x517d7f){const _0x91ecb2=_0x517d7f[_0x46d872(0x15c)][_0x46d872(0x173)](_0x46d872(0x15e))?'That\x20session\x20ID\x20is\x20trash.\x20Create\x20a\x20new\x20email\x20with\x20tempmail\x20first.':'Failed\x20to\x20check\x20inbox.\x20The\x20email\x20provider\x20is\x20not\x20responding,\x20try\x20again\x20in\x20a\x20bit.';await _0x1999a7['sendMessage'](_0x509951,{'text':_0x46d872(0x15b)+_0x91ecb2+_0x46d872(0x168)});}}catch{}}}catch{}});};function a0_0x5788(_0xa0a549,_0x37d8fe){_0xa0a549=_0xa0a549-0x151;const _0x26a858=a0_0x26a8();let _0x578802=_0x26a858[_0xa0a549];return _0x578802;}export default{'name':a0_0x2adbfe(0x176),'aliases':[a0_0x2adbfe(0x166),a0_0x2adbfe(0x157)],'description':'Create\x20temporary\x20email\x20for\x20disposable\x20inbox','run':async _0x36d083=>{const _0x5e465b=a0_0x2adbfe,{client:_0x11cde8,m:_0x2473ec,prefix:_0x3b03ae}=_0x36d083;registerTapListener(_0x11cde8),await _0x11cde8[_0x5e465b(0x160)](_0x2473ec[_0x5e465b(0x17d)],{'react':{'text':'⌛','key':_0x2473ec[_0x5e465b(0x17e)]}});try{const {email:_0x15db2a,sessionId:_0x576a50}=await createTempMail(),_0xe3376c=registerSessionCode(_0x576a50);await _0x11cde8[_0x5e465b(0x160)](_0x2473ec[_0x5e465b(0x17d)],{'react':{'text':'','key':_0x2473ec[_0x5e465b(0x17e)]}});const _0xd60e8b=_0x5e465b(0x156)+_0x15db2a+_0x5e465b(0x159);try{const _0x164418=generateWAMessageFromContent(_0x2473ec['chat'],{'interactiveMessage':{'body':{'text':_0xd60e8b},'footer':{'text':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},'header':{'title':'Temp\x20Mail','subtitle':'','hasMediaAttachment':![]},'nativeFlowMessage':{'messageParamsJson':'{}','buttons':[{'name':_0x5e465b(0x169),'buttonParamsJson':JSON[_0x5e465b(0x161)]({'display_text':_0x5e465b(0x153),'copy_code':_0x15db2a})},{'name':'quick_reply','buttonParamsJson':JSON['stringify']({'display_text':_0x5e465b(0x167),'id':_0x5e465b(0x174)+_0xe3376c})}]},'contextInfo':{}}},{'userJid':_0x11cde8[_0x5e465b(0x15d)]?.['id']});await _0x11cde8[_0x5e465b(0x155)](_0x2473ec[_0x5e465b(0x17d)],_0x164418[_0x5e465b(0x15c)],{'messageId':_0x164418[_0x5e465b(0x16d)]['id']});}catch{await sendInteractive(_0x11cde8,_0x2473ec,_0x5e465b(0x156)+_0x15db2a+'\x0a│\x20\x0a│\x20SESSION\x20ID:\x0a│\x20'+_0x576a50+'\x0a│\x20\x0a│\x20HOW\x20TO\x20CHECK\x20INBOX:\x0a│\x20'+_0x3b03ae+'tempinbox\x20'+_0x576a50+_0x5e465b(0x168));}}catch(_0x445e31){console['error'](_0x5e465b(0x164),_0x445e31[_0x5e465b(0x15c)]),await _0x11cde8['sendMessage'](_0x2473ec[_0x5e465b(0x17d)],{'react':{'text':'','key':_0x2473ec[_0x5e465b(0x17e)]}}),await sendInteractive(_0x11cde8,_0x2473ec,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Failed\x20to\x20create\x20temporary\x20email.\x20All\x20email\x20providers\x20are\x20down\x20right\x20now,\x20try\x20again\x20in\x20a\x20bit.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { createTempMail, checkTempInbox, formatInboxText, registerSessionCode, resolveSessionCode } from '../../libraries/tempMail.js';
+
+const handledTaps = new Set();
+let tapListenerRegistered = false;
+
+const unwrapContent = (rawMsg) => {
+    let content = rawMsg?.message;
+    while (content) {
+        if (content.deviceSentMessage?.message) { content = content.deviceSentMessage.message; continue; }
+        if (content.ephemeralMessage?.message) { content = content.ephemeralMessage.message; continue; }
+        if (content.viewOnceMessage?.message) { content = content.viewOnceMessage.message; continue; }
+        if (content.viewOnceMessageV2?.message) { content = content.viewOnceMessageV2.message; continue; }
+        if (content.viewOnceMessageV2Extension?.message) { content = content.viewOnceMessageV2Extension.message; continue; }
+        break;
+    }
+    return content;
+};
+
+const registerTapListener = (client) => {
+    if (tapListenerRegistered) return;
+    tapListenerRegistered = true;
+    client.ev.on('messages.upsert', async (update) => {
+        try {
+            for (const msg of update.messages || []) {
+                try {
+                    if (!msg.message) continue;
+                    if (handledTaps.has(msg.key.id)) continue;
+                    const content = unwrapContent(msg);
+                    let tapId = '';
+                    const resp = content?.interactiveResponseMessage?.nativeFlowResponseMessage;
+                    if (resp) {
+                        try {
+                            const params = typeof resp.paramsJson === 'string' ? JSON.parse(resp.paramsJson || '{}') : (resp.paramsJson || {});
+                            tapId = params.id || params.selectedId || '';
+                        } catch {}
+                    }
+                    if (!tapId && content?.templateButtonReplyMessage?.selectedId) {
+                        tapId = content.templateButtonReplyMessage.selectedId;
+                    }
+                    const match = typeof tapId === 'string' ? tapId.match(/^tempinbox_([a-z0-9]+)$/) : null;
+                    if (!match) continue;
+                    handledTaps.add(msg.key.id);
+                    const chat = msg.key.remoteJid;
+                    const sessionId = resolveSessionCode(match[1]);
+                    if (!sessionId) {
+                        await client.sendMessage(chat, { text: `╭─❏ 「 Eʀʀᴏʀ」
+│ That mail session expired. Create a new one with tempmail.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` });
+                        continue;
+                    }
+                    try {
+                        const { total, emails } = await checkTempInbox(sessionId);
+                        await client.sendMessage(chat, { text: formatInboxText(total, emails) });
+                    } catch (error) {
+                        const errorMessage = error.message.includes('Invalid session')
+                            ? 'That session ID is trash. Create a new email with tempmail first.'
+                            : 'Failed to check inbox. The email provider is not responding, try again in a bit.';
+                        await client.sendMessage(chat, { text: `╭─❏ 「 Eʀʀᴏʀ」
+│ ${errorMessage}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` });
+                    }
+                } catch {}
+            }
+        } catch {}
+    });
+};
+
+export default {
+    name: 'tempmail',
+    aliases: ['tempemail', 'tempmailcreate'],
+    description: 'Create temporary email for disposable inbox',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+
+        registerTapListener(client);
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const { email, sessionId } = await createTempMail();
+            const code = registerSessionCode(sessionId);
+
+            await client.sendMessage(m.chat, { react: { text: '', key: m.reactKey } });
+
+            const bodyText = `╭─❏ 「 Tᴇᴍᴘ Mᴀɪʟ」
+│ TEMPORARY EMAIL CREATED!
+│ 
+│ YOUR EMAIL:
+│ ${email}
+│ 
+│ Tap Check Inbox below to view your mails
+╰───────────────`;
+
+            try {
+                const msg = generateWAMessageFromContent(
+                    m.chat,
+                    {
+                        interactiveMessage: {
+                            body: { text: bodyText },
+                            footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                            header: { title: 'Temp Mail', subtitle: '', hasMediaAttachment: false },
+                            nativeFlowMessage: {
+                                messageParamsJson: '{}',
+                                buttons: [
+                                    {
+                                        name: 'cta_copy',
+                                        buttonParamsJson: JSON.stringify({
+                                            display_text: 'Copy Email',
+                                            copy_code: email
+                                        })
+                                    },
+                                    {
+                                        name: 'quick_reply',
+                                        buttonParamsJson: JSON.stringify({
+                                            display_text: 'Check Inbox',
+                                            id: `tempinbox_${code}`
+                                        })
+                                    }
+                                ]
+                            },
+                            contextInfo: {}
+                        }
+                    },
+                    { userJid: client.user?.id }
+                );
+                await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+            } catch {
+                await sendInteractive(client, m, `╭─❏ 「 Tᴇᴍᴘ Mᴀɪʟ」
+│ TEMPORARY EMAIL CREATED!
+│ 
+│ YOUR EMAIL:
+│ ${email}
+│ 
+│ SESSION ID:
+│ ${sessionId}
+│ 
+│ HOW TO CHECK INBOX:
+│ ${prefix}tempinbox ${sessionId}
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+        } catch (error) {
+            console.error('TempMail error:', error.message);
+            await client.sendMessage(m.chat, { react: { text: '', key: m.reactKey } });
+
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Failed to create temporary email. All email providers are down right now, try again in a bit.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    } };

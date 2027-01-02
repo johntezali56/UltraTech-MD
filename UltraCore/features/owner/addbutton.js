@@ -1,1 +1,28 @@
-const a0_0xc1ebcc=a0_0x4ce5;(function(_0x1a36bf,_0x5f0299){const _0x1fd20e=a0_0x4ce5,_0x299749=_0x1a36bf();while(!![]){try{const _0x4e2d1c=-parseInt(_0x1fd20e(0x1a0))/0x1*(parseInt(_0x1fd20e(0x1a5))/0x2)+parseInt(_0x1fd20e(0x1a4))/0x3*(-parseInt(_0x1fd20e(0x1a6))/0x4)+parseInt(_0x1fd20e(0x1a2))/0x5*(-parseInt(_0x1fd20e(0x19a))/0x6)+parseInt(_0x1fd20e(0x1a7))/0x7+parseInt(_0x1fd20e(0x19b))/0x8*(-parseInt(_0x1fd20e(0x1ab))/0x9)+-parseInt(_0x1fd20e(0x1a8))/0xa*(-parseInt(_0x1fd20e(0x1ad))/0xb)+parseInt(_0x1fd20e(0x199))/0xc*(parseInt(_0x1fd20e(0x19c))/0xd);if(_0x4e2d1c===_0x5f0299)break;else _0x299749['push'](_0x299749['shift']());}catch(_0x5772ea){_0x299749['push'](_0x299749['shift']());}}}(a0_0x2bb6,0x734f5));function a0_0x4ce5(_0x582248,_0x2294b2){_0x582248=_0x582248-0x195;const _0x2bb606=a0_0x2bb6();let _0x4ce551=_0x2bb606[_0x582248];return _0x4ce551;}function a0_0x2bb6(){const _0x58b836=['104RaKYPs','48OaFjne','408254KSCLkz','70mEaOEC','catch','\x22\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','7872534tJnoXj','Adds\x20a\x20custom\x20button\x20to\x20the\x20menu','1441946bTQwAW','stack','AddButton\x20error:\x20','reactKey','chat','length','addbutton','5831940sOvtBU','422922LQOZcM','8nuBHYE','65RStgAp','\x22\x0a│\x20for\x20command\x20\x22','sendMessage','addbtn','16427PqSGHn','╭─❏\x20「\x20ERROR」\x0a│\x20Error\x20adding\x20custom\x20button.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','40tFHuUR','╭─❏\x20「\x20BUTTON\x20ADDED」\x0a│\x20Added\x20button\x20\x22','160191tJRdUy'];a0_0x2bb6=function(){return _0x58b836;};return a0_0x2bb6();}import{getSettings}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0xc1ebcc(0x198),'aliases':[a0_0xc1ebcc(0x19f)],'description':a0_0xc1ebcc(0x1ac),'run':async _0x1fec7e=>{const _0x2a802b=a0_0xc1ebcc,{client:_0x59ddda,m:_0x3cddfe,args:_0x579bf6}=_0x1fec7e;try{if(_0x579bf6[_0x2a802b(0x197)]<0x2){await _0x59ddda[_0x2a802b(0x19e)](_0x3cddfe[_0x2a802b(0x196)],{'react':{'text':'⌛','key':_0x3cddfe[_0x2a802b(0x195)]}}),await sendInteractive(_0x59ddda,_0x3cddfe,'╭─❏\x20「\x20USAGE」\x0a│\x20.addbutton\x20<button_name>\x20<command>\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');return;}const _0x39a329=_0x579bf6[0x0],_0xf0aff9=_0x579bf6[0x1];await sendInteractive(_0x59ddda,_0x3cddfe,_0x2a802b(0x1a3)+_0x39a329+_0x2a802b(0x19d)+_0xf0aff9+_0x2a802b(0x1aa));}catch(_0x494e35){await _0x59ddda['sendMessage'](_0x3cddfe['chat'],{'react':{'text':'❌','key':_0x3cddfe[_0x2a802b(0x195)]}})[_0x2a802b(0x1a9)](()=>{}),console['error'](_0x2a802b(0x1af)+_0x494e35[_0x2a802b(0x1ae)]),await sendInteractive(_0x59ddda,_0x3cddfe,_0x2a802b(0x1a1));}}};
+import { getSettings } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+  name: 'addbutton',
+  aliases: ['addbtn'],
+  description: 'Adds a custom button to the menu',
+  run: async (context) => {
+    const { client, m, args } = context;
+    try {
+      if (args.length < 2) {
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 USAGE」
+│ .addbutton <button_name> <command>\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        return;
+      }
+      const buttonName = args[0];
+      const command = args[1];
+      await sendInteractive(client, m, `╭─❏ 「 BUTTON ADDED」
+│ Added button "${buttonName}"\n│ for command "${command}"\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      console.error(`AddButton error: ${error.stack}`);
+      await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Error adding custom button.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+  }
+};

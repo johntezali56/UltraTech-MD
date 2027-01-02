@@ -1,1 +1,9 @@
-function a0_0x2e4c(_0x581578,_0x4d9726){_0x581578=_0x581578-0x83;const _0x5707ac=a0_0x5707();let _0x2e4cb3=_0x5707ac[_0x581578];return _0x2e4cb3;}const a0_0x2c17a7=a0_0x2e4c;function a0_0x5707(){const _0xfc8a9=['object','116264PFWYiv','3743065aOHqeY','2371038jPLaOi','2117286QDFJxS','538723QDuVdD','901304ivHshq','Editing\x20Menu','203WZgalx','default','isArray','map','2PGVkiE','3579954ByLXQY'];a0_0x5707=function(){return _0xfc8a9;};return a0_0x5707();}(function(_0x816f5f,_0x4f8f7d){const _0x3899e6=a0_0x2e4c,_0x370a5a=_0x816f5f();while(!![]){try{const _0x2e1349=-parseInt(_0x3899e6(0x85))/0x1+parseInt(_0x3899e6(0x8c))/0x2*(-parseInt(_0x3899e6(0x83))/0x3)+parseInt(_0x3899e6(0x86))/0x4+parseInt(_0x3899e6(0x90))/0x5+parseInt(_0x3899e6(0x8d))/0x6+parseInt(_0x3899e6(0x88))/0x7*(parseInt(_0x3899e6(0x8f))/0x8)+-parseInt(_0x3899e6(0x84))/0x9;if(_0x2e1349===_0x4f8f7d)break;else _0x370a5a['push'](_0x370a5a['shift']());}catch(_0x40e12c){_0x370a5a['push'](_0x370a5a['shift']());}}}(a0_0x5707,0x686d4));import*as a0_0x35f3ac from'../../features/editing/toghibli.js';const sourcePlugin=a0_0x35f3ac[a0_0x2c17a7(0x89)]??a0_0x35f3ac,legacyCategory=a0_0x2c17a7(0x87),wrappedPlugin=Array[a0_0x2c17a7(0x8a)](sourcePlugin)?sourcePlugin[a0_0x2c17a7(0x8b)](_0x19be13=>_0x19be13&&typeof _0x19be13===a0_0x2c17a7(0x8e)?{..._0x19be13,'__legacyCategory':legacyCategory}:_0x19be13):sourcePlugin&&typeof sourcePlugin===a0_0x2c17a7(0x8e)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/editing/toghibli.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Editing Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

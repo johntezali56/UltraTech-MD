@@ -1,1 +1,9 @@
-const a0_0x1c6aac=a0_0x1658;(function(_0x39d6f2,_0x259fef){const _0x582ddd=a0_0x1658,_0x4fe4c2=_0x39d6f2();while(!![]){try{const _0x2f36f5=parseInt(_0x582ddd(0x18d))/0x1+parseInt(_0x582ddd(0x194))/0x2*(parseInt(_0x582ddd(0x193))/0x3)+-parseInt(_0x582ddd(0x188))/0x4+parseInt(_0x582ddd(0x190))/0x5+parseInt(_0x582ddd(0x192))/0x6+parseInt(_0x582ddd(0x189))/0x7*(-parseInt(_0x582ddd(0x18a))/0x8)+parseInt(_0x582ddd(0x18f))/0x9*(-parseInt(_0x582ddd(0x18e))/0xa);if(_0x2f36f5===_0x259fef)break;else _0x4fe4c2['push'](_0x4fe4c2['shift']());}catch(_0x18174e){_0x4fe4c2['push'](_0x4fe4c2['shift']());}}}(a0_0x222f,0x9b099));import*as a0_0x52df87 from'../../../features/owner/addbutton.js';function a0_0x222f(){const _0x40d7d3=['90QCBVgZ','1289061LCwXsg','2484350lamzOM','object','4531488MJlAvz','189GcJtCK','13642RxaTPu','1309528WdrBXm','21CmtQiQ','1261144yyBDQv','Owner\x20Menu','isArray','1042564QgOSyI'];a0_0x222f=function(){return _0x40d7d3;};return a0_0x222f();}const sourcePlugin=a0_0x52df87['default']??a0_0x52df87,legacyCategory=a0_0x1c6aac(0x18b),wrappedPlugin=Array[a0_0x1c6aac(0x18c)](sourcePlugin)?sourcePlugin['map'](_0x3c11ec=>_0x3c11ec&&typeof _0x3c11ec==='object'?{..._0x3c11ec,'__legacyCategory':legacyCategory}:_0x3c11ec):sourcePlugin&&typeof sourcePlugin===a0_0x1c6aac(0x191)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x1658(_0x48442e,_0x5f34fa){_0x48442e=_0x48442e-0x188;const _0x222f52=a0_0x222f();let _0x165832=_0x222f52[_0x48442e];return _0x165832;}export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/addbutton.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

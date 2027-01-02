@@ -1,1 +1,9 @@
-const a0_0x3fd85e=a0_0x18e9;(function(_0x878b62,_0x14f75a){const _0x5ccee6=a0_0x18e9,_0x254983=_0x878b62();while(!![]){try{const _0x5b7e6a=-parseInt(_0x5ccee6(0xa5))/0x1*(parseInt(_0x5ccee6(0xa8))/0x2)+parseInt(_0x5ccee6(0xa6))/0x3*(parseInt(_0x5ccee6(0xa2))/0x4)+-parseInt(_0x5ccee6(0xa9))/0x5*(-parseInt(_0x5ccee6(0xa1))/0x6)+-parseInt(_0x5ccee6(0xab))/0x7*(parseInt(_0x5ccee6(0xa0))/0x8)+-parseInt(_0x5ccee6(0xaa))/0x9+parseInt(_0x5ccee6(0xa7))/0xa+-parseInt(_0x5ccee6(0xac))/0xb;if(_0x5b7e6a===_0x14f75a)break;else _0x254983['push'](_0x254983['shift']());}catch(_0x2df108){_0x254983['push'](_0x254983['shift']());}}}(a0_0x40c4,0xe1307));function a0_0x18e9(_0x26f7ee,_0x588b9c){_0x26f7ee=_0x26f7ee-0xa0;const _0x40c4a0=a0_0x40c4();let _0x18e900=_0x40c4a0[_0x26f7ee];return _0x18e900;}import*as a0_0x4b16a6 from'../../features/settings/antiedit.js';const sourcePlugin=a0_0x4b16a6['default']??a0_0x4b16a6,legacyCategory='Settings\x20Menu',wrappedPlugin=Array[a0_0x3fd85e(0xa3)](sourcePlugin)?sourcePlugin['map'](_0x447a17=>_0x447a17&&typeof _0x447a17===a0_0x3fd85e(0xa4)?{..._0x447a17,'__legacyCategory':legacyCategory}:_0x447a17):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x40c4(){const _0x3ec5f6=['13540000EaoEjf','1615594NEOLPH','5FGGdUp','7649514fcAjSD','4590593IkXSNk','1182511QYinwn','8ZjZbDN','10002612AywKjt','548zpaoyq','isArray','object','2kMwepY','24747WrhWjZ'];a0_0x40c4=function(){return _0x3ec5f6;};return a0_0x40c4();}export default wrappedPlugin;
+import * as sourceModule from "../../features/settings/antiedit.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

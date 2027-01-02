@@ -1,1 +1,55 @@
-function a0_0x73dd(){const _0x49f534=['replace','url','╭─❏\x20「\x20SONG\x20GENERATION\x20FAILED\x20」\x0a│\x20','makesong','2pOQQNQ','trim','gensong','353354TOSruP','audio/mpeg','55110YCJJpd','Unknown\x20music\x20service\x20error','http','output','4LrGDIv','\x0a│\x20\x0a│\x20','Music\x20generation\x20is\x20not\x20configured.\x20Add\x20your\x20Replicate\x20token\x20with\x20.setenv\x20REPLICATE_API_TOKEN\x20your_token,\x20then\x20restart\x20the\x20bot.','1551LIDbPP','songgenerator','reactKey','8MXZKXW','string','957815HEXfzQ','aisong\x20a\x20sad\x20love\x20song\x20about\x20rain\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20Eʀʀoʀ」\x0a│\x20Give\x20me\x20something\x20to\x20work\x20with.\x0a│\x20Example:\x20','sendMessage','717312OhvYsf','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1036auhaME','234lkWbLo','Search','message','prefix','startsWith','283032BiUkVR','35976kbqFuC','6426261bJTsvq','song','song.mp3','chat','text'];a0_0x73dd=function(){return _0x49f534;};return a0_0x73dd();}const a0_0x2a0591=a0_0x3f47;(function(_0x3c0ca9,_0x1eb9f8){const _0x440042=a0_0x3f47,_0x56033f=_0x3c0ca9();while(!![]){try{const _0x456072=-parseInt(_0x440042(0xbe))/0x1*(parseInt(_0x440042(0xe3))/0x2)+-parseInt(_0x440042(0xd0))/0x3+parseInt(_0x440042(0xc4))/0x4*(-parseInt(_0x440042(0xcc))/0x5)+-parseInt(_0x440042(0xd9))/0x6*(-parseInt(_0x440042(0xd2))/0x7)+-parseInt(_0x440042(0xca))/0x8*(-parseInt(_0x440042(0xda))/0x9)+parseInt(_0x440042(0xc0))/0xa*(-parseInt(_0x440042(0xc7))/0xb)+-parseInt(_0x440042(0xd8))/0xc*(-parseInt(_0x440042(0xd3))/0xd);if(_0x456072===_0x1eb9f8)break;else _0x56033f['push'](_0x56033f['shift']());}catch(_0x4d6942){_0x56033f['push'](_0x56033f['shift']());}}}(a0_0x73dd,0x71811));import{makeSong}from'../../libraries/ultratechApi.js';import{getSettings}from'../../database/config.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3f47(_0x48f38f,_0x4a4f4e){_0x48f38f=_0x48f38f-0xbd;const _0x73ddce=a0_0x73dd();let _0x3f47f0=_0x73ddce[_0x48f38f];return _0x3f47f0;}export default{'name':'aisong','aliases':[a0_0x2a0591(0xbd),a0_0x2a0591(0xe2),a0_0x2a0591(0xc8)],'description':'Generate\x20a\x20song\x20using\x20AI','category':a0_0x2a0591(0xd4),'run':async _0x4ad920=>{const _0x297562=a0_0x2a0591,{client:_0x22a679,m:_0x5a8a4a}=_0x4ad920;await _0x22a679[_0x297562(0xcf)](_0x5a8a4a[_0x297562(0xdd)],{'react':{'text':'⌛','key':_0x5a8a4a[_0x297562(0xc9)]}});const _0x96dd72=await getSettings(),_0x285c0b=_0x96dd72[_0x297562(0xd6)]||'.',_0x4021c8=(_0x5a8a4a[_0x297562(0xde)]||'')[_0x297562(0xdf)](/^\S+\s*/,'')[_0x297562(0xe4)]();if(!_0x4021c8)return sendInteractive(_0x22a679,_0x5a8a4a,_0x297562(0xce)+_0x285c0b+_0x297562(0xcd));await _0x22a679[_0x297562(0xcf)](_0x5a8a4a[_0x297562(0xdd)],{'react':{'text':'⌛','key':_0x5a8a4a['reactKey']}});try{const _0x125c88=await makeSong(_0x4021c8);await _0x22a679['sendMessage'](_0x5a8a4a[_0x297562(0xdd)],{'react':{'text':'✅','key':_0x5a8a4a[_0x297562(0xc9)]}});const _0x599423=typeof _0x125c88===_0x297562(0xcb)?_0x125c88:_0x125c88?.['audio']||_0x125c88?.[_0x297562(0xe0)]||_0x125c88?.[_0x297562(0xdb)]||_0x125c88?.[_0x297562(0xc3)]||'';if(_0x599423&&_0x599423[_0x297562(0xd7)](_0x297562(0xc2)))await _0x22a679[_0x297562(0xcf)](_0x5a8a4a[_0x297562(0xdd)],{'audio':{'url':_0x599423},'mimetype':_0x297562(0xbf),'ptt':![],'fileName':_0x297562(0xdc)}),await sendInteractive(_0x22a679,_0x5a8a4a,'╭─❏\x20「\x20AI\x20Sᴏɴɢ」\x0a│\x20Prompt:\x20'+_0x4021c8+'\x0a│\x20Generated\x20successfully.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');else{const _0x15142b=typeof _0x125c88==='string'?_0x125c88:JSON['stringify'](_0x125c88);await sendInteractive(_0x22a679,_0x5a8a4a,'╭─❏\x20「\x20AI\x20Sᴏɴɢ」\x0a│\x20Prompt:\x20'+_0x4021c8+_0x297562(0xc5)+_0x15142b+_0x297562(0xd1));}}catch(_0xc04925){await _0x22a679[_0x297562(0xcf)](_0x5a8a4a[_0x297562(0xdd)],{'react':{'text':'❌','key':_0x5a8a4a['reactKey']}})['catch'](()=>{});const _0x7caf78=String(_0xc04925?.[_0x297562(0xd5)]||_0x297562(0xc1)),_0x3c1e1c=_0x7caf78['includes']('REPLICATE_API_TOKEN')?_0x297562(0xc6):_0x7caf78['slice'](0x0,0xdc);await sendInteractive(_0x22a679,_0x5a8a4a,_0x297562(0xe1)+_0x3c1e1c+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { makeSong } from '../../libraries/ultratechApi.js';
+import { getSettings } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'aisong',
+    aliases: ['gensong', 'makesong', 'songgenerator'],
+    description: 'Generate a song using AI',
+    category: 'Search',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const settings = await getSettings();
+        const prefix = settings.prefix || '.';
+
+        const prompt = (m.text || '').replace(/^\S+\s*/, '').trim();
+
+        if (!prompt) {
+            return sendInteractive(client, m, `╭─❏ 「 Eʀʀoʀ」
+│ Give me something to work with.\n│ Example: ${prefix}aisong a sad love song about rain\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const result = await makeSong(prompt);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            const audioUrl = typeof result === 'string' ? result
+                : (result?.audio || result?.url || result?.song || result?.output || '');
+
+            if (audioUrl && audioUrl.startsWith('http')) {
+                await client.sendMessage(m.chat, {
+                    audio: { url: audioUrl },
+                    mimetype: 'audio/mpeg',
+                    ptt: false,
+                    fileName: 'song.mp3'
+                });
+                await sendInteractive(client, m, `╭─❏ 「 AI Sᴏɴɢ」
+│ Prompt: ${prompt}\n│ Generated successfully.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            } else {
+                const display = typeof result === 'string' ? result : JSON.stringify(result);
+                await sendInteractive(client, m, `╭─❏ 「 AI Sᴏɴɢ」
+│ Prompt: ${prompt}\n│ \n│ ${display}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            const rawReason = String(error?.message || 'Unknown music service error');
+            const reason = rawReason.includes('REPLICATE_API_TOKEN')
+                ? 'Music generation is not configured. Add your Replicate token with .setenv REPLICATE_API_TOKEN your_token, then restart the bot.'
+                : rawReason.slice(0, 220);
+            await sendInteractive(client, m, `╭─❏ 「 SONG GENERATION FAILED 」\n│ ${reason}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

@@ -1,1 +1,51 @@
-(function(_0x4a81d3,_0x44c1e8){const _0x286637=a0_0x1ffd,_0x4eebb9=_0x4a81d3();while(!![]){try{const _0x305039=-parseInt(_0x286637(0xcb))/0x1+-parseInt(_0x286637(0xe4))/0x2*(-parseInt(_0x286637(0xdf))/0x3)+parseInt(_0x286637(0xe2))/0x4*(parseInt(_0x286637(0xce))/0x5)+parseInt(_0x286637(0xd0))/0x6+parseInt(_0x286637(0xda))/0x7+-parseInt(_0x286637(0xe5))/0x8*(-parseInt(_0x286637(0xcf))/0x9)+parseInt(_0x286637(0xd3))/0xa*(-parseInt(_0x286637(0xd8))/0xb);if(_0x305039===_0x44c1e8)break;else _0x4eebb9['push'](_0x4eebb9['shift']());}catch(_0x1bab75){_0x4eebb9['push'](_0x4eebb9['shift']());}}}(a0_0x2d0c,0x9d0d9));import a0_0x339f9d from'../../utilities/botUtil/groupAdminAccess.js';function a0_0x2d0c(){const _0x521c2d=['4130875zPZBMQ','╭─❏\x20「\x20FOREIGNERS\x20」\x0a│\x20All\x20foreigners\x20removed.\x20Group\x20cleansed.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','@s.whatsapp.net','sendMessage','╭─❏\x20「\x20FOREIGNERS\x20」\x0a│\x20\x0a│\x20Send\x20.foreigners\x20-x\x20to\x20yeet\x20them\x20all\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','81IcaKOB','map','user','106028xNixOA','startsWith','83042eNWuIF','8rGrUfG','reactKey','chat','jid','\x20foreigners\x20now.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','863991TlJRvF','replace','endsWith','40krvsJt','9897867oKaeNo','508398XMUkBp','╭─❏\x20「\x20FOREIGNERS」\x0a│\x20No\x20foreigners\x20detected.\x20Group\x20is\x20clean,\x20for\x20now.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','filter','30nNVlQU','groupParticipantsUpdate','decodeJid','length','\x20unwanted\x20guests:\x0a│\x20\x0a','5868368PLUVlX','╭─❏\x20「\x20FOREIGNERS\x20」\x0a│\x20@'];a0_0x2d0c=function(){return _0x521c2d;};return a0_0x2d0c();}import{resolveTargetJid}from'../../libraries/lidResolver.js';function a0_0x1ffd(_0x4195ac,_0x8e85e7){_0x4195ac=_0x4195ac-0xcb;const _0x2d0c82=a0_0x2d0c();let _0x1ffd62=_0x2d0c82[_0x4195ac];return _0x1ffd62;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x43815c=>{await a0_0x339f9d(_0x43815c,async()=>{const _0x275047=a0_0x1ffd,{client:_0x116b82,m:_0x35c504,args:_0x476406,participants:_0x42e8ca,mycode:_0x2bfc44}=_0x43815c,_0x2b6108=_0x35c504;await _0x116b82['sendMessage'](_0x35c504[_0x275047(0xe7)],{'react':{'text':'⌛','key':_0x35c504['reactKey']}});const _0xced110=_0x258894=>{const _0x2134cd=_0x275047;if(_0x258894['pn'])return String(_0x258894['pn'])[_0x2134cd(0xcc)](/\D/g,'')+_0x2134cd(0xdc);const _0x5cbefb=_0x258894[_0x2134cd(0xe8)]||_0x258894['id']||'';if(_0x5cbefb&&!_0x5cbefb[_0x2134cd(0xcd)]('@lid'))return _0x5cbefb['split'](':')[0x0]['split']('@')[0x0][_0x2134cd(0xcc)](/\D/g,'')+'@s.whatsapp.net';return resolveTargetJid(_0x5cbefb,_0x42e8ca)||_0x5cbefb;},_0x4215a5=_0x116b82[_0x275047(0xd5)](_0x116b82[_0x275047(0xe1)]['id']),_0x549ce7=_0x42e8ca[_0x275047(0xd2)](_0x2fd828=>!_0x2fd828['admin'])[_0x275047(0xe0)](_0x4107b5=>_0xced110(_0x4107b5))['filter'](_0x1ed264=>_0x1ed264&&!_0x1ed264[_0x275047(0xe3)](_0x2bfc44)&&_0x1ed264!==_0x4215a5&&_0x1ed264!==_0x116b82['decodeJid'](_0x116b82[_0x275047(0xe1)]['id']));if(!_0x476406||!_0x476406[0x0]){if(_0x549ce7[_0x275047(0xd6)]===0x0)return await _0x116b82['sendMessage'](_0x35c504[_0x275047(0xe7)],{'react':{'text':'✅','key':_0x35c504[_0x275047(0xe6)]}}),sendInteractive(_0x116b82,_0x35c504,_0x275047(0xd1));let _0x18e80d='╭─❏\x20「\x20FOREIGNERS」\x0a│\x20Country\x20code\x20not\x20matching:\x20'+_0x2bfc44+'\x0a│\x20Found\x20'+_0x549ce7['length']+_0x275047(0xd7);for(const _0x6eb3d4 of _0x549ce7)_0x18e80d+=_0x275047(0xd9)+_0x6eb3d4['split']('@')[0x0]+'\x0a';_0x18e80d+=_0x275047(0xde),await _0x116b82[_0x275047(0xdd)](_0x35c504[_0x275047(0xe7)],{'text':_0x18e80d,'mentions':_0x549ce7},{'quoted':_0x35c504}),await _0x116b82[_0x275047(0xdd)](_0x35c504['chat'],{'react':{'text':'✅','key':_0x35c504[_0x275047(0xe6)]}});}else _0x476406[0x0]==='-x'&&(await _0x116b82[_0x275047(0xdd)](_0x35c504[_0x275047(0xe7)],{'text':'╭─❏\x20「\x20PURGE\x20MODE」\x0a│\x20Removing\x20all\x20'+_0x549ce7[_0x275047(0xd6)]+_0x275047(0xe9)},{'quoted':_0x35c504}),setTimeout(async()=>{const _0x5e241d=_0x275047;await _0x116b82[_0x5e241d(0xd4)](_0x35c504[_0x5e241d(0xe7)],_0x549ce7,'remove'),setTimeout(()=>{const _0x4e2a3c=_0x5e241d;sendInteractive(_0x116b82,_0x35c504,_0x4e2a3c(0xdb));},0x3e8);},0x3e8));});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, args, participants, mycode } = context;
+        const fq = m;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const resolveParticipantJid = (p) => {
+            if (p.pn) return String(p.pn).replace(/\D/g, '') + '@s.whatsapp.net';
+            const base = p.jid || p.id || '';
+            if (base && !base.endsWith('@lid')) return base.split(':')[0].split('@')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+            return resolveTargetJid(base, participants) || base;
+        };
+
+        const botJid = client.decodeJid(client.user.id);
+        const foreignList = participants
+            .filter(p => !p.admin)
+            .map(p => resolveParticipantJid(p))
+            .filter(jid => jid && !jid.startsWith(mycode) && jid !== botJid && jid !== client.decodeJid(client.user.id));
+
+        if (!args || !args[0]) {
+            if (foreignList.length === 0) {
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, `╭─❏ 「 FOREIGNERS」\n│ No foreigners detected. Group is clean, for now.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            let txt = `╭─❏ 「 FOREIGNERS」
+│ Country code not matching: ${mycode}\n│ Found ${foreignList.length} unwanted guests:\n│ \n`;
+            for (const jid of foreignList) txt += `╭─❏ 「 FOREIGNERS 」
+│ @${jid.split('@')[0]}\n`;
+            txt += `╭─❏ 「 FOREIGNERS 」
+│ \n│ Send .foreigners -x to yeet them all\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            await client.sendMessage(m.chat, { text: txt, mentions: foreignList }, { quoted: m });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } else if (args[0] === '-x') {
+            await client.sendMessage(m.chat, {
+                text: `╭─❏ 「 PURGE MODE」
+│ Removing all ${foreignList.length} foreigners now.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            }, { quoted: m });
+            setTimeout(async () => {
+                await client.groupParticipantsUpdate(m.chat, foreignList, 'remove');
+                setTimeout(() => {
+                    sendInteractive(client, m, `╭─❏ 「 FOREIGNERS 」
+│ All foreigners removed. Group cleansed.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+                }, 1000);
+            }, 1000);
+        }
+    });
+};

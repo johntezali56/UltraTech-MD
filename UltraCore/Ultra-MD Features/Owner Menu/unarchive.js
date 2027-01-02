@@ -1,1 +1,51 @@
-function a0_0x1eae(_0x17adc7,_0x5b6285){_0x17adc7=_0x17adc7-0xc6;const _0x32e366=a0_0x32e3();let _0x1eae0b=_0x32e366[_0x17adc7];return _0x1eae0b;}(function(_0xd7939a,_0x3c76ac){const _0x1d639d=a0_0x1eae,_0x91de43=_0xd7939a();while(!![]){try{const _0x4e6e06=-parseInt(_0x1d639d(0xca))/0x1+-parseInt(_0x1d639d(0xdc))/0x2*(-parseInt(_0x1d639d(0xce))/0x3)+parseInt(_0x1d639d(0xd3))/0x4+-parseInt(_0x1d639d(0xd0))/0x5*(parseInt(_0x1d639d(0xd7))/0x6)+-parseInt(_0x1d639d(0xc6))/0x7+parseInt(_0x1d639d(0xe1))/0x8+parseInt(_0x1d639d(0xdd))/0x9*(parseInt(_0x1d639d(0xdf))/0xa);if(_0x4e6e06===_0x3c76ac)break;else _0x91de43['push'](_0x91de43['shift']());}catch(_0x15ef5a){_0x91de43['push'](_0x91de43['shift']());}}}(a0_0x32e3,0x845a9));import a0_0x4f3ead from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x536890=>{await a0_0x4f3ead(_0x536890,async()=>{const _0xd9edeb=a0_0x1eae,{client:_0x2a4d45,m:_0x1d67fe,store:_0x5ca1b8}=_0x536890;await _0x2a4d45[_0xd9edeb(0xc8)](_0x1d67fe[_0xd9edeb(0xc9)],{'react':{'text':'⌛','key':_0x1d67fe['reactKey']}});if(!_0x1d67fe?.[_0xd9edeb(0xc9)])return;if(_0x1d67fe[_0xd9edeb(0xc9)][_0xd9edeb(0xd2)](_0xd9edeb(0xd9))||_0x1d67fe[_0xd9edeb(0xc9)][_0xd9edeb(0xd2)](_0xd9edeb(0xcb)))return await _0x2a4d45[_0xd9edeb(0xc8)](_0x1d67fe[_0xd9edeb(0xc9)],{'react':{'text':'❌','key':_0x1d67fe[_0xd9edeb(0xd6)]}})['catch'](()=>{}),sendInteractive(_0x2a4d45,_0x1d67fe,_0xd9edeb(0xe2));let _0x40d75e;_0x5ca1b8?.[_0xd9edeb(0xde)]?.[_0x1d67fe['chat']]&&Array[_0xd9edeb(0xc7)](_0x5ca1b8[_0xd9edeb(0xde)][_0x1d67fe[_0xd9edeb(0xc9)]])&&_0x5ca1b8[_0xd9edeb(0xde)][_0x1d67fe[_0xd9edeb(0xc9)]][_0xd9edeb(0xcf)]&&(_0x40d75e=_0x5ca1b8['chats'][_0x1d67fe['chat']]['slice'](-0x1));try{typeof _0x2a4d45['archiveChat']==='function'?await _0x2a4d45[_0xd9edeb(0xcc)](_0x1d67fe['chat'],![],_0x40d75e):await _0x2a4d45[_0xd9edeb(0xda)]({'archive':![],'lastMessages':_0x40d75e},_0x1d67fe[_0xd9edeb(0xc9)]),await _0x2a4d45[_0xd9edeb(0xc8)](_0x1d67fe[_0xd9edeb(0xc9)],{'react':{'text':'✅','key':_0x1d67fe[_0xd9edeb(0xd6)]}})['catch'](()=>{}),await sendInteractive(_0x2a4d45,_0x1d67fe,_0xd9edeb(0xe0));}catch(_0x5aa8e4){await _0x2a4d45[_0xd9edeb(0xc8)](_0x1d67fe[_0xd9edeb(0xc9)],{'react':{'text':'❌','key':_0x1d67fe[_0xd9edeb(0xd6)]}})[_0xd9edeb(0xd5)](()=>{});const _0x98291e=String(_0x5aa8e4?.[_0xd9edeb(0xd8)]||_0x5aa8e4||'');if(_0x98291e['includes'](_0xd9edeb(0xd1))||_0x98291e['includes']('App\x20state\x20not\x20ready')||_0x98291e[_0xd9edeb(0xd4)]('app-state')||_0x5aa8e4?.[_0xd9edeb(0xdb)]?.['statusCode']===0x194)return sendInteractive(_0x2a4d45,_0x1d67fe,_0xd9edeb(0xcd));await sendInteractive(_0x2a4d45,_0x1d67fe,'╭─❏\x20「\x20ERROR\x20」\x0a│\x20Failed\x20to\x20unarchive\x20chat.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}});};function a0_0x32e3(){const _0x1debab=['@broadcast','chatModify','output','1618OcdThk','933021wXldCM','chats','130PFWYtg','╭─❏\x20「\x20UNARCHIVED\x20」\x0a│\x20Chat\x20unarchived.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','6657816BLayEK','╭─❏\x20「\x20UNARCHIVE\x20」\x0a│\x20Cannot\x20unarchive\x20this\x20type\x20of\x20chat.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2250318CVRphC','isArray','sendMessage','chat','974951bcoMqr','@newsletter','archiveChat','╭─❏\x20「\x20NOT\x20READY\x20」\x0a│\x20App\x20state\x20still\x20syncing\x20after\x20connect.\x0a│\x20Wait\x20a\x20few\x20seconds\x20then\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','411ueTqGu','length','204695QWXqru','myAppStateKey','endsWith','1793788RDpBTd','includes','catch','reactKey','132KMAmTA','message'];a0_0x32e3=function(){return _0x1debab;};return a0_0x32e3();}
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, store } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m?.chat) return;
+
+        if (m.chat.endsWith('@broadcast') || m.chat.endsWith('@newsletter')) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 UNARCHIVE 」
+│ Cannot unarchive this type of chat.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        let lastMessages;
+        if (store?.chats?.[m.chat] && Array.isArray(store.chats[m.chat]) && store.chats[m.chat].length) {
+            lastMessages = store.chats[m.chat].slice(-1);
+        }
+
+        try {
+            if (typeof client.archiveChat === 'function') {
+                await client.archiveChat(m.chat, false, lastMessages);
+            } else {
+                await client.chatModify({ archive: false, lastMessages }, m.chat);
+            }
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 UNARCHIVED 」
+│ Chat unarchived.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (err) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            const msg = String(err?.message || err || '');
+            if (msg.includes('myAppStateKey') || msg.includes('App state not ready') || msg.includes('app-state') || err?.output?.statusCode === 404) {
+                return sendInteractive(client, m, `╭─❏ 「 NOT READY 」
+│ App state still syncing after connect.
+│ Wait a few seconds then try again.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+            await sendInteractive(client, m, `╭─❏ 「 ERROR 」
+│ Failed to unarchive chat.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

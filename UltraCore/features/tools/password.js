@@ -1,1 +1,38 @@
-const a0_0x35e772=a0_0x22c3;(function(_0x138b65,_0x293d32){const _0xa65070=a0_0x22c3,_0x399251=_0x138b65();while(!![]){try{const _0x582099=parseInt(_0xa65070(0x196))/0x1*(-parseInt(_0xa65070(0x19f))/0x2)+-parseInt(_0xa65070(0x1ac))/0x3*(-parseInt(_0xa65070(0x1a6))/0x4)+-parseInt(_0xa65070(0x190))/0x5+parseInt(_0xa65070(0x1a7))/0x6*(-parseInt(_0xa65070(0x195))/0x7)+-parseInt(_0xa65070(0x1a2))/0x8*(parseInt(_0xa65070(0x1a1))/0x9)+-parseInt(_0xa65070(0x197))/0xa+-parseInt(_0xa65070(0x1a9))/0xb*(-parseInt(_0xa65070(0x191))/0xc);if(_0x582099===_0x293d32)break;else _0x399251['push'](_0x399251['shift']());}catch(_0x29cddd){_0x399251['push'](_0x399251['shift']());}}}(a0_0x22ab,0x33e13));function a0_0x22ab(){const _0x2f27dc=['╭─❏\x20「\x20Pᴀssᴡᴏʀᴅ\x20Gᴇɴ」\x0a│\x0a│\x20🔐\x20Length:\x20','\x0a│\x0a│\x20Save\x20it.\x20I\x20won\x27t\x20regenerate\x20it\x20for\x20you.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','length','Message','sendMessage','fromObject','Generate\x20a\x20strong\x20random\x20password','344koSsCB','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4239WtAARm','1072gcWpXn','abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()_+-=[]{}|;:,.<>?','strongpass','floor','140908gqGQXh','444oxpKhX','genpass','104819jlJGtk','message','password','27BFwYbN','\x20chars\x0a│\x0a│\x20','key','700145LzJsdI','996KLhAle','user','chat','📋\x20Copy\x20Password','19110qsRBcT','1951hsZIRs','1547160cBBUGt'];a0_0x22ab=function(){return _0x2f27dc;};return a0_0x22ab();}import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';function a0_0x22c3(_0x3b9247,_0x64115f){_0x3b9247=_0x3b9247-0x190;const _0x22ab06=a0_0x22ab();let _0x22c3e6=_0x22ab06[_0x3b9247];return _0x22c3e6;}export default{'name':a0_0x35e772(0x1ab),'aliases':[a0_0x35e772(0x1a8),'passgen',a0_0x35e772(0x1a4)],'description':a0_0x35e772(0x19e),'run':async _0x27df78=>{const _0x5e75bc=a0_0x35e772,{client:_0x3597e1,m:_0x32014f,text:_0x413a9b}=_0x27df78;await _0x3597e1['sendMessage'](_0x32014f[_0x5e75bc(0x193)],{'react':{'text':'⌛','key':_0x32014f['reactKey']}});const _0x1157f9=Math['min'](Math['max'](parseInt(_0x413a9b||'16')||0x10,0x8),0x40),_0x53e57c=_0x5e75bc(0x1a3);let _0x547883='';for(let _0x4dd633=0x0;_0x4dd633<_0x1157f9;_0x4dd633++)_0x547883+=_0x53e57c[Math[_0x5e75bc(0x1a5)](Math['random']()*_0x53e57c[_0x5e75bc(0x19a)])];const _0xb23202=_0x5e75bc(0x198)+_0x1157f9+_0x5e75bc(0x1ad)+_0x547883+_0x5e75bc(0x199);try{const _0x462cb4=await generateWAMessageFromContent(_0x32014f['chat'],proto[_0x5e75bc(0x19b)][_0x5e75bc(0x19d)]({'interactiveMessage':{'body':{'text':_0xb23202},'footer':{'text':_0x5e75bc(0x1a0)},'nativeFlowMessage':{'buttons':[{'name':'cta_copy','buttonParamsJson':JSON['stringify']({'display_text':_0x5e75bc(0x194),'copy_code':_0x547883})}],'messageParamsJson':''}}}),{'userJid':_0x3597e1[_0x5e75bc(0x192)]['id']});await _0x3597e1[_0x5e75bc(0x19c)](_0x32014f[_0x5e75bc(0x193)],{'react':{'text':'✅','key':_0x32014f['reactKey']}}),await _0x3597e1['relayMessage'](_0x32014f[_0x5e75bc(0x193)],_0x462cb4[_0x5e75bc(0x1aa)],{'messageId':_0x462cb4[_0x5e75bc(0x1ae)]['id']});}catch{await _0x3597e1['sendMessage'](_0x32014f[_0x5e75bc(0x193)],{'text':_0xb23202});}}};
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+  
+  export default {
+      name: 'password',
+      aliases: ['genpass', 'passgen', 'strongpass'],
+      description: 'Generate a strong random password',
+      run: async (context) => {
+          const { client, m, text } = context;
+          await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+          const len = Math.min(Math.max(parseInt(text || '16') || 16, 8), 64);
+          const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()_+-=[]{}|;:,.<>?';
+          let pass = '';
+          for (let i = 0; i < len; i++) pass += chars[Math.floor(Math.random() * chars.length)];
+          const resultText = `╭─❏ 「 Pᴀssᴡᴏʀᴅ Gᴇɴ」
+│
+│ 🔐 Length: ${len} chars\n│
+│ ${pass}\n│
+│ Save it. I won't regenerate it for you.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+          try {
+              const msg = await generateWAMessageFromContent(m.chat, proto.Message.fromObject({
+                  interactiveMessage: {
+                      body: { text: resultText },
+                      footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                      nativeFlowMessage: {
+                          buttons: [{ name: 'cta_copy', buttonParamsJson: JSON.stringify({ display_text: '📋 Copy Password', copy_code: pass }) }],
+                          messageParamsJson: ''
+                      }
+                  }
+              }), { userJid: client.user.id });
+              await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+              await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+          } catch {
+              await client.sendMessage(m.chat, { text: resultText });
+          }
+      }
+  };
+  

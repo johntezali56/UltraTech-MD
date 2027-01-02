@@ -1,1 +1,9 @@
-const a0_0x66bd8b=a0_0x14db;(function(_0x157dab,_0x4b627c){const _0xb84cab=a0_0x14db,_0x51b6be=_0x157dab();while(!![]){try{const _0x11b5ad=parseInt(_0xb84cab(0x1c1))/0x1*(-parseInt(_0xb84cab(0x1ca))/0x2)+-parseInt(_0xb84cab(0x1c9))/0x3+parseInt(_0xb84cab(0x1c4))/0x4*(-parseInt(_0xb84cab(0x1cb))/0x5)+-parseInt(_0xb84cab(0x1c8))/0x6*(parseInt(_0xb84cab(0x1c5))/0x7)+parseInt(_0xb84cab(0x1c6))/0x8+parseInt(_0xb84cab(0x1c2))/0x9+parseInt(_0xb84cab(0x1c7))/0xa;if(_0x11b5ad===_0x4b627c)break;else _0x51b6be['push'](_0x51b6be['shift']());}catch(_0x1845bd){_0x51b6be['push'](_0x51b6be['shift']());}}}(a0_0xb23d,0xf3def));function a0_0xb23d(){const _0x904bd8=['1535700IdedOR','2864846MscxgH','3720765WgBJlA','1XuoIjX','8461026dgbJFj','object','4mObOXq','7kOiRBQ','5508976PPVDoY','28172140uCsLtp','4551474WcrKhD'];a0_0xb23d=function(){return _0x904bd8;};return a0_0xb23d();}import*as a0_0x1f5488 from'../../features/anime/uniform.js';const sourcePlugin=a0_0x1f5488['default']??a0_0x1f5488,legacyCategory='Anime\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x152ed8=>_0x152ed8&&typeof _0x152ed8==='object'?{..._0x152ed8,'__legacyCategory':legacyCategory}:_0x152ed8):sourcePlugin&&typeof sourcePlugin===a0_0x66bd8b(0x1c3)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x14db(_0x50fb14,_0x1074bc){_0x50fb14=_0x50fb14-0x1c1;const _0xb23d2f=a0_0xb23d();let _0x14db48=_0xb23d2f[_0x50fb14];return _0x14db48;}export default wrappedPlugin;
+import * as sourceModule from "../../features/anime/uniform.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Anime Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

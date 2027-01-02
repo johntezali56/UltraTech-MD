@@ -1,1 +1,58 @@
-const a0_0xaa1d22=a0_0x1795;(function(_0x30689b,_0x3b2218){const _0x3ddb8d=a0_0x1795,_0x5f0f12=_0x30689b();while(!![]){try{const _0x5c06ef=parseInt(_0x3ddb8d(0x181))/0x1+-parseInt(_0x3ddb8d(0x176))/0x2+-parseInt(_0x3ddb8d(0x18d))/0x3+parseInt(_0x3ddb8d(0x16b))/0x4*(parseInt(_0x3ddb8d(0x183))/0x5)+-parseInt(_0x3ddb8d(0x17b))/0x6*(-parseInt(_0x3ddb8d(0x16d))/0x7)+-parseInt(_0x3ddb8d(0x191))/0x8*(-parseInt(_0x3ddb8d(0x18a))/0x9)+-parseInt(_0x3ddb8d(0x192))/0xa;if(_0x5c06ef===_0x3b2218)break;else _0x5f0f12['push'](_0x5f0f12['shift']());}catch(_0x4e305f){_0x5f0f12['push'](_0x5f0f12['shift']());}}}(a0_0x247d,0x1f1b5));function a0_0x247d(){const _0x4c6950=['」\x0a│\x0a','groupMetadata','\x20members...','9oQauIU','length','superadmin','277635DisKOr','endsWith','filter','\x20member(s)\x20promoted\x20to\x20admin.','607920guplCo','782620odeRYY','sendMessage','Failed:\x20','slice','4DZtcBv','split','937587GpcMKn','jid','reactKey','@s.whatsapp.net','Group\x20only\x20command.','isGroup','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20','promoteall','491236SdyJcy','map','admin','Done.\x20','pall','6Euzcua','promote','Everyone\x27s\x20already\x20an\x20admin.\x20Nothing\x20to\x20do.','ERROR','PROMOTEALL','Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.','153402hhSXDi','chat','902525IRVqOC','isArray','groupParticipantsUpdate','replace'];a0_0x247d=function(){return _0x4c6950;};return a0_0x247d();}import a0_0x357247 from'../../utilities/botUtil/groupAdminAccess.js';import{resolveTargetJid}from'../../libraries/lidResolver.js';const BOX=(_0xd62043,_0x50b354)=>{const _0x29fb34=a0_0x1795,_0x8e1de2=(Array[_0x29fb34(0x184)](_0x50b354)?_0x50b354:[_0x50b354])[_0x29fb34(0x177)](_0x21b881=>'│\x20'+_0x21b881)['join']('\x0a');return _0x29fb34(0x174)+_0xd62043+_0x29fb34(0x187)+_0x8e1de2+_0x29fb34(0x173);},resolveP=(_0x2edb1d,_0x494489)=>{const _0x25201f=a0_0x1795;if(_0x2edb1d['pn'])return String(_0x2edb1d['pn'])[_0x25201f(0x186)](/\D/g,'')+'@s.whatsapp.net';const _0x540438=_0x2edb1d[_0x25201f(0x16e)]||_0x2edb1d['id']||'';if(_0x540438&&!_0x540438[_0x25201f(0x18e)]('@lid'))return _0x540438[_0x25201f(0x16c)](':')[0x0][_0x25201f(0x16c)]('@')[0x0]['replace'](/\D/g,'')+_0x25201f(0x170);return resolveTargetJid(_0x540438,_0x494489);};function a0_0x1795(_0x242977,_0xc7ea72){_0x242977=_0x242977-0x168;const _0x247d72=a0_0x247d();let _0x17953d=_0x247d72[_0x242977];return _0x17953d;}export default{'name':a0_0xaa1d22(0x175),'aliases':[a0_0xaa1d22(0x17a)],'description':'Promotes\x20all\x20non-admin\x20members\x20to\x20admin','run':async _0x20829c=>{await a0_0x357247(_0x20829c,async()=>{const _0x1cb70e=a0_0x1795,{client:_0x5c678b,m:_0x3306b1,isBotAdmin:_0x252c5c}=_0x20829c;await _0x5c678b['sendMessage'](_0x3306b1[_0x1cb70e(0x182)],{'react':{'text':'⌛','key':_0x3306b1['reactKey']}});if(!_0x3306b1[_0x1cb70e(0x172)])return _0x5c678b[_0x1cb70e(0x168)](_0x3306b1['chat'],{'text':BOX('ERROR',[_0x1cb70e(0x171)])});if(!_0x252c5c)return _0x5c678b['sendMessage'](_0x3306b1[_0x1cb70e(0x182)],{'text':BOX(_0x1cb70e(0x17e),[_0x1cb70e(0x180)])});try{const _0x12a893=await _0x5c678b[_0x1cb70e(0x188)](_0x3306b1[_0x1cb70e(0x182)]),_0x530a63=_0x12a893['participants'],_0x3d9ded=_0x530a63[_0x1cb70e(0x18f)](_0x4ddc5b=>_0x4ddc5b[_0x1cb70e(0x178)]!==_0x1cb70e(0x178)&&_0x4ddc5b['admin']!==_0x1cb70e(0x18c)),_0x4dc629=_0x3d9ded[_0x1cb70e(0x177)](_0x4b377a=>resolveP(_0x4b377a,_0x530a63))[_0x1cb70e(0x18f)](Boolean);if(!_0x4dc629['length'])return _0x5c678b[_0x1cb70e(0x168)](_0x3306b1[_0x1cb70e(0x182)],{'text':BOX(_0x1cb70e(0x17f),[_0x1cb70e(0x17d)])});await _0x5c678b[_0x1cb70e(0x168)](_0x3306b1[_0x1cb70e(0x182)],{'text':BOX(_0x1cb70e(0x17f),['Promoting\x20'+_0x4dc629[_0x1cb70e(0x18b)]+_0x1cb70e(0x189)])});const _0x265e55=0x5;let _0x32b34d=0x0;for(let _0x397a27=0x0;_0x397a27<_0x4dc629['length'];_0x397a27+=_0x265e55){const _0x1ab269=_0x4dc629[_0x1cb70e(0x16a)](_0x397a27,_0x397a27+_0x265e55);try{await _0x5c678b[_0x1cb70e(0x185)](_0x3306b1[_0x1cb70e(0x182)],_0x1ab269,_0x1cb70e(0x17c)),_0x32b34d+=_0x1ab269['length'];}catch{}if(_0x397a27+_0x265e55<_0x4dc629['length'])await new Promise(_0x7b21e=>setTimeout(_0x7b21e,0x5dc));}await _0x5c678b['sendMessage'](_0x3306b1[_0x1cb70e(0x182)],{'react':{'text':'✅','key':_0x3306b1['reactKey']}}),await _0x5c678b[_0x1cb70e(0x168)](_0x3306b1['chat'],{'text':BOX(_0x1cb70e(0x17f),[_0x1cb70e(0x179)+_0x32b34d+_0x1cb70e(0x190),'You\x20made\x20everyone\x20a\x20boss.\x20Congrats\x20on\x20the\x20chaos.'])});}catch(_0x50e030){await _0x5c678b[_0x1cb70e(0x168)](_0x3306b1[_0x1cb70e(0x182)],{'react':{'text':'❌','key':_0x3306b1[_0x1cb70e(0x16f)]}}),await _0x5c678b[_0x1cb70e(0x168)](_0x3306b1['chat'],{'text':BOX(_0x1cb70e(0x17e),[_0x1cb70e(0x169)+_0x50e030['message']?.[_0x1cb70e(0x16a)](0x0,0x3c)])});}});}};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+
+const BOX = (title, lines) => {
+    const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title}」
+│
+${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+const resolveP = (p, participants) => {
+    if (p.pn) return String(p.pn).replace(/\D/g, '') + '@s.whatsapp.net';
+    const base = p.jid || p.id || '';
+    if (base && !base.endsWith('@lid')) return base.split(':')[0].split('@')[0].replace(/\D/g, '') + '@s.whatsapp.net';
+    return resolveTargetJid(base, participants);
+};
+
+export default {
+    name: 'promoteall',
+    aliases: ['pall'],
+    description: 'Promotes all non-admin members to admin',
+    run: async (context) => {
+        await groupAdminGuard(context, async () => {
+            const { client, m, isBotAdmin } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (!m.isGroup) return client.sendMessage(m.chat, { text: BOX('ERROR', ['Group only command.']) });
+            if (!isBotAdmin) return client.sendMessage(m.chat, { text: BOX('ERROR', ['Promote the bot to admin to execute this command.']) });
+
+            try {
+                const meta = await client.groupMetadata(m.chat);
+                const participants = meta.participants;
+                const nonAdmins = participants.filter(p => p.admin !== 'admin' && p.admin !== 'superadmin');
+                const jids = nonAdmins.map(p => resolveP(p, participants)).filter(Boolean);
+
+                if (!jids.length) return client.sendMessage(m.chat, { text: BOX('PROMOTEALL', ["Everyone's already an admin. Nothing to do."]) });
+
+                await client.sendMessage(m.chat, { text: BOX('PROMOTEALL', [`Promoting ${jids.length} members...`]) });
+
+                const batchSize = 5;
+                let promoted = 0;
+                for (let i = 0; i < jids.length; i += batchSize) {
+                    const batch = jids.slice(i, i + batchSize);
+                    try { await client.groupParticipantsUpdate(m.chat, batch, 'promote'); promoted += batch.length; } catch {}
+                    if (i + batchSize < jids.length) await new Promise(r => setTimeout(r, 1500));
+                }
+
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await client.sendMessage(m.chat, {
+                    text: BOX('PROMOTEALL', [`Done. ${promoted} member(s) promoted to admin.`, `You made everyone a boss. Congrats on the chaos.`])
+                });
+            } catch (err) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                await client.sendMessage(m.chat, { text: BOX('ERROR', [`Failed: ${err.message?.slice(0, 60)}`]) });
+            }
+        });
+    }
+};

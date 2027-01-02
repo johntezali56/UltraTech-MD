@@ -1,1 +1,167 @@
-const a0_0x12387b=a0_0x5dd3;(function(_0x20f0e8,_0x50bf65){const _0x17329f=a0_0x5dd3,_0x5f1845=_0x20f0e8();while(!![]){try{const _0x5a2d1e=parseInt(_0x17329f(0xa9))/0x1*(parseInt(_0x17329f(0xa4))/0x2)+parseInt(_0x17329f(0x84))/0x3*(parseInt(_0x17329f(0xbd))/0x4)+-parseInt(_0x17329f(0x7c))/0x5*(-parseInt(_0x17329f(0xb0))/0x6)+parseInt(_0x17329f(0x90))/0x7+parseInt(_0x17329f(0xb5))/0x8+parseInt(_0x17329f(0x82))/0x9*(parseInt(_0x17329f(0x7b))/0xa)+-parseInt(_0x17329f(0x96))/0xb*(parseInt(_0x17329f(0xae))/0xc);if(_0x5a2d1e===_0x50bf65)break;else _0x5f1845['push'](_0x5f1845['shift']());}catch(_0x7e00b8){_0x5f1845['push'](_0x5f1845['shift']());}}}(a0_0xb0b6,0x1ebc8));function a0_0xb0b6(){const _0xb57032=['downloadMediaMessage','message','\x0a│\x20📍\x20Chat:\x20','msg','isArray','imageMessage','56PQykxL','user','viewOnceMessageV2Extension','contextInfo','length','3461EnoOgh','Something\x20broke.\x20Please\x20try\x20again.\x0a│\x20','audioMessage','filter','viewOnceMessage','96JzzCvm','sort','421962kMnzWn','VIEW\x20ONCE\x20RETRIEVED','buffer','chats','startsWith','1615392fHEtlK','split','quoted','audio','participant','video','hasKeys','downloadSenderCopy','23732rqJXkq','mtype','catch','WhatsApp\x20stripped\x20the\x20media\x20from\x20this\x20view-once,\x20so\x20there\x27s\x20nothing\x20to\x20download.\x0a│\x20Turn\x20.antiviewonce\x20on\x20BEFORE\x20someone\x20sends\x20one\x20—\x20then\x20I\x27ll\x20save\x20it\x20the\x20moment\x20it\x20arrives.','Unknown','sender','43730FCYbFK','5DAhhKX','mediaKey','isGroup','\x20」\x0a','@s.whatsapp.net','extendedTextMessage','207Oycjnx','ptt','9bhhZLj','RETRIEVE','map','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','directPath','sendMessage','audio/ogg;\x20codecs=opus','Message','chat','quotedMessage','messageTimestamp','viewOnceHandler','222313CHgttH','Group','╭─❏\x20「\x20','stack','slice','key','540925WbuHRu','Reply\x20to\x20a\x20view-once\x20message\x20first.','\x0a│\x20','videoMessage','includes','That\x27s\x20not\x20a\x20view-once\x20message.','getQuotedObj','reactKey'];a0_0xb0b6=function(){return _0xb57032;};return a0_0xb0b6();}import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x333e78,_0x4cb09b)=>{const _0x2eaaf7=a0_0x5dd3,_0x570f49=String(_0x4cb09b)['split']('\x0a')[_0x2eaaf7(0x86)](_0xb63e4a=>_0xb63e4a[_0x2eaaf7(0xb4)]('│')?_0xb63e4a:'│\x20'+_0xb63e4a)['join']('\x0a');return _0x2eaaf7(0x92)+_0x333e78+_0x2eaaf7(0x7f)+_0x570f49+_0x2eaaf7(0x87);},unwrapVO=_0x413546=>{const _0x5defef=a0_0x5dd3;if(!_0x413546)return null;const _0x3ad7f4=[_0x5defef(0xa6),'viewOnceMessageV2',_0x5defef(0xad)];for(const _0x501d8e of _0x3ad7f4){if(_0x413546[_0x501d8e]?.['message'])return _0x413546[_0x501d8e]['message'];}return _0x413546;},mediaKind=_0x20286d=>{const _0x398c3c=a0_0x5dd3;if(!_0x20286d)return null;if(_0x20286d['imageMessage'])return'image';if(_0x20286d[_0x398c3c(0x99)])return _0x398c3c(0xba);if(_0x20286d[_0x398c3c(0xab)])return'audio';return null;},hasKeys=_0x32d6b0=>!!(_0x32d6b0&&(_0x32d6b0['url']||_0x32d6b0[a0_0x12387b(0x88)]||_0x32d6b0[a0_0x12387b(0x7d)]));async function sendRetrieved(_0x46006b,_0x2b77aa,_0x4e2c8f,_0x3d7590,_0x5e6ada,_0x2a09d8){const _0x1c7465=a0_0x12387b,_0xda160c=(_0x2b77aa[_0x1c7465(0xb7)]?.[_0x1c7465(0x7a)]||'')[_0x1c7465(0xb6)]('@')[0x0][_0x1c7465(0xb6)](':')[0x0]||_0x1c7465(0xc1),_0x459ea8=box(_0x1c7465(0xb1),'Sender:\x20@'+_0xda160c+_0x1c7465(0xa0)+(_0x2b77aa[_0x1c7465(0x7e)]?_0x1c7465(0x91):'DM')+'\x0a│\x20\x0a│\x20Saved\x20before\x20it\x20could\x20disappear.'),_0x10a560=_0x2b77aa[_0x1c7465(0xb7)]?.[_0x1c7465(0x7a)]?[_0x2b77aa[_0x1c7465(0xb7)][_0x1c7465(0x7a)]]:[];if(_0x5e6ada==='image')await _0x46006b['sendMessage'](_0x4e2c8f,{'image':_0x3d7590,'caption':_0x459ea8,'mentions':_0x10a560});else{if(_0x5e6ada===_0x1c7465(0xba))await _0x46006b[_0x1c7465(0x89)](_0x4e2c8f,{'video':_0x3d7590,'caption':_0x459ea8,'mentions':_0x10a560});else{const _0x3ba155=_0x2a09d8?.['mimetype']||_0x1c7465(0x8a),_0xe83351=_0x2a09d8?.[_0x1c7465(0x83)]!==![];await _0x46006b['sendMessage'](_0x4e2c8f,{'audio':_0x3d7590,'ptt':_0xe83351,'mimetype':_0x3ba155}),await _0x46006b[_0x1c7465(0x89)](_0x4e2c8f,{'text':_0x459ea8,'mentions':_0x10a560});}}await _0x46006b[_0x1c7465(0x89)](_0x2b77aa[_0x1c7465(0x8c)],{'react':{'text':'✅','key':_0x2b77aa[_0x1c7465(0x9d)]}});}function a0_0x5dd3(_0x2bcec8,_0x16330d){_0x2bcec8=_0x2bcec8-0x7a;const _0xb0b6e6=a0_0xb0b6();let _0x5dd371=_0xb0b6e6[_0x2bcec8];return _0x5dd371;}export default async _0x427f80=>{const _0x2f737a=a0_0x12387b,{client:_0x32726e,m:_0x32666b,store:_0x3d7dea}=_0x427f80;await _0x32726e['sendMessage'](_0x32666b['chat'],{'react':{'text':'⌛','key':_0x32666b[_0x2f737a(0x9d)]}});if(!_0x32666b[_0x2f737a(0xb7)])return await sendInteractive(_0x32726e,_0x32666b,box(_0x2f737a(0x85),_0x2f737a(0x97)));const _0x5c833e=(..._0x160514)=>console['error']('[RETRIEVE]',..._0x160514),_0xe350ab=async _0x3fc790=>{const _0x930d5=_0x2f737a;return await _0x32726e[_0x930d5(0x89)](_0x32666b[_0x930d5(0x8c)],{'react':{'text':'❌','key':_0x32666b['reactKey']}})[_0x930d5(0xbf)](()=>{}),sendInteractive(_0x32726e,_0x32666b,box(_0x930d5(0x85),_0x3fc790));};try{let _0x4de195=_0x32726e['user']?.['id']||'';if(_0x4de195[_0x2f737a(0x9a)](':'))_0x4de195=_0x4de195[_0x2f737a(0xb6)](':')[0x0]+_0x2f737a(0x80);if(!_0x4de195)_0x4de195=_0x32726e['decodeJid']?_0x32726e['decodeJid'](_0x32726e[_0x2f737a(0xa5)]['id']):_0x32726e['user']['id'];const _0x113469=_0x32666b['quoted']?.[_0x2f737a(0xbe)]||'',_0x229b1b=_0x113469===_0x2f737a(0xa3)||!!_0x32666b['quoted']?.['imageMessage'],_0x10c96a=_0x113469==='videoMessage'||!!_0x32666b['quoted']?.[_0x2f737a(0x99)],_0x43d7e2=_0x113469===_0x2f737a(0xab)||!!_0x32666b['quoted']?.[_0x2f737a(0xab)];if(_0x229b1b||_0x10c96a||_0x43d7e2){const _0x3552a8=_0x229b1b?'image':_0x10c96a?_0x2f737a(0xba):_0x2f737a(0xb8);try{const _0x4e94ed=await _0x32666b['quoted']['download']();if(_0x4e94ed&&_0x4e94ed[_0x2f737a(0xa8)])return await sendRetrieved(_0x32726e,_0x32666b,_0x4de195,_0x4e94ed,_0x3552a8,_0x32666b['quoted']);}catch(_0x382fbb){}}const _0x128532=_0x32666b[_0x2f737a(0xa1)]?.[_0x2f737a(0xa7)]||_0x32666b['message']?.[_0x2f737a(0x81)]?.['contextInfo']||{},_0x3a404c=_0x128532[_0x2f737a(0x8d)]||{},_0x76308e=unwrapVO(_0x3a404c),_0x3c6abf=mediaKind(_0x76308e);if(!_0x3c6abf)return await _0xe350ab(_0x2f737a(0x9b));const _0x358281=_0x76308e[_0x3c6abf+_0x2f737a(0x8b)];let _0x3eeed1=null,_0x15a83b=null;if(hasKeys(_0x358281))try{_0x3eeed1=await _0x32726e[_0x2f737a(0x9e)](_0x358281);}catch(_0x283478){_0x15a83b=_0x283478;}if(!_0x3eeed1||!_0x3eeed1[_0x2f737a(0xa8)])try{const _0x3105fd=await _0x32666b[_0x2f737a(0x9c)]?.(),_0xdb72fb=unwrapVO(_0x3105fd?.[_0x2f737a(0x9f)]||null),_0x1572a0=mediaKind(_0xdb72fb),_0x322947=_0x1572a0?_0xdb72fb[_0x1572a0+'Message']:null;_0x322947&&hasKeys(_0x322947)&&(_0x3eeed1=await _0x32726e[_0x2f737a(0x9e)](_0x322947));}catch(_0x450e93){_0x15a83b=_0x450e93;}if(!_0x3eeed1||!_0x3eeed1[_0x2f737a(0xa8)])try{const _0x2fc9f7=_0x32726e[_0x2f737a(0x8f)];if(_0x2fc9f7?.[_0x2f737a(0xbc)]){const _0x5eb1fa=await _0x2fc9f7['downloadSenderCopy'](_0x32666b[_0x2f737a(0xb7)]?.[_0x2f737a(0x7a)]||'',_0x3c6abf);if(_0x5eb1fa?.[_0x2f737a(0xb2)]?.[_0x2f737a(0xa8)])_0x3eeed1=_0x5eb1fa[_0x2f737a(0xb2)];}}catch(_0x628785){_0x15a83b=_0x628785;}if(!_0x3eeed1||!_0x3eeed1['length'])try{const _0x540752=_0x32666b[_0x2f737a(0xb7)]?.[_0x2f737a(0x7a)]||'',_0x30535e=Array[_0x2f737a(0xa2)](_0x3d7dea?.[_0x2f737a(0xb3)]?.[_0x32666b[_0x2f737a(0x8c)]])?_0x3d7dea[_0x2f737a(0xb3)][_0x32666b['chat']]:[],_0xea4f27=_0x3e9e2a=>{const _0x2710b9=_0x2f737a;if(!_0x3e9e2a)return null;if(_0x3e9e2a[_0x2710b9(0xa1)])return _0x3e9e2a[_0x2710b9(0xa1)];const _0x41417a=_0x3e9e2a[_0x2710b9(0x9f)]||null;if(!_0x41417a)return null;const _0x2fe8b1=unwrapVO(_0x41417a),_0x538cf6=mediaKind(_0x2fe8b1);return _0x538cf6?_0x2fe8b1[_0x538cf6+_0x2710b9(0x8b)]:null;},_0x200a43=_0x30535e['map'](_0x58b864=>{const _0x5a9f99=_0x2f737a,_0x5c7479=_0xea4f27(_0x58b864),_0x173c61=_0x58b864['timestamp']||(_0x58b864[_0x5a9f99(0x8e)]?Number(_0x58b864[_0x5a9f99(0x8e)])*0x3e8:0x0);return{'id':_0x58b864[_0x5a9f99(0x95)]?.['id'],'mtype':_0x58b864['mtype'],'sender':_0x58b864[_0x5a9f99(0x7a)]||_0x58b864[_0x5a9f99(0x95)]?.[_0x5a9f99(0xb9)]||'','ts':_0x173c61,'hasKeys':hasKeys(_0x5c7479),'mm':_0x5c7479||null};})[_0x2f737a(0xac)](_0x528156=>_0x528156[_0x2f737a(0xbb)]&&Date['now']()-_0x528156['ts']<0x5265c00),_0x5485bc=_0x200a43[_0x2f737a(0xac)](_0xc01563=>_0xc01563[_0x2f737a(0x7a)]===_0x540752)[_0x2f737a(0xaf)]((_0x309742,_0x1576c3)=>_0x1576c3['ts']-_0x309742['ts']);if(_0x5485bc['length']){const _0x33d74e=_0x5485bc[0x0];_0x3eeed1=await _0x32726e[_0x2f737a(0x9e)](_0x33d74e['mm']);}}catch(_0xdd2383){_0x15a83b=_0xdd2383;}if(!_0x3eeed1||!_0x3eeed1[_0x2f737a(0xa8)]){if(!hasKeys(_0x358281))return await _0xe350ab(_0x2f737a(0xc0));return await _0xe350ab('Couldn\x27t\x20download\x20it.\x20WhatsApp\x20already\x20removed\x20it.'+(_0x15a83b?_0x2f737a(0x98)+String(_0x15a83b[_0x2f737a(0x9f)]||_0x15a83b)[_0x2f737a(0x94)](0x0,0x50):''));}return await sendRetrieved(_0x32726e,_0x32666b,_0x4de195,_0x3eeed1,_0x3c6abf,_0x358281);}catch(_0x1ed86d){return _0x5c833e('top-level\x20error:',_0x1ed86d?.[_0x2f737a(0x9f)]||_0x1ed86d,_0x1ed86d?.[_0x2f737a(0x93)]||''),await _0x32726e[_0x2f737a(0x89)](_0x32666b[_0x2f737a(0x8c)],{'react':{'text':'❌','key':_0x32666b[_0x2f737a(0x9d)]}})[_0x2f737a(0xbf)](()=>{}),await sendInteractive(_0x32726e,_0x32666b,box('RETRIEVE',_0x2f737a(0xaa)+String(_0x1ed86d?.[_0x2f737a(0x9f)]||_0x1ed86d)[_0x2f737a(0x94)](0x0,0x50)));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => {
+    const lines = String(body).split('\n').map(l => l.startsWith('│') ? l : `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n${lines}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+const unwrapVO = (msg) => {
+    if (!msg) return null;
+    const voKeys = ['viewOnceMessageV2Extension', 'viewOnceMessageV2', 'viewOnceMessage'];
+    for (const k of voKeys) {
+        if (msg[k]?.message) return msg[k].message;
+    }
+    return msg;
+};
+
+const mediaKind = (inner) => {
+    if (!inner) return null;
+    if (inner.imageMessage) return 'image';
+    if (inner.videoMessage) return 'video';
+    if (inner.audioMessage) return 'audio';
+    return null;
+};
+
+const hasKeys = (mm) => !!(mm && (mm.url || mm.directPath || mm.mediaKey));
+
+async function sendRetrieved(client, m, dest, buffer, kind, mediaMsg) {
+    const senderNum = (m.quoted?.sender || '').split('@')[0].split(':')[0] || 'Unknown';
+    const caption = box('VIEW ONCE RETRIEVED', `Sender: @${senderNum}\n│ 📍 Chat: ${m.isGroup ? 'Group' : 'DM'}\n│ \n│ Saved before it could disappear.`);
+    const mentions = m.quoted?.sender ? [m.quoted.sender] : [];
+    if (kind === 'image') {
+        await client.sendMessage(dest, { image: buffer, caption, mentions });
+    } else if (kind === 'video') {
+        await client.sendMessage(dest, { video: buffer, caption, mentions });
+    } else {
+        const mime = mediaMsg?.mimetype || 'audio/ogg; codecs=opus';
+        const isPtt = mediaMsg?.ptt !== false;
+        await client.sendMessage(dest, { audio: buffer, ptt: isPtt, mimetype: mime });
+        await client.sendMessage(dest, { text: caption, mentions });
+    }
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+}
+
+export default async (context) => {
+    const { client, m, store } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    if (!m.quoted) {
+        return await sendInteractive(client, m, box('RETRIEVE', 'Reply to a view-once message first.'));
+    }
+
+    const log = (...a) => console.error('[RETRIEVE]', ...a);
+    const fail = async (text) => {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, box('RETRIEVE', text));
+    };
+
+    try {
+        let dest = client.user?.id || '';
+        if (dest.includes(':')) dest = dest.split(':')[0] + '@s.whatsapp.net';
+        if (!dest) dest = client.decodeJid ? client.decodeJid(client.user.id) : client.user.id;
+
+        const mediaType = m.quoted?.mtype || '';
+        const isImage = mediaType === 'imageMessage' || !!(m.quoted?.imageMessage);
+        const isVideo = mediaType === 'videoMessage' || !!(m.quoted?.videoMessage);
+        const isAudio = mediaType === 'audioMessage' || !!(m.quoted?.audioMessage);
+
+        if (isImage || isVideo || isAudio) {
+            const kind = isImage ? 'image' : isVideo ? 'video' : 'audio';
+            try {
+                const buffer = await m.quoted.download();
+                if (buffer && buffer.length) {
+                    return await sendRetrieved(client, m, dest, buffer, kind, m.quoted);
+                }
+            } catch (e) {
+            }
+        }
+
+        const ctx = m.msg?.contextInfo || m.message?.extendedTextMessage?.contextInfo || {};
+        const quotedMsg = ctx.quotedMessage || {};
+        const inner = unwrapVO(quotedMsg);
+        const kind = mediaKind(inner);
+
+        if (!kind) {
+            return await fail("That's not a view-once message.");
+        }
+
+        const mediaMsg = inner[kind + 'Message'];
+
+        let buffer = null;
+        let lastErr = null;
+        if (hasKeys(mediaMsg)) {
+            try {
+                buffer = await client.downloadMediaMessage(mediaMsg);
+            } catch (e) {
+                lastErr = e;
+            }
+        }
+
+        if (!buffer || !buffer.length) {
+            try {
+                const full = await m.getQuotedObj?.();
+                const fullInner = unwrapVO(full?.message || null);
+                const fullKind = mediaKind(fullInner);
+                const fullMedia = fullKind ? fullInner[fullKind + 'Message'] : null;
+                if (fullMedia && hasKeys(fullMedia)) {
+                    buffer = await client.downloadMediaMessage(fullMedia);
+                }
+            } catch (e) {
+                lastErr = e;
+            }
+        }
+
+        if (!buffer || !buffer.length) {
+            try {
+                const handler = client.viewOnceHandler;
+                if (handler?.downloadSenderCopy) {
+                    const got = await handler.downloadSenderCopy(m.quoted?.sender || '', kind);
+                    if (got?.buffer?.length) buffer = got.buffer;
+                }
+            } catch (e) {
+                lastErr = e;
+            }
+        }
+
+        if (!buffer || !buffer.length) {
+            try {
+                const sender = m.quoted?.sender || '';
+                const cache = Array.isArray(store?.chats?.[m.chat]) ? store.chats[m.chat] : [];
+                const mediaOf = (x) => {
+                    if (!x) return null;
+                    if (x.msg) return x.msg;
+                    const raw = x.message || null;
+                    if (!raw) return null;
+                    const inner = unwrapVO(raw);
+                    const k = mediaKind(inner);
+                    return k ? inner[k + 'Message'] : null;
+                };
+                const all = cache.map((x) => {
+                    const mm = mediaOf(x);
+                    const ts = x.timestamp || (x.messageTimestamp ? Number(x.messageTimestamp) * 1000 : 0);
+                    return { id: x.key?.id, mtype: x.mtype, sender: x.sender || x.key?.participant || '', ts, hasKeys: hasKeys(mm), mm: mm || null };
+                }).filter(c => c.hasKeys && (Date.now() - c.ts) < 86400000);
+                const mine = all.filter(c => c.sender === sender).sort((a, b) => b.ts - a.ts);
+                if (mine.length) {
+                    const pick = mine[0];
+                    buffer = await client.downloadMediaMessage(pick.mm);
+                }
+            } catch (e) {
+                lastErr = e;
+            }
+        }
+
+        if (!buffer || !buffer.length) {
+            if (!hasKeys(mediaMsg)) {
+                return await fail("WhatsApp stripped the media from this view-once, so there's nothing to download.\n│ Turn .antiviewonce on BEFORE someone sends one — then I'll save it the moment it arrives.");
+            }
+            return await fail(`Couldn't download it. WhatsApp already removed it.${lastErr ? '\n│ ' + String(lastErr.message || lastErr).slice(0, 80) : ''}`);
+        }
+
+        return await sendRetrieved(client, m, dest, buffer, kind, mediaMsg);
+    } catch (e) {
+        log('top-level error:', e?.message || e, e?.stack || '');
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return await sendInteractive(client, m, box('RETRIEVE', `Something broke. Please try again.\n│ ${String(e?.message || e).slice(0, 80)}`));
+    }
+};

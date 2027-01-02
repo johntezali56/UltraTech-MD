@@ -1,1 +1,9 @@
-const a0_0x152eac=a0_0x511f;(function(_0x32db4d,_0x5c8c4b){const _0x377a0e=a0_0x511f,_0x1c45df=_0x32db4d();while(!![]){try{const _0x991e47=-parseInt(_0x377a0e(0x124))/0x1*(-parseInt(_0x377a0e(0x11f))/0x2)+parseInt(_0x377a0e(0x125))/0x3*(parseInt(_0x377a0e(0x127))/0x4)+-parseInt(_0x377a0e(0x120))/0x5*(-parseInt(_0x377a0e(0x129))/0x6)+-parseInt(_0x377a0e(0x126))/0x7+parseInt(_0x377a0e(0x128))/0x8+parseInt(_0x377a0e(0x122))/0x9+-parseInt(_0x377a0e(0x12a))/0xa;if(_0x991e47===_0x5c8c4b)break;else _0x1c45df['push'](_0x1c45df['shift']());}catch(_0x1ef039){_0x1c45df['push'](_0x1c45df['shift']());}}}(a0_0x3b05,0xcb7e8));import*as a0_0x44e7fb from'../../features/games/ttt.js';const sourcePlugin=a0_0x44e7fb['default']??a0_0x44e7fb,legacyCategory=a0_0x152eac(0x121),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x152eac(0x123)](_0x44bcf0=>_0x44bcf0&&typeof _0x44bcf0===a0_0x152eac(0x11e)?{..._0x44bcf0,'__legacyCategory':legacyCategory}:_0x44bcf0):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;function a0_0x511f(_0x3e8061,_0x2fa18a){_0x3e8061=_0x3e8061-0x11e;const _0x3b055e=a0_0x3b05();let _0x511fa8=_0x3b055e[_0x3e8061];return _0x511fa8;}function a0_0x3b05(){const _0x556b84=['44731690nyvBdA','object','4BNknzy','535mWyCGo','Games\x20Menu','13278510qrmgfl','map','669854TSgqHv','562161MWDYps','2979263ZFsOmq','28UWuaTf','10711568vpowAu','14946bFSyiB'];a0_0x3b05=function(){return _0x556b84;};return a0_0x3b05();}
+import * as sourceModule from "../../features/games/ttt.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Games Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

@@ -1,1 +1,113 @@
-const a0_0x54f532=a0_0x170a;(function(_0x1fda1a,_0x1f8762){const _0x5adcf7=a0_0x170a,_0x353e25=_0x1fda1a();while(!![]){try{const _0x3b3594=-parseInt(_0x5adcf7(0x1ff))/0x1*(-parseInt(_0x5adcf7(0x207))/0x2)+parseInt(_0x5adcf7(0x20e))/0x3*(-parseInt(_0x5adcf7(0x1e3))/0x4)+-parseInt(_0x5adcf7(0x208))/0x5+parseInt(_0x5adcf7(0x212))/0x6*(parseInt(_0x5adcf7(0x1f4))/0x7)+-parseInt(_0x5adcf7(0x1ec))/0x8*(-parseInt(_0x5adcf7(0x202))/0x9)+-parseInt(_0x5adcf7(0x1e5))/0xa*(parseInt(_0x5adcf7(0x201))/0xb)+-parseInt(_0x5adcf7(0x20a))/0xc;if(_0x3b3594===_0x1f8762)break;else _0x353e25['push'](_0x353e25['shift']());}catch(_0x377329){_0x353e25['push'](_0x353e25['shift']());}}}(a0_0x511d,0x543d9));function a0_0x511d(){const _0x4e68d9=['@newsletter','message','CHANNEL_JID','3142993HvqFQa','chdel\x20list\x20to\x20see\x20what\x20I\x20have\x20on\x20record.','list','reactKey','all','chdel\x20<number>\x0a','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chdel\x20all\x0a','│\x20\x20\x20\x20','Deleted\x20*','forEach','2FYMkCn','replace','22fCzcnE','66951ZMqoyK','Africa/Nairobi','Could\x20not\x20find\x20that\x20post.\x0a│\x20Try\x20','slice','chat','474924hcmxxa','435605UUdsAr','endsWith','2142204GgODVe','catch','2-digit','toLowerCase','6Eystwa','en-KE','WhatsApp\x20refused\x20the\x20delete.\x0a│\x20I\x20can\x20only\x20delete\x20posts\x20on\x20channels\x20this\x20bot\x20admins.','channeldelete','6nckdKq','test','*\x20channel\x20post','length','1294784zNNPOn','type','1379210nMSanL','short','*\x20—\x20','Channel\x20posts\x20on\x20record\x20(','delchpost','sendMessage','No\x20posts\x20on\x20record\x20for\x20that\x20channel\x20yet.\x0a│\x20I\x20only\x20see\x20posts\x20made\x20while\x20I\x20am\x20online.','656LxoKWx','toLocaleString','text','serverId','push'];a0_0x511d=function(){return _0x4e68d9;};return a0_0x511d();}import{runtimeEnv}from'../../configuration/settings.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import a0_0x281df7 from'../../utilities/botUtil/ownerAccess.js';import{listChannelPosts,removeChannelPosts}from'../../libraries/groupStatusStore.js';const DEFAULT_CHANNEL_JID=runtimeEnv[a0_0x54f532(0x1f3)]||'120363425667150709@newsletter',fmt=_0x40cfe1=>'╭─❏\x20「\x20CHANNEL\x20DELETE\x20」\x0a│\x20'+_0x40cfe1+a0_0x54f532(0x1fa),isChannelArg=_0x5b06f5=>/^\d+@newsletter$/['test'](_0x5b06f5||'')||/^\d{15,20}$/['test'](_0x5b06f5||''),toChannelJid=_0x86dd0d=>_0x86dd0d[a0_0x54f532(0x209)](a0_0x54f532(0x1f1))?_0x86dd0d:_0x86dd0d+a0_0x54f532(0x1f1);function a0_0x170a(_0x20841b,_0x24e328){_0x20841b=_0x20841b-0x1e0;const _0x511dab=a0_0x511d();let _0x170ae4=_0x511dab[_0x20841b];return _0x170ae4;}function _time(_0x2f728a){const _0x2f2267=a0_0x54f532;try{return new Date(_0x2f728a)[_0x2f2267(0x1ed)](_0x2f2267(0x20f),{'timeZone':_0x2f2267(0x203),'day':_0x2f2267(0x20c),'month':_0x2f2267(0x1e6),'hour':'2-digit','minute':'2-digit'});}catch{return'';}}function _listBody(_0x5a97b0){const _0x2f7328=a0_0x54f532,_0x876830=[_0x2f7328(0x1e8)+_0x5a97b0['length']+'):','│\x20'];return[..._0x5a97b0]['reverse']()[_0x2f7328(0x205)](0x0,0xa)[_0x2f7328(0x1fe)]((_0x16435d,_0x138d49)=>{const _0x2436bf=_0x2f7328,_0x4b9503=(_0x16435d[_0x2436bf(0x1ee)]||'')[_0x2436bf(0x200)](/\s+/g,'\x20')[_0x2436bf(0x205)](0x0,0x28);_0x876830[_0x2436bf(0x1f0)]('│\x20'+(_0x138d49+0x1)+'.\x20'+(_0x16435d[_0x2436bf(0x1e4)]||'post')+'\x20—\x20'+_time(_0x16435d['ts'])+(_0x16435d[_0x2436bf(0x1ef)]?'':'\x20(no\x20server\x20id\x20yet)'));if(_0x4b9503)_0x876830['push'](_0x2436bf(0x1fc)+_0x4b9503);}),_0x876830[_0x2f7328(0x1f0)]('│\x20','│\x20Use\x20.chdel\x20<number>\x20to\x20delete\x20one\x20of\x20these,\x20or\x20.chdel\x20all\x20to\x20delete\x20them\x20all.'),_0x876830['join']('\x0a');}export default{'name':'chdel','aliases':[a0_0x54f532(0x211),'deletechannel',a0_0x54f532(0x1e9),'chpostdel'],'description':'Deletes\x20one\x20of\x20your\x20channel\x20posts.\x20Usage:\x20.chdel\x20<number>,\x20.chdel\x20all,\x20or\x20.chdel\x20<channel\x20id>\x20<number>','run':async _0x370d4f=>{await a0_0x281df7(_0x370d4f,async()=>{const _0x1c5fb5=a0_0x170a,{client:_0x16d075,m:_0x1445bd,args:_0x2dcc3d,prefix:_0x2d1d95}=_0x370d4f;await _0x16d075[_0x1c5fb5(0x1ea)](_0x1445bd[_0x1c5fb5(0x206)],{'react':{'text':'⌛','key':_0x1445bd[_0x1c5fb5(0x1f7)]}});const _0x49d6cc=fmt('Delete\x20one\x20of\x20your\x20channel\x20posts:\x0a'+('│\x20'+_0x2d1d95+_0x1c5fb5(0x1f9))+('│\x20'+_0x2d1d95+_0x1c5fb5(0x1fb))+('│\x20'+_0x2d1d95+'chdel\x20<channel\x20id>\x20<number>\x0a')+('│\x20'+_0x2d1d95+'chdel\x20list\x20—\x20shows\x20the\x20posts\x20I\x20have\x20on\x20record\x0a')+'│\x20(only\x20works\x20on\x20channels\x20you\x20admin)');let _0x5a2973=DEFAULT_CHANNEL_JID,_0x1ab358=[..._0x2dcc3d||[]];_0x1ab358[0x0]&&isChannelArg(_0x1ab358[0x0])&&(_0x5a2973=toChannelJid(_0x1ab358[0x0]),_0x1ab358=_0x1ab358[_0x1c5fb5(0x205)](0x1));if(!_0x1ab358['length'])return sendInteractive(_0x16d075,_0x1445bd,_0x49d6cc);if(_0x1ab358[0x0][_0x1c5fb5(0x20d)]()===_0x1c5fb5(0x1f6)){const _0x5cc615=listChannelPosts(_0x5a2973);if(!_0x5cc615[_0x1c5fb5(0x1e2)])return sendInteractive(_0x16d075,_0x1445bd,fmt(_0x1c5fb5(0x1eb)));return sendInteractive(_0x16d075,_0x1445bd,fmt(_listBody(_0x5cc615)));}const _0x2e3843=listChannelPosts(_0x5a2973);if(!_0x2e3843['length'])return sendInteractive(_0x16d075,_0x1445bd,fmt(_0x1c5fb5(0x1eb)));let _0x4eaaac=[];if(_0x1ab358[0x0]['toLowerCase']()===_0x1c5fb5(0x1f8))_0x4eaaac=[..._0x2e3843];else{const _0x3789da=_0x1ab358[0x0];let _0x2dbed5=null;/^\d+$/[_0x1c5fb5(0x1e0)](_0x3789da)&&Number(_0x3789da)>=0x1&&Number(_0x3789da)<=_0x2e3843['length']?_0x2dbed5=_0x2e3843[_0x2e3843[_0x1c5fb5(0x1e2)]-Number(_0x3789da)]:_0x2dbed5=_0x2e3843['find'](_0x228a40=>_0x228a40['serverId']===_0x3789da||_0x228a40['id']===_0x3789da);if(!_0x2dbed5)return sendInteractive(_0x16d075,_0x1445bd,fmt(_0x1c5fb5(0x204)+_0x2d1d95+_0x1c5fb5(0x1f5)));_0x4eaaac=[_0x2dbed5];}const _0x2e29a6=[];let _0x199c49=0x0,_0x4fb493='';for(const _0x2c027a of _0x4eaaac){if(!_0x2c027a['serverId']){_0x199c49++,_0x4fb493='I\x20do\x20not\x20have\x20the\x20server\x20id\x20for\x20that\x20post\x20yet.\x20Wait\x20a\x20moment\x20for\x20the\x20publish\x20to\x20confirm,\x20then\x20try\x20again.';continue;}try{await _0x16d075[_0x1c5fb5(0x1ea)](_0x5a2973,{'delete':{'remoteJid':_0x5a2973,'id':_0x2c027a['id'],'fromMe':!![],'server_id':_0x2c027a[_0x1c5fb5(0x1ef)]}}),_0x2e29a6[_0x1c5fb5(0x1f0)](_0x2c027a['id']);}catch(_0x505e84){_0x199c49++,_0x4fb493=String(_0x505e84?.[_0x1c5fb5(0x1f2)]||_0x505e84);}}if(_0x2e29a6[_0x1c5fb5(0x1e2)])removeChannelPosts(_0x5a2973,_0x2e29a6);await _0x16d075['sendMessage'](_0x1445bd['chat'],{'react':{'text':_0x199c49?'⚠️':'✅','key':_0x1445bd['reactKey']}})[_0x1c5fb5(0x20b)](()=>{});if(_0x2e29a6[_0x1c5fb5(0x1e2)]&&!_0x199c49)return sendInteractive(_0x16d075,_0x1445bd,fmt('Deleted\x20*'+_0x2e29a6[_0x1c5fb5(0x1e2)]+_0x1c5fb5(0x1e1)+(_0x2e29a6['length']===0x1?'':'s')+'.'));if(!_0x2e29a6[_0x1c5fb5(0x1e2)]&&/403|forbidden/i['test'](_0x4fb493))return sendInteractive(_0x16d075,_0x1445bd,fmt(_0x1c5fb5(0x210)));return sendInteractive(_0x16d075,_0x1445bd,fmt((_0x2e29a6['length']?_0x1c5fb5(0x1fd)+_0x2e29a6[_0x1c5fb5(0x1e2)]+'*\x20channel\x20post'+(_0x2e29a6['length']===0x1?'':'s')+'.\x0a│\x20':'')+('Failed:\x20*'+_0x199c49+_0x1c5fb5(0x1e7)+_0x4fb493[_0x1c5fb5(0x205)](0x0,0x78))));});}};
+import { runtimeEnv } from '../../configuration/settings.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { listChannelPosts, removeChannelPosts } from '../../libraries/groupStatusStore.js';
+
+const DEFAULT_CHANNEL_JID = runtimeEnv.CHANNEL_JID || '120363425667150709@newsletter';
+
+const fmt = (msg) => `╭─❏ 「 CHANNEL DELETE 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const isChannelArg = (v) => /^\d+@newsletter$/.test(v || '') || /^\d{15,20}$/.test(v || '');
+const toChannelJid = (v) => v.endsWith('@newsletter') ? v : v + '@newsletter';
+
+function _time(ts) {
+    try {
+        return new Date(ts).toLocaleString('en-KE', { timeZone: 'Africa/Nairobi', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
+    } catch { return ''; }
+}
+
+function _listBody(posts) {
+    const lines = [`Channel posts on record (${posts.length}):`, '│ '];
+    [...posts].reverse().slice(0, 10).forEach((e, i) => {
+        const preview = (e.text || '').replace(/\s+/g, ' ').slice(0, 40);
+        lines.push(`│ ${i + 1}. ${e.type || 'post'} — ${_time(e.ts)}${e.serverId ? '' : ' (no server id yet)'}`);
+        if (preview) lines.push(`│    ${preview}`);
+    });
+    lines.push('│ ', '│ Use .chdel <number> to delete one of these, or .chdel all to delete them all.');
+    return lines.join('\n');
+}
+
+export default {
+    name: 'chdel',
+    aliases: ['channeldelete', 'deletechannel', 'delchpost', 'chpostdel'],
+    description: 'Deletes one of your channel posts. Usage: .chdel <number>, .chdel all, or .chdel <channel id> <number>',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, args, prefix } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const help = fmt(
+                'Delete one of your channel posts:\n' +
+                `│ ${prefix}chdel <number>\n` +
+                `│ ${prefix}chdel all\n` +
+                `│ ${prefix}chdel <channel id> <number>\n` +
+                `│ ${prefix}chdel list — shows the posts I have on record\n` +
+                `│ (only works on channels you admin)`
+            );
+
+            let chanJid = DEFAULT_CHANNEL_JID;
+            let rest = [...(args || [])];
+            if (rest[0] && isChannelArg(rest[0])) {
+                chanJid = toChannelJid(rest[0]);
+                rest = rest.slice(1);
+            }
+
+            if (!rest.length) return sendInteractive(client, m, help);
+            if (rest[0].toLowerCase() === 'list') {
+                const posts = listChannelPosts(chanJid);
+                if (!posts.length) return sendInteractive(client, m, fmt('No posts on record for that channel yet.\n│ I only see posts made while I am online.'));
+                return sendInteractive(client, m, fmt(_listBody(posts)));
+            }
+
+            const posts = listChannelPosts(chanJid);
+            if (!posts.length) return sendInteractive(client, m, fmt('No posts on record for that channel yet.\n│ I only see posts made while I am online.'));
+
+            let toDelete = [];
+            if (rest[0].toLowerCase() === 'all') {
+                toDelete = [...posts];
+            } else {
+                const pick = rest[0];
+                let entry = null;
+                if (/^\d+$/.test(pick) && Number(pick) >= 1 && Number(pick) <= posts.length) {
+                    entry = posts[posts.length - Number(pick)];
+                } else {
+                    entry = posts.find((e) => e.serverId === pick || e.id === pick);
+                }
+                if (!entry) return sendInteractive(client, m, fmt(`Could not find that post.\n│ Try ${prefix}chdel list to see what I have on record.`));
+                toDelete = [entry];
+            }
+
+            const done = [];
+            let failed = 0;
+            let failedMsg = '';
+            for (const entry of toDelete) {
+                if (!entry.serverId) {
+                    failed++;
+                    failedMsg = 'I do not have the server id for that post yet. Wait a moment for the publish to confirm, then try again.';
+                    continue;
+                }
+                try {
+                    await client.sendMessage(chanJid, {
+                        delete: { remoteJid: chanJid, id: entry.id, fromMe: true, server_id: entry.serverId }
+                    });
+                    done.push(entry.id);
+                } catch (e) {
+                    failed++;
+                    failedMsg = String(e?.message || e);
+                }
+            }
+            if (done.length) removeChannelPosts(chanJid, done);
+            await client.sendMessage(m.chat, { react: { text: failed ? '⚠️' : '✅', key: m.reactKey } }).catch(() => {});
+            if (done.length && !failed) {
+                return sendInteractive(client, m, fmt(`Deleted *${done.length}* channel post${done.length === 1 ? '' : 's'}.`));
+            }
+            if (!done.length && /403|forbidden/i.test(failedMsg)) {
+                return sendInteractive(client, m, fmt('WhatsApp refused the delete.\n│ I can only delete posts on channels this bot admins.'));
+            }
+            return sendInteractive(client, m, fmt(
+                (done.length ? `Deleted *${done.length}* channel post${done.length === 1 ? '' : 's'}.\n│ ` : '') +
+                `Failed: *${failed}* — ${failedMsg.slice(0, 120)}`
+            ));
+        });
+    }
+};

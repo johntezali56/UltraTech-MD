@@ -1,1 +1,67 @@
-function a0_0x5394(_0x43c0b5,_0x125849){_0x43c0b5=_0x43c0b5-0x1b0;const _0xc27e42=a0_0xc27e();let _0x5394e0=_0xc27e42[_0x43c0b5];return _0x5394e0;}const a0_0x4aa1e2=a0_0x5394;(function(_0x10d9bc,_0x4f3a06){const _0x37429f=a0_0x5394,_0x619488=_0x10d9bc();while(!![]){try{const _0x428cc4=parseInt(_0x37429f(0x1d7))/0x1+-parseInt(_0x37429f(0x1bf))/0x2*(-parseInt(_0x37429f(0x1b4))/0x3)+-parseInt(_0x37429f(0x1cf))/0x4*(parseInt(_0x37429f(0x1b9))/0x5)+parseInt(_0x37429f(0x1b6))/0x6+parseInt(_0x37429f(0x1c1))/0x7*(-parseInt(_0x37429f(0x1d6))/0x8)+parseInt(_0x37429f(0x1c4))/0x9*(parseInt(_0x37429f(0x1ce))/0xa)+parseInt(_0x37429f(0x1b5))/0xb;if(_0x428cc4===_0x4f3a06)break;else _0x619488['push'](_0x619488['shift']());}catch(_0x1c06aa){_0x619488['push'](_0x619488['shift']());}}}(a0_0xc27e,0xbce20));import{config}from'../../configuration/settings.js';import a0_0x2cbc92 from'../../utilities/botUtil/groupAdminAccess.js';import{resolveTargetJid}from'../../libraries/lidResolver.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveTarget as a0_0x5c2c89,pickActionableJid,primeGroupUsernames}from'../../libraries/usernameResolver.js';function a0_0xc27e(){const _0x517ba1=['addadmin','reactKey','138NTPhTC','18426694hGncJT','2934432gtZElp','catch','╭─❏\x20「\x20USAGE」\x0a│\x20Mention\x20or\x20quote\x20a\x20user.\x0a│\x20Example:\x20','2015iuTEgy','user','quoted','slice','╭─❏\x20「\x20PROMOTE\x20」\x0a│\x20Couldn\x27t\x20find\x20that\x20person\x20in\x20this\x20group.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','groupMetadata','51092YiDzCG','╭─❏\x20「\x20PROMOTED」\x0a│\x20','21rvQGbm','ownerNumber','length','12789ffuwRl','chat','jid','╭─❏\x20「\x20PROMOTE\x20」\x0a│\x20That\x20command\x20cannot\x20be\x20used\x20on\x20the\x20dev\x20or\x20the\x20bot.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','participants','promoteuser','sendMessage','lid','promote\x20@user\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','makeadmin','70JEpmFs','14908GZOSKR','sender','promote','split','replace','mention','groupParticipantsUpdate','3850752ZcCiWL','370388SccVES','mentionedJid','╭─❏\x20「\x20ERROR」\x0a│\x20Failed\x20to\x20promote:\x20','message','\x20is\x20now\x20an\x20admin.\x0a│\x20Don\x27t\x20let\x20the\x20power\x20go\x20to\x0a│\x20your\x20empty\x20head.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0xc27e=function(){return _0x517ba1;};return a0_0xc27e();}const DEV_NUMBER=config[a0_0x4aa1e2(0x1c2)];export default{'name':'promote','aliases':[a0_0x4aa1e2(0x1cd),a0_0x4aa1e2(0x1b2),a0_0x4aa1e2(0x1c9)],'description':'Promotes\x20a\x20user\x20to\x20admin\x20in\x20a\x20group','run':async _0x3d71b2=>{await a0_0x2cbc92(_0x3d71b2,async()=>{const _0x362981=a0_0x5394,{client:_0x3b3657,m:_0x26f22b,prefix:_0x385ba3}=_0x3d71b2;await _0x3b3657['sendMessage'](_0x26f22b['chat'],{'react':{'text':'⌛','key':_0x26f22b[_0x362981(0x1b3)]}});const _0x37678e=await _0x3b3657[_0x362981(0x1be)](_0x26f22b['chat']),_0x11b119=_0x37678e[_0x362981(0x1c8)];primeGroupUsernames(_0x3b3657,_0x37678e,{'chat':_0x26f22b['chat']})['catch'](()=>{});const _0x9b509d=await a0_0x5c2c89(_0x3b3657,{..._0x3d71b2,'participants':_0x11b119},{'participants':_0x11b119,'chat':_0x26f22b[_0x362981(0x1c5)],'order':['quoted',_0x362981(0x1d4),'text']});let _0x5f1b46=_0x9b509d?.[_0x362981(0x1c6)]||null;if(!_0x5f1b46&&_0x26f22b[_0x362981(0x1bb)]?.['sender'])_0x5f1b46=_0x26f22b[_0x362981(0x1bb)][_0x362981(0x1d0)];else!_0x5f1b46&&_0x26f22b['mentionedJid']&&_0x26f22b[_0x362981(0x1d8)][_0x362981(0x1c3)]>0x0&&(_0x5f1b46=_0x26f22b['mentionedJid'][0x0]);if(!_0x5f1b46)return await _0x3b3657['sendMessage'](_0x26f22b[_0x362981(0x1c5)],{'react':{'text':'❌','key':_0x26f22b[_0x362981(0x1b3)]}})['catch'](()=>{}),sendInteractive(_0x3b3657,_0x26f22b,_0x362981(0x1b8)+_0x385ba3+_0x362981(0x1cc));const _0x35f98e=_0x9b509d?.['jid']||resolveTargetJid(_0x5f1b46,_0x11b119)||pickActionableJid(_0x5f1b46,_0x11b119);if(!_0x35f98e)return await _0x3b3657[_0x362981(0x1ca)](_0x26f22b[_0x362981(0x1c5)],{'react':{'text':'❌','key':_0x26f22b[_0x362981(0x1b3)]}})[_0x362981(0x1b7)](()=>{}),sendInteractive(_0x3b3657,_0x26f22b,_0x362981(0x1bd));const _0x46631a=_0x35f98e[_0x362981(0x1d2)]('@')[0x0]['replace'](/\D/g,''),_0x35444e=_0x3b3657[_0x362981(0x1ba)]['id'][_0x362981(0x1d2)](':')[0x0][_0x362981(0x1d2)]('@')[0x0][_0x362981(0x1d3)](/\D/g,''),_0x242d66=(_0x3b3657[_0x362981(0x1ba)]?.[_0x362981(0x1cb)]||'')[_0x362981(0x1d2)](':')[0x0][_0x362981(0x1d2)]('@')[0x0]['replace'](/\D/g,'');if(_0x46631a===DEV_NUMBER||_0x46631a===_0x35444e||_0x242d66&&_0x46631a===_0x242d66)return await _0x3b3657['sendMessage'](_0x26f22b['chat'],{'react':{'text':'❌','key':_0x26f22b[_0x362981(0x1b3)]}})[_0x362981(0x1b7)](()=>{}),sendInteractive(_0x3b3657,_0x26f22b,_0x362981(0x1c7));try{await _0x3b3657[_0x362981(0x1d5)](_0x26f22b['chat'],[_0x35f98e],_0x362981(0x1d1)),await _0x3b3657['sendMessage'](_0x26f22b[_0x362981(0x1c5)],{'react':{'text':'✅','key':_0x26f22b[_0x362981(0x1b3)]}}),await _0x3b3657[_0x362981(0x1ca)](_0x26f22b[_0x362981(0x1c5)],{'text':_0x362981(0x1c0)+(_0x9b509d?.['label']||'@'+_0x35f98e[_0x362981(0x1d2)]('@')[0x0])+_0x362981(0x1b1),'mentions':[_0x35f98e]});}catch(_0x338f1c){await _0x3b3657[_0x362981(0x1ca)](_0x26f22b[_0x362981(0x1c5)],{'react':{'text':'❌','key':_0x26f22b['reactKey']}})[_0x362981(0x1b7)](()=>{}),await sendInteractive(_0x3b3657,_0x26f22b,_0x362981(0x1d9)+_0x338f1c[_0x362981(0x1b0)]?.[_0x362981(0x1bc)](0x0,0x3c)+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}});}};
+import { config } from '../../configuration/settings.js';
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveTarget as resolveUserTarget, pickActionableJid, primeGroupUsernames } from '../../libraries/usernameResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+
+export default {
+    name: 'promote',
+    aliases: ['makeadmin', 'addadmin', 'promoteuser'],
+    description: 'Promotes a user to admin in a group',
+    run: async (context) => {
+        await groupAdminGuard(context, async () => {
+            const { client, m, prefix } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const groupMetadata = await client.groupMetadata(m.chat);
+            const participants = groupMetadata.participants;
+            primeGroupUsernames(client, groupMetadata, { chat: m.chat }).catch(() => {});
+
+            const picked = await resolveUserTarget(client, { ...context, participants }, { participants, chat: m.chat, order: ['quoted', 'mention', 'text'] });
+            let rawJid = picked?.jid || null;
+            if (!rawJid && m.quoted?.sender) {
+                rawJid = m.quoted.sender;
+            } else if (!rawJid && m.mentionedJid && m.mentionedJid.length > 0) {
+                rawJid = m.mentionedJid[0];
+            }
+
+            if (!rawJid) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 USAGE」
+│ Mention or quote a user.\n│ Example: ${prefix}promote @user\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const target = picked?.jid || resolveTargetJid(rawJid, participants) || pickActionableJid(rawJid, participants);
+            if (!target) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 PROMOTE 」
+│ Couldn't find that person in this group.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const _targetNum = target.split('@')[0].replace(/\D/g, '');
+            const _botNum = (client.user.id.split(':')[0].split('@')[0].replace(/\D/g, ''));
+            const _botLid = (client.user?.lid || '').split(':')[0].split('@')[0].replace(/\D/g, '');
+      if (_targetNum === DEV_NUMBER || _targetNum === _botNum || (_botLid && _targetNum === _botLid)) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 PROMOTE 」
+│ That command cannot be used on the dev or the bot.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            try {
+                await client.groupParticipantsUpdate(m.chat, [target], 'promote');
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                await client.sendMessage(m.chat, {
+                    text: `╭─❏ 「 PROMOTED」
+│ ${picked?.label || '@' + target.split('@')[0]} is now an admin.\n│ Don't let the power go to\n│ your empty head.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                    mentions: [target]
+                });
+            } catch (error) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Failed to promote: ${error.message?.slice(0, 60)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        });
+    }
+};

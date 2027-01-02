@@ -1,1 +1,27 @@
-const a0_0x4f878a=a0_0x1144;function a0_0x1144(_0x15eed4,_0x1baf11){_0x15eed4=_0x15eed4-0x8e;const _0x9fc0f0=a0_0x9fc0();let _0x1144cd=_0x9fc0f0[_0x15eed4];return _0x1144cd;}function a0_0x9fc0(){const _0x4f741d=['inspire','reactKey','209wSOnlJ','sendMessage','33929aHLpyL','https://zenquotes.io/api/random','10HEmmKC','87461qWUyWV','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','empty','get','3587495UfUgQJ','╭─❏\x20「\x20Qᴜᴏᴛᴇ」\x0a│\x0a│\x20❝\x20','data','chat','516EgVUOp','13116MnMCBz','catch','4053096hYsuBD','3086YYrEZz','2435868lmVmQy','606QRiQUB','609lBjXDv'];a0_0x9fc0=function(){return _0x4f741d;};return a0_0x9fc0();}(function(_0x2bf842,_0x281e02){const _0x19d6ef=a0_0x1144,_0x582da9=_0x2bf842();while(!![]){try{const _0x3f81c0=-parseInt(_0x19d6ef(0xa3))/0x1*(-parseInt(_0x19d6ef(0x9d))/0x2)+parseInt(_0x19d6ef(0xa0))/0x3*(-parseInt(_0x19d6ef(0x9a))/0x4)+-parseInt(_0x19d6ef(0x95))/0x5+-parseInt(_0x19d6ef(0x9f))/0x6*(-parseInt(_0x19d6ef(0x8e))/0x7)+parseInt(_0x19d6ef(0x9c))/0x8+parseInt(_0x19d6ef(0x9e))/0x9*(parseInt(_0x19d6ef(0x90))/0xa)+-parseInt(_0x19d6ef(0x91))/0xb*(-parseInt(_0x19d6ef(0x99))/0xc);if(_0x3f81c0===_0x281e02)break;else _0x582da9['push'](_0x582da9['shift']());}catch(_0x1251b0){_0x582da9['push'](_0x582da9['shift']());}}}(a0_0x9fc0,0x85cf0));import a0_0x28c95c from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'quote','aliases':[a0_0x4f878a(0xa1),'motivation','qotd'],'description':'Get\x20a\x20random\x20motivational\x20quote','run':async _0x3e10aa=>{const _0xe6751e=a0_0x4f878a,{client:_0x5ea1ae,m:_0x3a7607}=_0x3e10aa;await _0x5ea1ae[_0xe6751e(0xa4)](_0x3a7607[_0xe6751e(0x98)],{'react':{'text':'⌛','key':_0x3a7607[_0xe6751e(0xa2)]}});try{const _0x5282bd=await a0_0x28c95c[_0xe6751e(0x94)](_0xe6751e(0x8f),{'timeout':0x1f40}),_0x4378df=_0x5282bd[_0xe6751e(0x97)]?.[0x0];if(!_0x4378df)throw new Error(_0xe6751e(0x93));return await _0x5ea1ae['sendMessage'](_0x3a7607[_0xe6751e(0x98)],{'react':{'text':'⌛','key':_0x3a7607[_0xe6751e(0xa2)]}}),sendInteractive(_0x5ea1ae,_0x3a7607,_0xe6751e(0x96)+_0x4378df['q']+'\x20❞\x0a│\x0a│\x20—\x20'+_0x4378df['a']+_0xe6751e(0x92));}catch{return await _0x5ea1ae['sendMessage'](_0x3a7607['chat'],{'react':{'text':'❌','key':_0x3a7607[_0xe6751e(0xa2)]}})[_0xe6751e(0x9b)](()=>{}),sendInteractive(_0x5ea1ae,_0x3a7607,'╭─❏\x20「\x20Qᴜᴏᴛᴇ」\x0a│\x0a│\x20No\x20quotes\x20today.\x20Universe\x20is\x20offline.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'quote',
+    aliases: ['inspire', 'motivation', 'qotd'],
+    description: 'Get a random motivational quote',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            const res = await axios.get('https://zenquotes.io/api/random', { timeout: 8000 });
+            const q = res.data?.[0];
+            if (!q) throw new Error('empty');
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Qᴜᴏᴛᴇ」
+│
+│ ❝ ${q.q} ❞\n│
+│ — ${q.a}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Qᴜᴏᴛᴇ」
+│
+│ No quotes today. Universe is offline.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

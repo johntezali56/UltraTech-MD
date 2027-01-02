@@ -1,1 +1,25 @@
-const a0_0x6742a7=a0_0x3b54;(function(_0x1207e5,_0xac1eda){const _0x1504f4=a0_0x3b54,_0x828205=_0x1207e5();while(!![]){try{const _0x3d8c15=-parseInt(_0x1504f4(0x193))/0x1+-parseInt(_0x1504f4(0x19e))/0x2+parseInt(_0x1504f4(0x19d))/0x3*(-parseInt(_0x1504f4(0x19a))/0x4)+parseInt(_0x1504f4(0x196))/0x5*(parseInt(_0x1504f4(0x194))/0x6)+parseInt(_0x1504f4(0x19c))/0x7*(parseInt(_0x1504f4(0x197))/0x8)+parseInt(_0x1504f4(0x191))/0x9*(parseInt(_0x1504f4(0x18e))/0xa)+parseInt(_0x1504f4(0x19b))/0xb*(parseInt(_0x1504f4(0x19f))/0xc);if(_0x3d8c15===_0xac1eda)break;else _0x828205['push'](_0x828205['shift']());}catch(_0x5d062b){_0x828205['push'](_0x828205['shift']());}}}(a0_0x3b8f,0x394c8));function a0_0x3b54(_0x874782,_0x4666f8){_0x874782=_0x874782-0x18e;const _0x3b8f6a=a0_0x3b8f();let _0x3b5472=_0x3b8f6a[_0x874782];return _0x3b5472;}import{getAnime}from'../../libraries/ultratechApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x6742a7(0x1a0),'aliases':[a0_0x6742a7(0x198),'animeshrinkgirl'],'description':a0_0x6742a7(0x192),'run':async _0x91b8e2=>{const _0x38b70d=a0_0x6742a7,{client:_0x206e5c,m:_0x20b7ec}=_0x91b8e2;try{await _0x206e5c[_0x38b70d(0x195)](_0x20b7ec[_0x38b70d(0x199)],{'react':{'text':'⌛','key':_0x20b7ec[_0x38b70d(0x18f)]}});const _0x56146b=await getAnime(_0x38b70d(0x1a0));await _0x206e5c['sendMessage'](_0x20b7ec['chat'],{'react':{'text':'✅','key':_0x20b7ec[_0x38b70d(0x18f)]}}),await _0x206e5c[_0x38b70d(0x195)](_0x20b7ec[_0x38b70d(0x199)],{'image':{'url':_0x56146b},'caption':_0x38b70d(0x190)});}catch(_0x513eb9){await _0x206e5c[_0x38b70d(0x195)](_0x20b7ec['chat'],{'react':{'text':'❌','key':_0x20b7ec[_0x38b70d(0x18f)]}}),await sendInteractive(_0x206e5c,_0x20b7ec,'╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Miko\x20unavailable!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};function a0_0x3b8f(){const _0x57f8da=['1487000GBcPTQ','mikoanimegirl','chat','12xXkUjA','51689MAIHEj','7fGgdzX','335607TQaZvJ','147728RXZVjR','552MyHPAe','miko','21810SSRKlK','reactKey','╭─❏\x20「\x20Mɪᴋᴏ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','666HRmnfy','Get\x20a\x20random\x20miko/shrine\x20maiden\x20anime\x20image','60305KnXawL','49782PKzOCt','sendMessage','85kEkJQO'];a0_0x3b8f=function(){return _0x57f8da;};return a0_0x3b8f();}
+import { getAnime } from '../../libraries/ultratechApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'miko',
+    aliases: ['mikoanimegirl', 'animeshrinkgirl'],
+    description: 'Get a random miko/shrine maiden anime image',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('miko');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Mɪᴋᴏ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ Miko unavailable!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

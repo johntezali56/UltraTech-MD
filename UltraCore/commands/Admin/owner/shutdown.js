@@ -1,1 +1,9 @@
-const a0_0x5725c5=a0_0xd884;(function(_0xc42c15,_0x1ff391){const _0x4b9e9e=a0_0xd884,_0x3bb251=_0xc42c15();while(!![]){try{const _0x5dab7a=-parseInt(_0x4b9e9e(0xc6))/0x1+-parseInt(_0x4b9e9e(0xc4))/0x2+parseInt(_0x4b9e9e(0xc7))/0x3+parseInt(_0x4b9e9e(0xc5))/0x4+parseInt(_0x4b9e9e(0xc9))/0x5+-parseInt(_0x4b9e9e(0xcb))/0x6*(-parseInt(_0x4b9e9e(0xcc))/0x7)+-parseInt(_0x4b9e9e(0xc8))/0x8*(parseInt(_0x4b9e9e(0xcd))/0x9);if(_0x5dab7a===_0x1ff391)break;else _0x3bb251['push'](_0x3bb251['shift']());}catch(_0xfed8fc){_0x3bb251['push'](_0x3bb251['shift']());}}}(a0_0x128d,0xc9246));import*as a0_0x3104ca from'../../../features/owner/shutdown.js';function a0_0xd884(_0x3b4e51,_0x4f6ddd){_0x3b4e51=_0x3b4e51-0xc3;const _0x128d94=a0_0x128d();let _0xd884d7=_0x128d94[_0x3b4e51];return _0xd884d7;}const sourcePlugin=a0_0x3104ca[a0_0x5725c5(0xca)]??a0_0x3104ca,legacyCategory='Owner\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x2d9397=>_0x2d9397&&typeof _0x2d9397===a0_0x5725c5(0xc3)?{..._0x2d9397,'__legacyCategory':legacyCategory}:_0x2d9397):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x128d(){const _0xbfce5f=['2443298avOQJC','6516456GPQNhR','20089QSYSME','3872427XfmrPl','6124904xOlglZ','7512525azalos','default','42bTNHvo','1471253mRJoHh','45NwluIA','object'];a0_0x128d=function(){return _0xbfce5f;};return a0_0x128d();}export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/shutdown.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

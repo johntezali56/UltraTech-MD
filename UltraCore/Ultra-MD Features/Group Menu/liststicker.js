@@ -1,1 +1,70 @@
-function a0_0x1159(_0x184b85,_0x5102f4){_0x184b85=_0x184b85-0x1a5;const _0x4ab116=a0_0x4ab1();let _0x115979=_0x4ab116[_0x184b85];return _0x115979;}function a0_0x4ab1(){const _0x27f297=['replace','map','9654cNUjJK','reactKey','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x0a│\x20Failed\x20to\x20load\x20sticker\x20list.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3zjKeJA','sendMessage','54fcFcvE','endsWith','1494420LOJlLZ','totalsticker','filter','╭─❏\x20「\x20Sᴛɪᴄᴋᴇʀ\x20Lɪsᴛ」\x0a│\x0a│\x20Groups\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','│\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x20—\x20','toLocaleString','chat','isGroup','1404326sMJeJS','forEach','split','push','liststicker','jid','_ultratechStickerCounts','sort','catch','4082505UuaKxz','resolvePhoneFromLid','@newsletter','participants','573868seXmRr','@g.us','stickercount','count','16400900reVoys','519952JJviJr','1865UFoTIR','_ultratechStickerCountsByGroup','\x20stickers\x0a','╭─❏\x20「\x20Sᴛɪᴄᴋᴇʀ\x20Lɪsᴛ」\x0a│\x0a│\x20No\x20stickers\x20tracked\x20yet.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0x4ab1=function(){return _0x27f297;};return a0_0x4ab1();}const a0_0x5bd38a=a0_0x1159;(function(_0x108f5f,_0x32822c){const _0x3a5630=a0_0x1159,_0x7545d4=_0x108f5f();while(!![]){try{const _0x59b814=-parseInt(_0x3a5630(0x1ad))/0x1+parseInt(_0x3a5630(0x1c9))/0x2+-parseInt(_0x3a5630(0x1bc))/0x3*(-parseInt(_0x3a5630(0x1c0))/0x4)+-parseInt(_0x3a5630(0x1b3))/0x5*(-parseInt(_0x3a5630(0x1b9))/0x6)+parseInt(_0x3a5630(0x1a9))/0x7+parseInt(_0x3a5630(0x1b2))/0x8*(parseInt(_0x3a5630(0x1be))/0x9)+-parseInt(_0x3a5630(0x1b1))/0xa;if(_0x59b814===_0x32822c)break;else _0x7545d4['push'](_0x7545d4['shift']());}catch(_0x287ee3){_0x7545d4['push'](_0x7545d4['shift']());}}}(a0_0x4ab1,0x6a3ca));import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x5bd38a(0x1cd),'aliases':['sl',a0_0x5bd38a(0x1c1),'stickert','stickerlist',a0_0x5bd38a(0x1af)],'description':'Show\x20sticker\x20counts\x20per\x20user\x20in\x20this\x20group\x20(tags\x20only)','run':async _0x728b38=>{const _0x307a00=a0_0x5bd38a,{client:_0x5b7433,m:_0xeea65b,isGroup:_0x2acc9e}=_0x728b38;await _0x5b7433[_0x307a00(0x1bd)](_0xeea65b[_0x307a00(0x1c7)],{'react':{'text':'⌛','key':_0xeea65b[_0x307a00(0x1ba)]}});const _0x565b9d=_0x2acc9e||_0xeea65b[_0x307a00(0x1c8)]||_0xeea65b[_0x307a00(0x1c7)]?.[_0x307a00(0x1bf)](_0x307a00(0x1ae));if(!_0x565b9d)return sendInteractive(_0x5b7433,_0xeea65b,_0x307a00(0x1c3));try{const _0x481509=await _0x5b7433['groupMetadata'](_0xeea65b['chat']),_0x60f4e8=_0x481509[_0x307a00(0x1ac)]||[],_0x5736f9=global[_0x307a00(0x1b4)]||{},_0x432d30=global[_0x307a00(0x1a6)]||{};function _0x4708bb(_0x1d3d06){const _0x15873b=_0x307a00,_0x55c5f4=_0x1d3d06['id']||'';if(!_0x55c5f4)return'';if(!_0x55c5f4['endsWith']('@lid'))return _0x55c5f4[_0x15873b(0x1cb)]('@')[0x0]['split'](':')[0x0][_0x15873b(0x1b7)](/\D/g,'');const _0x1b7e42=_0x55c5f4['split']('@')[0x0][_0x15873b(0x1cb)](':')[0x0],_0x2bb0ed=globalThis['lidPhoneCache']?.['get'](_0x1b7e42);if(_0x2bb0ed)return String(_0x2bb0ed)[_0x15873b(0x1b7)](/\D/g,'');if(globalThis[_0x15873b(0x1aa)]){const _0x5476a2=globalThis['resolvePhoneFromLid'](_0x55c5f4);if(_0x5476a2&&!_0x5476a2[_0x15873b(0x1bf)]('@lid'))return _0x5476a2[_0x15873b(0x1cb)]('@')[0x0][_0x15873b(0x1b7)](/\D/g,'');}return _0x1b7e42;}const _0x2eb34e=_0x60f4e8[_0x307a00(0x1c2)](_0x5e90ba=>!_0x5e90ba['id']?.[_0x307a00(0x1bf)](_0x307a00(0x1ab))&&!_0x5e90ba['id']?.['endsWith']('@g.us'))[_0x307a00(0x1b8)](_0x1b558a=>{const _0x1927c1=_0x307a00,_0x10b0d7=_0x4708bb(_0x1b558a),_0x340cb1=_0xeea65b[_0x1927c1(0x1c7)]+':'+_0x10b0d7,_0x402621=_0x5736f9[_0x340cb1]||_0x432d30[_0x10b0d7]||0x0;return{'jid':_0x1b558a['id'],'phone':_0x10b0d7,'count':_0x402621};})[_0x307a00(0x1c2)](_0x21fb4f=>_0x21fb4f[_0x307a00(0x1b0)]>0x0)[_0x307a00(0x1a7)]((_0x2d235f,_0x306d00)=>_0x306d00['count']-_0x2d235f['count']);if(!_0x2eb34e['length'])return await _0x5b7433['sendMessage'](_0xeea65b[_0x307a00(0x1c7)],{'react':{'text':'📋','key':_0xeea65b[_0x307a00(0x1ba)]}})[_0x307a00(0x1a8)](()=>{}),sendInteractive(_0x5b7433,_0xeea65b,_0x307a00(0x1b6));let _0x12fb83='╭─❏\x20「\x20Sᴛɪᴄᴋᴇʀ\x20Lɪsᴛ」\x0a│\x0a│\x20Sticker\x20counts:\x0a│\x0a';const _0x42cd9b=[];_0x2eb34e[_0x307a00(0x1ca)]((_0xf6d4ff,_0x596304)=>{const _0x63c863=_0x307a00,_0x2fcde5='@'+(_0xf6d4ff['phone']||_0xf6d4ff['jid'][_0x63c863(0x1cb)]('@')[0x0]);_0x12fb83+='│\x20'+(_0x596304+0x1)+'.\x20'+_0x2fcde5+_0x63c863(0x1c5)+_0xf6d4ff[_0x63c863(0x1b0)][_0x63c863(0x1c6)]()+_0x63c863(0x1b5),_0x42cd9b[_0x63c863(0x1cc)](_0xf6d4ff[_0x63c863(0x1a5)]);}),_0x12fb83+=_0x307a00(0x1c4),await _0x5b7433[_0x307a00(0x1bd)](_0xeea65b['chat'],{'react':{'text':'✅','key':_0xeea65b[_0x307a00(0x1ba)]}})['catch'](()=>{}),await _0x5b7433[_0x307a00(0x1bd)](_0xeea65b[_0x307a00(0x1c7)],{'text':_0x12fb83,'mentions':_0x42cd9b});}catch(_0x4297d9){return await _0x5b7433[_0x307a00(0x1bd)](_0xeea65b['chat'],{'react':{'text':'❌','key':_0xeea65b[_0x307a00(0x1ba)]}})[_0x307a00(0x1a8)](()=>{}),sendInteractive(_0x5b7433,_0xeea65b,_0x307a00(0x1bb));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'liststicker',
+    aliases: ['sl', 'totalsticker', 'stickert', 'stickerlist', 'stickercount'],
+    description: 'Show sticker counts per user in this group (tags only)',
+    run: async (context) => {
+        const { client, m, isGroup } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const _isGroup = isGroup || m.isGroup || m.chat?.endsWith('@g.us');
+        if (!_isGroup) {
+            return sendInteractive(client, m, `╭─❏ 「 Sᴛɪᴄᴋᴇʀ Lɪsᴛ」\n│\n│ Groups only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            const meta = await client.groupMetadata(m.chat);
+            const participants = meta.participants || [];
+            const byGroup = global._ultratechStickerCountsByGroup || {};
+            const all = global._ultratechStickerCounts || {};
+
+            function resolvePhone(p) {
+                const jid = p.id || '';
+                if (!jid) return '';
+                if (!jid.endsWith('@lid')) {
+                    return jid.split('@')[0].split(':')[0].replace(/\D/g, '');
+                }
+                const lidNum = jid.split('@')[0].split(':')[0];
+                const cached = globalThis.lidPhoneCache?.get(lidNum);
+                if (cached) return String(cached).replace(/\D/g, '');
+                if (globalThis.resolvePhoneFromLid) {
+                    const resolved = globalThis.resolvePhoneFromLid(jid);
+                    if (resolved && !resolved.endsWith('@lid')) {
+                        return resolved.split('@')[0].replace(/\D/g, '');
+                    }
+                }
+                return lidNum;
+            }
+
+            const users = participants
+                .filter(p => !p.id?.endsWith('@newsletter') && !p.id?.endsWith('@g.us'))
+                .map(p => {
+                    const phone = resolvePhone(p);
+                    const gKey = m.chat + ':' + phone;
+                    const count = byGroup[gKey] || all[phone] || 0;
+                    return { jid: p.id, phone, count };
+                })
+                .filter(u => u.count > 0)
+                .sort((a, b) => b.count - a.count);
+
+            if (!users.length) {
+                await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 Sᴛɪᴄᴋᴇʀ Lɪsᴛ」\n│\n│ No stickers tracked yet.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            let text = `╭─❏ 「 Sᴛɪᴄᴋᴇʀ Lɪsᴛ」\n│\n│ Sticker counts:\n│\n`;
+            const mentions = [];
+            users.forEach((u, i) => {
+                const tag = '@' + (u.phone || u.jid.split('@')[0]);
+                text += `│ ${i + 1}. ${tag} — ${u.count.toLocaleString()} stickers\n`;
+                mentions.push(u.jid);
+            });
+            text += `│\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            await client.sendMessage(m.chat, { text, mentions });
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│\n│ Failed to load sticker list.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

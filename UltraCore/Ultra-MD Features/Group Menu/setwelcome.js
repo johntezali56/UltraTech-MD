@@ -1,1 +1,87 @@
-function a0_0x3952(){const _0x5dae27=['1074679humgmg','(default)','Current\x20settings:\x0a│\x20Message:\x20','\x0a│\x20\x0a│\x20Usage:\x20','Yes','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','join','reactKey','11960272exTLsF','19670625yuTirN','No\x20custom\x20message\x20set\x20(using\x20default).','633944cWFZoz','chat','setwelcome\x20usepp\x20—\x20toggle\x20profile\x20pic\x20fallback\x0a│\x20','No\x20custom\x20image\x20set.','toLowerCase','」\x0a│\x20','setwelcome\x20reset','welcome','length','Custom\x20welcome\x20message\x20set!\x0a│\x20\x0a│\x20Preview:\x0a│\x20','\x0a│\x20Use\x20PP:\x20','Custom\x20welcome\x20image\x20removed.\x20Will\x20use\x20profile\x20pic\x20fallback\x20(if\x20enabled)\x20or\x20text\x20only.','reset','view','740223FUNzpb','Welcome\x20will\x20be\x20text-only\x20when\x20no\x20custom\x20image\x20is\x20set.','setwelcome\x20show\x20—\x20view\x20current\x20settings\x0a│\x20To\x20reset:\x20','Custom\x20welcome\x20image\x20set!\x0a│\x20Image\x20URL:\x20','4546830HDyxpx','trim','Profile\x20pic\x20fallback\x20','Welcome\x20message\x20reset\x20to\x20default.','Promote\x20the\x20bot\x20to\x20admin\x20to\x20execute\x20this\x20command.','2863426QNYnMG','catch','welcomemsg','5AToqpO','...','welcome_use_pp','Current\x20image:\x20','slice','customwelcome','setwelcome\x20<message>\x0a│\x20Use\x20{user}\x20=\x20member\x20mention\x0a│\x20Use\x20{group}\x20=\x20group\x20name\x0a│\x20Use\x20{desc}\x20=\x20group\x20description\x0a│\x20\x0a│\x20','split','Group\x20only\x20command.','SETWELCOME','profilepic','off','image','usepp','custom_welcome','7biWcLc','show','welcome\x20on','sendMessage','welcome_image'];a0_0x3952=function(){return _0x5dae27;};return a0_0x3952();}const a0_0x3ee9d6=a0_0x28b3;function a0_0x28b3(_0x109ef8,_0x348db0){_0x109ef8=_0x109ef8-0x194;const _0x395254=a0_0x3952();let _0x28b3b2=_0x395254[_0x109ef8];return _0x28b3b2;}(function(_0x3809d2,_0x423f3f){const _0x1caaea=a0_0x28b3,_0x52e185=_0x3809d2();while(!![]){try{const _0x42df70=-parseInt(_0x1caaea(0x1cb))/0x1+parseInt(_0x1caaea(0x1b4))/0x2+parseInt(_0x1caaea(0x1ab))/0x3+parseInt(_0x1caaea(0x19d))/0x4+parseInt(_0x1caaea(0x1b7))/0x5*(parseInt(_0x1caaea(0x1af))/0x6)+parseInt(_0x1caaea(0x1c6))/0x7*(parseInt(_0x1caaea(0x19a))/0x8)+-parseInt(_0x1caaea(0x19b))/0x9;if(_0x42df70===_0x423f3f)break;else _0x52e185['push'](_0x52e185['shift']());}catch(_0x38701c){_0x52e185['push'](_0x52e185['shift']());}}}(a0_0x3952,0xca823));import{getGroupSettings,updateGroupSetting}from'../../database/config.js';import a0_0x1b6fac from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=(_0x33ff8f,_0x54c17a)=>'╭─❏\x20「\x20'+_0x33ff8f+a0_0x3ee9d6(0x1a2)+_0x54c17a+a0_0x3ee9d6(0x197);export default{'name':'setwelcome','aliases':[a0_0x3ee9d6(0x1b6),a0_0x3ee9d6(0x1bc),'setwelcomemsg'],'description':'Set\x20a\x20custom\x20welcome\x20message\x20for\x20this\x20group.\x20Use\x20{user}\x20for\x20the\x20new\x20member\x27s\x20mention.','run':async _0x310cad=>{await a0_0x1b6fac(_0x310cad,async()=>{const _0x963ce=a0_0x28b3,{client:_0x70ef9a,m:_0x47d397,text:_0x526def,prefix:_0x358738,isGroup:_0xa83287,isBotAdmin:_0xe24340}=_0x310cad;await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397['chat'],{'react':{'text':'⌛','key':_0x47d397[_0x963ce(0x199)]}});if(!_0xa83287)return await _0x70ef9a['sendMessage'](_0x47d397[_0x963ce(0x19e)],{'react':{'text':'❌','key':_0x47d397[_0x963ce(0x199)]}})[_0x963ce(0x1b5)](()=>{}),sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),_0x963ce(0x1bf)));if(!_0xe24340)return await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397['chat'],{'react':{'text':'❌','key':_0x47d397[_0x963ce(0x199)]}})['catch'](()=>{}),sendInteractive(_0x70ef9a,_0x47d397,fmt('SETWELCOME',_0x963ce(0x1b3)));const _0x427009=await getGroupSettings(_0x47d397[_0x963ce(0x19e)]);if(!_0x427009[_0x963ce(0x1a4)])return await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397[_0x963ce(0x19e)],{'react':{'text':'❌','key':_0x47d397[_0x963ce(0x199)]}})['catch'](()=>{}),sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),'Welcome\x20is\x20OFF\x20for\x20this\x20group.\x0a│\x20Enable\x20it\x20first:\x20'+_0x358738+_0x963ce(0x1c8)));const _0x36552b=(_0x526def||'')[_0x963ce(0x1b0)]()[_0x963ce(0x1be)](/\s+/),_0x198f8b=_0x36552b[0x0]?.[_0x963ce(0x1a1)]()||'';if(_0x198f8b===_0x963ce(0x1c3)||_0x198f8b==='img'){const _0x36f7ff=_0x36552b['slice'](0x1)[_0x963ce(0x198)]('\x20')[_0x963ce(0x1b0)]();if(!_0x36f7ff){const _0x54bd42=_0x427009[_0x963ce(0x1ca)]||'';return await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397['chat'],{'react':{'text':'📋','key':_0x47d397[_0x963ce(0x199)]}})['catch'](()=>{}),sendInteractive(_0x70ef9a,_0x47d397,fmt('SETWELCOME',(_0x54bd42?_0x963ce(0x1ba)+_0x54bd42:_0x963ce(0x1a0))+'\x0a│\x20\x0a│\x20Usage:\x20'+_0x358738+'setwelcome\x20image\x20<url>\x0a│\x20Use\x20'+_0x358738+'setwelcome\x20image\x20off\x20to\x20disable.\x0a│\x20To\x20upload\x20an\x20image\x20to\x20URL,\x20use\x20'+_0x358738+'tourl'));}if(_0x36f7ff===_0x963ce(0x1c2)||_0x36f7ff==='none'||_0x36f7ff==='remove'||_0x36f7ff===_0x963ce(0x1a9))return await updateGroupSetting(_0x47d397['chat'],_0x963ce(0x1ca),''),await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397[_0x963ce(0x19e)],{'react':{'text':'✅','key':_0x47d397['reactKey']}}),sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),_0x963ce(0x1a8)));return await updateGroupSetting(_0x47d397['chat'],_0x963ce(0x1ca),_0x36f7ff),await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397['chat'],{'react':{'text':'✅','key':_0x47d397[_0x963ce(0x199)]}}),sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),_0x963ce(0x1ae)+_0x36f7ff));}if(_0x198f8b===_0x963ce(0x1c4)||_0x198f8b===_0x963ce(0x1c1)||_0x198f8b==='pp'){const _0x2b861e=_0x427009['welcome_use_pp'],_0x3bff1e=!(_0x2b861e===!![]||_0x2b861e===0x1);return await updateGroupSetting(_0x47d397[_0x963ce(0x19e)],_0x963ce(0x1b9),_0x3bff1e),await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397[_0x963ce(0x19e)],{'react':{'text':'✅','key':_0x47d397['reactKey']}}),sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),_0x963ce(0x1b1)+(_0x3bff1e?'ENABLED':'DISABLED')+'.\x0a│\x20'+(_0x3bff1e?'When\x20no\x20custom\x20image\x20is\x20set,\x20member\x20profile\x20pic\x20will\x20be\x20used.':_0x963ce(0x1ac))));}if(_0x198f8b===_0x963ce(0x1c7)||_0x198f8b===_0x963ce(0x1aa)||_0x198f8b==='preview'){const _0x291999=_0x427009[_0x963ce(0x1c5)]||'',_0xab1ee2=_0x427009[_0x963ce(0x1ca)]||'',_0x424f91=_0x427009[_0x963ce(0x1b9)]===!![]||_0x427009[_0x963ce(0x1b9)]===0x1;return await _0x70ef9a['sendMessage'](_0x47d397['chat'],{'react':{'text':'📋','key':_0x47d397[_0x963ce(0x199)]}})['catch'](()=>{}),sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),_0x963ce(0x194)+(_0x291999||_0x963ce(0x1cc))+'\x0a│\x20Image:\x20'+(_0xab1ee2||'(none)')+_0x963ce(0x1a7)+(_0x424f91?_0x963ce(0x196):'No')));}if(!_0x526def||_0x526def[_0x963ce(0x1b0)]()===''){const _0x596890=_0x427009['custom_welcome']||'';await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397['chat'],{'react':{'text':'📋','key':_0x47d397['reactKey']}})[_0x963ce(0x1b5)](()=>{});const _0x29fc8f=_0x596890?'Current\x20custom:\x0a│\x20'+_0x596890[_0x963ce(0x1bb)](0x0,0x78)+(_0x596890[_0x963ce(0x1a5)]>0x78?'...':''):_0x963ce(0x19c);return sendInteractive(_0x70ef9a,_0x47d397,fmt(_0x963ce(0x1c0),_0x29fc8f+_0x963ce(0x195)+_0x358738+_0x963ce(0x1bd)+_0x358738+'setwelcome\x20image\x20<url>\x20—\x20set\x20custom\x20image\x0a│\x20'+_0x358738+_0x963ce(0x19f)+_0x358738+_0x963ce(0x1ad)+_0x358738+_0x963ce(0x1a3)));}if(_0x526def['trim']()[_0x963ce(0x1a1)]()===_0x963ce(0x1a9))return await updateGroupSetting(_0x47d397['chat'],_0x963ce(0x1c5),''),await updateGroupSetting(_0x47d397['chat'],_0x963ce(0x1ca),''),await _0x70ef9a[_0x963ce(0x1c9)](_0x47d397[_0x963ce(0x19e)],{'react':{'text':'✅','key':_0x47d397[_0x963ce(0x199)]}}),sendInteractive(_0x70ef9a,_0x47d397,fmt('SETWELCOME',_0x963ce(0x1b2)));return await updateGroupSetting(_0x47d397['chat'],_0x963ce(0x1c5),_0x526def[_0x963ce(0x1b0)]()),await _0x70ef9a['sendMessage'](_0x47d397[_0x963ce(0x19e)],{'react':{'text':'✅','key':_0x47d397[_0x963ce(0x199)]}}),sendInteractive(_0x70ef9a,_0x47d397,fmt('SETWELCOME',_0x963ce(0x1a6)+_0x526def[_0x963ce(0x1b0)]()[_0x963ce(0x1bb)](0x0,0x78)+(_0x526def['trim']()['length']>0x78?_0x963ce(0x1b8):'')));});}};
+import { getGroupSettings, updateGroupSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+    name: 'setwelcome',
+    aliases: ['welcomemsg', 'customwelcome', 'setwelcomemsg'],
+    description: 'Set a custom welcome message for this group. Use {user} for the new member\'s mention.',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, text, prefix, isGroup, isBotAdmin } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            if (!isGroup) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETWELCOME", "Group only command."));
+            }
+
+            if (!isBotAdmin) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETWELCOME", "Promote the bot to admin to execute this command."));
+            }
+
+            const gs = await getGroupSettings(m.chat);
+            if (!gs.welcome) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETWELCOME", `Welcome is OFF for this group.\n│ Enable it first: ${prefix}welcome on`));
+            }
+
+            const args = (text || '').trim().split(/\s+/);
+            const subCmd = args[0]?.toLowerCase() || '';
+
+            if (subCmd === 'image' || subCmd === 'img') {
+                const imgUrl = args.slice(1).join(' ').trim();
+                if (!imgUrl) {
+                    const currentImg = gs.welcome_image || '';
+                    await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt("SETWELCOME", `${currentImg ? 'Current image: ' + currentImg : 'No custom image set.'}\n│ \n│ Usage: ${prefix}setwelcome image <url>\n│ Use ${prefix}setwelcome image off to disable.\n│ To upload an image to URL, use ${prefix}tourl`));
+                }
+                if (imgUrl === 'off' || imgUrl === 'none' || imgUrl === 'remove' || imgUrl === 'reset') {
+                    await updateGroupSetting(m.chat, 'welcome_image', '');
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    return sendInteractive(client, m, fmt("SETWELCOME", "Custom welcome image removed. Will use profile pic fallback (if enabled) or text only."));
+                }
+                await updateGroupSetting(m.chat, 'welcome_image', imgUrl);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("SETWELCOME", `Custom welcome image set!\n│ Image URL: ${imgUrl}`));
+            }
+
+            if (subCmd === 'usepp' || subCmd === 'profilepic' || subCmd === 'pp') {
+                const current = gs.welcome_use_pp;
+                const newVal = !(current === true || current === 1);
+                await updateGroupSetting(m.chat, 'welcome_use_pp', newVal);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("SETWELCOME", `Profile pic fallback ${newVal ? 'ENABLED' : 'DISABLED'}.\n│ ${newVal ? 'When no custom image is set, member profile pic will be used.' : 'Welcome will be text-only when no custom image is set.'}`));
+            }
+
+            if (subCmd === 'show' || subCmd === 'view' || subCmd === 'preview') {
+                const currentMsg = gs.custom_welcome || '';
+                const currentImg = gs.welcome_image || '';
+                const usePp = gs.welcome_use_pp === true || gs.welcome_use_pp === 1;
+                await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt("SETWELCOME", `Current settings:\n│ Message: ${currentMsg || '(default)'}\n│ Image: ${currentImg || '(none)'}\n│ Use PP: ${usePp ? 'Yes' : 'No'}`));
+            }
+
+            if (!text || text.trim() === '') {
+                const current = gs.custom_welcome || '';
+                await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+                const preview = current ? `Current custom:\n│ ${current.slice(0, 120)}${current.length > 120 ? '...' : ''}` : 'No custom message set (using default).';
+                return sendInteractive(client, m, fmt("SETWELCOME", `${preview}\n│ \n│ Usage: ${prefix}setwelcome <message>\n│ Use {user} = member mention\n│ Use {group} = group name\n│ Use {desc} = group description\n│ \n│ ${prefix}setwelcome image <url> — set custom image\n│ ${prefix}setwelcome usepp — toggle profile pic fallback\n│ ${prefix}setwelcome show — view current settings\n│ To reset: ${prefix}setwelcome reset`));
+            }
+
+            if (text.trim().toLowerCase() === 'reset') {
+                await updateGroupSetting(m.chat, 'custom_welcome', '');
+                await updateGroupSetting(m.chat, 'welcome_image', '');
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt("SETWELCOME", "Welcome message reset to default."));
+            }
+
+            await updateGroupSetting(m.chat, 'custom_welcome', text.trim());
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, fmt("SETWELCOME", `Custom welcome message set!\n│ \n│ Preview:\n│ ${text.trim().slice(0, 120)}${text.trim().length > 120 ? '...' : ''}`));
+        });
+    }
+};

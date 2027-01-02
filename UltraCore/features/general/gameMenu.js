@@ -1,1 +1,43 @@
-const a0_0x29ac81=a0_0x3c15;(function(_0x5a8b79,_0x1d31eb){const _0x25e3ae=a0_0x3c15,_0x427597=_0x5a8b79();while(!![]){try{const _0x28e097=parseInt(_0x25e3ae(0x184))/0x1*(-parseInt(_0x25e3ae(0x17b))/0x2)+-parseInt(_0x25e3ae(0x183))/0x3+parseInt(_0x25e3ae(0x186))/0x4*(parseInt(_0x25e3ae(0x180))/0x5)+-parseInt(_0x25e3ae(0x17e))/0x6*(-parseInt(_0x25e3ae(0x178))/0x7)+-parseInt(_0x25e3ae(0x176))/0x8*(-parseInt(_0x25e3ae(0x17a))/0x9)+-parseInt(_0x25e3ae(0x185))/0xa+parseInt(_0x25e3ae(0x17c))/0xb*(-parseInt(_0x25e3ae(0x16e))/0xc);if(_0x28e097===_0x1d31eb)break;else _0x427597['push'](_0x427597['shift']());}catch(_0x2dbf27){_0x427597['push'](_0x427597['shift']());}}}(a0_0x4bdf,0xf111d));function a0_0x4bdf(){const _0x5d6caf=['reactKey','gamesmenu','sendMessage','prefix','join','Games','14119160rtHuGW','find','629979fxUKow','toUpperCase','9nGfBuK','68QzToXu','46211UWYsiW','map','42pVctEf','catch','22050daqpOB','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','417441GwoRvH','27838RjITkt','17615010gjcSLR','1584UbWuFs','Displays\x20only\x20the\x20Games\x20menu','GAMES\x20MENU','876ilLZVJ','commands'];a0_0x4bdf=function(){return _0x5d6caf;};return a0_0x4bdf();}import{sendSubMenu}from'../../libraries/menuImage.js';function a0_0x3c15(_0x15436f,_0x437307){_0x15436f=_0x15436f-0x16d;const _0x4bdf45=a0_0x4bdf();let _0x3c15fc=_0x4bdf45[_0x15436f];return _0x3c15fc;}import{DateTime}from'luxon';import{getSettings}from'../../database/config.js';import{getCommandCategories,formatCommandList,formatMenuHeader,formatMenuFooter}from'../../libraries/menuCommands.js';export default{'name':a0_0x29ac81(0x171),'aliases':[],'description':a0_0x29ac81(0x187),'run':async _0x3ed816=>{const _0x4f9039=a0_0x29ac81,{client:_0x4698fc,m:_0xa0a9b,pict:_0x442d60}=_0x3ed816;await _0x4698fc[_0x4f9039(0x172)](_0xa0a9b['chat'],{'react':{'text':'⌛','key':_0xa0a9b['reactKey']}});const _0x446bff=_0x4f9039(0x181),_0xe19317=await getSettings(),_0x468a76=_0xe19317['prefix']||'',_0xd14326=(_0x415dd9,_0x39ada7=![])=>{const _0x17915a=_0x4f9039,_0x17a2fb={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x39ada7?_0x415dd9[_0x17915a(0x179)]():_0x415dd9['toLowerCase']())['split']('')[_0x17915a(0x17d)](_0x51e476=>_0x17a2fb[_0x51e476]||_0x51e476)[_0x17915a(0x174)]('');};let _0x324e78=await formatMenuHeader(_0x4f9039(0x16d),_0x468a76);const {categories:_0x45112a}=await getCommandCategories(),_0x16a23c=_0x45112a[_0x4f9039(0x177)](_0x944c09=>_0x944c09['key']==='Games')?.[_0x4f9039(0x16f)]||[];_0x324e78+=await formatCommandList(_0x16a23c)+'\x0a',_0x324e78+=await formatMenuFooter(),await _0x4698fc[_0x4f9039(0x172)](_0xa0a9b[_0x4f9039(0x182)],{'react':{'text':'⌛','key':_0xa0a9b[_0x4f9039(0x170)]}}),await sendSubMenu(_0x4698fc,_0xa0a9b,_0x324e78,_0x4f9039(0x175),_0x3ed816[_0x4f9039(0x173)]||'.'),await _0x4698fc['sendMessage'](_0xa0a9b[_0x4f9039(0x182)],{'react':{'text':'✅','key':_0xa0a9b['reactKey']}})[_0x4f9039(0x17f)](()=>{});}};
+import { sendSubMenu } from '../../libraries/menuImage.js';
+import { DateTime } from 'luxon';
+import { getSettings } from '../../database/config.js';
+import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'gamesmenu',
+  aliases: [],
+  description: 'Displays only the Games menu',
+  run: async (context) => {
+    const { client, m, pict } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const botname = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = await formatMenuHeader('GAMES MENU', effectivePrefix);
+
+    const { categories } = await getCommandCategories();
+    const commandFiles = categories.find(category => category.key === 'Games')?.commands || [];
+    menuText += (await formatCommandList(commandFiles)) + '\n';
+
+    menuText += await formatMenuFooter();
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await sendSubMenu(client, m, menuText, 'Games', context.prefix || '.');
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  }
+};

@@ -1,1 +1,117 @@
-const a0_0x55ffc8=a0_0x5173;(function(_0x2b42ac,_0x4d476b){const _0x3e1735=a0_0x5173,_0x1d1ebc=_0x2b42ac();while(!![]){try{const _0x4dac70=parseInt(_0x3e1735(0x206))/0x1*(parseInt(_0x3e1735(0x1fe))/0x2)+-parseInt(_0x3e1735(0x202))/0x3+parseInt(_0x3e1735(0x214))/0x4*(-parseInt(_0x3e1735(0x20f))/0x5)+-parseInt(_0x3e1735(0x1ef))/0x6+parseInt(_0x3e1735(0x20b))/0x7*(-parseInt(_0x3e1735(0x1ea))/0x8)+-parseInt(_0x3e1735(0x1f1))/0x9*(parseInt(_0x3e1735(0x1e5))/0xa)+parseInt(_0x3e1735(0x1e4))/0xb;if(_0x4dac70===_0x4d476b)break;else _0x1d1ebc['push'](_0x1d1ebc['shift']());}catch(_0x12ffa3){_0x1d1ebc['push'](_0x1d1ebc['shift']());}}}(a0_0x5966,0x2f381));import{proto}from'@whiskeysockets/baileys';import{randomBytes,createCipheriv,createHmac,createHash,hkdfSync}from'node:crypto';import{writeFile,unlink,readFile}from'node:fs/promises';import{tmpdir}from'node:os';import{join}from'node:path';import a0_0x2d4ccb from'node:fs';import a0_0x20611e from'node-webpmux';const varint=_0x4e15a4=>{const _0x501e98=a0_0x5173,_0x1a6017=[];while(_0x4e15a4>0x7f){_0x1a6017[_0x501e98(0x1f4)](_0x4e15a4%0x80|0x80),_0x4e15a4=Math['floor'](_0x4e15a4/0x80);}return _0x1a6017[_0x501e98(0x1f4)](_0x4e15a4),Buffer[_0x501e98(0x204)](_0x1a6017);},ld=(_0x3db29f,_0x4d954f)=>Buffer['concat']([varint(_0x3db29f*0x8+0x2),varint(_0x4d954f[a0_0x55ffc8(0x1ec)]),_0x4d954f]),mediaDomainInfo=_0x2227ac=>ld(0x4a,Buffer['concat']([Buffer[a0_0x55ffc8(0x204)]([0x8,0x1]),ld(0x2,_0x2227ac)]));async function uploadSticker(_0x4a929f,_0xfc6a68){const _0x392e13=a0_0x55ffc8,_0x5ec995=randomBytes(0x20),_0x512a1e=Buffer[_0x392e13(0x204)](hkdfSync('sha256',_0x5ec995,Buffer['alloc'](0x20),'WhatsApp\x20Image\x20Keys',0x70)),_0x10c3dc=_0x512a1e[_0x392e13(0x210)](0x0,0x10),_0x594156=createCipheriv(_0x392e13(0x205),_0x512a1e['subarray'](0x10,0x30),_0x10c3dc),_0xfd0981=Buffer['concat']([_0x594156[_0x392e13(0x1f8)](_0xfc6a68),_0x594156[_0x392e13(0x212)]()]),_0x31b3fd=createHmac(_0x392e13(0x218),_0x512a1e['subarray'](0x30,0x50))['update'](_0x10c3dc)[_0x392e13(0x1f8)](_0xfd0981)['digest']()[_0x392e13(0x210)](0x0,0xa),_0x67ba61=Buffer[_0x392e13(0x211)]([_0xfd0981,_0x31b3fd]),_0x59df52=join(tmpdir(),'as-sticker-'+randomBytes(0x8)[_0x392e13(0x1f3)](_0x392e13(0x1fb))+'.enc');await writeFile(_0x59df52,_0x67ba61);try{const _0x1ac21e=await _0x4a929f[_0x392e13(0x1fd)](_0x59df52,{'fileEncSha256B64':createHash(_0x392e13(0x218))[_0x392e13(0x1f8)](_0x67ba61)[_0x392e13(0x1f5)](_0x392e13(0x213)),'mediaType':_0x392e13(0x1fa)});return{'url':_0x1ac21e['mediaUrl']||_0x392e13(0x1f2)+_0x1ac21e['directPath'],'directPath':_0x1ac21e['directPath'],'mediaKey':_0x5ec995,'fileEncSha256':createHash(_0x392e13(0x218))['update'](_0x67ba61)[_0x392e13(0x1f5)](),'fileSha256':createHash(_0x392e13(0x218))[_0x392e13(0x1f8)](_0xfc6a68)['digest'](),'fileLength':_0xfc6a68['length'],'mediaKeyTimestamp':Math[_0x392e13(0x20c)](Date[_0x392e13(0x1e9)]()/0x3e8)};}finally{unlink(_0x59df52)[_0x392e13(0x1f7)](()=>{});}}export async function patchStickerExif(_0x1a248e,{packname:packname='',author:author=''}={}){const _0x3007ca=a0_0x55ffc8,_0x268f5d=randomBytes(0x6)[_0x3007ca(0x1f3)](_0x3007ca(0x1fb)),_0x506663=join(tmpdir(),_0x3007ca(0x217)+_0x268f5d+_0x3007ca(0x1ff)),_0x5c783e=join(tmpdir(),'take_'+_0x268f5d+'_out.webp');try{a0_0x2d4ccb[_0x3007ca(0x1ed)](_0x506663,_0x1a248e);const _0x3ed65e=new a0_0x20611e[(_0x3007ca(0x1e6))](),_0x3108a2={'sticker-pack-id':_0x3007ca(0x209),'sticker-pack-name':packname,'sticker-pack-publisher':author,'emojis':['']},_0x2b73ac=Buffer[_0x3007ca(0x204)]([0x49,0x49,0x2a,0x0,0x8,0x0,0x0,0x0,0x1,0x0,0x41,0x57,0x7,0x0,0x0,0x0,0x0,0x0,0x16,0x0,0x0,0x0]),_0x461f4c=Buffer[_0x3007ca(0x204)](JSON[_0x3007ca(0x1ee)](_0x3108a2),_0x3007ca(0x1e8)),_0x1d8deb=Buffer[_0x3007ca(0x211)]([_0x2b73ac,_0x461f4c]);return _0x1d8deb[_0x3007ca(0x1e7)](_0x461f4c[_0x3007ca(0x1ec)],0xe,0x4),await _0x3ed65e[_0x3007ca(0x1f9)](_0x506663),_0x3ed65e[_0x3007ca(0x200)]=_0x1d8deb,await _0x3ed65e[_0x3007ca(0x203)](_0x5c783e),await readFile(_0x5c783e);}finally{a0_0x2d4ccb['unlinkSync'](_0x506663),a0_0x2d4ccb['unlinkSync'](_0x5c783e);}}function a0_0x5173(_0x8fe8a4,_0x1d48b7){_0x8fe8a4=_0x8fe8a4-0x1e1;const _0x596676=a0_0x5966();let _0x5173e9=_0x596676[_0x8fe8a4];return _0x5173e9;}export async function sendAudioSticker(_0x4e2e81,_0x4f58a9,_0x16f590,_0x2067db,{width:width=0x200,height:height=0x200,isAnimated:isAnimated=![]}={}){const _0xfdcfc1=a0_0x55ffc8,_0x341f1f=await uploadSticker(_0x4e2e81,_0x16f590),_0xa31e1e=Buffer[_0xfdcfc1(0x211)]([Buffer[_0xfdcfc1(0x204)](proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x1eb)][_0xfdcfc1(0x20a)](proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x1eb)]['create']({'url':_0x2067db[_0xfdcfc1(0x1f0)]||_0xfdcfc1(0x1f2)+_0x2067db[_0xfdcfc1(0x1f6)],'mimetype':_0x2067db[_0xfdcfc1(0x215)]||'audio/ogg;\x20codecs=opus','fileSha256':_0x2067db[_0xfdcfc1(0x207)],'fileEncSha256':_0x2067db['fileEncSha256'],'fileLength':_0x2067db[_0xfdcfc1(0x1e1)],'mediaKey':_0x2067db['mediaKey'],'directPath':_0x2067db['directPath'],'mediaKeyTimestamp':_0x2067db['mediaKeyTimestamp']}))[_0xfdcfc1(0x20e)]()),ld(0x11,mediaDomainInfo(_0x2067db[_0xfdcfc1(0x201)]))]),_0x23f06c=Buffer['concat']([Buffer[_0xfdcfc1(0x204)](proto[_0xfdcfc1(0x1e3)]['StickerMessage'][_0xfdcfc1(0x20a)](proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x1fc)]['create']({'url':_0x341f1f['url'],'fileSha256':_0x341f1f['fileSha256'],'fileEncSha256':_0x341f1f[_0xfdcfc1(0x208)],'mediaKey':_0x341f1f[_0xfdcfc1(0x201)],'mimetype':'image/webp','height':height,'width':width,'directPath':_0x341f1f[_0xfdcfc1(0x1f6)],'fileLength':_0x341f1f[_0xfdcfc1(0x1e1)],'mediaKeyTimestamp':_0x341f1f['mediaKeyTimestamp'],'isAnimated':isAnimated,'stickerSentTs':Date[_0xfdcfc1(0x1e9)]()}))['finish']()),ld(0x11,Buffer[_0xfdcfc1(0x211)]([mediaDomainInfo(_0x341f1f[_0xfdcfc1(0x201)]),ld(0x52,varint(0x32c9))]))]),_0x44b561=ld(0x1,ld(0x1a,Buffer[_0xfdcfc1(0x211)]([_0x23f06c,ld(0x1a,_0xa31e1e)]))),_0x19a207=proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x1e2)]({'messageContextInfo':{'messageSecret':randomBytes(0x20)}}),_0x6e20da=Symbol('rawFields');_0x19a207[_0x6e20da]=[[0x86,_0x44b561]];const _0x5223ec=proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x20a)];proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x20a)]=function(_0xabf439,_0xf0e541){const _0x2dc53e=_0xfdcfc1,_0x472de7=_0x5223ec[_0x2dc53e(0x216)](this,_0xabf439,_0xf0e541);if(_0xabf439&&_0xabf439[_0x6e20da]){for(const [_0xe312dd,_0x561cbb]of _0xabf439[_0x6e20da])_0x472de7['uint32'](_0xe312dd*0x8+0x2)['bytes'](_0x561cbb);}return _0x472de7;};try{await _0x4e2e81[_0xfdcfc1(0x20d)](_0x4f58a9,_0x19a207,{});}finally{proto[_0xfdcfc1(0x1e3)][_0xfdcfc1(0x20a)]=_0x5223ec;}}function a0_0x5966(){const _0x423ac0=['25195BBhJcC','subarray','concat','final','base64','48soMjtb','mimetype','call','take_','sha256','fileLength','create','Message','2961640nwUKhX','710PINpoL','Image','writeUIntLE','utf-8','now','16cZrIMq','AudioMessage','length','writeFileSync','stringify','630066xStvQv','url','14085AOnWSL','https://mmg.whatsapp.net','toString','push','digest','directPath','catch','update','load','sticker','hex','StickerMessage','waUploadToServer','58390FoStjq','.webp','exif','mediaKey','152478bpGbOf','save','from','aes-256-cbc','11UonwCR','fileSha256','fileEncSha256','https://github.com/johntezali56/UltraTech-MD','encode','243446IhBAiy','floor','relayMessage','finish'];a0_0x5966=function(){return _0x423ac0;};return a0_0x5966();}
+import { proto } from '@whiskeysockets/baileys';
+import { randomBytes, createCipheriv, createHmac, createHash, hkdfSync } from 'node:crypto';
+import { writeFile, unlink, readFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import fs from 'node:fs';
+import webp from 'node-webpmux';
+
+const varint = (n) => {
+    const o = [];
+    while (n > 127) { o.push((n % 128) | 128); n = Math.floor(n / 128); }
+    o.push(n);
+    return Buffer.from(o);
+};
+const ld = (f, body) => Buffer.concat([varint(f * 8 + 2), varint(body.length), body]);
+const mediaDomainInfo = (key) => ld(74, Buffer.concat([Buffer.from([0x08, 0x01]), ld(2, key)]));
+
+async function uploadSticker(sock, plain) {
+    const mediaKey = randomBytes(32);
+    const k = Buffer.from(hkdfSync('sha256', mediaKey, Buffer.alloc(32), 'WhatsApp Image Keys', 112));
+    const iv = k.subarray(0, 16);
+    const cipher = createCipheriv('aes-256-cbc', k.subarray(16, 48), iv);
+    const enc = Buffer.concat([cipher.update(plain), cipher.final()]);
+    const mac = createHmac('sha256', k.subarray(48, 80)).update(iv).update(enc).digest().subarray(0, 10);
+    const file = Buffer.concat([enc, mac]);
+    const tmp = join(tmpdir(), `as-sticker-${randomBytes(8).toString('hex')}.enc`);
+    await writeFile(tmp, file);
+    try {
+        const res = await sock.waUploadToServer(tmp, {
+            fileEncSha256B64: createHash('sha256').update(file).digest('base64'),
+            mediaType: 'sticker'
+        });
+        return {
+            url: res.mediaUrl || `https://mmg.whatsapp.net${res.directPath}`,
+            directPath: res.directPath,
+            mediaKey,
+            fileEncSha256: createHash('sha256').update(file).digest(),
+            fileSha256: createHash('sha256').update(plain).digest(),
+            fileLength: plain.length,
+            mediaKeyTimestamp: Math.floor(Date.now() / 1000)
+        };
+    } finally {
+        unlink(tmp).catch(() => {});
+    }
+}
+
+export async function patchStickerExif(webpBuffer, { packname = '', author = '' } = {}) {
+    const stamp = randomBytes(6).toString('hex');
+    const tmpIn = join(tmpdir(), `take_${stamp}.webp`);
+    const tmpOut = join(tmpdir(), `take_${stamp}_out.webp`);
+    try {
+        fs.writeFileSync(tmpIn, webpBuffer);
+        const img = new webp.Image();
+        const json = {
+            'sticker-pack-id': 'https://github.com/johntezali56/UltraTech-MD',
+            'sticker-pack-name': packname,
+            'sticker-pack-publisher': author,
+            emojis: ['']
+        };
+        const exifAttr = Buffer.from([0x49, 0x49, 0x2A, 0x00, 0x08, 0x00, 0x00, 0x00, 0x01, 0x00, 0x41, 0x57, 0x07, 0x00, 0x00, 0x00, 0x00, 0x00, 0x16, 0x00, 0x00, 0x00]);
+        const jsonBuff = Buffer.from(JSON.stringify(json), 'utf-8');
+        const exif = Buffer.concat([exifAttr, jsonBuff]);
+        exif.writeUIntLE(jsonBuff.length, 14, 4);
+        await img.load(tmpIn);
+        img.exif = exif;
+        await img.save(tmpOut);
+        return await readFile(tmpOut);
+    } finally {
+        fs.unlinkSync(tmpIn);
+        fs.unlinkSync(tmpOut);
+    }
+}
+
+export async function sendAudioSticker(sock, jid, stickerWebp, audioMsg, { width = 512, height = 512, isAnimated = false } = {}) {
+    const s = await uploadSticker(sock, stickerWebp);
+
+    const audioBytes = Buffer.concat([
+        Buffer.from(proto.Message.AudioMessage.encode(proto.Message.AudioMessage.create({
+            url: audioMsg.url || `https://mmg.whatsapp.net${audioMsg.directPath}`,
+            mimetype: audioMsg.mimetype || 'audio/ogg; codecs=opus',
+            fileSha256: audioMsg.fileSha256,
+            fileEncSha256: audioMsg.fileEncSha256,
+            fileLength: audioMsg.fileLength,
+            mediaKey: audioMsg.mediaKey,
+            directPath: audioMsg.directPath,
+            mediaKeyTimestamp: audioMsg.mediaKeyTimestamp
+        })).finish()),
+        ld(17, mediaDomainInfo(audioMsg.mediaKey))
+    ]);
+
+    const stickerBase = Buffer.concat([
+        Buffer.from(proto.Message.StickerMessage.encode(proto.Message.StickerMessage.create({
+            url: s.url, fileSha256: s.fileSha256, fileEncSha256: s.fileEncSha256,
+            mediaKey: s.mediaKey, mimetype: 'image/webp', height, width,
+            directPath: s.directPath, fileLength: s.fileLength,
+            mediaKeyTimestamp: s.mediaKeyTimestamp, isAnimated, stickerSentTs: Date.now()
+        })).finish()),
+        ld(17, Buffer.concat([mediaDomainInfo(s.mediaKey), ld(82, varint(13001))]))
+    ]);
+
+    const futureProofBody = ld(1, ld(26, Buffer.concat([stickerBase, ld(26, audioBytes)])));
+    const payload = proto.Message.create({ messageContextInfo: { messageSecret: randomBytes(32) } });
+    const RAW = Symbol('rawFields');
+    payload[RAW] = [[134, futureProofBody]];
+
+    const originalEncode = proto.Message.encode;
+    proto.Message.encode = function (msg, w) {
+        const out = originalEncode.call(this, msg, w);
+        if (msg && msg[RAW]) for (const [f, body] of msg[RAW]) out.uint32(f * 8 + 2).bytes(body);
+        return out;
+    };
+    try {
+        await sock.relayMessage(jid, payload, {});
+    } finally {
+        proto.Message.encode = originalEncode;
+    }
+}

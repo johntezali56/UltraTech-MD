@@ -1,1 +1,58 @@
-const a0_0x1d8b39=a0_0x59d0;function a0_0x42b8(){const _0xe68854=['8218LGULCr','speed','╭─❏\x20「\x20Pɪɴɢ\x20」\x0a│\x20Something\x20broke.\x20Shocker.\x0a│\x20','version','split','108912qBkpqV','pushName','heapTotal','\x20ms\x0a│\x20𝐒𝐞𝐫𝐯𝐞𝐫\x20𝐓𝐢𝐦𝐞\x20:\x20','1292CvNvbi','chat','24XSorgN','\x0a│\x20𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦\x20:\x20','floor','ping','heapUsed','Good\x20night','sender','717662wxSdQP','UltraTech-MD','linux','400DpSict','filter','message','reactKey','Good\x20afternoon','2110anGORl','getHours','Linux','pong','\x0a│\x20𝐌𝐞𝐦𝐨𝐫𝐲\x20:\x20','OpenBSD','╭─❏\x20「\x20Pɪɴɢ\x20」\x0a│\x20','\x0a│\x20𝐔𝐩𝐭𝐢𝐦𝐞\x20:\x20','119091QViisQ','response','3805wpUnBI','sendMessage','freebsd','now','Good\x20evening','45603NZqjos','780EbxbIx','174XIPZDT','uptime','openbsd'];a0_0x42b8=function(){return _0xe68854;};return a0_0x42b8();}(function(_0x466fbd,_0x1bb442){const _0x2014b6=a0_0x59d0,_0x5c7da0=_0x466fbd();while(!![]){try{const _0x12f889=parseInt(_0x2014b6(0x11b))/0x1+-parseInt(_0x2014b6(0x141))/0x2*(-parseInt(_0x2014b6(0x124))/0x3)+parseInt(_0x2014b6(0x130))/0x4*(-parseInt(_0x2014b6(0x11d))/0x5)+-parseInt(_0x2014b6(0x123))/0x6*(-parseInt(_0x2014b6(0x127))/0x7)+-parseInt(_0x2014b6(0x12c))/0x8+parseInt(_0x2014b6(0x122))/0x9*(parseInt(_0x2014b6(0x13c))/0xa)+-parseInt(_0x2014b6(0x139))/0xb*(parseInt(_0x2014b6(0x132))/0xc);if(_0x12f889===_0x1bb442)break;else _0x5c7da0['push'](_0x5c7da0['shift']());}catch(_0x158051){_0x5c7da0['push'](_0x5c7da0['shift']());}}}(a0_0x42b8,0x23910));import{botname}from'../../configuration/settings.js';import{sendWithClip}from'../../libraries/menuImage.js';function a0_0x59d0(_0xa7600a,_0x37f02b){_0xa7600a=_0xa7600a-0x11b;const _0x42b834=a0_0x42b8();let _0x59d0b5=_0x42b834[_0xa7600a];return _0x59d0b5;}import{detectHostingPlatform}from'../../libraries/hostPlatform.js';const getGreeting=()=>{const _0x9f29e6=a0_0x59d0,_0x3cf91e=new Date()[_0x9f29e6(0x142)]();if(_0x3cf91e>=0x5&&_0x3cf91e<0xc)return'Good\x20morning';if(_0x3cf91e>=0xc&&_0x3cf91e<0x11)return _0x9f29e6(0x140);if(_0x3cf91e>=0x11&&_0x3cf91e<0x15)return _0x9f29e6(0x121);return _0x9f29e6(0x137);},getPlatform=()=>{const _0x497725=a0_0x59d0,_0x16b66a=process['platform'];if(_0x16b66a==='win32')return'Windows';if(_0x16b66a==='darwin')return'macOS';if(_0x16b66a===_0x497725(0x13b))return _0x497725(0x143);if(_0x16b66a===_0x497725(0x11f))return'FreeBSD';if(_0x16b66a===_0x497725(0x126))return _0x497725(0x146);return _0x16b66a;};export default{'name':a0_0x1d8b39(0x135),'aliases':['p',a0_0x1d8b39(0x128),'latency',a0_0x1d8b39(0x11c),a0_0x1d8b39(0x144)],'description':'Checks\x20the\x20bot\x20response\x20time\x20and\x20server\x20status','run':async _0x9cc846=>{const _0x4d594c=a0_0x1d8b39,{client:_0x15b6a7,m:_0x1bbadb,prefix:_0x1e16ed}=_0x9cc846,_0x5706e3=botname||_0x4d594c(0x13a);try{const _0x1419f4=Date[_0x4d594c(0x120)]();await _0x15b6a7[_0x4d594c(0x11e)](_0x1bbadb['chat'],{'react':{'text':'⚡','key':_0x1bbadb[_0x4d594c(0x13f)]}});const _0x4a435c=Date[_0x4d594c(0x120)]()-_0x1419f4,_0x3499dd=_0xcd1f3a=>{const _0x196516=_0x4d594c,_0x22cfac=Math[_0x196516(0x134)](_0xcd1f3a/0x15180),_0x40c68c=Math['floor'](_0xcd1f3a%0x15180/0xe10),_0xfc92db=Math[_0x196516(0x134)](_0xcd1f3a%0xe10/0x3c),_0xf989fb=Math['floor'](_0xcd1f3a%0x3c);return[_0x22cfac&&_0x22cfac+'d',_0x40c68c&&_0x40c68c+'h',_0xfc92db&&_0xfc92db+'m',_0xf989fb&&_0xf989fb+'s'][_0x196516(0x13d)](Boolean)['join']('\x20')||'0s';},_0x18417a=process['memoryUsage'](),_0x5d442e=(_0x18417a[_0x4d594c(0x136)]/0x400/0x400)['toFixed'](0x2),_0x4405d9=(_0x18417a[_0x4d594c(0x12e)]/0x400/0x400)['toFixed'](0x2),_0x1e16f6=_0x1bbadb[_0x4d594c(0x12d)]||_0x1bbadb[_0x4d594c(0x138)][_0x4d594c(0x12b)]('@')[0x0]['split'](':')[0x0],_0x14ae68=getGreeting(),_0x2c8287=await detectHostingPlatform(getPlatform()),_0x4d0c87=_0x4d594c(0x147)+_0x14ae68+',\x20'+_0x1e16f6+'\x0a│\x20Prefix\x20:\x20'+(_0x1e16ed||'.')+'\x0a╰───────────────\x0a\x0a╭─❏\x20「\x20Iɴꜰᴏ\x20」\x0a│\x20𝐋𝐚𝐭𝐞𝐧𝐜𝐲\x20:\x20'+_0x4a435c+_0x4d594c(0x12f)+new Date()['toLocaleString']()+_0x4d594c(0x148)+_0x3499dd(process[_0x4d594c(0x125)]())+_0x4d594c(0x145)+_0x5d442e+'/'+_0x4405d9+'\x20MB\x0a│\x20𝐍𝐨𝐝𝐞𝐉𝐒\x20:\x20'+process[_0x4d594c(0x12a)]+_0x4d594c(0x133)+_0x2c8287+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';await sendWithClip(_0x15b6a7,_0x1bbadb,_0x4d594c(0x135),_0x4d0c87),await _0x15b6a7[_0x4d594c(0x11e)](_0x1bbadb[_0x4d594c(0x131)],{'react':{'text':'✅','key':_0x1bbadb[_0x4d594c(0x13f)]}});}catch(_0x4d6f77){await _0x1bbadb['reply'](_0x4d594c(0x129)+_0x4d6f77[_0x4d594c(0x13e)]+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import { botname } from '../../configuration/settings.js';
+import { sendWithClip } from '../../libraries/menuImage.js';
+import { detectHostingPlatform } from '../../libraries/hostPlatform.js';
+
+const getGreeting = () => {
+    const hour = new Date().getHours();
+    if (hour >= 5 && hour < 12) return 'Good morning';
+    if (hour >= 12 && hour < 17) return 'Good afternoon';
+    if (hour >= 17 && hour < 21) return 'Good evening';
+    return 'Good night';
+};
+
+const getPlatform = () => {
+    const plat = process.platform;
+    if (plat === 'win32') return 'Windows';
+    if (plat === 'darwin') return 'macOS';
+    if (plat === 'linux') return 'Linux';
+    if (plat === 'freebsd') return 'FreeBSD';
+    if (plat === 'openbsd') return 'OpenBSD';
+    return plat;
+};
+
+export default {
+    name: 'ping',
+    aliases: ['p', 'speed', 'latency', 'response', 'pong'],
+    description: 'Checks the bot response time and server status',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        const bName = botname || 'UltraTech-MD';
+        try {
+            const startTime = Date.now();
+            await client.sendMessage(m.chat, { react: { text: '⚡', key: m.reactKey } });
+            const latency = Date.now() - startTime;
+
+            const formatUptime = (seconds) => {
+                const d = Math.floor(seconds / 86400);
+                const h = Math.floor((seconds % 86400) / 3600);
+                const min = Math.floor((seconds % 3600) / 60);
+                const s = Math.floor(seconds % 60);
+                return [d && `${d}d`, h && `${h}h`, min && `${min}m`, s && `${s}s`].filter(Boolean).join(' ') || '0s';
+            };
+
+            const mem = process.memoryUsage();
+            const usedMB = (mem.heapUsed / 1024 / 1024).toFixed(2);
+            const totalMB = (mem.heapTotal / 1024 / 1024).toFixed(2);
+            const displayName = m.pushName || m.sender.split('@')[0].split(':')[0];
+            const greeting = getGreeting();
+            const platform = await detectHostingPlatform(getPlatform());
+
+            const text = `╭─❏ 「 Pɪɴɢ 」\n│ ${greeting}, ${displayName}\n│ Prefix : ${prefix || '.'}\n╰───────────────\n\n╭─❏ 「 Iɴꜰᴏ 」\n│ 𝐋𝐚𝐭𝐞𝐧𝐜𝐲 : ${latency} ms\n│ 𝐒𝐞𝐫𝐯𝐞𝐫 𝐓𝐢𝐦𝐞 : ${new Date().toLocaleString()}\n│ 𝐔𝐩𝐭𝐢𝐦𝐞 : ${formatUptime(process.uptime())}\n│ 𝐌𝐞𝐦𝐨𝐫𝐲 : ${usedMB}/${totalMB} MB\n│ 𝐍𝐨𝐝𝐞𝐉𝐒 : ${process.version}\n│ 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦 : ${platform}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+            await sendWithClip(client, m, 'ping', text);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch (error) {
+            await m.reply(`╭─❏ 「 Pɪɴɢ 」\n│ Something broke. Shocker.\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

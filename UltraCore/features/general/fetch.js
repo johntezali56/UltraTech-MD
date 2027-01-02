@@ -1,1 +1,273 @@
-function a0_0x2ac8(_0x591779,_0x39f3d2){_0x591779=_0x591779-0xb0;const _0xeeb32b=a0_0xeeb3();let _0x2ac84a=_0xeeb32b[_0x591779];return _0x2ac84a;}const a0_0x59280b=a0_0x2ac8;(function(_0x26312a,_0x365773){const _0x852195=a0_0x2ac8,_0x2b5fc6=_0x26312a();while(!![]){try{const _0xa4358d=-parseInt(_0x852195(0x129))/0x1*(-parseInt(_0x852195(0xe2))/0x2)+parseInt(_0x852195(0xdc))/0x3+-parseInt(_0x852195(0xd2))/0x4*(-parseInt(_0x852195(0xc7))/0x5)+-parseInt(_0x852195(0xec))/0x6+parseInt(_0x852195(0x101))/0x7*(-parseInt(_0x852195(0xbb))/0x8)+parseInt(_0x852195(0xd3))/0x9*(-parseInt(_0x852195(0xed))/0xa)+parseInt(_0x852195(0x104))/0xb;if(_0xa4358d===_0x365773)break;else _0x2b5fc6['push'](_0x2b5fc6['shift']());}catch(_0x1b034a){_0x2b5fc6['push'](_0x2b5fc6['shift']());}}}(a0_0xeeb3,0xa8cfe));import a0_0x2dd157 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';const MIME_MAP={'audio/mpeg':{'type':a0_0x59280b(0x10c),'ext':a0_0x59280b(0x10d),'mimetype':a0_0x59280b(0xf8)},'audio/mp4':{'type':a0_0x59280b(0x10c),'ext':a0_0x59280b(0xcb),'mimetype':a0_0x59280b(0xde)},'audio/ogg':{'type':a0_0x59280b(0x10c),'ext':'ogg','mimetype':a0_0x59280b(0x122)},'audio/wav':{'type':a0_0x59280b(0x10c),'ext':a0_0x59280b(0xfc),'mimetype':a0_0x59280b(0xd6)},'audio/flac':{'type':'audio','ext':a0_0x59280b(0x124),'mimetype':a0_0x59280b(0xd7)},'audio/aac':{'type':a0_0x59280b(0x10c),'ext':'aac','mimetype':a0_0x59280b(0xe3)},'audio/webm':{'type':'audio','ext':'weba','mimetype':'audio/webm'},'video/mp4':{'type':'video','ext':a0_0x59280b(0x12f),'mimetype':a0_0x59280b(0xb7)},'video/webm':{'type':a0_0x59280b(0xcd),'ext':a0_0x59280b(0xfb),'mimetype':a0_0x59280b(0x118)},'video/x-matroska':{'type':a0_0x59280b(0xcd),'ext':a0_0x59280b(0xd5),'mimetype':a0_0x59280b(0xc0)},'video/quicktime':{'type':'video','ext':a0_0x59280b(0xbf),'mimetype':a0_0x59280b(0xeb)},'video/x-msvideo':{'type':a0_0x59280b(0xcd),'ext':a0_0x59280b(0xea),'mimetype':'video/x-msvideo'},'video/3gpp':{'type':a0_0x59280b(0xcd),'ext':a0_0x59280b(0x11f),'mimetype':'video/3gpp'},'image/jpeg':{'type':'image','ext':a0_0x59280b(0xc3),'mimetype':'image/jpeg'},'image/png':{'type':a0_0x59280b(0xff),'ext':a0_0x59280b(0x11b),'mimetype':'image/png'},'image/gif':{'type':a0_0x59280b(0xff),'ext':a0_0x59280b(0xe8),'mimetype':a0_0x59280b(0x11e)},'image/webp':{'type':a0_0x59280b(0xff),'ext':a0_0x59280b(0x123),'mimetype':a0_0x59280b(0x119)},'image/bmp':{'type':a0_0x59280b(0xff),'ext':'bmp','mimetype':'image/bmp'},'image/svg+xml':{'type':'document','ext':'svg','mimetype':a0_0x59280b(0x108)},'application/pdf':{'type':'document','ext':a0_0x59280b(0xb0),'mimetype':'application/pdf'},'application/zip':{'type':'document','ext':a0_0x59280b(0xb4),'mimetype':a0_0x59280b(0xf6)},'application/x-zip-compressed':{'type':a0_0x59280b(0xca),'ext':a0_0x59280b(0xb4),'mimetype':a0_0x59280b(0xf6)},'application/x-rar-compressed':{'type':'document','ext':a0_0x59280b(0xf4),'mimetype':a0_0x59280b(0x113)},'application/msword':{'type':a0_0x59280b(0xca),'ext':'doc','mimetype':a0_0x59280b(0xe1)},'application/vnd.openxmlformats-officedocument.wordprocessingml.document':{'type':'document','ext':a0_0x59280b(0xf0),'mimetype':'application/vnd.openxmlformats-officedocument.wordprocessingml.document'},'application/vnd.ms-excel':{'type':a0_0x59280b(0xca),'ext':a0_0x59280b(0x11c),'mimetype':a0_0x59280b(0xcf)},'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet':{'type':'document','ext':'xlsx','mimetype':'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'},'application/vnd.ms-powerpoint':{'type':'document','ext':a0_0x59280b(0x125),'mimetype':'application/vnd.ms-powerpoint'},'application/vnd.openxmlformats-officedocument.presentationml.presentation':{'type':a0_0x59280b(0xca),'ext':'pptx','mimetype':a0_0x59280b(0xf9)},'application/octet-stream':{'type':a0_0x59280b(0xca),'ext':'bin','mimetype':a0_0x59280b(0xce)},'application/json':{'type':'json','ext':a0_0x59280b(0xbe),'mimetype':a0_0x59280b(0xef)},'text/html':{'type':'html','ext':a0_0x59280b(0xf7),'mimetype':a0_0x59280b(0xd1)},'text/plain':{'type':a0_0x59280b(0x10f),'ext':a0_0x59280b(0x12d),'mimetype':a0_0x59280b(0x12a)},'text/csv':{'type':a0_0x59280b(0xca),'ext':a0_0x59280b(0xc4),'mimetype':a0_0x59280b(0xdd)},'text/xml':{'type':a0_0x59280b(0xca),'ext':'xml','mimetype':'text/xml'},'application/xml':{'type':'document','ext':'xml','mimetype':'application/xml'}};function getMimeInfo(_0x5c9de5){const _0x52d44c=a0_0x59280b;if(!_0x5c9de5)return null;const _0x25144a=_0x5c9de5[_0x52d44c(0xb2)](';')[0x0][_0x52d44c(0xe9)]()[_0x52d44c(0x11a)]();if(MIME_MAP[_0x25144a])return MIME_MAP[_0x25144a];for(const [_0x5214fb,_0x4a89f6]of Object[_0x52d44c(0xb9)](MIME_MAP)){if(_0x25144a['startsWith'](_0x5214fb[_0x52d44c(0xb2)]('/')[0x0]+'/'))return _0x4a89f6;}return null;}function detectByMagicBytes(_0x24164f){const _0x1cac47=a0_0x59280b;if(!_0x24164f||_0x24164f[_0x1cac47(0xc1)]<0x4)return null;const _0x2e0a2b=_0x24164f;if(_0x2e0a2b[0x0]===0xff&&_0x2e0a2b[0x1]===0xd8&&_0x2e0a2b[0x2]===0xff)return MIME_MAP[_0x1cac47(0xb3)];if(_0x2e0a2b[0x0]===0x89&&_0x2e0a2b[0x1]===0x50&&_0x2e0a2b[0x2]===0x4e&&_0x2e0a2b[0x3]===0x47)return MIME_MAP[_0x1cac47(0xfa)];if(_0x2e0a2b[0x0]===0x47&&_0x2e0a2b[0x1]===0x49&&_0x2e0a2b[0x2]===0x46)return MIME_MAP[_0x1cac47(0x11e)];if(_0x24164f['length']>=0xc&&_0x2e0a2b[0x0]===0x52&&_0x2e0a2b[0x1]===0x49&&_0x2e0a2b[0x2]===0x46&&_0x2e0a2b[0x3]===0x46&&_0x2e0a2b[0x8]===0x57&&_0x2e0a2b[0x9]===0x45&&_0x2e0a2b[0xa]===0x42&&_0x2e0a2b[0xb]===0x50)return MIME_MAP[_0x1cac47(0x119)];if(_0x2e0a2b[0x0]===0x42&&_0x2e0a2b[0x1]===0x4d)return MIME_MAP[_0x1cac47(0xfe)];if(_0x24164f['length']>=0x8&&_0x2e0a2b[0x4]===0x66&&_0x2e0a2b[0x5]===0x74&&_0x2e0a2b[0x6]===0x79&&_0x2e0a2b[0x7]===0x70)return MIME_MAP['video/mp4'];if(_0x2e0a2b[0x0]===0x1a&&_0x2e0a2b[0x1]===0x45&&_0x2e0a2b[0x2]===0xdf&&_0x2e0a2b[0x3]===0xa3)return MIME_MAP[_0x1cac47(0x118)];if(_0x2e0a2b[0x0]===0x49&&_0x2e0a2b[0x1]===0x44&&_0x2e0a2b[0x2]===0x33)return MIME_MAP[_0x1cac47(0xf8)];if(_0x2e0a2b[0x0]===0xff&&(_0x2e0a2b[0x1]&0xe0)===0xe0)return MIME_MAP[_0x1cac47(0xf8)];if(_0x24164f['length']>=0xc&&_0x2e0a2b[0x0]===0x52&&_0x2e0a2b[0x1]===0x49&&_0x2e0a2b[0x2]===0x46&&_0x2e0a2b[0x3]===0x46&&_0x2e0a2b[0x8]===0x57&&_0x2e0a2b[0x9]===0x41&&_0x2e0a2b[0xa]===0x56&&_0x2e0a2b[0xb]===0x45)return MIME_MAP['audio/wav'];if(_0x2e0a2b[0x0]===0x66&&_0x2e0a2b[0x1]===0x4c&&_0x2e0a2b[0x2]===0x61&&_0x2e0a2b[0x3]===0x43)return MIME_MAP['audio/flac'];if(_0x2e0a2b[0x0]===0x4f&&_0x2e0a2b[0x1]===0x67&&_0x2e0a2b[0x2]===0x67&&_0x2e0a2b[0x3]===0x53)return MIME_MAP[_0x1cac47(0x122)];if(_0x2e0a2b[0x0]===0x25&&_0x2e0a2b[0x1]===0x50&&_0x2e0a2b[0x2]===0x44&&_0x2e0a2b[0x3]===0x46)return MIME_MAP['application/pdf'];if(_0x2e0a2b[0x0]===0x50&&_0x2e0a2b[0x1]===0x4b&&_0x2e0a2b[0x2]===0x3&&_0x2e0a2b[0x3]===0x4)return MIME_MAP['application/zip'];return null;}const TEXT_CHUNK=0xea60,MAX_TEXT_CHUNKS=0x5;async function sendLongText(_0x4bd863,_0x4da48c,_0x2c54c7,_0x21b697){const _0x535d34=a0_0x59280b,_0x5f15f1=_0x2c54c7+_0x21b697;if(_0x5f15f1[_0x535d34(0xc1)]<=TEXT_CHUNK)return sendInteractive(_0x4bd863,_0x4da48c,_0x5f15f1);let _0x1dcbdc=_0x5f15f1,_0x5299cd=0x0;while(_0x1dcbdc['length']&&_0x5299cd<MAX_TEXT_CHUNKS){const _0x421b2e=_0x1dcbdc[_0x535d34(0x110)](0x0,TEXT_CHUNK),_0x1e2911=_0x421b2e[_0x535d34(0xc1)]===TEXT_CHUNK?Math[_0x535d34(0xc6)](_0x421b2e['lastIndexOf']('\x0a'),TEXT_CHUNK-0x1388):_0x421b2e[_0x535d34(0xc1)],_0xa903f6=_0x1dcbdc[_0x535d34(0x110)](0x0,_0x1e2911);_0x1dcbdc=_0x1dcbdc[_0x535d34(0x110)](_0x1e2911),_0x5299cd++,_0x5299cd===0x1?await sendInteractive(_0x4bd863,_0x4da48c,_0xa903f6):await _0x4bd863[_0x535d34(0xd9)](_0x4da48c[_0x535d34(0x120)],{'text':_0xa903f6});}_0x1dcbdc['length']&&await _0x4bd863[_0x535d34(0xd9)](_0x4da48c[_0x535d34(0x120)],{'document':Buffer['from'](_0x1dcbdc),'mimetype':_0x535d34(0x12a),'fileName':_0x535d34(0x126)+Date[_0x535d34(0x100)]()+_0x535d34(0x128),'caption':_0x535d34(0xe6)});}function a0_0xeeb3(){const _0x309cc9=['match','gif','trim','avi','video/quicktime','1964940gcuUZa','30qNMpSy','Fetch\x20command\x20error:','application/json','docx','status','curl','\x0a│\x20Type:\x20','rar','stringify','application/zip','html','audio/mpeg','application/vnd.openxmlformats-officedocument.presentationml.presentation','image/png','webm','wav','toFixed','image/bmp','image','now','2229458pwJRrA','reactKey','╭─❏\x20「\x20FETCH\x20RESULT」\x0a│\x20URL:\x20','962225WZClUr','\x0a│\x20Type:\x20HTML\x0a│\x20Title:\x20','error','type','image/svg+xml','file','get','file_','audio','mp3','quoted','text','slice','No\x20title','code','application/x-rar-compressed','https://','request-timeout','catch','filter','video/webm','image/webp','toLowerCase','png','xls','\x0a│\x20Size:\x20','image/gif','3gp','chat','from','audio/ogg','webp','flac','ppt','fetch_rest_','bin','.txt','544106DqidLR','text/plain','\x0a│\x20Type:\x20JSON\x0a│\x20\x0a','\x0a│\x20\x0a','txt','fetch_','mp4','\x0a│\x20Status:\x20','toString','FetchError','pdf','arrayBuffer','split','image/jpeg','zip','includes','\x20KB\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','video/mp4','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/120.0.0.0\x20Safari/537.36','entries','headers','24JoUuZS','web','statusText','json','mov','video/x-matroska','length','parse','jpg','csv','application/pdf','max','10WOKgZt','replace','fetch','document','m4a','pathname','video','application/octet-stream','application/vnd.ms-excel','caption','text/html','713072ZkJMoP','1916316IEHOwH','(fetch|get|url|web|curl)\x5cs*','mkv','audio/wav','audio/flac','mimetype','sendMessage','\x0a│\x20Type:\x20Plain\x20Text\x0a│\x20\x0a','ENOTFOUND','3242925jtPViO','text/csv','audio/mp4','endsWith','Could\x20not\x20resolve\x20the\x20URL.\x20That\x20domain\x20doesn\x27t\x20exist.','application/msword','4cXpEGc','audio/aac','startsWith','body','╭─❏\x20「\x20FETCH\x20RESULT」\x0a│\x20The\x20rest\x20was\x20too\x20long\x20to\x20send\x20as\x20text,\x20so\x20it\x20is\x20in\x20this\x20file.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'];a0_0xeeb3=function(){return _0x309cc9;};return a0_0xeeb3();}function looksLikeText(_0x17be85){const _0xe5675d=a0_0x59280b;if(!_0x17be85||!_0x17be85['length'])return![];const _0x17562a=_0x17be85[_0xe5675d(0x110)](0x0,0x1000)[_0xe5675d(0x131)]('utf8');return!_0x17562a[_0xe5675d(0xb5)]('\u0000');}function getFilenameFromUrl(_0x3cd860,_0x593481){const _0x509dd8=a0_0x59280b;try{const _0x548bae=new URL(_0x3cd860),_0x2d87d1=_0x548bae[_0x509dd8(0xcc)][_0x509dd8(0xb2)]('/')[_0x509dd8(0x117)](Boolean),_0x3c28e0=_0x2d87d1[_0x2d87d1['length']-0x1]||_0x509dd8(0x109);return _0x3c28e0[_0x509dd8(0xb5)]('.')?_0x3c28e0:_0x3c28e0+'.'+_0x593481;}catch{return _0x509dd8(0x10b)+Date['now']()+'.'+_0x593481;}}export default{'name':a0_0x59280b(0xc9),'aliases':[a0_0x59280b(0x10a),a0_0x59280b(0xbc),a0_0x59280b(0xf2)],'description':'Fetches\x20a\x20URL\x20and\x20sends\x20the\x20result\x20as\x20the\x20correct\x20media\x20type','run':async _0x38e685=>{const _0x29d43f=a0_0x59280b,{client:_0x353506,m:_0x15c2e8,prefix:_0x4ef990}=_0x38e685;await _0x353506[_0x29d43f(0xd9)](_0x15c2e8[_0x29d43f(0x120)],{'react':{'text':'⌛','key':_0x15c2e8['reactKey']}});const _0x14f58f=_0x15c2e8[_0x29d43f(0x10e)]&&(_0x15c2e8['quoted']['text']||_0x15c2e8[_0x29d43f(0x10e)][_0x29d43f(0xd0)]||''),_0x3ec78e=_0x15c2e8[_0x29d43f(0xe5)]['replace'](new RegExp('^'+_0x4ef990+_0x29d43f(0xd4),'i'),'')['trim'](),_0x2c80aa=(_0x3ec78e||_0x14f58f||'')['trim']();if(!_0x2c80aa)return await _0x353506['sendMessage'](_0x15c2e8['chat'],{'react':{'text':'❌','key':_0x15c2e8[_0x29d43f(0x102)]}}),sendInteractive(_0x353506,_0x15c2e8,'╭─❏\x20「\x20FETCH」\x0a│\x20Send\x20a\x20URL\x20with\x20the\x20command.\x0a│\x20Usage:\x20'+_0x4ef990+'fetch\x20https://example.com\x0a│\x20Or\x20reply\x20to\x20a\x20message\x20containing\x20a\x20URL.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x5818b7=_0x2c80aa[_0x29d43f(0xe7)](/https?:\/\/[^\s]+/i)||_0x2c80aa[_0x29d43f(0xe7)](/[^\s]+\.[a-z]{2,}/i);let _0x185905=_0x5818b7?_0x5818b7[0x0]:_0x2c80aa;!_0x185905[_0x29d43f(0xe4)]('http://')&&!_0x185905[_0x29d43f(0xe4)](_0x29d43f(0x114))&&(_0x185905=_0x29d43f(0x114)+_0x185905);try{const _0x4f7049=await a0_0x2dd157(_0x185905,{'headers':{'User-Agent':_0x29d43f(0xb8)},'timeout':0x7530,'follow':0x5});if(!_0x4f7049['ok'])throw new Error('HTTP\x20'+_0x4f7049['status']+':\x20'+_0x4f7049[_0x29d43f(0xbd)]);const _0x2f413b=_0x4f7049[_0x29d43f(0xba)][_0x29d43f(0x10a)]('content-type')||'';let _0x16a87b=getMimeInfo(_0x2f413b);if(!_0x16a87b||_0x16a87b[_0x29d43f(0x107)]==='document')try{const _0x38dd1b=new URL(_0x185905)['pathname'][_0x29d43f(0x11a)]()[_0x29d43f(0xb2)]('?')[0x0],_0x3714fd={'.jpg':MIME_MAP[_0x29d43f(0xb3)],'.jpeg':MIME_MAP[_0x29d43f(0xb3)],'.png':MIME_MAP[_0x29d43f(0xfa)],'.gif':MIME_MAP['image/gif'],'.webp':MIME_MAP[_0x29d43f(0x119)],'.bmp':MIME_MAP[_0x29d43f(0xfe)],'.mp4':MIME_MAP[_0x29d43f(0xb7)],'.webm':MIME_MAP[_0x29d43f(0x118)],'.mkv':MIME_MAP['video/x-matroska'],'.mov':MIME_MAP[_0x29d43f(0xeb)],'.mp3':MIME_MAP[_0x29d43f(0xf8)],'.m4a':MIME_MAP[_0x29d43f(0xde)],'.ogg':MIME_MAP[_0x29d43f(0x122)],'.wav':MIME_MAP[_0x29d43f(0xd6)],'.flac':MIME_MAP[_0x29d43f(0xd7)],'.aac':MIME_MAP[_0x29d43f(0xe3)],'.pdf':MIME_MAP[_0x29d43f(0xc5)],'.zip':MIME_MAP[_0x29d43f(0xf6)]};for(const [_0x45cae0,_0x54743a]of Object[_0x29d43f(0xb9)](_0x3714fd)){if(_0x38dd1b[_0x29d43f(0xdf)](_0x45cae0)){_0x16a87b=_0x54743a;break;}}}catch{}const _0x5c1cbc=Buffer[_0x29d43f(0x121)](await _0x4f7049[_0x29d43f(0xb1)]());if(!_0x16a87b||_0x16a87b[_0x29d43f(0x107)]===_0x29d43f(0xca)||_0x16a87b['ext']==='bin'){const _0x25dcc1=detectByMagicBytes(_0x5c1cbc);if(_0x25dcc1)_0x16a87b=_0x25dcc1;}const _0x4c2713=getFilenameFromUrl(_0x185905,_0x16a87b?.['ext']||_0x29d43f(0x127));if(!_0x16a87b&&!looksLikeText(_0x5c1cbc)){await _0x353506['sendMessage'](_0x15c2e8['chat'],{'document':_0x5c1cbc,'mimetype':_0x29d43f(0xce),'fileName':_0x4c2713,'caption':_0x29d43f(0x103)+_0x185905+_0x29d43f(0x11d)+(_0x5c1cbc['length']/0x400)[_0x29d43f(0xfd)](0x2)+'\x20KB\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'}),await _0x353506['sendMessage'](_0x15c2e8[_0x29d43f(0x120)],{'react':{'text':'✅','key':_0x15c2e8[_0x29d43f(0x102)]}});return;}if(_0x16a87b?.[_0x29d43f(0x107)]==='audio')await _0x353506[_0x29d43f(0xd9)](_0x15c2e8[_0x29d43f(0x120)],{'audio':_0x5c1cbc,'mimetype':_0x16a87b['mimetype'],'fileName':_0x4c2713,'ptt':![]});else{if(_0x16a87b?.['type']==='video')await _0x353506[_0x29d43f(0xd9)](_0x15c2e8[_0x29d43f(0x120)],{'video':_0x5c1cbc,'mimetype':_0x16a87b[_0x29d43f(0xd8)],'fileName':_0x4c2713,'caption':_0x29d43f(0x103)+_0x185905+_0x29d43f(0x11d)+(_0x5c1cbc[_0x29d43f(0xc1)]/0x400/0x400)[_0x29d43f(0xfd)](0x2)+'\x20MB\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});else{if(_0x16a87b?.['type']===_0x29d43f(0xff))await _0x353506['sendMessage'](_0x15c2e8[_0x29d43f(0x120)],{'image':_0x5c1cbc,'caption':_0x29d43f(0x103)+_0x185905+_0x29d43f(0xf3)+_0x2f413b['split'](';')[0x0]+_0x29d43f(0x11d)+(_0x5c1cbc[_0x29d43f(0xc1)]/0x400)[_0x29d43f(0xfd)](0x2)+'\x20KB\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});else{if(_0x16a87b?.[_0x29d43f(0x107)]===_0x29d43f(0xca))await _0x353506[_0x29d43f(0xd9)](_0x15c2e8['chat'],{'document':_0x5c1cbc,'mimetype':_0x16a87b['mimetype'],'fileName':_0x4c2713,'caption':_0x29d43f(0x103)+_0x185905+'\x0a│\x20Type:\x20'+_0x2f413b[_0x29d43f(0xb2)](';')[0x0]+'\x0a│\x20Size:\x20'+(_0x5c1cbc[_0x29d43f(0xc1)]/0x400)['toFixed'](0x2)+_0x29d43f(0xb6)});else{if(_0x16a87b?.['type']===_0x29d43f(0xbe)){let _0x582328;try{_0x582328=JSON[_0x29d43f(0xf5)](JSON[_0x29d43f(0xc2)](_0x5c1cbc[_0x29d43f(0x131)]()),null,0x2);}catch{_0x582328=_0x5c1cbc['toString']();}await sendLongText(_0x353506,_0x15c2e8,_0x29d43f(0x103)+_0x185905+_0x29d43f(0x12b),_0x582328);}else{if(_0x16a87b?.['type']==='html'){const _0x4ee451=_0x5c1cbc[_0x29d43f(0x131)](),_0x5455b6=_0x4ee451[_0x29d43f(0xe7)](/<title[^>]*>(.*?)<\/title>/i),_0x1232d5=_0x5455b6?_0x5455b6[0x1]['replace'](/&amp;/g,'&')[_0x29d43f(0xc8)](/&lt;/g,'<')[_0x29d43f(0xc8)](/&gt;/g,'>')[_0x29d43f(0xe9)]():_0x29d43f(0x111),_0x1b7ede=_0x4ee451['replace'](/<script[\s\S]*?<\/script>/gi,'\x20')[_0x29d43f(0xc8)](/<style[\s\S]*?<\/style>/gi,'\x20')['replace'](/<[^>]*>/g,'\x20')[_0x29d43f(0xc8)](/&amp;/g,'&')['replace'](/&lt;/g,'<')[_0x29d43f(0xc8)](/&gt;/g,'>')[_0x29d43f(0xc8)](/&nbsp;/g,'\x20')['replace'](/\s+/g,'\x20')['trim']();await sendLongText(_0x353506,_0x15c2e8,_0x29d43f(0x103)+_0x185905+_0x29d43f(0x130)+_0x4f7049[_0x29d43f(0xf1)]+_0x29d43f(0x105)+_0x1232d5+_0x29d43f(0x12c),_0x1b7ede);}else{if(_0x16a87b?.['type']===_0x29d43f(0x10f))await sendLongText(_0x353506,_0x15c2e8,_0x29d43f(0x103)+_0x185905+_0x29d43f(0xda),_0x5c1cbc['toString']());else{const _0x2e6b72=(_0x2f413b[_0x29d43f(0xb2)]('/')[0x1]||'bin')[_0x29d43f(0xb2)](';')[0x0][_0x29d43f(0xe9)]();await _0x353506['sendMessage'](_0x15c2e8[_0x29d43f(0x120)],{'document':_0x5c1cbc,'mimetype':_0x2f413b[_0x29d43f(0xb2)](';')[0x0][_0x29d43f(0xe9)]()||_0x29d43f(0xce),'fileName':_0x29d43f(0x12e)+Date[_0x29d43f(0x100)]()+'.'+_0x2e6b72,'caption':_0x29d43f(0x103)+_0x185905+_0x29d43f(0xf3)+_0x2f413b[_0x29d43f(0xb2)](';')[0x0]+'\x0a│\x20Size:\x20'+(_0x5c1cbc['length']/0x400)[_0x29d43f(0xfd)](0x2)+_0x29d43f(0xb6)});}}}}}}}await _0x353506[_0x29d43f(0xd9)](_0x15c2e8[_0x29d43f(0x120)],{'react':{'text':'✅','key':_0x15c2e8[_0x29d43f(0x102)]}});}catch(_0x195222){await _0x353506[_0x29d43f(0xd9)](_0x15c2e8['chat'],{'react':{'text':'❌','key':_0x15c2e8[_0x29d43f(0x102)]}})[_0x29d43f(0x116)](()=>{}),console[_0x29d43f(0x106)](_0x29d43f(0xee),_0x195222);let _0x2ff51f=_0x195222['message'];if(_0x195222['name']===_0x29d43f(0x132)&&_0x195222[_0x29d43f(0x107)]===_0x29d43f(0x115))_0x2ff51f='Request\x20timed\x20out\x20after\x2030\x20seconds.';else{if(_0x195222[_0x29d43f(0x112)]===_0x29d43f(0xdb))_0x2ff51f=_0x29d43f(0xe0);else{if(_0x195222[_0x29d43f(0x112)]==='ECONNREFUSED')_0x2ff51f='Connection\x20refused.\x20The\x20server\x20is\x20not\x20responding.';}}await sendInteractive(_0x353506,_0x15c2e8,'╭─❏\x20「\x20FETCH\x20FAILED」\x0a│\x20'+_0x2ff51f+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const MIME_MAP = {
+    'audio/mpeg': { type: 'audio', ext: 'mp3', mimetype: 'audio/mpeg' },
+    'audio/mp4': { type: 'audio', ext: 'm4a', mimetype: 'audio/mp4' },
+    'audio/ogg': { type: 'audio', ext: 'ogg', mimetype: 'audio/ogg' },
+    'audio/wav': { type: 'audio', ext: 'wav', mimetype: 'audio/wav' },
+    'audio/flac': { type: 'audio', ext: 'flac', mimetype: 'audio/flac' },
+    'audio/aac': { type: 'audio', ext: 'aac', mimetype: 'audio/aac' },
+    'audio/webm': { type: 'audio', ext: 'weba', mimetype: 'audio/webm' },
+    'video/mp4': { type: 'video', ext: 'mp4', mimetype: 'video/mp4' },
+    'video/webm': { type: 'video', ext: 'webm', mimetype: 'video/webm' },
+    'video/x-matroska': { type: 'video', ext: 'mkv', mimetype: 'video/x-matroska' },
+    'video/quicktime': { type: 'video', ext: 'mov', mimetype: 'video/quicktime' },
+    'video/x-msvideo': { type: 'video', ext: 'avi', mimetype: 'video/x-msvideo' },
+    'video/3gpp': { type: 'video', ext: '3gp', mimetype: 'video/3gpp' },
+    'image/jpeg': { type: 'image', ext: 'jpg', mimetype: 'image/jpeg' },
+    'image/png': { type: 'image', ext: 'png', mimetype: 'image/png' },
+    'image/gif': { type: 'image', ext: 'gif', mimetype: 'image/gif' },
+    'image/webp': { type: 'image', ext: 'webp', mimetype: 'image/webp' },
+    'image/bmp': { type: 'image', ext: 'bmp', mimetype: 'image/bmp' },
+    'image/svg+xml': { type: 'document', ext: 'svg', mimetype: 'image/svg+xml' },
+    'application/pdf': { type: 'document', ext: 'pdf', mimetype: 'application/pdf' },
+    'application/zip': { type: 'document', ext: 'zip', mimetype: 'application/zip' },
+    'application/x-zip-compressed': { type: 'document', ext: 'zip', mimetype: 'application/zip' },
+    'application/x-rar-compressed': { type: 'document', ext: 'rar', mimetype: 'application/x-rar-compressed' },
+    'application/msword': { type: 'document', ext: 'doc', mimetype: 'application/msword' },
+    'application/vnd.openxmlformats-officedocument.wordprocessingml.document': { type: 'document', ext: 'docx', mimetype: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' },
+    'application/vnd.ms-excel': { type: 'document', ext: 'xls', mimetype: 'application/vnd.ms-excel' },
+    'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet': { type: 'document', ext: 'xlsx', mimetype: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' },
+    'application/vnd.ms-powerpoint': { type: 'document', ext: 'ppt', mimetype: 'application/vnd.ms-powerpoint' },
+    'application/vnd.openxmlformats-officedocument.presentationml.presentation': { type: 'document', ext: 'pptx', mimetype: 'application/vnd.openxmlformats-officedocument.presentationml.presentation' },
+    'application/octet-stream': { type: 'document', ext: 'bin', mimetype: 'application/octet-stream' },
+    'application/json': { type: 'json', ext: 'json', mimetype: 'application/json' },
+    'text/html': { type: 'html', ext: 'html', mimetype: 'text/html' },
+    'text/plain': { type: 'text', ext: 'txt', mimetype: 'text/plain' },
+    'text/csv': { type: 'document', ext: 'csv', mimetype: 'text/csv' },
+    'text/xml': { type: 'document', ext: 'xml', mimetype: 'text/xml' },
+    'application/xml': { type: 'document', ext: 'xml', mimetype: 'application/xml' }
+};
+
+function getMimeInfo(contentType) {
+    if (!contentType) return null;
+    const base = contentType.split(';')[0].trim().toLowerCase();
+    if (MIME_MAP[base]) return MIME_MAP[base];
+    for (const [key, val] of Object.entries(MIME_MAP)) {
+        if (base.startsWith(key.split('/')[0] + '/')) return val;
+    }
+    return null;
+}
+
+function detectByMagicBytes(buf) {
+    if (!buf || buf.length < 4) return null;
+    const b = buf;
+    if (b[0] === 0xFF && b[1] === 0xD8 && b[2] === 0xFF) return MIME_MAP['image/jpeg'];
+    if (b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4E && b[3] === 0x47) return MIME_MAP['image/png'];
+    if (b[0] === 0x47 && b[1] === 0x49 && b[2] === 0x46) return MIME_MAP['image/gif'];
+    if (buf.length >= 12 && b[0] === 0x52 && b[1] === 0x49 && b[2] === 0x46 && b[3] === 0x46 &&
+        b[8] === 0x57 && b[9] === 0x45 && b[10] === 0x42 && b[11] === 0x50) return MIME_MAP['image/webp'];
+    if (b[0] === 0x42 && b[1] === 0x4D) return MIME_MAP['image/bmp'];
+    if (buf.length >= 8 && b[4] === 0x66 && b[5] === 0x74 && b[6] === 0x79 && b[7] === 0x70) return MIME_MAP['video/mp4'];
+    if (b[0] === 0x1A && b[1] === 0x45 && b[2] === 0xDF && b[3] === 0xA3) return MIME_MAP['video/webm'];
+    if (b[0] === 0x49 && b[1] === 0x44 && b[2] === 0x33) return MIME_MAP['audio/mpeg'];
+    if (b[0] === 0xFF && (b[1] & 0xE0) === 0xE0) return MIME_MAP['audio/mpeg'];
+    if (buf.length >= 12 && b[0] === 0x52 && b[1] === 0x49 && b[2] === 0x46 && b[3] === 0x46 &&
+        b[8] === 0x57 && b[9] === 0x41 && b[10] === 0x56 && b[11] === 0x45) return MIME_MAP['audio/wav'];
+    if (b[0] === 0x66 && b[1] === 0x4C && b[2] === 0x61 && b[3] === 0x43) return MIME_MAP['audio/flac'];
+    if (b[0] === 0x4F && b[1] === 0x67 && b[2] === 0x67 && b[3] === 0x53) return MIME_MAP['audio/ogg'];
+    if (b[0] === 0x25 && b[1] === 0x50 && b[2] === 0x44 && b[3] === 0x46) return MIME_MAP['application/pdf'];
+    if (b[0] === 0x50 && b[1] === 0x4B && b[2] === 0x03 && b[3] === 0x04) return MIME_MAP['application/zip'];
+    return null;
+}
+
+const TEXT_CHUNK = 60000;
+const MAX_TEXT_CHUNKS = 5;
+
+async function sendLongText(client, m, header, body) {
+    const full = header + body;
+    if (full.length <= TEXT_CHUNK) {
+        return sendInteractive(client, m, full);
+    }
+    let remaining = full;
+    let chunks = 0;
+    while (remaining.length && chunks < MAX_TEXT_CHUNKS) {
+        const part = remaining.slice(0, TEXT_CHUNK);
+        const cut = part.length === TEXT_CHUNK ? Math.max(part.lastIndexOf('\n'), TEXT_CHUNK - 5000) : part.length;
+        const send = remaining.slice(0, cut);
+        remaining = remaining.slice(cut);
+        chunks++;
+        if (chunks === 1) {
+            await sendInteractive(client, m, send);
+        } else {
+            await client.sendMessage(m.chat, { text: send });
+        }
+    }
+    if (remaining.length) {
+        await client.sendMessage(m.chat, {
+            document: Buffer.from(remaining),
+            mimetype: 'text/plain',
+            fileName: `fetch_rest_${Date.now()}.txt`,
+            caption: `╭─❏ 「 FETCH RESULT」\n│ The rest was too long to send as text, so it is in this file.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        });
+    }
+}
+
+function looksLikeText(buf) {
+    if (!buf || !buf.length) return false;
+    const head = buf.slice(0, 4096).toString('utf8');
+    return !head.includes('\u0000');
+}
+
+function getFilenameFromUrl(url, ext) {
+    try {
+        const u = new URL(url);
+        const parts = u.pathname.split('/').filter(Boolean);
+        const last = parts[parts.length - 1] || 'file';
+        return last.includes('.') ? last : `${last}.${ext}`;
+    } catch {
+        return `file_${Date.now()}.${ext}`;
+    }
+}
+
+export default {
+    name: 'fetch',
+    aliases: ['get', 'web', 'curl'],
+    description: 'Fetches a URL and sends the result as the correct media type',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const quotedText = m.quoted && (m.quoted.text || m.quoted.caption || '');
+        const bodyUrl = m.body.replace(new RegExp(`^${prefix}(fetch|get|url|web|curl)\\s*`, 'i'), '').trim();
+        const raw = (bodyUrl || quotedText || '').trim();
+
+        if (!raw) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 FETCH」\n│ Send a URL with the command.\n│ Usage: ${prefix}fetch https://example.com\n│ Or reply to a message containing a URL.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const urlMatch = raw.match(/https?:\/\/[^\s]+/i) || raw.match(/[^\s]+\.[a-z]{2,}/i);
+        let targetUrl = urlMatch ? urlMatch[0] : raw;
+        if (!targetUrl.startsWith('http://') && !targetUrl.startsWith('https://')) {
+            targetUrl = 'https://' + targetUrl;
+        }
+
+        try {
+            const response = await fetch(targetUrl, {
+                headers: {
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+                },
+                timeout: 30000,
+                follow: 5
+            });
+
+            if (!response.ok) throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+
+            const contentType = response.headers.get('content-type') || '';
+            let mimeInfo = getMimeInfo(contentType);
+
+            if (!mimeInfo || mimeInfo.type === 'document') {
+                try {
+                    const urlPath = new URL(targetUrl).pathname.toLowerCase().split('?')[0];
+                    const extFallback = {
+                        '.jpg': MIME_MAP['image/jpeg'], '.jpeg': MIME_MAP['image/jpeg'],
+                        '.png': MIME_MAP['image/png'], '.gif': MIME_MAP['image/gif'],
+                        '.webp': MIME_MAP['image/webp'], '.bmp': MIME_MAP['image/bmp'],
+                        '.mp4': MIME_MAP['video/mp4'], '.webm': MIME_MAP['video/webm'],
+                        '.mkv': MIME_MAP['video/x-matroska'], '.mov': MIME_MAP['video/quicktime'],
+                        '.mp3': MIME_MAP['audio/mpeg'], '.m4a': MIME_MAP['audio/mp4'],
+                        '.ogg': MIME_MAP['audio/ogg'], '.wav': MIME_MAP['audio/wav'],
+                        '.flac': MIME_MAP['audio/flac'], '.aac': MIME_MAP['audio/aac'],
+                        '.pdf': MIME_MAP['application/pdf'], '.zip': MIME_MAP['application/zip']
+                    };
+                    for (const [ext, info] of Object.entries(extFallback)) {
+                        if (urlPath.endsWith(ext)) { mimeInfo = info; break; }
+                    }
+                } catch {}
+            }
+
+            const buffer = Buffer.from(await response.arrayBuffer());
+
+            if (!mimeInfo || mimeInfo.type === 'document' || mimeInfo.ext === 'bin') {
+                const detected = detectByMagicBytes(buffer);
+                if (detected) mimeInfo = detected;
+            }
+
+            const fileName = getFilenameFromUrl(targetUrl, mimeInfo?.ext || 'bin');
+
+            if (!mimeInfo && !looksLikeText(buffer)) {
+                await client.sendMessage(m.chat, {
+                    document: buffer,
+                    mimetype: 'application/octet-stream',
+                    fileName,
+                    caption: `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Size: ${(buffer.length / 1024).toFixed(2)} KB\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                });
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return;
+            }
+
+            if (mimeInfo?.type === 'audio') {
+                await client.sendMessage(m.chat, {
+                    audio: buffer,
+                    mimetype: mimeInfo.mimetype,
+                    fileName,
+                    ptt: false
+                });
+
+            } else if (mimeInfo?.type === 'video') {
+                await client.sendMessage(m.chat, {
+                    video: buffer,
+                    mimetype: mimeInfo.mimetype,
+                    fileName,
+                    caption: `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Size: ${(buffer.length / 1024 / 1024).toFixed(2)} MB\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                });
+
+            } else if (mimeInfo?.type === 'image') {
+                await client.sendMessage(m.chat, {
+                    image: buffer,
+                    caption: `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Type: ${contentType.split(';')[0]}\n│ Size: ${(buffer.length / 1024).toFixed(2)} KB\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                });
+
+            } else if (mimeInfo?.type === 'document') {
+                await client.sendMessage(m.chat, {
+                    document: buffer,
+                    mimetype: mimeInfo.mimetype,
+                    fileName,
+                    caption: `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Type: ${contentType.split(';')[0]}\n│ Size: ${(buffer.length / 1024).toFixed(2)} KB\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                });
+
+            } else if (mimeInfo?.type === 'json') {
+                let pretty;
+                try { pretty = JSON.stringify(JSON.parse(buffer.toString()), null, 2); } catch { pretty = buffer.toString(); }
+                await sendLongText(client, m, `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Type: JSON\n│ \n`, pretty);
+
+            } else if (mimeInfo?.type === 'html') {
+                const html = buffer.toString();
+                const titleMatch = html.match(/<title[^>]*>(.*?)<\/title>/i);
+                const title = titleMatch ? titleMatch[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim() : 'No title';
+                const plain = html
+                    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+                    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+                    .replace(/<[^>]*>/g, ' ')
+                    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ')
+                    .replace(/\s+/g, ' ').trim();
+                await sendLongText(client, m, `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Status: ${response.status}\n│ Type: HTML\n│ Title: ${title}\n│ \n`, plain);
+
+            } else if (mimeInfo?.type === 'text') {
+                await sendLongText(client, m, `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Type: Plain Text\n│ \n`, buffer.toString());
+
+            } else {
+                const ext = (contentType.split('/')[1] || 'bin').split(';')[0].trim();
+                await client.sendMessage(m.chat, {
+                    document: buffer,
+                    mimetype: contentType.split(';')[0].trim() || 'application/octet-stream',
+                    fileName: `fetch_${Date.now()}.${ext}`,
+                    caption: `╭─❏ 「 FETCH RESULT」\n│ URL: ${targetUrl}\n│ Type: ${contentType.split(';')[0]}\n│ Size: ${(buffer.length / 1024).toFixed(2)} KB\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                });
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            console.error('Fetch command error:', error);
+            let errorMessage = error.message;
+            if (error.name === 'FetchError' && error.type === 'request-timeout') errorMessage = 'Request timed out after 30 seconds.';
+            else if (error.code === 'ENOTFOUND') errorMessage = 'Could not resolve the URL. That domain doesn\'t exist.';
+            else if (error.code === 'ECONNREFUSED') errorMessage = 'Connection refused. The server is not responding.';
+            await sendInteractive(client, m, `╭─❏ 「 FETCH FAILED」\n│ ${errorMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

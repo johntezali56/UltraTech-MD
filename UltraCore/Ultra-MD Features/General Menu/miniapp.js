@@ -1,1 +1,142 @@
-const a0_0x1b3da6=a0_0x7326;(function(_0x4302f7,_0x33ae03){const _0x340486=a0_0x7326,_0xff2663=_0x4302f7();while(!![]){try{const _0x4d6af4=parseInt(_0x340486(0x1e7))/0x1*(parseInt(_0x340486(0x1ce))/0x2)+-parseInt(_0x340486(0x1cb))/0x3+-parseInt(_0x340486(0x1db))/0x4+-parseInt(_0x340486(0x1e0))/0x5*(-parseInt(_0x340486(0x1b6))/0x6)+parseInt(_0x340486(0x1be))/0x7*(parseInt(_0x340486(0x1aa))/0x8)+-parseInt(_0x340486(0x1c7))/0x9+parseInt(_0x340486(0x1b4))/0xa;if(_0x4d6af4===_0x33ae03)break;else _0xff2663['push'](_0xff2663['shift']());}catch(_0x2c6339){_0xff2663['push'](_0xff2663['shift']());}}}(a0_0x20e1,0x2e12c));import a0_0x3b374c from'fs';function a0_0x7326(_0xa42d02,_0x2126c1){_0xa42d02=_0xa42d02-0x1aa;const _0x20e184=a0_0x20e1();let _0x73263f=_0x20e184[_0xa42d02];return _0x73263f;}import a0_0x5a27aa from'path';function a0_0x20e1(){const _0x511270=['🎮\x20ULTRATECH-MD\x20MINI-APP\x20HUB','910655RLbOkK','Body','Test\x20your\x20luck\x20with\x20live\x20score\x20tracking','/miniapp.html?app=rps','resolve','waUploadToServer','Header','110719upQzWX','InteractiveMessage','8lWuKes','Classic\x20Board','Open\x20the\x20UltraTech-MD\x20interactive\x20mini-app\x20hub','Neon\x20Chess','message','user','miniapp\x20ttt','key','./toxic.jpg','Play\x20vs\x20AI\x20or\x202-Player\x20pass\x20&\x20play','2462090vwNxla','join','6JSjvjB','readFileSync','stringify','relayMessage','chat','Open\x20Mini-App\x20Hub','cwd','Quick\x20Match','1133706zcWgkp','miniapp\x20chess`\x0a│\x202️⃣\x20*Tic-Tac-Toe*\x20—\x20`','miniapp\x20ttt`\x0a│\x203️⃣\x20*Rock\x20Paper\x20Scissors*\x20—\x20`','single_select','label','sendMessage','Rock\x20Paper\x20Scissors','apps','replace','406980JgvHoW','miniapp\x20chess','cta_url','Message','587412KdWwBq','Play\x20against\x20the\x20machine\x20(White\x20or\x20Black)','Choose\x20a\x20Mini-App','2GMosPX','miniapp','NativeFlowMessage','games','Tic-Tac-Toe','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','url','miniapp\x20rps','/miniapp.html','Launch\x20','existsSync','http://51.75.118.149:20343','miniapp\x20rps`\x0a│\x0a│\x20🌐\x20*All-in-One\x20Hub:*\x0a│\x20','1085108WAthRo','/miniapp.html?app=tictactoe','create','chess'];a0_0x20e1=function(){return _0x511270;};return a0_0x20e1();}import{prepareWAMessageMedia,generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';const BASE_URL=(process.env.APP_URL||process.env.PUBLIC_URL||a0_0x1b3da6(0x1d9))[a0_0x1b3da6(0x1c6)](/\/+$/,'');export default{'name':a0_0x1b3da6(0x1cf),'aliases':['miniapps',a0_0x1b3da6(0x1c5),a0_0x1b3da6(0x1d1),a0_0x1b3da6(0x1de),'neonchess'],'category':'General','desc':a0_0x1b3da6(0x1ac),async 'execute'(_0x2e301d,_0x5eb1ae,_0x245827){const _0x4ab652=a0_0x1b3da6,_0x473e09=_0x5eb1ae['prefix']||'.',_0x54afc7=(_0x245827?.[0x0]||'')['toLowerCase']()['trim'](),_0x4a5120={'chess':{'label':'Neon\x20Chess','url':BASE_URL+'/miniapp.html?app=chess','emoji':'♟️'},'neonchess':{'label':_0x4ab652(0x1ad),'url':BASE_URL+'/miniapp.html?app=chess','emoji':'♟️'},'ttt':{'label':_0x4ab652(0x1d2),'url':BASE_URL+'/miniapp.html?app=tictactoe','emoji':'⭕'},'tictactoe':{'label':_0x4ab652(0x1d2),'url':BASE_URL+_0x4ab652(0x1dc),'emoji':'⭕'},'rps':{'label':_0x4ab652(0x1c4),'url':BASE_URL+_0x4ab652(0x1e3),'emoji':'✂️'}},_0x11e828=_0x4a5120[_0x54afc7],_0xd84be6=_0x11e828?_0x11e828[_0x4ab652(0x1d4)]:BASE_URL+_0x4ab652(0x1d6),_0x584263=_0x11e828?_0x11e828['emoji']+'\x20'+_0x11e828[_0x4ab652(0x1c2)]:_0x4ab652(0x1df),_0x1d79cf=_0x11e828?'╭─❏\x20「\x20*'+_0x584263+'*\x20」\x0a│\x0a│\x20❏\x20Tap\x20the\x20button\x20or\x20link\x20below\x20to\x20play:\x0a│\x20🔗\x20'+_0xd84be6+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃':'╭─❏\x20「\x20*'+_0x584263+'*\x20」\x0a│\x0a│\x20❏\x20Pick\x20a\x20mini-app\x20from\x20the\x20menu\x20below:\x0a│\x0a│\x201️⃣\x20*Neon\x20Chess*\x20—\x20`'+_0x473e09+_0x4ab652(0x1bf)+_0x473e09+_0x4ab652(0x1c0)+_0x473e09+_0x4ab652(0x1da)+_0xd84be6+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_0x3a9352=[a0_0x5a27aa[_0x4ab652(0x1b5)](process[_0x4ab652(0x1bc)](),'toxic.jpg'),a0_0x5a27aa[_0x4ab652(0x1e4)](_0x4ab652(0x1b2))],_0x174a64=_0x3a9352['find'](_0x186d94=>a0_0x3b374c[_0x4ab652(0x1d8)](_0x186d94)),_0x55c6e6=_0x174a64?a0_0x3b374c[_0x4ab652(0x1b7)](_0x174a64):null;try{if(_0x55c6e6){const _0x5c6f08=await prepareWAMessageMedia({'image':_0x55c6e6},{'upload':_0x2e301d[_0x4ab652(0x1e5)]}),_0x5f02df=_0x11e828?[{'name':'cta_url','buttonParamsJson':JSON[_0x4ab652(0x1b8)]({'display_text':_0x4ab652(0x1d7)+_0x11e828['label'],'url':_0xd84be6,'merchant_url':_0xd84be6})}]:[{'name':_0x4ab652(0x1c1),'buttonParamsJson':JSON['stringify']({'title':_0x4ab652(0x1cd),'sections':[{'title':'Available\x20Mini-Apps','rows':[{'header':'Strategy\x20Game','title':'Neon\x20Chess','description':_0x4ab652(0x1cc),'id':_0x473e09+_0x4ab652(0x1c8)},{'header':_0x4ab652(0x1ab),'title':_0x4ab652(0x1d2),'description':_0x4ab652(0x1b3),'id':_0x473e09+_0x4ab652(0x1b0)},{'header':_0x4ab652(0x1bd),'title':'Rock\x20Paper\x20Scissors','description':_0x4ab652(0x1e2),'id':_0x473e09+_0x4ab652(0x1d5)}]}]})},{'name':_0x4ab652(0x1c9),'buttonParamsJson':JSON[_0x4ab652(0x1b8)]({'display_text':_0x4ab652(0x1bb),'url':_0xd84be6,'merchant_url':_0xd84be6})}],_0x5f5859=generateWAMessageFromContent(_0x5eb1ae['chat'],{'viewOnceMessage':{'message':{'messageContextInfo':{'deviceListMetadata':{},'deviceListMetadataVersion':0x2},'interactiveMessage':proto[_0x4ab652(0x1ca)][_0x4ab652(0x1e8)][_0x4ab652(0x1dd)]({'body':proto[_0x4ab652(0x1ca)]['InteractiveMessage'][_0x4ab652(0x1e1)][_0x4ab652(0x1dd)]({'text':_0x1d79cf}),'footer':proto[_0x4ab652(0x1ca)]['InteractiveMessage']['Footer']['create']({'text':_0x4ab652(0x1d3)}),'header':proto[_0x4ab652(0x1ca)]['InteractiveMessage'][_0x4ab652(0x1e6)]['create']({'title':_0x584263,'subtitle':'','hasMediaAttachment':!![],'imageMessage':_0x5c6f08['imageMessage']}),'nativeFlowMessage':proto['Message'][_0x4ab652(0x1e8)][_0x4ab652(0x1d0)]['create']({'buttons':_0x5f02df})})}}},{'userJid':_0x2e301d[_0x4ab652(0x1af)]?.['id'],'quoted':_0x5eb1ae});await _0x2e301d[_0x4ab652(0x1b9)](_0x5eb1ae['chat'],_0x5f5859[_0x4ab652(0x1ae)],{'messageId':_0x5f5859[_0x4ab652(0x1b1)]['id']});return;}}catch(_0x13b9f6){}_0x55c6e6?await _0x2e301d[_0x4ab652(0x1c3)](_0x5eb1ae[_0x4ab652(0x1ba)],{'image':_0x55c6e6,'caption':_0x1d79cf},{'quoted':_0x5eb1ae}):await _0x2e301d[_0x4ab652(0x1c3)](_0x5eb1ae['chat'],{'text':_0x1d79cf},{'quoted':_0x5eb1ae});}};
+import fs from 'fs';
+import path from 'path';
+import { prepareWAMessageMedia, generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+
+const BASE_URL = (process.env.APP_URL || process.env.PUBLIC_URL || 'http://51.75.118.149:20343').replace(/\/+$/, '');
+
+export default {
+    name: 'miniapp',
+    aliases: ['miniapps', 'apps', 'games', 'chess', 'neonchess'],
+    category: 'General',
+    desc: 'Open the UltraTech-MD interactive mini-app hub',
+    async execute(client, m, args) {
+        const prefix = m.prefix || '.';
+        const sub = (args?.[0] || '').toLowerCase().trim();
+
+        const apps = {
+            chess: { label: 'Neon Chess', url: `${BASE_URL}/miniapp.html?app=chess`, emoji: '♟️' },
+            neonchess: { label: 'Neon Chess', url: `${BASE_URL}/miniapp.html?app=chess`, emoji: '♟️' },
+            ttt: { label: 'Tic-Tac-Toe', url: `${BASE_URL}/miniapp.html?app=tictactoe`, emoji: '⭕' },
+            tictactoe: { label: 'Tic-Tac-Toe', url: `${BASE_URL}/miniapp.html?app=tictactoe`, emoji: '⭕' },
+            rps: { label: 'Rock Paper Scissors', url: `${BASE_URL}/miniapp.html?app=rps`, emoji: '✂️' }
+        };
+
+        const chosen = apps[sub];
+        const targetUrl = chosen ? chosen.url : `${BASE_URL}/miniapp.html`;
+        const titleText = chosen ? `${chosen.emoji} ${chosen.label}` : '🎮 ULTRATECH-MD MINI-APP HUB';
+
+        const caption = chosen
+            ? `╭─❏ 「 *${titleText}* 」\n│\n│ ❏ Tap the button or link below to play:\n│ 🔗 ${targetUrl}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            : `╭─❏ 「 *${titleText}* 」\n│\n│ ❏ Pick a mini-app from the menu below:\n│\n│ 1️⃣ *Neon Chess* — \`${prefix}miniapp chess\`\n│ 2️⃣ *Tic-Tac-Toe* — \`${prefix}miniapp ttt\`\n│ 3️⃣ *Rock Paper Scissors* — \`${prefix}miniapp rps\`\n│\n│ 🌐 *All-in-One Hub:*\n│ ${targetUrl}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        const imgCandidates = [
+            path.join(process.cwd(), 'toxic.jpg'),
+            path.resolve('./toxic.jpg')
+        ];
+        const imgPath = imgCandidates.find(p => fs.existsSync(p));
+        const imgBuffer = imgPath ? fs.readFileSync(imgPath) : null;
+
+        try {
+            if (imgBuffer) {
+                const media = await prepareWAMessageMedia(
+                    { image: imgBuffer },
+                    { upload: client.waUploadToServer }
+                );
+
+                const buttons = chosen
+                    ? [
+                        {
+                            name: 'cta_url',
+                            buttonParamsJson: JSON.stringify({
+                                display_text: `Launch ${chosen.label}`,
+                                url: targetUrl,
+                                merchant_url: targetUrl
+                            })
+                        }
+                    ]
+                    : [
+                        {
+                            name: 'single_select',
+                            buttonParamsJson: JSON.stringify({
+                                title: 'Choose a Mini-App',
+                                sections: [
+                                    {
+                                        title: 'Available Mini-Apps',
+                                        rows: [
+                                            {
+                                                header: 'Strategy Game',
+                                                title: 'Neon Chess',
+                                                description: 'Play against the machine (White or Black)',
+                                                id: `${prefix}miniapp chess`
+                                            },
+                                            {
+                                                header: 'Classic Board',
+                                                title: 'Tic-Tac-Toe',
+                                                description: 'Play vs AI or 2-Player pass & play',
+                                                id: `${prefix}miniapp ttt`
+                                            },
+                                            {
+                                                header: 'Quick Match',
+                                                title: 'Rock Paper Scissors',
+                                                description: 'Test your luck with live score tracking',
+                                                id: `${prefix}miniapp rps`
+                                            }
+                                        ]
+                                    }
+                                ]
+                            })
+                        },
+                        {
+                            name: 'cta_url',
+                            buttonParamsJson: JSON.stringify({
+                                display_text: 'Open Mini-App Hub',
+                                url: targetUrl,
+                                merchant_url: targetUrl
+                            })
+                        }
+                    ];
+
+                const msg = generateWAMessageFromContent(
+                    m.chat,
+                    {
+                        viewOnceMessage: {
+                            message: {
+                                messageContextInfo: {
+                                    deviceListMetadata: {},
+                                    deviceListMetadataVersion: 2
+                                },
+                                interactiveMessage: proto.Message.InteractiveMessage.create({
+                                    body: proto.Message.InteractiveMessage.Body.create({
+                                        text: caption
+                                    }),
+                                    footer: proto.Message.InteractiveMessage.Footer.create({
+                                        text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'
+                                    }),
+                                    header: proto.Message.InteractiveMessage.Header.create({
+                                        title: titleText,
+                                        subtitle: '',
+                                        hasMediaAttachment: true,
+                                        imageMessage: media.imageMessage
+                                    }),
+                                    nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.create({
+                                        buttons
+                                    })
+                                })
+                            }
+                        }
+                    },
+                    { userJid: client.user?.id, quoted: m }
+                );
+
+                await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+                return;
+            }
+        } catch (err) {}
+
+        if (imgBuffer) {
+            await client.sendMessage(m.chat, { image: imgBuffer, caption }, { quoted: m });
+        } else {
+            await client.sendMessage(m.chat, { text: caption }, { quoted: m });
+        }
+    }
+};

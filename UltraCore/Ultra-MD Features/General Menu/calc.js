@@ -1,1 +1,36 @@
-const a0_0x31237b=a0_0xdceb;(function(_0x52f952,_0x186a76){const _0x4c9c1b=a0_0xdceb,_0x1da010=_0x52f952();while(!![]){try{const _0x199139=-parseInt(_0x4c9c1b(0x1a4))/0x1*(-parseInt(_0x4c9c1b(0x1ab))/0x2)+parseInt(_0x4c9c1b(0x1aa))/0x3*(parseInt(_0x4c9c1b(0x1b9))/0x4)+-parseInt(_0x4c9c1b(0x1ae))/0x5+parseInt(_0x4c9c1b(0x1af))/0x6*(-parseInt(_0x4c9c1b(0x1b1))/0x7)+parseInt(_0x4c9c1b(0x1a5))/0x8*(-parseInt(_0x4c9c1b(0x1b4))/0x9)+-parseInt(_0x4c9c1b(0x1b7))/0xa*(-parseInt(_0x4c9c1b(0x1ba))/0xb)+parseInt(_0x4c9c1b(0x1ad))/0xc*(parseInt(_0x4c9c1b(0x1bd))/0xd);if(_0x199139===_0x186a76)break;else _0x1da010['push'](_0x1da010['shift']());}catch(_0xffe992){_0x1da010['push'](_0x1da010['shift']());}}}(a0_0x43cc,0x2e7cc));import{sendInteractive}from'../../libraries/sendInteractive.js';const ALLOWED=/^[0-9+\-*/.()%^ ]+$/;function a0_0xdceb(_0x2a77f6,_0x3d6c7e){_0x2a77f6=_0x2a77f6-0x1a4;const _0x43cc93=a0_0x43cc();let _0xdceb88=_0x43cc93[_0x2a77f6];return _0xdceb88;}function a0_0x43cc(){const _0x129902=['97020pMEMXH','451RGdLKs','chat','╭─❏\x20「\x20Cᴀʟᴄᴜʟᴀᴛᴏʀ」\x0a│\x0a│\x20Give\x20me\x20an\x20expression.\x20Usage:\x20.calc\x202+2\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','198497CNFhCa','461oiZLBQ','32FTGhAA','sendMessage','reactKey','test','invalid\x20result','27YRrzvz','280zFPrzK','solve','492FzlPur','1334500XMxRmR','1986fVNcfP','calculate','7882jXmQoy','╭─❏\x20「\x20Cᴀʟᴄᴜʟᴀᴛᴏʀ」\x0a│\x0a│\x20🔢\x20','╭─❏\x20「\x20Cᴀʟᴄᴜʟᴀᴛᴏʀ」\x0a│\x0a│\x20That\x20expression\x20is\x20broken.\x20Fix\x20your\x20math.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','766143OAtamV','\x22use\x20strict\x22;\x20return\x20(','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','63820UbcaTH','trim'];a0_0x43cc=function(){return _0x129902;};return a0_0x43cc();}export default{'name':'calc','aliases':[a0_0x31237b(0x1b0),'math',a0_0x31237b(0x1ac)],'description':'Evaluate\x20a\x20mathematical\x20expression','run':async _0x200f20=>{const _0x3a88fd=a0_0x31237b,{client:_0x314590,m:_0x30f847,text:_0x14684b}=_0x200f20,_0x3f8d8b=(_0x14684b||'')[_0x3a88fd(0x1b8)]();if(!_0x3f8d8b)return await _0x314590[_0x3a88fd(0x1a6)](_0x30f847[_0x3a88fd(0x1bb)],{'react':{'text':'⌛','key':_0x30f847[_0x3a88fd(0x1a7)]}}),sendInteractive(_0x314590,_0x30f847,_0x3a88fd(0x1bc));if(!ALLOWED[_0x3a88fd(0x1a8)](_0x3f8d8b))return sendInteractive(_0x314590,_0x30f847,'╭─❏\x20「\x20Cᴀʟᴄᴜʟᴀᴛᴏʀ」\x0a│\x0a│\x20Only\x20numbers\x20and\x20operators\x20please.\x20No\x20tricks.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{const _0x4d8352=Function(_0x3a88fd(0x1b5)+_0x3f8d8b+')')();if(_0x4d8352===undefined||_0x4d8352===null||!isFinite(_0x4d8352))throw new Error(_0x3a88fd(0x1a9));return sendInteractive(_0x314590,_0x30f847,_0x3a88fd(0x1b2)+_0x3f8d8b+'\x0a│\x20=\x20'+_0x4d8352+_0x3a88fd(0x1b6));}catch(_0x6c8d97){return await _0x314590[_0x3a88fd(0x1a6)](_0x30f847[_0x3a88fd(0x1bb)],{'react':{'text':'❌','key':_0x30f847[_0x3a88fd(0x1a7)]}})['catch'](()=>{}),sendInteractive(_0x314590,_0x30f847,_0x3a88fd(0x1b3));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const ALLOWED = /^[0-9+\-*/.()%^ ]+$/;
+
+export default {
+    name: 'calc',
+    aliases: ['calculate', 'math', 'solve'],
+    description: 'Evaluate a mathematical expression',
+    run: async (context) => {
+        const { client, m, text } = context;
+        const expr = (text || '').trim();
+        if (!expr) {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Cᴀʟᴄᴜʟᴀᴛᴏʀ」
+│
+│ Give me an expression. Usage: .calc 2+2\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        if (!ALLOWED.test(expr)) {
+            return sendInteractive(client, m, `╭─❏ 「 Cᴀʟᴄᴜʟᴀᴛᴏʀ」
+│
+│ Only numbers and operators please. No tricks.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            const result = Function('"use strict"; return (' + expr + ')')();
+            if (result === undefined || result === null || !isFinite(result)) throw new Error('invalid result');
+            return sendInteractive(client, m, `╭─❏ 「 Cᴀʟᴄᴜʟᴀᴛᴏʀ」
+│
+│ 🔢 ${expr}\n│ = ${result}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (e) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Cᴀʟᴄᴜʟᴀᴛᴏʀ」
+│
+│ That expression is broken. Fix your math.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

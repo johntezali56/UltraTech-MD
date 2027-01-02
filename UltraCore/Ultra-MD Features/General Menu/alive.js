@@ -1,1 +1,105 @@
-const a0_0x41fe97=a0_0x1f6f;(function(_0x12a675,_0xeba75){const _0x5a29b1=a0_0x1f6f,_0xc81a8b=_0x12a675();while(!![]){try{const _0x231d98=parseInt(_0x5a29b1(0xb1))/0x1+-parseInt(_0x5a29b1(0x99))/0x2+-parseInt(_0x5a29b1(0xa5))/0x3+parseInt(_0x5a29b1(0x9d))/0x4+parseInt(_0x5a29b1(0xb8))/0x5*(parseInt(_0x5a29b1(0xc4))/0x6)+parseInt(_0x5a29b1(0x9c))/0x7*(-parseInt(_0x5a29b1(0xc6))/0x8)+parseInt(_0x5a29b1(0xa1))/0x9*(parseInt(_0x5a29b1(0xba))/0xa);if(_0x231d98===_0xeba75)break;else _0xc81a8b['push'](_0xc81a8b['shift']());}catch(_0x4e26d2){_0xc81a8b['push'](_0xc81a8b['shift']());}}}(a0_0x39ea,0xe349e));import a0_0x25fabc from'fs';import a0_0x302610 from'path';function a0_0x1f6f(_0x3f9ddd,_0x3ec10e){_0x3f9ddd=_0x3f9ddd-0x97;const _0x39ead7=a0_0x39ea();let _0x1f6f04=_0x39ead7[_0x3f9ddd];return _0x1f6f04;}import{fileURLToPath}from'url';import{dirname}from'path';function a0_0x39ea(){const _0x1272b7=['name','╭─❏\x20「\x20I\x27ᴍ\x20Aʟɪᴠᴇ」\x0a│\x20','test.mp3','participantAlt','remoteJidAlt','168kCfoMN','cwd','13573056wmJXmP','floor','existsSync','\x0a│\x20Try\x20again\x20when\x20I\x20feel\x20like\x20it.\x0a╰───────────────','pushName','signalRepository','sender','3155044iAvoVA','length','sendMessage','7pZvtTE','6618816SXKQyp','endsWith','Good\x20morning','status','189Cujodj','chat','message','lidMapping','945393ZAqdkX','split','audio/mpeg','isalive','catch','string','there','resolvePhoneFromLid','replace','Good\x20night','!\x0a│\x20I\x27m\x20up\x20and\x20running.\x0a│\x20Been\x20alive\x20for\x20','isBuffer','1069292ezTtvV','UltraTech-MD','@lid','join','bot','key','Good\x20afternoon','243515nXkgxX','Ali','205990EKVVsH','getPNForLID','╭─❏\x20「\x20Cʀᴀsʜᴇᴅ」\x0a│\x20Something\x20broke.\x0a│\x20Error:\x20','reactKey','@s.whatsapp.net'];a0_0x39ea=function(){return _0x1272b7;};return a0_0x39ea();}const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import{botname}from'../../configuration/settings.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{getGreeting}from'../../libraries/language.js';const getTimeGreeting=()=>{const _0x331f6b=a0_0x1f6f;try{return getGreeting();}catch{const _0x19aba9=new Date()['getHours']();if(_0x19aba9>=0x5&&_0x19aba9<0xc)return _0x331f6b(0x9f);if(_0x19aba9>=0xc&&_0x19aba9<0x11)return _0x331f6b(0xb7);if(_0x19aba9>=0x11&&_0x19aba9<0x15)return'Good\x20evening';return _0x331f6b(0xae);}};export default{'name':'alive','aliases':[a0_0x41fe97(0xb5),a0_0x41fe97(0xa8),a0_0x41fe97(0xa0)],'description':'Checks\x20if\x20the\x20bot\x20is\x20alive\x20and\x20running','run':async _0x239e38=>{const _0x315e98=a0_0x41fe97,{client:_0x36c23a,m:_0x17d969,prefix:_0x4c1cec,pict:_0x4fe33d}=_0x239e38;_0x36c23a[_0x315e98(0x9b)](_0x17d969['chat'],{'react':{'text':'⌛','key':_0x17d969[_0x315e98(0xbd)]}})['catch'](()=>{});const _0x505603=botname||_0x315e98(0xb2),_0x3f30d6=getTimeGreeting();try{const _0x7e84a9=process['uptime'](),_0xcca2d5=Math['floor'](_0x7e84a9/0x15180),_0x1d3e7e=Math['floor'](_0x7e84a9%0x15180/0xe10),_0x49ea10=Math[_0x315e98(0xc7)](_0x7e84a9%0xe10/0x3c),_0x32f570=Math[_0x315e98(0xc7)](_0x7e84a9%0x3c),_0x414e4f=_0xcca2d5+'d\x20'+_0x1d3e7e+'h\x20'+_0x49ea10+'m\x20'+_0x32f570+'s';let _0x4c835e=_0x17d969[_0x315e98(0x98)];if(_0x4c835e&&String(_0x4c835e)[_0x315e98(0x9e)]('@lid'))try{if(globalThis[_0x315e98(0xac)]){const _0x54b494=globalThis[_0x315e98(0xac)](_0x4c835e);if(_0x54b494&&!String(_0x54b494)[_0x315e98(0x9e)](_0x315e98(0xb3))){const _0x2c01d3=String(_0x54b494)[_0x315e98(0xad)](/\D/g,'');if(_0x2c01d3&&_0x2c01d3[_0x315e98(0x9a)]>=0x7&&_0x2c01d3['length']<=0xf)_0x4c835e=_0x2c01d3+_0x315e98(0xbe);}}if(String(_0x4c835e)[_0x315e98(0x9e)](_0x315e98(0xb3))&&_0x36c23a?.[_0x315e98(0x97)]?.[_0x315e98(0xa4)]?.['getPNForLID']){const _0x2a9351=await _0x36c23a[_0x315e98(0x97)]['lidMapping'][_0x315e98(0xbb)](_0x4c835e)['catch'](()=>null);if(_0x2a9351&&typeof _0x2a9351===_0x315e98(0xaa)&&String(_0x2a9351)['includes'](_0x315e98(0xbe))){const _0x10f8df=_0x2a9351[_0x315e98(0xa6)]('@')[0x0]['replace'](/\D/g,'');if(_0x10f8df&&_0x10f8df['length']>=0x7&&_0x10f8df['length']<=0xf)_0x4c835e=_0x10f8df+'@s.whatsapp.net';}}if(String(_0x4c835e)['endsWith']('@lid')&&_0x17d969['key']){const _0x3d3a0c=_0x17d969['key'][_0x315e98(0xc2)]||_0x17d969[_0x315e98(0xb6)][_0x315e98(0xc3)];if(_0x3d3a0c&&String(_0x3d3a0c)[_0x315e98(0x9e)]('@s.whatsapp.net'))_0x4c835e=_0x3d3a0c;}}catch{}const _0x3a9b40=String(_0x4c835e)['endsWith']('@lid'),_0x52045d=_0x17d969[_0x315e98(0xca)]||_0x17d969[_0x315e98(0xbf)]||_0x315e98(0xab),_0x526a3e=_0x3a9b40?null:String(_0x4c835e)['split']('@')[0x0]['split'](':')[0x0][_0x315e98(0xad)](/\D/g,'')||null,_0xd1af9c=_0x3a9b40?_0x52045d:'@'+_0x526a3e,_0x2762dc=_0x315e98(0xc0)+_0x3f30d6+',\x20'+_0xd1af9c+_0x315e98(0xaf)+_0x414e4f+'.\x0a│\x20Type\x20*'+_0x4c1cec+'menu*\x20if\x20you\x20need\x0a│\x20help,\x20which\x20you\x20probably\x20do.\x0a╰───────────────',_0x4d04c9=_0x3a9b40?[]:[_0x4c835e];try{_0x4fe33d&&Buffer[_0x315e98(0xb0)](_0x4fe33d)?await _0x36c23a[_0x315e98(0x9b)](_0x17d969[_0x315e98(0xa2)],{'image':_0x4fe33d,'caption':_0x2762dc,'mentions':_0x4d04c9}):await _0x36c23a[_0x315e98(0x9b)](_0x17d969[_0x315e98(0xa2)],{'text':_0x2762dc,'mentions':_0x4d04c9});}catch{await _0x36c23a[_0x315e98(0x9b)](_0x17d969[_0x315e98(0xa2)],{'text':_0x2762dc,'mentions':_0x4d04c9})[_0x315e98(0xa9)](()=>{});}_0x36c23a['sendMessage'](_0x17d969['chat'],{'react':{'text':'🤖','key':_0x17d969[_0x315e98(0xbd)]}})[_0x315e98(0xa9)](()=>{});const _0x34e4e2=[a0_0x302610['join'](__dirname,'..',_0x315e98(0xb9),_0x315e98(0xc1)),a0_0x302610[_0x315e98(0xb4)](process[_0x315e98(0xc5)](),'Ali',_0x315e98(0xc1)),a0_0x302610[_0x315e98(0xb4)](__dirname,_0x315e98(0xb9),'test.mp3')];for(const _0x494087 of _0x34e4e2){try{if(a0_0x25fabc[_0x315e98(0xc8)](_0x494087)){await _0x36c23a[_0x315e98(0x9b)](_0x17d969[_0x315e98(0xa2)],{'audio':{'url':_0x494087},'ptt':!![],'mimetype':_0x315e98(0xa7),'fileName':'ultratech-alive.mp3'});break;}}catch(_0x583160){}}}catch(_0x5d478a){await _0x36c23a[_0x315e98(0x9b)](_0x17d969['chat'],{'react':{'text':'❌','key':_0x17d969[_0x315e98(0xbd)]}})[_0x315e98(0xa9)](()=>{}),await sendInteractive(_0x36c23a,_0x17d969,_0x315e98(0xbc)+_0x5d478a[_0x315e98(0xa3)]+_0x315e98(0xc9));}}};
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { botname } from '../../configuration/settings.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { getGreeting } from '../../libraries/language.js';
+
+const getTimeGreeting = () => {
+    try { return getGreeting(); } catch {
+        const hour = new Date().getHours();
+        if (hour >= 5 && hour < 12) return 'Good morning';
+        if (hour >= 12 && hour < 17) return 'Good afternoon';
+        if (hour >= 17 && hour < 21) return 'Good evening';
+        return 'Good night';
+    }
+};
+
+export default {
+  name: 'alive',
+  aliases: ['bot', 'isalive', 'status'],
+  description: 'Checks if the bot is alive and running',
+  run: async (context) => {
+    const { client, m, prefix, pict } = context;
+    client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    const bName = botname || 'UltraTech-MD';
+    const greeting = getTimeGreeting();
+
+    try {
+      const uptime = process.uptime();
+      const days = Math.floor(uptime / 86400);
+      const hours = Math.floor((uptime % 86400) / 3600);
+      const mins = Math.floor((uptime % 3600) / 60);
+      const secs = Math.floor(uptime % 60);
+      const uptimeStr = `${days}d ${hours}h ${mins}m ${secs}s`;
+
+      let displayJid = m.sender;
+      if (displayJid && String(displayJid).endsWith('@lid')) {
+        try {
+          if (globalThis.resolvePhoneFromLid) {
+            const p = globalThis.resolvePhoneFromLid(displayJid);
+            if (p && !String(p).endsWith('@lid')) {
+              const n = String(p).replace(/\D/g, '');
+              if (n && n.length >= 7 && n.length <= 15) displayJid = n + '@s.whatsapp.net';
+            }
+          }
+          if (String(displayJid).endsWith('@lid') && client?.signalRepository?.lidMapping?.getPNForLID) {
+            const pn = await client.signalRepository.lidMapping.getPNForLID(displayJid).catch(() => null);
+            if (pn && typeof pn === 'string' && String(pn).includes('@s.whatsapp.net')) {
+              const n = pn.split('@')[0].replace(/\D/g, '');
+              if (n && n.length >= 7 && n.length <= 15) displayJid = n + '@s.whatsapp.net';
+            }
+          }
+          if (String(displayJid).endsWith('@lid') && m.key) {
+            const alt = m.key.participantAlt || m.key.remoteJidAlt;
+            if (alt && String(alt).endsWith('@s.whatsapp.net')) displayJid = alt;
+          }
+        } catch {}
+      }
+      const stillLid = String(displayJid).endsWith('@lid');
+      const name = m.pushName || m.name || 'there';
+      const tag = stillLid ? null : (String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, '') || null);
+      const who = stillLid ? name : ('@' + tag);
+      const caption = `╭─❏ 「 I'ᴍ Aʟɪᴠᴇ」\n│ ${greeting}, ${who}!\n│ I'm up and running.\n│ Been alive for ${uptimeStr}.\n│ Type *${prefix}menu* if you need\n│ help, which you probably do.\n╰───────────────`;
+      const mentionList = stillLid ? [] : [displayJid];
+
+      try {
+        if (pict && Buffer.isBuffer(pict)) {
+          await client.sendMessage(m.chat, { image: pict, caption: caption, mentions: mentionList });
+        } else {
+          await client.sendMessage(m.chat, { text: caption, mentions: mentionList });
+        }
+      } catch {
+        await client.sendMessage(m.chat, { text: caption, mentions: mentionList }).catch(() => {});
+      }
+      client.sendMessage(m.chat, { react: { text: '🤖', key: m.reactKey } }).catch(() => {});
+      const possibleAudioPaths = [
+        path.join(__dirname, '..', 'Ali', 'test.mp3'),
+        path.join(process.cwd(), 'Ali', 'test.mp3'),
+        path.join(__dirname, 'Ali', 'test.mp3'),
+      ];
+
+      for (const audioPath of possibleAudioPaths) {
+        try {
+          if (fs.existsSync(audioPath)) {
+            await client.sendMessage(m.chat, {
+              audio: { url: audioPath },
+              ptt: true,
+              mimetype: 'audio/mpeg',
+              fileName: 'ultratech-alive.mp3'
+            });
+            break;
+          }
+        } catch (err) {}
+      }
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await sendInteractive(client, m, `╭─❏ 「 Cʀᴀsʜᴇᴅ」\n│ Something broke.\n│ Error: ${error.message}\n│ Try again when I feel like it.\n╰───────────────`);
+    }
+  }
+};

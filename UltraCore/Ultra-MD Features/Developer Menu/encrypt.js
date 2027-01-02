@@ -1,1 +1,31 @@
-(function(_0x3caf7a,_0x3e4919){const _0x51b1c8=a0_0x2a07,_0xdf4257=_0x3caf7a();while(!![]){try{const _0x19ea5d=-parseInt(_0x51b1c8(0xf2))/0x1+parseInt(_0x51b1c8(0xf1))/0x2+parseInt(_0x51b1c8(0xf4))/0x3+parseInt(_0x51b1c8(0xfa))/0x4+parseInt(_0x51b1c8(0xf3))/0x5*(-parseInt(_0x51b1c8(0xef))/0x6)+parseInt(_0x51b1c8(0xee))/0x7+parseInt(_0x51b1c8(0xf6))/0x8*(-parseInt(_0x51b1c8(0xf7))/0x9);if(_0x19ea5d===_0x3e4919)break;else _0xdf4257['push'](_0xdf4257['shift']());}catch(_0x419d28){_0xdf4257['push'](_0xdf4257['shift']());}}}(a0_0x12ed,0xa89c1));function a0_0x2a07(_0x35d7e2,_0x3a91d7){_0x35d7e2=_0x35d7e2-0xeb;const _0x12ed5c=a0_0x12ed();let _0x2a07de=_0x12ed5c[_0x35d7e2];return _0x2a07de;}function a0_0x12ed(){const _0x3ead6d=['1974MhWEQR','quoted','1885404UZlNKc','1115425ZvZhjO','3035viUevc','331734zYcpWd','getObfuscatedCode','8DniByQ','10955889HhREEu','text','Successfully\x20encrypted\x20the\x20code','4921100XPGYvt','╭─❏\x20「\x20ENCRYPTED」\x0a│\x20','obfuscate','╭─❏\x20「\x20ENCRYPT」\x0a│\x20Tag\x20a\x20valid\x20JavaScript\x20code\x20to\x20encrypt.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','6576633wtjkJa'];a0_0x12ed=function(){return _0x3ead6d;};return a0_0x12ed();}import a0_0x415ca4 from'javascript-obfuscator';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x242abc=>{const _0x1b3312=a0_0x2a07,{client:_0x300e07,m:_0x5a75f9}=_0x242abc;await _0x300e07[_0x1b3312(0xed)](_0x5a75f9['chat'],{'react':{'text':'⌛','key':_0x5a75f9['reactKey']}});if(_0x5a75f9['quoted']&&_0x5a75f9['quoted']['text']){const _0x25b1b5=_0x5a75f9[_0x1b3312(0xf0)][_0x1b3312(0xf8)],_0x2cf3c3=a0_0x415ca4[_0x1b3312(0xeb)](_0x25b1b5,{'compact':!![],'controlFlowFlattening':!![],'controlFlowFlatteningThreshold':0x1,'numbersToExpressions':!![],'simplify':!![],'stringArrayShuffle':!![],'splitStrings':!![],'stringArrayThreshold':0x1});console['log'](_0x1b3312(0xf9)),sendInteractive(_0x300e07,_0x5a75f9,_0x1b3312(0xfb)+_0x2cf3c3[_0x1b3312(0xf5)]()+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}else sendInteractive(_0x300e07,_0x5a75f9,_0x1b3312(0xec));};
+import Obf from 'javascript-obfuscator';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+export default async (context) => {
+    const { client, m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+
+    
+    if (m.quoted && m.quoted.text) {
+        const forq = m.quoted.text;
+
+       
+        const obfuscationResult = Obf.obfuscate(forq, {
+            compact: true,
+            controlFlowFlattening: true,
+            controlFlowFlatteningThreshold: 1,
+            numbersToExpressions: true,
+            simplify: true,
+            stringArrayShuffle: true,
+            splitStrings: true,
+            stringArrayThreshold: 1
+        });
+
+        console.log("Successfully encrypted the code");
+        sendInteractive(client, m, `╭─❏ 「 ENCRYPTED」
+│ ${obfuscationResult.getObfuscatedCode()}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    } else {
+        sendInteractive(client, m, `╭─❏ 「 ENCRYPT」
+│ Tag a valid JavaScript code to encrypt.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

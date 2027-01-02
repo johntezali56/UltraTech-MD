@@ -1,1 +1,108 @@
-const a0_0x3efcba=a0_0x24ef;(function(_0x2ff927,_0x268dde){const _0x460a67=a0_0x24ef,_0x3739b5=_0x2ff927();while(!![]){try{const _0x3e7dfd=-parseInt(_0x460a67(0x86))/0x1*(parseInt(_0x460a67(0x98))/0x2)+parseInt(_0x460a67(0x83))/0x3*(-parseInt(_0x460a67(0xa9))/0x4)+-parseInt(_0x460a67(0x9b))/0x5+-parseInt(_0x460a67(0x82))/0x6+-parseInt(_0x460a67(0x97))/0x7+-parseInt(_0x460a67(0x89))/0x8*(parseInt(_0x460a67(0xa8))/0x9)+-parseInt(_0x460a67(0x8e))/0xa*(-parseInt(_0x460a67(0xb0))/0xb);if(_0x3e7dfd===_0x268dde)break;else _0x3739b5['push'](_0x3739b5['shift']());}catch(_0x2b639d){_0x3739b5['push'](_0x3739b5['shift']());}}}(a0_0x2906,0xefdc2));import{config}from'../../configuration/settings.js';import a0_0x447903 from'../../utilities/botUtil/groupAdminAccess.js';function a0_0x24ef(_0x4969f0,_0x2ffd32){_0x4969f0=_0x4969f0-0x81;const _0x29061e=a0_0x2906();let _0x24efdd=_0x29061e[_0x4969f0];return _0x24efdd;}import{resolveTargetJid}from'../../libraries/lidResolver.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveTarget as a0_0x16b662,pickActionableJid,primeGroupUsernames}from'../../libraries/usernameResolver.js';function a0_0x2906(){const _0x33223e=['\x20members\x20with\x20+','Purging\x20','\x20」\x0a','Removes\x20a\x20user\x20from\x20a\x20group','18234865asGnlJ','chat','label','\x20in\x20batches\x20of\x2050...','has','11753364PHOJfW','3GvsHTK','\x20\x20•\x20\x20Failed:\x20',',\x20but\x20all\x20are\x20protected\x20(devs,\x20sudos,\x20you,\x20bot).','2991EvpsKe','\x20\x20•\x20\x20Skipped:\x20','phone','1936IrBpfF','isArray','Removed\x20nobody.','user','\x20got\x20yeeted\x20out.\x0a│\x20Good\x20riddance,\x20trash.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','50dYWNdB','\x20matched','ownerNumber','groupParticipantsUpdate','REMOVE','replace','sender','join','╭─❏\x20「\x20REMOVE\x20」\x0a│\x20Couldn\x27t\x20kick\x20that\x20user.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','8821946JlDRNX','906QvLhjc','jid','╭─❏\x20「\x20REMOVE\x20」\x0a│\x20Couldn\x27t\x20find\x20that\x20person\x20in\x20this\x20group.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','7832875snfSHp','╭─❏\x20「\x20REMOVE\x20」\x0a│\x20Mention\x20or\x20quote\x20a\x20user.\x20','quoted','remove','sendMessage','reactKey','\x20in\x20this\x20group.','yeet','split','participant','catch','mentionedJid','participants','31635bYInSJ','1259236BvfvqW','length','╭─❏\x20「\x20'];a0_0x2906=function(){return _0x33223e;};return a0_0x2906();}import{matchByCountryCode,parseCountryCodeArg,participantIdSet}from'../../libraries/countryCode.js';import{getSkipNums,bulkRemove}from'../../libraries/groupKick.js';const DEV_NUMBER=config[a0_0x3efcba(0x90)],BOX=(_0x360e8b,_0x28c392)=>{const _0x269bdb=a0_0x3efcba,_0x41e91c=(Array[_0x269bdb(0x8a)](_0x28c392)?_0x28c392:[_0x28c392])['map'](_0x2bb097=>'│\x20'+_0x2bb097)[_0x269bdb(0x95)]('\x0a');return _0x269bdb(0xab)+_0x360e8b+_0x269bdb(0xae)+_0x41e91c+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';};export default{'name':a0_0x3efcba(0x9e),'aliases':['kick',a0_0x3efcba(0xa2),'boot','removemember','rm'],'description':a0_0x3efcba(0xaf),'run':async _0x4b3ddf=>{await a0_0x447903(_0x4b3ddf,async()=>{const _0x2b0670=a0_0x24ef,{client:_0x1cfd0f,m:_0x52ecfc,args:_0x1403d5,prefix:_0x5745cc}=_0x4b3ddf;await _0x1cfd0f['sendMessage'](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'⌛','key':_0x52ecfc[_0x2b0670(0xa0)]}});const _0x37e59d=await _0x1cfd0f['groupMetadata'](_0x52ecfc['chat']),_0x500396=_0x37e59d[_0x2b0670(0xa7)],_0x3b3360=parseCountryCodeArg(_0x1403d5||[]);if(_0x3b3360){const _0x1d375e=matchByCountryCode(_0x500396,_0x3b3360,resolveTargetJid);if(!_0x1d375e[_0x2b0670(0xaa)])return await _0x1cfd0f[_0x2b0670(0x9f)](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'❌','key':_0x52ecfc['reactKey']}})[_0x2b0670(0xa5)](()=>{}),sendInteractive(_0x1cfd0f,_0x52ecfc,BOX(_0x2b0670(0x92),['No\x20members\x20with\x20country\x20code\x20+'+_0x3b3360+_0x2b0670(0xa1)]));const _0x3dc203=await getSkipNums(_0x1cfd0f,_0x52ecfc['sender']),_0x1f83d2=[];let _0xa5110c=0x0;for(const _0x45e37e of _0x1d375e){const _0x40e35b=_0x500396['find'](_0x211860=>(_0x211860['id']||_0x211860['jid']||_0x211860[_0x2b0670(0xa4)]||'')===_0x45e37e[_0x2b0670(0x99)]);let _0x39f0d8=_0x3dc203['has'](_0x45e37e[_0x2b0670(0x88)]);if(!_0x39f0d8&&_0x40e35b)for(const _0x4d694e of participantIdSet(_0x40e35b)){if(_0x3dc203[_0x2b0670(0x81)](_0x4d694e)){_0x39f0d8=!![];break;}}if(_0x39f0d8){_0xa5110c++;continue;}_0x1f83d2['push'](_0x45e37e[_0x2b0670(0x99)]);}if(!_0x1f83d2[_0x2b0670(0xaa)])return await _0x1cfd0f[_0x2b0670(0x9f)](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'❌','key':_0x52ecfc[_0x2b0670(0xa0)]}})[_0x2b0670(0xa5)](()=>{}),sendInteractive(_0x1cfd0f,_0x52ecfc,BOX(_0x2b0670(0x92),[_0x1d375e[_0x2b0670(0xaa)]+'\x20matched\x20+'+_0x3b3360+_0x2b0670(0x85),_0x2b0670(0x8b)]));_0x1f83d2[_0x2b0670(0xaa)]>0x32&&await _0x1cfd0f['sendMessage'](_0x52ecfc[_0x2b0670(0xb1)],{'text':BOX(_0x2b0670(0x92),[_0x2b0670(0xad)+_0x1f83d2[_0x2b0670(0xaa)]+_0x2b0670(0xac)+_0x3b3360+_0x2b0670(0xb3)])});const {removed:_0x1e8b93,failed:_0x183dbb}=await bulkRemove(_0x1cfd0f,_0x52ecfc[_0x2b0670(0xb1)],_0x1f83d2);return await _0x1cfd0f['sendMessage'](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'✅','key':_0x52ecfc[_0x2b0670(0xa0)]}})[_0x2b0670(0xa5)](()=>{}),_0x1cfd0f['sendMessage'](_0x52ecfc[_0x2b0670(0xb1)],{'text':BOX('REMOVE',['Country\x20code\x20+'+_0x3b3360+':\x20'+_0x1d375e[_0x2b0670(0xaa)]+_0x2b0670(0x8f),'Removed:\x20'+_0x1e8b93+_0x2b0670(0x84)+_0x183dbb+_0x2b0670(0x87)+_0xa5110c+'\x20(devs,\x20sudos,\x20you,\x20bot)'])});}primeGroupUsernames(_0x1cfd0f,_0x37e59d,{'chat':_0x52ecfc['chat']})[_0x2b0670(0xa5)](()=>{});const _0x34f7c6=await a0_0x16b662(_0x1cfd0f,{..._0x4b3ddf,'participants':_0x500396},{'participants':_0x500396,'chat':_0x52ecfc[_0x2b0670(0xb1)]});let _0x300a6a=_0x34f7c6?.[_0x2b0670(0x99)]||null;if(!_0x300a6a&&_0x52ecfc[_0x2b0670(0xa6)]&&_0x52ecfc[_0x2b0670(0xa6)][_0x2b0670(0xaa)]>0x0)_0x300a6a=_0x52ecfc['mentionedJid'][0x0];if(!_0x300a6a&&_0x52ecfc[_0x2b0670(0x9d)]?.[_0x2b0670(0x94)])_0x300a6a=_0x52ecfc[_0x2b0670(0x9d)][_0x2b0670(0x94)];if(!_0x300a6a)return await _0x1cfd0f[_0x2b0670(0x9f)](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'❌','key':_0x52ecfc['reactKey']}})[_0x2b0670(0xa5)](()=>{}),sendInteractive(_0x1cfd0f,_0x52ecfc,_0x2b0670(0x9c)+_0x5745cc+'kick\x20@user\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x39db31=_0x500396,_0x32b9cd=_0x34f7c6?.[_0x2b0670(0x99)]||resolveTargetJid(_0x300a6a,_0x39db31)||pickActionableJid(_0x300a6a,_0x39db31),_0x13c501=_0x1cfd0f['user']['id'][_0x2b0670(0xa3)](':')[0x0]['split']('@')[0x0][_0x2b0670(0x93)](/\D/g,'')+'@s.whatsapp.net';if(!_0x32b9cd)return await _0x1cfd0f[_0x2b0670(0x9f)](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'❌','key':_0x52ecfc[_0x2b0670(0xa0)]}})['catch'](()=>{}),sendInteractive(_0x1cfd0f,_0x52ecfc,_0x2b0670(0x9a));const _0x16796d=_0x32b9cd['split']('@')[0x0][_0x2b0670(0x93)](/\D/g,''),_0x7b2399=_0x13c501[_0x2b0670(0xa3)]('@')[0x0][_0x2b0670(0x93)](/\D/g,''),_0x1ca459=(_0x1cfd0f[_0x2b0670(0x8c)]?.['lid']||'')[_0x2b0670(0xa3)](':')[0x0][_0x2b0670(0xa3)]('@')[0x0][_0x2b0670(0x93)](/\D/g,'');if(_0x16796d===DEV_NUMBER||_0x16796d===_0x7b2399||_0x1ca459&&_0x16796d===_0x1ca459)return await _0x1cfd0f['sendMessage'](_0x52ecfc[_0x2b0670(0xb1)],{'react':{'text':'❌','key':_0x52ecfc[_0x2b0670(0xa0)]}})[_0x2b0670(0xa5)](()=>{}),sendInteractive(_0x1cfd0f,_0x52ecfc,'╭─❏\x20「\x20REMOVE\x20」\x0a│\x20That\x20command\x20cannot\x20be\x20used\x20on\x20the\x20dev\x20or\x20the\x20bot.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');try{await _0x1cfd0f[_0x2b0670(0x91)](_0x52ecfc[_0x2b0670(0xb1)],[_0x32b9cd],_0x2b0670(0x9e)),await _0x1cfd0f[_0x2b0670(0x9f)](_0x52ecfc['chat'],{'react':{'text':'✅','key':_0x52ecfc['reactKey']}}),await _0x1cfd0f['sendMessage'](_0x52ecfc['chat'],{'text':'╭─❏\x20「\x20KICKED」\x0a│\x20'+(_0x34f7c6?.[_0x2b0670(0xb2)]||'@'+_0x32b9cd[_0x2b0670(0xa3)]('@')[0x0])+_0x2b0670(0x8d),'mentions':[_0x32b9cd]});}catch(_0x1e9035){await _0x1cfd0f[_0x2b0670(0x9f)](_0x52ecfc['chat'],{'react':{'text':'❌','key':_0x52ecfc[_0x2b0670(0xa0)]}})['catch'](()=>{}),await sendInteractive(_0x1cfd0f,_0x52ecfc,_0x2b0670(0x96));}});}};
+import { config } from '../../configuration/settings.js';
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveTarget as resolveUserTarget, pickActionableJid, primeGroupUsernames } from '../../libraries/usernameResolver.js';
+import { matchByCountryCode, parseCountryCodeArg, participantIdSet } from '../../libraries/countryCode.js';
+import { getSkipNums, bulkRemove } from '../../libraries/groupKick.js';
+
+const DEV_NUMBER = config.ownerNumber;
+
+const BOX = (title, lines) => {
+  const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+  return `╭─❏ 「 ${title} 」\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+export default {
+  name: 'remove',
+  aliases: ['kick', 'yeet', 'boot', 'removemember', 'rm'],
+  description: 'Removes a user from a group',
+  run: async (context) => {
+    await groupAdminGuard(context, async () => {
+      const { client, m, args, prefix } = context;
+      await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+      const groupMeta = await client.groupMetadata(m.chat);
+      const groupParticipants = groupMeta.participants;
+
+      const codeArg = parseCountryCodeArg(args || []);
+      if (codeArg) {
+        const matched = matchByCountryCode(groupParticipants, codeArg, resolveTargetJid);
+        if (!matched.length) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, BOX('REMOVE', [`No members with country code +${codeArg} in this group.`]));
+        }
+        const skip = await getSkipNums(client, m.sender);
+        const targets = [];
+        let skipped = 0;
+        for (const item of matched) {
+          const p = groupParticipants.find(q => (q.id || q.jid || q.participant || '') === item.jid);
+          let prot = skip.has(item.phone);
+          if (!prot && p) {
+            for (const n of participantIdSet(p)) {
+              if (skip.has(n)) { prot = true; break; }
+            }
+          }
+          if (prot) { skipped++; continue; }
+          targets.push(item.jid);
+        }
+        if (!targets.length) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+          return sendInteractive(client, m, BOX('REMOVE', [`${matched.length} matched +${codeArg}, but all are protected (devs, sudos, you, bot).`, `Removed nobody.`]));
+        }
+        if (targets.length > 50) {
+          await client.sendMessage(m.chat, { text: BOX('REMOVE', [`Purging ${targets.length} members with +${codeArg} in batches of 50...`]) });
+        }
+        const { removed, failed } = await bulkRemove(client, m.chat, targets);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+        return client.sendMessage(m.chat, { text: BOX('REMOVE', [`Country code +${codeArg}: ${matched.length} matched`, `Removed: ${removed}  •  Failed: ${failed}  •  Skipped: ${skipped} (devs, sudos, you, bot)`]) });
+      }
+
+      primeGroupUsernames(client, groupMeta, { chat: m.chat }).catch(() => {});
+
+      const picked = await resolveUserTarget(client, { ...context, participants: groupParticipants }, { participants: groupParticipants, chat: m.chat });
+      let rawJid = picked?.jid || null;
+      if (!rawJid && m.mentionedJid && m.mentionedJid.length > 0) rawJid = m.mentionedJid[0];
+      if (!rawJid && m.quoted?.sender) rawJid = m.quoted.sender;
+
+      if (!rawJid) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 REMOVE 」
+│ Mention or quote a user. ${prefix}kick @user\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+      const participants = groupParticipants;
+      const targetJid = picked?.jid || resolveTargetJid(rawJid, participants) || pickActionableJid(rawJid, participants);
+      const botJid = (client.user.id.split(':')[0].split('@')[0].replace(/\D/g, '')) + '@s.whatsapp.net';
+
+      if (!targetJid) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 REMOVE 」
+│ Couldn't find that person in this group.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+      const _targetNum = targetJid.split('@')[0].replace(/\D/g, '');
+      const _botNum = botJid.split('@')[0].replace(/\D/g, '');
+      const _botLid = (client.user?.lid || '').split(':')[0].split('@')[0].replace(/\D/g, '');
+      if (_targetNum === DEV_NUMBER || _targetNum === _botNum || (_botLid && _targetNum === _botLid)) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 REMOVE 」
+│ That command cannot be used on the dev or the bot.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+
+      try {
+        await client.groupParticipantsUpdate(m.chat, [targetJid], 'remove');
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await client.sendMessage(m.chat, {
+          text: `╭─❏ 「 KICKED」
+│ ${picked?.label || '@' + targetJid.split('@')[0]} got yeeted out.\n│ Good riddance, trash.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+          mentions: [targetJid]
+        });
+      } catch (error) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        await sendInteractive(client, m, `╭─❏ 「 REMOVE 」
+│ Couldn't kick that user.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+      }
+    });
+  }
+};

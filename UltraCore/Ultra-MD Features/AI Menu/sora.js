@@ -1,1 +1,43 @@
-const a0_0x2d1acf=a0_0x3e0c;(function(_0x194005,_0x51a56b){const _0x5b36d1=a0_0x3e0c,_0x85404=_0x194005();while(!![]){try{const _0x198e3a=-parseInt(_0x5b36d1(0x18c))/0x1+-parseInt(_0x5b36d1(0x17f))/0x2+parseInt(_0x5b36d1(0x171))/0x3*(-parseInt(_0x5b36d1(0x17e))/0x4)+-parseInt(_0x5b36d1(0x17d))/0x5+-parseInt(_0x5b36d1(0x173))/0x6+parseInt(_0x5b36d1(0x17a))/0x7*(parseInt(_0x5b36d1(0x184))/0x8)+-parseInt(_0x5b36d1(0x185))/0x9*(-parseInt(_0x5b36d1(0x188))/0xa);if(_0x198e3a===_0x51a56b)break;else _0x85404['push'](_0x85404['shift']());}catch(_0x3203a){_0x85404['push'](_0x85404['shift']());}}}(a0_0x56e9,0xf0072));import a0_0x4e7c48 from'node-fetch';function a0_0x56e9(){const _0x3e8621=['╭─❏\x20「\x20Fᴀɪʟᴇᴅ」\x0a│\x20Could\x20not\x20generate\x20scene.\x0a│\x20Try\x20a\x20different\x20prompt.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','from','818251pxSgVA','sora\x20a\x20dragon\x20flying\x20over\x20Tokyo\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','https://image.pollinations.ai/prompt/','7596480oQHLju','64240cpcfNc','3281632QIgUbq','(sora|soraai|genvideo|aifilm)\x5cs*','random','genvideo','?width=1280&height=720&model=flux&nologo=true&seed=','24zKbXLf','9HLQYyi','╭─❏\x20「\x20Sᴏʀᴀ\x20AI」\x0a│\x20Describe\x20a\x20scene\x20to\x20generate.\x0a│\x20Example:\x20','sora','78184760LyGBnj','cinematic\x20film\x20scene,\x20ultra\x20detailed,\x208k,\x20','reactKey','chat','798793ijklpS','339LfcMUc','body','8473896EKdoeD','Generate\x20an\x20AI\x20cinematic\x20image\x20scene\x20from\x20a\x20text\x20prompt','sendMessage','floor',',\x20dramatic\x20lighting,\x20movie\x20quality,\x20epic\x20composition'];a0_0x56e9=function(){return _0x3e8621;};return a0_0x56e9();}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3e0c(_0x515fad,_0x4276fd){_0x515fad=_0x515fad-0x171;const _0x56e97f=a0_0x56e9();let _0x3e0c69=_0x56e97f[_0x515fad];return _0x3e0c69;}export default{'name':a0_0x2d1acf(0x187),'aliases':['soraai',a0_0x2d1acf(0x182),'aifilm'],'description':a0_0x2d1acf(0x174),'run':async _0x1856f8=>{const _0x39ae59=a0_0x2d1acf,{client:_0x58684c,m:_0x52c426,prefix:_0x22ba0b}=_0x1856f8;await _0x58684c['sendMessage'](_0x52c426[_0x39ae59(0x18b)],{'react':{'text':'⌛','key':_0x52c426['reactKey']}});const _0x33e9fa=_0x52c426[_0x39ae59(0x172)]['replace'](new RegExp('^'+_0x22ba0b+_0x39ae59(0x180),'i'),'')['trim']();if(!_0x33e9fa)return sendInteractive(_0x58684c,_0x52c426,_0x39ae59(0x186)+_0x22ba0b+_0x39ae59(0x17b));try{await _0x58684c[_0x39ae59(0x175)](_0x52c426[_0x39ae59(0x18b)],{'react':{'text':'⌛','key':_0x52c426[_0x39ae59(0x18a)]}});const _0x5099de=_0x39ae59(0x189)+_0x33e9fa+_0x39ae59(0x177),_0x1cec9e=Math[_0x39ae59(0x176)](Math[_0x39ae59(0x181)]()*0xf423f),_0x4c914a=_0x39ae59(0x17c)+encodeURIComponent(_0x5099de)+_0x39ae59(0x183)+_0x1cec9e,_0x681010=await a0_0x4e7c48(_0x4c914a,{'timeout':0xea60});if(!_0x681010['ok'])throw new Error('Scene\x20generation\x20failed');const _0x224917=Buffer[_0x39ae59(0x179)](await _0x681010['arrayBuffer']());await _0x58684c[_0x39ae59(0x175)](_0x52c426['chat'],{'react':{'text':'✅','key':_0x52c426[_0x39ae59(0x18a)]}}),await _0x58684c[_0x39ae59(0x175)](_0x52c426[_0x39ae59(0x18b)],{'image':_0x224917,'caption':'╭─❏\x20「\x20Sᴏʀᴀ\x20AI\x20Sᴄᴇɴᴇ」\x0a│\x20Prompt:\x20'+_0x33e9fa+'\x0a│\x20Resolution:\x201280×720\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x58eb05){await _0x58684c[_0x39ae59(0x175)](_0x52c426[_0x39ae59(0x18b)],{'react':{'text':'❌','key':_0x52c426['reactKey']}}),await sendInteractive(_0x58684c,_0x52c426,_0x39ae59(0x178));}}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'sora',
+    aliases: ['soraai', 'genvideo', 'aifilm'],
+    description: 'Generate an AI cinematic image scene from a text prompt',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const prompt = m.body.replace(new RegExp(`^${prefix}(sora|soraai|genvideo|aifilm)\\s*`, 'i'), '').trim();
+
+        if (!prompt) {
+            return sendInteractive(client, m, `╭─❏ 「 Sᴏʀᴀ AI」
+│ Describe a scene to generate.\n│ Example: ${prefix}sora a dragon flying over Tokyo\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const cinemaPrompt = `cinematic film scene, ultra detailed, 8k, ${prompt}, dramatic lighting, movie quality, epic composition`;
+            const seed = Math.floor(Math.random() * 999999);
+            const imageUrl = `https://image.pollinations.ai/prompt/${encodeURIComponent(cinemaPrompt)}?width=1280&height=720&model=flux&nologo=true&seed=${seed}`;
+
+            const imgRes = await fetch(imageUrl, { timeout: 60000 });
+            if (!imgRes.ok) throw new Error('Scene generation failed');
+            const buffer = Buffer.from(await imgRes.arrayBuffer());
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: buffer,
+                caption: `╭─❏ 「 Sᴏʀᴀ AI Sᴄᴇɴᴇ」
+│ Prompt: ${prompt}\n│ Resolution: 1280×720\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Fᴀɪʟᴇᴅ」
+│ Could not generate scene.\n│ Try a different prompt.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

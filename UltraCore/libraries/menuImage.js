@@ -1,1 +1,69 @@
-const a0_0x3b926a=a0_0x2847;(function(_0x5a449e,_0x55eeb7){const _0x1bf0cd=a0_0x2847,_0x610f43=_0x5a449e();while(!![]){try{const _0x1d58e4=-parseInt(_0x1bf0cd(0x1b7))/0x1+-parseInt(_0x1bf0cd(0x1df))/0x2*(parseInt(_0x1bf0cd(0x1d0))/0x3)+parseInt(_0x1bf0cd(0x1d4))/0x4+parseInt(_0x1bf0cd(0x1c5))/0x5*(parseInt(_0x1bf0cd(0x1c6))/0x6)+parseInt(_0x1bf0cd(0x1b1))/0x7*(parseInt(_0x1bf0cd(0x1b6))/0x8)+parseInt(_0x1bf0cd(0x1c9))/0x9*(parseInt(_0x1bf0cd(0x1b8))/0xa)+-parseInt(_0x1bf0cd(0x1e1))/0xb*(parseInt(_0x1bf0cd(0x1e4))/0xc);if(_0x1d58e4===_0x55eeb7)break;else _0x610f43['push'](_0x610f43['shift']());}catch(_0x2e6e14){_0x610f43['push'](_0x610f43['shift']());}}}(a0_0x50e4,0xbb036));import a0_0x241b6d from'node:fs';function a0_0x2847(_0x5aa1d7,_0x13e91c){_0x5aa1d7=_0x5aa1d7-0x1b1;const _0x50e4ce=a0_0x50e4();let _0x284730=_0x50e4ce[_0x5aa1d7];return _0x284730;}const cache=new Map();function a0_0x50e4(){const _0x1b31ed=['🔐\x20Privacy','51QyckKN','Media','downloads','.mp4','2704264XqWoWT','set','🖼️\x20Editor','playgames','sendMessage','🛠️\x20Tools','Cognitive','message','intelligence','🧠\x20AI','chat','1524jyIzoS','setBody','1199eGJACM','[MENU]\x20Image\x20unavailable:\x20','[MENU]\x20Clip\x20send\x20failed:\x20','299868CuzwMz','Settings','🛡️\x20Admin','Automation','21whRpxE','warn','configuration','[MENU]\x20Image\x20send\x20failed:\x20','>\x20ULTRATECH-MD','3956528OeIRkc','698740PTyUmj','4027550HiQFSF','👥\x20Community','has','category','[MENU]\x20Buttons\x20unavailable:\x20','length','Community','utilities','Vault','get','../menu-images/','menu','.jpg','130230vOgDdI','192sewXCy','⚙️\x20Settings','privacycommands','27yHKfNr','user','sports','readFileSync','Internet','⬅️\x20Back'];a0_0x50e4=function(){return _0x1b31ed;};return a0_0x50e4();}export function getMenuImage(_0x619dd3){const _0x32ad90=a0_0x2847;if(!cache[_0x32ad90(0x1ba)](_0x619dd3))try{cache[_0x32ad90(0x1d5)](_0x619dd3,a0_0x241b6d[_0x32ad90(0x1cc)](new URL('../menu-images/'+_0x619dd3+_0x32ad90(0x1c4),import.meta.url)));}catch(_0x2c435c){return console[_0x32ad90(0x1b2)](_0x32ad90(0x1e2)+_0x619dd3+'\x20('+_0x2c435c[_0x32ad90(0x1db)]+')'),null;}return cache[_0x32ad90(0x1c1)](_0x619dd3);}export async function sendWithImage(_0x1f1ae6,_0x2ba389,_0x5afb23,_0x45c747){const _0x41fc3b=a0_0x2847,_0x448690=getMenuImage(_0x5afb23);if(_0x448690)try{return await _0x1f1ae6[_0x41fc3b(0x1d8)](_0x2ba389[_0x41fc3b(0x1de)],{'image':_0x448690,'caption':_0x45c747});}catch(_0x5c3d52){console['warn'](_0x41fc3b(0x1b4)+_0x5c3d52[_0x41fc3b(0x1db)]);}return _0x1f1ae6[_0x41fc3b(0x1d8)](_0x2ba389[_0x41fc3b(0x1de)],{'text':_0x45c747});}export async function sendWithClip(_0x6f8dfa,_0x1e4c0f,_0x359ea6,_0x27e96e){const _0x2b592a=a0_0x2847;try{const _0x1d5d5e=a0_0x241b6d[_0x2b592a(0x1cc)](new URL(_0x2b592a(0x1c2)+_0x359ea6+_0x2b592a(0x1d3),import.meta.url));return await _0x6f8dfa[_0x2b592a(0x1d8)](_0x1e4c0f[_0x2b592a(0x1de)],{'video':_0x1d5d5e,'gifPlayback':!![],'caption':_0x27e96e});}catch(_0x3603f7){return console['warn'](_0x2b592a(0x1e3)+_0x359ea6+'\x20('+_0x3603f7['message']+')'),sendWithImage(_0x6f8dfa,_0x1e4c0f,_0x359ea6,_0x27e96e);}}const SUBMENUS=[[a0_0x3b926a(0x1be),a0_0x3b926a(0x1b9),'groups'],['Admin',a0_0x3b926a(0x1e6),'owner'],[a0_0x3b926a(0x1e5),a0_0x3b926a(0x1c7),a0_0x3b926a(0x1b3)],[a0_0x3b926a(0x1da),a0_0x3b926a(0x1dd),a0_0x3b926a(0x1dc)],[a0_0x3b926a(0x1cd),'🌐\x20Downloads',a0_0x3b926a(0x1d2)],['System','🖥️\x20General','general'],['Toolkit',a0_0x3b926a(0x1d9),a0_0x3b926a(0x1bf)],[a0_0x3b926a(0x1c0),a0_0x3b926a(0x1cf),a0_0x3b926a(0x1c8)],[a0_0x3b926a(0x1d1),a0_0x3b926a(0x1d6),'editor'],['Games','🎮\x20Games',a0_0x3b926a(0x1d7)],['Sports','⚽\x20Sports',a0_0x3b926a(0x1cb)],[a0_0x3b926a(0x1e7),'🔄\x20Reactions','reactions']];export async function sendSubMenu(_0x4eee8e,_0xa220e7,_0x4b9202,_0x4b9049,_0x5d2d8f='.'){const _0x2e01b6=a0_0x3b926a;try{const {ButtonV2:_0x475814}=await import('@whiskeysockets/baileys'),_0x1919ca=SUBMENUS['findIndex'](_0x5ad018=>_0x5ad018[0x0]===_0x4b9049),_0x30890a=new _0x475814(_0x4eee8e);_0x30890a[_0x2e01b6(0x1e0)](_0x4b9202)['setFooter'](_0x2e01b6(0x1b5));const _0x433d1c=getMenuImage('category_wide');if(_0x433d1c)_0x30890a['setThumbnail'](_0x433d1c);_0x30890a['addButton'](_0x2e01b6(0x1ce),_0x5d2d8f+_0x2e01b6(0x1c3));for(const _0x1b3502 of[0x1,0x2]){const [,_0xaf31eb,_0x547cc3]=SUBMENUS[(_0x1919ca+_0x1b3502)%SUBMENUS[_0x2e01b6(0x1bd)]];_0x30890a['addButton'](_0xaf31eb,''+_0x5d2d8f+_0x547cc3);}return await _0x30890a['send'](_0xa220e7[_0x2e01b6(0x1de)],{'userJid':_0x4eee8e[_0x2e01b6(0x1ca)]?.['id']||''});}catch(_0x548790){return console['warn'](_0x2e01b6(0x1bc)+_0x548790[_0x2e01b6(0x1db)]),sendWithImage(_0x4eee8e,_0xa220e7,_0x2e01b6(0x1bb),_0x4b9202);}}
+import fs from 'node:fs';
+
+const cache = new Map();
+
+export function getMenuImage(key) {
+    if (!cache.has(key)) {
+        try {
+            cache.set(key, fs.readFileSync(new URL(`../menu-images/${key}.jpg`, import.meta.url)));
+        } catch (error) {
+            console.warn(`[MENU] Image unavailable: ${key} (${error.message})`);
+            return null;
+        }
+    }
+    return cache.get(key);
+}
+
+// Sends the text as an image caption; falls back to plain text if that fails.
+export async function sendWithImage(client, m, key, text) {
+    const image = getMenuImage(key);
+    if (image) {
+        try {
+            return await client.sendMessage(m.chat, { image, caption: text });
+        } catch (error) {
+            console.warn(`[MENU] Image send failed: ${error.message}`);
+        }
+    }
+    return client.sendMessage(m.chat, { text });
+}
+
+// One message: looping clip with the text as its caption; still picture if that fails.
+export async function sendWithClip(client, m, key, text) {
+    try {
+        const video = fs.readFileSync(new URL(`../menu-images/${key}.mp4`, import.meta.url));
+        return await client.sendMessage(m.chat, { video, gifPlayback: true, caption: text });
+    } catch (error) {
+        console.warn(`[MENU] Clip send failed: ${key} (${error.message})`);
+        return sendWithImage(client, m, key, text);
+    }
+}
+
+const SUBMENUS = [
+    ['Community', '👥 Community', 'groups'], ['Admin', '🛡️ Admin', 'owner'],
+    ['Settings', '⚙️ Settings', 'configuration'], ['Cognitive', '🧠 AI', 'intelligence'],
+    ['Internet', '🌐 Downloads', 'downloads'], ['System', '🖥️ General', 'general'],
+    ['Toolkit', '🛠️ Tools', 'utilities'], ['Vault', '🔐 Privacy', 'privacycommands'],
+    ['Media', '🖼️ Editor', 'editor'], ['Games', '🎮 Games', 'playgames'],
+    ['Sports', '⚽ Sports', 'sports'], ['Automation', '🔄 Reactions', 'reactions']
+];
+
+// Category list with a Back button and the next two categories.
+export async function sendSubMenu(client, m, text, category, prefix = '.') {
+    try {
+        const { ButtonV2 } = await import('@whiskeysockets/baileys');
+        const at = SUBMENUS.findIndex(item => item[0] === category);
+        const button = new ButtonV2(client);
+        button.setBody(text).setFooter('> ULTRATECH-MD');
+        const image = getMenuImage('category_wide');
+        if (image) button.setThumbnail(image);
+        button.addButton('⬅️ Back', `${prefix}menu`);
+        for (const step of [1, 2]) {
+            const [, label, command] = SUBMENUS[(at + step) % SUBMENUS.length];
+            button.addButton(label, `${prefix}${command}`);
+        }
+        return await button.send(m.chat, { userJid: client.user?.id || '' });
+    } catch (error) {
+        console.warn(`[MENU] Buttons unavailable: ${error.message}`);
+        return sendWithImage(client, m, 'category', text);
+    }
+}

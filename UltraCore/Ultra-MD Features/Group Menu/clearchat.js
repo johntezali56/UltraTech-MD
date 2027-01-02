@@ -1,1 +1,27 @@
-const a0_0x257940=a0_0x18e2;(function(_0x1cfeac,_0x4f057c){const _0x29ae3d=a0_0x18e2,_0x386491=_0x1cfeac();while(!![]){try{const _0x2b7f6a=-parseInt(_0x29ae3d(0x1c9))/0x1+-parseInt(_0x29ae3d(0x1c1))/0x2*(-parseInt(_0x29ae3d(0x1ce))/0x3)+-parseInt(_0x29ae3d(0x1ca))/0x4*(parseInt(_0x29ae3d(0x1c4))/0x5)+parseInt(_0x29ae3d(0x1c8))/0x6+-parseInt(_0x29ae3d(0x1d1))/0x7*(-parseInt(_0x29ae3d(0x1d2))/0x8)+-parseInt(_0x29ae3d(0x1bf))/0x9+parseInt(_0x29ae3d(0x1cf))/0xa;if(_0x2b7f6a===_0x4f057c)break;else _0x386491['push'](_0x386491['shift']());}catch(_0x362635){_0x386491['push'](_0x386491['shift']());}}}(a0_0x1dde,0xda460));function a0_0x1dde(){const _0xa9ff64=['645828chWNCC','╭─❏\x20「\x20CLEAR\x20FAILED\x20」\x0a│\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','wipe','125184SRqJjS','213850pvfBkx','clear','9404598ZTqtyO','8ObkcUM','catch','key','now','6224553KkIiwF','Clear\x20the\x20current\x20chat\x20from\x20the\x20linked\x20bot\x20account','28DAXSFi','sendMessage','slice','5UwOnqU','floor','chatModify','fromMe','6331170wpHPCf','1257164zxUWRv'];a0_0x1dde=function(){return _0xa9ff64;};return a0_0x1dde();}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x18e2(_0x41708a,_0x197b3c){_0x41708a=_0x41708a-0x1bc;const _0x1dde80=a0_0x1dde();let _0x18e2a3=_0x1dde80[_0x41708a];return _0x18e2a3;}export default{'name':'clearchat','aliases':[a0_0x257940(0x1d0),a0_0x257940(0x1cd)],'description':a0_0x257940(0x1c0),'run':async _0x3668b7=>{const _0x54ff80=a0_0x257940,{client:_0x2fded5,m:_0xb98b4c,itsMe:_0x29328f}=_0x3668b7;if(!(_0x29328f||_0xb98b4c?.[_0x54ff80(0x1bd)]?.['fromMe']||_0xb98b4c?.[_0x54ff80(0x1c7)])){await _0xb98b4c?.['reply']?.('╭─❏\x20「\x20ACCESS\x20DENIED\x20」\x0a│\x20This\x20command\x20can\x20only\x20be\x20used\x20by\x20the\x20linked\x20bot\x20account.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');return;}await _0x2fded5['sendMessage'](_0xb98b4c['chat'],{'react':{'text':'🧹','key':_0xb98b4c['reactKey']}})['catch'](()=>{});try{const _0x4e99ef=_0xb98b4c?.[_0x54ff80(0x1bd)]?[{'key':_0xb98b4c['key'],'messageTimestamp':_0xb98b4c['messageTimestamp']||Math[_0x54ff80(0x1c5)](Date[_0x54ff80(0x1be)]()/0x3e8)}]:undefined;await _0x2fded5[_0x54ff80(0x1c6)]({'clear':!![],'lastMessages':_0x4e99ef},_0xb98b4c['chat']),await sendInteractive(_0x2fded5,_0xb98b4c,'╭─❏\x20「\x20CHAT\x20CLEARED\x20」\x0a│\x20This\x20chat\x20was\x20cleared\x20from\x20the\x20linked\x20bot\x20account.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch(_0x59afd0){await _0x2fded5[_0x54ff80(0x1c2)](_0xb98b4c['chat'],{'react':{'text':'❌','key':_0xb98b4c['reactKey']}})[_0x54ff80(0x1bc)](()=>{}),await sendInteractive(_0x2fded5,_0xb98b4c,_0x54ff80(0x1cb)+String(_0x59afd0?.['message']||_0x59afd0)[_0x54ff80(0x1c3)](0x0,0xb4)+_0x54ff80(0x1cc));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'clearchat',
+    aliases: ['clear', 'wipe'],
+    description: 'Clear the current chat from the linked bot account',
+    run: async (context) => {
+        const { client, m, itsMe } = context;
+        if (!(itsMe || m?.key?.fromMe || m?.fromMe)) {
+            await m?.reply?.(`╭─❏ 「 ACCESS DENIED 」\n│ This command can only be used by the linked bot account.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            return;
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '🧹', key: m.reactKey } }).catch(() => {});
+        try {
+            const lastMessages = m?.key ? [{
+                key: m.key,
+                messageTimestamp: m.messageTimestamp || Math.floor(Date.now() / 1000)
+            }] : undefined;
+            await client.chatModify({ clear: true, lastMessages }, m.chat);
+            await sendInteractive(client, m, `╭─❏ 「 CHAT CLEARED 」\n│ This chat was cleared from the linked bot account.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 CLEAR FAILED 」\n│ ${String(error?.message || error).slice(0, 180)}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

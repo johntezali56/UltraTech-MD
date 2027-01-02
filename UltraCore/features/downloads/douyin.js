@@ -1,1 +1,26 @@
-(function(_0x2c29a8,_0xf96fb5){const _0x1a1967=a0_0x16a1,_0x46636=_0x2c29a8();while(!![]){try{const _0x49b837=parseInt(_0x1a1967(0x195))/0x1*(parseInt(_0x1a1967(0x19b))/0x2)+-parseInt(_0x1a1967(0x1a3))/0x3*(parseInt(_0x1a1967(0x1a7))/0x4)+-parseInt(_0x1a1967(0x19e))/0x5*(-parseInt(_0x1a1967(0x1a5))/0x6)+-parseInt(_0x1a1967(0x1ab))/0x7+-parseInt(_0x1a1967(0x197))/0x8*(-parseInt(_0x1a1967(0x1a8))/0x9)+-parseInt(_0x1a1967(0x19f))/0xa+-parseInt(_0x1a1967(0x194))/0xb*(-parseInt(_0x1a1967(0x19a))/0xc);if(_0x49b837===_0xf96fb5)break;else _0x46636['push'](_0x46636['shift']());}catch(_0x4e296e){_0x46636['push'](_0x46636['shift']());}}}(a0_0x2e6b,0x97653));function a0_0x16a1(_0x4996ee,_0x338db3){_0x4996ee=_0x4996ee-0x193;const _0x2e6b76=a0_0x2e6b();let _0x16a145=_0x2e6b76[_0x4996ee];return _0x16a145;}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x2e6b(){const _0x55ec5e=['1208gzddTK','catch','error','1157196xuEiJG','10mYFrqY','douyin\x20https://v.douyin.com/xxxxx','douyin.com','115490llPWai','9123860BMWitk','chat','sendMessage','Failed:\x20','61068JumeEZ','╭─❏\x20「\x20DOUYIN」\x0a│\x20','126ftySXk','title','24UqMGyw','47106PVMXco','reactKey','message','2647834veDpXs','That\x27s\x20not\x20a\x20Douyin\x20link.','🎬\x20','44fsDXWT','74355zfYoBu','slice'];a0_0x2e6b=function(){return _0x55ec5e;};return a0_0x2e6b();}import{resolveNexrayDownload,mediaBuffer}from'../../libraries/downloaderChain.js';export default async _0x1e4f6a=>{const _0x4091cb=a0_0x16a1,{client:_0x5af3bb,m:_0x3cc457,text:_0x36f42a,prefix:_0x1e2420}=_0x1e4f6a;await _0x5af3bb[_0x4091cb(0x1a1)](_0x3cc457['chat'],{'react':{'text':'⌛','key':_0x3cc457[_0x4091cb(0x1a9)]}})[_0x4091cb(0x198)](()=>{});const _0x3688c4=_0xa831a8=>_0x4091cb(0x1a4)+_0xa831a8+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x36f42a)return await _0x5af3bb['sendMessage'](_0x3cc457[_0x4091cb(0x1a0)],{'react':{'text':'❌','key':_0x3cc457['reactKey']}})[_0x4091cb(0x198)](()=>{}),sendInteractive(_0x5af3bb,_0x3cc457,_0x3688c4('Example:\x20'+_0x1e2420+_0x4091cb(0x19c)));if(!_0x36f42a['includes'](_0x4091cb(0x19d)))return await _0x5af3bb['sendMessage'](_0x3cc457['chat'],{'react':{'text':'❌','key':_0x3cc457['reactKey']}})[_0x4091cb(0x198)](()=>{}),sendInteractive(_0x5af3bb,_0x3cc457,_0x3688c4(_0x4091cb(0x1ac)));try{const _0xe37892=await resolveNexrayDownload('/downloader/douyin',_0x36f42a['trim']()),_0x273f0c=await mediaBuffer(_0xe37892);await _0x5af3bb['sendMessage'](_0x3cc457[_0x4091cb(0x1a0)],{'video':_0x273f0c,'caption':_0x3688c4(_0x4091cb(0x193)+(_0xe37892[_0x4091cb(0x1a6)]||'Douyin\x20Video')[_0x4091cb(0x196)](0x0,0x64)),'mimetype':'video/mp4'}),await _0x5af3bb[_0x4091cb(0x1a1)](_0x3cc457['chat'],{'react':{'text':'✅','key':_0x3cc457['reactKey']}})[_0x4091cb(0x198)](()=>{});}catch(_0x2f365c){console[_0x4091cb(0x199)]('douyin\x20error:',_0x2f365c),await _0x5af3bb[_0x4091cb(0x1a1)](_0x3cc457['chat'],{'react':{'text':'❌','key':_0x3cc457[_0x4091cb(0x1a9)]}})[_0x4091cb(0x198)](()=>{}),sendInteractive(_0x5af3bb,_0x3cc457,_0x3688c4(_0x4091cb(0x1a2)+_0x2f365c[_0x4091cb(0x1aa)]));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveNexrayDownload, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 DOUYIN」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}douyin https://v.douyin.com/xxxxx`));
+  }
+  if (!text.includes('douyin.com')) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt("That's not a Douyin link."));
+  }
+  try {
+    const media = await resolveNexrayDownload('/downloader/douyin', text.trim());
+    const buf = await mediaBuffer(media);
+    await client.sendMessage(m.chat, { video: buf, caption: fmt(`🎬 ${(media.title || 'Douyin Video').slice(0, 100)}`), mimetype: 'video/mp4' });
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('douyin error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

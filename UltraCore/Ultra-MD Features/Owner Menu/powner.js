@@ -1,1 +1,105 @@
-const a0_0x42f768=a0_0x22c4;function a0_0x22c4(_0x5df601,_0x22f392){_0x5df601=_0x5df601-0xd7;const _0x3107f1=a0_0x3107();let _0x22c4f9=_0x3107f1[_0x5df601];return _0x22c4f9;}(function(_0x9c0105,_0x30950b){const _0x20d28f=a0_0x22c4,_0x23ab2f=_0x9c0105();while(!![]){try{const _0x5a5d1c=-parseInt(_0x20d28f(0xde))/0x1+-parseInt(_0x20d28f(0xee))/0x2+parseInt(_0x20d28f(0xe7))/0x3+parseInt(_0x20d28f(0xdc))/0x4*(parseInt(_0x20d28f(0xed))/0x5)+parseInt(_0x20d28f(0xf4))/0x6+parseInt(_0x20d28f(0xd7))/0x7*(parseInt(_0x20d28f(0xf3))/0x8)+-parseInt(_0x20d28f(0xf6))/0x9;if(_0x5a5d1c===_0x30950b)break;else _0x23ab2f['push'](_0x23ab2f['shift']());}catch(_0x42d6eb){_0x23ab2f['push'](_0x23ab2f['shift']());}}}(a0_0x3107,0x5423f));import{config}from'../../configuration/settings.js';function a0_0x3107(){const _0x261540=['Could\x20not\x20resolve\x20the\x20owner\x20JID\x20in\x20this\x20group.','1840712PMjWWf','1805490bILIOY','endsWith','6196662hSUCvR','groupParticipantsUpdate','catch','makeowneradmin','powner','Promotes\x20the\x20owner\x20to\x20admin','This\x20command\x20only\x20works\x20in\x20groups.','@lid','Only\x20the\x20owner\x20can\x20use\x20this\x20command.','sender','split','POWNER','lid','14uCDLpU','promote','string','I\x20need\x20admin\x20privileges\x20to\x20perform\x20this\x20action.','includes','2232716FhfbNU','Owner\x20has\x20been\x20promoted\x20to\x20admin.','179093ahQQoE','replace','@s.whatsapp.net','chat','phoneNumber','」\x0a│\x20','Failed\x20to\x20promote:\x20','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','1629879tMSHrd','groupMetadata','admin','╭─❏\x20「\x20','phone_number','reactKey','5HGsxYk','1300630opCDES','promoteowner','jid','sendMessage'];a0_0x3107=function(){return _0x261540;};return a0_0x3107();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{resolveTargetJid}from'../../libraries/lidResolver.js';const DEVELOPER_NUMBER=config['ownerNumber'],_num=_0x2601c4=>(_0x2601c4||'')[a0_0x42f768(0x100)]('@')[0x0]['split'](':')[0x0][a0_0x42f768(0xdf)](/\D/g,''),extractJid=_0xb9df95=>{const _0x961afd=a0_0x42f768;if(typeof _0xb9df95===_0x961afd(0xd9))return _0xb9df95;if(!_0xb9df95)return'';const _0x3d2455=_0xb9df95['phoneNumber']||_0xb9df95[_0x961afd(0xeb)]||'';if(_0x3d2455)return typeof _0x3d2455===_0x961afd(0xd9)&&_0x3d2455[_0x961afd(0xdb)]('@')?_0x3d2455:_0x3d2455+_0x961afd(0xe0);return _0xb9df95['id']||_0xb9df95[_0x961afd(0xf0)]||'';},getParticipantNumber=_0x5ad5ca=>{const _0x52191e=a0_0x42f768,_0x4c353d=_0x5ad5ca[_0x52191e(0xe2)]||_0x5ad5ca[_0x52191e(0xeb)]||'';if(_0x4c353d){const _0x338544=_num(_0x4c353d);if(_0x338544)return _0x338544;}const _0x556fa7=_0x5ad5ca['id']||_0x5ad5ca[_0x52191e(0xf0)]||'';if(_0x556fa7&&!_0x556fa7['endsWith'](_0x52191e(0xfd))){const _0x5d64d3=_num(_0x556fa7);if(_0x5d64d3)return _0x5d64d3;}const _0xaaa4aa=_0x5ad5ca[_0x52191e(0x102)]||'';if(_0xaaa4aa&&!_0xaaa4aa[_0x52191e(0xf5)](_0x52191e(0xfd))){const _0x54b248=_num(_0xaaa4aa);if(_0x54b248)return _0x54b248;}return'';},findDevInGroup=_0x1ff39a=>_0x1ff39a['find'](_0x156140=>getParticipantNumber(_0x156140)===DEVELOPER_NUMBER),fmt=(_0x4a4705,_0x55c954)=>a0_0x42f768(0xea)+_0x4a4705+a0_0x42f768(0xe3)+_0x55c954+a0_0x42f768(0xe5),retryPromote=async(_0x386184,_0x235375,_0x325268,_0x198916=0x5,_0x31ef28=0x5dc)=>{const _0x20db76=a0_0x42f768;for(let _0x4892c1=0x1;_0x4892c1<=_0x198916;_0x4892c1++){try{return await _0x386184[_0x20db76(0xf7)](_0x235375,[_0x325268],_0x20db76(0xd8)),!![];}catch(_0x3053ef){if(_0x4892c1===_0x198916)throw _0x3053ef;await new Promise(_0x45e024=>setTimeout(_0x45e024,_0x31ef28*Math['pow'](0x2,_0x4892c1-0x1)));}}};export default{'name':a0_0x42f768(0xfa),'aliases':[a0_0x42f768(0xef),a0_0x42f768(0xf9)],'description':a0_0x42f768(0xfb),'run':async _0xec1aa4=>{const _0x58a683=a0_0x42f768,{client:_0x3ec0e2,m:_0x4e24ab,isBotAdmin:_0x161bd5}=_0xec1aa4;await _0x3ec0e2['sendMessage'](_0x4e24ab[_0x58a683(0xe1)],{'react':{'text':'⌛','key':_0x4e24ab[_0x58a683(0xec)]}});if(!_0x4e24ab['isGroup'])return await _0x3ec0e2['sendMessage'](_0x4e24ab['chat'],{'react':{'text':'❌','key':_0x4e24ab['reactKey']}})[_0x58a683(0xf8)](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt('POWNER',_0x58a683(0xfc)));const _0x5727c6=_num(_0x4e24ab[_0x58a683(0xff)]);if(_0x5727c6!==DEVELOPER_NUMBER)return await _0x3ec0e2['sendMessage'](_0x4e24ab[_0x58a683(0xe1)],{'react':{'text':'❌','key':_0x4e24ab[_0x58a683(0xec)]}})['catch'](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt(_0x58a683(0x101),_0x58a683(0xfe)));if(!_0x161bd5)return await _0x3ec0e2[_0x58a683(0xf1)](_0x4e24ab['chat'],{'react':{'text':'❌','key':_0x4e24ab[_0x58a683(0xec)]}})[_0x58a683(0xf8)](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt(_0x58a683(0x101),_0x58a683(0xda)));try{const _0x256595=await _0x3ec0e2[_0x58a683(0xe8)](_0x4e24ab[_0x58a683(0xe1)]),_0x5f50bd=_0x256595['participants']||[],_0x90fdec=findDevInGroup(_0x5f50bd);if(!_0x90fdec)return await _0x3ec0e2['sendMessage'](_0x4e24ab[_0x58a683(0xe1)],{'react':{'text':'❌','key':_0x4e24ab['reactKey']}})[_0x58a683(0xf8)](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt(_0x58a683(0x101),'Owner\x20is\x20not\x20in\x20this\x20group.'));if(_0x90fdec[_0x58a683(0xe9)])return await _0x3ec0e2[_0x58a683(0xf1)](_0x4e24ab['chat'],{'react':{'text':'❌','key':_0x4e24ab[_0x58a683(0xec)]}})['catch'](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt(_0x58a683(0x101),'Owner\x20is\x20already\x20an\x20admin.'));const _0x2d15cf=resolveTargetJid(extractJid(_0x90fdec),_0x5f50bd);if(!_0x2d15cf||_0x2d15cf[_0x58a683(0xf5)](_0x58a683(0xfd)))return await _0x3ec0e2[_0x58a683(0xf1)](_0x4e24ab['chat'],{'react':{'text':'❌','key':_0x4e24ab[_0x58a683(0xec)]}})[_0x58a683(0xf8)](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt(_0x58a683(0x101),_0x58a683(0xf2)));return await retryPromote(_0x3ec0e2,_0x4e24ab['chat'],_0x2d15cf),await _0x3ec0e2[_0x58a683(0xf1)](_0x4e24ab[_0x58a683(0xe1)],{'react':{'text':'✅','key':_0x4e24ab['reactKey']}}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt('PROMOTED',_0x58a683(0xdd)));}catch(_0x27528a){return await _0x3ec0e2[_0x58a683(0xf1)](_0x4e24ab[_0x58a683(0xe1)],{'react':{'text':'❌','key':_0x4e24ab[_0x58a683(0xec)]}})[_0x58a683(0xf8)](()=>{}),sendInteractive(_0x3ec0e2,_0x4e24ab,fmt('ERROR',_0x58a683(0xe4)+_0x27528a[_0x58a683(0xe6)]));}}};
+import { config } from '../../configuration/settings.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { resolveTargetJid } from '../../libraries/lidResolver.js';
+
+const DEVELOPER_NUMBER = config.ownerNumber;
+
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const extractJid = (p) => {
+    if (typeof p === 'string') return p;
+    if (!p) return '';
+    const phone = p.phoneNumber || p.phone_number || '';
+    if (phone) return typeof phone === 'string' && phone.includes('@') ? phone : phone + '@s.whatsapp.net';
+    return p.id || p.jid || '';
+};
+
+const getParticipantNumber = (p) => {
+    const phone = p.phoneNumber || p.phone_number || '';
+    if (phone) {
+        const n = _num(phone);
+        if (n) return n;
+    }
+    const base = p.id || p.jid || '';
+    if (base && !base.endsWith('@lid')) {
+        const n = _num(base);
+        if (n) return n;
+    }
+    const lid = p.lid || '';
+    if (lid && !lid.endsWith('@lid')) {
+        const n = _num(lid);
+        if (n) return n;
+    }
+    return '';
+};
+
+const findDevInGroup = (participants) => participants.find(p => getParticipantNumber(p) === DEVELOPER_NUMBER);
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const retryPromote = async (client, groupId, participant, maxRetries = 5, baseDelay = 1500) => {
+    for (let attempt = 1; attempt <= maxRetries; attempt++) {
+        try {
+            await client.groupParticipantsUpdate(groupId, [participant], "promote");
+            return true;
+        } catch (e) {
+            if (attempt === maxRetries) throw e;
+            await new Promise(resolve => setTimeout(resolve, baseDelay * Math.pow(2, attempt - 1)));
+        }
+    }
+};
+
+export default {
+    name: 'powner',
+    aliases: ['promoteowner', 'makeowneradmin'],
+    description: 'Promotes the owner to admin',
+    run: async (context) => {
+        const { client, m, isBotAdmin } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        if (!m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('POWNER', 'This command only works in groups.'));
+        }
+
+        const senderNum = _num(m.sender);
+        if (senderNum !== DEVELOPER_NUMBER) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('POWNER', 'Only the owner can use this command.'));
+        }
+
+        if (!isBotAdmin) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('POWNER', 'I need admin privileges to perform this action.'));
+        }
+
+        try {
+            const groupMetadata = await client.groupMetadata(m.chat);
+            const participants = groupMetadata.participants || [];
+            const ownerMember = findDevInGroup(participants);
+
+            if (!ownerMember) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('POWNER', 'Owner is not in this group.'));
+            }
+
+            if (ownerMember.admin) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('POWNER', 'Owner is already an admin.'));
+            }
+
+            const targetJid = resolveTargetJid(extractJid(ownerMember), participants);
+            if (!targetJid || targetJid.endsWith('@lid')) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('POWNER', 'Could not resolve the owner JID in this group.'));
+            }
+
+            await retryPromote(client, m.chat, targetJid);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, fmt('PROMOTED', 'Owner has been promoted to admin.'));
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt('ERROR', 'Failed to promote: ' + error.message));
+        }
+    }
+};

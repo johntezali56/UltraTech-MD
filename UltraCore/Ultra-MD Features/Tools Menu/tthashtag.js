@@ -1,1 +1,49 @@
-function a0_0x371c(_0x588c09,_0x5617b6){_0x588c09=_0x588c09-0xab;const _0x5f00ea=a0_0x5f00();let _0x371cf0=_0x5f00ea[_0x588c09];return _0x371cf0;}function a0_0x5f00(){const _0x2e9bd7=['722128MPlktL','hashtags','No\x20hashtags\x20found','status','Hashtag:\x20','https://api.nexray.eu.cc/tools/tiktokhashtags?hashtags=','name','trim','2qPOpqT','join','\x0a│\x20','filter','28296CcaKUA','result','370BkcDvj','90442mvyALH','」\x0a│\x20','reactKey','sendMessage','tthashtag','21jOJsBs','961350HobVpK','309186vZXcnZ','5ICOBco','top','suggestions','length','error','push','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','string','TIKTOK\x20HASHTAGS','3768948MjnZqB','369rdcwtM','Give\x20me\x20a\x20keyword\x20or\x20hashtag.\x0a│\x20Example:\x20.tthashtag\x20cat','isArray','slice','most_popular','Related','timeout','catch','862664FafFXN','Suggestions','╭─❏\x20「\x20','Find\x20trending\x20TikTok\x20hashtags\x20for\x20a\x20keyword','hashtag'];a0_0x5f00=function(){return _0x2e9bd7;};return a0_0x5f00();}const a0_0x4189ed=a0_0x371c;(function(_0x256979,_0x4570c5){const _0x342659=a0_0x371c,_0x186052=_0x256979();while(!![]){try{const _0x1176e7=parseInt(_0x342659(0xc0))/0x1+-parseInt(_0x342659(0xcd))/0x2*(-parseInt(_0x342659(0xac))/0x3)+-parseInt(_0x342659(0xc5))/0x4*(-parseInt(_0x342659(0xad))/0x5)+-parseInt(_0x342659(0xab))/0x6*(parseInt(_0x342659(0xd9))/0x7)+parseInt(_0x342659(0xd1))/0x8*(-parseInt(_0x342659(0xb8))/0x9)+-parseInt(_0x342659(0xd3))/0xa*(parseInt(_0x342659(0xd4))/0xb)+parseInt(_0x342659(0xb7))/0xc;if(_0x1176e7===_0x4570c5)break;else _0x186052['push'](_0x186052['shift']());}catch(_0x12fe95){_0x186052['push'](_0x186052['shift']());}}}(a0_0x5f00,0x817ff));import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x4eb3ae,_0x5d5499)=>a0_0x4189ed(0xc2)+_0x4eb3ae+a0_0x4189ed(0xd5)+_0x5d5499+a0_0x4189ed(0xb3);export default{'name':a0_0x4189ed(0xd8),'aliases':['tiktokhashtag','hashtag'],'description':a0_0x4189ed(0xc3),'run':async _0x2e1e84=>{const _0x33b6fd=a0_0x4189ed,{client:_0x141098,m:_0x3612c0,text:_0x533e76}=_0x2e1e84;await _0x141098[_0x33b6fd(0xd7)](_0x3612c0[_0x33b6fd(0xb4)],{'react':{'text':'⌛','key':_0x3612c0[_0x33b6fd(0xd6)]}})[_0x33b6fd(0xbf)](()=>{});if(!_0x533e76)return await _0x141098[_0x33b6fd(0xd7)](_0x3612c0[_0x33b6fd(0xb4)],{'react':{'text':'❌','key':_0x3612c0[_0x33b6fd(0xd6)]}})[_0x33b6fd(0xbf)](()=>{}),sendInteractive(_0x141098,_0x3612c0,box('TIKTOK\x20HASHTAGS',_0x33b6fd(0xb9)));try{const _0xa711c2=_0x533e76['trim']()['startsWith']('#')?_0x533e76[_0x33b6fd(0xcc)]():'#'+_0x533e76[_0x33b6fd(0xcc)](),_0x542de3=await fetch(_0x33b6fd(0xca)+encodeURIComponent(_0xa711c2),{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36'},'signal':AbortSignal[_0x33b6fd(0xbe)](0x7530)}),_0x1d5485=await _0x542de3['json']();if(!_0x1d5485?.[_0x33b6fd(0xc8)]||!_0x1d5485?.[_0x33b6fd(0xd2)])throw new Error(_0x1d5485?.['error']||_0x33b6fd(0xc7));const _0x2c84d9=_0x1d5485['result'],_0x5a6a9f=[],_0x554ea7=(_0x4f9672,_0x374262)=>{const _0x9cc6b7=_0x33b6fd;Array[_0x9cc6b7(0xba)](_0x374262)&&_0x374262['length']&&(_0x5a6a9f[_0x9cc6b7(0xb2)]('*'+_0x4f9672+':*'),_0x5a6a9f[_0x9cc6b7(0xb2)](_0x374262['map'](_0x27bc55=>typeof _0x27bc55===_0x9cc6b7(0xb5)?_0x27bc55:_0x27bc55[_0x9cc6b7(0xc4)]||_0x27bc55[_0x9cc6b7(0xcb)]||'')[_0x9cc6b7(0xd0)](Boolean)['join']('\x20')));};_0x554ea7('Most\x20Popular',_0x2c84d9[_0x33b6fd(0xbc)]),_0x554ea7('Top',_0x2c84d9[_0x33b6fd(0xae)]),_0x554ea7(_0x33b6fd(0xbd),_0x2c84d9['related']),_0x554ea7(_0x33b6fd(0xc1),_0x2c84d9[_0x33b6fd(0xaf)]||_0x2c84d9[_0x33b6fd(0xc6)]);if(!_0x5a6a9f[_0x33b6fd(0xb0)])_0x5a6a9f[_0x33b6fd(0xb2)](JSON['stringify'](_0x2c84d9)[_0x33b6fd(0xbb)](0x0,0x1f4));return await _0x141098['sendMessage'](_0x3612c0[_0x33b6fd(0xb4)],{'react':{'text':'✅','key':_0x3612c0[_0x33b6fd(0xd6)]}})[_0x33b6fd(0xbf)](()=>{}),sendInteractive(_0x141098,_0x3612c0,box(_0x33b6fd(0xb6),_0x33b6fd(0xc9)+_0xa711c2+_0x33b6fd(0xcf)+_0x5a6a9f[_0x33b6fd(0xce)](_0x33b6fd(0xcf))));}catch(_0x2cf39d){return console[_0x33b6fd(0xb1)]('tthashtag\x20error:',_0x2cf39d),await _0x141098['sendMessage'](_0x3612c0['chat'],{'react':{'text':'❌','key':_0x3612c0[_0x33b6fd(0xd6)]}})[_0x33b6fd(0xbf)](()=>{}),sendInteractive(_0x141098,_0x3612c0,box('TIKTOK\x20HASHTAGS','Failed:\x20'+(_0x2cf39d['message']||_0x2cf39d)));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'tthashtag',
+  aliases: ['tiktokhashtag', 'hashtag'],
+  description: 'Find trending TikTok hashtags for a keyword',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('TIKTOK HASHTAGS', 'Give me a keyword or hashtag.\n│ Example: .tthashtag cat'));
+    }
+
+    try {
+      const hashtag = text.trim().startsWith('#') ? text.trim() : `#${text.trim()}`;
+      const res = await fetch(`https://api.nexray.eu.cc/tools/tiktokhashtags?hashtags=${encodeURIComponent(hashtag)}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(30000)
+      });
+      const data = await res.json();
+      if (!data?.status || !data?.result) throw new Error(data?.error || 'No hashtags found');
+
+      const r = data.result;
+      const lines = [];
+      const push = (label, list) => {
+        if (Array.isArray(list) && list.length) {
+          lines.push(`*${label}:*`);
+          lines.push(list.map(h => typeof h === 'string' ? h : (h.hashtag || h.name || '')).filter(Boolean).join(' '));
+        }
+      };
+      push('Most Popular', r.most_popular);
+      push('Top', r.top);
+      push('Related', r.related);
+      push('Suggestions', r.suggestions || r.hashtags);
+      if (!lines.length) lines.push(JSON.stringify(r).slice(0, 500));
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('TIKTOK HASHTAGS', `Hashtag: ${hashtag}\n│ ${lines.join('\n│ ')}`));
+    } catch (e) {
+      console.error('tthashtag error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('TIKTOK HASHTAGS', `Failed: ${e.message || e}`));
+    }
+  }
+};

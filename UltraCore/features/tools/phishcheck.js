@@ -1,1 +1,32 @@
-function a0_0x4e85(_0x5274bb,_0x2b4e0a){_0x5274bb=_0x5274bb-0x148;const _0x337b2f=a0_0x337b();let _0x4e8587=_0x337b2f[_0x5274bb];return _0x4e8587;}(function(_0x520a80,_0x191355){const _0x5ab7e8=a0_0x4e85,_0x3763f4=_0x520a80();while(!![]){try{const _0xabfcac=parseInt(_0x5ab7e8(0x162))/0x1*(parseInt(_0x5ab7e8(0x148))/0x2)+parseInt(_0x5ab7e8(0x14b))/0x3*(-parseInt(_0x5ab7e8(0x156))/0x4)+-parseInt(_0x5ab7e8(0x14e))/0x5+parseInt(_0x5ab7e8(0x14c))/0x6+parseInt(_0x5ab7e8(0x163))/0x7+parseInt(_0x5ab7e8(0x15a))/0x8*(-parseInt(_0x5ab7e8(0x14f))/0x9)+parseInt(_0x5ab7e8(0x155))/0xa;if(_0xabfcac===_0x191355)break;else _0x3763f4['push'](_0x3763f4['shift']());}catch(_0xe8896a){_0x3763f4['push'](_0x3763f4['shift']());}}}(a0_0x337b,0xc3744));function a0_0x337b(){const _0x431382=['scanned_url','/tools/webphishing','phishcheck\x20https://example.com','2713800YzBIZF','join','│\x20Installs\x20bad\x20software:\x20','scan\x20failed','│\x20Harmful\x20sites:\x20','chat','catch','installs_malicious_software','62273JGPDQZ','4256392oxupyX','│\x20Malware:\x20','status_description','│\x20Phishing:\x20','2XcUUXs','Example:\x20','reactKey','205935msPzHe','7985784DgZmnF','error','427260YGRpaU','36QNVuId','contains_malware','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','│\x20Suspicious\x20downloads:\x20','trim','sendMessage','3102840DBXDjZ','4PLUfyU'];a0_0x337b=function(){return _0x431382;};return a0_0x337b();}import{sendInteractive}from'../../libraries/sendInteractive.js';import{nexrayGet}from'../../libraries/downloaderChain.js';export default async _0x41fe88=>{const _0x344cfa=a0_0x4e85,{client:_0x397dd2,m:_0x1667d6,text:_0x495792,prefix:_0x4c8740}=_0x41fe88;await _0x397dd2['sendMessage'](_0x1667d6[_0x344cfa(0x15f)],{'react':{'text':'⌛','key':_0x1667d6[_0x344cfa(0x14a)]}})[_0x344cfa(0x160)](()=>{});const _0x48cfb2=_0x3494c5=>'╭─❏\x20「\x20PHISH\x20CHECK」\x0a│\x20'+_0x3494c5+_0x344cfa(0x151);if(!_0x495792)return await _0x397dd2['sendMessage'](_0x1667d6[_0x344cfa(0x15f)],{'react':{'text':'❌','key':_0x1667d6[_0x344cfa(0x14a)]}})['catch'](()=>{}),sendInteractive(_0x397dd2,_0x1667d6,_0x48cfb2(_0x344cfa(0x149)+_0x4c8740+_0x344cfa(0x159)));try{const _0x5db807=await nexrayGet(_0x344cfa(0x158),{'url':_0x495792[_0x344cfa(0x153)]()},0xea60);if(!_0x5db807)throw new Error(_0x344cfa(0x15d));const _0x3f3a08=_0x45bad0=>_0x45bad0?'⚠️\x20Yes':'✅\x20No',_0x3eb291=['🔗\x20URL:\x20'+(_0x5db807[_0x344cfa(0x157)]||_0x495792['trim']()),'│\x20Status:\x20'+(_0x5db807[_0x344cfa(0x165)]||'-'),_0x344cfa(0x166)+_0x3f3a08(_0x5db807['is_phishing']),_0x344cfa(0x164)+_0x3f3a08(_0x5db807[_0x344cfa(0x150)]),_0x344cfa(0x15e)+_0x3f3a08(_0x5db807['sends_to_harmful_sites']),_0x344cfa(0x15c)+_0x3f3a08(_0x5db807[_0x344cfa(0x161)]),_0x344cfa(0x152)+_0x3f3a08(_0x5db807['uncommon_downloads'])][_0x344cfa(0x15b)]('\x0a');await sendInteractive(_0x397dd2,_0x1667d6,_0x48cfb2(_0x3eb291)),await _0x397dd2['sendMessage'](_0x1667d6[_0x344cfa(0x15f)],{'react':{'text':'✅','key':_0x1667d6[_0x344cfa(0x14a)]}})[_0x344cfa(0x160)](()=>{});}catch(_0x257870){console[_0x344cfa(0x14d)]('phishcheck\x20error:',_0x257870),await _0x397dd2[_0x344cfa(0x154)](_0x1667d6[_0x344cfa(0x15f)],{'react':{'text':'❌','key':_0x1667d6[_0x344cfa(0x14a)]}})['catch'](()=>{}),sendInteractive(_0x397dd2,_0x1667d6,_0x48cfb2('Failed:\x20'+_0x257870['message']));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { nexrayGet } from '../../libraries/downloaderChain.js';
+
+export default async (context) => {
+  const { client, m, text, prefix } = context;
+  await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+  const fmt = (msg) => `╭─❏ 「 PHISH CHECK」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+  if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt(`Example: ${prefix}phishcheck https://example.com`));
+  }
+  try {
+    const d = await nexrayGet('/tools/webphishing', { url: text.trim() }, 60000);
+    if (!d) throw new Error('scan failed');
+    const flag = (v) => (v ? '⚠️ Yes' : '✅ No');
+    const lines = [
+      `🔗 URL: ${d.scanned_url || text.trim()}`,
+      `│ Status: ${d.status_description || '-'}`,
+      `│ Phishing: ${flag(d.is_phishing)}`,
+      `│ Malware: ${flag(d.contains_malware)}`,
+      `│ Harmful sites: ${flag(d.sends_to_harmful_sites)}`,
+      `│ Installs bad software: ${flag(d.installs_malicious_software)}`,
+      `│ Suspicious downloads: ${flag(d.uncommon_downloads)}`
+    ].join('\n');
+    await sendInteractive(client, m, fmt(lines));
+    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+  } catch (e) {
+    console.error('phishcheck error:', e);
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+  }
+};

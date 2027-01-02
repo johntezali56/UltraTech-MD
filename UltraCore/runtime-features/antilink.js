@@ -1,1 +1,177 @@
-function a0_0x6d1b(_0x4772c7,_0x2e4bc0){_0x4772c7=_0x4772c7-0x99;const _0x321336=a0_0x3213();let _0x6d1bc7=_0x321336[_0x4772c7];return _0x6d1bc7;}const a0_0x22bb43=a0_0x6d1b;(function(_0x425a1a,_0x315132){const _0x1e7d62=a0_0x6d1b,_0x1b922b=_0x425a1a();while(!![]){try{const _0x43432d=parseInt(_0x1e7d62(0xd9))/0x1+parseInt(_0x1e7d62(0xac))/0x2*(parseInt(_0x1e7d62(0xd8))/0x3)+-parseInt(_0x1e7d62(0xa8))/0x4*(-parseInt(_0x1e7d62(0xda))/0x5)+-parseInt(_0x1e7d62(0xd6))/0x6*(parseInt(_0x1e7d62(0xcd))/0x7)+-parseInt(_0x1e7d62(0x9a))/0x8+parseInt(_0x1e7d62(0xca))/0x9+-parseInt(_0x1e7d62(0xa0))/0xa*(parseInt(_0x1e7d62(0x9f))/0xb);if(_0x43432d===_0x315132)break;else _0x1b922b['push'](_0x1b922b['shift']());}catch(_0x292bb5){_0x1b922b['push'](_0x1b922b['shift']());}}}(a0_0x3213,0x3db51));import{config}from'../configuration/settings.js';import{getGroupSettings,addWarn,resetWarn,getWarnLimit,getTrustedLinks}from'../database/config.js';function a0_0x3213(){const _0x3a011f=['phone_number','key','3580299khoIHM','push','admin','356587BTPKLz','🚫\x20@','phoneNumber','split','off','superadmin','includes','stickerMessage','documentMessage','24oQxBOS','forwardingScore','3DfaHJT','479263mSuxcK','3195NSmqFO','chat','lid','2866960SPYnJs','[ANTILINK]\x20Error:','error','caption','jid','9469757CUDTWo','10rsPxbE','sender','╭─❏\x20「\x20ANTILINK\x20」\x0a│\x20','fromMe','participant','extendedTextMessage','groupParticipantsUpdate','videoMessage','2652uEUVKT','message','imageMessage','https://chat.whatsapp.com/','750086NzFaYA','\x20KICKED!\x0a│\x20Reason:\x20links\x20are\x20not\x20allowed\x20here\x0a│\x20Warns:\x20','hostname','add','conversation','groupMetadata','\x0a│\x20That\x27s\x20it.\x20Get\x20out.\x20😈\x0a│\x20Warn\x20count\x20wiped\x20clean.','length','text','kick','sendMessage','remove','\x20KICKED!\x0a│\x20Reason:\x20links\x20are\x20not\x20allowed\x20here.\x0a│\x20Kick\x20mode\x20—\x20zero\x20tolerance.\x20😈','some','remoteJid','participants','endsWith',',\x20warned!\x0a│\x20Reason:\x20links\x20are\x20not\x20allowed\x20here\x0a│\x20Message\x20deleted.\x0a│\x20Warns:\x20','matchedText','🔗\x20Link\x20detected','https://','startsWith','contextInfo','\x0a│\x20','replace','ownerNumber','audioMessage','toLowerCase'];a0_0x3213=function(){return _0x3a011f;};return a0_0x3213();}import{resolveTargetJid}from'../libraries/lidResolver.js';const DEV_NUMBER=config[a0_0x22bb43(0xc5)],_num=_0x5e11b6=>(_0x5e11b6||'')[a0_0x22bb43(0xd0)]('@')[0x0][a0_0x22bb43(0xd0)](':')[0x0]['replace'](/\D/g,''),_idSet=_0x28849b=>{const _0x2ec4f9=a0_0x22bb43,_0x57f8c4=new Set();for(const _0x1b8026 of[_0x28849b[_0x2ec4f9(0xcf)],_0x28849b[_0x2ec4f9(0xc8)],_0x28849b['pn'],_0x28849b['id'],_0x28849b[_0x2ec4f9(0x9e)],_0x28849b[_0x2ec4f9(0x99)]]){const _0x3e090e=_num(_0x1b8026||'');if(_0x3e090e)_0x57f8c4[_0x2ec4f9(0xaf)](_0x3e090e);}return _0x57f8c4;},isDevJid=_0x1c8e0c=>_num(_0x1c8e0c)===DEV_NUMBER,fmt=_0x4df683=>a0_0x22bb43(0xa2)+_0x4df683+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';function extractDomains(_0x3000c9){const _0x504536=a0_0x22bb43,_0x236ccd=[],_0x3ba05d=/(https?:\/\/[^\s]+|www\.[^\s]+|[a-z0-9.-]+\.[a-z]{2,6}(\/[^\s]*)?)/gi,_0x47deb3=_0x3000c9['match'](_0x3ba05d)||[];for(const _0x3d587b of _0x47deb3){try{const _0x1c8809=_0x3d587b[_0x504536(0xc1)]('http')?new URL(_0x3d587b):new URL(_0x504536(0xc0)+_0x3d587b);_0x236ccd[_0x504536(0xcb)](_0x1c8809['hostname']['replace'](/^www\./,'')[_0x504536(0xc7)]());}catch{_0x236ccd[_0x504536(0xcb)](_0x3d587b[_0x504536(0xc7)]()[_0x504536(0xc4)](/^www\./,'')[_0x504536(0xd0)]('/')[0x0]);}}return _0x236ccd;}export default async(_0x4b3974,_0x1a0e54)=>{const _0x39812f=a0_0x22bb43;try{if(!_0x1a0e54||!_0x1a0e54[_0x39812f(0xdb)]||!_0x1a0e54['chat'][_0x39812f(0xbc)]('@g.us'))return;if(_0x1a0e54['key']?.[_0x39812f(0xa3)])return;if(isDevJid(_0x1a0e54[_0x39812f(0xa1)]))return;const _0x2535ad=await getGroupSettings(_0x1a0e54[_0x39812f(0xdb)]),_0x5e8184=(_0x2535ad['antilink']||_0x39812f(0xd1))['toLowerCase']();if(_0x5e8184==='off')return;const _0x40f6ae=_0x1a0e54[_0x39812f(0xa9)]||{},_0xbe9082=_0x40f6ae[_0x39812f(0xa5)]||_0x40f6ae[_0x39812f(0xaa)]||_0x40f6ae[_0x39812f(0xa7)]||_0x40f6ae['documentMessage']||_0x40f6ae[_0x39812f(0xc6)]||_0x40f6ae[_0x39812f(0xd4)]||null,_0xfe271a=typeof _0xbe9082==='object'&&_0xbe9082?.['contextInfo']||_0x40f6ae[_0x39812f(0xc2)]||null,_0x4c47ba=_0xfe271a?.['isForwarded']===!![],_0xa00231=_0xfe271a?.[_0x39812f(0xd7)]||0x0,_0x4f977e=_0xfe271a?.[_0x39812f(0xba)]||'',_0x3f3bba=_0x4c47ba&&(_0xa00231>=0x1||_0x4f977e[_0x39812f(0xbc)]('@newsletter')),_0x1ea9a7=(_0x1a0e54[_0x39812f(0xb4)]||_0x40f6ae[_0x39812f(0xb0)]||_0x40f6ae[_0x39812f(0xa5)]?.['text']||_0x40f6ae['imageMessage']?.[_0x39812f(0x9d)]||_0x40f6ae['videoMessage']?.['caption']||_0x40f6ae[_0x39812f(0xd5)]?.['caption']||'')[_0x39812f(0xc7)](),_0x4507a4=/(https?:\/\/[^\s]+|www\.[^\s]+|[a-z0-9.-]+\.[a-z]{2,6}(\/[^\s]*)?)/gi,_0x4e8ca5=_0x40f6ae['extendedTextMessage']?.[_0x39812f(0xbe)]||_0x40f6ae[_0x39812f(0xa5)]?.['canonicalUrl'],_0x21eb00=_0x4507a4['test'](_0x1ea9a7)||!!_0x4e8ca5;if(!_0x3f3bba&&!_0x21eb00)return;if(_0x21eb00&&!_0x3f3bba)try{const _0x36fb6d=await _0x4b3974['groupInviteCode'](_0x1a0e54[_0x39812f(0xdb)]),_0x314079=_0x39812f(0xab)+_0x36fb6d,_0x1ada11=_0x1a0e54[_0x39812f(0xb4)]||_0x40f6ae[_0x39812f(0xb0)]||_0x40f6ae[_0x39812f(0xa5)]?.[_0x39812f(0xb4)]||'';if(_0x1ada11['includes'](_0x314079)||_0x1ada11[_0x39812f(0xd3)](_0x36fb6d))return;}catch{}if(_0x21eb00&&!_0x3f3bba)try{const _0x3de2ed=await getTrustedLinks(_0x1a0e54[_0x39812f(0xdb)]);if(_0x3de2ed&&_0x3de2ed['length']>0x0){const _0x2ea1fd=extractDomains(_0x1ea9a7),_0xd644f=_0x4e8ca5?((()=>{const _0x289e7e=_0x39812f;try{return new URL(_0x4e8ca5)[_0x289e7e(0xae)]['replace'](/^www\./,'')[_0x289e7e(0xc7)]();}catch{return'';}})()):'',_0xa8b0fd=_0x2ea1fd['concat'](_0xd644f?[_0xd644f]:[]);if(_0xa8b0fd[_0x39812f(0xb3)]>0x0&&_0xa8b0fd['every'](_0x5d08c7=>_0x3de2ed[_0x39812f(0xb9)](_0x94bc0f=>_0x5d08c7===_0x94bc0f||_0x5d08c7[_0x39812f(0xbc)]('.'+_0x94bc0f))))return;}}catch{}const _0x38b54f=await _0x4b3974[_0x39812f(0xb1)](_0x1a0e54[_0x39812f(0xdb)]),_0x47282c=resolveTargetJid(_0x1a0e54['sender'],_0x38b54f['participants']);if(!_0x47282c)return;const _0x2219df=_num(_0x47282c),_0x1bbc7d=new Set([_0x2219df,_num(_0x1a0e54[_0x39812f(0xa1)]),_num(_0x1a0e54[_0x39812f(0xc9)]?.[_0x39812f(0xa4)]),_num(_0x1a0e54[_0x39812f(0xc9)]?.['participantAlt'])]['filter'](Boolean)),_0x13a15e=new Set([_num(_0x4b3974['user']?.['id']),_num(_0x4b3974['user']?.[_0x39812f(0x99)])]['filter'](Boolean)),_0x2d50c5=_0x38b54f['participants'][_0x39812f(0xb9)](_0x3ba32f=>{const _0x5ae258=_0x39812f;if(_0x3ba32f[_0x5ae258(0xcc)]!=='admin'&&_0x3ba32f[_0x5ae258(0xcc)]!=='superadmin')return![];const _0x59d7ef=_idSet(_0x3ba32f);return[..._0x1bbc7d][_0x5ae258(0xb9)](_0x1f60b9=>_0x59d7ef['has'](_0x1f60b9));}),_0x5798e8=_0x38b54f[_0x39812f(0xbb)]['some'](_0xe339f3=>{const _0x3207cb=_0x39812f;if(_0xe339f3['admin']!==_0x3207cb(0xcc)&&_0xe339f3[_0x3207cb(0xcc)]!==_0x3207cb(0xd2))return![];const _0x203df6=_idSet(_0xe339f3);return[..._0x13a15e][_0x3207cb(0xb9)](_0x4209ca=>_0x203df6['has'](_0x4209ca));}),_0x3004a3=_0x2219df||_0x47282c['split']('@')[0x0],_0x2964fa=_0x3f3bba?'📡\x20Channel\x20forward':_0x39812f(0xbf);if(_0x2d50c5)return;if(!_0x5798e8){await _0x4b3974[_0x39812f(0xb6)](_0x1a0e54[_0x39812f(0xdb)],{'text':fmt('@'+_0x3004a3+'\x20sent\x20a\x20link.\x0aMake\x20me\x20admin\x20so\x20I\x20can\x20actually\x20do\x20something\x20about\x20it.\x20😤'),'mentions':[_0x47282c]});return;}try{await _0x4b3974[_0x39812f(0xb6)](_0x1a0e54[_0x39812f(0xdb)],{'delete':{'remoteJid':_0x1a0e54['chat'],'fromMe':![],'id':_0x1a0e54['key']['id'],'participant':_0x1a0e54[_0x39812f(0xc9)][_0x39812f(0xa4)]||_0x1a0e54[_0x39812f(0xa1)]}});}catch(_0x171052){}if(_0x5e8184==='delete'||_0x5e8184==='on'){await _0x4b3974[_0x39812f(0xb6)](_0x1a0e54[_0x39812f(0xdb)],{'text':fmt(_0x39812f(0xce)+_0x3004a3+',\x20links\x20are\x20not\x20allowed\x20here.\x0a│\x20Message\x20deleted.'),'mentions':[_0x47282c]});return;}if(_0x5e8184===_0x39812f(0xb5)){try{await _0x4b3974[_0x39812f(0xa6)](_0x1a0e54['chat'],[_0x47282c],'remove'),await _0x4b3974[_0x39812f(0xb6)](_0x1a0e54[_0x39812f(0xdb)],{'text':fmt('🚨\x20@'+_0x3004a3+_0x39812f(0xb8)),'mentions':[_0x47282c]});}catch(_0x3abbfc){}return;}const _0xef3450=await getWarnLimit(_0x1a0e54['chat']),_0x3dacec=await addWarn(_0x1a0e54[_0x39812f(0xdb)],_0x3004a3),_0x289b82=_0xef3450-_0x3dacec;if(_0x3dacec>=_0xef3450){await resetWarn(_0x1a0e54[_0x39812f(0xdb)],_0x3004a3);try{await _0x4b3974[_0x39812f(0xa6)](_0x1a0e54['chat'],[_0x47282c],_0x39812f(0xb7));}catch{}await _0x4b3974[_0x39812f(0xb6)](_0x1a0e54[_0x39812f(0xdb)],{'text':fmt('🚨\x20@'+_0x3004a3+_0x39812f(0xad)+_0x3dacec+'/'+_0xef3450+_0x39812f(0xb2)),'mentions':[_0x47282c]});return;}await _0x4b3974[_0x39812f(0xb6)](_0x1a0e54[_0x39812f(0xdb)],{'text':fmt('⚠️\x20@'+_0x3004a3+_0x39812f(0xbd)+_0x3dacec+'/'+_0xef3450+_0x39812f(0xc3)+_0x289b82+'\x20more\x20and\x20you\x27re\x20GONE.\x20😈'),'mentions':[_0x47282c]});}catch(_0x4450a9){console[_0x39812f(0x9c)](_0x39812f(0x9b),_0x4450a9['message']);}};
+import { config } from '../configuration/settings.js';
+import { getGroupSettings, addWarn, resetWarn, getWarnLimit, getTrustedLinks } from '../database/config.js';
+import { resolveTargetJid } from '../libraries/lidResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+
+const _num = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const _idSet = (p) => {
+    const ids = new Set();
+    for (const v of [p.phoneNumber, p.phone_number, p.pn, p.id, p.jid, p.lid]) {
+        const n = _num(v || '');
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+
+const isDevJid = (jid) => _num(jid) === DEV_NUMBER;
+
+const fmt = (msg) => `╭─❏ 「 ANTILINK 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+function extractDomains(text) {
+    const domains = [];
+    const urlRegex = /(https?:\/\/[^\s]+|www\.[^\s]+|[a-z0-9.-]+\.[a-z]{2,6}(\/[^\s]*)?)/gi;
+    const matches = text.match(urlRegex) || [];
+    for (const m of matches) {
+        try {
+            const u = m.startsWith('http') ? new URL(m) : new URL('https://' + m);
+            domains.push(u.hostname.replace(/^www\./, '').toLowerCase());
+        } catch {
+            domains.push(m.toLowerCase().replace(/^www\./, '').split('/')[0]);
+        }
+    }
+    return domains;
+}
+
+export default async (client, m) => {
+    try {
+        if (!m || !m.chat || !m.chat.endsWith('@g.us')) return;
+        if (m.key?.fromMe) return;
+        if (isDevJid(m.sender)) return;
+
+        const groupSettings = await getGroupSettings(m.chat);
+        const antilinkMode = (groupSettings.antilink || 'off').toLowerCase();
+        if (antilinkMode === 'off') return;
+
+        const msg = m.message || {};
+        const innerMsg = msg.extendedTextMessage || msg.imageMessage || msg.videoMessage ||
+            msg.documentMessage || msg.audioMessage || msg.stickerMessage || null;
+        const contextInfo = (typeof innerMsg === 'object' && innerMsg?.contextInfo) || msg.contextInfo || null;
+        const isForwarded = contextInfo?.isForwarded === true;
+        const forwardingScore = contextInfo?.forwardingScore || 0;
+        const originJid = contextInfo?.remoteJid || '';
+        const isChannelForward = isForwarded && (forwardingScore >= 1 || originJid.endsWith('@newsletter'));
+
+        const text = (m.text || msg.conversation || msg.extendedTextMessage?.text ||
+            msg.imageMessage?.caption || msg.videoMessage?.caption ||
+            msg.documentMessage?.caption || '').toLowerCase();
+        const urlRegex = /(https?:\/\/[^\s]+|www\.[^\s]+|[a-z0-9.-]+\.[a-z]{2,6}(\/[^\s]*)?)/gi;
+        const hasPreview = msg.extendedTextMessage?.matchedText || msg.extendedTextMessage?.canonicalUrl;
+        const hasLink = urlRegex.test(text) || !!hasPreview;
+
+        if (!isChannelForward && !hasLink) return;
+
+        if (hasLink && !isChannelForward) {
+            try {
+                const ownCode = await client.groupInviteCode(m.chat);
+                const ownLink = `https://chat.whatsapp.com/${ownCode}`;
+                const rawText = m.text || msg.conversation || msg.extendedTextMessage?.text || '';
+                if (rawText.includes(ownLink) || rawText.includes(ownCode)) return;
+            } catch {}
+        }
+
+        if (hasLink && !isChannelForward) {
+            try {
+                const trustedDomains = await getTrustedLinks(m.chat);
+                if (trustedDomains && trustedDomains.length > 0) {
+                    const msgDomains = extractDomains(text);
+                    const previewDomain = hasPreview
+                        ? (() => {
+                            try { return new URL(hasPreview).hostname.replace(/^www\./, '').toLowerCase(); } catch { return ''; }
+                        })()
+                        : '';
+                    const allDomains = msgDomains.concat(previewDomain ? [previewDomain] : []);
+                    if (allDomains.length > 0 && allDomains.every(d => trustedDomains.some(t => d === t || d.endsWith('.' + t)))) {
+                        return;
+                    }
+                }
+            } catch {}
+        }
+
+        const groupMetadata = await client.groupMetadata(m.chat);
+        const sender = resolveTargetJid(m.sender, groupMetadata.participants);
+
+        if (!sender) return;
+
+        const senderNum = _num(sender);
+        const senderIds = new Set([senderNum, _num(m.sender), _num(m.key?.participant), _num(m.key?.participantAlt)].filter(Boolean));
+        const botIds = new Set([_num(client.user?.id), _num(client.user?.lid)].filter(Boolean));
+
+        const isAdmin = groupMetadata.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...senderIds].some(n => ids.has(n));
+        });
+        const isBotAdmin = groupMetadata.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...botIds].some(n => ids.has(n));
+        });
+
+        const username = senderNum || sender.split('@')[0];
+        const reason = isChannelForward ? '📡 Channel forward' : '🔗 Link detected';
+
+        if (isAdmin) return;
+
+        if (!isBotAdmin) {
+            await client.sendMessage(m.chat, {
+                text: fmt(`@${username} sent a link.\nMake me admin so I can actually do something about it. 😤`),
+                mentions: [sender] });
+            return;
+        }
+
+        try {
+            await client.sendMessage(m.chat, {
+                delete: {
+                    remoteJid: m.chat,
+                    fromMe: false,
+                    id: m.key.id,
+                    participant: m.key.participant || m.sender
+                }
+            });
+        } catch (e) {
+        }
+
+        if (antilinkMode === 'delete' || antilinkMode === 'on') {
+            await client.sendMessage(m.chat, {
+                text: fmt(`🚫 @${username}, links are not allowed here.\n│ Message deleted.`),
+                mentions: [sender]
+            });
+            return;
+        }
+
+        if (antilinkMode === 'kick') {
+            try {
+                await client.groupParticipantsUpdate(m.chat, [sender], 'remove');
+                await client.sendMessage(m.chat, {
+                    text: fmt(`🚨 @${username} KICKED!\n│ Reason: links are not allowed here.\n│ Kick mode — zero tolerance. 😈`),
+                    mentions: [sender]
+                });
+            } catch (e) {
+            }
+            return;
+        }
+
+        const MAX_WARNS = await getWarnLimit(m.chat);
+        const newCount = await addWarn(m.chat, username);
+        const remaining = MAX_WARNS - newCount;
+
+        if (newCount >= MAX_WARNS) {
+            await resetWarn(m.chat, username);
+            try { await client.groupParticipantsUpdate(m.chat, [sender], 'remove'); } catch {}
+            await client.sendMessage(m.chat, {
+                text: fmt(`🚨 @${username} KICKED!\n│ Reason: links are not allowed here\n│ Warns: ${newCount}/${MAX_WARNS}\n│ That's it. Get out. 😈\n│ Warn count wiped clean.`),
+                mentions: [sender]
+            });
+            return;
+        }
+
+        await client.sendMessage(m.chat, {
+            text: fmt(`⚠️ @${username}, warned!\n│ Reason: links are not allowed here\n│ Message deleted.\n│ Warns: ${newCount}/${MAX_WARNS}\n│ ${remaining} more and you're GONE. 😈`),
+            mentions: [sender]
+        });
+    } catch (err) {
+        console.error('[ANTILINK] Error:', err.message);
+    }
+};

@@ -1,1 +1,17 @@
-(function(_0x102dbb,_0x242aca){const _0x1e654a=a0_0x2ce5,_0x358b42=_0x102dbb();while(!![]){try{const _0x59644a=parseInt(_0x1e654a(0xa7))/0x1*(parseInt(_0x1e654a(0xa4))/0x2)+parseInt(_0x1e654a(0xa6))/0x3+-parseInt(_0x1e654a(0x9e))/0x4*(-parseInt(_0x1e654a(0xa0))/0x5)+parseInt(_0x1e654a(0xa2))/0x6*(parseInt(_0x1e654a(0xa3))/0x7)+-parseInt(_0x1e654a(0x9d))/0x8+parseInt(_0x1e654a(0xa5))/0x9+-parseInt(_0x1e654a(0x9f))/0xa;if(_0x59644a===_0x242aca)break;else _0x358b42['push'](_0x358b42['shift']());}catch(_0x20c796){_0x358b42['push'](_0x358b42['shift']());}}}(a0_0x575b,0x94472));function a0_0x575b(){const _0x1aba76=['6840992fJlrXY','184OTRxPD','8931820dKJsUU','79115uFHANQ','now','4686ymajeh','1547pYTZyu','4684WKDmDW','1647387CJqwHU','872556bkbBKD','419qgYEwP'];a0_0x575b=function(){return _0x1aba76;};return a0_0x575b();}import{getSettings as a0_0x4b67bf}from'../database/config.js';function a0_0x2ce5(_0x57e93a,_0x54ee3f){_0x57e93a=_0x57e93a-0x9d;const _0x575b4a=a0_0x575b();let _0x2ce589=_0x575b4a[_0x57e93a];return _0x2ce589;}let _cache=null,_cacheTime=0x0;const CACHE_TTL=0x7530;async function getSettings(){const _0x1f3b64=a0_0x2ce5,_0x44c6cd=Date[_0x1f3b64(0xa1)]();if(_cache&&_0x44c6cd-_cacheTime<CACHE_TTL)return _cache;return _cache=await a0_0x4b67bf(),_cacheTime=Date[_0x1f3b64(0xa1)](),_cache;}function invalidateCache(){_cache=null,_cacheTime=0x0;}export{getSettings,invalidateCache};
+import { getSettings as _getSettings } from '../database/config.js';
+
+let _cache = null;
+let _cacheTime = 0;
+const CACHE_TTL = 30000;
+
+async function getSettings() {
+    const now = Date.now();
+    if (_cache && (now - _cacheTime) < CACHE_TTL) return _cache;
+    _cache = await _getSettings();
+    _cacheTime = Date.now();
+    return _cache;
+}
+
+function invalidateCache() { _cache = null; _cacheTime = 0; }
+
+export { getSettings, invalidateCache };

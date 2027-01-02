@@ -1,1 +1,36 @@
-const a0_0x3b90e9=a0_0x50e9;(function(_0x53bfdf,_0x8da1d8){const _0x3ea1fb=a0_0x50e9,_0x4b081c=_0x53bfdf();while(!![]){try{const _0x23613b=-parseInt(_0x3ea1fb(0x1ee))/0x1+parseInt(_0x3ea1fb(0x1fa))/0x2+parseInt(_0x3ea1fb(0x1ec))/0x3+parseInt(_0x3ea1fb(0x1e1))/0x4*(-parseInt(_0x3ea1fb(0x1ed))/0x5)+-parseInt(_0x3ea1fb(0x1ef))/0x6*(parseInt(_0x3ea1fb(0x1fe))/0x7)+-parseInt(_0x3ea1fb(0x1fc))/0x8*(parseInt(_0x3ea1fb(0x1e9))/0x9)+parseInt(_0x3ea1fb(0x1f1))/0xa;if(_0x23613b===_0x8da1d8)break;else _0x4b081c['push'](_0x4b081c['shift']());}catch(_0x467645){_0x4b081c['push'](_0x4b081c['shift']());}}}(a0_0x1df8,0x93fa1));import{sendInteractive}from'../../libraries/sendInteractive.js';import{dlDownload}from'../../libraries/downloaderChain.js';const box=(_0x4c411c,_0x54d444)=>a0_0x3b90e9(0x1f4)+_0x4c411c+a0_0x3b90e9(0x1f6)+_0x54d444+a0_0x3b90e9(0x1f2);function a0_0x50e9(_0x1da7b0,_0x590e78){_0x1da7b0=_0x1da7b0-0x1e1;const _0x1df866=a0_0x1df8();let _0x50e9fe=_0x1df866[_0x1da7b0];return _0x50e9fe;}export default{'name':a0_0x3b90e9(0x1ea),'aliases':[a0_0x3b90e9(0x1eb)],'description':a0_0x3b90e9(0x1e7),'run':async _0x1dd29c=>{const _0x42e718=a0_0x3b90e9,{client:_0x34555f,m:_0x2853f5,text:_0xe4e794}=_0x1dd29c;await _0x34555f[_0x42e718(0x1fd)](_0x2853f5['chat'],{'react':{'text':'⌛','key':_0x2853f5['reactKey']}})[_0x42e718(0x1f9)](()=>{});const _0x3e483c=String(_0xe4e794||'')[_0x42e718(0x1f0)](/[?&]id=([A-Za-z0-9]+)/)||String(_0xe4e794||'')['match'](/videy\.co\/v\/([A-Za-z0-9]+)/),_0x198a7d=_0x3e483c?_0x3e483c[0x1]:/^[A-Za-z0-9]{5,}$/['test'](String(_0xe4e794||'')[_0x42e718(0x1f3)]())?_0xe4e794[_0x42e718(0x1f3)]():null;if(!_0x198a7d)return await _0x34555f[_0x42e718(0x1fd)](_0x2853f5[_0x42e718(0x1e5)],{'react':{'text':'❌','key':_0x2853f5[_0x42e718(0x1e8)]}})[_0x42e718(0x1f9)](()=>{}),sendInteractive(_0x34555f,_0x2853f5,box(_0x42e718(0x1e2),'Give\x20me\x20a\x20Videy\x20link.\x0a│\x20Example:\x20.videy\x20https://videy.co/v?id=4F2uO7k21'));try{const _0x1ecf0e=await dlDownload(_0x42e718(0x1f7)+_0x198a7d+_0x42e718(0x1f8),{'timeout':0x1d4c0});await _0x34555f[_0x42e718(0x1fd)](_0x2853f5[_0x42e718(0x1e5)],{'react':{'text':'✅','key':_0x2853f5[_0x42e718(0x1e8)]}})['catch'](()=>{}),await _0x34555f[_0x42e718(0x1fd)](_0x2853f5[_0x42e718(0x1e5)],{'video':_0x1ecf0e,'mimetype':_0x42e718(0x1e4),'fileName':_0x42e718(0x1e6)+_0x198a7d+_0x42e718(0x1f8),'caption':box(_0x42e718(0x1e2),'Downloaded:\x20'+_0x198a7d)});}catch(_0x33bcc4){return console[_0x42e718(0x1fb)](_0x42e718(0x1f5),_0x33bcc4),await _0x34555f['sendMessage'](_0x2853f5[_0x42e718(0x1e5)],{'react':{'text':'❌','key':_0x2853f5[_0x42e718(0x1e8)]}})[_0x42e718(0x1f9)](()=>{}),sendInteractive(_0x34555f,_0x2853f5,box(_0x42e718(0x1e2),_0x42e718(0x1e3)+(_0x33bcc4['message']||_0x33bcc4)));}}};function a0_0x1df8(){const _0x18deec=['error','520DJqFia','sendMessage','7nlVRuk','4652108FiQCGT','VIDEY','Failed:\x20','video/mp4','chat','videy_','Download\x20a\x20Videy.co\x20video','reactKey','63117sXnGBb','videy','videydl','18744yLOCzY','5PZPitw','112236HrXNTi','5003862lPkNSX','match','25306880fZKXca','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','trim','╭─❏\x20「\x20','videy\x20error:','」\x0a│\x20','https://cdn.videy.co/','.mp4','catch','1268524FOPpAx'];a0_0x1df8=function(){return _0x18deec;};return a0_0x1df8();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { dlDownload } from '../../libraries/downloaderChain.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'videy',
+  aliases: ['videydl'],
+  description: 'Download a Videy.co video',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    const idMatch = String(text || '').match(/[?&]id=([A-Za-z0-9]+)/) || String(text || '').match(/videy\.co\/v\/([A-Za-z0-9]+)/);
+    const id = idMatch ? idMatch[1] : (/^[A-Za-z0-9]{5,}$/.test(String(text || '').trim()) ? text.trim() : null);
+    if (!id) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('VIDEY', 'Give me a Videy link.\n│ Example: .videy https://videy.co/v?id=4F2uO7k21'));
+    }
+
+    try {
+      const buf = await dlDownload(`https://cdn.videy.co/${id}.mp4`, { timeout: 120000 });
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      await client.sendMessage(m.chat, {
+        video: buf,
+        mimetype: 'video/mp4',
+        fileName: `videy_${id}.mp4`,
+        caption: box('VIDEY', `Downloaded: ${id}`)
+      });
+    } catch (e) {
+      console.error('videy error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('VIDEY', `Failed: ${e.message || e}`));
+    }
+  }
+};

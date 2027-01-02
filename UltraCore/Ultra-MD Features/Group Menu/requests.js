@@ -1,1 +1,32 @@
-(function(_0x103b28,_0x31a986){const _0x4c54f3=a0_0x5918,_0x113210=_0x103b28();while(!![]){try{const _0x20babc=-parseInt(_0x4c54f3(0x183))/0x1+-parseInt(_0x4c54f3(0x18a))/0x2+parseInt(_0x4c54f3(0x178))/0x3*(-parseInt(_0x4c54f3(0x185))/0x4)+parseInt(_0x4c54f3(0x17e))/0x5+parseInt(_0x4c54f3(0x186))/0x6*(-parseInt(_0x4c54f3(0x17c))/0x7)+parseInt(_0x4c54f3(0x17f))/0x8*(-parseInt(_0x4c54f3(0x180))/0x9)+-parseInt(_0x4c54f3(0x189))/0xa*(-parseInt(_0x4c54f3(0x17a))/0xb);if(_0x20babc===_0x31a986)break;else _0x113210['push'](_0x113210['shift']());}catch(_0x2575c6){_0x113210['push'](_0x113210['shift']());}}}(a0_0xf694,0xe2ed8));function a0_0xf694(){const _0x2d553b=['2745766oRXkqv','jid','╭─❏\x20「\x20REQUESTS」\x0a│\x20There\x20are\x20no\x20pending\x20join\x20requests.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','57CQTcar','chat','55933009vMdWsl','sendMessage','1191687EeSXUK','forEach','8032195HqybGn','888056ktnTdE','126MkfGVh','╭─❏\x20「\x20PENDING\x20REQUESTS」\x0a│\x20','length','1110734lZgKZA','reply','147916DdfcJc','36kleqZc','split','reactKey','10xiFKdV'];a0_0xf694=function(){return _0x2d553b;};return a0_0xf694();}import a0_0x3c8cf7 from'../../utilities/botUtil/groupAdminAccess.js';function a0_0x5918(_0x58bebd,_0x28ece2){_0x58bebd=_0x58bebd-0x177;const _0xf694bd=a0_0xf694();let _0x5918ba=_0xf694bd[_0x58bebd];return _0x5918ba;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x62d224=>{await a0_0x3c8cf7(_0x62d224,async()=>{const _0x5b22a8=a0_0x5918,{client:_0x20704c,m:_0xf60999}=_0x62d224;await _0x20704c[_0x5b22a8(0x17b)](_0xf60999[_0x5b22a8(0x179)],{'react':{'text':'⌛','key':_0xf60999[_0x5b22a8(0x188)]}});const _0x5b8e64=await _0x20704c['groupRequestParticipantsList'](_0xf60999[_0x5b22a8(0x179)]);if(_0x5b8e64[_0x5b22a8(0x182)]===0x0)return await _0x20704c[_0x5b22a8(0x17b)](_0xf60999['chat'],{'react':{'text':'❌','key':_0xf60999[_0x5b22a8(0x188)]}})['catch'](()=>{}),_0xf60999[_0x5b22a8(0x184)](_0x5b22a8(0x177));let _0x50547a='';_0x5b8e64[_0x5b22a8(0x17d)]((_0x591303,_0x1a9908)=>{const _0x17787a=_0x5b22a8;_0x50547a+='+'+_0x591303[_0x17787a(0x18b)][_0x17787a(0x187)]('@')[0x0],_0x1a9908<_0x5b8e64[_0x17787a(0x182)]-0x1&&(_0x50547a+='\x0a│\x20');}),sendInteractive(_0x20704c,_0xf60999,_0x5b22a8(0x181)+_0x50547a+'\x0a│\x20\x0a│\x20Use\x20.approve-all\x20or\x20.reject-all\x0a│\x20for\x20everyone,\x20.approve\x20<code>\x0a│\x20e.g.\x20.approve\x20254\x20for\x20one\x20country,\x0a│\x20or\x20.approverandom\x20<amount>\x0a│\x20e.g.\x20.approverandom\x20300\x20random\x20ones.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+
+const response = await client.groupRequestParticipantsList(m.chat);
+
+if (response.length === 0) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return m.reply(`╭─❏ 「 REQUESTS」\n│ There are no pending join requests.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+}
+
+let jids = ''; 
+
+response.forEach((participant, index) => {
+    jids +='+' + participant.jid.split('@')[0];
+    if (index < response.length - 1) {
+        jids += '\n│ '; 
+    }
+});
+
+ sendInteractive(client, m, `╭─❏ 「 PENDING REQUESTS」
+│ ${jids}\n│ \n│ Use .approve-all or .reject-all\n│ for everyone, .approve <code>\n│ e.g. .approve 254 for one country,\n│ or .approverandom <amount>\n│ e.g. .approverandom 300 random ones.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`); 
+
+
+})
+
+}

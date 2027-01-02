@@ -1,1 +1,99 @@
-const a0_0x2d7ef0=a0_0x45f5;(function(_0x2a993b,_0x4fc70b){const _0x551e8b=a0_0x45f5,_0x12b51f=_0x2a993b();while(!![]){try{const _0x488378=-parseInt(_0x551e8b(0x1ee))/0x1*(parseInt(_0x551e8b(0x1e1))/0x2)+-parseInt(_0x551e8b(0x1e2))/0x3*(-parseInt(_0x551e8b(0x1d9))/0x4)+-parseInt(_0x551e8b(0x1cd))/0x5+-parseInt(_0x551e8b(0x1e8))/0x6+parseInt(_0x551e8b(0x1d0))/0x7+parseInt(_0x551e8b(0x1dd))/0x8*(-parseInt(_0x551e8b(0x1f7))/0x9)+parseInt(_0x551e8b(0x1d1))/0xa;if(_0x488378===_0x4fc70b)break;else _0x12b51f['push'](_0x12b51f['shift']());}catch(_0x4b8106){_0x12b51f['push'](_0x12b51f['shift']());}}}(a0_0x201c,0x1cf9d));import a0_0x160a7e from'fs';import a0_0x360733 from'path';import{fileURLToPath}from'url';import{dirname}from'path';const __filename=fileURLToPath(import.meta.url),__dirname=dirname(__filename);import{getSettings}from'../../database/config.js';import{getDeviceMode}from'../../libraries/deviceMode.js';function a0_0x45f5(_0x3cadb6,_0x1916d6){_0x3cadb6=_0x3cadb6-0x1ca;const _0x201c76=a0_0x201c();let _0x45f5b0=_0x201c76[_0x3cadb6];return _0x45f5b0;}import{ButtonV2}from'@whiskeysockets/baileys';function a0_0x201c(){const _0x5c067e=['9yQvfEc','remoteJidAlt','alive','key','chat','active','online','addButton','name','9ioNsTV','length','@s.whatsapp.net','.ogg','lidMapping','floor','send','585145CbPCXk','ultratech_audio','setBody','1366855ckhdVK','1364210pVKcHC','pushName','random','user','╭─❏\x20「\x20Sᴛᴀʀᴛ」\x0a│\x20Yo\x20','bot','cwd','split','48zeNEEu','sendMessage','existsSync','endsWith','1650728LYgMSh','getPNForLID','menu','prefix','16964SAgFiu','49359NZLIFP','join','resolvePhoneFromLid','Check\x20if\x20bot\x20is\x20alive','𝐏𝐢𝐧𝐠','@lid','64374CxLOpi','replace','signalRepository','.mp3','reactKey','catch'];a0_0x201c=function(){return _0x5c067e;};return a0_0x201c();}export default{'name':'start','aliases':[a0_0x2d7ef0(0x1f0),a0_0x2d7ef0(0x1f4),a0_0x2d7ef0(0x1d6),'status',a0_0x2d7ef0(0x1f3),'check'],'description':a0_0x2d7ef0(0x1e5),'run':async _0x5539e=>{const _0xcc624c=a0_0x2d7ef0,{client:_0x1e8042,m:_0x4e1f6b,mode:_0x17e2a8,pict:_0x20f667,botname:_0x107b5f,text:_0x5bc250,prefix:_0x20a1f9}=_0x5539e;await _0x1e8042['sendMessage'](_0x4e1f6b[_0xcc624c(0x1f2)],{'react':{'text':'⌛','key':_0x4e1f6b['reactKey']}}),await _0x1e8042[_0xcc624c(0x1da)](_0x4e1f6b['chat'],{'react':{'text':'🤖','key':_0x4e1f6b[_0xcc624c(0x1ec)]}});const _0x2d0e51=[a0_0x360733['join'](__dirname,'ultratech_audio'),a0_0x360733[_0xcc624c(0x1e3)](process[_0xcc624c(0x1d7)](),'ultratech_audio'),a0_0x360733[_0xcc624c(0x1e3)](__dirname,'..',_0xcc624c(0x1ce))];let _0x5763d8=null;for(const _0x333f02 of _0x2d0e51){if(a0_0x160a7e[_0xcc624c(0x1db)](_0x333f02)){_0x5763d8=_0x333f02;break;}}if(_0x5763d8){const _0x3edd83=[];for(let _0x389d4c=0x1;_0x389d4c<=0xa;_0x389d4c++){for(const _0x43d5bb of[_0xcc624c(0x1eb),'.m4a',_0xcc624c(0x1fa),'.opus','.wav']){const _0x2d7f33=a0_0x360733['join'](_0x5763d8,_0xcc624c(0x1df)+_0x389d4c+_0x43d5bb);if(a0_0x160a7e[_0xcc624c(0x1db)](_0x2d7f33))_0x3edd83['push'](_0x2d7f33);}}if(_0x3edd83[_0xcc624c(0x1f8)]>0x0){const _0x2c5d2b=_0x3edd83[Math[_0xcc624c(0x1cb)](Math[_0xcc624c(0x1d3)]()*_0x3edd83['length'])];await _0x1e8042['sendMessage'](_0x4e1f6b[_0xcc624c(0x1f2)],{'audio':{'url':_0x2c5d2b},'ptt':!![],'mimetype':'audio/mpeg','fileName':'ultratech-start.mp3'});}}const _0x3536c5=await getSettings(),_0x4c4ac2=_0x3536c5[_0xcc624c(0x1e0)]||'.',_0x2f1873=await getDeviceMode();let _0x2600ff=_0x4e1f6b['sender'];if(_0x2600ff&&String(_0x2600ff)['endsWith']('@lid'))try{if(globalThis[_0xcc624c(0x1e4)]){const _0x14d162=globalThis['resolvePhoneFromLid'](_0x2600ff);if(_0x14d162&&!String(_0x14d162)[_0xcc624c(0x1dc)](_0xcc624c(0x1e7))){const _0x22dc24=String(_0x14d162)[_0xcc624c(0x1e9)](/\D/g,'');if(_0x22dc24&&_0x22dc24[_0xcc624c(0x1f8)]>=0x7&&_0x22dc24[_0xcc624c(0x1f8)]<=0xf)_0x2600ff=_0x22dc24+'@s.whatsapp.net';}}if(String(_0x2600ff)[_0xcc624c(0x1dc)]('@lid')&&_0x1e8042?.[_0xcc624c(0x1ea)]?.[_0xcc624c(0x1ca)]?.[_0xcc624c(0x1de)]){const _0x304171=await _0x1e8042[_0xcc624c(0x1ea)][_0xcc624c(0x1ca)][_0xcc624c(0x1de)](_0x2600ff)[_0xcc624c(0x1ed)](()=>null);if(_0x304171&&typeof _0x304171==='string'&&String(_0x304171)['includes']('@s.whatsapp.net')){const _0x478b46=_0x304171[_0xcc624c(0x1d8)]('@')[0x0][_0xcc624c(0x1e9)](/\D/g,'');if(_0x478b46&&_0x478b46[_0xcc624c(0x1f8)]>=0x7&&_0x478b46[_0xcc624c(0x1f8)]<=0xf)_0x2600ff=_0x478b46+'@s.whatsapp.net';}}if(String(_0x2600ff)[_0xcc624c(0x1dc)](_0xcc624c(0x1e7))&&_0x4e1f6b['key']){const _0x353c83=_0x4e1f6b[_0xcc624c(0x1f1)]['participantAlt']||_0x4e1f6b[_0xcc624c(0x1f1)][_0xcc624c(0x1ef)];if(_0x353c83&&String(_0x353c83)['endsWith'](_0xcc624c(0x1f9)))_0x2600ff=_0x353c83;}}catch{}const _0x208b5e=String(_0x2600ff)['endsWith'](_0xcc624c(0x1e7)),_0x1d6d40=_0x208b5e?_0x4e1f6b[_0xcc624c(0x1d2)]||_0x4e1f6b[_0xcc624c(0x1f6)]||'there':'@'+String(_0x2600ff)[_0xcc624c(0x1d8)]('@')[0x0][_0xcc624c(0x1d8)](':')[0x0]['replace'](/\D/g,''),_0x1ce239=_0x208b5e?[]:[_0x2600ff],_0x462734=_0xcc624c(0x1d5)+_0x1d6d40+'!\x20You\x20actually\x20bothered\x0a│\x20to\x20check\x20if\x20I\x27m\x20alive?\x0a│\x20'+_0x107b5f+'\x20is\x20active\x2024/7,\x20unlike\x0a│\x20your\x20brain\x20cells.\x0a│\x20Stop\x20wasting\x20my\x20time\x20and\x20pick\x0a│\x20something\x20useful\x20below.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(_0x2f1873==='ios'){await _0x1e8042['sendMessage'](_0x4e1f6b[_0xcc624c(0x1f2)],{'text':_0x462734,'mentions':_0x1ce239});return;}try{const _0x463ef4=new ButtonV2(_0x1e8042);_0x463ef4[_0xcc624c(0x1cf)](_0x462734)[_0xcc624c(0x1f5)]('𝐌𝐞𝐧𝐮',_0x4c4ac2+_0xcc624c(0x1df))[_0xcc624c(0x1f5)](_0xcc624c(0x1e6),_0x4c4ac2+'ping')['addButton']('𝐒𝐞𝐭𝐭𝐢𝐧𝐠𝐬',_0x4c4ac2+'settings'),await _0x463ef4[_0xcc624c(0x1cc)](_0x4e1f6b[_0xcc624c(0x1f2)],{'userJid':_0x1e8042[_0xcc624c(0x1d4)]?.['id']||'','mentions':_0x1ce239}),await _0x1e8042['sendMessage'](_0x4e1f6b[_0xcc624c(0x1f2)],{'react':{'text':'✅','key':_0x4e1f6b['reactKey']}});}catch{await _0x1e8042[_0xcc624c(0x1da)](_0x4e1f6b[_0xcc624c(0x1f2)],{'text':_0x462734,'mentions':_0x1ce239}),await _0x1e8042[_0xcc624c(0x1da)](_0x4e1f6b[_0xcc624c(0x1f2)],{'react':{'text':'✅','key':_0x4e1f6b[_0xcc624c(0x1ec)]}});}}};
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { dirname } from 'path';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+import { getSettings } from '../../database/config.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+export default {
+    name: 'start',
+    aliases: ['alive', 'online', 'bot', 'status', 'active', 'check'],
+    description: 'Check if bot is alive',
+    run: async (context) => {
+        const { client, m, mode, pict, botname, text, prefix } = context;
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        await client.sendMessage(m.chat, { react: { text: '🤖', key: m.reactKey } });
+
+        const ultraTechAudioPaths = [
+            path.join(__dirname, 'ultratech_audio'),
+            path.join(process.cwd(), 'ultratech_audio'),
+            path.join(__dirname, '..', 'ultratech_audio')
+        ];
+
+        let audioFolder = null;
+        for (const folderPath of ultraTechAudioPaths) {
+            if (fs.existsSync(folderPath)) { audioFolder = folderPath; break; }
+        }
+
+        if (audioFolder) {
+            const possibleFiles = [];
+            for (let i = 1; i <= 10; i++) {
+                for (const ext of ['.mp3', '.m4a', '.ogg', '.opus', '.wav']) {
+                    const fullPath = path.join(audioFolder, `menu${i}${ext}`);
+                    if (fs.existsSync(fullPath)) possibleFiles.push(fullPath);
+                }
+            }
+            if (possibleFiles.length > 0) {
+                const randomFile = possibleFiles[Math.floor(Math.random() * possibleFiles.length)];
+                await client.sendMessage(m.chat, {
+                    audio: { url: randomFile }, ptt: true, mimetype: 'audio/mpeg', fileName: 'ultratech-start.mp3'
+                });
+            }
+        }
+
+        const settings = await getSettings();
+        const effectivePrefix = settings.prefix || '.';
+        const device = await getDeviceMode();
+
+                let displayJid = m.sender;
+        if (displayJid && String(displayJid).endsWith('@lid')) {
+            try {
+                if (globalThis.resolvePhoneFromLid) {
+                    const p = globalThis.resolvePhoneFromLid(displayJid);
+                    if (p && !String(p).endsWith('@lid')) {
+                        const n = String(p).replace(/\D/g, '');
+                        if (n && n.length >= 7 && n.length <= 15) displayJid = n + '@s.whatsapp.net';
+                    }
+                }
+                if (String(displayJid).endsWith('@lid') && client?.signalRepository?.lidMapping?.getPNForLID) {
+                    const pn = await client.signalRepository.lidMapping.getPNForLID(displayJid).catch(() => null);
+                    if (pn && typeof pn === 'string' && String(pn).includes('@s.whatsapp.net')) {
+                        const n = pn.split('@')[0].replace(/\D/g, '');
+                        if (n && n.length >= 7 && n.length <= 15) displayJid = n + '@s.whatsapp.net';
+                    }
+                }
+                if (String(displayJid).endsWith('@lid') && m.key) {
+                    const alt = m.key.participantAlt || m.key.remoteJidAlt;
+                    if (alt && String(alt).endsWith('@s.whatsapp.net')) displayJid = alt;
+                }
+            } catch {}
+        }
+        const stillLid = String(displayJid).endsWith('@lid');
+        const who = stillLid ? (m.pushName || m.name || 'there') : ('@' + String(displayJid).split('@')[0].split(':')[0].replace(/\D/g, ''));
+        const mentionList = stillLid ? [] : [displayJid];
+
+        const bodyText = `╭─❏ 「 Sᴛᴀʀᴛ」\n│ Yo ${who}! You actually bothered\n│ to check if I'm alive?\n│ ${botname} is active 24/7, unlike\n│ your brain cells.\n│ Stop wasting my time and pick\n│ something useful below.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        if (device === 'ios') {
+            await client.sendMessage(m.chat, { text: bodyText, mentions: mentionList });
+            return;
+        }
+
+        try {
+            const btnV2 = new ButtonV2(client);
+            btnV2.setBody(bodyText)
+
+                .addButton('𝐌𝐞𝐧𝐮', `${effectivePrefix}menu`)
+                .addButton('𝐏𝐢𝐧𝐠', `${effectivePrefix}ping`)
+                .addButton('𝐒𝐞𝐭𝐭𝐢𝐧𝐠𝐬', `${effectivePrefix}settings`);
+            await btnV2.send(m.chat, { userJid: client.user?.id || '', mentions: mentionList });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch {
+            await client.sendMessage(m.chat, { text: bodyText, mentions: mentionList });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        }
+    } };

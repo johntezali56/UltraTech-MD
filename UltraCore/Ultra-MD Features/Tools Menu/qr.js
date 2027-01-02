@@ -1,1 +1,32 @@
-function a0_0x4ccd(_0x1eb060,_0x5354eb){_0x1eb060=_0x1eb060-0x188;const _0x1fa614=a0_0x1fa6();let _0x4ccdcd=_0x1fa614[_0x1eb060];return _0x4ccdcd;}const a0_0x4f05be=a0_0x4ccd;function a0_0x1fa6(){const _0x44bf8b=['qr\x20<text\x20or\x20link>\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','base64','qrcode','reactKey','2508408MgVxHQ','1424180pOAERP','╭─❏\x20「\x20QR\x20CODE」\x0a│\x20Usage:\x20','Generate\x20a\x20QR\x20code\x20from\x20text\x20or\x20link','catch','42070FwJkbE','8FNbTVM','replace','toDataURL','1716tupoQW','10192742tgVeQt','2342178YsXeGg','qrgen','15744QwRrDJ','chat','from','40ChTkrJ','103836vHKtTB','sendMessage','155Aeexun','Failed\x20to\x20generate\x20QR\x20code.'];a0_0x1fa6=function(){return _0x44bf8b;};return a0_0x1fa6();}(function(_0xf36ac1,_0x141ccf){const _0x4c6724=a0_0x4ccd,_0x107c5a=_0xf36ac1();while(!![]){try{const _0x23bd41=parseInt(_0x4c6724(0x19f))/0x1+parseInt(_0x4c6724(0x195))/0x2*(-parseInt(_0x4c6724(0x196))/0x3)+parseInt(_0x4c6724(0x192))/0x4*(-parseInt(_0x4c6724(0x198))/0x5)+-parseInt(_0x4c6724(0x190))/0x6+-parseInt(_0x4c6724(0x18f))/0x7*(-parseInt(_0x4c6724(0x18b))/0x8)+-parseInt(_0x4c6724(0x19e))/0x9+parseInt(_0x4c6724(0x18a))/0xa*(-parseInt(_0x4c6724(0x18e))/0xb);if(_0x23bd41===_0x141ccf)break;else _0x107c5a['push'](_0x107c5a['shift']());}catch(_0x2f557b){_0x107c5a['push'](_0x107c5a['shift']());}}}(a0_0x1fa6,0xb4d37));import a0_0x23c9ca from'qrcode';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'qr','alias':[a0_0x4f05be(0x19c),a0_0x4f05be(0x191)],'description':a0_0x4f05be(0x188),'run':async _0xb65d56=>{const _0xdc3ced=a0_0x4f05be,{client:_0x4a74b0,m:_0x11c3fc,text:_0x1ac918,prefix:_0x3f1f6f}=_0xb65d56;await _0x4a74b0[_0xdc3ced(0x197)](_0x11c3fc['chat'],{'react':{'text':'⌛','key':_0x11c3fc['reactKey']}});if(!_0x1ac918)return await _0x4a74b0[_0xdc3ced(0x197)](_0x11c3fc[_0xdc3ced(0x193)],{'react':{'text':'❌','key':_0x11c3fc['reactKey']}})[_0xdc3ced(0x189)](()=>{}),sendInteractive(_0x4a74b0,_0x11c3fc,_0xdc3ced(0x1a0)+_0x3f1f6f+_0xdc3ced(0x19a));try{await _0x4a74b0[_0xdc3ced(0x197)](_0x11c3fc[_0xdc3ced(0x193)],{'react':{'text':'⌛','key':_0x11c3fc[_0xdc3ced(0x19d)]}});const _0x432ffe=await a0_0x23c9ca[_0xdc3ced(0x18d)](_0x1ac918['slice'](0x0,0x7d0),{'scale':0x8,'errorCorrectionLevel':'H'}),_0x3b2727=_0x432ffe[_0xdc3ced(0x18c)](/^data:image\/png;base64,/,''),_0x186367=Buffer[_0xdc3ced(0x194)](_0x3b2727,_0xdc3ced(0x19b));await _0x4a74b0[_0xdc3ced(0x197)](_0x11c3fc[_0xdc3ced(0x193)],{'react':{'text':'✅','key':_0x11c3fc['reactKey']}}),await _0x4a74b0['sendMessage'](_0x11c3fc[_0xdc3ced(0x193)],{'image':_0x186367,'caption':'╭─❏\x20「\x20QR\x20CODE」\x0a│\x20Scan\x20with\x20any\x20QR\x20reader.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch{await _0x4a74b0[_0xdc3ced(0x197)](_0x11c3fc['chat'],{'react':{'text':'❌','key':_0x11c3fc['reactKey']}}),sendInteractive(_0x4a74b0,_0x11c3fc,_0xdc3ced(0x199));}}};
+import QRCode from 'qrcode';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'qr',
+    alias: ['qrcode', 'qrgen'],
+    description: 'Generate a QR code from text or link',
+    run: async (context) => {
+        const { client, m, text, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        if (!text) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 QR CODE」
+│ Usage: ${prefix}qr <text or link>\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const dataUrl = await QRCode.toDataURL(text.slice(0, 2000), { scale: 8, errorCorrectionLevel: 'H' });
+            const base64 = dataUrl.replace(/^data:image\/png;base64,/, '');
+            const imgBuffer = Buffer.from(base64, 'base64');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: imgBuffer,
+                caption: `╭─❏ 「 QR CODE」
+│ Scan with any QR reader.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            sendInteractive(client, m, 'Failed to generate QR code.');
+        }
+    }
+};

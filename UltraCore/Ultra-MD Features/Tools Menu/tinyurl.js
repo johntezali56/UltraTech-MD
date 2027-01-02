@@ -1,1 +1,105 @@
-function a0_0x28c8(_0x3e5ed5,_0x4c7c39){_0x3e5ed5=_0x3e5ed5-0x153;const _0x2b1435=a0_0x2b14();let _0x28c8a7=_0x2b1435[_0x3e5ed5];return _0x28c8a7;}const a0_0x4d8122=a0_0x28c8;function a0_0x2b14(){const _0x5b2f59=['reactKey','Shorten\x20URLs\x20with\x20TinyURL','https://','chat','Invalid\x20response','584283GnGJta','7225470zUXafV','Invalid\x20URL\x20format.\x20🔗','open_url','trim','now','data','startsWith','status','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36','682570wdpywP','15841602lTZmVy','stringify','\x0a\x0aShortened\x20URL:\x0a','sendMessage','shortlink','get','message','cta_copy','Original\x20URL:\x0a','16NncgLW','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','📋\x20Copy\x20Short\x20URL','143144pHzyAn','copy_shorturl','N/A','Shorten\x20error:','tinyurl','72kTsCRT','ENOTFOUND','2525769UHTiYo','https://is.gd/create.php?format=simple&url=','includes','✅\x20URL\x20SHORTENED\x20SUCCESSFULLY','23375dDPuAm','short','Shortener\x20returned\x20invalid\x20response','Can\x27t\x20reach\x20API\x20server.\x20🌐','You\x20forgot\x20the\x20URL.\x0aExample:\x20.shorten\x20https://github.com/johntezali56/UltraTech-MD'];a0_0x2b14=function(){return _0x5b2f59;};return a0_0x2b14();}(function(_0x5615d0,_0xc39bc9){const _0x2f34ce=a0_0x28c8,_0x17381b=_0x5615d0();while(!![]){try{const _0x48e86e=parseInt(_0x2f34ce(0x16e))/0x1+parseInt(_0x2f34ce(0x163))/0x2+-parseInt(_0x2f34ce(0x16a))/0x3+parseInt(_0x2f34ce(0x160))/0x4*(-parseInt(_0x2f34ce(0x156))/0x5)+parseInt(_0x2f34ce(0x179))/0x6+parseInt(_0x2f34ce(0x178))/0x7*(-parseInt(_0x2f34ce(0x168))/0x8)+parseInt(_0x2f34ce(0x157))/0x9;if(_0x48e86e===_0xc39bc9)break;else _0x17381b['push'](_0x17381b['shift']());}catch(_0x5d801f){_0x17381b['push'](_0x17381b['shift']());}}}(a0_0x2b14,0xe0a6a));import a0_0x63d4ca from'axios';export default{'name':a0_0x4d8122(0x167),'aliases':[a0_0x4d8122(0x15b),a0_0x4d8122(0x16f)],'description':a0_0x4d8122(0x174),'run':async _0x1c355c=>{const _0x482fb2=a0_0x4d8122,{client:_0x5683bd,m:_0x29cc55,text:_0x9da52}=_0x1c355c;await _0x5683bd['sendMessage'](_0x29cc55[_0x482fb2(0x176)],{'react':{'text':'⌛','key':_0x29cc55[_0x482fb2(0x173)]}});const _0x5382ec=_0x29c370=>{const _0x6a7e22=_0x482fb2;return'╭─❏\x20「\x20TINYURL\x20」\x0a│\x20'+_0x29c370+_0x6a7e22(0x161);};if(!_0x9da52)return _0x5683bd[_0x482fb2(0x15a)](_0x29cc55[_0x482fb2(0x176)],{'text':_0x5382ec(_0x482fb2(0x172))});let _0x1374d3=_0x9da52[_0x482fb2(0x17c)]();!_0x1374d3[_0x482fb2(0x153)]('http://')&&!_0x1374d3[_0x482fb2(0x153)]('https://')&&(_0x1374d3=_0x482fb2(0x175)+_0x1374d3);try{await _0x5683bd[_0x482fb2(0x15a)](_0x29cc55['chat'],{'react':{'text':'⌛','key':_0x29cc55['reactKey']}});const _0x3f6483=encodeURIComponent(_0x1374d3);let _0x4e53ec='',_0x70a370=_0x482fb2(0x165);const _0x4104d0=Date[_0x482fb2(0x17d)]();try{const _0x5342d2=await a0_0x63d4ca[_0x482fb2(0x15c)]('https://tinyurl.com/api-create.php?url='+_0x3f6483,{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36'},'timeout':0x3a98}),_0x395eda=String(_0x5342d2[_0x482fb2(0x17e)]||'')[_0x482fb2(0x17c)]();if(!/^https?:\/\/tinyurl\.com\//i['test'](_0x395eda))throw new Error('TinyURL\x20returned\x20invalid\x20response');_0x4e53ec=_0x395eda;}catch{const _0x46038f=await a0_0x63d4ca[_0x482fb2(0x15c)](_0x482fb2(0x16b)+_0x3f6483,{'headers':{'User-Agent':_0x482fb2(0x155)},'timeout':0x3a98}),_0x3289a0=String(_0x46038f[_0x482fb2(0x17e)]||'')['trim']();if(!/^https?:\/\//i['test'](_0x3289a0))throw new Error(_0x482fb2(0x170));_0x4e53ec=_0x3289a0;}_0x70a370=Date[_0x482fb2(0x17d)]()-_0x4104d0+'ms',await _0x5683bd[_0x482fb2(0x15a)](_0x29cc55['chat'],{'react':{'text':'✅','key':_0x29cc55[_0x482fb2(0x173)]}}),await _0x5683bd['sendMessage'](_0x29cc55['chat'],{'interactiveMessage':{'header':_0x482fb2(0x16d),'title':_0x482fb2(0x15f)+_0x1374d3+_0x482fb2(0x159)+_0x4e53ec+'\x0a\x0aResponse\x20Time:\x20'+_0x70a370,'buttons':[{'name':_0x482fb2(0x15e),'buttonParamsJson':JSON[_0x482fb2(0x158)]({'display_text':_0x482fb2(0x162),'id':_0x482fb2(0x164),'copy_code':_0x4e53ec})},{'name':_0x482fb2(0x15e),'buttonParamsJson':JSON['stringify']({'display_text':'🌐\x20Open\x20in\x20Browser','id':_0x482fb2(0x17b),'copy_code':_0x4e53ec})}]}});}catch(_0x5a3d09){console['error'](_0x482fb2(0x166),_0x5a3d09),await _0x5683bd[_0x482fb2(0x15a)](_0x29cc55[_0x482fb2(0x176)],{'react':{'text':'❌','key':_0x29cc55['reactKey']}});let _0x30ca08='Failed\x20to\x20shorten\x20URL,\x20your\x20link\x20is\x20probably\x20trash.\x20';if(_0x5a3d09['response']?.[_0x482fb2(0x154)]===0x190)_0x30ca08+=_0x482fb2(0x17a);else{if(_0x5a3d09['response']?.['status']===0x1ad)_0x30ca08+='Rate\x20limit\x20exceeded.\x20Try\x20again\x20later.\x20⏳';else{if(_0x5a3d09[_0x482fb2(0x15d)][_0x482fb2(0x16c)]('timeout'))_0x30ca08+='API\x20timeout,\x20your\x20link\x20is\x20too\x20heavy.\x20⏱️';else{if(_0x5a3d09[_0x482fb2(0x15d)]['includes'](_0x482fb2(0x169)))_0x30ca08+=_0x482fb2(0x171);else _0x5a3d09[_0x482fb2(0x15d)]['includes'](_0x482fb2(0x177))?_0x30ca08+='API\x20returned\x20garbage.\x20🗑️':_0x30ca08+='Error:\x20'+_0x5a3d09[_0x482fb2(0x15d)];}}}await _0x5683bd[_0x482fb2(0x15a)](_0x29cc55[_0x482fb2(0x176)],{'text':_0x5382ec(_0x30ca08)});}}};
+import axios from 'axios';
+
+export default {
+    name: 'tinyurl',
+    aliases: ['shortlink', 'short'],
+    description: 'Shorten URLs with TinyURL',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const formatStylishReply = (message) => {
+            return `╭─❏ 「 TINYURL 」\n│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        };
+
+        if (!text) {
+            return client.sendMessage(m.chat, {
+                text: formatStylishReply("You forgot the URL.\nExample: .shorten https://github.com/johntezali56/UltraTech-MD")
+            });
+        }
+
+        let url = text.trim();
+        
+        if (!url.startsWith('http://') && !url.startsWith('https://')) {
+            url = 'https://' + url;
+        }
+
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const encodedUrl = encodeURIComponent(url);
+            let shortUrl = '';
+            let responseTime = 'N/A';
+            const started = Date.now();
+
+            try {
+                const response = await axios.get(`https://tinyurl.com/api-create.php?url=${encodedUrl}`, {
+                    headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+                    timeout: 15000
+                });
+                const body = String(response.data || '').trim();
+                if (!/^https?:\/\/tinyurl\.com\//i.test(body)) throw new Error('TinyURL returned invalid response');
+                shortUrl = body;
+            } catch {
+                const response = await axios.get(`https://is.gd/create.php?format=simple&url=${encodedUrl}`, {
+                    headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+                    timeout: 15000
+                });
+                const body = String(response.data || '').trim();
+                if (!/^https?:\/\//i.test(body)) throw new Error('Shortener returned invalid response');
+                shortUrl = body;
+            }
+            responseTime = `${Date.now() - started}ms`;
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.sendMessage(m.chat, {
+                interactiveMessage: {
+                    header: `✅ URL SHORTENED SUCCESSFULLY`,
+                    title: `Original URL:\n${url}\n\nShortened URL:\n${shortUrl}\n\nResponse Time: ${responseTime}`,
+                    buttons: [
+                        {
+                            name: "cta_copy",
+                            buttonParamsJson: JSON.stringify({
+                                display_text: "📋 Copy Short URL",
+                                id: "copy_shorturl",
+                                copy_code: shortUrl
+                            })
+                        },
+                        {
+                            name: "cta_copy",
+                            buttonParamsJson: JSON.stringify({
+                                display_text: "🌐 Open in Browser",
+                                id: "open_url",
+                                copy_code: shortUrl
+                            })
+                        }
+                    ]
+                }
+            });
+
+        } catch (error) {
+            console.error('Shorten error:', error);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+
+            let errorMessage = "Failed to shorten URL, your link is probably trash. ";
+            
+            if (error.response?.status === 400) {
+                errorMessage += "Invalid URL format. 🔗";
+            } else if (error.response?.status === 429) {
+                errorMessage += "Rate limit exceeded. Try again later. ⏳";
+            } else if (error.message.includes('timeout')) {
+                errorMessage += "API timeout, your link is too heavy. ⏱️";
+            } else if (error.message.includes('ENOTFOUND')) {
+                errorMessage += "Can't reach API server. 🌐";
+            } else if (error.message.includes('Invalid response')) {
+                errorMessage += "API returned garbage. 🗑️";
+            } else {
+                errorMessage += `Error: ${error.message}`;
+            }
+
+            await client.sendMessage(m.chat, {
+                text: formatStylishReply(errorMessage)
+            });
+        }
+    } };

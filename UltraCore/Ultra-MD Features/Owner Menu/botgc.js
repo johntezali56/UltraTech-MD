@@ -1,1 +1,93 @@
-const a0_0x49010b=a0_0x2faa;function a0_0x34a2(){const _0x502c3f=['split','\x20members\x0a│\x20\x20\x20\x20🔗\x20','│\x20\x20.botgc\x20leave\x201,2,3\x20—\x20leave\x20multiple','│\x20\x20.botgc\x20leave\x201\x20—\x20leave\x20group\x20#1','BOT\x20GROUPS','622194UlMGTt','success','length','1075731EEDUNU','count','\x0a│\x20\x20❌\x20','│\x20✅\x20Left:\x20','map','892556NsszCx','subject','chat','│\x20Use\x20.botgc\x20to\x20see\x20numbered\x20list.','leave','reactKey','152VptlqG','num','57726LlOCzs','╭─❏\x20「\x20','message','participants','error','│\x20\x20.botgc\x20leave\x201\x202\x203\x20—\x20also\x20works','filter','\x0a│\x20❌\x20Failed:\x20','failed','sendMessage','463555OZYbrO','BOTGC\x20LEAVE','│\x20Usage:','262241LgUGEn','push','BOTGC\x20LEAVE\x20REPORT','\x0a│\x20','\x0a│\x20\x20✅\x20','│\x20Error\x20accessing\x20bot\x20groups.\x0a│\x20','58686ZdNQXi','join','\x0a│\x0a│\x20💡\x20Use\x20.botgc\x20leave\x20<num>\x20or\x20.botgc\x20leave\x20all','」\x0a│\x0a','toLowerCase','ERROR','slice','trim','│\x20\x20.botgc\x20leave\x20all\x20—\x20leave\x20all\x20groups'];a0_0x34a2=function(){return _0x502c3f;};return a0_0x34a2();}(function(_0x5a5617,_0x531436){const _0x77a0f4=a0_0x2faa,_0x2d0b36=_0x5a5617();while(!![]){try{const _0xb71d46=parseInt(_0x77a0f4(0x19a))/0x1+parseInt(_0x77a0f4(0x1ad))/0x2+-parseInt(_0x77a0f4(0x18d))/0x3+-parseInt(_0x77a0f4(0x192))/0x4+-parseInt(_0x77a0f4(0x1a4))/0x5+parseInt(_0x77a0f4(0x18a))/0x6+-parseInt(_0x77a0f4(0x1a7))/0x7*(-parseInt(_0x77a0f4(0x198))/0x8);if(_0xb71d46===_0x531436)break;else _0x2d0b36['push'](_0x2d0b36['shift']());}catch(_0x131a19){_0x2d0b36['push'](_0x2d0b36['shift']());}}}(a0_0x34a2,0x37b2a));import a0_0x2286fc from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=(_0x1aa392,_0x12b17b)=>a0_0x49010b(0x19b)+_0x1aa392+a0_0x49010b(0x1b0)+_0x12b17b+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';function a0_0x2faa(_0x55d4c2,_0x363b4f){_0x55d4c2=_0x55d4c2-0x181;const _0x34a24=a0_0x34a2();let _0x2faa45=_0x34a24[_0x55d4c2];return _0x2faa45;}export default async _0x4b20c2=>{await a0_0x2286fc(_0x4b20c2,async()=>{const _0x2f80f5=a0_0x2faa,{client:_0x4293dc,m:_0x5114b6,args:_0x4c9065}=_0x4b20c2;await _0x4293dc['sendMessage'](_0x5114b6['chat'],{'react':{'text':'⌛','key':_0x5114b6[_0x2f80f5(0x197)]}});try{const _0x2b2f41=await _0x4293dc['groupFetchAllParticipating'](),_0x2f7b0e=Object['entries'](_0x2b2f41)[_0x2f80f5(0x191)](([_0x2483b2,_0x3a3c0e],_0xa2b96c)=>({'num':_0xa2b96c+0x1,'id':_0x2483b2,'subject':_0x3a3c0e[_0x2f80f5(0x193)]||_0x2483b2,'count':_0x3a3c0e[_0x2f80f5(0x19d)]?.[_0x2f80f5(0x18c)]||0x0})),_0x115539=(_0x4c9065[0x0]||'')[_0x2f80f5(0x1b1)]();if(_0x115539===_0x2f80f5(0x196)){const _0x4c3204=_0x4c9065['slice'](0x1)[_0x2f80f5(0x1ae)]('\x20')[_0x2f80f5(0x183)]();if(!_0x4c3204)return await _0x4293dc['sendMessage'](_0x5114b6['chat'],{'react':{'text':'❌','key':_0x5114b6['reactKey']}}),sendInteractive(_0x4293dc,_0x5114b6,fmt(_0x2f80f5(0x1a5),[_0x2f80f5(0x1a6),_0x2f80f5(0x184),_0x2f80f5(0x188),_0x2f80f5(0x187),_0x2f80f5(0x19f),'│',_0x2f80f5(0x195)][_0x2f80f5(0x1ae)]('\x0a')));let _0x4aeb13=[];if(_0x4c3204==='all')_0x4aeb13=_0x2f7b0e;else{const _0x3655be=_0x4c3204[_0x2f80f5(0x185)](/[\s,]+/)[_0x2f80f5(0x191)](_0x55b9cd=>parseInt(_0x55b9cd['trim'](),0xa))[_0x2f80f5(0x1a0)](_0x55e9cf=>!isNaN(_0x55e9cf));_0x4aeb13=_0x2f7b0e['filter'](_0x31483b=>_0x3655be['includes'](_0x31483b[_0x2f80f5(0x199)]));if(!_0x4aeb13[_0x2f80f5(0x18c)])return await _0x4293dc['sendMessage'](_0x5114b6[_0x2f80f5(0x194)],{'react':{'text':'❌','key':_0x5114b6['reactKey']}}),sendInteractive(_0x4293dc,_0x5114b6,fmt('BOTGC\x20LEAVE','│\x20No\x20valid\x20group\x20numbers\x20found.\x0a│\x20Use\x20.botgc\x20to\x20see\x20the\x20numbered\x20list.'));}await _0x4293dc['sendMessage'](_0x5114b6[_0x2f80f5(0x194)],{'react':{'text':'⌛','key':_0x5114b6['reactKey']}});const _0x11d8fa={'success':[],'failed':[]};for(const _0x900f9e of _0x4aeb13){try{await _0x4293dc['groupLeave'](_0x900f9e['id']),_0x11d8fa[_0x2f80f5(0x18b)][_0x2f80f5(0x1a8)](_0x900f9e['subject']);}catch(_0x46c900){_0x11d8fa[_0x2f80f5(0x1a2)][_0x2f80f5(0x1a8)]({'name':_0x900f9e[_0x2f80f5(0x193)],'error':(_0x46c900[_0x2f80f5(0x19c)]||'')[_0x2f80f5(0x182)](0x0,0x3c)});}await new Promise(_0x37f6e7=>setTimeout(_0x37f6e7,0x258));}await _0x4293dc[_0x2f80f5(0x1a3)](_0x5114b6[_0x2f80f5(0x194)],{'react':{'text':'✅','key':_0x5114b6[_0x2f80f5(0x197)]}});let _0x3d6d0f=_0x2f80f5(0x190)+_0x11d8fa[_0x2f80f5(0x18b)]['length']+_0x2f80f5(0x1a1)+_0x11d8fa[_0x2f80f5(0x1a2)]['length'];if(_0x11d8fa[_0x2f80f5(0x18b)][_0x2f80f5(0x18c)]){_0x3d6d0f+='\x0a│';for(const _0x12e978 of _0x11d8fa['success'])_0x3d6d0f+=_0x2f80f5(0x1ab)+_0x12e978;}if(_0x11d8fa[_0x2f80f5(0x1a2)]['length']){_0x3d6d0f+='\x0a│';for(const _0xacfaa of _0x11d8fa[_0x2f80f5(0x1a2)])_0x3d6d0f+=_0x2f80f5(0x18f)+_0xacfaa['name']+':\x20'+_0xacfaa[_0x2f80f5(0x19e)];}return sendInteractive(_0x4293dc,_0x5114b6,fmt(_0x2f80f5(0x1a9),_0x3d6d0f));}if(!_0x2f7b0e[_0x2f80f5(0x18c)])return await _0x4293dc['sendMessage'](_0x5114b6[_0x2f80f5(0x194)],{'react':{'text':'❌','key':_0x5114b6['reactKey']}}),sendInteractive(_0x4293dc,_0x5114b6,fmt(_0x2f80f5(0x189),'│\x20Bot\x20is\x20not\x20in\x20any\x20groups.'));let _0x4213a4='│\x20Total:\x20'+_0x2f7b0e['length']+'\x0a│';for(const _0x728247 of _0x2f7b0e){_0x4213a4+=_0x2f80f5(0x1aa)+_0x728247[_0x2f80f5(0x199)]+'.\x20'+_0x728247['subject']+'\x0a│\x20\x20\x20\x20👥\x20'+_0x728247[_0x2f80f5(0x18e)]+_0x2f80f5(0x186)+_0x728247['id']+'\x0a│';}return _0x4213a4+=_0x2f80f5(0x1af),await _0x4293dc['sendMessage'](_0x5114b6['chat'],{'react':{'text':'✅','key':_0x5114b6[_0x2f80f5(0x197)]}}),sendInteractive(_0x4293dc,_0x5114b6,fmt('BOT\x20GROUPS',_0x4213a4));}catch(_0x296167){return await _0x4293dc[_0x2f80f5(0x1a3)](_0x5114b6[_0x2f80f5(0x194)],{'react':{'text':'❌','key':_0x5114b6[_0x2f80f5(0x197)]}}),sendInteractive(_0x4293dc,_0x5114b6,fmt(_0x2f80f5(0x181),_0x2f80f5(0x1ac)+_0x296167[_0x2f80f5(0x19c)]));}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (title, msg) => `╭─❏ 「 ${title}」\n│\n${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        try {
+            const allGroups = await client.groupFetchAllParticipating();
+            const groups = Object.entries(allGroups).map(([id, meta], idx) => ({
+                num: idx + 1,
+                id,
+                subject: meta.subject || id,
+                count: meta.participants?.length || 0
+            }));
+
+            const sub = (args[0] || '').toLowerCase();
+
+            if (sub === 'leave') {
+                const raw = args.slice(1).join(' ').trim();
+
+                if (!raw) {
+                    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                    return sendInteractive(client, m, fmt('BOTGC LEAVE', [
+                        '│ Usage:',
+                        '│  .botgc leave all — leave all groups',
+                        '│  .botgc leave 1 — leave group #1',
+                        '│  .botgc leave 1,2,3 — leave multiple',
+                        '│  .botgc leave 1 2 3 — also works',
+                        '│',
+                        '│ Use .botgc to see numbered list.'
+                    ].join('\n')));
+                }
+
+                let toLeave = [];
+                if (raw === 'all') {
+                    toLeave = groups;
+                } else {
+                    const nums = raw.split(/[\s,]+/).map(n => parseInt(n.trim(), 10)).filter(n => !isNaN(n));
+                    toLeave = groups.filter(g => nums.includes(g.num));
+                    if (!toLeave.length) {
+                        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                        return sendInteractive(client, m, fmt('BOTGC LEAVE', '│ No valid group numbers found.\n│ Use .botgc to see the numbered list.'));
+                    }
+                }
+
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                const results = { success: [], failed: [] };
+                for (const g of toLeave) {
+                    try {
+                        await client.groupLeave(g.id);
+                        results.success.push(g.subject);
+                    } catch (e) {
+                        results.failed.push({ name: g.subject, error: (e.message || '').slice(0, 60) });
+                    }
+                    await new Promise(r => setTimeout(r, 600));
+                }
+
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                let report = `│ ✅ Left: ${results.success.length}\n│ ❌ Failed: ${results.failed.length}`;
+                if (results.success.length) {
+                    report += '\n│';
+                    for (const s of results.success) report += `\n│  ✅ ${s}`;
+                }
+                if (results.failed.length) {
+                    report += '\n│';
+                    for (const f of results.failed) report += `\n│  ❌ ${f.name}: ${f.error}`;
+                }
+                return sendInteractive(client, m, fmt('BOTGC LEAVE REPORT', report));
+            }
+
+            if (!groups.length) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                return sendInteractive(client, m, fmt('BOT GROUPS', '│ Bot is not in any groups.'));
+            }
+
+            let lines = `│ Total: ${groups.length}\n│`;
+            for (const g of groups) {
+                lines += `\n│ ${g.num}. ${g.subject}\n│    👥 ${g.count} members\n│    🔗 ${g.id}\n│`;
+            }
+            lines += '\n│\n│ 💡 Use .botgc leave <num> or .botgc leave all';
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, fmt('BOT GROUPS', lines));
+        } catch (e) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, fmt('ERROR', `│ Error accessing bot groups.\n│ ${e.message}`));
+        }
+    });
+};

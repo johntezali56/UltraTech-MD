@@ -1,1 +1,8 @@
-var a0_0x1d6a8b=a0_0x2724;(function(_0x5c309c,_0x4a87d4){var _0x1c5c20=a0_0x2724,_0x5d1b3b=_0x5c309c();while(!![]){try{var _0x3ba5e2=parseInt(_0x1c5c20(0xee))/0x1+-parseInt(_0x1c5c20(0xf1))/0x2*(-parseInt(_0x1c5c20(0xed))/0x3)+-parseInt(_0x1c5c20(0xf6))/0x4+parseInt(_0x1c5c20(0xef))/0x5+-parseInt(_0x1c5c20(0xf3))/0x6*(parseInt(_0x1c5c20(0xf2))/0x7)+parseInt(_0x1c5c20(0xf5))/0x8*(-parseInt(_0x1c5c20(0xf9))/0x9)+parseInt(_0x1c5c20(0xf4))/0xa*(-parseInt(_0x1c5c20(0xf8))/0xb);if(_0x3ba5e2===_0x4a87d4)break;else _0x5d1b3b['push'](_0x5d1b3b['shift']());}catch(_0x9a54ef){_0x5d1b3b['push'](_0x5d1b3b['shift']());}}}(a0_0x5c3e,0x2db64));function a0_0x2724(_0x13bbd6,_0x9267f6){_0x13bbd6=_0x13bbd6-0xea;var _0x5c3eff=a0_0x5c3e();var _0x2724d0=_0x5c3eff[_0x13bbd6];return _0x2724d0;}function a0_0x5c3e(){var _0x154ed0=['130285tGKGtT','1594860Tsbjil','removebadword','4174OHjjxY','126Lsifkx','22764otehTL','4170jhMsNh','8VElekd','226128nteLrU','remove','2970gtWTCR','1066698ByUXyn','Remove\x20a\x20custom\x20bad\x20word\x20from\x20this\x20group.\x20Usage:\x20.removebadword\x20<word>','rbw','unflagword','135qjuBQs'];a0_0x5c3e=function(){return _0x154ed0;};return a0_0x5c3e();}import{badwordManage}from'./antibadword.js';export default{'name':a0_0x1d6a8b(0xf0),'aliases':[a0_0x1d6a8b(0xec),a0_0x1d6a8b(0xeb),'removeword','delbadword'],'description':a0_0x1d6a8b(0xea),'run':_0x3a48e3=>badwordManage(_0x3a48e3,a0_0x1d6a8b(0xf7))};
+import { badwordManage } from './antibadword.js';
+
+export default {
+    name: 'removebadword',
+    aliases: ['unflagword', 'rbw', 'removeword', 'delbadword'],
+    description: 'Remove a custom bad word from this group. Usage: .removebadword <word>',
+    run: (context) => badwordManage(context, 'remove')
+};

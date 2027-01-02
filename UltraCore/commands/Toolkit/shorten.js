@@ -1,1 +1,9 @@
-const a0_0x4a8de6=a0_0x4fbc;(function(_0x361b81,_0x49c2e2){const _0x495893=a0_0x4fbc,_0x2fe80d=_0x361b81();while(!![]){try{const _0x1f0f5a=-parseInt(_0x495893(0xb0))/0x1+parseInt(_0x495893(0xad))/0x2*(parseInt(_0x495893(0xac))/0x3)+-parseInt(_0x495893(0xb7))/0x4*(-parseInt(_0x495893(0xb6))/0x5)+-parseInt(_0x495893(0xb4))/0x6+-parseInt(_0x495893(0xb3))/0x7*(-parseInt(_0x495893(0xae))/0x8)+-parseInt(_0x495893(0xb2))/0x9+-parseInt(_0x495893(0xb5))/0xa*(-parseInt(_0x495893(0xb1))/0xb);if(_0x1f0f5a===_0x49c2e2)break;else _0x2fe80d['push'](_0x2fe80d['shift']());}catch(_0x25b4c7){_0x2fe80d['push'](_0x2fe80d['shift']());}}}(a0_0x3b68,0xa33cc));import*as a0_0x55768d from'../../features/tools/shorten.js';const sourcePlugin=a0_0x55768d['default']??a0_0x55768d,legacyCategory='Tools\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x5e24c0=>_0x5e24c0&&typeof _0x5e24c0===a0_0x4a8de6(0xaf)?{..._0x5e24c0,'__legacyCategory':legacyCategory}:_0x5e24c0):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x3b68(){const _0x563fa9=['7010832LTFRKG','object','1255405mvKoIr','8014347wcbfMx','6145524btCebX','7nJJizs','4111674QpjdKK','20pIPrVe','5FKGywZ','19292ietDEp','1383WHaEkH','4138VXXKGr'];a0_0x3b68=function(){return _0x563fa9;};return a0_0x3b68();}function a0_0x4fbc(_0x22afd7,_0x1116fe){_0x22afd7=_0x22afd7-0xac;const _0x3b688a=a0_0x3b68();let _0x4fbc2e=_0x3b688a[_0x22afd7];return _0x4fbc2e;}export default wrappedPlugin;
+import * as sourceModule from "../../features/tools/shorten.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Tools Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

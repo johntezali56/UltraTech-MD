@@ -1,1 +1,41 @@
-(function(_0x5ca0cf,_0x433f49){const _0x31cd96=a0_0x2609,_0x4104ef=_0x5ca0cf();while(!![]){try{const _0x3cdfae=parseInt(_0x31cd96(0x175))/0x1+parseInt(_0x31cd96(0x173))/0x2*(-parseInt(_0x31cd96(0x179))/0x3)+-parseInt(_0x31cd96(0x17c))/0x4*(parseInt(_0x31cd96(0x17f))/0x5)+parseInt(_0x31cd96(0x163))/0x6+-parseInt(_0x31cd96(0x181))/0x7*(parseInt(_0x31cd96(0x165))/0x8)+-parseInt(_0x31cd96(0x16c))/0x9+parseInt(_0x31cd96(0x182))/0xa*(parseInt(_0x31cd96(0x17e))/0xb);if(_0x3cdfae===_0x433f49)break;else _0x4104ef['push'](_0x4104ef['shift']());}catch(_0x308c80){_0x4104ef['push'](_0x4104ef['shift']());}}}(a0_0x4f42,0x80422));import{sendInteractive}from'../../libraries/sendInteractive.js';import{nexrayGet,mediaBuffer}from'../../libraries/downloaderChain.js';function a0_0x2609(_0x130e2e,_0x5ce60e){_0x130e2e=_0x130e2e-0x163;const _0x4f42ec=a0_0x4f42();let _0x2609e9=_0x4f42ec[_0x130e2e];return _0x2609e9;}export default{'name':'threads','alias':['threadsdl','tdl'],'run':async _0x44e267=>{const _0x3ff252=a0_0x2609,{client:_0xaa7f3f,m:_0x30d2bc,text:_0x12cea7,prefix:_0x324b15}=_0x44e267;await _0xaa7f3f[_0x3ff252(0x180)](_0x30d2bc['chat'],{'react':{'text':'⌛','key':_0x30d2bc['reactKey']}})[_0x3ff252(0x171)](()=>{});const _0x4d9ed6=_0x3e85bb=>_0x3ff252(0x168)+_0x3e85bb+_0x3ff252(0x167);if(!_0x12cea7)return await _0xaa7f3f[_0x3ff252(0x180)](_0x30d2bc[_0x3ff252(0x174)],{'react':{'text':'❌','key':_0x30d2bc[_0x3ff252(0x16a)]}})[_0x3ff252(0x171)](()=>{}),sendInteractive(_0xaa7f3f,_0x30d2bc,_0x4d9ed6('Example:\x20'+_0x324b15+'threads\x20https://www.threads.net/@user/post/xxx'));if(!_0x12cea7['includes']('threads.net')&&!_0x12cea7[_0x3ff252(0x170)](_0x3ff252(0x172)))return await _0xaa7f3f[_0x3ff252(0x180)](_0x30d2bc['chat'],{'react':{'text':'❌','key':_0x30d2bc['reactKey']}})['catch'](()=>{}),sendInteractive(_0xaa7f3f,_0x30d2bc,_0x4d9ed6('That\x27s\x20not\x20a\x20Threads\x20link.'));try{const _0x3e882a=await nexrayGet(_0x3ff252(0x176),{'url':_0x12cea7[_0x3ff252(0x166)]()},0xea60);if(!_0x3e882a)throw new Error('Could\x20not\x20fetch\x20Threads\x20media');const _0x451f98=_0x3e882a[_0x3ff252(0x164)]||_0x3e882a[_0x3ff252(0x16f)]||'',_0x250411=_0x3e882a[_0x3ff252(0x17a)]?Array[_0x3ff252(0x177)](_0x3e882a[_0x3ff252(0x17a)])?_0x3e882a[_0x3ff252(0x17a)]:[_0x3e882a[_0x3ff252(0x17a)]]:Array['isArray'](_0x3e882a['images'])?_0x3e882a[_0x3ff252(0x17b)]:[];if(_0x451f98){const _0x4d4b3e=await mediaBuffer({'link':_0x451f98});await _0xaa7f3f['sendMessage'](_0x30d2bc[_0x3ff252(0x174)],{'video':_0x4d4b3e,'caption':_0x4d9ed6(''+(_0x3e882a[_0x3ff252(0x16b)]||_0x3ff252(0x17d))),'mimetype':_0x3ff252(0x16d)});}else{if(_0x250411['length'])for(const _0x41abb3 of _0x250411[_0x3ff252(0x16e)](0x0,0x5)){await _0xaa7f3f['sendMessage'](_0x30d2bc['chat'],{'image':{'url':_0x41abb3},'caption':_0x4d9ed6(''+(_0x3e882a[_0x3ff252(0x16b)]||'Threads\x20Image'))})[_0x3ff252(0x171)](()=>{});}else throw new Error('No\x20media\x20found\x20in\x20this\x20Threads\x20post');}await _0xaa7f3f['sendMessage'](_0x30d2bc['chat'],{'react':{'text':'✅','key':_0x30d2bc[_0x3ff252(0x16a)]}})[_0x3ff252(0x171)](()=>{});}catch(_0xda2eb5){console['error'](_0x3ff252(0x178),_0xda2eb5),await _0xaa7f3f[_0x3ff252(0x180)](_0x30d2bc[_0x3ff252(0x174)],{'react':{'text':'❌','key':_0x30d2bc[_0x3ff252(0x16a)]}})[_0x3ff252(0x171)](()=>{}),sendInteractive(_0xaa7f3f,_0x30d2bc,_0x4d9ed6('Failed:\x20'+_0xda2eb5[_0x3ff252(0x169)]));}}};function a0_0x4f42(){const _0x5d42ed=['14HRTLfJ','1765030qBUwAC','239640ulfDvz','video','4060608qinQjY','trim','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20THREADS」\x0a│\x20','message','reactKey','author','3514752AxhbTn','video/mp4','slice','video_url','includes','catch','threads.com','2636IHLbcp','chat','672959QEVtZN','/downloader/threads','isArray','threads\x20error:','1728NrsPKB','image','images','4HDZIME','Threads\x20Video','154XvBVUB','2468735EFFGTc','sendMessage'];a0_0x4f42=function(){return _0x5d42ed;};return a0_0x4f42();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { nexrayGet, mediaBuffer } from '../../libraries/downloaderChain.js';
+
+export default {
+  name: 'threads',
+  alias: ['threadsdl', 'tdl'],
+  run: async (context) => {
+    const { client, m, text, prefix } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+    const fmt = (msg) => `╭─❏ 「 THREADS」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, fmt(`Example: ${prefix}threads https://www.threads.net/@user/post/xxx`));
+    }
+    if (!text.includes('threads.net') && !text.includes('threads.com')) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, fmt("That's not a Threads link."));
+    }
+    try {
+      const res = await nexrayGet('/downloader/threads', { url: text.trim() }, 60000);
+      if (!res) throw new Error('Could not fetch Threads media');
+      const video = res.video || res.video_url || '';
+      const images = res.image ? (Array.isArray(res.image) ? res.image : [res.image]) : (Array.isArray(res.images) ? res.images : []);
+      if (video) {
+        const buf = await mediaBuffer({ link: video });
+        await client.sendMessage(m.chat, { video: buf, caption: fmt(`${res.author || 'Threads Video'}`), mimetype: 'video/mp4' });
+      } else if (images.length) {
+        for (const img of images.slice(0, 5)) {
+          await client.sendMessage(m.chat, { image: { url: img }, caption: fmt(`${res.author || 'Threads Image'}`) }).catch(() => {});
+        }
+      } else {
+        throw new Error('No media found in this Threads post');
+      }
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    } catch (e) {
+      console.error('threads error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      sendInteractive(client, m, fmt(`Failed: ${e.message}`));
+    }
+  }
+};

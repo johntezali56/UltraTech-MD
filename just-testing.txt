@@ -1,0 +1,128 @@
+ULTRATECH-MD — HANDOFF / TESTING WORK PROMPT
+=============================================
+
+PURPOSE
+-------
+This file is the working brief for a second LLM continuing the Toxic-MD feature audit and reliability work. You are working in the PRIVATE repository johntezali56/UltraTech-MD-backup- on branch: handoff.
+
+REFERENCE AND BRANCH RULES (NON-NEGOTIABLE)
+-------------------------------------------
+1. Treat main as READ-ONLY reference material. Never commit, push, edit, reset, rebase, merge into, or otherwise change main.
+2. Do all work only on branch handoff. Do not change integration/toxic-reliability; that is the first LLM's independent work branch.
+3. Do not merge either branch into main. No pull request merge, cherry-pick into main, or default-branch changes.
+4. Do not overwrite user changes. Inspect current branch state before every batch of edits.
+5. Do not copy Toxic-MD wholesale. Port only compatible, useful features and adapt them to UltraTech-MD's architecture and security model.
+6. Do not add duplicate commands. Audit existing command names, aliases, feature folders, command order manifest, and implementation before adding anything.
+7. Do not introduce secrets, tokens, credentials, session files, or private environment values into source control.
+8. Do not claim a feature works unless it has been tested. Distinguish static review, syntax checks, CI, and live WhatsApp runtime tests.
+9. Keep changes incremental, documented, and limited to this task. Stop at the first failed check; report the exact failure and fix rather than layering speculative patches.
+10. Do not merge or tell the user to start testing until both LLMs' work has been compared and the user has reviewed the differences and flaws.
+
+REPOSITORY CONTEXT
+------------------
+Private repo: johntezali56/UltraTech-MD-backup-
+Read-only baseline: main
+First LLM branch: integration/toxic-reliability
+Your branch: handoff
+Reference project: https://github.com/xhclintohn/Toxic-MD
+
+The handoff branch was created from integration/toxic-reliability after its initial reliability work. It therefore contains all files and commits present on that branch at the handoff point. Continue from this branch; do not recreate or replace its history.
+
+At handoff, integration/toxic-reliability was 5 commits ahead of main and 0 behind, with these prior branch changes:
+- UltraCore/engine.js: handles connectionReplaced as a terminal session condition, clears reconnect timer and exits with code 78; logged-out/401 is also terminal.
+- bootstrap.js: treats exit code 78 as terminal and disables automatic restart.
+- UltraCore/libraries/usernameResolver.js: recognizes @hosted.lid.
+- UltraCore/libraries/lidResolver.js: shared LID checks cover @lid and @hosted.lid.
+
+First LLM then made two additional commits on integration/toxic-reliability:
+- 8506ddb4591675b180bc3b8af583edacc56bcbe5 — scripts/project.js validator expected version updated from stale 1.4.3 to package.json version 1.4.6.
+- 615428ed8993f7900503cac0eb6acf6e7abb6939 — UltraCore/handlers/commandHandler.js records detailed command import failures and rejects commandsReady after loading if any command or fallback feature failed to import. engine.js awaits commandsReady, so startup now fails visibly rather than silently booting with missing commands. Verify compatibility and test this behavior; do not weaken it without evidence.
+
+Current package facts observed:
+- package.json version 1.4.6
+- Node engine >=22.5.0
+- ESM project ("type": "module")
+- Baileys dependency is github:xhclintohn/Baileys#test
+- npm run check executes node scripts/project.js
+- UltraCore/engine.js awaits commandsReady during startup.
+
+Architecture observations:
+- Primary command tree: UltraCore/commands/
+- Additive feature tree: UltraCore/features/
+- Loader recursively discovers nested command files and feature-folder commands.
+- Command exports supported by loader: default function; default object { name, run }; or array of { name, run }.
+- Commands are ordered by UltraCore/commands-order.json.
+- Command names are normalized through COMMAND_RENAMES and aliases in UltraCore/handlers/commandHandler.js.
+- Existing Media, Games, Community, and Internet command directories are populated. Examples include Games/chess.js, coinflip.js, dice.js, ttt.js; Media/sticker.js, toimg.js, togif.js, tts.js; Community/afk.js, poll.js, vote.js, attendance-adjacent group utilities, and many moderation tools; Internet has Instagram, TikTok, YouTube, Spotify, wallpaper, image search, web search, and other downloaders.
+- The project uses ESM imports with explicit relative paths; follow the existing wrappers and manifest convention.
+- UltraTech has its own owner/developer guard. Any privileged command must use UltraTech's existing access checks, not hardcoded Toxic-MD developer JIDs.
+
+TOXIC-MD FEATURE AUDIT SCOPE
+----------------------------
+Compare each item against both UltraCore/commands and UltraCore/features. Record whether it is:
+(A) already present and equivalent,
+(B) present but materially weaker / incomplete,
+(C) absent and suitable to port,
+(D) unsuitable / unsafe / incompatible, with reason.
+
+Feature candidates identified from the earlier Toxic-MD comparison:
+1. Quiz game suite: .quiz categories (logo, anime, food, flag, word), .hint, .surrender.
+2. Group attendance: .mulaiabsen, .absen, .cekabsen, .hapusabsen.
+3. .minesweeper.
+4. .suit (rock-paper-scissors).
+5. Did-you-mean command suggestions, opt-in/off by default; user setting command such as .on didyoumean.
+6. .pixeldrain downloader.
+7. .wait anime screenshot identification.
+8. .memegen.
+9. .igstalk.
+10. .kusonime.
+11. .artinama.
+12. .ayah.
+13. True/false sticker reactions, only when stickerreact is enabled.
+14. Backend/provider fallbacks for wallpaper, TTS, screenshot, and chess board rendering.
+15. Anti-DM behavior only if genuinely useful; must default OFF and use UltraTech owner/sudo rules, never Toxic hardcoded developer exemptions.
+16. .vv2 must not replace UltraTech's existing .vvx unless a specific capability gap is demonstrated; UltraTech's current .vvx is more comprehensive.
+17. Do not wholesale copy Toxic session repair/pairing logic. Preserve UltraTech's architecture and prior LID/session fixes.
+
+Implementation requirements:
+- Build a feature-by-feature matrix before coding.
+- For every candidate, locate the exact Toxic source implementation and all dependencies/API assumptions.
+- Locate UltraTech equivalents and identify collisions, alias conflicts, and category placement.
+- Port only the missing or materially improved features.
+- Keep all imports valid for Node >=22.5 and the pinned Baileys fork.
+- Respect command order manifest and command wrapper conventions.
+- Add per-chat/per-group state with cleanup/expiry where needed; avoid global shared game/attendance state.
+- Validate user input, permissions, group-only constraints, and concurrency.
+- Avoid external APIs with unknown availability; add bounded timeouts and useful user-facing errors.
+- Provider fallbacks must preserve existing primary provider behavior and must not leak API keys.
+- Keep did-you-mean disabled by default and user-configurable.
+- Keep sticker reaction behavior gated behind its existing setting.
+- Do not silently swallow import/runtime failures.
+- Add focused tests or validation checks where the repository supports them.
+
+REQUIRED HANDOFF OUTPUT
+-----------------------
+Before declaring your work complete:
+1. Provide a feature matrix with status and source paths.
+2. List every file changed and why.
+3. Explain dependencies, API assumptions, permissions, and any new settings.
+4. Run npm run check and any targeted tests available. If dependencies are unavailable, report that limitation exactly.
+5. Do not run repeated workflows or poll CI in a loop. Trigger/inspect one run and report its URL/status.
+6. Do not claim live WhatsApp behavior has been tested unless it was.
+7. Commit all your work to handoff and provide the commit SHA.
+8. Do not touch main or integration/toxic-reliability.
+
+INDEPENDENT REVIEW PLAN
+----------------------
+When both LLMs have finished:
+- First LLM compares integration/toxic-reliability against main.
+- Then compare integration/toxic-reliability against handoff and review every overlapping file and feature.
+- Resolve conflicts by preserving the safer, more complete implementation; do not automatically favor either branch.
+- Produce a concise flaw list and a combined change inventory for the user.
+- User will identify flaws and request corrections.
+- Only after user explicitly approves the final comparison and says testing is ready, tell the user: "Start testing".
+- Until then, do not merge to main and do not ask the user to test an incomplete branch.
+
+COMMUNICATION
+-------------
+Be concise and factual. Report exact branch names, commit SHAs, changed paths, validation results, and workflow links. Never imply main was changed. If a decision materially affects compatibility or behavior, explain the trade-off and ask only the necessary question.

@@ -1,1 +1,25 @@
-const a0_0x2a18bc=a0_0x57d4;function a0_0x1ef0(){const _0x3ada65=['1267390YgDUkN','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20No\x20hugs\x20available!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','173724yjEsDg','198438YjeVrY','691204xihVti','╭─❏\x20「\x20Hᴜɢ」\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','sendMessage','1gJvuum','glomp','9qrWbOX','reactKey','animehug','chat','1925070MHLNBR','35LSesTO','4105456sPOzha','44539CwaSAu','18OFCyMk','hug','768YuJCqw'];a0_0x1ef0=function(){return _0x3ada65;};return a0_0x1ef0();}(function(_0x2dde46,_0xfa966d){const _0x2967ad=a0_0x57d4,_0x300bc0=_0x2dde46();while(!![]){try{const _0x20bb44=-parseInt(_0x2967ad(0x88))/0x1*(parseInt(_0x2967ad(0x85))/0x2)+parseInt(_0x2967ad(0x92))/0x3*(-parseInt(_0x2967ad(0x83))/0x4)+-parseInt(_0x2967ad(0x95))/0x5+-parseInt(_0x2967ad(0x84))/0x6*(-parseInt(_0x2967ad(0x8f))/0x7)+-parseInt(_0x2967ad(0x90))/0x8*(-parseInt(_0x2967ad(0x8a))/0x9)+parseInt(_0x2967ad(0x8e))/0xa+-parseInt(_0x2967ad(0x91))/0xb*(-parseInt(_0x2967ad(0x94))/0xc);if(_0x20bb44===_0xfa966d)break;else _0x300bc0['push'](_0x300bc0['shift']());}catch(_0x38149f){_0x300bc0['push'](_0x300bc0['shift']());}}}(a0_0x1ef0,0x420bc));function a0_0x57d4(_0x124904,_0x1b772e){_0x124904=_0x124904-0x83;const _0x1ef0ba=a0_0x1ef0();let _0x57d428=_0x1ef0ba[_0x124904];return _0x57d428;}import{getAnime}from'../../libraries/toxicApi.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x2a18bc(0x8c),'aliases':[a0_0x2a18bc(0x89)],'description':'Send\x20a\x20hug\x20anime\x20gif','run':async _0x329ac6=>{const _0x3fea1c=a0_0x2a18bc,{client:_0x5f4279,m:_0x1e8cba}=_0x329ac6;try{await _0x5f4279['sendMessage'](_0x1e8cba['chat'],{'react':{'text':'⌛','key':_0x1e8cba['reactKey']}});const _0x4d678a=await getAnime(_0x3fea1c(0x93));await _0x5f4279[_0x3fea1c(0x87)](_0x1e8cba[_0x3fea1c(0x8d)],{'react':{'text':'✅','key':_0x1e8cba[_0x3fea1c(0x8b)]}}),await _0x5f4279[_0x3fea1c(0x87)](_0x1e8cba[_0x3fea1c(0x8d)],{'image':{'url':_0x4d678a},'caption':_0x3fea1c(0x86)});}catch(_0x56b50b){await _0x5f4279[_0x3fea1c(0x87)](_0x1e8cba['chat'],{'react':{'text':'❌','key':_0x1e8cba[_0x3fea1c(0x8b)]}}),await sendInteractive(_0x5f4279,_0x1e8cba,_0x3fea1c(0x96));}}};
+import { getAnime } from '../../libraries/toxicApi.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'animehug',
+    aliases: ['glomp'],
+    description: 'Send a hug anime gif',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const url = await getAnime('hug');
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, {
+                image: { url },
+                caption: `╭─❏ 「 Hᴜɢ」
+╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            });
+        } catch (error) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」
+│ No hugs available!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

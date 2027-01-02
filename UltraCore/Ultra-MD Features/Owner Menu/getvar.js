@@ -1,1 +1,58 @@
-const a0_0x124d87=a0_0x201e;(function(_0x525db5,_0x241e57){const _0x581caa=a0_0x201e,_0x8fa093=_0x525db5();while(!![]){try{const _0x2ccf2c=parseInt(_0x581caa(0xa5))/0x1*(parseInt(_0x581caa(0xb5))/0x2)+parseInt(_0x581caa(0xa7))/0x3*(parseInt(_0x581caa(0xbd))/0x4)+-parseInt(_0x581caa(0xa0))/0x5*(-parseInt(_0x581caa(0xa6))/0x6)+parseInt(_0x581caa(0xa4))/0x7+-parseInt(_0x581caa(0xbb))/0x8+parseInt(_0x581caa(0xaa))/0x9*(parseInt(_0x581caa(0xae))/0xa)+-parseInt(_0x581caa(0xba))/0xb*(parseInt(_0x581caa(0xbe))/0xc);if(_0x2ccf2c===_0x241e57)break;else _0x8fa093['push'](_0x8fa093['shift']());}catch(_0x162912){_0x8fa093['push'](_0x8fa093['shift']());}}}(a0_0x22c3,0x87121));import a0_0x19867e from'../../utilities/botUtil/ownerAccess.js';import a0_0x5af572 from'axios';function a0_0x22c3(){const _0x1ba26f=['secret','toLowerCase','110agjmBQ','103272xdWPTe','isGroup','1042248qILkmA','2420328sAmQmh','split','auth','\x22\x20doesn\x27t\x20exist.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','144390zxdjTP','catch','response','reactKey','2466513jHLPhg','72689yavhZq','24xIuirR','6NPQOvr','╭─❏\x20「\x20GETVAR」\x0a│\x20Use\x20this\x20command\x20in\x20your\x20DM\x20only,\x20not\x20in\x20groups.\x20🔒\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','password','81iJMsla','heroku_api_key','\x20=\x20','some','963570PfXIHw','/config-vars','╭─❏\x20「\x20GETVAR\x20」\x0a│\x20Failed\x20to\x20fetch\x20var.\x0a│\x20','includes','sendMessage','╭─❏\x20「\x20GETVAR」\x0a│\x20HEROKU_APP_NAME\x20or\x20HEROKU_API_KEY\x20not\x20set.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','chat','20mxJqjK','╭─❏\x20「\x20GETVAR」\x0a│\x20That\x20variable\x20is\x20protected\x20and\x20cannot\x20be\x20retrieved.\x20🔒\x0a│\x20For\x20your\x20own\x20security.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','get'];a0_0x22c3=function(){return _0x1ba26f;};return a0_0x22c3();}import{herokuAppName,getHerokuApiKey}from'../../configuration/settings.js';import{sendInteractive}from'../../libraries/sendInteractive.js';const SENSITIVE=[a0_0x124d87(0xab),'api_key','database_url','session',a0_0x124d87(0xb8),a0_0x124d87(0xa9),'token','private_key',a0_0x124d87(0xc0),'key'];function a0_0x201e(_0xc7a504,_0x4a270d){_0xc7a504=_0xc7a504-0x9e;const _0x22c3a0=a0_0x22c3();let _0x201e77=_0x22c3a0[_0xc7a504];return _0x201e77;}function isSensitive(_0x32694b){const _0x4dde4b=a0_0x124d87;return SENSITIVE[_0x4dde4b(0xad)](_0x59f550=>_0x32694b[_0x4dde4b(0xb9)]()[_0x4dde4b(0xb1)](_0x59f550));}export default async _0xcda45b=>{await a0_0x19867e(_0xcda45b,async()=>{const _0x3e9a5b=a0_0x201e,{client:_0x219f7a,m:_0x2e07a6,text:_0x1394d4,prefix:_0x218cc6}=_0xcda45b;await _0x219f7a[_0x3e9a5b(0xb2)](_0x2e07a6['chat'],{'react':{'text':'⌛','key':_0x2e07a6[_0x3e9a5b(0xa3)]}});const _0x2a9b83=getHerokuApiKey();if(!herokuAppName||!_0x2a9b83)return await _0x219f7a[_0x3e9a5b(0xb2)](_0x2e07a6['chat'],{'react':{'text':'❌','key':_0x2e07a6[_0x3e9a5b(0xa3)]}})[_0x3e9a5b(0xa1)](()=>{}),await sendInteractive(_0x219f7a,_0x2e07a6,_0x3e9a5b(0xb3));if(!_0x1394d4)return await _0x219f7a[_0x3e9a5b(0xb2)](_0x2e07a6[_0x3e9a5b(0xb4)],{'react':{'text':'❌','key':_0x2e07a6[_0x3e9a5b(0xa3)]}})['catch'](()=>{}),await sendInteractive(_0x219f7a,_0x2e07a6,'╭─❏\x20「\x20GETVAR」\x0a│\x20Usage:\x20'+_0x218cc6+'getvar\x20VAR_NAME\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x3ac1eb=_0x1394d4['trim']()[_0x3e9a5b(0xbf)]('\x20')[0x0];if(isSensitive(_0x3ac1eb))return await _0x219f7a[_0x3e9a5b(0xb2)](_0x2e07a6[_0x3e9a5b(0xb4)],{'react':{'text':'❌','key':_0x2e07a6[_0x3e9a5b(0xa3)]}})['catch'](()=>{}),await sendInteractive(_0x219f7a,_0x2e07a6,_0x3e9a5b(0xb6));if(_0x2e07a6[_0x3e9a5b(0xbc)])return await _0x219f7a[_0x3e9a5b(0xb2)](_0x2e07a6['chat'],{'react':{'text':'❌','key':_0x2e07a6[_0x3e9a5b(0xa3)]}})[_0x3e9a5b(0xa1)](()=>{}),await sendInteractive(_0x219f7a,_0x2e07a6,_0x3e9a5b(0xa8));try{const _0xb992f1=await a0_0x5af572[_0x3e9a5b(0xb7)]('https://api.heroku.com/apps/'+herokuAppName+_0x3e9a5b(0xaf),{'headers':{'Authorization':'Bearer\x20'+_0x2a9b83,'Accept':'application/vnd.heroku+json;\x20version=3'}}),_0x1409ac=_0xb992f1['data'][_0x3ac1eb];_0x1409ac!==undefined?await sendInteractive(_0x219f7a,_0x2e07a6,'╭─❏\x20「\x20GETVAR」\x0a│\x20'+_0x3ac1eb+_0x3e9a5b(0xac)+_0x1409ac+_0x3e9a5b(0x9f)):await sendInteractive(_0x219f7a,_0x2e07a6,'╭─❏\x20「\x20GETVAR\x20」\x0a│\x20Var\x20\x22'+_0x3ac1eb+_0x3e9a5b(0x9e));}catch(_0x49e7dc){await _0x219f7a['sendMessage'](_0x2e07a6[_0x3e9a5b(0xb4)],{'react':{'text':'❌','key':_0x2e07a6[_0x3e9a5b(0xa3)]}})[_0x3e9a5b(0xa1)](()=>{}),await sendInteractive(_0x219f7a,_0x2e07a6,_0x3e9a5b(0xb0)+(_0x49e7dc[_0x3e9a5b(0xa2)]?.['data']||_0x49e7dc['message'])+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import axios from 'axios';
+import { herokuAppName, getHerokuApiKey } from '../../configuration/settings.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const SENSITIVE = ['heroku_api_key', 'api_key', 'database_url', 'session', 'secret', 'password', 'token', 'private_key', 'auth', 'key'];
+
+function isSensitive(key) {
+    return SENSITIVE.some(s => key.toLowerCase().includes(s));
+}
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, text, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const herokuApiKey = getHerokuApiKey();
+
+        if (!herokuAppName || !herokuApiKey) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 GETVAR」\n│ HEROKU_APP_NAME or HEROKU_API_KEY not set.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (!text) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 GETVAR」\n│ Usage: ${prefix}getvar VAR_NAME\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const varName = text.trim().split(" ")[0];
+
+        if (isSensitive(varName)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 GETVAR」\n│ That variable is protected and cannot be retrieved. 🔒\n│ For your own security.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        if (m.isGroup) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return await sendInteractive(client, m, `╭─❏ 「 GETVAR」\n│ Use this command in your DM only, not in groups. 🔒\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        try {
+            const response = await axios.get(`https://api.heroku.com/apps/${herokuAppName}/config-vars`, {
+                headers: { Authorization: `Bearer ${herokuApiKey}`, Accept: "application/vnd.heroku+json; version=3" }
+            });
+            const varValue = response.data[varName];
+            if (varValue !== undefined) {
+                await sendInteractive(client, m, `╭─❏ 「 GETVAR」
+│ ${varName} = ${varValue}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            } else {
+                await sendInteractive(client, m, `╭─❏ 「 GETVAR 」
+│ Var "${varName}" doesn't exist.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+        } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            await sendInteractive(client, m, `╭─❏ 「 GETVAR 」
+│ Failed to fetch var.\n│ ${error.response?.data || error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    });
+};

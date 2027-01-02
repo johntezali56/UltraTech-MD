@@ -1,1 +1,87 @@
-(function(_0x393c59,_0x1ba84c){const _0x5b28ba=a0_0x3c40,_0x15b914=_0x393c59();while(!![]){try{const _0x184fe7=-parseInt(_0x5b28ba(0x186))/0x1+-parseInt(_0x5b28ba(0x181))/0x2+parseInt(_0x5b28ba(0x16c))/0x3+-parseInt(_0x5b28ba(0x170))/0x4+-parseInt(_0x5b28ba(0x17b))/0x5*(parseInt(_0x5b28ba(0x173))/0x6)+-parseInt(_0x5b28ba(0x196))/0x7+parseInt(_0x5b28ba(0x171))/0x8;if(_0x184fe7===_0x1ba84c)break;else _0x15b914['push'](_0x15b914['shift']());}catch(_0x9f654){_0x15b914['push'](_0x15b914['shift']());}}}(a0_0x173c,0x867f1));function a0_0x173c(){const _0x5f087e=['.html','catch','6838629nVRdWL','utf8','\x0a...\x20[truncated,\x20full\x20source\x20attached\x20below]','HTTP\x20','319410yJJxZG','📄\x20Full\x20source\x20of\x20','╭─❏\x20「\x20CLONEWEB」\x0a│\x20','Get\x20the\x20raw\x20source\x20code\x20of\x20a\x20website.\x0a│\x20Example:\x20','3430696imEODV','33151168yclTeA','\x20chars','642ntQGGg','\x0a│\x20Size:\x20','reactKey','Failed\x20to\x20fetch\x20source:\x20','data','string','relayMessage','\x20chars\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','29525HOmGmV','from','toString','\x0a│\x20','html','message','1834660YVuVNX','\x0a│\x20Status:\x20','http://','trim','sendMessage','315683bwEdYQ','status','text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8','chat','https://','base64','stringify','Empty\x20response\x20from\x20the\x20server.','random','length','substring','GenAISingleLayoutViewModel','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/120.0.0.0\x20Safari/537.36','text/html'];a0_0x173c=function(){return _0x5f087e;};return a0_0x173c();}import a0_0x4aa994 from'axios';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x3c40(_0x3481c2,_0x54df0f){_0x3481c2=_0x3481c2-0x16c;const _0x173c41=a0_0x173c();let _0x3c4030=_0x173c41[_0x3481c2];return _0x3c4030;}const sendRichCode=async(_0xbae679,_0xafbefa,_0x12c79e,_0x5b8e8e,_0x7677a9)=>{const _0x2f80d6=a0_0x3c40,_0x43fe99=Math[_0x2f80d6(0x18e)]()[_0x2f80d6(0x17d)](0x24)[_0x2f80d6(0x190)](0x2),_0xcd5b1a=Buffer[_0x2f80d6(0x17c)](JSON[_0x2f80d6(0x18c)]({'response_id':_0x43fe99,'sections':[{'view_model':{'primitive':{'text':_0x12c79e,'__typename':'GenAIMarkdownTextUXPrimitive'},'__typename':_0x2f80d6(0x191)}},{'view_model':{'primitive':{'language':_0x7677a9,'code_blocks':[{'content':_0x5b8e8e,'type':'DEFAULT'}],'__typename':'GenAICodeUXPrimitive'},'__typename':_0x2f80d6(0x191)}}]}))[_0x2f80d6(0x17d)](_0x2f80d6(0x18b)),_0x3bc07b={'messageContextInfo':{'threadId':[],'deviceListMetadata':{'senderKeyIndexes':[],'recipientKeyIndexes':[]},'deviceListMetadataVersion':0x2,'botMetadata':{'pluginMetadata':{},'richResponseSourcesMetadata':{'sources':[]}}},'botForwardedMessage':{'message':{'richResponseMessage':{'submessages':[{'messageType':0x2,'messageText':_0x12c79e},{'messageType':0x3,'codeMetadata':{'codeLanguage':_0x7677a9,'codeBlocks':[{'highlightType':0x0,'codeContent':_0x5b8e8e}]}}],'messageType':0x1,'unifiedResponse':{'data':_0xcd5b1a},'contextInfo':{'mentionedJid':[],'groupMentions':[],'statusAttributions':[],'forwardingScore':0x2e7,'isForwarded':!![],'forwardedAiBotMessageInfo':{'botJid':'867051314767696@bot'},'forwardOrigin':0x4}}}}};await _0xbae679[_0x2f80d6(0x179)](_0xafbefa['chat'],_0x3bc07b,{});};export default async _0x206720=>{const _0x373630=a0_0x3c40,{client:_0x52a020,m:_0x54a1c9,text:_0x246b83,prefix:_0x3d93b2}=_0x206720;await _0x52a020[_0x373630(0x185)](_0x54a1c9[_0x373630(0x189)],{'react':{'text':'⌛','key':_0x54a1c9[_0x373630(0x175)]}});const _0x4e5b9c=_0x5c47ca=>_0x373630(0x16e)+_0x5c47ca+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';if(!_0x246b83)return await _0x52a020[_0x373630(0x185)](_0x54a1c9['chat'],{'react':{'text':'❌','key':_0x54a1c9[_0x373630(0x175)]}})[_0x373630(0x195)](()=>{}),sendInteractive(_0x52a020,_0x54a1c9,_0x4e5b9c(_0x373630(0x16f)+_0x3d93b2+'cloneweb\x20https://example.com'));try{let _0x359eb9=_0x246b83[_0x373630(0x184)]();if(!_0x359eb9['startsWith'](_0x373630(0x183))&&!_0x359eb9['startsWith']('https://'))_0x359eb9=_0x373630(0x18a)+_0x359eb9;const _0x4d40c5=await a0_0x4aa994['get'](_0x359eb9,{'headers':{'User-Agent':_0x373630(0x192),'Accept':_0x373630(0x188)},'timeout':0xea60,'maxContentLength':0x400*0x400*0xa,'maxBodyLength':0x400*0x400*0xa,'responseType':'text','transformResponse':[_0x8598e8=>_0x8598e8]}),_0x383595=typeof _0x4d40c5['data']===_0x373630(0x178)?_0x4d40c5['data']:String(_0x4d40c5[_0x373630(0x177)]??'');if(!_0x383595)throw new Error(_0x373630(0x18d));let _0x322fe7=_0x359eb9;try{_0x322fe7=new URL(_0x359eb9)['hostname'];}catch{}const _0x77cfbd=_0x383595['length']>0x2ee0?_0x383595['slice'](0x0,0x2ee0)+_0x373630(0x198):_0x383595,_0x86421d='╭─❏\x20「\x20CLONEWEB」\x0a│\x20Source:\x20'+_0x322fe7+_0x373630(0x182)+_0x4d40c5[_0x373630(0x187)]+_0x373630(0x174)+_0x383595[_0x373630(0x18f)]+_0x373630(0x17a);await sendRichCode(_0x52a020,_0x54a1c9,_0x86421d,_0x77cfbd,_0x373630(0x17f)),await _0x52a020[_0x373630(0x185)](_0x54a1c9[_0x373630(0x189)],{'document':Buffer['from'](_0x383595,_0x373630(0x197)),'fileName':_0x322fe7['replace'](/[^a-z0-9.-]/gi,'_')+_0x373630(0x194),'mimetype':_0x373630(0x193),'caption':_0x4e5b9c(_0x373630(0x16d)+_0x322fe7+_0x373630(0x17e)+_0x383595[_0x373630(0x18f)]+_0x373630(0x172))}),await _0x52a020['sendMessage'](_0x54a1c9['chat'],{'react':{'text':'✅','key':_0x54a1c9[_0x373630(0x175)]}});}catch(_0x182bf9){await _0x52a020['sendMessage'](_0x54a1c9[_0x373630(0x189)],{'react':{'text':'❌','key':_0x54a1c9[_0x373630(0x175)]}})[_0x373630(0x195)](()=>{});const _0x4f9923=_0x182bf9?.['response']?.['status']?_0x373630(0x199)+_0x182bf9['response']['status']:_0x182bf9?.[_0x373630(0x180)]||String(_0x182bf9);await sendInteractive(_0x52a020,_0x54a1c9,_0x4e5b9c(_0x373630(0x176)+_0x4f9923));}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const sendRichCode = async (client, m, introText, code, language) => {
+    const responseId = Math.random().toString(36).substring(2);
+    const encodedData = Buffer.from(JSON.stringify({
+        "response_id": responseId,
+        "sections": [
+            { "view_model": { "primitive": { "text": introText, "__typename": "GenAIMarkdownTextUXPrimitive" }, "__typename": "GenAISingleLayoutViewModel" } },
+            { "view_model": { "primitive": { "language": language, "code_blocks": [ { "content": code, "type": "DEFAULT" } ], "__typename": "GenAICodeUXPrimitive" }, "__typename": "GenAISingleLayoutViewModel" } }
+        ]
+    })).toString('base64');
+
+    const content = {
+        messageContextInfo: {
+            threadId: [],
+            deviceListMetadata: { senderKeyIndexes: [], recipientKeyIndexes: [] },
+            deviceListMetadataVersion: 2,
+            botMetadata: { pluginMetadata: {}, richResponseSourcesMetadata: { sources: [] } }
+        },
+        botForwardedMessage: {
+            message: {
+                richResponseMessage: {
+                    submessages: [
+                        { messageType: 2, messageText: introText },
+                        { messageType: 3, codeMetadata: { codeLanguage: language, codeBlocks: [ { highlightType: 0, codeContent: code } ] } }
+                    ],
+                    messageType: 1,
+                    unifiedResponse: { data: encodedData },
+                    contextInfo: { mentionedJid: [], groupMentions: [], statusAttributions: [], forwardingScore: 743, isForwarded: true, forwardedAiBotMessageInfo: { botJid: "867051314767696@bot" }, forwardOrigin: 4 }
+                }
+            }
+        }
+    };
+    await client.relayMessage(m.chat, content, {});
+};
+
+export default async (context) => {
+    const { client, m, text, prefix } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const fmt = (msg) => `╭─❏ 「 CLONEWEB」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+    if (!text) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, fmt(`Get the raw source code of a website.\n│ Example: ${prefix}cloneweb https://example.com`));
+    }
+
+    try {
+        let url = text.trim();
+        if (!url.startsWith('http://') && !url.startsWith('https://')) url = 'https://' + url;
+
+        const res = await axios.get(url, {
+            headers: {
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
+                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
+            },
+            timeout: 60000,
+            maxContentLength: 1024 * 1024 * 10,
+            maxBodyLength: 1024 * 1024 * 10,
+            responseType: 'text',
+            transformResponse: [(d) => d]
+        });
+
+        const source = typeof res.data === 'string' ? res.data : String(res.data ?? '');
+        if (!source) throw new Error('Empty response from the server.');
+
+        let host = url;
+        try { host = new URL(url).hostname; } catch {}
+
+        const preview = source.length > 12000 ? source.slice(0, 12000) + '\n... [truncated, full source attached below]' : source;
+        const introText = `╭─❏ 「 CLONEWEB」\n│ Source: ${host}\n│ Status: ${res.status}\n│ Size: ${source.length} chars\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        await sendRichCode(client, m, introText, preview, 'html');
+        await client.sendMessage(m.chat, {
+            document: Buffer.from(source, 'utf8'),
+            fileName: host.replace(/[^a-z0-9.-]/gi, '_') + '.html',
+            mimetype: 'text/html',
+            caption: fmt(`📄 Full source of ${host}\n│ ${source.length} chars`)
+        });
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+    } catch (e) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        const detail = e?.response?.status ? ('HTTP ' + e.response.status) : (e?.message || String(e));
+        await sendInteractive(client, m, fmt('Failed to fetch source: ' + detail));
+    }
+};

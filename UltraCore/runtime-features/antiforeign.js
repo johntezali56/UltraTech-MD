@@ -1,1 +1,80 @@
-const a0_0x2d2bf0=a0_0x58db;function a0_0x1d64(){const _0x5a7194=['sendMessage','70tyMHgo','groupParticipantsUpdate','superadmin','includes','407298pIKCyo','phone_number','string','1124973CwLaLf','split','has','8EdTpWd','[ANTIFOREIGN]\x20Error:','phoneNumber','admin','antiforeign','110647APZUuo','272789ixVgGv','remove','participants','1611324zPcfGV','\x20was\x20removed.\x0a│\x20Foreign\x20numbers\x20not\x20allowed\x20here!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','5ZMPxEh','3394706FXjCYK','╭─❏\x20「\x20ANTIFOREIGN」\x0a│\x20🚫\x20@','lid','decodeJid','jid','startsWith','93OvkHIN','replace','10IDnTcR','user','add','24116EMEPhj'];a0_0x1d64=function(){return _0x5a7194;};return a0_0x1d64();}(function(_0x5cb878,_0x21f11d){const _0x53345e=a0_0x58db,_0x188061=_0x5cb878();while(!![]){try{const _0x25bf11=parseInt(_0x53345e(0x13c))/0x1*(parseInt(_0x53345e(0x14b))/0x2)+parseInt(_0x53345e(0x149))/0x3*(parseInt(_0x53345e(0x14e))/0x4)+parseInt(_0x53345e(0x142))/0x5*(-parseInt(_0x53345e(0x131))/0x6)+parseInt(_0x53345e(0x143))/0x7*(parseInt(_0x53345e(0x137))/0x8)+parseInt(_0x53345e(0x134))/0x9*(-parseInt(_0x53345e(0x150))/0xa)+parseInt(_0x53345e(0x13d))/0xb+parseInt(_0x53345e(0x140))/0xc;if(_0x25bf11===_0x21f11d)break;else _0x188061['push'](_0x188061['shift']());}catch(_0x1b6eb0){_0x188061['push'](_0x188061['shift']());}}}(a0_0x1d64,0x6bbda));import{config}from'../configuration/settings.js';import{getGroupSettings}from'../database/config.js';import{resolveTargetJid}from'../libraries/lidResolver.js';const DEV_NUMBER=config['ownerNumber'],cleanNum=_0x38d896=>(_0x38d896||'')[a0_0x2d2bf0(0x135)]('@')[0x0][a0_0x2d2bf0(0x135)](':')[0x0][a0_0x2d2bf0(0x14a)](/\D/g,''),_idSet=_0x4989a4=>{const _0x207608=a0_0x2d2bf0,_0x5c57e7=new Set();if(typeof _0x4989a4===_0x207608(0x133)){const _0x448596=cleanNum(_0x4989a4);if(_0x448596)_0x5c57e7['add'](_0x448596);return _0x5c57e7;}for(const _0x166834 of[_0x4989a4[_0x207608(0x139)],_0x4989a4[_0x207608(0x132)],_0x4989a4['pn'],_0x4989a4['id'],_0x4989a4[_0x207608(0x147)],_0x4989a4[_0x207608(0x145)]]){const _0xc735b8=cleanNum(_0x166834||'');if(_0xc735b8)_0x5c57e7[_0x207608(0x14d)](_0xc735b8);}return _0x5c57e7;},extractJid=_0x365c91=>{const _0x334e21=a0_0x2d2bf0;if(typeof _0x365c91==='string')return _0x365c91;if(!_0x365c91)return'';const _0x909eac=_0x365c91[_0x334e21(0x139)]||_0x365c91[_0x334e21(0x132)]||'';if(_0x909eac)return typeof _0x909eac===_0x334e21(0x133)&&_0x909eac[_0x334e21(0x130)]('@')?_0x909eac:_0x909eac+'@s.whatsapp.net';return _0x365c91['id']||_0x365c91[_0x334e21(0x147)]||'';};function a0_0x58db(_0x3f039a,_0x147086){_0x3f039a=_0x3f039a-0x12f;const _0x1d6400=a0_0x1d64();let _0x58db1d=_0x1d6400[_0x3f039a];return _0x58db1d;}export default async(_0xe9ea20,_0x4275a2)=>{const _0x352923=a0_0x2d2bf0;try{if(!_0x4275a2||_0x4275a2['action']!==_0x352923(0x14d))return;const _0x26cfc2=await getGroupSettings(_0x4275a2['id']);if(!_0x26cfc2?.[_0x352923(0x13b)])return;const _0x674201=await _0xe9ea20['groupMetadata'](_0x4275a2['id']),_0x1cea62=_0xe9ea20[_0x352923(0x146)]?_0xe9ea20[_0x352923(0x146)](_0xe9ea20[_0x352923(0x14c)]['id']):_0xe9ea20['user']?.['id']||'',_0x50b916=cleanNum(_0x1cea62),_0x1352b1=new Set([_0x50b916,cleanNum(_0xe9ea20[_0x352923(0x14c)]?.['lid']||'')]['filter'](Boolean)),_0x1d50db=_0x674201[_0x352923(0x13f)]['some'](_0x4dbaa5=>{const _0x35e4f7=_0x352923;if(_0x4dbaa5[_0x35e4f7(0x13a)]!=='admin'&&_0x4dbaa5['admin']!==_0x35e4f7(0x12f))return![];const _0x541e53=_idSet(_0x4dbaa5);return[..._0x1352b1]['some'](_0x23356f=>_0x541e53[_0x35e4f7(0x136)](_0x23356f));});if(!_0x1d50db)return;const _0x531728=_0x50b916['slice'](0x0,0x3);for(const _0x2a8dbf of _0x4275a2['participants']){const _0x90c2e3=extractJid(_0x2a8dbf);if(!_0x90c2e3)continue;const _0x343f3f=resolveTargetJid(_0x90c2e3,_0x674201['participants']);if(!_0x343f3f)continue;const _0x314a42=cleanNum(_0x343f3f);if(!_0x314a42)continue;if(_0x314a42===DEV_NUMBER)continue;if(_0x314a42===_0x50b916)continue;const _0x40ac58=!_0x314a42[_0x352923(0x148)](_0x531728['slice'](0x0,0x2));if(_0x40ac58)try{await _0xe9ea20[_0x352923(0x151)](_0x4275a2['id'],[_0x343f3f],_0x352923(0x13e)),await _0xe9ea20[_0x352923(0x14f)](_0x4275a2['id'],{'text':_0x352923(0x144)+_0x314a42+_0x352923(0x141),'mentions':[_0x343f3f]});}catch{}}}catch(_0x5ce04c){console['error'](_0x352923(0x138),_0x5ce04c['message']);}};
+import { config } from '../configuration/settings.js';
+import { getGroupSettings } from '../database/config.js';
+import { resolveTargetJid } from '../libraries/lidResolver.js';
+
+const DEV_NUMBER = config.ownerNumber;
+
+const cleanNum = (jid) => (jid || '').split('@')[0].split(':')[0].replace(/\D/g, '');
+
+const _idSet = (p) => {
+    const ids = new Set();
+    if (typeof p === 'string') {
+        const n = cleanNum(p);
+        if (n) ids.add(n);
+        return ids;
+    }
+    for (const v of [p.phoneNumber, p.phone_number, p.pn, p.id, p.jid, p.lid]) {
+        const n = cleanNum(v || '');
+        if (n) ids.add(n);
+    }
+    return ids;
+};
+
+const extractJid = (p) => {
+    if (typeof p === 'string') return p;
+    if (!p) return '';
+    const phone = p.phoneNumber || p.phone_number || '';
+    if (phone) return typeof phone === 'string' && phone.includes('@') ? phone : phone + '@s.whatsapp.net';
+    return p.id || p.jid || '';
+};
+
+export default async (client, event) => {
+    try {
+        if (!event || event.action !== 'add') return;
+
+        const groupSettings = await getGroupSettings(event.id);
+        if (!groupSettings?.antiforeign) return;
+
+        const metadata = await client.groupMetadata(event.id);
+        const botRaw = client.decodeJid ? client.decodeJid(client.user.id) : (client.user?.id || '');
+        const botNum = cleanNum(botRaw);
+
+        const botIds = new Set([botNum, cleanNum(client.user?.lid || '')].filter(Boolean));
+        const isBotAdmin = metadata.participants.some(p => {
+            if (p.admin !== 'admin' && p.admin !== 'superadmin') return false;
+            const ids = _idSet(p);
+            return [...botIds].some(n => ids.has(n));
+        });
+
+        if (!isBotAdmin) return;
+
+        const BOT_COUNTRY_CODE = botNum.slice(0, 3);
+
+        for (const participant of event.participants) {
+            const participantJid = extractJid(participant);
+            if (!participantJid) continue;
+
+            const resolvedJid = resolveTargetJid(participantJid, metadata.participants);
+            if (!resolvedJid) continue;
+
+            const pNum = cleanNum(resolvedJid);
+            if (!pNum) continue;
+            if (pNum === DEV_NUMBER) continue;
+            if (pNum === botNum) continue;
+
+            const isForeign = !pNum.startsWith(BOT_COUNTRY_CODE.slice(0, 2));
+            if (isForeign) {
+                try {
+                    await client.groupParticipantsUpdate(event.id, [resolvedJid], 'remove');
+                    await client.sendMessage(event.id, {
+                        text: `╭─❏ 「 ANTIFOREIGN」
+│ 🚫 @${pNum} was removed.\n│ Foreign numbers not allowed here!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                        mentions: [resolvedJid]
+                    });
+                } catch {}
+            }
+        }
+    } catch (err) {
+        console.error('[ANTIFOREIGN] Error:', err.message);
+    }
+};

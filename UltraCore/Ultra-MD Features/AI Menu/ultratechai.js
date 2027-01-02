@@ -1,1 +1,44 @@
-const a0_0x16bd54=a0_0x15df;(function(_0x46e24e,_0x29f89d){const _0x3bf35e=a0_0x15df,_0x2d1d4c=_0x46e24e();while(!![]){try{const _0x2eae2a=-parseInt(_0x3bf35e(0x1ee))/0x1+-parseInt(_0x3bf35e(0x1da))/0x2*(-parseInt(_0x3bf35e(0x1e9))/0x3)+-parseInt(_0x3bf35e(0x1dd))/0x4+-parseInt(_0x3bf35e(0x1d1))/0x5*(parseInt(_0x3bf35e(0x1d7))/0x6)+parseInt(_0x3bf35e(0x1e7))/0x7+-parseInt(_0x3bf35e(0x1e6))/0x8*(-parseInt(_0x3bf35e(0x1d5))/0x9)+parseInt(_0x3bf35e(0x1e0))/0xa;if(_0x2eae2a===_0x29f89d)break;else _0x2d1d4c['push'](_0x2d1d4c['shift']());}catch(_0x24efd1){_0x2d1d4c['push'](_0x2d1d4c['shift']());}}}(a0_0x2fd1,0x477ae));import{developerGuard}from'../../libraries/developerAccess.js';import{getSettings,updateSetting}from'../../database/config.js';function a0_0x15df(_0x760d95,_0x20e840){_0x760d95=_0x760d95-0x1d1;const _0x2fd13a=a0_0x2fd1();let _0x15dfb4=_0x2fd13a[_0x760d95];return _0x15dfb4;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':'ultratechai','aliases':[a0_0x16bd54(0x1ec),a0_0x16bd54(0x1e1)],'description':a0_0x16bd54(0x1f3),'run':async _0xb328d1=>developerGuard(_0xb328d1,async()=>{const _0x5d3e67=a0_0x16bd54,{client:_0x4f427c,m:_0x54241a,args:_0x3f0705,prefix:_0x24cc70}=_0xb328d1;await _0x4f427c[_0x5d3e67(0x1eb)](_0x54241a[_0x5d3e67(0x1f0)],{'react':{'text':'⌛','key':_0x54241a[_0x5d3e67(0x1ed)]}});const _0x4b1a32=(_0x2d53ac,_0x5cea4d)=>{const _0x8844ac=_0x5d3e67,_0x3aa2a7=(Array[_0x8844ac(0x1ea)](_0x5cea4d)?_0x5cea4d:[_0x5cea4d])[_0x8844ac(0x1de)](_0x1f2c89=>'│\x20'+_0x1f2c89)[_0x8844ac(0x1f2)]('\x0a');return _0x8844ac(0x1ef)+_0x2d53ac+_0x8844ac(0x1e4)+_0x3aa2a7+_0x8844ac(0x1d4);};try{const _0x14cd25=await getSettings(),_0x5ee6bb=(_0x3f0705[0x0]||'')[_0x5d3e67(0x1d6)]();if(_0x5ee6bb==='on'||_0x5ee6bb===_0x5d3e67(0x1d8)){const _0x5b4c52=_0x5ee6bb==='on';return await updateSetting(_0x5d3e67(0x1e1),_0x5b4c52),await _0x4f427c[_0x5d3e67(0x1eb)](_0x54241a['chat'],{'react':{'text':'✅','key':_0x54241a['reactKey']}}),_0x4f427c['sendMessage'](_0x54241a[_0x5d3e67(0x1f0)],{'text':_0x4b1a32('ULTRATECHAGENT',_0x5b4c52?[_0x5d3e67(0x1d3),_0x5d3e67(0x1db)]:['Status:\x20❌\x20OFF',_0x5d3e67(0x1e3)])});}const _0x2ccdc5=_0x14cd25[_0x5d3e67(0x1e1)]===!![]||_0x14cd25[_0x5d3e67(0x1e1)]===_0x5d3e67(0x1df);await _0x4f427c[_0x5d3e67(0x1eb)](_0x54241a['chat'],{'react':{'text':'📋','key':_0x54241a['reactKey']}}),await sendInteractive(_0x4f427c,_0x54241a,_0x5d3e67(0x1f1)+(_0x2ccdc5?'ON\x20✅':_0x5d3e67(0x1d9))+_0x5d3e67(0x1e5)+_0x24cc70+_0x5d3e67(0x1e2)+_0x24cc70+_0x5d3e67(0x1e8));}catch{_0x4f427c[_0x5d3e67(0x1eb)](_0x54241a['chat'],{'text':_0x4b1a32(_0x5d3e67(0x1dc),_0x5d3e67(0x1d2))});}})};function a0_0x2fd1(){const _0x3e7042=['Toggle\x20UltraTechAgent\x20GitHub\x20AI\x20(dev\x20only)','35635xjHrXH','something\x20broke.\x20try\x20again.','Status:\x20✅\x20ON','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','118836qgovkB','toLowerCase','42YSNbbm','off','OFF\x20❌','757946aThnEw','GitHub\x20AI\x20agent\x20active.\x20Just\x20text\x20me\x20GitHub\x20tasks.','ULTRATECHAGENT','1941748DpuDzI','map','true','4639410IyIxmN','ultratechagent','ultratechai\x20on\x0a│\x20','GitHub\x20AI\x20disabled.','」\x0a│\x0a','\x0a│\x20\x0a│\x20Options:\x0a│\x20','56cwtVWJ','3060652VSMtPj','ultratechai\x20off\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','3fWPbpm','isArray','sendMessage','devai','reactKey','544470yEekgH','╭─❏\x20「\x20','chat','╭─❏\x20「\x20ULTRATECHAI」\x0a│\x20Status:\x20','join'];a0_0x2fd1=function(){return _0x3e7042;};return a0_0x2fd1();}
+import { developerGuard } from '../../libraries/developerAccess.js';
+import { getSettings, updateSetting } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+
+export default {
+    name: 'ultratechai',
+    aliases: ['devai', 'ultratechagent'],
+    description: 'Toggle UltraTechAgent GitHub AI (dev only)',
+    run: async (context) => developerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (title, lines) => {
+            const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+            return `╭─❏ 「 ${title}」\n│\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        };
+
+        try {
+            const settings = await getSettings();
+            const value = (args[0] || '').toLowerCase();
+
+            if (value === 'on' || value === 'off') {
+                const newState = value === 'on';
+                await updateSetting('ultratechagent', newState);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return client.sendMessage(m.chat, {
+                    text: fmt('ULTRATECHAGENT', newState
+                        ? ['Status: ✅ ON', 'GitHub AI agent active. Just text me GitHub tasks.']
+                        : ['Status: ❌ OFF', 'GitHub AI disabled.'])
+                });
+            }
+
+            const isOn = settings.ultratechagent === true || settings.ultratechagent === 'true';
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ULTRATECHAI」
+│ Status: ${isOn ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}ultratechai on\n│ ${prefix}ultratechai off\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+        } catch {
+            client.sendMessage(m.chat, { text: fmt('ULTRATECHAGENT', 'something broke. try again.') });
+        }
+    })
+};

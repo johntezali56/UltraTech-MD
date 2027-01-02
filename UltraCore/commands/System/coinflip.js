@@ -1,1 +1,9 @@
-const a0_0x5b7fd9=a0_0x5c62;(function(_0x2114f2,_0x3c1b6d){const _0x2eabd5=a0_0x5c62,_0x24fa58=_0x2114f2();while(!![]){try{const _0x384546=-parseInt(_0x2eabd5(0x1e3))/0x1+parseInt(_0x2eabd5(0x1e6))/0x2+-parseInt(_0x2eabd5(0x1eb))/0x3*(-parseInt(_0x2eabd5(0x1e7))/0x4)+-parseInt(_0x2eabd5(0x1e5))/0x5+-parseInt(_0x2eabd5(0x1e9))/0x6*(parseInt(_0x2eabd5(0x1ea))/0x7)+-parseInt(_0x2eabd5(0x1ec))/0x8+parseInt(_0x2eabd5(0x1e8))/0x9;if(_0x384546===_0x3c1b6d)break;else _0x24fa58['push'](_0x24fa58['shift']());}catch(_0x5bb2ca){_0x24fa58['push'](_0x24fa58['shift']());}}}(a0_0x8026,0x4f035));import*as a0_0x3583e1 from'../../features/general/coinflip.js';const sourcePlugin=a0_0x3583e1[a0_0x5b7fd9(0x1e2)]??a0_0x3583e1,legacyCategory='General\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x14592b=>_0x14592b&&typeof _0x14592b===a0_0x5b7fd9(0x1e4)?{..._0x14592b,'__legacyCategory':legacyCategory}:_0x14592b):sourcePlugin&&typeof sourcePlugin===a0_0x5b7fd9(0x1e4)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x5c62(_0x51fa53,_0x589f3d){_0x51fa53=_0x51fa53-0x1e2;const _0x8026df=a0_0x8026();let _0x5c6212=_0x8026df[_0x51fa53];return _0x5c6212;}function a0_0x8026(){const _0x43e933=['583128CtbLgY','default','147149ZRTVWP','object','2087805ZcwwWp','606218gFyZka','25644MjAalX','8920242yUURqv','24idkcFJ','1132509ygcTvp','147PTEjqz'];a0_0x8026=function(){return _0x43e933;};return a0_0x8026();}export default wrappedPlugin;
+import * as sourceModule from "../../features/general/coinflip.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "General Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

@@ -1,1 +1,32 @@
-(function(_0x165eb1,_0x3fa4d7){const _0x15d2e2=a0_0x345a,_0x580b20=_0x165eb1();while(!![]){try{const _0x2a599b=-parseInt(_0x15d2e2(0xde))/0x1+parseInt(_0x15d2e2(0xd9))/0x2+parseInt(_0x15d2e2(0xe0))/0x3+parseInt(_0x15d2e2(0xdc))/0x4*(-parseInt(_0x15d2e2(0xda))/0x5)+parseInt(_0x15d2e2(0xe4))/0x6+-parseInt(_0x15d2e2(0xd7))/0x7*(-parseInt(_0x15d2e2(0xe7))/0x8)+-parseInt(_0x15d2e2(0xe1))/0x9;if(_0x2a599b===_0x3fa4d7)break;else _0x580b20['push'](_0x580b20['shift']());}catch(_0x3bbb9d){_0x580b20['push'](_0x580b20['shift']());}}}(a0_0x30e0,0x389a1));import{uploadToUrl}from'../../libraries/toUrl.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{enhanceImage}from'../../libraries/ultratechApi.js';function a0_0x345a(_0x396701,_0x321f6e){_0x396701=_0x396701-0xd7;const _0x30e012=a0_0x30e0();let _0x345ac3=_0x30e012[_0x396701];return _0x345ac3;}export default async _0xa36469=>{const _0x12ca30=a0_0x345a,{client:_0x526cb1,m:_0x45fea6}=_0xa36469;await _0x526cb1[_0x12ca30(0xd8)](_0x45fea6[_0x12ca30(0xdd)],{'react':{'text':'⌛','key':_0x45fea6[_0x12ca30(0xe3)]}});const _0x365c7c=_0x45fea6['quoted']?_0x45fea6[_0x12ca30(0xe8)]:_0x45fea6,_0x141f75=_0x365c7c['mimetype']||_0x45fea6[_0x12ca30(0xe2)]||'';if(!/image/[_0x12ca30(0xe5)](_0x141f75))return await _0x526cb1['sendMessage'](_0x45fea6[_0x12ca30(0xdd)],{'react':{'text':'❌','key':_0x45fea6[_0x12ca30(0xe3)]}})[_0x12ca30(0xdf)](()=>{}),sendInteractive(_0x526cb1,_0x45fea6,_0x12ca30(0xdb));try{const _0x3e4986=await _0x365c7c['download'](),_0x3db777=await uploadToUrl(_0x3e4986),_0x50ed26=await enhanceImage(_0x3db777);await _0x526cb1['sendMessage'](_0x45fea6['chat'],{'react':{'text':'✅','key':_0x45fea6[_0x12ca30(0xe3)]}}),await _0x526cb1['sendMessage'](_0x45fea6[_0x12ca30(0xdd)],{'image':{'url':_0x50ed26},'caption':'╭─❏\x20「\x20Eɴʜᴀɴᴄᴇᴅ\x20Iᴍᴀɢᴇ」\x0a│\x20Your\x20image\x20is\x20now\x20HD.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x4daf50){console[_0x12ca30(0xe6)]('remini\x20error:',_0x4daf50),await _0x526cb1[_0x12ca30(0xd8)](_0x45fea6[_0x12ca30(0xdd)],{'react':{'text':'❌','key':_0x45fea6[_0x12ca30(0xe3)]}}),await sendInteractive(_0x526cb1,_0x45fea6,'╭─❏\x20「\x20Fᴀɪʟᴇᴅ」\x0a│\x20Enhancement\x20failed.\x20Try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};function a0_0x30e0(){const _0x25fc34=['catch','470475LcZVrN','3590964mfrktD','mimetype','reactKey','957834DfJiDo','test','error','1336dBQOqx','quoted','18186HsOkCU','sendMessage','516820niCkXd','510050QVVdIY','╭─❏\x20「\x20Mɪssɪɴɢ\x20Iᴍᴀɢᴇ」\x0a│\x20Give\x20me\x20an\x20image\x20first\x0a│\x20Reply\x20to\x20an\x20image\x20with\x20.remini\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4XqoBbR','chat','275893bgHrwp'];a0_0x30e0=function(){return _0x25fc34;};return a0_0x30e0();}
+import { uploadToUrl } from '../../libraries/toUrl.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { enhanceImage } from '../../libraries/ultratechApi.js';
+
+export default async (context) => {
+    const { client, m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const quoted = m.quoted ? m.quoted : m;
+    const mime = quoted.mimetype || m.mimetype || '';
+
+    if (!/image/.test(mime)) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, `╭─❏ 「 Mɪssɪɴɢ Iᴍᴀɢᴇ」\n│ Give me an image first\n│ Reply to an image with .remini\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    try {
+        const media = await quoted.download();
+        const imgUrl = await uploadToUrl(media);
+        const enhancedUrl = await enhanceImage(imgUrl);
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await client.sendMessage(m.chat, {
+            image: { url: enhancedUrl },
+            caption: `╭─❏ 「 Eɴʜᴀɴᴄᴇᴅ Iᴍᴀɢᴇ」\n│ Your image is now HD.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        });
+    } catch (e) {
+        console.error('remini error:', e);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 Fᴀɪʟᴇᴅ」\n│ Enhancement failed. Try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

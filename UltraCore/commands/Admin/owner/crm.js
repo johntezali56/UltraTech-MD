@@ -1,1 +1,9 @@
-const a0_0x87b7e2=a0_0x4f0c;(function(_0x450fa4,_0x2bf6bd){const _0xa8597c=a0_0x4f0c,_0x54cbb3=_0x450fa4();while(!![]){try{const _0x2d6773=parseInt(_0xa8597c(0x1f1))/0x1+parseInt(_0xa8597c(0x1f7))/0x2*(-parseInt(_0xa8597c(0x1f5))/0x3)+parseInt(_0xa8597c(0x1fb))/0x4+-parseInt(_0xa8597c(0x1fa))/0x5*(parseInt(_0xa8597c(0x1f4))/0x6)+-parseInt(_0xa8597c(0x1f8))/0x7+parseInt(_0xa8597c(0x1f9))/0x8+parseInt(_0xa8597c(0x1f3))/0x9;if(_0x2d6773===_0x2bf6bd)break;else _0x54cbb3['push'](_0x54cbb3['shift']());}catch(_0x365258){_0x54cbb3['push'](_0x54cbb3['shift']());}}}(a0_0x32e5,0x343c6));import*as a0_0x2df58 from'../../../features/owner/crm.js';const sourcePlugin=a0_0x2df58['default']??a0_0x2df58,legacyCategory=a0_0x87b7e2(0x1f2),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin['map'](_0x3f13f5=>_0x3f13f5&&typeof _0x3f13f5===a0_0x87b7e2(0x1f6)?{..._0x3f13f5,'__legacyCategory':legacyCategory}:_0x3f13f5):sourcePlugin&&typeof sourcePlugin===a0_0x87b7e2(0x1f6)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x4f0c(_0xbbb34f,_0x5ce379){_0xbbb34f=_0xbbb34f-0x1f1;const _0x32e56b=a0_0x32e5();let _0x4f0c9e=_0x32e56b[_0xbbb34f];return _0x4f0c9e;}function a0_0x32e5(){const _0x42ef77=['284956EhwkkY','370329VAlkec','Owner\x20Menu','1021086snUJGv','7206wURLsG','3cbiFVo','object','431178IKqraD','857668lbqBBT','43648vSfvRg','35LWJqsB'];a0_0x32e5=function(){return _0x42ef77;};return a0_0x32e5();}export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/crm.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

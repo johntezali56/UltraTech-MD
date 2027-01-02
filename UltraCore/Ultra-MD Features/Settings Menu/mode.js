@@ -1,1 +1,117 @@
-const a0_0x83ed4=a0_0x3ba2;function a0_0x3ba2(_0x5eeae3,_0x17f021){_0x5eeae3=_0x5eeae3-0xca;const _0x4483bf=a0_0x4483();let _0x3ba299=_0x4483bf[_0x5eeae3];return _0x3ba299;}(function(_0x2b34bd,_0x41717c){const _0xd4e59b=a0_0x3ba2,_0x5df515=_0x2b34bd();while(!![]){try{const _0x1955da=parseInt(_0xd4e59b(0xe1))/0x1+parseInt(_0xd4e59b(0xeb))/0x2*(-parseInt(_0xd4e59b(0xde))/0x3)+-parseInt(_0xd4e59b(0xec))/0x4+parseInt(_0xd4e59b(0xfc))/0x5+-parseInt(_0xd4e59b(0xff))/0x6+parseInt(_0xd4e59b(0xf5))/0x7*(-parseInt(_0xd4e59b(0xf6))/0x8)+parseInt(_0xd4e59b(0xfb))/0x9*(parseInt(_0xd4e59b(0xcb))/0xa);if(_0x1955da===_0x41717c)break;else _0x5df515['push'](_0x5df515['shift']());}catch(_0x337960){_0x5df515['push'](_0x5df515['shift']());}}}(a0_0x4483,0x26a9c));import{getSettings,updateSetting}from'../../database/config.js';import a0_0x400b5c from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{ButtonV2}from'@whiskeysockets/baileys';const MODES={'public':{'emoji':'🌐','label':'PUBLIC','desc':'Everyone\x20can\x20use\x20commands,\x20anywhere.'},'private':{'emoji':'🔒','label':a0_0x83ed4(0xf4),'desc':'Only\x20you\x20(the\x20owner)\x20can\x20use\x20commands.'},'group':{'emoji':'👥','label':a0_0x83ed4(0xdd),'desc':a0_0x83ed4(0xce)},'inbox':{'emoji':'📩','label':a0_0x83ed4(0xf0),'desc':'Commands\x20work\x20in\x20DMs\x20only.\x20Groups\x20ignored.'}},CRANKY={'public':a0_0x83ed4(0xd5),'private':'Private\x20mode.\x20Nobody\x20touches\x20my\x20commands\x20but\x20you.\x20Finally\x20some\x20peace.','group':a0_0x83ed4(0xf7),'inbox':a0_0x83ed4(0xe0)};export default{'name':a0_0x83ed4(0xe8),'aliases':[a0_0x83ed4(0xe4),a0_0x83ed4(0xda),a0_0x83ed4(0xe9),'switchmode'],'description':a0_0x83ed4(0xf9),'run':async _0x2e5db6=>{await a0_0x400b5c(_0x2e5db6,async()=>{const _0x2b81f0=a0_0x3ba2,{client:_0xb5ea82,m:_0x4a17fd,args:_0x2220f0,prefix:_0x3db0f9}=_0x2e5db6;await _0xb5ea82[_0x2b81f0(0xdc)](_0x4a17fd['chat'],{'react':{'text':'⌛','key':_0x4a17fd[_0x2b81f0(0xcd)]}});const _0x582704=(_0x2310d9,_0xbe5c38)=>{const _0x5745ff=_0x2b81f0,_0x2cdb36=(Array[_0x5745ff(0xe2)](_0xbe5c38)?_0xbe5c38:[_0xbe5c38])[_0x5745ff(0xee)](_0x29b5d8=>'│\x20'+_0x29b5d8)[_0x5745ff(0x102)]('\x0a');return _0x5745ff(0xd7)+_0x2310d9+_0x5745ff(0xf8)+_0x2cdb36+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';},_0x88fa6f=async _0xc10d7=>{const _0x1d97ef=_0x2b81f0,_0x550ae8=_0x1d97ef(0xfa)+(MODES[_0xc10d7]?.[_0x1d97ef(0xf3)]||'🌐')+'\x20'+(_0xc10d7||'public')[_0x1d97ef(0xd0)]()+_0x1d97ef(0xf2),_0x2609d7=await getDeviceMode();if(_0x2609d7===_0x1d97ef(0xcf))return await _0xb5ea82[_0x1d97ef(0xdc)](_0x4a17fd[_0x1d97ef(0xe3)],{'text':_0x582704('BOT\x20MODE',[_0x1d97ef(0xd1)+(MODES[_0xc10d7]?.[_0x1d97ef(0xf3)]||'🌐')+'\x20'+(_0xc10d7||'public')['toUpperCase'](),'','PUBLIC\x20\x20—\x20Everyone\x20can\x20use\x20commands\x20everywhere',_0x1d97ef(0xd2),_0x1d97ef(0xe6),_0x1d97ef(0xd8),'','Use:\x20*'+_0x3db0f9+'mode\x20public/private/group/inbox*'])});try{const _0x40f744=new ButtonV2(_0xb5ea82);_0x40f744['setBody'](_0x550ae8)[_0x1d97ef(0xd6)](_0x1d97ef(0xdf))[_0x1d97ef(0xfd)](_0x1d97ef(0xfe),_0x3db0f9+_0x1d97ef(0xed))[_0x1d97ef(0xfd)](_0x1d97ef(0x100),_0x3db0f9+_0x1d97ef(0xcc))[_0x1d97ef(0xfd)](_0x1d97ef(0xdb),_0x3db0f9+'mode\x20group'),await _0x40f744['send'](_0x4a17fd['chat'],{'userJid':_0xb5ea82[_0x1d97ef(0xe7)]?.['id']||''});}catch{await _0xb5ea82['sendMessage'](_0x4a17fd['chat'],{'text':_0x582704('BOT\x20MODE',[_0x1d97ef(0xd1)+(MODES[_0xc10d7]?.[_0x1d97ef(0xf3)]||'🌐')+'\x20'+(_0xc10d7||_0x1d97ef(0xea))['toUpperCase'](),_0x1d97ef(0xe5)+_0x3db0f9+_0x1d97ef(0xd9)])});}};try{const _0x160435=await getSettings(),_0x51aea0=(_0x160435[_0x2b81f0(0xe8)]||_0x2b81f0(0xea))[_0x2b81f0(0xef)](),_0x21fd20=(_0x2220f0[0x0]||'')[_0x2b81f0(0xef)]();if(MODES[_0x21fd20]){if(_0x51aea0===_0x21fd20)return await _0xb5ea82[_0x2b81f0(0xdc)](_0x4a17fd[_0x2b81f0(0xe3)],{'text':_0x582704(_0x2b81f0(0xd4),[MODES[_0x21fd20][_0x2b81f0(0xf3)]+_0x2b81f0(0xca)+MODES[_0x21fd20]['label']+'\x20mode.','Nothing\x20changed.\x20Still\x20the\x20same.',_0x2b81f0(0xf1)])}),_0x88fa6f(_0x51aea0);return await updateSetting(_0x2b81f0(0xe8),_0x21fd20),await _0xb5ea82['sendMessage'](_0x4a17fd['chat'],{'react':{'text':'✅','key':_0x4a17fd[_0x2b81f0(0xcd)]}}),await _0xb5ea82[_0x2b81f0(0xdc)](_0x4a17fd['chat'],{'text':_0x582704(_0x2b81f0(0xd4),[_0x2b81f0(0xd3)+MODES[_0x21fd20][_0x2b81f0(0xf3)]+'\x20'+MODES[_0x21fd20]['label'],'',CRANKY[_0x21fd20]])}),_0x88fa6f(_0x21fd20);}const _0x477627=MODES[_0x51aea0]||MODES['public'];return await _0xb5ea82[_0x2b81f0(0xdc)](_0x4a17fd['chat'],{'text':_0x582704(_0x2b81f0(0xd4),['Active:\x20'+_0x477627['emoji']+'\x20'+_0x477627[_0x2b81f0(0x101)],'','PUBLIC\x20\x20—\x20Everyone\x20can\x20use\x20commands\x20everywhere',_0x2b81f0(0xd2),_0x2b81f0(0xe6),'INBOX\x20\x20\x20—\x20DMs\x20only,\x20groups\x20ignored'])}),_0x88fa6f(_0x51aea0);}catch{_0xb5ea82[_0x2b81f0(0xdc)](_0x4a17fd['chat'],{'text':_0x582704('BOT\x20MODE','Something\x20broke.\x20The\x20database\x20is\x20sulking.\x20Try\x20again.')});}});}};function a0_0x4483(){const _0x2f5721=['public','59134QjyNsN','115404erulYN','mode\x20public','map','toLowerCase','INBOX','Pick\x20a\x20different\x20one\x20if\x20you\x20actually\x20want\x20to\x20do\x20something.','\x20—\x20tap\x20to\x20switch','emoji','PRIVATE','559370wTbiAc','24jCbboh','Group\x20mode.\x20DMs\x20are\x20off.\x20If\x20you\x20want\x20something,\x20say\x20it\x20in\x20a\x20group\x20like\x20everyone\x20else.','」\x0a│\x0a','Control\x20who\x20can\x20use\x20the\x20bot\x20and\x20where','Current:\x20','14562QTwPwz','1266180JAfpdt','addButton','🌐\x20PUBLIC','625434TgftLV','🔒\x20PRIVATE','label','join','\x20Already\x20in\x20','1020EcCrnT','mode\x20private','reactKey','Commands\x20work\x20in\x20groups\x20only.\x20DMs\x20ignored.','ios','toUpperCase','Active:\x20','PRIVATE\x20—\x20Only\x20you\x20can\x20use\x20commands','Switched\x20to\x20','BOT\x20MODE','Fine.\x20Everyone\x20gets\x20access.\x20Don\x27t\x20complain\x20when\x20they\x20break\x20everything.','setFooter','╭─❏\x20「\x20','INBOX\x20\x20\x20—\x20DMs\x20only,\x20groups\x20ignored','mode\x20public/private/group/inbox*','setmode','👥\x20GROUP','sendMessage','GROUP','3zljAcQ','>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Inbox\x20mode.\x20Groups\x20ignored.\x20Slide\x20into\x20my\x20DMs\x20and\x20we\x20can\x20talk.','142479WNklzN','isArray','chat','botmode','Use:\x20*','GROUP\x20\x20\x20—\x20Groups\x20only,\x20DMs\x20ignored','user','mode','changemode'];a0_0x4483=function(){return _0x2f5721;};return a0_0x4483();}
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+const MODES = {
+    public:  { emoji: '🌐', label: 'PUBLIC',  desc: 'Everyone can use commands, anywhere.' },
+    private: { emoji: '🔒', label: 'PRIVATE', desc: 'Only you (the owner) can use commands.' },
+    group:   { emoji: '👥', label: 'GROUP',   desc: 'Commands work in groups only. DMs ignored.' },
+    inbox:   { emoji: '📩', label: 'INBOX',   desc: 'Commands work in DMs only. Groups ignored.' } };
+
+const CRANKY = {
+    public:  "Fine. Everyone gets access. Don't complain when they break everything.",
+    private: "Private mode. Nobody touches my commands but you. Finally some peace.",
+    group:   "Group mode. DMs are off. If you want something, say it in a group like everyone else.",
+    inbox:   "Inbox mode. Groups ignored. Slide into my DMs and we can talk." };
+
+export default {
+    name: 'mode',
+    aliases: ['botmode', 'setmode', 'changemode', 'switchmode'],
+    description: 'Control who can use the bot and where',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, args, prefix } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const fmt = (title, lines) => {
+                const body = (Array.isArray(lines) ? lines : [lines]).map(l => `│ ${l}`).join('\n');
+                return `╭─❏ 「 ${title}」\n│\n${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            };
+
+            const sendModeButtons = async (currentMode) => {
+                const bodyText = `Current: ${MODES[currentMode]?.emoji || '🌐'} ${(currentMode || 'public').toUpperCase()} — tap to switch`;
+                const device = await getDeviceMode();
+
+                if (device === 'ios') {
+                    return await client.sendMessage(m.chat, {
+                        text: fmt('BOT MODE', [
+                            `Active: ${MODES[currentMode]?.emoji || '🌐'} ${(currentMode || 'public').toUpperCase()}`,
+                            ``,
+                            `PUBLIC  — Everyone can use commands everywhere`,
+                            `PRIVATE — Only you can use commands`,
+                            `GROUP   — Groups only, DMs ignored`,
+                            `INBOX   — DMs only, groups ignored`,
+                            ``,
+                            `Use: *${prefix}mode public/private/group/inbox*`
+                        ])
+                    });
+                }
+
+                try {
+                    const btnV2 = new ButtonV2(client);
+                    btnV2.setBody(bodyText)
+                        .setFooter('> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃')
+                        .addButton('🌐 PUBLIC', `${prefix}mode public`)
+                        .addButton('🔒 PRIVATE', `${prefix}mode private`)
+                        .addButton('👥 GROUP', `${prefix}mode group`);
+                    await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+                } catch {
+                    await client.sendMessage(m.chat, {
+                        text: fmt('BOT MODE', [
+                            `Active: ${MODES[currentMode]?.emoji || '🌐'} ${(currentMode || 'public').toUpperCase()}`,
+                            `Use: *${prefix}mode public/private/group/inbox*`
+                        ])
+                    });
+                }
+            };
+
+            try {
+                const settings = await getSettings();
+                const current = (settings.mode || 'public').toLowerCase();
+                const input = (args[0] || '').toLowerCase();
+
+                if (MODES[input]) {
+                    if (current === input) {
+                        await client.sendMessage(m.chat, {
+                            text: fmt('BOT MODE', [
+                                `${MODES[input].emoji} Already in ${MODES[input].label} mode.`,
+                                `Nothing changed. Still the same.`,
+                                `Pick a different one if you actually want to do something.`
+                            ])
+                        });
+                        return sendModeButtons(current);
+                    }
+                    await updateSetting('mode', input);
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    await client.sendMessage(m.chat, {
+                        text: fmt('BOT MODE', [
+                            `Switched to ${MODES[input].emoji} ${MODES[input].label}`,
+                            ``,
+                            CRANKY[input]
+                        ])
+                    });
+                    return sendModeButtons(input);
+                }
+
+                const modeInfo = MODES[current] || MODES.public;
+                await client.sendMessage(m.chat, {
+                    text: fmt('BOT MODE', [
+                        `Active: ${modeInfo.emoji} ${modeInfo.label}`,
+                        ``,
+                        `PUBLIC  — Everyone can use commands everywhere`,
+                        `PRIVATE — Only you can use commands`,
+                        `GROUP   — Groups only, DMs ignored`,
+                        `INBOX   — DMs only, groups ignored`
+                    ])
+                });
+                return sendModeButtons(current);
+
+            } catch {
+                client.sendMessage(m.chat, {
+                    text: fmt('BOT MODE', 'Something broke. The database is sulking. Try again.')
+                });
+            }
+        });
+    }
+};

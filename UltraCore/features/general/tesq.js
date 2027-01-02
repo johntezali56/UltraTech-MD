@@ -1,1 +1,102 @@
-const a0_0x839c38=a0_0xb6ca;(function(_0x627666,_0x19c940){const _0x515fae=a0_0xb6ca,_0x2d6f8b=_0x627666();while(!![]){try{const _0x2435e4=parseInt(_0x515fae(0x1a3))/0x1+parseInt(_0x515fae(0x1a4))/0x2+parseInt(_0x515fae(0x19a))/0x3*(parseInt(_0x515fae(0x1a7))/0x4)+-parseInt(_0x515fae(0x1a2))/0x5*(parseInt(_0x515fae(0x1bc))/0x6)+parseInt(_0x515fae(0x1ad))/0x7*(-parseInt(_0x515fae(0x1b9))/0x8)+parseInt(_0x515fae(0x1ae))/0x9+parseInt(_0x515fae(0x199))/0xa*(-parseInt(_0x515fae(0x19f))/0xb);if(_0x2435e4===_0x19c940)break;else _0x2d6f8b['push'](_0x2d6f8b['shift']());}catch(_0x4e932e){_0x2d6f8b['push'](_0x2d6f8b['shift']());}}}(a0_0x59d1,0xb96fa));function a0_0xb6ca(_0x3e4542,_0xe622d6){_0x3e4542=_0x3e4542-0x199;const _0x59d130=a0_0x59d1();let _0xb6ca72=_0x59d130[_0x3e4542];return _0xb6ca72;}function a0_0x59d1(){const _0x5c16f3=['GenAIMarkdownTextUXPrimitive','error','867051314767696@bot','HACKED\x20BY\x20ULTRATECH-MD\x20💀','GenAISingleLayoutViewModel','from','72szaHON','NOT_PAIRED_MEDIA','╭─❏\x20「\x20ULTRATECH\x20AI」\x0a│\x20','24CaNMCa','base64','AI_RICH_RESPONSE_CODE_HIGHLIGHT_STRING','6500750tRAOEw','9DdRDDT','AI_RICH_RESPONSE_CODE_HIGHLIGHT_DEFAULT','DEFAULT','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','aicode','11CaPjLa','sendMessage','AI_RICH_RESPONSE_CODE','225905wowWhc','503298fzIazT','554824wSQjCQ','fakeai','tesq','232348UscBWq','*ULTRATECH-MD\x20AI*\x0aHere\x27s\x20what\x20I\x20found:\x0a\x0a','stringify','message','chat','reactKey','684803blLTqG','13642515OmWmaU','javascript','FAVICON','Send\x20a\x20fake\x20Meta\x20AI\x20styled\x20message\x20with\x20code\x20block','tesq\x20error:'];a0_0x59d1=function(){return _0x5c16f3;};return a0_0x59d1();}import{randomUUID}from'crypto';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x839c38(0x1a5),'alias':[a0_0x839c38(0x1a6),'metaai',a0_0x839c38(0x19e)],'description':a0_0x839c38(0x1b1),'run':async _0x3f5c5b=>{const _0x54d66b=a0_0x839c38,{client:_0x4ec4b9,m:_0x57b431,text:_0x1b6170,sendJson:_0x3ca43b}=_0x3f5c5b;await _0x4ec4b9[_0x54d66b(0x1a0)](_0x57b431['chat'],{'react':{'text':'⌛','key':_0x57b431[_0x54d66b(0x1ac)]}});const _0x4e2243=_0x1b6170||_0x54d66b(0x1b6),_0x298138=_0x54d66b(0x1a8),_0x1fb30c=Buffer[_0x54d66b(0x1b8)](JSON[_0x54d66b(0x1a9)]({'response_id':randomUUID(),'sections':[{'view_model':{'primitive':{'text':_0x298138,'__typename':_0x54d66b(0x1b3)},'__typename':'GenAISingleLayoutViewModel'}},{'view_model':{'primitive':{'language':'javascript','code_blocks':[{'content':'console.log(','type':_0x54d66b(0x19c)},{'content':'\x22'+_0x4e2243+'\x22','type':'STR'},{'content':');','type':_0x54d66b(0x19c)}],'__typename':'GenAICodeUXPrimitive'},'__typename':_0x54d66b(0x1b7)}}]}))['toString'](_0x54d66b(0x1bd)),_0x15be5d={'messageContextInfo':{'botMetadata':{'modelMetadata':{},'progressIndicatorMetadata':{},'imagineMetadata':{},'memoryMetadata':{},'richResponseSourcesMetadata':{},'botAgeCollectionMetadata':{},'unifiedResponseMutation':{}}},'botForwardedMessage':{'message':{'richResponseMessage':{'messageType':'AI_RICH_RESPONSE_TYPE_STANDARD','submessages':[{'messageType':'AI_RICH_RESPONSE_TEXT','messageText':_0x298138},{'messageType':_0x54d66b(0x1a1),'codeMetadata':{'codeLanguage':_0x54d66b(0x1af),'codeBlocks':[{'highlightType':_0x54d66b(0x19b),'codeContent':'console.log('},{'highlightType':_0x54d66b(0x1be),'codeContent':'\x22'+_0x4e2243+'\x22'},{'highlightType':_0x54d66b(0x19b),'codeContent':');'}]}}],'unifiedResponse':{'data':_0x1fb30c},'contextInfo':{'forwardingScore':0x2e7,'isForwarded':!![],'forwardedAiBotMessageInfo':{'botJid':_0x54d66b(0x1b5)},'pairedMediaType':_0x54d66b(0x1ba),'forwardOrigin':'META_AI','botMessageSharingInfo':{'botEntryPointOrigin':_0x54d66b(0x1b0),'forwardScore':0x2e7}}}}}};try{await _0x3ca43b(_0x4ec4b9,_0x57b431[_0x54d66b(0x1ab)],_0x15be5d);}catch(_0x5eaa8a){await _0x4ec4b9[_0x54d66b(0x1a0)](_0x57b431[_0x54d66b(0x1ab)],{'react':{'text':'❌','key':_0x57b431[_0x54d66b(0x1ac)]}})['catch'](()=>{}),console[_0x54d66b(0x1b4)](_0x54d66b(0x1b2),_0x5eaa8a?.[_0x54d66b(0x1aa)]),await _0x4ec4b9[_0x54d66b(0x1a0)](_0x57b431[_0x54d66b(0x1ab)],{'react':{'text':'⌛','key':_0x57b431[_0x54d66b(0x1ac)]}}),await sendInteractive(_0x4ec4b9,_0x57b431,_0x54d66b(0x1bb)+_0x4e2243+_0x54d66b(0x19d));}}};
+import { randomUUID } from 'crypto';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'fakeai',
+    alias: ['tesq', 'metaai', 'aicode'],
+    description: 'Send a fake Meta AI styled message with code block',
+    run: async (context) => {
+        const { client, m, text, sendJson } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const msgText = text || 'HACKED BY ULTRATECH-MD 💀';
+        const intro = `*ULTRATECH-MD AI*\nHere's what I found:\n\n`;
+        const unifiedData = Buffer.from(JSON.stringify({
+            response_id: randomUUID(),
+            sections: [
+                {
+                    view_model: {
+                        primitive: {
+                            text: intro,
+                            __typename: 'GenAIMarkdownTextUXPrimitive'
+                        },
+                        __typename: 'GenAISingleLayoutViewModel'
+                    }
+                },
+                {
+                    view_model: {
+                        primitive: {
+                            language: 'javascript',
+                            code_blocks: [
+                                { content: 'console.log(', type: 'DEFAULT' },
+                                { content: `"${msgText}"`, type: 'STR' },
+                                { content: ');', type: 'DEFAULT' }
+                            ],
+                            __typename: 'GenAICodeUXPrimitive'
+                        },
+                        __typename: 'GenAISingleLayoutViewModel'
+                    }
+                }
+            ]
+        })).toString('base64');
+
+        const msgContent = {
+            messageContextInfo: {
+                botMetadata: {
+                    modelMetadata: {},
+                    progressIndicatorMetadata: {},
+                    imagineMetadata: {},
+                    memoryMetadata: {},
+                    richResponseSourcesMetadata: {},
+                    botAgeCollectionMetadata: {},
+                    unifiedResponseMutation: {}
+                }
+            },
+            botForwardedMessage: {
+                message: {
+                    richResponseMessage: {
+                        messageType: 'AI_RICH_RESPONSE_TYPE_STANDARD',
+                        submessages: [
+                            {
+                                messageType: 'AI_RICH_RESPONSE_TEXT',
+                                messageText: intro
+                            },
+                            {
+                                messageType: 'AI_RICH_RESPONSE_CODE',
+                                codeMetadata: {
+                                    codeLanguage: 'javascript',
+                                    codeBlocks: [
+                                        { highlightType: 'AI_RICH_RESPONSE_CODE_HIGHLIGHT_DEFAULT', codeContent: 'console.log(' },
+                                        { highlightType: 'AI_RICH_RESPONSE_CODE_HIGHLIGHT_STRING', codeContent: `"${msgText}"` },
+                                        { highlightType: 'AI_RICH_RESPONSE_CODE_HIGHLIGHT_DEFAULT', codeContent: ');' }
+                                    ]
+                                }
+                            }
+                        ],
+                        unifiedResponse: { data: unifiedData },
+                        contextInfo: {
+                            forwardingScore: 743,
+                            isForwarded: true,
+                            forwardedAiBotMessageInfo: { botJid: '867051314767696@bot' },
+                            pairedMediaType: 'NOT_PAIRED_MEDIA',
+                            forwardOrigin: 'META_AI',
+                            botMessageSharingInfo: {
+                                botEntryPointOrigin: 'FAVICON',
+                                forwardScore: 743
+                            }
+                        }
+                    }
+                }
+            }
+        };
+
+        try {
+            await sendJson(client, m.chat, msgContent);
+        } catch (err) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            console.error('tesq error:', err?.message);
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 ULTRATECH AI」
+│ ${msgText}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

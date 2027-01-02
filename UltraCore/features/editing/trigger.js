@@ -1,1 +1,50 @@
-const a0_0xefb3c4=a0_0x266a;(function(_0x5c08b0,_0x5ea661){const _0x259872=a0_0x266a,_0x43f841=_0x5c08b0();while(!![]){try{const _0x4aeb6e=-parseInt(_0x259872(0xff))/0x1+-parseInt(_0x259872(0x106))/0x2*(parseInt(_0x259872(0x101))/0x3)+parseInt(_0x259872(0xfb))/0x4+parseInt(_0x259872(0x10c))/0x5*(parseInt(_0x259872(0xfc))/0x6)+-parseInt(_0x259872(0xfa))/0x7*(-parseInt(_0x259872(0x107))/0x8)+-parseInt(_0x259872(0x108))/0x9+-parseInt(_0x259872(0xf8))/0xa;if(_0x4aeb6e===_0x5ea661)break;else _0x43f841['push'](_0x43f841['shift']());}catch(_0x27a0c8){_0x43f841['push'](_0x43f841['shift']());}}}(a0_0x3c25,0x444d2));import{Sticker,createSticker,StickerTypes}from'wa-sticker-formatter';let canvacord=null;try{canvacord=(await import(a0_0xefb3c4(0x110)))[a0_0xefb3c4(0xfd)]??await import(a0_0xefb3c4(0x110));}catch{}function a0_0x266a(_0x3ad0d7,_0x3289b3){_0x3ad0d7=_0x3ad0d7-0xf8;const _0x3c255b=a0_0x3c25();let _0x266afe=_0x3c255b[_0x3ad0d7];return _0x266afe;}function a0_0x3c25(){const _0x5dc0c4=['147xYSEjo','2211944XvZFzV','3199698niNrMF','default','dreaded','272010eNtaKR','catch','9Pxerbl','transparent','╭─❏\x20「\x20TRIGGER」\x0a│\x20Converted\x20By\x20','image','profilePictureUrl','61780ZdHPSB','167768UulkiV','585261lsTtYZ','reactKey','sendMessage','chat','5gPBYlG','quoted','Canvacord','toBuffer','canvacord','8171890NAczas','sender'];a0_0x3c25=function(){return _0x5dc0c4;};return a0_0x3c25();}import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x1b0b69=>{const _0x2db965=a0_0xefb3c4,{client:_0x2c4289,m:_0x33ffc2,Tag:_0x1a1443,botname:_0x53dc77}=_0x1b0b69;await _0x2c4289['sendMessage'](_0x33ffc2[_0x2db965(0x10b)],{'react':{'text':'⌛','key':_0x33ffc2[_0x2db965(0x109)]}});let _0x48d243=_0x2db965(0x103)+_0x53dc77+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';try{if(_0x33ffc2[_0x2db965(0x10d)]){try{img=await _0x2c4289[_0x2db965(0x105)](_0x33ffc2[_0x2db965(0x10d)][_0x2db965(0xf9)],_0x2db965(0x104));}catch{img='https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg';}result=await canvacord[_0x2db965(0x10e)]['trigger'](img);}else{if(_0x1a1443){try{ppuser=await _0x2c4289['profilePictureUrl'](_0x1a1443[0x0]||_0x33ffc2['sender'],'image');}catch{ppuser='https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg';}result=await canvacord[_0x2db965(0x10e)]['trigger'](ppuser);}}let _0x2f11b1=new Sticker(result,{'pack':_0x2db965(0xfe),'author':'','categories':['🤩','🎉'],'id':'12345','quality':0x4b,'background':_0x2db965(0x102)});const _0x2e95ef=await _0x2f11b1[_0x2db965(0x10f)]();await _0x2c4289[_0x2db965(0x10a)](_0x33ffc2[_0x2db965(0x10b)],{'sticker':_0x2e95ef});}catch(_0x5d9d66){await _0x2c4289[_0x2db965(0x10a)](_0x33ffc2[_0x2db965(0x10b)],{'react':{'text':'❌','key':_0x33ffc2[_0x2db965(0x109)]}})[_0x2db965(0x100)](()=>{}),sendInteractive(_0x2c4289,_0x33ffc2,'╭─❏\x20「\x20ERROR」\x0a│\x20Something\x20went\x20wrong.\x20Please\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import { Sticker, createSticker, StickerTypes } from 'wa-sticker-formatter';let canvacord = null; try { canvacord = (await import("canvacord")).default ?? (await import("canvacord")); } catch {}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+        const { client, m, Tag, botname } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+let cap = `╭─❏ 「 TRIGGER」
+│ Converted By ${botname}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+try {
+
+        if (m.quoted) {
+            try {
+                img = await client.profilePictureUrl(m.quoted.sender, 'image')
+            } catch {
+                img = "https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg"
+            }
+                        result = await canvacord.Canvacord.trigger(img);
+        } else if (Tag) {
+            try {
+                ppuser = await client.profilePictureUrl(Tag[0] || m.sender, 'image')
+            } catch {
+                ppuser = 'https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg'
+            }
+                        result = await canvacord.Canvacord.trigger(ppuser);
+        } 
+
+        let sticker = new Sticker(result, {
+            pack: `dreaded`,
+            author:"" ,
+            categories: ['🤩', '🎉'],
+            id: '12345',
+            quality: 75,
+            background: 'transparent'
+        })
+        const stikk = await sticker.toBuffer()
+       await client.sendMessage(m.chat, {sticker: stikk})
+
+
+        
+
+} catch (e) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Something went wrong. Please try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+
+}
+    }

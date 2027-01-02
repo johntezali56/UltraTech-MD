@@ -1,1 +1,46 @@
-const a0_0x385cb6=a0_0x3b5b;(function(_0x558b1d,_0x455d70){const _0x582562=a0_0x3b5b,_0x454fc6=_0x558b1d();while(!![]){try{const _0xb1f69c=-parseInt(_0x582562(0x1c3))/0x1+parseInt(_0x582562(0x1b6))/0x2*(parseInt(_0x582562(0x1c1))/0x3)+parseInt(_0x582562(0x1b2))/0x4*(parseInt(_0x582562(0x1bd))/0x5)+parseInt(_0x582562(0x1bf))/0x6*(-parseInt(_0x582562(0x1b5))/0x7)+parseInt(_0x582562(0x1c6))/0x8*(parseInt(_0x582562(0x1b0))/0x9)+-parseInt(_0x582562(0x1c9))/0xa+-parseInt(_0x582562(0x1c5))/0xb;if(_0xb1f69c===_0x455d70)break;else _0x454fc6['push'](_0x454fc6['shift']());}catch(_0x9da1b5){_0x454fc6['push'](_0x454fc6['shift']());}}}(a0_0x4c65,0x67afd));function a0_0x4c65(){const _0x2500c1=['2VxKDCj','list','\x20—\x20','chat','*\x20(','Language\x20\x22','toLowerCase','179155yaOuRI','trim','657918eUfxyX','Failed\x20to\x20set\x20language.\x20Try\x20again.','2034711ilKQfz','Language\x20set\x20to\x20*','7498ZeZIaE','toUpperCase','6615994kZIfnM','1578408Xmyybc','reactKey','catch','124000CEKbDI','sendMessage','Change\x20the\x20bot\x20reply\x20language.\x20Owner\x20only.','lang','padEnd','entries','\x0a│\x20\x0a│\x20Usage:\x20','Current:\x20*','9laSlfe','map','68hIDBJN','language\x20to\x20see\x20all\x20supported\x20languages.','join','28lfCPQx'];a0_0x4c65=function(){return _0x2500c1;};return a0_0x4c65();}import a0_0x529e5e from'../../utilities/botUtil/ownerAccess.js';function a0_0x3b5b(_0x47623c,_0xdddc7b){_0x47623c=_0x47623c-0x1aa;const _0x4c6534=a0_0x4c65();let _0x3b5b38=_0x4c6534[_0x47623c];return _0x3b5b38;}import{sendInteractive}from'../../libraries/sendInteractive.js';import{setLanguage,getLanguage,getSupportedLanguages}from'../../libraries/language.js';export default{'name':'language','aliases':[a0_0x385cb6(0x1ab),'setlang','setlanguage'],'description':a0_0x385cb6(0x1aa),'run':async _0x23a1d0=>{await a0_0x529e5e(_0x23a1d0,async()=>{const _0x479349=a0_0x3b5b,{client:_0x2a830e,m:_0x102218,text:_0x251b81,prefix:_0x27eba8}=_0x23a1d0;await _0x2a830e[_0x479349(0x1ca)](_0x102218[_0x479349(0x1b9)],{'react':{'text':'⌛','key':_0x102218[_0x479349(0x1c7)]}});const _0xfeaf97=_0x523cfa=>'╭─❏\x20「\x20LANGUAGE」\x0a│\x20'+_0x523cfa+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_0xeed87=getSupportedLanguages();if(!_0x251b81||!_0x251b81['trim']()){const _0x3854df=getLanguage(),_0x5e9ef6=Object[_0x479349(0x1ad)](_0xeed87)['map'](([_0x3773ba,_0xb15c44])=>'│\x20'+_0x3773ba[_0x479349(0x1c4)]()[_0x479349(0x1ac)](0x5)+'\x20—\x20'+_0xb15c44+(_0x3773ba===_0x3854df?'\x20*[current]*':''))['join']('\x0a');return await _0x2a830e['sendMessage'](_0x102218[_0x479349(0x1b9)],{'react':{'text':'🌐','key':_0x102218[_0x479349(0x1c7)]}})['catch'](()=>{}),sendInteractive(_0x2a830e,_0x102218,_0xfeaf97(_0x479349(0x1af)+(_0xeed87[_0x3854df]||_0x3854df)+'*\x20('+_0x3854df['toUpperCase']()+')\x0a│\x20\x0a│\x20Supported\x20languages:\x0a'+_0x5e9ef6+_0x479349(0x1ae)+_0x27eba8+'language\x20<code>\x0a│\x20Example:\x20'+_0x27eba8+'language\x20sw'));}const _0x237b73=_0x251b81[_0x479349(0x1be)]()[_0x479349(0x1bc)]();if(_0x237b73===_0x479349(0x1b7)||_0x237b73==='help'){const _0x4c2aab=getLanguage(),_0x5cd845=Object['entries'](_0xeed87)[_0x479349(0x1b1)](([_0x3d47be,_0x1079bb])=>'│\x20'+_0x3d47be[_0x479349(0x1c4)]()[_0x479349(0x1ac)](0x5)+_0x479349(0x1b8)+_0x1079bb+(_0x3d47be===_0x4c2aab?'\x20*[current]*':''))[_0x479349(0x1b4)]('\x0a');return sendInteractive(_0x2a830e,_0x102218,_0xfeaf97(_0x479349(0x1af)+(_0xeed87[_0x4c2aab]||_0x4c2aab)+_0x479349(0x1ba)+_0x4c2aab[_0x479349(0x1c4)]()+')\x0a│\x20\x0a│\x20'+_0x5cd845));}if(!_0xeed87[_0x237b73])return await _0x2a830e[_0x479349(0x1ca)](_0x102218[_0x479349(0x1b9)],{'react':{'text':'❌','key':_0x102218[_0x479349(0x1c7)]}})['catch'](()=>{}),sendInteractive(_0x2a830e,_0x102218,_0xfeaf97(_0x479349(0x1bb)+_0x237b73+'\x22\x20is\x20not\x20supported.\x0a│\x20Use\x20'+_0x27eba8+_0x479349(0x1b3)));const _0x596766=setLanguage(_0x237b73);return _0x596766?(await _0x2a830e['sendMessage'](_0x102218['chat'],{'react':{'text':'✅','key':_0x102218['reactKey']}}),sendInteractive(_0x2a830e,_0x102218,_0xfeaf97(_0x479349(0x1c2)+_0xeed87[_0x237b73]+_0x479349(0x1ba)+_0x237b73[_0x479349(0x1c4)]()+')!'))):(await _0x2a830e[_0x479349(0x1ca)](_0x102218[_0x479349(0x1b9)],{'react':{'text':'❌','key':_0x102218[_0x479349(0x1c7)]}})[_0x479349(0x1c8)](()=>{}),sendInteractive(_0x2a830e,_0x102218,_0xfeaf97(_0x479349(0x1c0))));});}};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { setLanguage, getLanguage, getSupportedLanguages } from '../../libraries/language.js';
+
+export default {
+    name: 'language',
+    aliases: ['lang', 'setlang', 'setlanguage'],
+    description: 'Change the bot reply language. Owner only.',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m, text, prefix } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+            const fmt = (msg) => `╭─❏ 「 LANGUAGE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+            const langs = getSupportedLanguages();
+
+            if (!text || !text.trim()) {
+                const current = getLanguage();
+                const list = Object.entries(langs).map(([code, name]) => `│ ${code.toUpperCase().padEnd(5)} — ${name}${code === current ? ' *[current]*' : ''}`).join('\n');
+                await client.sendMessage(m.chat, { react: { text: '🌐', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`Current: *${langs[current] || current}* (${current.toUpperCase()})\n│ \n│ Supported languages:\n${list}\n│ \n│ Usage: ${prefix}language <code>\n│ Example: ${prefix}language sw`));
+            }
+
+            const code = text.trim().toLowerCase();
+            if (code === 'list' || code === 'help') {
+                const current = getLanguage();
+                const list = Object.entries(langs).map(([c, name]) => `│ ${c.toUpperCase().padEnd(5)} — ${name}${c === current ? ' *[current]*' : ''}`).join('\n');
+                return sendInteractive(client, m, fmt(`Current: *${langs[current] || current}* (${current.toUpperCase()})\n│ \n│ ${list}`));
+            }
+
+            if (!langs[code]) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`Language "${code}" is not supported.\n│ Use ${prefix}language to see all supported languages.`));
+            }
+
+            const ok = setLanguage(code);
+            if (ok) {
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return sendInteractive(client, m, fmt(`Language set to *${langs[code]}* (${code.toUpperCase()})!`));
+            } else {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt(`Failed to set language. Try again.`));
+            }
+        });
+    }
+};

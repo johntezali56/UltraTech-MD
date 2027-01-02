@@ -1,1 +1,9 @@
-const a0_0xb46ebc=a0_0x22c1;(function(_0x4c979e,_0x9c2296){const _0x211558=a0_0x22c1,_0x225555=_0x4c979e();while(!![]){try{const _0x1ef420=-parseInt(_0x211558(0x165))/0x1+parseInt(_0x211558(0x164))/0x2+parseInt(_0x211558(0x15f))/0x3*(-parseInt(_0x211558(0x15d))/0x4)+-parseInt(_0x211558(0x160))/0x5*(-parseInt(_0x211558(0x15e))/0x6)+parseInt(_0x211558(0x15c))/0x7+-parseInt(_0x211558(0x15b))/0x8*(parseInt(_0x211558(0x162))/0x9)+parseInt(_0x211558(0x15a))/0xa;if(_0x1ef420===_0x9c2296)break;else _0x225555['push'](_0x225555['shift']());}catch(_0x29ea71){_0x225555['push'](_0x225555['shift']());}}}(a0_0x27dd,0x64f5e));import*as a0_0x1a1968 from'../../features/downloads/snackvideo.js';const sourcePlugin=a0_0x1a1968['default']??a0_0x1a1968,legacyCategory='Download\x20Menu',wrappedPlugin=Array[a0_0xb46ebc(0x163)](sourcePlugin)?sourcePlugin[a0_0xb46ebc(0x161)](_0x2be001=>_0x2be001&&typeof _0x2be001==='object'?{..._0x2be001,'__legacyCategory':legacyCategory}:_0x2be001):sourcePlugin&&typeof sourcePlugin===a0_0xb46ebc(0x166)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x22c1(_0x1d2f88,_0x1dddae){_0x1d2f88=_0x1d2f88-0x15a;const _0x27dde6=a0_0x27dd();let _0x22c165=_0x27dde6[_0x1d2f88];return _0x22c165;}export default wrappedPlugin;function a0_0x27dd(){const _0x3c151d=['isArray','1159716BzYAdA','697439SusovI','object','5590540koJqUb','144wajjAF','3768828CboAVi','396AocfcG','2106378OcJTGm','23751GQQFVA','10WtizRA','map','242343LrkWxh'];a0_0x27dd=function(){return _0x3c151d;};return a0_0x27dd();}
+import * as sourceModule from "../../features/downloads/snackvideo.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Download Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

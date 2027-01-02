@@ -1,1 +1,9 @@
-const a0_0x146a4c=a0_0xa364;(function(_0x31cfcc,_0x306eed){const _0xa9aa09=a0_0xa364,_0x33df9a=_0x31cfcc();while(!![]){try{const _0x522b2e=parseInt(_0xa9aa09(0xbe))/0x1+parseInt(_0xa9aa09(0xb7))/0x2+parseInt(_0xa9aa09(0xb4))/0x3+parseInt(_0xa9aa09(0xbc))/0x4*(-parseInt(_0xa9aa09(0xb3))/0x5)+-parseInt(_0xa9aa09(0xb8))/0x6*(-parseInt(_0xa9aa09(0xb5))/0x7)+-parseInt(_0xa9aa09(0xbd))/0x8+-parseInt(_0xa9aa09(0xbb))/0x9*(parseInt(_0xa9aa09(0xbf))/0xa);if(_0x522b2e===_0x306eed)break;else _0x33df9a['push'](_0x33df9a['shift']());}catch(_0x4769e3){_0x33df9a['push'](_0x33df9a['shift']());}}}(a0_0x46ff,0x56e0b));import*as a0_0x1dfb14 from'../../features/search/twstalk.js';const sourcePlugin=a0_0x1dfb14[a0_0x146a4c(0xb9)]??a0_0x1dfb14,legacyCategory=a0_0x146a4c(0xba),wrappedPlugin=Array[a0_0x146a4c(0xb6)](sourcePlugin)?sourcePlugin['map'](_0x526ca9=>_0x526ca9&&typeof _0x526ca9==='object'?{..._0x526ca9,'__legacyCategory':legacyCategory}:_0x526ca9):sourcePlugin&&typeof sourcePlugin===a0_0x146a4c(0xb2)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0xa364(_0x35ee27,_0xd93da5){_0x35ee27=_0x35ee27-0xb2;const _0x46ff26=a0_0x46ff();let _0xa3645d=_0x46ff26[_0x35ee27];return _0xa3645d;}export default wrappedPlugin;function a0_0x46ff(){const _0xcaa7c2=['175602BOxpTi','default','Search\x20Menu','729ExUciy','16dnYjPF','2970264ySIMmf','411480XlwoHv','39670WIDNQB','object','9745ndzmUr','698874bqgEjf','35sTXxbN','isArray','530968nAovVs'];a0_0x46ff=function(){return _0xcaa7c2;};return a0_0x46ff();}
+import * as sourceModule from "../../features/search/twstalk.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Search Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

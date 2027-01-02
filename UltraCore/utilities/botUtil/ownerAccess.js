@@ -1,1 +1,12 @@
-(function(_0x77d0ff,_0x1e4780){const _0x29f8d5=a0_0x1e02,_0x36b9c9=_0x77d0ff();while(!![]){try{const _0x2b126c=parseInt(_0x29f8d5(0xcb))/0x1+parseInt(_0x29f8d5(0xd2))/0x2+parseInt(_0x29f8d5(0xcc))/0x3+-parseInt(_0x29f8d5(0xd4))/0x4*(parseInt(_0x29f8d5(0xce))/0x5)+parseInt(_0x29f8d5(0xd0))/0x6+-parseInt(_0x29f8d5(0xcd))/0x7*(parseInt(_0x29f8d5(0xcf))/0x8)+-parseInt(_0x29f8d5(0xd5))/0x9*(parseInt(_0x29f8d5(0xca))/0xa);if(_0x2b126c===_0x1e4780)break;else _0x36b9c9['push'](_0x36b9c9['shift']());}catch(_0x3c0c56){_0x36b9c9['push'](_0x36b9c9['shift']());}}}(a0_0x3a8c,0xa1088));function a0_0x1e02(_0x58c457,_0x41bf59){_0x58c457=_0x58c457-0xca;const _0x3a8cee=a0_0x3a8c();let _0x1e0267=_0x3a8cee[_0x58c457];return _0x1e0267;}const ownerGuard=async(_0x357d49,_0x41650d)=>{const _0x56d274=a0_0x1e02,{m:_0x1e076f,Owner:_0x116569}=_0x357d49;if(!_0x116569)return _0x1e076f[_0x56d274(0xd3)](_0x56d274(0xd1));await _0x41650d();};function a0_0x3a8c(){const _0x541fbb=['598525wszwkq','520209Rqxqps','6817587TBFTpK','3343385lrOVwH','8AXUHgR','6943932KoDoHp','╭─❏\x20「\x20Aᴄᴄᴇss\x20Dᴇɴɪᴇᴅ」\x0a│\x20This\x20command\x20is\x20for\x20the\x20owner\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1534028vKgpOt','reply','4ILsQBl','9TgIqXL','3940540nuYaGS'];a0_0x3a8c=function(){return _0x541fbb;};return a0_0x3a8c();}export default ownerGuard;
+const ownerGuard = async (context, next) => {
+    const { m, Owner } = context;
+
+    if (!Owner) {
+        return m.reply(`╭─❏ 「 Aᴄᴄᴇss Dᴇɴɪᴇᴅ」
+│ This command is for the owner only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    await next();
+};
+
+export default ownerGuard;

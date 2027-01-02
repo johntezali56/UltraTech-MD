@@ -1,1 +1,46 @@
-(function(_0x572850,_0x3d755e){const _0x69980e=a0_0x5df1,_0x5c9c48=_0x572850();while(!![]){try{const _0x24261b=-parseInt(_0x69980e(0x9d))/0x1*(-parseInt(_0x69980e(0x9a))/0x2)+parseInt(_0x69980e(0x87))/0x3*(-parseInt(_0x69980e(0x93))/0x4)+parseInt(_0x69980e(0x8f))/0x5*(-parseInt(_0x69980e(0x8a))/0x6)+-parseInt(_0x69980e(0x8c))/0x7*(-parseInt(_0x69980e(0x98))/0x8)+parseInt(_0x69980e(0x89))/0x9+parseInt(_0x69980e(0x9b))/0xa*(parseInt(_0x69980e(0x96))/0xb)+-parseInt(_0x69980e(0x88))/0xc*(parseInt(_0x69980e(0x9c))/0xd);if(_0x24261b===_0x3d755e)break;else _0x5c9c48['push'](_0x5c9c48['shift']());}catch(_0x59a2e1){_0x5c9c48['push'](_0x5c9c48['shift']());}}}(a0_0x52c9,0xb1bb9));function a0_0x5df1(_0x1bd4a6,_0x4f48f7){_0x1bd4a6=_0x1bd4a6-0x87;const _0x52c9cb=a0_0x52c9();let _0x5df179=_0x52c9cb[_0x1bd4a6];return _0x5df179;}import{developerGuard}from'../../libraries/developerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x52c9(){const _0x3a7e36=['sendMessage','315960vOBrOy','\x0a│\x20\x0a│\x20Written\x20by:\x20','map','chat','244bPASSv','entries','https://qu.ax/XxQwp.jpg','6756893LDkzyh','╭─❏\x20「\x20BROADCAST\x20」\x0a│\x20\x0a│\x20This\x20command\x20is\x20meant\x20for\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','36536zyAmZh','slice','1255854FEVKza','20qGinmT','26snEFKN','1WgTqLX','11166sokCGI','13657668xElMGm','10470393zGQvLs','48RFMnMl','reactKey','1099PIIYOj','catch'];a0_0x52c9=function(){return _0x3a7e36;};return a0_0x52c9();}export default async _0x1aa1ff=>{await developerGuard(_0x1aa1ff,async()=>{const _0x81bcab=a0_0x5df1,{client:_0x405782,m:_0x4ce573,text:_0x3ba806,participants:_0x53b729,pushname:_0x547ee6}=_0x1aa1ff;await _0x405782['sendMessage'](_0x4ce573[_0x81bcab(0x92)],{'react':{'text':'⌛','key':_0x4ce573['reactKey']}});if(!_0x3ba806)return await _0x405782[_0x81bcab(0x8e)](_0x4ce573['chat'],{'react':{'text':'❌','key':_0x4ce573[_0x81bcab(0x8b)]}})[_0x81bcab(0x8d)](()=>{}),sendInteractive(_0x405782,_0x4ce573,'╭─❏\x20「\x20BROADCAST\x20」\x0a│\x20\x0a│\x20Provide\x20a\x20broadcast\x20message!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(!_0x4ce573['isGroup'])return await _0x405782[_0x81bcab(0x8e)](_0x4ce573[_0x81bcab(0x92)],{'react':{'text':'❌','key':_0x4ce573[_0x81bcab(0x8b)]}})['catch'](()=>{}),sendInteractive(_0x405782,_0x4ce573,_0x81bcab(0x97));let _0x5db63d=await _0x405782['groupFetchAllParticipating'](),_0x342bac=Object[_0x81bcab(0x94)](_0x5db63d)[_0x81bcab(0x99)](0x0)['map'](_0x2f9f76=>_0x2f9f76[0x1]),_0x1a4c13=_0x342bac[_0x81bcab(0x91)](_0x41eb96=>_0x41eb96['id']);await sendInteractive(_0x405782,_0x4ce573,'╭─❏\x20「\x20BROADCAST」\x0a│\x20Sending\x20broadcast\x20message...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');for(let _0x121852 of _0x1a4c13){let _0x568639='╭─❏\x20「\x20BROADCAST」\x0a│\x20Message:\x20'+_0x3ba806+_0x81bcab(0x90)+_0x547ee6+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';await _0x405782['sendMessage'](_0x121852,{'image':{'url':_0x81bcab(0x95)},'mentions':_0x53b729['map'](_0x5665c4=>_0x5665c4['id']),'caption':''+_0x568639});}await sendInteractive(_0x405782,_0x4ce573,'╭─❏\x20「\x20DONE」\x0a│\x20Message\x20sent\x20across\x20all\x20groups.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');});};
+import { developerGuard } from '../../libraries/developerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+    await developerGuard(context, async () => {
+        const { client, m, text, participants, pushname } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+if (!text) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 BROADCAST 」
+│ \n│ Provide a broadcast message!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+}
+if (!m.isGroup) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, `╭─❏ 「 BROADCAST 」
+│ \n│ This command is meant for groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+}
+
+let getGroups = await client.groupFetchAllParticipating() 
+         let groups = Object.entries(getGroups) 
+             .slice(0) 
+             .map(entry => entry[1]) 
+         let res = groups.map(v => v.id) 
+
+await sendInteractive(client, m, `╭─❏ 「 BROADCAST」
+│ Sending broadcast message...\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+
+for (let i of res) { 
+
+
+let txt = `╭─❏ 「 BROADCAST」
+│ Message: ${text}\n│ \n│ Written by: ${pushname}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` 
+
+await client.sendMessage(i, { 
+                 image: { 
+                     url: "https://qu.ax/XxQwp.jpg" 
+                 }, mentions: participants.map(a => a.id),
+                 caption: `${txt}` 
+             }) 
+         } 
+await sendInteractive(client, m, `╭─❏ 「 DONE」
+│ Message sent across all groups.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+})
+
+}

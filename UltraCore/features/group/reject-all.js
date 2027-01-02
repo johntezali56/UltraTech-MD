@@ -1,1 +1,54 @@
-function a0_0x3e8d(){const _0x3b9664=['╭─❏\x20「\x20ERROR」\x0a│\x20I\x27m\x20not\x20admin,\x20dipshit.\x0a│\x20Promote\x20me\x20or\x20stop\x20wasting\x0a│\x20my\x20time.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20ERROR」\x0a│\x20Only\x20admins\x20can\x20do\x20this.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','60zlPbSO','╭─❏\x20「\x20ERROR」\x0a│\x20Couldn\x27t\x20reject\x20@','reject','╭─❏\x20「\x20REJECTED」\x0a│\x20Join\x20requests\x20rejected.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2602548BjtfUo','sendMessage','160683ViOcRy','length','8uPtADw','╭─❏\x20「\x20NO\x20REQUESTS」\x0a│\x20No\x20requests\x20to\x20reject.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','isGroup','error','catch','.\x20Please\x20check\x20the\x20group.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','jid','4dvJayV','4010490fcPAjY','log','groupRequestParticipantsUpdate','26223Tikxtf','18613360OZETEN','split','233075nlTMWM','chat','reactKey','2318673RVyTyW'];a0_0x3e8d=function(){return _0x3b9664;};return a0_0x3e8d();}(function(_0x54602d,_0x4047dc){const _0x294258=a0_0x9344,_0xd901b6=_0x54602d();while(!![]){try{const _0x11979e=-parseInt(_0x294258(0x1c3))/0x1+parseInt(_0x294258(0x1bf))/0x2*(-parseInt(_0x294258(0x1b6))/0x3)+parseInt(_0x294258(0x1b0))/0x4*(-parseInt(_0x294258(0x1aa))/0x5)+-parseInt(_0x294258(0x1c0))/0x6+parseInt(_0x294258(0x1ad))/0x7+parseInt(_0x294258(0x1b8))/0x8*(-parseInt(_0x294258(0x1b4))/0x9)+parseInt(_0x294258(0x1c4))/0xa;if(_0x11979e===_0x4047dc)break;else _0xd901b6['push'](_0xd901b6['shift']());}catch(_0x6120a9){_0xd901b6['push'](_0xd901b6['shift']());}}}(a0_0x3e8d,0x623f2));function a0_0x9344(_0x570108,_0x5ef2ef){_0x570108=_0x570108-0x1a9;const _0x3e8d94=a0_0x3e8d();let _0x9344c4=_0x3e8d94[_0x570108];return _0x9344c4;}import a0_0x8b2177 from'../../utilities/botUtil/groupAdminAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x304d93=>{await a0_0x8b2177(_0x304d93,async()=>{const _0x55395a=a0_0x9344,{client:_0x45324d,m:_0x51053a,isBotAdmin:_0x2ccb79,isAdmin:_0x1440aa}=_0x304d93;await _0x45324d[_0x55395a(0x1b5)](_0x51053a['chat'],{'react':{'text':'⌛','key':_0x51053a[_0x55395a(0x1ac)]}});if(!_0x51053a[_0x55395a(0x1ba)])return await _0x45324d[_0x55395a(0x1b5)](_0x51053a[_0x55395a(0x1ab)],{'react':{'text':'❌','key':_0x51053a['reactKey']}})[_0x55395a(0x1bc)](()=>{}),sendInteractive(_0x45324d,_0x51053a,'╭─❏\x20「\x20ERROR」\x0a│\x20This\x20command\x20is\x20for\x20groups\x20only.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');if(!_0x1440aa)return await _0x45324d['sendMessage'](_0x51053a['chat'],{'react':{'text':'❌','key':_0x51053a[_0x55395a(0x1ac)]}})[_0x55395a(0x1bc)](()=>{}),sendInteractive(_0x45324d,_0x51053a,_0x55395a(0x1af));if(!_0x2ccb79)return await _0x45324d[_0x55395a(0x1b5)](_0x51053a['chat'],{'react':{'text':'❌','key':_0x51053a[_0x55395a(0x1ac)]}})['catch'](()=>{}),sendInteractive(_0x45324d,_0x51053a,_0x55395a(0x1ae));const _0x5b45f7=await _0x45324d['groupRequestParticipantsList'](_0x51053a[_0x55395a(0x1ab)]);if(_0x5b45f7[_0x55395a(0x1b7)]===0x0)return await _0x45324d['sendMessage'](_0x51053a['chat'],{'react':{'text':'❌','key':_0x51053a[_0x55395a(0x1ac)]}})['catch'](()=>{}),sendInteractive(_0x45324d,_0x51053a,_0x55395a(0x1b9));for(const _0x2e4573 of _0x5b45f7){try{const _0x306a7a=await _0x45324d[_0x55395a(0x1c2)](_0x51053a['chat'],[_0x2e4573[_0x55395a(0x1be)]],_0x55395a(0x1b2));console[_0x55395a(0x1c1)](_0x306a7a);}catch(_0x7444eb){return await _0x45324d['sendMessage'](_0x51053a[_0x55395a(0x1ab)],{'react':{'text':'❌','key':_0x51053a[_0x55395a(0x1ac)]}})['catch'](()=>{}),console[_0x55395a(0x1bb)]('Error\x20rejecting\x20participant:',_0x7444eb),sendInteractive(_0x45324d,_0x51053a,_0x55395a(0x1b1)+_0x2e4573[_0x55395a(0x1be)][_0x55395a(0x1a9)]('@')[0x0]+_0x55395a(0x1bd),{'mentions':[_0x2e4573[_0x55395a(0x1be)]]});}}sendInteractive(_0x45324d,_0x51053a,_0x55395a(0x1b3));});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await groupAdminGuard(context, async () => {
+    const { client, m, isBotAdmin, isAdmin } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    if (!m.isGroup) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ This command is for groups only.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    if (!isAdmin) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Only admins can do this.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    if (!isBotAdmin) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ I'm not admin, dipshit.\n│ Promote me or stop wasting\n│ my time.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    const responseList = await client.groupRequestParticipantsList(m.chat);
+
+    if (responseList.length === 0) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, `╭─❏ 「 NO REQUESTS」
+│ No requests to reject.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+
+    for (const participant of responseList) {
+      try {
+        const response = await client.groupRequestParticipantsUpdate(
+          m.chat,
+          [participant.jid],
+          "reject"
+        );
+        console.log(response);
+      } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        console.error('Error rejecting participant:', error);
+        return sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Couldn't reject @${participant.jid.split('@')[0]}. Please check the group.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`, { mentions: [participant.jid] });
+      }
+    }
+
+    sendInteractive(client, m, `╭─❏ 「 REJECTED」
+│ Join requests rejected.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+  });
+};

@@ -1,1 +1,128 @@
-const a0_0x306781=a0_0x3224;(function(_0x1dc6c3,_0x4caa90){const _0x147095=a0_0x3224,_0x2dec2b=_0x1dc6c3();while(!![]){try{const _0x1fbd0f=-parseInt(_0x147095(0x175))/0x1+-parseInt(_0x147095(0x16b))/0x2*(-parseInt(_0x147095(0x14f))/0x3)+-parseInt(_0x147095(0x153))/0x4*(-parseInt(_0x147095(0x163))/0x5)+-parseInt(_0x147095(0x178))/0x6*(-parseInt(_0x147095(0x187))/0x7)+parseInt(_0x147095(0x15e))/0x8+-parseInt(_0x147095(0x15b))/0x9+-parseInt(_0x147095(0x15f))/0xa;if(_0x1fbd0f===_0x4caa90)break;else _0x2dec2b['push'](_0x2dec2b['shift']());}catch(_0xbb403a){_0x2dec2b['push'](_0x2dec2b['shift']());}}}(a0_0x38f5,0x4d367));import{getMenuImage}from'../../libraries/menuImage.js';import a0_0x529a7b from'fs';import a0_0x538783 from'path';function a0_0x38f5(){const _0x43df53=['setZone','footer','[MENU]\x20Optional\x20image\x20unavailable:\x20','274hXLqVm','cmds','🛡️\x20Admin','TIME_SIMPLE','trimStart','UltraCore','│\x20👤\x20*User:*\x20@','cwd','unknown','chat','610728CCAQmg','timezone','addButton','314214KVkYVn','emoji','Good\x20night','list','name','message','setFooter','│\x20📳\x20*Mode:*\x20','menu','existsSync','sendMessage','max','Displays\x20the\x20ULTRATECH-MD\x20command\x20menu','owner','>\x20ULTRATECH-MD\x20·\x20v','84wbsIkB','│\x20⌨️\x20*Prefix:*\x20','│\x20🕒\x20*Time:*\x20','split','Other','key','now','body','prefix','allcmds','cmd','getHours','ultramd.jpg','commandlist','sender','resolve','utf8','version','includes','parse','👥\x20Community','8313FwhFTm','ultratechConnectedAt','catch','│\x20⏱️\x20*Uptime:*\x20','2212xYRjtX','groups','user','dirname','toLocaleString','floor','help','Good\x20afternoon','46890LjgMnV','join','commands','2716256QJWdtn','8118870KqFgoi','map','length','Africa/Nairobi','3585dsBdKN','isBuffer','Good\x20evening','readFileSync','│\x20📦\x20*Commands:*\x20'];a0_0x38f5=function(){return _0x43df53;};return a0_0x38f5();}function a0_0x3224(_0xf90ff2,_0x449f53){_0xf90ff2=_0xf90ff2-0x13c;const _0x38f577=a0_0x38f5();let _0x3224c8=_0x38f577[_0xf90ff2];return _0x3224c8;}import{ButtonV2}from'@whiskeysockets/baileys';import{getGreeting}from'../../libraries/language.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{config}from'../../configuration/settings.js';import{DateTime}from'luxon';import{fileURLToPath}from'url';import{getMenuFont,transformMenuText,getMenuStyle,formatMenuTitle,getCommandCategories}from'../../libraries/menuCommands.js';const getBotVersion=()=>{const _0x147298=a0_0x3224,_0x138f6a=a0_0x538783[_0x147298(0x156)](fileURLToPath(import.meta.url));for(const _0x2c3eb4 of[a0_0x538783['resolve'](_0x138f6a,'../../..','package.json'),a0_0x538783['resolve'](process[_0x147298(0x172)](),'package.json')]){try{const _0x20f9aa=JSON[_0x147298(0x14d)](a0_0x529a7b[_0x147298(0x166)](_0x2c3eb4,_0x147298(0x14a)))[_0x147298(0x14b)];if(_0x20f9aa)return String(_0x20f9aa);}catch{}}return _0x147298(0x173);},BOT_VERSION=getBotVersion(),getTimeGreeting=()=>{const _0x3ab70a=a0_0x3224;try{return getGreeting();}catch{const _0x42af22=new Date()[_0x3ab70a(0x145)]();if(_0x42af22>=0x5&&_0x42af22<0xc)return'Good\x20morning';if(_0x42af22>=0xc&&_0x42af22<0x11)return _0x3ab70a(0x15a);if(_0x42af22>=0x11&&_0x42af22<0x15)return _0x3ab70a(0x165);return _0x3ab70a(0x17a);}},getOnlineDuration=()=>{const _0x178fcc=a0_0x3224,_0x3f4dba=globalThis[_0x178fcc(0x150)]?Math[_0x178fcc(0x183)](0x0,Math['floor']((Date[_0x178fcc(0x140)]()-globalThis[_0x178fcc(0x150)])/0x3e8)):Math['floor'](process['uptime']()),_0x568401=Math[_0x178fcc(0x158)](_0x3f4dba/0x3c),_0x3b0d64=Math[_0x178fcc(0x158)](_0x568401/0x3c),_0x3eec88=Math['floor'](_0x3b0d64/0x18);return _0x3eec88?_0x3eec88+'d\x20'+_0x3b0d64%0x18+'h\x20'+_0x568401%0x3c+'m':_0x3b0d64?_0x3b0d64+'h\x20'+_0x568401%0x3c+'m':_0x568401+'m';},getBotTime=()=>DateTime[a0_0x306781(0x140)]()[a0_0x306781(0x168)](config[a0_0x306781(0x176)]||a0_0x306781(0x162))[a0_0x306781(0x157)](DateTime[a0_0x306781(0x16e)]);function loadMenuImage(_0x192b03){const _0x4b68a8=a0_0x306781,_0x435c78=a0_0x538783[_0x4b68a8(0x156)](fileURLToPath(import.meta.url)),_0x29b0ad=[a0_0x538783[_0x4b68a8(0x149)](process[_0x4b68a8(0x172)](),_0x4b68a8(0x170),_0x4b68a8(0x146)),a0_0x538783['resolve'](_0x435c78,'../../ultramd.jpg')];for(const _0x3e6068 of _0x29b0ad){try{if(a0_0x529a7b[_0x4b68a8(0x181)](_0x3e6068)){const _0x506110=a0_0x529a7b[_0x4b68a8(0x166)](_0x3e6068);if(_0x506110[_0x4b68a8(0x161)])return _0x506110;}}catch(_0x7ac41f){console['warn'](_0x4b68a8(0x16a)+_0x3e6068+'\x20('+_0x7ac41f[_0x4b68a8(0x17d)]+')');}}return Buffer[_0x4b68a8(0x164)](_0x192b03)&&_0x192b03[_0x4b68a8(0x161)]?_0x192b03:null;}export default{'name':a0_0x306781(0x180),'aliases':[a0_0x306781(0x15d),a0_0x306781(0x17b),'cmds','m','cmd',a0_0x306781(0x147),a0_0x306781(0x143)],'description':a0_0x306781(0x184),'run':async _0x2f8bf0=>{const _0x4b0c8a=a0_0x306781,{client:_0x15dc56,m:_0x198c59,mode:_0x4e3245,pict:_0x37197a,totalCommands:_0x5b3b30}=_0x2f8bf0,_0x1269d5=_0x2f8bf0[_0x4b0c8a(0x142)]||'.',_0x505133=await getMenuFont(),_0x218fe4=await getMenuStyle(),_0x451b87=getMenuImage('menu')||loadMenuImage(_0x37197a);await _0x15dc56['sendMessage'](_0x198c59[_0x4b0c8a(0x174)],{'react':{'text':'🤖','key':_0x198c59[_0x4b0c8a(0x13f)]}})[_0x4b0c8a(0x151)](()=>{});const _0x972dfa=_0x198c59[_0x4b0c8a(0x141)]||'',_0x5441b3=_0x972dfa[_0x4b0c8a(0x16f)]()['slice'](_0x1269d5[_0x4b0c8a(0x161)])['trimStart'](),_0x1ef8b0=_0x5441b3[_0x4b0c8a(0x13d)]('\x20')[0x0]['toLowerCase']();if(_0x5441b3!==''&&!['menu',_0x4b0c8a(0x15d),_0x4b0c8a(0x17b),_0x4b0c8a(0x16c),'m',_0x4b0c8a(0x159),_0x4b0c8a(0x144),_0x4b0c8a(0x147),_0x4b0c8a(0x143)][_0x4b0c8a(0x14c)](_0x1ef8b0))return sendInteractive(_0x15dc56,_0x198c59,'╭─❏\x20「\x20MENU\x20」\x0a│\x20Type\x20*'+_0x1269d5+'menu*\x20to\x20open\x20the\x20main\x20menu.\x0a╰───────────────\x0a>\x20ULTRATECH-MD');const _0x26cde1=getTimeGreeting(),_0x4054ab=_0x198c59[_0x4b0c8a(0x148)][_0x4b0c8a(0x13d)]('@')[0x0]['split'](':')[0x0],{categories:_0x130a9e}=await getCommandCategories(),_0x149a40=_0x130a9e[_0x4b0c8a(0x160)](_0x1b561d=>{const _0xcaa07d=_0x4b0c8a,_0x2af699=_0x1b561d[_0xcaa07d(0x17c)]||_0x1b561d['label']||_0x1b561d['key']||_0xcaa07d(0x13e);return'│\x20'+(_0x1b561d[_0xcaa07d(0x179)]||'📂')+'\x20'+_0x218fe4['bullet']+'\x20*'+transformMenuText(_0x2af699,_0x505133['key'])+'*';})[_0x4b0c8a(0x15c)]('\x0a'),_0x382a3e='*'+await formatMenuTitle(transformMenuText('ULTRATECH-MD',_0x505133[_0x4b0c8a(0x13f)]))+'*\x0a'+('│\x20'+_0x26cde1+',\x20@'+_0x4054ab+'\x0a')+(_0x4b0c8a(0x171)+_0x4054ab+'\x0a')+(_0x4b0c8a(0x17f)+(_0x4e3245||'private')+'\x0a')+(_0x4b0c8a(0x188)+_0x1269d5+'\x0a')+(_0x4b0c8a(0x167)+_0x5b3b30+'\x0a')+(_0x4b0c8a(0x152)+getOnlineDuration()+'\x0a')+(_0x4b0c8a(0x13c)+getBotTime()+'\x0a')+(_0x218fe4[_0x4b0c8a(0x169)]+'\x0a\x0a')+('*'+await formatMenuTitle(transformMenuText('MAIN\x20CATEGORIES',_0x505133[_0x4b0c8a(0x13f)]))+'*\x0a')+(_0x149a40+'\x0a')+(_0x218fe4['footer']+'\x0a\x0a')+('_UltraTech-MD\x20·\x20v'+BOT_VERSION+'_');try{const _0x18199b=new ButtonV2(_0x15dc56);_0x18199b['setBody'](_0x382a3e)[_0x4b0c8a(0x17e)](_0x4b0c8a(0x186)+BOT_VERSION);if(_0x451b87)_0x18199b['setThumbnail'](_0x451b87);_0x18199b[_0x4b0c8a(0x177)](_0x4b0c8a(0x14e),_0x1269d5+_0x4b0c8a(0x154))[_0x4b0c8a(0x177)](_0x4b0c8a(0x16d),_0x1269d5+_0x4b0c8a(0x185))[_0x4b0c8a(0x177)]('⚙️\x20Settings',_0x1269d5+'configuration'),await _0x18199b['send'](_0x198c59['chat'],{'userJid':_0x15dc56[_0x4b0c8a(0x155)]['id'],'mentions':[_0x198c59[_0x4b0c8a(0x148)]]});}catch{const _0x3f72fd=_0x451b87?{'image':_0x451b87,'caption':_0x382a3e,'mentions':[_0x198c59[_0x4b0c8a(0x148)]]}:{'text':_0x382a3e,'mentions':[_0x198c59[_0x4b0c8a(0x148)]]};await _0x15dc56[_0x4b0c8a(0x182)](_0x198c59['chat'],_0x3f72fd,{'quoted':_0x198c59});}}};
+import { getMenuImage } from '../../libraries/menuImage.js';
+import fs from 'fs';
+import path from 'path';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+import { getGreeting } from '../../libraries/language.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { config } from '../../configuration/settings.js';
+import { DateTime } from 'luxon';
+import { fileURLToPath } from 'url';
+import { getMenuFont, transformMenuText, getMenuStyle, formatMenuTitle, getCommandCategories } from '../../libraries/menuCommands.js';
+
+const getBotVersion = () => {
+  const moduleDir = path.dirname(fileURLToPath(import.meta.url));
+  // Resolve the version from this bot installation first. process.cwd() can
+  // point at a parent/launcher directory containing an older package.json.
+  for (const candidate of [
+    path.resolve(moduleDir, '../../..', 'package.json'),
+    path.resolve(process.cwd(), 'package.json')
+  ]) {
+    try {
+      const version = JSON.parse(fs.readFileSync(candidate, 'utf8')).version;
+      if (version) return String(version);
+    } catch {}
+  }
+  return 'unknown';
+};
+const BOT_VERSION = getBotVersion();
+
+const getTimeGreeting = () => {
+  try { return getGreeting(); } catch {
+    const hour = new Date().getHours();
+    if (hour >= 5 && hour < 12) return 'Good morning';
+    if (hour >= 12 && hour < 17) return 'Good afternoon';
+    if (hour >= 17 && hour < 21) return 'Good evening';
+    return 'Good night';
+  }
+};
+
+const getOnlineDuration = () => {
+  const elapsedSeconds = globalThis.ultratechConnectedAt
+    ? Math.max(0, Math.floor((Date.now() - globalThis.ultratechConnectedAt) / 1000))
+    : Math.floor(process.uptime());
+  const mins = Math.floor(elapsedSeconds / 60);
+  const hours = Math.floor(mins / 60);
+  const days = Math.floor(hours / 24);
+  return days ? `${days}d ${hours % 24}h ${mins % 60}m` : hours ? `${hours}h ${mins % 60}m` : `${mins}m`;
+};
+
+const getBotTime = () => DateTime.now().setZone(config.timezone || 'Africa/Nairobi').toLocaleString(DateTime.TIME_SIMPLE);
+
+function loadMenuImage(pict) {
+  const moduleDir = path.dirname(fileURLToPath(import.meta.url));
+  const candidates = [
+    path.resolve(process.cwd(), 'UltraCore', 'ultramd.jpg'),
+    path.resolve(moduleDir, '../../ultramd.jpg')
+  ];
+  for (const candidate of candidates) {
+    try {
+      if (fs.existsSync(candidate)) {
+        const image = fs.readFileSync(candidate);
+        if (image.length) return image;
+      }
+    } catch (error) {
+      console.warn(`[MENU] Optional image unavailable: ${candidate} (${error.message})`);
+    }
+  }
+  return Buffer.isBuffer(pict) && pict.length ? pict : null;
+}
+
+export default {
+  name: 'menu',
+  aliases: ['commands', 'list', 'cmds', 'm', 'cmd', 'commandlist', 'allcmds'],
+  description: 'Displays the ULTRATECH-MD command menu',
+  run: async (context) => {
+    const { client, m, mode, pict, totalCommands } = context;
+    const prefix = context.prefix || '.';
+    const font = await getMenuFont();
+    const style = await getMenuStyle();
+    const image = getMenuImage('menu') || loadMenuImage(pict);
+    await client.sendMessage(m.chat, { react: { text: '🤖', key: m.key } }).catch(() => {});
+
+    const bodyText = m.body || '';
+    const cleanText = bodyText.trimStart().slice(prefix.length).trimStart();
+    const firstWord = cleanText.split(' ')[0].toLowerCase();
+    if (cleanText !== '' && !['menu', 'commands', 'list', 'cmds', 'm', 'help', 'cmd', 'commandlist', 'allcmds'].includes(firstWord)) {
+      return sendInteractive(client, m, `╭─❏ 「 MENU 」\n│ Type *${prefix}menu* to open the main menu.\n╰───────────────\n> ULTRATECH-MD`);
+    }
+
+    const greeting = getTimeGreeting();
+    const userTag = m.sender.split('@')[0].split(':')[0];
+    const { categories: registeredCategories } = await getCommandCategories();
+    const categories = registeredCategories.map(item => {
+      // Support the canonical name field and legacy label/key shapes.
+      const categoryName = item.name || item.label || item.key || 'Other';
+      return `│ ${item.emoji || '📂'} ${style.bullet} *${transformMenuText(categoryName, font.key)}*`;
+    }).join('\n');
+
+    const menuText =
+      `*${await formatMenuTitle(transformMenuText('ULTRATECH-MD', font.key))}*\n` +
+      `│ ${greeting}, @${userTag}\n` +
+      `│ 👤 *User:* @${userTag}\n` +
+      `│ 📳 *Mode:* ${mode || 'private'}\n` +
+      `│ ⌨️ *Prefix:* ${prefix}\n` +
+      `│ 📦 *Commands:* ${totalCommands}\n` +
+      `│ ⏱️ *Uptime:* ${getOnlineDuration()}\n` +
+      `│ 🕒 *Time:* ${getBotTime()}\n` +
+      `${style.footer}\n\n` +
+      `*${await formatMenuTitle(transformMenuText('MAIN CATEGORIES', font.key))}*\n` +
+      `${categories}\n` +
+      `${style.footer}\n\n` +
+      `_UltraTech-MD · v${BOT_VERSION}_`;
+
+    try {
+      const button = new ButtonV2(client);
+      button.setBody(menuText).setFooter(`> ULTRATECH-MD · v${BOT_VERSION}`);
+      if (image) button.setThumbnail(image);
+      button.addButton('👥 Community', `${prefix}groups`)
+        .addButton('🛡️ Admin', `${prefix}owner`)
+        .addButton('⚙️ Settings', `${prefix}configuration`);
+      await button.send(m.chat, { userJid: client.user.id, mentions: [m.sender] });
+    } catch {
+      const content = image
+        ? { image, caption: menuText, mentions: [m.sender] }
+        : { text: menuText, mentions: [m.sender] };
+      await client.sendMessage(m.chat, content, { quoted: m });
+    }
+  }
+};

@@ -1,1 +1,154 @@
-const a0_0x2c8c5f=a0_0x18b7;(function(_0x44b5f0,_0x1198fe){const _0x2a7441=a0_0x18b7,_0x922f80=_0x44b5f0();while(!![]){try{const _0x97961c=-parseInt(_0x2a7441(0x19a))/0x1+-parseInt(_0x2a7441(0x190))/0x2+-parseInt(_0x2a7441(0x198))/0x3+-parseInt(_0x2a7441(0x170))/0x4*(-parseInt(_0x2a7441(0x17a))/0x5)+parseInt(_0x2a7441(0x16f))/0x6+-parseInt(_0x2a7441(0x197))/0x7*(-parseInt(_0x2a7441(0x1a0))/0x8)+-parseInt(_0x2a7441(0x191))/0x9;if(_0x97961c===_0x1198fe)break;else _0x922f80['push'](_0x922f80['shift']());}catch(_0x4f3f63){_0x922f80['push'](_0x922f80['shift']());}}}(a0_0x22bc,0x2ffdf));import a0_0x4d88c5 from'../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'./sendInteractive.js';function a0_0x22bc(){const _0x36fcf4=['message','.temp','package-lock.json','unlinkSync','chat','statSync','.supervisor.lock','floor','split','.bak','257008sUHUJz','1514403tCqlWq','Cleanup\x20complete!\x0a','.png','readdirSync','mtimeMs','.env','7XbATYo','682533OWjuxw','store.json','88319CAJeOf','.ultratech_update','Cleanup\x20error:\x20','creds.json','.tmp','auth.db','792256oWBFSG','.wav','.gitkeep','.cache','temp','has','now','Remove\x20temporary\x20media,\x20logs,\x20update\x20leftovers,\x20and\x20stale\x20session\x20cache\x20files\x20on\x20the\x20server','reactKey','.jpeg','cleanserver','.log','tmp','join','bytesFreed','│\x20Files\x20removed:\x20','rmSync','│\x20Space\x20freed:\x20','session.json','package.json','some','toFixed','.ultratech_update.zip','downloads','extname','2163972RfjOia','1272nktGpZ','isDirectory','catch','clearfiles','startsWith','pow','size','filesDeleted','log','cleartemp','5495SVRuQA','endsWith','auth','.mp3','toLowerCase','Session','existsSync','cleanup','session','cleanjunk','sendMessage','npm-debug.log'];a0_0x22bc=function(){return _0x36fcf4;};return a0_0x22bc();}import a0_0x46c5a7 from'fs';import a0_0x2ce053 from'path';const fmt=_0x52e65c=>'╭─❏\x20「\x20SERVER\x20CLEANUP\x20」\x0a│\x20'+_0x52e65c+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',TEMP_EXTENSIONS=new Set([a0_0x2c8c5f(0x19e),a0_0x2c8c5f(0x187),a0_0x2c8c5f(0x1ab),a0_0x2c8c5f(0x18f),'.old',a0_0x2c8c5f(0x1a3),'.mp4',a0_0x2c8c5f(0x17d),'.webp','.jpg',a0_0x2c8c5f(0x1a9),a0_0x2c8c5f(0x193),'.gif','.opus','.ogg',a0_0x2c8c5f(0x1a1)]),PROTECTED_ROOT_FILES=new Set(['ultramd.jpg','ultratech.jpg',a0_0x2c8c5f(0x169),a0_0x2c8c5f(0x188),a0_0x2c8c5f(0x196),'.env.example',a0_0x2c8c5f(0x168),a0_0x2c8c5f(0x19d),a0_0x2c8c5f(0x199),'baileys_store.json']),TEMP_DIRS=[a0_0x2c8c5f(0x1a4),a0_0x2c8c5f(0x162),'.cache',a0_0x2c8c5f(0x19b),a0_0x2c8c5f(0x16d),'trash'],SESSION_KEEP_PREFIXES=[a0_0x2c8c5f(0x1a2),'.bot.lock',a0_0x2c8c5f(0x18c),a0_0x2c8c5f(0x19f),a0_0x2c8c5f(0x19d),'app-state-sync-version-','app-state-sync-key-'];function formatBytes(_0x18ea48){const _0x508195=a0_0x2c8c5f;if(_0x18ea48===0x0)return'0\x20B';const _0x30d16a=['B','KB','MB','GB'],_0x3e8776=Math[_0x508195(0x18d)](Math[_0x508195(0x178)](_0x18ea48)/Math[_0x508195(0x178)](0x400));return(_0x18ea48/Math[_0x508195(0x175)](0x400,_0x3e8776))[_0x508195(0x16b)](0x2)+'\x20'+_0x30d16a[_0x3e8776];}function a0_0x18b7(_0x27fc3b,_0x4a0198){_0x27fc3b=_0x27fc3b-0x162;const _0x22bc21=a0_0x22bc();let _0x18b799=_0x22bc21[_0x27fc3b];return _0x18b799;}function cleanDirectoryContents(_0x5b038c,_0x5edc2b=0x0){const _0x305cf5=a0_0x2c8c5f;let _0x32551f=0x0,_0xae223e=0x0;if(!a0_0x46c5a7[_0x305cf5(0x180)](_0x5b038c))return{'filesDeleted':_0x32551f,'bytesFreed':_0xae223e};const _0x4e78bb=Date[_0x305cf5(0x1a6)]();for(const _0x4ba93e of a0_0x46c5a7[_0x305cf5(0x194)](_0x5b038c)){if(_0x4ba93e==='.gitkeep')continue;const _0x51efd0=a0_0x2ce053['join'](_0x5b038c,_0x4ba93e);try{const _0x444f23=a0_0x46c5a7[_0x305cf5(0x18b)](_0x51efd0);if(_0x5edc2b>0x0&&_0x4e78bb-_0x444f23[_0x305cf5(0x195)]<_0x5edc2b)continue;if(_0x444f23[_0x305cf5(0x171)]()){const _0x130f1a=cleanDirectoryContents(_0x51efd0,0x0);_0x32551f+=_0x130f1a[_0x305cf5(0x177)],_0xae223e+=_0x130f1a['bytesFreed'],a0_0x46c5a7['rmSync'](_0x51efd0,{'recursive':!![],'force':!![]});}else _0xae223e+=_0x444f23[_0x305cf5(0x176)],a0_0x46c5a7['unlinkSync'](_0x51efd0),_0x32551f++;}catch{}}return{'filesDeleted':_0x32551f,'bytesFreed':_0xae223e};}export default{'name':a0_0x2c8c5f(0x1aa),'aliases':[a0_0x2c8c5f(0x181),a0_0x2c8c5f(0x173),a0_0x2c8c5f(0x179),a0_0x2c8c5f(0x183),'freespace'],'description':a0_0x2c8c5f(0x1a7),'run':async _0xda4aa8=>{await a0_0x4d88c5(_0xda4aa8,async()=>{const _0x35f981=a0_0x18b7,{client:_0x1e8f6a,m:_0x3d2042}=_0xda4aa8,_0xe2c0f5=process['cwd']();_0x1e8f6a[_0x35f981(0x184)](_0x3d2042['chat'],{'react':{'text':'⌛','key':_0x3d2042['reactKey']}})[_0x35f981(0x172)](()=>{});let _0x43224b=0x0,_0x5ef8ff=0x0;try{for(const _0x3fd27e of TEMP_DIRS){const _0x4ef660=a0_0x2ce053['join'](_0xe2c0f5,_0x3fd27e);if(a0_0x46c5a7['existsSync'](_0x4ef660)&&a0_0x46c5a7[_0x35f981(0x18b)](_0x4ef660)[_0x35f981(0x171)]()){const _0x8b90b5=cleanDirectoryContents(_0x4ef660,0x0);_0x43224b+=_0x8b90b5['filesDeleted'],_0x5ef8ff+=_0x8b90b5[_0x35f981(0x164)],_0x3fd27e===_0x35f981(0x19b)&&a0_0x46c5a7[_0x35f981(0x166)](_0x4ef660,{'recursive':!![],'force':!![]});}}for(const _0x19964b of a0_0x46c5a7[_0x35f981(0x194)](_0xe2c0f5)){if(PROTECTED_ROOT_FILES[_0x35f981(0x1a5)](_0x19964b[_0x35f981(0x17e)]()))continue;const _0x24698d=a0_0x2ce053['join'](_0xe2c0f5,_0x19964b);try{const _0x49914f=a0_0x46c5a7['statSync'](_0x24698d);if(_0x49914f[_0x35f981(0x171)]())continue;const _0x424bfb=a0_0x2ce053[_0x35f981(0x16e)](_0x19964b)[_0x35f981(0x17e)](),_0x476600=_0x19964b===_0x35f981(0x16c)||_0x19964b[_0x35f981(0x17b)]('_update.zip'),_0x482807=_0x19964b['startsWith'](_0x35f981(0x185))||_0x19964b['startsWith']('yarn-error.log');(TEMP_EXTENSIONS['has'](_0x424bfb)||_0x476600||_0x482807)&&(_0x5ef8ff+=_0x49914f[_0x35f981(0x176)],a0_0x46c5a7['unlinkSync'](_0x24698d),_0x43224b++);}catch{}}for(const _0x463a78 of[_0x35f981(0x17f),_0x35f981(0x182),_0x35f981(0x17c)]){const _0x379f86=a0_0x2ce053[_0x35f981(0x163)](_0xe2c0f5,_0x463a78);if(!a0_0x46c5a7[_0x35f981(0x180)](_0x379f86)||!a0_0x46c5a7[_0x35f981(0x18b)](_0x379f86)[_0x35f981(0x171)]())continue;const _0x2a80a5=Date[_0x35f981(0x1a6)](),_0x5bcb19=0x2*0x3c*0x3c*0x3e8;for(const _0x33ec26 of a0_0x46c5a7[_0x35f981(0x194)](_0x379f86)){const _0x53e91f=SESSION_KEEP_PREFIXES[_0x35f981(0x16a)](_0x5a084f=>_0x5a084f[_0x35f981(0x17b)]('-')?_0x33ec26[_0x35f981(0x174)](_0x5a084f):_0x33ec26===_0x5a084f);if(_0x53e91f)continue;const _0x4987c3=a0_0x2ce053[_0x35f981(0x163)](_0x379f86,_0x33ec26);try{const _0x2a814d=a0_0x46c5a7['statSync'](_0x4987c3);!_0x2a814d[_0x35f981(0x171)]()&&_0x2a80a5-_0x2a814d[_0x35f981(0x195)]>_0x5bcb19&&(_0x5ef8ff+=_0x2a814d[_0x35f981(0x176)],a0_0x46c5a7[_0x35f981(0x189)](_0x4987c3),_0x43224b++);}catch{}}}if(global['gc'])try{global['gc']();}catch{}return _0x1e8f6a['sendMessage'](_0x3d2042[_0x35f981(0x18a)],{'react':{'text':'✅','key':_0x3d2042['reactKey']}})[_0x35f981(0x172)](()=>{}),sendInteractive(_0x1e8f6a,_0x3d2042,fmt(_0x35f981(0x192)+(_0x35f981(0x165)+_0x43224b+'\x0a')+(_0x35f981(0x167)+formatBytes(_0x5ef8ff))));}catch(_0x3827a1){return _0x1e8f6a['sendMessage'](_0x3d2042[_0x35f981(0x18a)],{'react':{'text':'❌','key':_0x3d2042[_0x35f981(0x1a8)]}})[_0x35f981(0x172)](()=>{}),sendInteractive(_0x1e8f6a,_0x3d2042,fmt(_0x35f981(0x19c)+String(_0x3827a1?.[_0x35f981(0x186)]||_0x3827a1)[_0x35f981(0x18e)]('\x0a')[0x0]));}});}};
+import ownerGuard from '../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from './sendInteractive.js';
+import fs from 'fs';
+import path from 'path';
+import { CACHE_DIR_NAMES } from './cacheDirs.js';
+
+const fmt = (msg) => `╭─❏ 「 SERVER CLEANUP 」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const TEMP_EXTENSIONS = new Set([
+    '.tmp', '.temp', '.log', '.bak', '.old', '.cache',
+    '.mp4', '.mp3', '.webp', '.jpg', '.jpeg', '.png', '.gif', '.opus', '.ogg', '.wav'
+]);
+
+const PROTECTED_ROOT_FILES = new Set([
+    'ultramd.jpg', 'ultratech.jpg', 'package.json', 'package-lock.json', '.env', '.env.example',
+    'session.json', 'creds.json', 'store.json', 'baileys_store.json'
+]);
+
+const TEMP_DIRS = CACHE_DIR_NAMES; // now also covers .tmp, .npm, .npm-global, .compile-run2
+
+const SESSION_KEEP_PREFIXES = [
+    '.gitkeep', '.bot.lock', '.supervisor.lock', 'auth.db', 'creds.json', 'app-state-sync-version-', 'app-state-sync-key-'
+];
+
+function formatBytes(bytes) {
+    if (bytes === 0) return '0 B';
+    const sizes = ['B', 'KB', 'MB', 'GB'];
+    const i = Math.floor(Math.log(bytes) / Math.log(1024));
+    return (bytes / Math.pow(1024, i)).toFixed(2) + ' ' + sizes[i];
+}
+
+function cleanDirectoryContents(dirPath, maxAgeMs = 0) {
+    let filesDeleted = 0;
+    let bytesFreed = 0;
+    if (!fs.existsSync(dirPath)) return { filesDeleted, bytesFreed };
+
+    const now = Date.now();
+    for (const entry of fs.readdirSync(dirPath)) {
+        if (entry === '.gitkeep') continue;
+        const fullPath = path.join(dirPath, entry);
+        try {
+            const stat = fs.statSync(fullPath);
+            if (maxAgeMs > 0 && (now - stat.mtimeMs) < maxAgeMs) continue;
+
+            if (stat.isDirectory()) {
+                const sub = cleanDirectoryContents(fullPath, 0);
+                filesDeleted += sub.filesDeleted;
+                bytesFreed += sub.bytesFreed;
+                fs.rmSync(fullPath, { recursive: true, force: true });
+            } else {
+                bytesFreed += stat.size;
+                fs.unlinkSync(fullPath);
+                filesDeleted++;
+            }
+        } catch {}
+    }
+    return { filesDeleted, bytesFreed };
+}
+
+export default {
+    name: 'cleanserver',
+    aliases: ['cleanup', 'clearfiles', 'cleartemp', 'cleanjunk', 'freespace'],
+    description: 'Remove temporary media, logs, update leftovers, and stale session cache files on the server',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m } = context;
+            const root = process.cwd();
+
+            client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+            let totalFiles = 0;
+            let totalBytes = 0;
+
+            try {
+                // 1. Clean temporary folders (temp, tmp, .cache, .ultratech_update, downloads, trash)
+                for (const dirName of TEMP_DIRS) {
+                    const dirPath = path.join(root, dirName);
+                    if (fs.existsSync(dirPath) && fs.statSync(dirPath).isDirectory()) {
+                        const res = cleanDirectoryContents(dirPath, 0);
+                        totalFiles += res.filesDeleted;
+                        totalBytes += res.bytesFreed;
+                        if (dirName === '.ultratech_update') {
+                            fs.rmSync(dirPath, { recursive: true, force: true });
+                        }
+                    }
+                }
+
+                // 2. Clean leftover root temp media, logs, and update zip files
+                for (const entry of fs.readdirSync(root)) {
+                    if (PROTECTED_ROOT_FILES.has(entry.toLowerCase())) continue;
+                    const fullPath = path.join(root, entry);
+                    try {
+                        const stat = fs.statSync(fullPath);
+                        if (stat.isDirectory()) continue;
+
+                        const ext = path.extname(entry).toLowerCase();
+                        const isUpdateZip = entry === '.ultratech_update.zip' || entry.endsWith('_update.zip');
+                        const isNpmLog = entry.startsWith('npm-debug.log') || entry.startsWith('yarn-error.log');
+
+                        if (TEMP_EXTENSIONS.has(ext) || isUpdateZip || isNpmLog) {
+                            totalBytes += stat.size;
+                            fs.unlinkSync(fullPath);
+                            totalFiles++;
+                        }
+                    } catch {}
+                }
+
+                // 3. Clean stale Baileys sender-key/pre-key session files older than 2 hours (protects creds.json & app-state)
+                for (const sessFolder of ['Session', 'session', 'auth']) {
+                    const sessDir = path.join(root, sessFolder);
+                    if (!fs.existsSync(sessDir) || !fs.statSync(sessDir).isDirectory()) continue;
+
+                    const now = Date.now();
+                    const twoHoursMs = 2 * 60 * 60 * 1000;
+
+                    for (const file of fs.readdirSync(sessDir)) {
+                        const shouldKeep = SESSION_KEEP_PREFIXES.some((p) =>
+                            p.endsWith('-') ? file.startsWith(p) : file === p
+                        );
+                        if (shouldKeep) continue;
+
+                        const filePath = path.join(sessDir, file);
+                        try {
+                            const stat = fs.statSync(filePath);
+                            if (!stat.isDirectory() && (now - stat.mtimeMs) > twoHoursMs) {
+                                totalBytes += stat.size;
+                                fs.unlinkSync(filePath);
+                                totalFiles++;
+                            }
+                        } catch {}
+                    }
+                }
+
+                if (global.gc) {
+                    try { global.gc(); } catch {}
+                }
+
+                client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(
+                    client,
+                    m,
+                    fmt(
+                        `Cleanup complete!\n` +
+                        `│ Files removed: ${totalFiles}\n` +
+                        `│ Space freed: ${formatBytes(totalBytes)}`
+                    )
+                );
+            } catch (e) {
+                client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Cleanup error: ' + String(e?.message || e).split('\n')[0]));
+            }
+        });
+    }
+};

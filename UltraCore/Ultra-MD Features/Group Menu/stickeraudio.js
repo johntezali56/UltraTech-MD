@@ -1,1 +1,374 @@
-const a0_0xe83a37=a0_0x1c10;function a0_0x1c10(_0x1b5627,_0x5dee11){_0x1b5627=_0x1b5627-0x1aa;const _0x109a44=a0_0x109a();let _0x1c1003=_0x109a44[_0x1b5627];return _0x1c1003;}(function(_0x5623fc,_0x4303c8){const _0x3a1158=a0_0x1c10,_0x4be16c=_0x5623fc();while(!![]){try{const _0x28b9da=-parseInt(_0x3a1158(0x1ee))/0x1+parseInt(_0x3a1158(0x1c0))/0x2*(parseInt(_0x3a1158(0x21b))/0x3)+parseInt(_0x3a1158(0x1d1))/0x4+parseInt(_0x3a1158(0x1c3))/0x5*(parseInt(_0x3a1158(0x228))/0x6)+-parseInt(_0x3a1158(0x223))/0x7*(parseInt(_0x3a1158(0x1ef))/0x8)+-parseInt(_0x3a1158(0x205))/0x9+-parseInt(_0x3a1158(0x1ba))/0xa*(-parseInt(_0x3a1158(0x213))/0xb);if(_0x28b9da===_0x4303c8)break;else _0x4be16c['push'](_0x4be16c['shift']());}catch(_0xa19e84){_0x4be16c['push'](_0x4be16c['shift']());}}}(a0_0x109a,0xc6bcf));import{proto,downloadContentFromMessage}from'@whiskeysockets/baileys';import{randomBytes,createCipheriv,createHmac,createHash,hkdfSync}from'node:crypto';import{writeFile,unlink,readFile}from'node:fs/promises';function a0_0x109a(){const _0x16525c=['from','-vn','documentMessage','\x20」\x0a','hex','audio/','height','deviceSentMessage','imageMessage','toFixed','11rTXnqz','concat','map','Audio\x20sticker\x20sent\x20🎵\x0a│\x20Sticker:\x20','image/webp','Message','OggS','https://mmg.whatsapp.net','66rNapMm','fileSha256','rawFields','slice','subarray','viewOnceMessage','STICKER\x20AUDIO','pipe:1','7UFNhuk','directPath','no\x20media\x20found.\x20mtype=','width','test','15144pkYdOp','message','Send\x20an\x20audio\x20sticker:\x20reply\x20to\x20audio,\x20or\x20send\x20audio\x20with\x20this\x20caption','-c:v','-map_metadata','mediaKeyTimestamp','info','bytes','editedMessage','mimetype','msg','function','mtype','attached\x20image\x20download\x20failed,\x20using\x20fallback:','fileEncSha256','-frames:v','stderr','update','ultratech.jpg','uint32','AudioMessage','create','audio','pipe:0','Invalid\x20WebP','25098140npSaBk','48000','sha256','\x20upload\x20returned\x20no\x20directPath','Couldn\x27t\x20make\x20the\x20audio\x20sticker.\x0a│\x20','stdin','11222sROkfm','encode','WhatsApp\x20Audio\x20Keys','915BsALAZ','videoMessage','No\x20sticker\x20image\x20found.\x0a│\x20Send\x20an\x20image\x20with\x20the\x20command,\x0a│\x20or\x20reply\x20to\x20one,\x20and\x20try\x20again.','sendMessage','documentWithCaptionMessage','\x20webp\x0a│\x20Audio:\x20','reactKey','╭─❏\x20「\x20','VP8\x20','audiosticker','ascii','ffmpeg','waUploadToServer','own\x20keys=','3009560nVIhzU','viewOnceMessageV2Extension','audioMessage','toString','finish','WEBP','quoted','video','chat','isAnimated','buf','fileLength','Unsupported\x20WebP\x20chunk','video/','digest','startsWith','data','push','aes-256-cbc','none','-vf','join','readUInt16LE','mediaKey','viewOnceMessageV2','floor','all','now','readUIntLE','649586WTUjJp','10694336WDLtzm','WhatsApp\x20Image\x20Keys','length','.enc','64k','-q:v','webp','VP8X','-ac','downloaded\x20media\x20was\x20empty','document','error','ephemeralMessage','stickeraudio','url','mediaUrl','StickerMessage','download','audio/ogg;\x20codecs=opus','object','stdout','catch','9424161JcOysg','relayMessage','fps=12,scale=512:512:force_original_aspect_ratio=increase,crop=512:512','split'];a0_0x109a=function(){return _0x16525c;};return a0_0x109a();}import{spawn}from'node:child_process';import{tmpdir}from'node:os';import{join,dirname}from'node:path';import{fileURLToPath}from'node:url';import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x12b9d5,_0x2fe8c3)=>{const _0x39d3b0=a0_0x1c10,_0x765d66=String(_0x2fe8c3)[_0x39d3b0(0x208)]('\x0a')[_0x39d3b0(0x215)](_0x5ce1b0=>_0x5ce1b0[_0x39d3b0(0x1e0)]('│')?_0x5ce1b0:'│\x20'+_0x5ce1b0)[_0x39d3b0(0x1e6)]('\x0a');return _0x39d3b0(0x1ca)+_0x12b9d5+_0x39d3b0(0x20c)+_0x765d66+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';},FFMPEG=process.env.FFMPEG_PATH||a0_0xe83a37(0x1ce),RAW=Symbol(a0_0xe83a37(0x21d)),varint=_0x5a83d8=>{const _0x5bb021=a0_0xe83a37,_0x100440=[];while(_0x5a83d8>0x7f){_0x100440[_0x5bb021(0x1e2)](_0x5a83d8%0x80|0x80),_0x5a83d8=Math[_0x5bb021(0x1ea)](_0x5a83d8/0x80);}return _0x100440[_0x5bb021(0x1e2)](_0x5a83d8),Buffer[_0x5bb021(0x209)](_0x100440);},ld=(_0x409531,_0x440dde)=>Buffer['concat']([varint(_0x409531*0x8+0x2),varint(_0x440dde[a0_0xe83a37(0x1f1)]),_0x440dde]),runFFmpeg=(_0x3d326f,_0x131291)=>new Promise((_0x427edf,_0x44d443)=>{const _0x2926ff=a0_0xe83a37,_0x5dd5b9=spawn(FFMPEG,_0x3d326f),_0x1122dc=[];let _0x16fecb='';_0x5dd5b9[_0x2926ff(0x203)]['on'](_0x2926ff(0x1e1),_0x119de8=>_0x1122dc[_0x2926ff(0x1e2)](_0x119de8)),_0x5dd5b9[_0x2926ff(0x1b1)]['on']('data',_0x1000e0=>_0x16fecb+=_0x1000e0),_0x5dd5b9['on'](_0x2926ff(0x1fa),_0x44d443),_0x5dd5b9['on']('close',_0x4f39d4=>{const _0x31a621=_0x2926ff;if(_0x4f39d4!==0x0)return _0x44d443(new Error(_0x16fecb[_0x31a621(0x21e)](-0x1f4)||'ffmpeg\x20exited\x20'+_0x4f39d4));_0x427edf(Buffer[_0x31a621(0x214)](_0x1122dc));}),_0x5dd5b9[_0x2926ff(0x1bf)]['on']('error',()=>{}),_0x5dd5b9[_0x2926ff(0x1bf)]['end'](_0x131291);}),downloadBuffer=async(_0x51679b,_0x5450e7,_0x1300dd)=>{const _0x2c4d83=a0_0xe83a37;try{const _0x452ec6=await downloadContentFromMessage(_0x51679b,_0x5450e7);let _0x1223c6=Buffer[_0x2c4d83(0x209)]([]);for await(const _0xb9b46a of _0x452ec6)_0x1223c6=Buffer[_0x2c4d83(0x214)]([_0x1223c6,_0xb9b46a]);if(_0x1223c6[_0x2c4d83(0x1f1)])return _0x1223c6;}catch{}if(typeof _0x1300dd===_0x2c4d83(0x1ac)){const _0x3a5916=await _0x1300dd();if(_0x3a5916&&_0x3a5916[_0x2c4d83(0x1f1)])return _0x3a5916;}throw new Error(_0x2c4d83(0x1f8));},toOpus=async _0x4c5428=>{const _0x12277a=a0_0xe83a37,_0x152058=await runFFmpeg(['-v',_0x12277a(0x22e),'-i',_0x12277a(0x1b8),'-t','25',_0x12277a(0x20a),_0x12277a(0x22c),'-1','-c:a','libopus','-b:a',_0x12277a(0x1f3),'-ar',_0x12277a(0x1bb),_0x12277a(0x1f7),'1','-f','ogg',_0x12277a(0x222)],_0x4c5428);return{'buf':_0x152058,'mimetype':_0x12277a(0x201)};},toWebp=_0x436408=>runFFmpeg(['-v',a0_0xe83a37(0x1fa),'-i',a0_0xe83a37(0x1b8),a0_0xe83a37(0x1b0),'1',a0_0xe83a37(0x1e5),'scale=512:512:force_original_aspect_ratio=increase,crop=512:512',a0_0xe83a37(0x22b),'libwebp','-f',a0_0xe83a37(0x1f5),'pipe:1'],_0x436408),toAnimatedWebp=_0x3d16ca=>runFFmpeg(['-v',a0_0xe83a37(0x1fa),'-i',a0_0xe83a37(0x1b8),'-t','25',a0_0xe83a37(0x1e5),a0_0xe83a37(0x207),a0_0xe83a37(0x22b),'libwebp_anim','-loop','0',a0_0xe83a37(0x1f4),'60','-f',a0_0xe83a37(0x1f5),a0_0xe83a37(0x222)],_0x3d16ca),parseWebp=_0x1a7bf9=>{const _0x50aeea=a0_0xe83a37;if(_0x1a7bf9[_0x50aeea(0x1f1)]<0x1e||_0x1a7bf9[_0x50aeea(0x1d4)]('ascii',0x0,0x4)!=='RIFF'||_0x1a7bf9[_0x50aeea(0x1d4)](_0x50aeea(0x1cd),0x8,0xc)!==_0x50aeea(0x1d6))throw new Error(_0x50aeea(0x1b9));const _0x45a00d=_0x1a7bf9[_0x50aeea(0x1d4)](_0x50aeea(0x1cd),0xc,0x10);if(_0x45a00d===_0x50aeea(0x1cb))return{'width':_0x1a7bf9['readUInt16LE'](0x1a)&0x3fff,'height':_0x1a7bf9[_0x50aeea(0x1e7)](0x1c)&0x3fff,'isAnimated':![]};if(_0x45a00d==='VP8L')return{'width':0x1+(_0x1a7bf9[0x15]|(_0x1a7bf9[0x16]&0x3f)<<0x8),'height':0x1+(_0x1a7bf9[0x16]>>0x6|_0x1a7bf9[0x17]<<0x2|(_0x1a7bf9[0x18]&0xf)<<0xa),'isAnimated':![]};if(_0x45a00d===_0x50aeea(0x1f6))return{'width':0x1+_0x1a7bf9[_0x50aeea(0x1ed)](0x18,0x3),'height':0x1+_0x1a7bf9[_0x50aeea(0x1ed)](0x1b,0x3),'isAnimated':(_0x1a7bf9[0x14]&0x2)!==0x0};throw new Error(_0x50aeea(0x1dd));},HKDF={'audio':a0_0xe83a37(0x1c2),'sticker':a0_0xe83a37(0x1f0)};export default{'name':a0_0xe83a37(0x1fc),'alias':['sa',a0_0xe83a37(0x1cc)],'description':a0_0xe83a37(0x22a),'run':async _0x4915ae=>{const _0x422737=a0_0xe83a37,{client:_0x5d3c41,m:_0x323d1a}=_0x4915ae,_0x173d16=(..._0x142d92)=>console[_0x422737(0x1fa)]('[STICKERAUDIO]',..._0x142d92);await _0x5d3c41[_0x422737(0x1c6)](_0x323d1a[_0x422737(0x1d9)],{'react':{'text':'⌛','key':_0x323d1a[_0x422737(0x1c9)]}});const _0x3119cf=async _0x16c7c7=>{const _0x1310a9=_0x422737;return await _0x5d3c41['sendMessage'](_0x323d1a[_0x1310a9(0x1d9)],{'react':{'text':'❌','key':_0x323d1a[_0x1310a9(0x1c9)]}})[_0x1310a9(0x204)](()=>{}),sendInteractive(_0x5d3c41,_0x323d1a,box(_0x1310a9(0x221),_0x16c7c7));};try{if(typeof _0x5d3c41[_0x422737(0x1cf)]!==_0x422737(0x1ac)||typeof _0x5d3c41['relayMessage']!==_0x422737(0x1ac))return await _0x3119cf('Audio\x20stickers\x20need\x20a\x20newer\x20Baileys\x20build.\x0a│\x20Update\x20the\x20bot\x20and\x20try\x20again.');const _0x5ec83b=_0x4915ae[_0x422737(0x1d7)]||_0x323d1a[_0x422737(0x1d7)]||null;let _0x1a92d8=null,_0x3c620b=null,_0x10afcb=null,_0x16fea7=null,_0x3a8407=null,_0x50c843=null,_0x16404e=_0x422737(0x1b7),_0x154445=_0x422737(0x1d8);const _0x3a6edb=_0x1ccc29=>{const _0x74dd1e=_0x422737;let _0x439ab9=_0x1ccc29;while(_0x439ab9&&typeof _0x439ab9===_0x74dd1e(0x202)){if(_0x439ab9['deviceSentMessage']?.[_0x74dd1e(0x229)]){_0x439ab9=_0x439ab9[_0x74dd1e(0x210)][_0x74dd1e(0x229)];continue;}if(_0x439ab9[_0x74dd1e(0x1fb)]?.['message']){_0x439ab9=_0x439ab9[_0x74dd1e(0x1fb)]['message'];continue;}if(_0x439ab9[_0x74dd1e(0x220)]?.[_0x74dd1e(0x229)]){_0x439ab9=_0x439ab9[_0x74dd1e(0x220)]['message'];continue;}if(_0x439ab9[_0x74dd1e(0x1e9)]?.[_0x74dd1e(0x229)]){_0x439ab9=_0x439ab9['viewOnceMessageV2']['message'];continue;}if(_0x439ab9[_0x74dd1e(0x1d2)]?.[_0x74dd1e(0x229)]){_0x439ab9=_0x439ab9['viewOnceMessageV2Extension'][_0x74dd1e(0x229)];continue;}if(_0x439ab9[_0x74dd1e(0x230)]?.[_0x74dd1e(0x229)]){_0x439ab9=_0x439ab9[_0x74dd1e(0x230)][_0x74dd1e(0x229)];continue;}if(_0x439ab9[_0x74dd1e(0x1c7)]?.[_0x74dd1e(0x229)]){_0x439ab9=_0x439ab9['documentWithCaptionMessage']['message'];continue;}break;}return _0x439ab9;},_0x52162e=_0x3a6edb(_0x323d1a['message']),_0x3e34d4=typeof _0x323d1a[_0x422737(0x200)]==='function'?()=>_0x323d1a['download']():null;if(_0x52162e?.['audioMessage'])_0x1a92d8=_0x52162e[_0x422737(0x1d3)],_0x16fea7=_0x3e34d4;else{if(_0x52162e?.['videoMessage'])_0x3c620b=_0x52162e['videoMessage'],_0x3a8407=_0x3e34d4;else{if(_0x52162e?.['imageMessage'])_0x10afcb=_0x52162e[_0x422737(0x211)],_0x50c843=_0x3e34d4;else{if(_0x52162e?.[_0x422737(0x20b)]&&/^(audio|video|image)\//[_0x422737(0x227)](_0x52162e[_0x422737(0x20b)]['mimetype']||'')){const _0x591d80=_0x52162e[_0x422737(0x20b)]['mimetype'];if(_0x591d80[_0x422737(0x1e0)](_0x422737(0x20e)))_0x1a92d8=_0x52162e['documentMessage'],_0x16404e=_0x422737(0x1f9),_0x16fea7=_0x3e34d4;else _0x591d80[_0x422737(0x1e0)](_0x422737(0x1de))?(_0x3c620b=_0x52162e[_0x422737(0x20b)],_0x154445=_0x422737(0x1f9),_0x3a8407=_0x3e34d4):(_0x10afcb=_0x52162e['documentMessage'],_0x50c843=_0x3e34d4);}}}}if(!_0x1a92d8&&!_0x3c620b&&!_0x10afcb&&_0x323d1a['msg']&&typeof _0x323d1a[_0x422737(0x1ab)]===_0x422737(0x202)){if(_0x323d1a['mtype']==='audioMessage')_0x1a92d8=_0x323d1a[_0x422737(0x1ab)],_0x16fea7=_0x3e34d4;else{if(_0x323d1a[_0x422737(0x1ad)]===_0x422737(0x1c4))_0x3c620b=_0x323d1a[_0x422737(0x1ab)],_0x3a8407=_0x3e34d4;else _0x323d1a[_0x422737(0x1ad)]==='imageMessage'&&(_0x10afcb=_0x323d1a[_0x422737(0x1ab)],_0x50c843=_0x3e34d4);}}if(!_0x1a92d8&&!_0x3c620b&&_0x5ec83b){const _0x3ae353=typeof _0x5ec83b[_0x422737(0x200)]===_0x422737(0x1ac)?()=>_0x5ec83b[_0x422737(0x200)]():null;if(_0x5ec83b[_0x422737(0x1ad)]==='audioMessage')_0x1a92d8=_0x5ec83b,_0x16fea7=_0x3ae353;else{if(_0x5ec83b[_0x422737(0x1ad)]===_0x422737(0x1c4))_0x3c620b=_0x5ec83b,_0x3a8407=_0x3ae353;else{if(_0x5ec83b[_0x422737(0x1ad)]===_0x422737(0x211))_0x10afcb=_0x5ec83b,_0x50c843=_0x3ae353;else{if(_0x5ec83b['mtype']===_0x422737(0x20b)&&/^(audio|video|image)\//[_0x422737(0x227)](_0x5ec83b[_0x422737(0x1aa)]||'')){const _0x283f85=_0x5ec83b['mimetype'];if(_0x283f85[_0x422737(0x1e0)](_0x422737(0x20e)))_0x1a92d8=_0x5ec83b,_0x16404e=_0x422737(0x1f9),_0x16fea7=_0x3ae353;else _0x283f85[_0x422737(0x1e0)](_0x422737(0x1de))?(_0x3c620b=_0x5ec83b,_0x154445='document',_0x3a8407=_0x3ae353):(_0x10afcb=_0x5ec83b,_0x50c843=_0x3ae353);}}}}}const _0x4d2025=_0x1a92d8,_0x268d15=_0x3c620b;if(!_0x4d2025&&!_0x268d15)return _0x173d16(_0x422737(0x225),_0x323d1a[_0x422737(0x1ad)],_0x422737(0x1d0),_0x52162e?Object['keys'](_0x52162e)['join'](','):'none','quoted\x20mtype=',_0x5ec83b?.[_0x422737(0x1ad)]||_0x422737(0x1e4)),await _0x3119cf('Reply\x20to\x20an\x20audio\x20or\x20video\x20message\x20first,\x0a│\x20or\x20send\x20one\x20with\x20.stickeraudio\x0a│\x20as\x20the\x20caption.');const _0x2ffe9b=await downloadBuffer(_0x4d2025||_0x268d15,_0x4d2025?_0x16404e:_0x154445,_0x4d2025?_0x16fea7:_0x3a8407)[_0x422737(0x204)](()=>null);if(!_0x2ffe9b||!_0x2ffe9b['length'])return await _0x3119cf('I\x20couldn\x27t\x20download\x20that\x20audio.\x0a│\x20Try\x20again\x20or\x20send\x20it\x20as\x20a\x20file.');const _0x350feb=Buffer[_0x422737(0x209)](_0x2ffe9b),_0x35f248=_0x350feb['subarray'](0x0,0x4)[_0x422737(0x1d4)]('ascii')===_0x422737(0x219)?{'buf':_0x350feb,'mimetype':_0x422737(0x201)}:await toOpus(_0x350feb);let _0x597906=null,_0x3282fb=![];const _0x6bf52d=_0x10afcb;if(_0x6bf52d)try{_0x597906=await downloadBuffer(_0x6bf52d,'image',_0x50c843);}catch(_0x15d0cc){_0x173d16(_0x422737(0x1ae),_0x15d0cc?.['message']||_0x15d0cc);}(!_0x597906||!_0x597906[_0x422737(0x1f1)])&&_0x268d15&&!_0x4d2025&&(_0x597906=_0x350feb,_0x3282fb=!![]);if(!_0x597906||!_0x597906[_0x422737(0x1f1)]){const _0x5e8bc2=join(dirname(fileURLToPath(import.meta.url)),'..','..',_0x422737(0x1b3));try{_0x597906=await readFile(_0x5e8bc2);}catch(_0x1feb75){return _0x173d16('fallback\x20sticker\x20image\x20missing:',_0x1feb75?.[_0x422737(0x229)]||_0x1feb75),await _0x3119cf(_0x422737(0x1c5));}}let _0x3ea9cc;try{parseWebp(Buffer['from'](_0x597906)),_0x3ea9cc=Buffer[_0x422737(0x209)](_0x597906);}catch{_0x3ea9cc=_0x3282fb?await toAnimatedWebp(Buffer[_0x422737(0x209)](_0x597906))[_0x422737(0x204)](_0x36ed53=>{const _0x3f055f=_0x422737;return _0x173d16('animated\x20webp\x20failed,\x20using\x20static:',_0x36ed53?.[_0x3f055f(0x229)]||_0x36ed53),toWebp(Buffer[_0x3f055f(0x209)](_0x597906));}):await toWebp(Buffer[_0x422737(0x209)](_0x597906));}const _0x401008=parseWebp(_0x3ea9cc),_0x5d64b6=async(_0x47b32d,_0x1476ae)=>{const _0x585c6a=_0x422737,_0x57c10c=randomBytes(0x20),_0x3d1506=Buffer['from'](hkdfSync(_0x585c6a(0x1bc),_0x57c10c,Buffer['alloc'](0x20),HKDF[_0x1476ae],0x70)),_0x29ab28=_0x3d1506[_0x585c6a(0x21f)](0x0,0x10),_0x1a953a=createCipheriv(_0x585c6a(0x1e3),_0x3d1506[_0x585c6a(0x21f)](0x10,0x30),_0x29ab28),_0x277103=Buffer[_0x585c6a(0x214)]([_0x1a953a[_0x585c6a(0x1b2)](_0x47b32d),_0x1a953a['final']()]),_0x4e0d98=createHmac(_0x585c6a(0x1bc),_0x3d1506[_0x585c6a(0x21f)](0x30,0x50))[_0x585c6a(0x1b2)](_0x29ab28)[_0x585c6a(0x1b2)](_0x277103)['digest']()[_0x585c6a(0x21f)](0x0,0xa),_0x41f4c1=Buffer['concat']([_0x277103,_0x4e0d98]),_0x4dd147=createHash(_0x585c6a(0x1bc))[_0x585c6a(0x1b2)](_0x41f4c1)[_0x585c6a(0x1df)](),_0x575dca=join(tmpdir(),'as-'+_0x1476ae+'-'+randomBytes(0x8)[_0x585c6a(0x1d4)](_0x585c6a(0x20d))+_0x585c6a(0x1f2));await writeFile(_0x575dca,_0x41f4c1);try{const _0x35b5ac=await _0x5d3c41[_0x585c6a(0x1cf)](_0x575dca,{'fileEncSha256B64':_0x4dd147[_0x585c6a(0x1d4)]('base64'),'mediaType':_0x1476ae});if(!_0x35b5ac?.[_0x585c6a(0x224)])throw new Error(_0x1476ae+_0x585c6a(0x1bd));return{'url':_0x35b5ac[_0x585c6a(0x1fe)]||_0x585c6a(0x21a)+_0x35b5ac['directPath'],'directPath':_0x35b5ac['directPath'],'mediaKey':_0x57c10c,'fileEncSha256':_0x4dd147,'fileSha256':createHash(_0x585c6a(0x1bc))[_0x585c6a(0x1b2)](_0x47b32d)[_0x585c6a(0x1df)](),'fileLength':_0x47b32d['length'],'mediaKeyTimestamp':Math[_0x585c6a(0x1ea)](Date[_0x585c6a(0x1ec)]()/0x3e8)};}finally{unlink(_0x575dca)[_0x585c6a(0x204)](()=>{});}},[_0x447172,_0x2d9fe1]=await Promise[_0x422737(0x1eb)]([_0x5d64b6(_0x35f248[_0x422737(0x1db)],_0x422737(0x1b7)),_0x5d64b6(_0x3ea9cc,'sticker')]),_0x88f7b0=_0x37459b=>ld(0x4a,Buffer[_0x422737(0x214)]([Buffer['from']([0x8,0x1]),ld(0x2,_0x37459b)])),_0x1fa06b=Buffer['concat']([Buffer[_0x422737(0x209)](proto[_0x422737(0x218)][_0x422737(0x1b5)][_0x422737(0x1c1)](proto[_0x422737(0x218)]['AudioMessage'][_0x422737(0x1b6)]({'url':_0x447172[_0x422737(0x1fd)],'mimetype':_0x35f248['mimetype'],'fileSha256':_0x447172['fileSha256'],'fileEncSha256':_0x447172['fileEncSha256'],'fileLength':_0x447172[_0x422737(0x1dc)],'mediaKey':_0x447172[_0x422737(0x1e8)],'directPath':_0x447172[_0x422737(0x224)],'mediaKeyTimestamp':_0x447172['mediaKeyTimestamp']}))['finish']()),ld(0x11,_0x88f7b0(_0x447172[_0x422737(0x1e8)]))]),_0x42ccfe=Buffer[_0x422737(0x214)]([Buffer['from'](proto['Message'][_0x422737(0x1ff)][_0x422737(0x1c1)](proto['Message'][_0x422737(0x1ff)]['create']({'url':_0x2d9fe1[_0x422737(0x1fd)],'fileSha256':_0x2d9fe1[_0x422737(0x21c)],'fileEncSha256':_0x2d9fe1[_0x422737(0x1af)],'mediaKey':_0x2d9fe1[_0x422737(0x1e8)],'mimetype':_0x422737(0x217),'height':_0x401008[_0x422737(0x20f)],'width':_0x401008[_0x422737(0x226)],'directPath':_0x2d9fe1['directPath'],'fileLength':_0x2d9fe1['fileLength'],'mediaKeyTimestamp':_0x2d9fe1[_0x422737(0x22d)],'isAnimated':_0x401008[_0x422737(0x1da)],'stickerSentTs':Date[_0x422737(0x1ec)]()}))[_0x422737(0x1d5)]()),ld(0x11,Buffer['concat']([_0x88f7b0(_0x2d9fe1[_0x422737(0x1e8)]),ld(0x52,varint(0x32c9))]))]),_0x498884=ld(0x1,ld(0x1a,Buffer[_0x422737(0x214)]([_0x42ccfe,ld(0x1a,_0x1fa06b)]))),_0x4ff73b=proto[_0x422737(0x218)]['create']({'messageContextInfo':{'messageSecret':randomBytes(0x20)}});_0x4ff73b[RAW]=[[0x86,_0x498884]];const _0x4b29f4=proto[_0x422737(0x218)]['encode'];proto[_0x422737(0x218)][_0x422737(0x1c1)]=function(_0x24bf6e,_0x58c917){const _0x36d01c=_0x422737,_0x103bb6=_0x4b29f4['call'](this,_0x24bf6e,_0x58c917);if(_0x24bf6e&&_0x24bf6e[RAW])for(const [_0x22c905,_0xcfd796]of _0x24bf6e[RAW]){_0x103bb6[_0x36d01c(0x1b4)](_0x22c905*0x8+0x2)[_0x36d01c(0x22f)](_0xcfd796);}return _0x103bb6;};try{await _0x5d3c41[_0x422737(0x206)](_0x323d1a[_0x422737(0x1d9)],_0x4ff73b,{});}finally{proto[_0x422737(0x218)][_0x422737(0x1c1)]=_0x4b29f4;}return await _0x5d3c41[_0x422737(0x1c6)](_0x323d1a[_0x422737(0x1d9)],{'react':{'text':'✅','key':_0x323d1a['reactKey']}}),sendInteractive(_0x5d3c41,_0x323d1a,box(_0x422737(0x221),_0x422737(0x216)+_0x401008[_0x422737(0x226)]+'x'+_0x401008[_0x422737(0x20f)]+_0x422737(0x1c8)+(_0x35f248['buf']['length']/0x400)[_0x422737(0x212)](0x1)+'\x20KB\x20opus'));}catch(_0x59e896){return _0x173d16('failed:',_0x59e896?.[_0x422737(0x229)]||_0x59e896),await _0x3119cf(_0x422737(0x1be)+String(_0x59e896?.[_0x422737(0x229)]||_0x59e896)[_0x422737(0x21e)](0x0,0x50));}}};
+import { proto, downloadContentFromMessage } from '@whiskeysockets/baileys';
+import { randomBytes, createCipheriv, createHmac, createHash, hkdfSync } from 'node:crypto';
+import { writeFile, unlink, readFile } from 'node:fs/promises';
+import { spawn } from 'node:child_process';
+import { tmpdir } from 'node:os';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => {
+    const lines = String(body).split('\n').map(l => l.startsWith('│') ? l : `│ ${l}`).join('\n');
+    return `╭─❏ 「 ${title} 」\n${lines}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+};
+
+const FFMPEG = process.env.FFMPEG_PATH || 'ffmpeg';
+const RAW = Symbol('rawFields');
+
+const varint = n => {
+    const o = [];
+    while (n > 127) {
+        o.push((n % 128) | 128);
+        n = Math.floor(n / 128);
+    }
+    o.push(n);
+    return Buffer.from(o);
+};
+
+const ld = (f, body) => Buffer.concat([varint(f * 8 + 2), varint(body.length), body]);
+
+const runFFmpeg = (args, input) => new Promise((resolve, reject) => {
+    const p = spawn(FFMPEG, args);
+    const out = [];
+    let err = '';
+    p.stdout.on('data', d => out.push(d));
+    p.stderr.on('data', d => err += d);
+    p.on('error', reject);
+    p.on('close', code => {
+        if (code !== 0) return reject(new Error(err.slice(-500) || `ffmpeg exited ${code}`));
+        resolve(Buffer.concat(out));
+    });
+    p.stdin.on('error', () => {});
+    p.stdin.end(input);
+});
+
+const downloadBuffer = async (mediaMsg, dlType, fallback) => {
+    try {
+        const stream = await downloadContentFromMessage(mediaMsg, dlType);
+        let buffer = Buffer.from([]);
+        for await (const chunk of stream) buffer = Buffer.concat([buffer, chunk]);
+        if (buffer.length) return buffer;
+    } catch {}
+    if (typeof fallback === 'function') {
+        const buffer = await fallback();
+        if (buffer && buffer.length) return buffer;
+    }
+    throw new Error('downloaded media was empty');
+};
+
+const toOpus = async input => {
+    const buf = await runFFmpeg([
+        '-v', 'info',
+        '-i', 'pipe:0',
+        '-t', '25',
+        '-vn',
+        '-map_metadata', '-1',
+        '-c:a', 'libopus',
+        '-b:a', '64k',
+        '-ar', '48000',
+        '-ac', '1',
+        '-f', 'ogg',
+        'pipe:1'
+    ], input);
+    return { buf, mimetype: 'audio/ogg; codecs=opus' };
+};
+
+const toWebp = input => runFFmpeg([
+    '-v', 'error',
+    '-i', 'pipe:0',
+    '-frames:v', '1',
+    '-vf', 'scale=512:512:force_original_aspect_ratio=increase,crop=512:512',
+    '-c:v', 'libwebp',
+    '-f', 'webp',
+    'pipe:1'
+], input);
+
+const toAnimatedWebp = input => runFFmpeg([
+    '-v', 'error',
+    '-i', 'pipe:0',
+    '-t', '25',
+    '-vf', 'fps=12,scale=512:512:force_original_aspect_ratio=increase,crop=512:512',
+    '-c:v', 'libwebp_anim',
+    '-loop', '0',
+    '-q:v', '60',
+    '-f', 'webp',
+    'pipe:1'
+], input);
+
+const parseWebp = b => {
+    if (b.length < 30 || b.toString('ascii', 0, 4) !== 'RIFF' || b.toString('ascii', 8, 12) !== 'WEBP') {
+        throw new Error('Invalid WebP');
+    }
+    const c = b.toString('ascii', 12, 16);
+    if (c === 'VP8 ') {
+        return { width: b.readUInt16LE(26) & 0x3fff, height: b.readUInt16LE(28) & 0x3fff, isAnimated: false };
+    }
+    if (c === 'VP8L') {
+        return {
+            width: 1 + (b[21] | ((b[22] & 0x3f) << 8)),
+            height: 1 + ((b[22] >> 6) | (b[23] << 2) | ((b[24] & 0x0f) << 10)),
+            isAnimated: false
+        };
+    }
+    if (c === 'VP8X') {
+        return {
+            width: 1 + b.readUIntLE(24, 3),
+            height: 1 + b.readUIntLE(27, 3),
+            isAnimated: (b[20] & 2) !== 0
+        };
+    }
+    throw new Error('Unsupported WebP chunk');
+};
+
+const HKDF = {
+    audio: 'WhatsApp Audio Keys',
+    sticker: 'WhatsApp Image Keys'
+};
+
+export default {
+    name: 'stickeraudio',
+    alias: ['sa', 'audiosticker'],
+    description: 'Send an audio sticker: reply to audio, or send audio with this caption',
+    run: async (context) => {
+        const { client, m } = context;
+        const log = (...a) => console.error('[STICKERAUDIO]', ...a);
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const fail = async (text) => {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, box('STICKER AUDIO', text));
+        };
+
+        try {
+            if (typeof client.waUploadToServer !== 'function' || typeof client.relayMessage !== 'function') {
+                return await fail('Audio stickers need a newer Baileys build.\n│ Update the bot and try again.');
+            }
+
+            const quotedCtx = context.quoted || m.quoted || null;
+            let audioMsg = null, videoMsg = null, imageMsg = null;
+            let audioFallback = null, videoFallback = null, imageFallback = null;
+            let audioDlType = 'audio', videoDlType = 'video';
+
+            const unwrapMsg = (raw) => {
+                let c = raw;
+                while (c && typeof c === 'object') {
+                    if (c.deviceSentMessage?.message) { c = c.deviceSentMessage.message; continue; }
+                    if (c.ephemeralMessage?.message) { c = c.ephemeralMessage.message; continue; }
+                    if (c.viewOnceMessage?.message) { c = c.viewOnceMessage.message; continue; }
+                    if (c.viewOnceMessageV2?.message) { c = c.viewOnceMessageV2.message; continue; }
+                    if (c.viewOnceMessageV2Extension?.message) { c = c.viewOnceMessageV2Extension.message; continue; }
+                    if (c.editedMessage?.message) { c = c.editedMessage.message; continue; }
+                    if (c.documentWithCaptionMessage?.message) { c = c.documentWithCaptionMessage.message; continue; }
+                    break;
+                }
+                return c;
+            };
+
+            const own = unwrapMsg(m.message);
+            const ownDl = typeof m.download === 'function' ? () => m.download() : null;
+            if (own?.audioMessage) {
+                audioMsg = own.audioMessage;
+                audioFallback = ownDl;
+            } else if (own?.videoMessage) {
+                videoMsg = own.videoMessage;
+                videoFallback = ownDl;
+            } else if (own?.imageMessage) {
+                imageMsg = own.imageMessage;
+                imageFallback = ownDl;
+            } else if (own?.documentMessage && /^(audio|video|image)\//.test(own.documentMessage.mimetype || '')) {
+                const mt = own.documentMessage.mimetype;
+                if (mt.startsWith('audio/')) { audioMsg = own.documentMessage; audioDlType = 'document'; audioFallback = ownDl; }
+                else if (mt.startsWith('video/')) { videoMsg = own.documentMessage; videoDlType = 'document'; videoFallback = ownDl; }
+                else { imageMsg = own.documentMessage; imageFallback = ownDl; }
+            }
+
+            if (!audioMsg && !videoMsg && !imageMsg && m.msg && typeof m.msg === 'object') {
+                if (m.mtype === 'audioMessage') { audioMsg = m.msg; audioFallback = ownDl; }
+                else if (m.mtype === 'videoMessage') { videoMsg = m.msg; videoFallback = ownDl; }
+                else if (m.mtype === 'imageMessage') { imageMsg = m.msg; imageFallback = ownDl; }
+            }
+
+            if (!audioMsg && !videoMsg && quotedCtx) {
+                const qDl = typeof quotedCtx.download === 'function' ? () => quotedCtx.download() : null;
+                if (quotedCtx.mtype === 'audioMessage') {
+                    audioMsg = quotedCtx;
+                    audioFallback = qDl;
+                } else if (quotedCtx.mtype === 'videoMessage') {
+                    videoMsg = quotedCtx;
+                    videoFallback = qDl;
+                } else if (quotedCtx.mtype === 'imageMessage') {
+                    imageMsg = quotedCtx;
+                    imageFallback = qDl;
+                } else if (quotedCtx.mtype === 'documentMessage' && /^(audio|video|image)\//.test(quotedCtx.mimetype || '')) {
+                    const mt = quotedCtx.mimetype;
+                    if (mt.startsWith('audio/')) { audioMsg = quotedCtx; audioDlType = 'document'; audioFallback = qDl; }
+                    else if (mt.startsWith('video/')) { videoMsg = quotedCtx; videoDlType = 'document'; videoFallback = qDl; }
+                    else { imageMsg = quotedCtx; imageFallback = qDl; }
+                }
+            }
+
+            const audioContent = audioMsg;
+            const videoContent = videoMsg;
+            if (!audioContent && !videoContent) {
+                log('no media found. mtype=', m.mtype, 'own keys=', own ? Object.keys(own).join(',') : 'none', 'quoted mtype=', quotedCtx?.mtype || 'none');
+                return await fail('Reply to an audio or video message first,\n│ or send one with .stickeraudio\n│ as the caption.');
+            }
+
+            const rawAudio = await downloadBuffer(audioContent || videoContent, audioContent ? audioDlType : videoDlType, audioContent ? audioFallback : videoFallback).catch(() => null);
+            if (!rawAudio || !rawAudio.length) {
+                return await fail("I couldn't download that audio.\n│ Try again or send it as a file.");
+            }
+            const audioInput = Buffer.from(rawAudio);
+            const opus = audioInput.subarray(0, 4).toString('ascii') === 'OggS'
+                ? { buf: audioInput, mimetype: 'audio/ogg; codecs=opus' }
+                : await toOpus(audioInput);
+
+            let imageInput = null;
+            let imageIsVideo = false;
+            const imageContent = imageMsg;
+            if (imageContent) {
+                try {
+                    imageInput = await downloadBuffer(imageContent, 'image', imageFallback);
+                } catch (e) {
+                    log('attached image download failed, using fallback:', e?.message || e);
+                }
+            }
+            if ((!imageInput || !imageInput.length) && videoContent && !audioContent) {
+                imageInput = audioInput;
+                imageIsVideo = true;
+            }
+            if (!imageInput || !imageInput.length) {
+                const fallbackPath = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'ultratech.jpg');
+                try {
+                    imageInput = await readFile(fallbackPath);
+                } catch (e) {
+                    log('fallback sticker image missing:', e?.message || e);
+                    return await fail('No sticker image found.\n│ Send an image with the command,\n│ or reply to one, and try again.');
+                }
+            }
+
+            let stickerBuf;
+            try {
+                parseWebp(Buffer.from(imageInput));
+                stickerBuf = Buffer.from(imageInput);
+            } catch {
+                stickerBuf = imageIsVideo
+                    ? await toAnimatedWebp(Buffer.from(imageInput)).catch((e) => { log('animated webp failed, using static:', e?.message || e); return toWebp(Buffer.from(imageInput)); })
+                    : await toWebp(Buffer.from(imageInput));
+            }
+            const webp = parseWebp(stickerBuf);
+
+            const upload = async (plain, kind) => {
+                const mediaKey = randomBytes(32);
+                const k = Buffer.from(hkdfSync('sha256', mediaKey, Buffer.alloc(32), HKDF[kind], 112));
+                const iv = k.subarray(0, 16);
+                const cipher = createCipheriv('aes-256-cbc', k.subarray(16, 48), iv);
+                const enc = Buffer.concat([cipher.update(plain), cipher.final()]);
+                const mac = createHmac('sha256', k.subarray(48, 80)).update(iv).update(enc).digest().subarray(0, 10);
+                const file = Buffer.concat([enc, mac]);
+                const fileEncSha256 = createHash('sha256').update(file).digest();
+                const tmp = join(tmpdir(), `as-${kind}-${randomBytes(8).toString('hex')}.enc`);
+                await writeFile(tmp, file);
+                try {
+                    const res = await client.waUploadToServer(tmp, {
+                        fileEncSha256B64: fileEncSha256.toString('base64'),
+                        mediaType: kind
+                    });
+                    if (!res?.directPath) throw new Error(`${kind} upload returned no directPath`);
+                    return {
+                        url: res.mediaUrl || `https://mmg.whatsapp.net${res.directPath}`,
+                        directPath: res.directPath,
+                        mediaKey,
+                        fileEncSha256,
+                        fileSha256: createHash('sha256').update(plain).digest(),
+                        fileLength: plain.length,
+                        mediaKeyTimestamp: Math.floor(Date.now() / 1000)
+                    };
+                } finally {
+                    unlink(tmp).catch(() => {});
+                }
+            };
+
+            const [a, s] = await Promise.all([
+                upload(opus.buf, 'audio'),
+                upload(stickerBuf, 'sticker')
+            ]);
+
+            const mediaDomainInfo = key => ld(74, Buffer.concat([
+                Buffer.from([0x08, 0x01]),
+                ld(2, key)
+            ]));
+
+            const audioBytes = Buffer.concat([
+                Buffer.from(proto.Message.AudioMessage.encode(
+                    proto.Message.AudioMessage.create({
+                        url: a.url,
+                        mimetype: opus.mimetype,
+                        fileSha256: a.fileSha256,
+                        fileEncSha256: a.fileEncSha256,
+                        fileLength: a.fileLength,
+                        mediaKey: a.mediaKey,
+                        directPath: a.directPath,
+                        mediaKeyTimestamp: a.mediaKeyTimestamp
+                    })
+                ).finish()),
+                ld(17, mediaDomainInfo(a.mediaKey))
+            ]);
+
+            const stickerBase = Buffer.concat([
+                Buffer.from(proto.Message.StickerMessage.encode(
+                    proto.Message.StickerMessage.create({
+                        url: s.url,
+                        fileSha256: s.fileSha256,
+                        fileEncSha256: s.fileEncSha256,
+                        mediaKey: s.mediaKey,
+                        mimetype: 'image/webp',
+                        height: webp.height,
+                        width: webp.width,
+                        directPath: s.directPath,
+                        fileLength: s.fileLength,
+                        mediaKeyTimestamp: s.mediaKeyTimestamp,
+                        isAnimated: webp.isAnimated,
+                        stickerSentTs: Date.now()
+                    })
+                ).finish()),
+                ld(17, Buffer.concat([
+                    mediaDomainInfo(s.mediaKey),
+                    ld(82, varint(13001))
+                ]))
+            ]);
+
+            const futureProofBody = ld(1, ld(26, Buffer.concat([
+                stickerBase,
+                ld(26, audioBytes)
+            ])));
+
+            const payload = proto.Message.create({
+                messageContextInfo: { messageSecret: randomBytes(32) }
+            });
+            payload[RAW] = [[134, futureProofBody]];
+
+            const originalEncode = proto.Message.encode;
+            proto.Message.encode = function (msg, w) {
+                const out = originalEncode.call(this, msg, w);
+                if (msg && msg[RAW]) {
+                    for (const [f, body] of msg[RAW]) {
+                        out.uint32(f * 8 + 2).bytes(body);
+                    }
+                }
+                return out;
+            };
+
+            try {
+                await client.relayMessage(m.chat, payload, {});
+            } finally {
+                proto.Message.encode = originalEncode;
+            }
+
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, box('STICKER AUDIO', `Audio sticker sent 🎵\n│ Sticker: ${webp.width}x${webp.height} webp\n│ Audio: ${(opus.buf.length / 1024).toFixed(1)} KB opus`));
+        } catch (error) {
+            log('failed:', error?.message || error);
+            return await fail(`Couldn't make the audio sticker.\n│ ${String(error?.message || error).slice(0, 80)}`);
+        }
+    }
+};

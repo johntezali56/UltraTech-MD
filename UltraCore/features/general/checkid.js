@@ -1,1 +1,121 @@
-const a0_0x1bcda6=a0_0x4268;function a0_0x4268(_0x1621d8,_0x4edb7c){_0x1621d8=_0x1621d8-0xb7;const _0x309dda=a0_0x309d();let _0x426820=_0x309dda[_0x1621d8];return _0x426820;}function a0_0x309d(){const _0xa82f73=['/channel/','\x0a│\x20*','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20Where`s\x20the\x20link?\x0a│\x20Example:\x20','Group','split','chat','sendMessage','GUEST','getid','\x20ID','chat.whatsapp.com','startsWith','cta_copy','reactKey','invite','gcid','user','╭─❏\x20「\x20GROUP\x20JID」\x0a│\x20*Group\x20ID:*\x20`','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20That`s\x20not\x20a\x20valid\x20URL.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4026631qoiEwL','groupGetInviteInfo','`\x0a╰───────────────','6IOLpzb','11768550WbZWQt','╭─❏\x20「\x20Eʀʀᴏʀ」\x0a│\x20That`s\x20not\x20a\x20WhatsApp\x20group\x20or\x20channel\x20link.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','Copy\x20','idch','52lFuDVs','endsWith','relayMessage','\x0a\x0aCopy\x20this\x20ID:\x20`','stringify','27566tbdxOZ','replace','221103mXWFFU','checkid','trim','message','71aEpgKT','3594070VDzuzp','Copy\x20Group\x20ID','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','catch','1027411mMMPur','CheckID\x20error:','1152DcevbX','pathname','key','hostname','12248FTrJka','gjid','newsletterMetadata','whatsapp.com'];a0_0x309d=function(){return _0xa82f73;};return a0_0x309d();}(function(_0x3f1896,_0x26d012){const _0x4e57e9=a0_0x4268,_0xea7a9f=_0x3f1896();while(!![]){try{const _0xb560c4=-parseInt(_0x4e57e9(0xbe))/0x1*(parseInt(_0x4e57e9(0xb8))/0x2)+parseInt(_0x4e57e9(0xba))/0x3*(-parseInt(_0x4e57e9(0xe9))/0x4)+parseInt(_0x4e57e9(0xbf))/0x5+parseInt(_0x4e57e9(0xe4))/0x6*(parseInt(_0x4e57e9(0xe1))/0x7)+-parseInt(_0x4e57e9(0xc9))/0x8*(-parseInt(_0x4e57e9(0xc5))/0x9)+parseInt(_0x4e57e9(0xe5))/0xa+-parseInt(_0x4e57e9(0xc3))/0xb;if(_0xb560c4===_0x26d012)break;else _0xea7a9f['push'](_0xea7a9f['shift']());}catch(_0x5bb057){_0xea7a9f['push'](_0xea7a9f['shift']());}}}(a0_0x309d,0x9b75b));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x1bcda6(0xbb),'aliases':[a0_0x1bcda6(0xd6),'id',a0_0x1bcda6(0xe8),'getjid','jid','groupjid',a0_0x1bcda6(0xdd),a0_0x1bcda6(0xca)],'description':'Get\x20JID\x20from\x20group\x20or\x20channel\x20invite\x20link','run':async _0x4897fb=>{const _0x4b2928=a0_0x1bcda6,{client:_0xa1c309,m:_0x5ed479,prefix:_0x4bc403}=_0x4897fb;try{const _0x135b92=_0x5ed479['body'][_0x4b2928(0xbc)](),_0x41712a=_0x135b92['match'](/https?:\/\/(chat\.whatsapp\.com|whatsapp\.com\/channel)\/[^\s]+/i),_0xdfef46=_0x41712a?_0x41712a[0x0]:null;if(!_0xdfef46){if(_0x5ed479[_0x4b2928(0xd3)][_0x4b2928(0xea)]('@g.us')){await _0xa1c309['sendMessage'](_0x5ed479[_0x4b2928(0xd3)],{'react':{'text':'⌛','key':_0x5ed479[_0x4b2928(0xdb)]}});const _0x24f40f=_0x5ed479[_0x4b2928(0xd3)];await _0xa1c309[_0x4b2928(0xd4)](_0x5ed479['chat'],{'react':{'text':'✅','key':_0x5ed479[_0x4b2928(0xdb)]}});const _0x2d5cea=_0x4b2928(0xdf)+_0x24f40f+_0x4b2928(0xe3);try{const _0x505397=generateWAMessageFromContent(_0x5ed479[_0x4b2928(0xd3)],{'interactiveMessage':{'body':{'text':_0x2d5cea},'footer':{'text':'𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'},'nativeFlowMessage':{'messageVersion':0x1,'buttons':[{'name':'cta_copy','buttonParamsJson':JSON[_0x4b2928(0xb7)]({'display_text':_0x4b2928(0xc0),'copy_code':_0x24f40f})}]}}},{'userJid':_0xa1c309[_0x4b2928(0xde)]?.['id']});await _0xa1c309['relayMessage'](_0x5ed479[_0x4b2928(0xd3)],_0x505397[_0x4b2928(0xbd)],{'messageId':_0x505397[_0x4b2928(0xc7)]['id']});}catch{await sendInteractive(_0xa1c309,_0x5ed479,_0x2d5cea+('\x0a\x0aCopy\x20this\x20ID:\x20`'+_0x24f40f+'`'));}return;}return await _0xa1c309['sendMessage'](_0x5ed479['chat'],{'react':{'text':'','key':_0x5ed479['reactKey']}})[_0x4b2928(0xc2)](()=>{}),sendInteractive(_0xa1c309,_0x5ed479,_0x4b2928(0xd0)+_0x4bc403+'checkid\x20https://chat.whatsapp.com/xxxxx\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}await _0xa1c309[_0x4b2928(0xd4)](_0x5ed479[_0x4b2928(0xd3)],{'react':{'text':'⌛','key':_0x5ed479['reactKey']}});let _0x7b2bf0;try{_0x7b2bf0=new URL(_0xdfef46);}catch{return await _0xa1c309[_0x4b2928(0xd4)](_0x5ed479['chat'],{'react':{'text':'','key':_0x5ed479[_0x4b2928(0xdb)]}}),sendInteractive(_0xa1c309,_0x5ed479,_0x4b2928(0xe0));}let _0x3788ca='',_0x4971af='';if(_0x7b2bf0[_0x4b2928(0xc8)]===_0x4b2928(0xd8)){const _0x1567f0=_0x7b2bf0[_0x4b2928(0xc6)][_0x4b2928(0xb9)](/^\/+/,''),_0x23b03d=await _0xa1c309[_0x4b2928(0xe2)](_0x1567f0);_0x3788ca=_0x23b03d['id'],_0x4971af=_0x4b2928(0xd1);}else{if(_0x7b2bf0[_0x4b2928(0xc8)]===_0x4b2928(0xcc)&&_0x7b2bf0['pathname'][_0x4b2928(0xd9)]('/channel/')){const _0x52a748=_0x7b2bf0['pathname']['split'](_0x4b2928(0xcd))[0x1]?.[_0x4b2928(0xd2)]('/')[0x0],_0x50c96a=await _0xa1c309[_0x4b2928(0xcb)](_0x4b2928(0xdc),_0x52a748,_0x4b2928(0xd5));_0x3788ca=_0x50c96a['id'],_0x4971af='Channel';}else return await _0xa1c309['sendMessage'](_0x5ed479[_0x4b2928(0xd3)],{'react':{'text':'','key':_0x5ed479[_0x4b2928(0xdb)]}}),sendInteractive(_0xa1c309,_0x5ed479,_0x4b2928(0xe6));}await _0xa1c309[_0x4b2928(0xd4)](_0x5ed479['chat'],{'react':{'text':'','key':_0x5ed479['reactKey']}});const _0x4971cc='╭─❏\x20「\x20'+_0x4971af+'\x20JID」\x0a│\x20*Link:*\x20'+_0xdfef46+_0x4b2928(0xce)+_0x4971af+'\x20ID:*\x20`'+_0x3788ca+_0x4b2928(0xe3);try{const _0x53f42b=generateWAMessageFromContent(_0x5ed479['chat'],{'interactiveMessage':{'body':{'text':_0x4971cc},'footer':{'text':_0x4b2928(0xc1)},'nativeFlowMessage':{'messageVersion':0x1,'buttons':[{'name':_0x4b2928(0xda),'buttonParamsJson':JSON[_0x4b2928(0xb7)]({'display_text':_0x4b2928(0xe7)+_0x4971af+_0x4b2928(0xd7),'copy_code':_0x3788ca})}]}}},{'userJid':_0xa1c309[_0x4b2928(0xde)]?.['id']});await _0xa1c309[_0x4b2928(0xd4)](_0x5ed479[_0x4b2928(0xd3)],{'react':{'text':'✅','key':_0x5ed479[_0x4b2928(0xdb)]}}),await _0xa1c309[_0x4b2928(0xeb)](_0x5ed479['chat'],_0x53f42b['message'],{'messageId':_0x53f42b['key']['id']});}catch{await sendInteractive(_0xa1c309,_0x5ed479,_0x4971cc+_0x4b2928(0xec)+_0x3788ca+'`');}}catch(_0x508d78){console['error'](_0x4b2928(0xc4),_0x508d78),await _0xa1c309[_0x4b2928(0xd4)](_0x5ed479[_0x4b2928(0xd3)],{'react':{'text':'','key':_0x5ed479[_0x4b2928(0xdb)]}}),await sendInteractive(_0xa1c309,_0x5ed479,'╭─❏\x20「\x20Cʀᴀsʜᴇᴅ」\x0a│\x20Error:\x20'+_0x508d78[_0x4b2928(0xbd)]+_0x4b2928(0xcf));}}};
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'checkid',
+    aliases: ['getid', 'id', 'idch', 'getjid', 'jid', 'groupjid', 'gcid', 'gjid'],
+    description: 'Get JID from group or channel invite link',
+    run: async (context) => {
+        const { client, m, prefix } = context;
+
+        try {
+            const text = m.body.trim();
+            const linkMatch = text.match(/https?:\/\/(chat\.whatsapp\.com|whatsapp\.com\/channel)\/[^\s]+/i);
+            const link = linkMatch ? linkMatch[0] : null;
+
+            if (!link) {
+                if (m.chat.endsWith('@g.us')) {
+                    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                    const groupId = m.chat;
+                    await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                    const bodyText = `╭─❏ 「 GROUP JID」\n│ *Group ID:* \`${groupId}\`\n╰───────────────`;
+                    try {
+                        const msg = generateWAMessageFromContent(
+                            m.chat,
+                            {
+                                interactiveMessage: {
+                                    body: { text: bodyText },
+                                    footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                                    nativeFlowMessage: {
+                                        messageVersion: 1,
+                                        buttons: [
+                                            {
+                                                name: `cta_copy`,
+                                                buttonParamsJson: JSON.stringify({
+                                                    display_text: "Copy Group ID",
+                                                    copy_code: groupId
+                                                })
+                                            }
+                                        ]
+                                    }
+                                }
+                            },
+                            { userJid: client.user?.id }
+                        );
+                        await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+                    } catch {
+                        await sendInteractive(client, m, bodyText + `\n\nCopy this ID: \`${groupId}\``);
+                    }
+                    return;
+                }
+                await client.sendMessage(m.chat, { react: { text: '', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│ Where\`s the link?\n│ Example: ${prefix}checkid https://chat.whatsapp.com/xxxxx\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            await client.sendMessage(m.chat, { react: { text: `⌛`, key: m.reactKey } });
+
+            let url;
+            try {
+                url = new URL(link);
+            } catch {
+                await client.sendMessage(m.chat, { react: { text: ``, key: m.reactKey } });
+                return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│ That\`s not a valid URL.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            let id = '';
+            let type = '';
+
+            if (url.hostname === 'chat.whatsapp.com') {
+                const code = url.pathname.replace(/^\/+/, '');
+                const res = await client.groupGetInviteInfo(code);
+                id = res.id;
+                type = 'Group';
+            } else if (url.hostname === 'whatsapp.com' && url.pathname.startsWith('/channel/')) {
+                const code = url.pathname.split('/channel/')[1]?.split('/')[0];
+                const res = await client.newsletterMetadata('invite', code, 'GUEST');
+                id = res.id;
+                type = 'Channel';
+            } else {
+                await client.sendMessage(m.chat, { react: { text: '', key: m.reactKey } });
+                return sendInteractive(client, m, `╭─❏ 「 Eʀʀᴏʀ」\n│ That\`s not a WhatsApp group or channel link.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            await client.sendMessage(m.chat, { react: { text: ``, key: m.reactKey } });
+
+            const bodyText = "╭─❏ 「 " + type + ` JID」\n│ *Link:* ` + link + "\n│ *" + type + " ID:* \`" + id + "\`\n╰───────────────";
+            try {
+                const msg = generateWAMessageFromContent(
+                    m.chat,
+                    {
+                        interactiveMessage: {
+                            body: { text: bodyText },
+                            footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                            nativeFlowMessage: {
+                                messageVersion: 1,
+                                buttons: [
+                                    {
+                                        name: `cta_copy`,
+                                        buttonParamsJson: JSON.stringify({
+                                            display_text: "Copy " + type + " ID",
+                                            copy_code: id
+                                        })
+                                    }
+                                ]
+                            }
+                        }
+                    },
+                    { userJid: client.user?.id }
+                );
+                await client.sendMessage(m.chat, { react: { text: `✅`, key: m.reactKey } });
+                await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+            } catch {
+                await sendInteractive(client, m, bodyText + "\n\nCopy this ID: \`" + id + "\`");
+            }
+
+        } catch (error) {
+            console.error(`CheckID error:`, error);
+            await client.sendMessage(m.chat, { react: { text: ``, key: m.reactKey } });
+            await sendInteractive(client, m, `╭─❏ 「 Cʀᴀsʜᴇᴅ」\n│ Error: ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

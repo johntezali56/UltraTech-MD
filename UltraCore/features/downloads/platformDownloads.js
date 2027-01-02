@@ -1,1 +1,75 @@
-const a0_0x161187=a0_0x5ce4;(function(_0x2230c7,_0x5aeccc){const _0x3fead9=a0_0x5ce4,_0x38b136=_0x2230c7();while(!![]){try{const _0x5e5eee=parseInt(_0x3fead9(0x204))/0x1+parseInt(_0x3fead9(0x1fd))/0x2+parseInt(_0x3fead9(0x223))/0x3*(parseInt(_0x3fead9(0x215))/0x4)+-parseInt(_0x3fead9(0x1ff))/0x5+parseInt(_0x3fead9(0x1ec))/0x6+-parseInt(_0x3fead9(0x229))/0x7+-parseInt(_0x3fead9(0x1ef))/0x8*(parseInt(_0x3fead9(0x20f))/0x9);if(_0x5e5eee===_0x5aeccc)break;else _0x38b136['push'](_0x38b136['shift']());}catch(_0xa6e2cc){_0x38b136['push'](_0x38b136['shift']());}}}(a0_0x67c4,0x57a3c));function a0_0x5ce4(_0x5c12d2,_0x1cb814){_0x5c12d2=_0x5c12d2-0x1e9;const _0x67c4aa=a0_0x67c4();let _0x5ce4b2=_0x67c4aa[_0x5c12d2];return _0x5ce4b2;}import{sendInteractive}from'../../libraries/sendInteractive.js';import{cypherxDownload,cleanFilename}from'../../libraries/ultratechdownlod.js';const platforms=[a0_0x161187(0x21f),a0_0x161187(0x206),a0_0x161187(0x20b),a0_0x161187(0x222),a0_0x161187(0x200),'reddit',a0_0x161187(0x1fc),a0_0x161187(0x1f9),'soundcloud',a0_0x161187(0x226),a0_0x161187(0x1e9),'vimeo',a0_0x161187(0x216),a0_0x161187(0x211),'rumble','okru',a0_0x161187(0x203),a0_0x161187(0x212),a0_0x161187(0x225),a0_0x161187(0x1f0),a0_0x161187(0x20d),'streamable',a0_0x161187(0x208),'weverse','tumblr',a0_0x161187(0x228),'archiveorg',a0_0x161187(0x20a),a0_0x161187(0x21c),a0_0x161187(0x21d),a0_0x161187(0x1f2),'youku',a0_0x161187(0x224),a0_0x161187(0x213),a0_0x161187(0x221),a0_0x161187(0x1ea),a0_0x161187(0x210),a0_0x161187(0x1f4),a0_0x161187(0x20e)],commandNames={'instagram':a0_0x161187(0x219),'facebook':'fbdl','tiktok':'ttdl','twitter':a0_0x161187(0x20c),'pinterest':a0_0x161187(0x214),'reddit':a0_0x161187(0x1ee)},plugins=platforms[a0_0x161187(0x1f6)](_0x1ac9a3=>({'name':commandNames[_0x1ac9a3]||_0x1ac9a3+'dl','aliases':commandNames[_0x1ac9a3]?[_0x1ac9a3+'dl']:[],'description':a0_0x161187(0x1fb)+_0x1ac9a3,'category':'Download\x20Menu','run':async({client:_0x3220f4,m:_0x3a3203,text:_0x20903a,prefix:_0x33809c})=>{const _0x101cf9=a0_0x161187,_0x41c40a=String(_0x20903a||'')['trim'](),_0x163fb9=typeof _0x33809c==='string'?_0x33809c:'';if(!_0x41c40a)return sendInteractive(_0x3220f4,_0x3a3203,_0x101cf9(0x21e)+_0x163fb9+(commandNames[_0x1ac9a3]||_0x1ac9a3+'dl')+'\x20https://...\x0aSend\x20a\x20public\x20media\x20URL\x20from\x20'+_0x1ac9a3+'.');let _0x422663;try{_0x422663=new URL(_0x41c40a);if(![_0x101cf9(0x201),'https:']['includes'](_0x422663['protocol']))throw new Error(_0x101cf9(0x1f1));}catch{return sendInteractive(_0x3220f4,_0x3a3203,_0x101cf9(0x1f3));}await _0x3220f4['sendMessage'](_0x3a3203['chat'],{'react':{'text':'⌛','key':_0x3a3203[_0x101cf9(0x1eb)]}})['catch'](()=>{});try{const {buffer:_0x37c0d6,contentType:_0x329a6b,result:_0x22b4fd}=await cypherxDownload(_0x422663[_0x101cf9(0x227)](),'auto'),_0x4ce1be=_0x22b4fd[_0x101cf9(0x1ed)]===_0x101cf9(0x1f5)||_0x329a6b[_0x101cf9(0x218)](_0x101cf9(0x1fa)),_0x54c54a=String(_0x22b4fd[_0x101cf9(0x217)]||_0x1ac9a3+'\x20media')[_0x101cf9(0x207)](0x0,0x64),_0x2349af='*'+_0x54c54a+'*'+(_0x22b4fd['author']?'\x0aBy:\x20'+String(_0x22b4fd[_0x101cf9(0x1f7)])['slice'](0x0,0x50):'')+'\x0aSource:\x20'+_0x1ac9a3+_0x101cf9(0x202);_0x4ce1be?await _0x3220f4[_0x101cf9(0x21a)](_0x3a3203['chat'],{'audio':_0x37c0d6,'mimetype':_0x329a6b[_0x101cf9(0x218)]('audio/')?_0x329a6b:'audio/mpeg','fileName':cleanFilename(_0x54c54a,_0x101cf9(0x21b)),'ptt':![]},{'quoted':_0x3a3203}):await _0x3220f4['sendMessage'](_0x3a3203[_0x101cf9(0x205)],{'video':_0x37c0d6,'mimetype':_0x329a6b[_0x101cf9(0x218)](_0x101cf9(0x209))?_0x329a6b:'video/mp4','fileName':cleanFilename(_0x54c54a,_0x101cf9(0x1f8)),'caption':_0x2349af},{'quoted':_0x3a3203}),await _0x3220f4['sendMessage'](_0x3a3203[_0x101cf9(0x205)],{'react':{'text':'✅','key':_0x3a3203['key']}})[_0x101cf9(0x220)](()=>{});}catch(_0x8e945f){console['error']('[Media\x20platform\x20downloader:\x20'+_0x1ac9a3+']',_0x8e945f),await _0x3220f4[_0x101cf9(0x21a)](_0x3a3203[_0x101cf9(0x205)],{'react':{'text':'❌','key':_0x3a3203['key']}})[_0x101cf9(0x220)](()=>{}),await sendInteractive(_0x3220f4,_0x3a3203,_0x101cf9(0x22a)+String(_0x8e945f?.[_0x101cf9(0x1fe)]||_0x8e945f)[_0x101cf9(0x207)](0x0,0xfa));}}}));export default plugins;function a0_0x67c4(){const _0x1e66b2=['mega','audio/','Download\x20media\x20from\x20','audiomack','1293428SSpEix','message','3137350pQhxUl','pinterest','http:','\x0a\x0aUltraTech-MD','rutube','606647SMjKwJ','chat','facebook','slice','loom','video/','mixcloud','tiktok','twitterdl','snapchat','spankbang','1257561samKqn','redtube','bilibili','patreon','pornhub','pinterestdl','202596dHzfxO','dailymotion','title','startsWith','igdl','sendMessage','.mp3','freesound','soundgasm','Usage:\x20','instagram','catch','xvideos','twitter','39buoana','ted','twitch','spotify','toString','imgur','2124563CFjnNa','Download\x20failed:\x20','bandcamp','xhamster','key','460788paaPus','type','redditdl','40jNSIxU','kick','Invalid\x20URL','npr','Please\x20provide\x20a\x20valid\x20http\x20or\x20https\x20URL.','youporn','audio','map','author','.mp4'];a0_0x67c4=function(){return _0x1e66b2;};return a0_0x67c4();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { cypherxDownload, cleanFilename } from '../../libraries/ultratechdownlod.js';
+
+const platforms = [
+  'instagram', 'facebook', 'tiktok', 'twitter', 'pinterest', 'reddit', 'audiomack', 'mega',
+  'soundcloud', 'spotify', 'bandcamp', 'vimeo', 'dailymotion', 'bilibili',
+  'rumble', 'okru', 'rutube', 'patreon', 'twitch', 'kick', 'snapchat',
+  'streamable', 'loom', 'weverse', 'tumblr', 'imgur', 'archiveorg',
+  'mixcloud', 'freesound', 'soundgasm', 'npr', 'youku', 'ted',
+  'pornhub', 'xvideos', 'xhamster', 'redtube', 'youporn', 'spankbang'
+];
+
+const commandNames = {
+  instagram: 'igdl',
+  facebook: 'fbdl',
+  tiktok: 'ttdl',
+  twitter: 'twitterdl',
+  pinterest: 'pinterestdl',
+  reddit: 'redditdl'
+};
+
+const plugins = platforms.map(platform => ({
+  name: commandNames[platform] || platform + 'dl',
+  aliases: commandNames[platform] ? [platform + 'dl'] : [],
+  description: 'Download media from ' + platform,
+  category: 'Download Menu',
+  run: async ({ client, m, text, prefix }) => {
+    const source = String(text || '').trim();
+    const commandPrefix = typeof prefix === 'string' ? prefix : '';
+    if (!source) {
+      return sendInteractive(client, m, 'Usage: ' + commandPrefix + (commandNames[platform] || platform + 'dl') + ' https://...\nSend a public media URL from ' + platform + '.');
+    }
+
+    let url;
+    try {
+      url = new URL(source);
+      if (!['http:', 'https:'].includes(url.protocol)) throw new Error('Invalid URL');
+    } catch {
+      return sendInteractive(client, m, 'Please provide a valid http or https URL.');
+    }
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.key } }).catch(() => {});
+    try {
+      const { buffer, contentType, result } = await cypherxDownload(url.toString(), 'auto');
+      const audio = result.type === 'audio' || contentType.startsWith('audio/');
+      const title = String(result.title || platform + ' media').slice(0, 100);
+      const caption = '*' + title + '*' +
+        (result.author ? '\nBy: ' + String(result.author).slice(0, 80) : '') +
+        '\nSource: ' + platform + '\n\nUltraTech-MD';
+
+      if (audio) {
+        await client.sendMessage(m.chat, {
+          audio: buffer,
+          mimetype: contentType.startsWith('audio/') ? contentType : 'audio/mpeg',
+          fileName: cleanFilename(title, '.mp3'),
+          ptt: false
+        }, { quoted: m });
+      } else {
+        await client.sendMessage(m.chat, {
+          video: buffer,
+          mimetype: contentType.startsWith('video/') ? contentType : 'video/mp4',
+          fileName: cleanFilename(title, '.mp4'),
+          caption
+        }, { quoted: m });
+      }
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.key } }).catch(() => {});
+    } catch (error) {
+      console.error('[Media platform downloader: ' + platform + ']', error);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.key } }).catch(() => {});
+      await sendInteractive(client, m, 'Download failed: ' + String(error?.message || error).slice(0, 250));
+    }
+  }
+}));
+
+export default plugins;

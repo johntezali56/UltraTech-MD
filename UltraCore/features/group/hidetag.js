@@ -1,1 +1,14 @@
-function a0_0x6f2a(_0x21f00,_0x4e4a72){_0x21f00=_0x21f00-0x127;const _0x3dcf4d=a0_0x3dcf();let _0x6f2a9=_0x3dcf4d[_0x21f00];return _0x6f2a9;}(function(_0x3ee60,_0x497cb7){const _0x55c456=a0_0x6f2a,_0x253e1c=_0x3ee60();while(!![]){try{const _0x19336e=parseInt(_0x55c456(0x12d))/0x1*(parseInt(_0x55c456(0x131))/0x2)+parseInt(_0x55c456(0x128))/0x3+-parseInt(_0x55c456(0x135))/0x4+-parseInt(_0x55c456(0x133))/0x5*(-parseInt(_0x55c456(0x12c))/0x6)+parseInt(_0x55c456(0x127))/0x7*(-parseInt(_0x55c456(0x12a))/0x8)+-parseInt(_0x55c456(0x12f))/0x9*(-parseInt(_0x55c456(0x129))/0xa)+parseInt(_0x55c456(0x12e))/0xb;if(_0x19336e===_0x497cb7)break;else _0x253e1c['push'](_0x253e1c['shift']());}catch(_0x20a699){_0x253e1c['push'](_0x253e1c['shift']());}}}(a0_0x3dcf,0x99f31));import a0_0x2e594a from'../../utilities/botUtil/groupAdminAccess.js';function a0_0x3dcf(){const _0x3675bd=['chat','20QQIhyB','sendMessage','4749452yyGYRp','51352dLxaai','3201087hHekOU','4829380WJsgpn','1256wXvilC','reactKey','545610aXWzzI','102425JbWDDR','4050167UBIZRg','18bkNhKd','ᅠᅠᅠᅠ','4IRzfMj'];a0_0x3dcf=function(){return _0x3675bd;};return a0_0x3dcf();}export default async _0xc64502=>{await a0_0x2e594a(_0xc64502,async()=>{const _0x3180c4=a0_0x6f2a,{client:_0x42f4dc,m:_0x1500d8,args:_0x54c139,participants:_0x3df349,text:_0x364f94}=_0xc64502;await _0x42f4dc['sendMessage'](_0x1500d8['chat'],{'react':{'text':'⌛','key':_0x1500d8[_0x3180c4(0x12b)]}}),await _0x42f4dc[_0x3180c4(0x134)](_0x1500d8[_0x3180c4(0x132)],{'text':_0x364f94?_0x364f94:_0x3180c4(0x130),'mentions':_0x3df349['map'](_0x446d6d=>_0x446d6d['id'])}),await _0x42f4dc[_0x3180c4(0x134)](_0x1500d8[_0x3180c4(0x132)],{'react':{'text':'✅','key':_0x1500d8[_0x3180c4(0x12b)]}});});};
+import groupAdminGuard from '../../utilities/botUtil/groupAdminAccess.js';
+
+export default async (context) => {
+    await groupAdminGuard(context, async () => {
+        const { client, m, args, participants, text } = context;
+
+await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+await client.sendMessage(m.chat, { text : text ? text : 'ᅠᅠᅠᅠ' , mentions: participants.map(a => a.id)});
+await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+});
+
+}
+

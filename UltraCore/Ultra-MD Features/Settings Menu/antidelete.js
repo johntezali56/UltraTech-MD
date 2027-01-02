@@ -1,1 +1,58 @@
-(function(_0x3b40ac,_0x5e7cc0){const _0xcebe29=a0_0x1e51,_0x44c3a0=_0x3b40ac();while(!![]){try{const _0x8d514d=-parseInt(_0xcebe29(0x18a))/0x1*(-parseInt(_0xcebe29(0x171))/0x2)+parseInt(_0xcebe29(0x184))/0x3+-parseInt(_0xcebe29(0x188))/0x4+-parseInt(_0xcebe29(0x16c))/0x5*(-parseInt(_0xcebe29(0x17f))/0x6)+parseInt(_0xcebe29(0x16f))/0x7+parseInt(_0xcebe29(0x182))/0x8*(parseInt(_0xcebe29(0x174))/0x9)+parseInt(_0xcebe29(0x18c))/0xa*(-parseInt(_0xcebe29(0x17a))/0xb);if(_0x8d514d===_0x5e7cc0)break;else _0x44c3a0['push'](_0x44c3a0['shift']());}catch(_0x507334){_0x44c3a0['push'](_0x44c3a0['shift']());}}}(a0_0x2b6a,0x46730));import{generateWAMessageFromContent}from'@whiskeysockets/baileys';function a0_0x1e51(_0xe294ec,_0x414198){_0xe294ec=_0xe294ec-0x167;const _0x2b6a19=a0_0x2b6a();let _0x1e51a6=_0x2b6a19[_0xe294ec];return _0x1e51a6;}import{getSettings,updateSetting}from'../../database/config.js';import a0_0x1f5f49 from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';export default async _0x50882e=>{await a0_0x1f5f49(_0x50882e,async()=>{const _0x53aa39=a0_0x1e51,{client:_0x31bde0,m:_0x35174a,args:_0x121852,prefix:_0x3190c2}=_0x50882e;await _0x31bde0['sendMessage'](_0x35174a[_0x53aa39(0x17c)],{'react':{'text':'⌛','key':_0x35174a[_0x53aa39(0x178)]}});const _0x494f2b=(_0x57a670,_0x1c8050)=>{const _0x1ce24b=_0x53aa39;return _0x1ce24b(0x173)+_0x57a670+_0x1ce24b(0x176)+_0x1c8050+_0x1ce24b(0x16e);};try{const _0x4941ff=await getSettings(),_0x387d85=_0x121852['join']('\x20')[_0x53aa39(0x180)](),_0x3dc566=new Set(['on',_0x53aa39(0x18b),_0x53aa39(0x18e),_0x53aa39(0x189),'activated',_0x53aa39(0x17b),'1','yes','start']),_0x1810b6=new Set([_0x53aa39(0x187),'disable',_0x53aa39(0x16b),'deactivate',_0x53aa39(0x17d),_0x53aa39(0x186),'0','no',_0x53aa39(0x172)]);if(_0x3dc566['has'](_0x387d85)||_0x1810b6[_0x53aa39(0x181)](_0x387d85)){const _0x219bd9=_0x3dc566[_0x53aa39(0x181)](_0x387d85);if(_0x4941ff[_0x53aa39(0x18d)]===_0x219bd9)return await _0x31bde0[_0x53aa39(0x183)](_0x35174a[_0x53aa39(0x17c)],{'react':{'text':'❌','key':_0x35174a['reactKey']}})[_0x53aa39(0x175)](()=>{}),await _0x31bde0[_0x53aa39(0x183)](_0x35174a[_0x53aa39(0x17c)],{'text':_0x494f2b(_0x53aa39(0x16a),'Antidelete\x20is\x20already\x20'+_0x387d85[_0x53aa39(0x16d)]()+'.\x0a│\x20\x0a│\x20📌\x20Usage:\x20'+_0x3190c2+_0x53aa39(0x170)+_0x3190c2+_0x53aa39(0x167))},{'ad':!![]});return await updateSetting('antidelete',_0x219bd9),await _0x31bde0[_0x53aa39(0x183)](_0x35174a[_0x53aa39(0x17c)],{'react':{'text':'✅','key':_0x35174a[_0x53aa39(0x178)]}}),await _0x31bde0[_0x53aa39(0x183)](_0x35174a[_0x53aa39(0x17c)],{'text':_0x494f2b(_0x53aa39(0x16a),'Antidelete\x20'+_0x387d85[_0x53aa39(0x16d)]()+'\x20activated!\x20'+(_0x219bd9?_0x53aa39(0x185):'Deletions\x20are\x20free\x20to\x20slide,\x20you\x27re\x20not\x20worth\x20catching.')+_0x53aa39(0x177)+_0x3190c2+_0x53aa39(0x170)+_0x3190c2+'antidelete\x20off')},{'ad':!![]});}await _0x31bde0[_0x53aa39(0x183)](_0x35174a[_0x53aa39(0x17c)],{'react':{'text':'📋','key':_0x35174a[_0x53aa39(0x178)]}}),await sendInteractive(_0x31bde0,_0x35174a,'╭─❏\x20「\x20ANTIDELETE」\x0a│\x20Status:\x20'+(_0x4941ff[_0x53aa39(0x18d)]?_0x53aa39(0x179):'OFF\x20❌')+_0x53aa39(0x169)+_0x3190c2+'antidelete\x20on\x0a│\x20'+_0x3190c2+_0x53aa39(0x17e));}catch(_0x1a4140){await _0x31bde0['sendMessage'](_0x35174a[_0x53aa39(0x17c)],{'react':{'text':'❌','key':_0x35174a[_0x53aa39(0x178)]}})[_0x53aa39(0x175)](()=>{}),await _0x31bde0['sendMessage'](_0x35174a[_0x53aa39(0x17c)],{'text':_0x494f2b(_0x53aa39(0x16a),_0x53aa39(0x168))},{'ad':!![]});}});};function a0_0x2b6a(){const _0x3ec4b2=['enabled','antidelete\x20off','Shit\x20broke,\x20couldn\x27t\x20mess\x20with\x20antidelete.\x20Database\x20or\x20something\x27s\x20fucked.\x20Try\x20later.','\x0a│\x20\x0a│\x20Options:\x0a│\x20','ANTIDELETE','disabled','928295smTZfY','toUpperCase','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','851200eFqcmf','antidelete\x20on\x20|\x20','133306xmcLKA','stop','╭─❏\x20「\x20','14463rFxPGT','catch','」\x0a│\x20','\x0a│\x20\x0a│\x20📌\x20Usage:\x20','reactKey','ON\x20✅','30899wFaoIH','true','chat','deactivated','antidelete\x20off\x0a╰───────────────','6EgIOVl','toLowerCase','has','1352qWcxoA','sendMessage','1566282aJlewN','No\x20one\x27s\x20erasing\x20shit\x20on\x20my\x20watch,\x20king!','false','off','1892028CWolMD','activate','3ZBUALj','enable','1920JFeVnf','antidelete'];a0_0x2b6a=function(){return _0x3ec4b2;};return a0_0x2b6a();}
+import { generateWAMessageFromContent } from '@whiskeysockets/baileys';
+import { getSettings, updateSetting } from '../../database/config.js';
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default async (context) => {
+  await ownerGuard(context, async () => {
+    const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    const formatStylishReply = (title, message) => {
+      return `╭─❏ 「 ${title}」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    try {
+      const settings = await getSettings();
+
+      const value = args.join(" ").toLowerCase();
+
+      const _ON  = new Set(['on','enable','enabled','activate','activated','true','1','yes','start']);
+          const _OFF = new Set(['off','disable','disabled','deactivate','deactivated','false','0','no','stop']);
+        if (_ON.has(value) || _OFF.has(value)) {
+        const action = _ON.has(value);
+        if (settings.antidelete === action) {
+          await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+
+          return await client.sendMessage(
+            m.chat,
+            { text: formatStylishReply("ANTIDELETE", `Antidelete is already ${value.toUpperCase()}.\n│ \n│ 📌 Usage: ${prefix}antidelete on | ${prefix}antidelete off`) },
+            { ad: true }
+          );
+        }
+
+        await updateSetting('antidelete', action);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return await client.sendMessage(
+          m.chat,
+          { text: formatStylishReply("ANTIDELETE", `Antidelete ${value.toUpperCase()} activated! ${action ? 'No one\'s erasing shit on my watch, king!' : 'Deletions are free to slide, you\'re not worth catching.'}\n│ \n│ 📌 Usage: ${prefix}antidelete on | ${prefix}antidelete off`) },
+          { ad: true }
+        );
+      }
+
+          await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+          await sendInteractive(client, m, `╭─❏ 「 ANTIDELETE」
+│ Status: ${settings.antidelete ? 'ON ✅' : 'OFF ❌'}\n│ \n│ Options:\n│ ${prefix}antidelete on\n│ ${prefix}antidelete off\n╰───────────────`);
+
+    } catch (error) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      await client.sendMessage(
+        m.chat,
+        { text: formatStylishReply("ANTIDELETE", "Shit broke, couldn't mess with antidelete. Database or something's fucked. Try later.") },
+        { ad: true }
+      );
+    }
+  });
+};

@@ -1,1 +1,34 @@
-const a0_0x15c995=a0_0x2b89;(function(_0x37a418,_0x5ebec3){const _0x1a2d24=a0_0x2b89,_0x5722e8=_0x37a418();while(!![]){try{const _0x590eaf=parseInt(_0x1a2d24(0x165))/0x1+parseInt(_0x1a2d24(0x16f))/0x2*(-parseInt(_0x1a2d24(0x16c))/0x3)+-parseInt(_0x1a2d24(0x16e))/0x4*(-parseInt(_0x1a2d24(0x174))/0x5)+parseInt(_0x1a2d24(0x168))/0x6+-parseInt(_0x1a2d24(0x16d))/0x7*(-parseInt(_0x1a2d24(0x17d))/0x8)+-parseInt(_0x1a2d24(0x17b))/0x9+-parseInt(_0x1a2d24(0x17c))/0xa;if(_0x590eaf===_0x5ebec3)break;else _0x5722e8['push'](_0x5722e8['shift']());}catch(_0x59c84b){_0x5722e8['push'](_0x5722e8['shift']());}}}(a0_0x510a,0xd17ce));function a0_0x2b89(_0x515d3f,_0x456984){_0x515d3f=_0x515d3f-0x164;const _0x510ab0=a0_0x510a();let _0x2b8978=_0x510ab0[_0x515d3f];return _0x2b8978;}import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x432bc5,_0x4deac5)=>'╭─❏\x20「\x20'+_0x432bc5+a0_0x15c995(0x17e)+_0x4deac5+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';export default{'name':'blackbox','aliases':[a0_0x15c995(0x171),'bbai'],'description':a0_0x15c995(0x177),'run':async _0x6ac9d2=>{const _0x467333=a0_0x15c995,{client:_0x2df155,m:_0x1f2d90,text:_0x2e19f2}=_0x6ac9d2;await _0x2df155[_0x467333(0x175)](_0x1f2d90[_0x467333(0x176)],{'react':{'text':'⌛','key':_0x1f2d90[_0x467333(0x16b)]}})[_0x467333(0x179)](()=>{});if(!_0x2e19f2)return await _0x2df155[_0x467333(0x175)](_0x1f2d90['chat'],{'react':{'text':'❌','key':_0x1f2d90[_0x467333(0x16b)]}})[_0x467333(0x179)](()=>{}),sendInteractive(_0x2df155,_0x1f2d90,box(_0x467333(0x173),'Ask\x20me\x20anything\x20or\x20give\x20me\x20a\x20coding\x20task.\x0a│\x20Example:\x20.blackbox\x20write\x20a\x20javascript\x20function\x20to\x20sum\x20an\x20array'));try{const _0x15cdd8=await fetch(_0x467333(0x167)+encodeURIComponent(_0x2e19f2),{'headers':{'User-Agent':'Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/131.0.0.0\x20Safari/537.36'},'signal':AbortSignal[_0x467333(0x170)](0x15f90)}),_0x3873b1=await _0x15cdd8['json']();if(!_0x3873b1?.[_0x467333(0x172)]||!_0x3873b1?.[_0x467333(0x17a)]?.[_0x467333(0x164)])throw new Error(_0x3873b1?.[_0x467333(0x169)]||'No\x20response\x20from\x20Blackbox\x20AI');return await _0x2df155[_0x467333(0x175)](_0x1f2d90['chat'],{'react':{'text':'✅','key':_0x1f2d90['reactKey']}})[_0x467333(0x179)](()=>{}),sendInteractive(_0x2df155,_0x1f2d90,box(_0x467333(0x173),_0x3873b1[_0x467333(0x17a)]['response']));}catch(_0x5d9e76){return console[_0x467333(0x166)](_0x467333(0x178),_0x5d9e76),await _0x2df155[_0x467333(0x175)](_0x1f2d90['chat'],{'react':{'text':'❌','key':_0x1f2d90[_0x467333(0x16b)]}})[_0x467333(0x179)](()=>{}),sendInteractive(_0x2df155,_0x1f2d90,box('BLACKBOX\x20AI',_0x467333(0x16a)+(_0x5d9e76[_0x467333(0x169)]||_0x5d9e76)));}}};function a0_0x510a(){const _0x4be7ef=['status','BLACKBOX\x20AI','1962185QDMzBr','sendMessage','chat','Blackbox\x20AI\x20coding\x20assistant','blackbox\x20error:','catch','data','6514065EnJcGT','8390340vchoEd','2024ZFCWUW','」\x0a│\x20','response','1598988pBAoxq','error','https://apiii-xrina.my.id/ai/blackbox-ai?text=','4256994mvZeQH','message','Failed:\x20','reactKey','3351864fHTchM','1449UyXxsP','12LYETWo','2nwmsEo','timeout','blackboxai'];a0_0x510a=function(){return _0x4be7ef;};return a0_0x510a();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+export default {
+  name: 'blackbox',
+  aliases: ['blackboxai', 'bbai'],
+  description: 'Blackbox AI coding assistant',
+  run: async (context) => {
+    const { client, m, text } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    if (!text) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('BLACKBOX AI', 'Ask me anything or give me a coding task.\n│ Example: .blackbox write a javascript function to sum an array'));
+    }
+
+    try {
+      const res = await fetch(`https://apiii-xrina.my.id/ai/blackbox-ai?text=${encodeURIComponent(text)}`, {
+        headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36' },
+        signal: AbortSignal.timeout(90000)
+      });
+      const data = await res.json();
+      if (!data?.status || !data?.data?.response) throw new Error(data?.message || 'No response from Blackbox AI');
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('BLACKBOX AI', data.data.response));
+    } catch (e) {
+      console.error('blackbox error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('BLACKBOX AI', `Failed: ${e.message || e}`));
+    }
+  }
+};

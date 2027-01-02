@@ -1,1 +1,9 @@
-const a0_0x398448=a0_0x35d1;(function(_0x4afc6c,_0x4029a2){const _0x230c3a=a0_0x35d1,_0x3818d6=_0x4afc6c();while(!![]){try{const _0x1e56bc=-parseInt(_0x230c3a(0x1a4))/0x1+-parseInt(_0x230c3a(0x1a1))/0x2+parseInt(_0x230c3a(0x1a7))/0x3*(parseInt(_0x230c3a(0x1a3))/0x4)+parseInt(_0x230c3a(0x1a2))/0x5*(-parseInt(_0x230c3a(0x1a6))/0x6)+parseInt(_0x230c3a(0x19f))/0x7+parseInt(_0x230c3a(0x1a0))/0x8*(-parseInt(_0x230c3a(0x1a5))/0x9)+parseInt(_0x230c3a(0x1a9))/0xa;if(_0x1e56bc===_0x4029a2)break;else _0x3818d6['push'](_0x3818d6['shift']());}catch(_0x5a22e8){_0x3818d6['push'](_0x3818d6['shift']());}}}(a0_0x3a6d,0x4f309));function a0_0x3a6d(){const _0x4497e9=['186273WEOoAL','509628OOutzc','1161RTZspC','map','11320760PIrHbQ','isArray','95921Chqdlr','40tisuyu','598908KYLiUK','20qITvAt','284vnemjr','106204jVlGDB'];a0_0x3a6d=function(){return _0x4497e9;};return a0_0x3a6d();}import*as a0_0x32bfc0 from'../../features/games/runner.js';const sourcePlugin=a0_0x32bfc0['default']??a0_0x32bfc0,legacyCategory='Games\x20Menu',wrappedPlugin=Array[a0_0x398448(0x1aa)](sourcePlugin)?sourcePlugin[a0_0x398448(0x1a8)](_0x4e9820=>_0x4e9820&&typeof _0x4e9820==='object'?{..._0x4e9820,'__legacyCategory':legacyCategory}:_0x4e9820):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x35d1(_0x4b1f0b,_0x1b5025){_0x4b1f0b=_0x4b1f0b-0x19f;const _0x3a6da4=a0_0x3a6d();let _0x35d134=_0x3a6da4[_0x4b1f0b];return _0x35d134;}export default wrappedPlugin;
+import * as sourceModule from "../../features/games/runner.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Games Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

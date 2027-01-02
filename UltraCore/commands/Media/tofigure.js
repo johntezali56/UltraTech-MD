@@ -1,1 +1,9 @@
-const a0_0x3643e4=a0_0x30e9;function a0_0x30e9(_0x57d8dc,_0x28ac93){_0x57d8dc=_0x57d8dc-0x1b7;const _0x34300e=a0_0x3430();let _0x30e952=_0x34300e[_0x57d8dc];return _0x30e952;}(function(_0x160b91,_0x22276b){const _0x245291=a0_0x30e9,_0x5610b2=_0x160b91();while(!![]){try{const _0x20d65a=-parseInt(_0x245291(0x1b7))/0x1+parseInt(_0x245291(0x1bd))/0x2*(parseInt(_0x245291(0x1bb))/0x3)+-parseInt(_0x245291(0x1c0))/0x4+parseInt(_0x245291(0x1bc))/0x5*(-parseInt(_0x245291(0x1c3))/0x6)+-parseInt(_0x245291(0x1b9))/0x7+parseInt(_0x245291(0x1bf))/0x8*(parseInt(_0x245291(0x1c2))/0x9)+parseInt(_0x245291(0x1c4))/0xa;if(_0x20d65a===_0x22276b)break;else _0x5610b2['push'](_0x5610b2['shift']());}catch(_0x5c784b){_0x5610b2['push'](_0x5610b2['shift']());}}}(a0_0x3430,0x51a60));function a0_0x3430(){const _0x13abf0=['8811670tCtGvo','41824LjelOD','Editing\x20Menu','2766428JDFxgk','object','69lgcmjG','10UXKHcW','50500HHLCDj','default','792856BRhqKr','2260464VwMVes','map','27rNpsqY','1267986CHYIiX'];a0_0x3430=function(){return _0x13abf0;};return a0_0x3430();}import*as a0_0x2908af from'../../features/editing/tofigure.js';const sourcePlugin=a0_0x2908af[a0_0x3643e4(0x1be)]??a0_0x2908af,legacyCategory=a0_0x3643e4(0x1b8),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x3643e4(0x1c1)](_0x31235f=>_0x31235f&&typeof _0x31235f===a0_0x3643e4(0x1ba)?{..._0x31235f,'__legacyCategory':legacyCategory}:_0x31235f):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/editing/tofigure.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Editing Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

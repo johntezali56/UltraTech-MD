@@ -1,1 +1,221 @@
-const a0_0x467ede=a0_0x1afe;(function(_0xb850cf,_0xaa38ed){const _0x5ae607=a0_0x1afe,_0x44158e=_0xb850cf();while(!![]){try{const _0x2ff725=-parseInt(_0x5ae607(0xf6))/0x1*(-parseInt(_0x5ae607(0xe5))/0x2)+-parseInt(_0x5ae607(0xd8))/0x3+parseInt(_0x5ae607(0xd1))/0x4+parseInt(_0x5ae607(0xfe))/0x5+-parseInt(_0x5ae607(0xfa))/0x6*(-parseInt(_0x5ae607(0xb8))/0x7)+-parseInt(_0x5ae607(0xba))/0x8*(-parseInt(_0x5ae607(0xe0))/0x9)+-parseInt(_0x5ae607(0xf5))/0xa*(parseInt(_0x5ae607(0xbd))/0xb);if(_0x2ff725===_0xaa38ed)break;else _0x44158e['push'](_0x44158e['shift']());}catch(_0x47f4ca){_0x44158e['push'](_0x44158e['shift']());}}}(a0_0x4396,0x90cd7));import a0_0x17c144 from'fs';import a0_0x31b0ad from'path';import a0_0x155811 from'os';import{execFile,execSync}from'child_process';import{promisify}from'util';import{createRequire}from'module';import a0_0xb19268 from'sharp';import{downloadContentFromMessage}from'@whiskeysockets/baileys';function a0_0x4396(){const _0x5ee961=['tomp4_','sticker2video','padStart','_in','png','audioMessage','writeFile','sticker_','reactKey','3928544IZkDsx','mimetype','test','-framerate','readFile','+faststart','height','1470153yuEjra','-shortest','delay','quoted','function','-movflags','from','concat','261MRzXyu','yuv420p','_v.mp4','tmpdir','promises','14NnaFMC','videoMessage','mtype','-stream_loop','╭─❏\x20「\x20FAILED」\x0a│\x20Failed\x20to\x20download.\x20Please\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','width','now','stickertomp4','ffmpeg','pages','╭─❏\x20「\x20TO\x20VIDEO」\x0a│\x20Here\x20is\x20your\x20video.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','╭─❏\x20「\x20TO\x20VIDEO」\x0a│\x20Converting\x20your\x20','@ffmpeg-installer/ffmpeg','aac','-pix_fmt','The\x20conversion\x20failed.\x20Please\x20try\x20again.','85350FqlfcT','63031InmWSC','-c:a','string','-loop','42GqhlUm','_out.mp4','min','scale=trunc(iw/2)*2:trunc(ih/2)*2','4698160FPDoMt','frame%04d.png','-vf','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','The\x20process\x20timed\x20out.\x20Please\x20try\x20a\x20simpler\x20sticker.','chat','round','stickerMessage','libx264','message','length','max','video/mp4','-c:v','slice','utf8','.mp4','sendMessage','417557bdDnKG','mkdir','315800IZxiWo','download','random','3663GNTAao','which\x20ffmpeg','video','/usr/local/bin/ffmpeg','catch','join','tovideo','╭─❏\x20「\x20TO\x20VIDEO」\x0a│\x20That\x20is\x20a\x20file,\x20not\x20a\x20sticker\x20or\x20video.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','/usr/bin/ffmpeg','unlink','toString'];a0_0x4396=function(){return _0x5ee961;};return a0_0x4396();}import{sendInteractive}from'../../libraries/sendInteractive.js';const require=createRequire(import.meta.url),execFileAsync=promisify(execFile);let cachedFfmpeg=null;function ffmpegBin(){const _0x5db17a=a0_0x1afe;if(cachedFfmpeg)return cachedFfmpeg;const _0xd2a1bd=[()=>{const _0x36ebbf=a0_0x1afe;try{const _0x400a9e=require(_0x36ebbf(0xf1))['path'];return _0x400a9e&&a0_0x17c144['existsSync'](_0x400a9e)?_0x400a9e:null;}catch{return null;}},()=>{const _0x33d169=a0_0x1afe;try{return execSync(_0x33d169(0xbe),{'encoding':_0x33d169(0xb5)})['trim']()||null;}catch{return null;}},()=>_0x5db17a(0xc5),()=>_0x5db17a(0xc0)];for(const _0xecacf4 of _0xd2a1bd){const _0x51dd13=_0xecacf4();if(_0x51dd13&&a0_0x17c144['existsSync'](_0x51dd13))return cachedFfmpeg=_0x51dd13,_0x51dd13;}return cachedFfmpeg=_0x5db17a(0xed),cachedFfmpeg;}async function downloadMedia(_0x44c43f,_0x5ac0a5,_0x578113){const _0x2582fb=a0_0x1afe;try{const _0x5ef8cd=await downloadContentFromMessage(_0x44c43f,_0x5ac0a5);let _0x567a1d=Buffer[_0x2582fb(0xde)]([]);for await(const _0xb90114 of _0x5ef8cd)_0x567a1d=Buffer[_0x2582fb(0xdf)]([_0x567a1d,_0xb90114]);if(_0x567a1d[_0x2582fb(0x108)])return _0x567a1d;}catch{}if(typeof _0x578113===_0x2582fb(0xdc))try{const _0x5ab7cf=await _0x578113();if(_0x5ab7cf&&_0x5ab7cf[_0x2582fb(0x108)])return _0x5ab7cf;}catch{}return null;}async function webpToMp4(_0x314b8b){const _0x27d905=a0_0x1afe,_0x40bdc5=Date[_0x27d905(0xeb)]()+'_'+Math[_0x27d905(0xbc)]()['toString'](0x24)[_0x27d905(0xb4)](0x2),_0x5d6400=a0_0x31b0ad[_0x27d905(0xc2)](a0_0x155811['tmpdir'](),_0x27d905(0xc8)+_0x40bdc5);await a0_0x17c144[_0x27d905(0xe4)][_0x27d905(0xb9)](_0x5d6400,{'recursive':!![]});try{let _0x2dc207=![],_0x37f346=0x1,_0x3b8fd3=0x0,_0x35cbbb=0x0,_0x672ef7=null;try{const _0x16bf70=await a0_0xb19268(_0x314b8b,{'animated':!![]})['metadata']();_0x37f346=_0x16bf70[_0x27d905(0xee)]||0x1,_0x3b8fd3=_0x16bf70['pageHeight']||Math['round']((_0x16bf70[_0x27d905(0xd7)]||0x0)/_0x37f346),_0x35cbbb=_0x16bf70[_0x27d905(0xea)]||0x0,_0x672ef7=_0x16bf70[_0x27d905(0xda)]||null,_0x2dc207=_0x37f346>0x1&&_0x3b8fd3>0x0&&_0x35cbbb>0x0;}catch{}const _0x8592c3=a0_0x31b0ad[_0x27d905(0xc2)](_0x5d6400,'out.mp4');if(!_0x2dc207){const _0x4ca23c=a0_0x31b0ad[_0x27d905(0xc2)](_0x5d6400,'in.webp');return await a0_0x17c144['promises']['writeFile'](_0x4ca23c,_0x314b8b),await execFileAsync(ffmpegBin(),['-y',_0x27d905(0xf9),'1',_0x27d905(0xd4),'30','-t','3','-i',_0x4ca23c,_0x27d905(0x100),'scale=trunc(iw/2)*2:trunc(ih/2)*2,fps=30',_0x27d905(0xb3),'libx264',_0x27d905(0xf3),_0x27d905(0xe1),'-movflags','+faststart',_0x8592c3],{'maxBuffer':0x14*0x400*0x400,'timeout':0xea60}),await a0_0x17c144['promises'][_0x27d905(0xd5)](_0x8592c3);}for(let _0x3c20a8=0x0;_0x3c20a8<_0x37f346;_0x3c20a8++){const _0x4c2b5a=await a0_0xb19268(_0x314b8b,{'page':_0x3c20a8})[_0x27d905(0xcc)]()['toBuffer']();await a0_0x17c144[_0x27d905(0xe4)]['writeFile'](a0_0x31b0ad[_0x27d905(0xc2)](_0x5d6400,'frame'+String(_0x3c20a8)[_0x27d905(0xca)](0x4,'0')+'.png'),_0x4c2b5a);}const _0x291982=_0x672ef7&&_0x672ef7['length']?_0x672ef7['reduce']((_0x1ad15e,_0x525bb1)=>_0x1ad15e+_0x525bb1,0x0)/_0x672ef7[_0x27d905(0x108)]:0x64,_0x338c52=Math[_0x27d905(0x109)](0x1,Math[_0x27d905(0xfc)](0x1e,Math[_0x27d905(0x104)](0x3e8/Math[_0x27d905(0x109)](_0x291982,0x14))));return await execFileAsync(ffmpegBin(),['-y',_0x27d905(0xd4),String(_0x338c52),'-i',a0_0x31b0ad[_0x27d905(0xc2)](_0x5d6400,_0x27d905(0xff)),_0x27d905(0x100),'scale=trunc(iw/2)*2:trunc(ih/2)*2',_0x27d905(0xb3),_0x27d905(0x106),'-pix_fmt',_0x27d905(0xe1),_0x27d905(0xdd),'+faststart',_0x8592c3],{'maxBuffer':0x14*0x400*0x400,'timeout':0xea60}),await a0_0x17c144[_0x27d905(0xe4)]['readFile'](_0x8592c3);}finally{await a0_0x17c144[_0x27d905(0xe4)]['rm'](_0x5d6400,{'recursive':!![],'force':!![]})['catch'](()=>{});}}async function muxAudio(_0x469ee3,_0x3931e8){const _0x40d550=a0_0x1afe,_0x5b70e9=Date['now']()+'_'+Math['random']()[_0x40d550(0xc7)](0x24)['slice'](0x2),_0x4280a4=a0_0x31b0ad['join'](a0_0x155811['tmpdir'](),_0x40d550(0xc8)+_0x5b70e9+_0x40d550(0xe2)),_0x3812aa=a0_0x31b0ad['join'](a0_0x155811[_0x40d550(0xe3)](),'tomp4_'+_0x5b70e9+'_a.ogg'),_0x4a3843=a0_0x31b0ad['join'](a0_0x155811['tmpdir'](),_0x40d550(0xc8)+_0x5b70e9+'_mux.mp4');try{return await a0_0x17c144[_0x40d550(0xe4)][_0x40d550(0xce)](_0x4280a4,_0x469ee3),await a0_0x17c144[_0x40d550(0xe4)][_0x40d550(0xce)](_0x3812aa,_0x3931e8),await execFileAsync(ffmpegBin(),['-y',_0x40d550(0xe8),'-1','-i',_0x4280a4,'-i',_0x3812aa,_0x40d550(0xb3),_0x40d550(0x106),_0x40d550(0xf3),'yuv420p',_0x40d550(0xf7),_0x40d550(0xf2),_0x40d550(0xd9),'-movflags',_0x40d550(0xd6),_0x4a3843],{'maxBuffer':0x14*0x400*0x400,'timeout':0xea60}),await a0_0x17c144[_0x40d550(0xe4)][_0x40d550(0xd5)](_0x4a3843);}finally{await a0_0x17c144[_0x40d550(0xe4)][_0x40d550(0xc6)](_0x4280a4)['catch'](()=>{}),await a0_0x17c144[_0x40d550(0xe4)][_0x40d550(0xc6)](_0x3812aa)[_0x40d550(0xc1)](()=>{}),await a0_0x17c144[_0x40d550(0xe4)][_0x40d550(0xc6)](_0x4a3843)[_0x40d550(0xc1)](()=>{});}}function a0_0x1afe(_0x2e9e63,_0x2b2bae){_0x2e9e63=_0x2e9e63-0xb3;const _0x4396c0=a0_0x4396();let _0x1afe82=_0x4396c0[_0x2e9e63];return _0x1afe82;}async function videoToMp4(_0x273082){const _0x290fb9=a0_0x1afe,_0x45b181=Date[_0x290fb9(0xeb)]()+'_'+Math['random']()[_0x290fb9(0xc7)](0x24)['slice'](0x2),_0x5eb3ea=a0_0x31b0ad[_0x290fb9(0xc2)](a0_0x155811[_0x290fb9(0xe3)](),'tomp4_'+_0x45b181+_0x290fb9(0xcb)),_0x29b5b4=a0_0x31b0ad[_0x290fb9(0xc2)](a0_0x155811['tmpdir'](),_0x290fb9(0xc8)+_0x45b181+_0x290fb9(0xfb));try{return await a0_0x17c144['promises']['writeFile'](_0x5eb3ea,_0x273082),await execFileAsync(ffmpegBin(),['-y','-i',_0x5eb3ea,'-vf',_0x290fb9(0xfd),'-c:v',_0x290fb9(0x106),_0x290fb9(0xf3),'yuv420p','-c:a',_0x290fb9(0xf2),_0x290fb9(0xdd),'+faststart',_0x29b5b4],{'maxBuffer':0x14*0x400*0x400,'timeout':0x1d4c0}),await a0_0x17c144[_0x290fb9(0xe4)]['readFile'](_0x29b5b4);}finally{await a0_0x17c144['promises']['unlink'](_0x5eb3ea)[_0x290fb9(0xc1)](()=>{}),await a0_0x17c144['promises'][_0x290fb9(0xc6)](_0x29b5b4)[_0x290fb9(0xc1)](()=>{});}}export default{'name':'tomp4','aliases':[a0_0x467ede(0xc3),a0_0x467ede(0xec),a0_0x467ede(0xc9)],'description':'Converts\x20stickers\x20(including\x20audio\x20stickers)\x20and\x20videos\x20to\x20MP4','run':async _0x5c0b7d=>{const _0x4d1c54=a0_0x467ede,{client:_0x41167e,m:_0x7ddaf6}=_0x5c0b7d;try{await _0x41167e[_0x4d1c54(0xb7)](_0x7ddaf6[_0x4d1c54(0x103)],{'react':{'text':'⌛','key':_0x7ddaf6[_0x4d1c54(0xd0)]}});if(!_0x7ddaf6['quoted'])return await _0x41167e[_0x4d1c54(0xb7)](_0x7ddaf6[_0x4d1c54(0x103)],{'react':{'text':'❌','key':_0x7ddaf6[_0x4d1c54(0xd0)]}})['catch'](()=>{}),sendInteractive(_0x41167e,_0x7ddaf6,'╭─❏\x20「\x20TO\x20VIDEO」\x0a│\x20The\x20command\x20requires\x20a\x20STICKER\x20or\x20VIDEO.\x0a│\x20Please\x20reply\x20to\x20a\x20sticker\x20or\x20video.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const _0x12c6cf=_0x7ddaf6[_0x4d1c54(0xdb)];let _0x489480=null,_0x3ef35a=null,_0x571d05=null;if(_0x12c6cf[_0x4d1c54(0xe7)]==='audioStickerMessage'&&_0x12c6cf[_0x4d1c54(0x107)]?.[_0x4d1c54(0x105)])_0x489480=_0x12c6cf[_0x4d1c54(0x107)][_0x4d1c54(0x105)],_0x3ef35a=_0x489480[_0x4d1c54(0xcd)]||null;else{if(_0x12c6cf['mtype']===_0x4d1c54(0x105)||/webp/[_0x4d1c54(0xd3)](_0x12c6cf[_0x4d1c54(0xd2)]||''))_0x489480=_0x12c6cf;else _0x12c6cf[_0x4d1c54(0xe7)]===_0x4d1c54(0xe6)&&(_0x571d05=_0x12c6cf);}if(!_0x489480&&!_0x571d05)return sendInteractive(_0x41167e,_0x7ddaf6,_0x4d1c54(0xc4));const _0x4f802e=await sendInteractive(_0x41167e,_0x7ddaf6,_0x4d1c54(0xf0)+(_0x571d05?_0x4d1c54(0xbf):'sticker')+'\x20into\x20an\x20MP4...\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'),_0x4fc82f=typeof _0x12c6cf[_0x4d1c54(0xbb)]==='function'?()=>_0x12c6cf[_0x4d1c54(0xbb)]():null;let _0xd9eac3=null;if(_0x571d05){const _0x118cb0=await downloadMedia(_0x571d05,_0x4d1c54(0xbf),_0x4fc82f);if(_0x118cb0)_0xd9eac3=await videoToMp4(_0x118cb0);}else{const _0x395750=await downloadMedia(_0x489480,'sticker',_0x4fc82f);if(_0x395750){_0xd9eac3=await webpToMp4(_0x395750);if(_0x3ef35a){const _0x53f177=await downloadMedia(_0x3ef35a,'audio',null)[_0x4d1c54(0xc1)](()=>null);if(_0x53f177)_0xd9eac3=await muxAudio(_0xd9eac3,_0x53f177)[_0x4d1c54(0xc1)](()=>_0xd9eac3);}}}const _0x45d7b3=_0x4f802e?.['key']||(typeof _0x4f802e===_0x4d1c54(0xf8)?{'remoteJid':_0x7ddaf6[_0x4d1c54(0x103)],'fromMe':!![],'id':_0x4f802e}:null);if(!_0xd9eac3){if(_0x45d7b3)await _0x41167e['sendMessage'](_0x7ddaf6[_0x4d1c54(0x103)],{'delete':_0x45d7b3})[_0x4d1c54(0xc1)](()=>{});return await _0x41167e[_0x4d1c54(0xb7)](_0x7ddaf6[_0x4d1c54(0x103)],{'react':{'text':'❌','key':_0x7ddaf6[_0x4d1c54(0xd0)]}})['catch'](()=>{}),sendInteractive(_0x41167e,_0x7ddaf6,_0x4d1c54(0xe9));}if(_0x45d7b3)await _0x41167e[_0x4d1c54(0xb7)](_0x7ddaf6['chat'],{'delete':_0x45d7b3})['catch'](()=>{});await _0x41167e['sendMessage'](_0x7ddaf6[_0x4d1c54(0x103)],{'react':{'text':'✅','key':_0x7ddaf6['reactKey']}}),await _0x41167e['sendMessage'](_0x7ddaf6[_0x4d1c54(0x103)],{'video':_0xd9eac3,'caption':_0x4d1c54(0xef)}),await _0x41167e['sendMessage'](_0x7ddaf6['chat'],{'document':_0xd9eac3,'mimetype':_0x4d1c54(0x10a),'fileName':_0x4d1c54(0xcf)+Date[_0x4d1c54(0xeb)]()+_0x4d1c54(0xb6),'caption':'╭─❏\x20「\x20MP4\x20FILE」\x0a│\x20Document\x20version.\x20Marginally\x0a│\x20more\x20useful.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x22408b){console['error']('ToMP4\x20error:',_0x22408b['message']),await _0x41167e[_0x4d1c54(0xb7)](_0x7ddaf6['chat'],{'react':{'text':'❌','key':_0x7ddaf6[_0x4d1c54(0xd0)]}})[_0x4d1c54(0xc1)](()=>{});let _0x4bfa95=_0x4d1c54(0xf4);if(/timed out|timeout/i['test'](_0x22408b['message']))_0x4bfa95=_0x4d1c54(0x102);if(/ffmpeg/i[_0x4d1c54(0xd3)](_0x22408b[_0x4d1c54(0x107)]))_0x4bfa95='The\x20converter\x20refused\x20to\x20process\x20this.\x20Try\x20a\x20simpler\x20sticker.';await sendInteractive(_0x41167e,_0x7ddaf6,'╭─❏\x20「\x20FAILED」\x0a│\x20'+_0x4bfa95+_0x4d1c54(0x101));}}};
+import fs from 'fs';
+import path from 'path';
+import os from 'os';
+import { execFile, execSync } from 'child_process';
+import { promisify } from 'util';
+import { createRequire } from 'module';
+import sharp from 'sharp';
+import { downloadContentFromMessage } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const require = createRequire(import.meta.url);
+const execFileAsync = promisify(execFile);
+
+let cachedFfmpeg = null;
+function ffmpegBin() {
+    if (cachedFfmpeg) return cachedFfmpeg;
+    const candidates = [
+        () => { try { const b = require('@ffmpeg-installer/ffmpeg').path; return b && fs.existsSync(b) ? b : null; } catch { return null; } },
+        () => { try { return execSync('which ffmpeg', { encoding: 'utf8' }).trim() || null; } catch { return null; } },
+        () => '/usr/bin/ffmpeg',
+        () => '/usr/local/bin/ffmpeg'
+    ];
+    for (const c of candidates) {
+        const p = c();
+        if (p && fs.existsSync(p)) { cachedFfmpeg = p; return p; }
+    }
+    cachedFfmpeg = 'ffmpeg';
+    return cachedFfmpeg;
+}
+
+async function downloadMedia(mediaMsg, type, fallback) {
+    try {
+        const stream = await downloadContentFromMessage(mediaMsg, type);
+        let buffer = Buffer.from([]);
+        for await (const chunk of stream) buffer = Buffer.concat([buffer, chunk]);
+        if (buffer.length) return buffer;
+    } catch {}
+    if (typeof fallback === 'function') {
+        try {
+            const buffer = await fallback();
+            if (buffer && buffer.length) return buffer;
+        } catch {}
+    }
+    return null;
+}
+
+async function webpToMp4(buffer) {
+    const stamp = `${Date.now()}_${Math.random().toString(36).slice(2)}`;
+    const dir = path.join(os.tmpdir(), `tomp4_${stamp}`);
+    await fs.promises.mkdir(dir, { recursive: true });
+    try {
+        let animated = false, pages = 1, pageHeight = 0, width = 0, delay = null;
+        try {
+            const meta = await sharp(buffer, { animated: true }).metadata();
+            pages = meta.pages || 1;
+            pageHeight = meta.pageHeight || Math.round((meta.height || 0) / pages);
+            width = meta.width || 0;
+            delay = meta.delay || null;
+            animated = pages > 1 && pageHeight > 0 && width > 0;
+        } catch {}
+        const output = path.join(dir, 'out.mp4');
+        if (!animated) {
+            const input = path.join(dir, 'in.webp');
+            await fs.promises.writeFile(input, buffer);
+            await execFileAsync(ffmpegBin(), [
+                '-y', '-loop', '1', '-framerate', '30', '-t', '3',
+                '-i', input,
+                '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2,fps=30',
+                '-c:v', 'libx264',
+                '-pix_fmt', 'yuv420p',
+                '-movflags', '+faststart',
+                output
+            ], { maxBuffer: 20 * 1024 * 1024, timeout: 60000 });
+            return await fs.promises.readFile(output);
+        }
+        for (let i = 0; i < pages; i++) {
+            const frame = await sharp(buffer, { page: i }).png().toBuffer();
+            await fs.promises.writeFile(path.join(dir, `frame${String(i).padStart(4, '0')}.png`), frame);
+        }
+        const avgDelay = delay && delay.length ? delay.reduce((a, b) => a + b, 0) / delay.length : 100;
+        const fps = Math.max(1, Math.min(30, Math.round(1000 / Math.max(avgDelay, 20))));
+        await execFileAsync(ffmpegBin(), [
+            '-y', '-framerate', String(fps),
+            '-i', path.join(dir, 'frame%04d.png'),
+            '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2',
+            '-c:v', 'libx264',
+            '-pix_fmt', 'yuv420p',
+            '-movflags', '+faststart',
+            output
+        ], { maxBuffer: 20 * 1024 * 1024, timeout: 60000 });
+        return await fs.promises.readFile(output);
+    } finally {
+        await fs.promises.rm(dir, { recursive: true, force: true }).catch(() => {});
+    }
+}
+
+async function muxAudio(videoBuffer, audioBuffer) {
+    const stamp = `${Date.now()}_${Math.random().toString(36).slice(2)}`;
+    const vIn = path.join(os.tmpdir(), `tomp4_${stamp}_v.mp4`);
+    const aIn = path.join(os.tmpdir(), `tomp4_${stamp}_a.ogg`);
+    const output = path.join(os.tmpdir(), `tomp4_${stamp}_mux.mp4`);
+    try {
+        await fs.promises.writeFile(vIn, videoBuffer);
+        await fs.promises.writeFile(aIn, audioBuffer);
+        await execFileAsync(ffmpegBin(), [
+            '-y',
+            '-stream_loop', '-1',
+            '-i', vIn,
+            '-i', aIn,
+            '-c:v', 'libx264',
+            '-pix_fmt', 'yuv420p',
+            '-c:a', 'aac',
+            '-shortest',
+            '-movflags', '+faststart',
+            output
+        ], { maxBuffer: 20 * 1024 * 1024, timeout: 60000 });
+        return await fs.promises.readFile(output);
+    } finally {
+        await fs.promises.unlink(vIn).catch(() => {});
+        await fs.promises.unlink(aIn).catch(() => {});
+        await fs.promises.unlink(output).catch(() => {});
+    }
+}
+
+async function videoToMp4(buffer) {
+    const stamp = `${Date.now()}_${Math.random().toString(36).slice(2)}`;
+    const input = path.join(os.tmpdir(), `tomp4_${stamp}_in`);
+    const output = path.join(os.tmpdir(), `tomp4_${stamp}_out.mp4`);
+    try {
+        await fs.promises.writeFile(input, buffer);
+        await execFileAsync(ffmpegBin(), [
+            '-y',
+            '-i', input,
+            '-vf', 'scale=trunc(iw/2)*2:trunc(ih/2)*2',
+            '-c:v', 'libx264',
+            '-pix_fmt', 'yuv420p',
+            '-c:a', 'aac',
+            '-movflags', '+faststart',
+            output
+        ], { maxBuffer: 20 * 1024 * 1024, timeout: 120000 });
+        return await fs.promises.readFile(output);
+    } finally {
+        await fs.promises.unlink(input).catch(() => {});
+        await fs.promises.unlink(output).catch(() => {});
+    }
+}
+
+export default {
+    name: 'tomp4',
+    aliases: ['tovideo', 'stickertomp4', 'sticker2video'],
+    description: 'Converts stickers (including audio stickers) and videos to MP4',
+    run: async (context) => {
+        const { client, m } = context;
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            if (!m.quoted) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 TO VIDEO」
+│ The command requires a STICKER or VIDEO.\n│ Please reply to a sticker or video.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            const quoted = m.quoted;
+            let stickerMsg = null, soundAudioMsg = null, videoMsg = null;
+            if (quoted.mtype === 'audioStickerMessage' && quoted.message?.stickerMessage) {
+                stickerMsg = quoted.message.stickerMessage;
+                soundAudioMsg = stickerMsg.audioMessage || null;
+            } else if (quoted.mtype === 'stickerMessage' || /webp/.test(quoted.mimetype || '')) {
+                stickerMsg = quoted;
+            } else if (quoted.mtype === 'videoMessage') {
+                videoMsg = quoted;
+            }
+
+            if (!stickerMsg && !videoMsg) return sendInteractive(client, m, `╭─❏ 「 TO VIDEO」
+│ That is a file, not a sticker or video.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+            const statusMsg = await sendInteractive(client, m, `╭─❏ 「 TO VIDEO」
+│ Converting your ${videoMsg ? 'video' : 'sticker'} into an MP4...\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+
+            const quotedDl = typeof quoted.download === 'function' ? () => quoted.download() : null;
+            let videoBuffer = null;
+
+            if (videoMsg) {
+                const rawVideo = await downloadMedia(videoMsg, 'video', quotedDl);
+                if (rawVideo) videoBuffer = await videoToMp4(rawVideo);
+            } else {
+                const stickerBuffer = await downloadMedia(stickerMsg, 'sticker', quotedDl);
+                if (stickerBuffer) {
+                    videoBuffer = await webpToMp4(stickerBuffer);
+                    if (soundAudioMsg) {
+                        const audioBuffer = await downloadMedia(soundAudioMsg, 'audio', null).catch(() => null);
+                        if (audioBuffer) videoBuffer = await muxAudio(videoBuffer, audioBuffer).catch(() => videoBuffer);
+                    }
+                }
+            }
+
+            const statusKey = statusMsg?.key || (typeof statusMsg === 'string' ? { remoteJid: m.chat, fromMe: true, id: statusMsg } : null);
+
+            if (!videoBuffer) {
+                if (statusKey) await client.sendMessage(m.chat, { delete: statusKey }).catch(() => {});
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ Failed to download. Please try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+            }
+
+            if (statusKey) await client.sendMessage(m.chat, { delete: statusKey }).catch(() => {});
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            await client.sendMessage(m.chat, { video: videoBuffer, caption: `╭─❏ 「 TO VIDEO」
+│ Here is your video.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` });
+            await client.sendMessage(m.chat, { document: videoBuffer, mimetype: 'video/mp4', fileName: `sticker_${Date.now()}.mp4`, caption: `╭─❏ 「 MP4 FILE」
+│ Document version. Marginally\n│ more useful.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` });
+        } catch (err) {
+            console.error('ToMP4 error:', err.message);
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            let userMessage = 'The conversion failed. Please try again.';
+            if (/timed out|timeout/i.test(err.message)) userMessage = 'The process timed out. Please try a simpler sticker.';
+            if (/ffmpeg/i.test(err.message)) userMessage = 'The converter refused to process this. Try a simpler sticker.';
+            await sendInteractive(client, m, `╭─❏ 「 FAILED」
+│ ${userMessage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

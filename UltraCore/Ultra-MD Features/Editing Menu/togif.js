@@ -1,1 +1,52 @@
-(function(_0x423e9a,_0x38eade){const _0x250ca8=a0_0x5155,_0x32c743=_0x423e9a();while(!![]){try{const _0x56ecef=parseInt(_0x250ca8(0x1d3))/0x1+-parseInt(_0x250ca8(0x1c8))/0x2*(-parseInt(_0x250ca8(0x1dd))/0x3)+-parseInt(_0x250ca8(0x1c5))/0x4+-parseInt(_0x250ca8(0x1cd))/0x5*(parseInt(_0x250ca8(0x1cf))/0x6)+parseInt(_0x250ca8(0x1cc))/0x7+-parseInt(_0x250ca8(0x1c7))/0x8*(-parseInt(_0x250ca8(0x1da))/0x9)+-parseInt(_0x250ca8(0x1d0))/0xa*(parseInt(_0x250ca8(0x1d8))/0xb);if(_0x56ecef===_0x38eade)break;else _0x32c743['push'](_0x32c743['shift']());}catch(_0x1958df){_0x32c743['push'](_0x32c743['shift']());}}}(a0_0x5a0a,0xbc0b0));import a0_0x24e5c3 from'node-fetch';function a0_0x5155(_0x55d430,_0x29b98f){_0x55d430=_0x55d430-0x1c3;const _0x5a0add=a0_0x5a0a();let _0x515514=_0x5a0add[_0x55d430];return _0x515514;}import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x5a0a(){const _0x423580=['48485tWcGtR','from','642RBJCbp','470TJxCeS','╭─❏\x20「\x20EMOJI\x20ART」\x0a│\x20','reactKey','617078xGPEOq','╭─❏\x20「\x20EMOJI\x20ART」\x0a│\x20That\x27s\x20not\x20an\x20emoji.\x20Give\x20me\x20a\x20real\x20one.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','error','chat','Mozilla/5.0','329417WNLUhX','join','9XLVKwg','arrayBuffer','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','816681ceTigp','catch','codePointAt','map','.png','743860SgJqUW','╭─❏\x20「\x20EMOJI\x20ART」\x0a│\x20Give\x20me\x20an\x20emoji!\x0a│\x20Example:\x20.togif\x20😂\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','2001040hKfvCe','10mHYVzI','message','sendMessage','match','8210538RFfDzg'];a0_0x5a0a=function(){return _0x423580;};return a0_0x5a0a();}function emojiToTwemojiUrl(_0x2f6583){const _0x4599f6=a0_0x5155,_0x11b97d=[..._0x2f6583][_0x4599f6(0x1c3)](_0x3fbef4=>_0x3fbef4[_0x4599f6(0x1df)](0x0)['toString'](0x10)['toLowerCase']())['filter'](_0x2dbcc1=>_0x2dbcc1!=='fe0f');return'https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/72x72/'+_0x11b97d[_0x4599f6(0x1d9)]('-')+_0x4599f6(0x1c4);}export default async _0x21228f=>{const _0x3e4cf9=a0_0x5155,{client:_0x2262c1,m:_0x433b53,text:_0x465b1c}=_0x21228f;await _0x2262c1['sendMessage'](_0x433b53[_0x3e4cf9(0x1d6)],{'react':{'text':'⌛','key':_0x433b53[_0x3e4cf9(0x1d2)]}});try{if(!_0x465b1c)return await _0x2262c1['sendMessage'](_0x433b53['chat'],{'react':{'text':'❌','key':_0x433b53[_0x3e4cf9(0x1d2)]}})[_0x3e4cf9(0x1de)](()=>{}),sendInteractive(_0x2262c1,_0x433b53,_0x3e4cf9(0x1c6));const _0x3a87b8=_0x465b1c[_0x3e4cf9(0x1cb)](/\p{Emoji}/u);if(!_0x3a87b8)return await _0x2262c1['sendMessage'](_0x433b53[_0x3e4cf9(0x1d6)],{'react':{'text':'❌','key':_0x433b53[_0x3e4cf9(0x1d2)]}})[_0x3e4cf9(0x1de)](()=>{}),sendInteractive(_0x2262c1,_0x433b53,_0x3e4cf9(0x1d4));await _0x2262c1[_0x3e4cf9(0x1ca)](_0x433b53[_0x3e4cf9(0x1d6)],{'react':{'text':'⌛','key':_0x433b53[_0x3e4cf9(0x1d2)]}});const _0x2ab1cb=_0x3a87b8[0x0],_0x38b088=emojiToTwemojiUrl(_0x2ab1cb),_0x3ca041=await a0_0x24e5c3(_0x38b088,{'headers':{'User-Agent':_0x3e4cf9(0x1d7)}});if(!_0x3ca041['ok'])throw new Error('Emoji\x20not\x20found\x20in\x20Twemoji\x20set');const _0x285937=Buffer[_0x3e4cf9(0x1ce)](await _0x3ca041[_0x3e4cf9(0x1db)]());await _0x2262c1['sendMessage'](_0x433b53['chat'],{'react':{'text':'✅','key':_0x433b53[_0x3e4cf9(0x1d2)]}}),await _0x2262c1['sendMessage'](_0x433b53[_0x3e4cf9(0x1d6)],{'image':_0x285937,'caption':_0x3e4cf9(0x1d1)+_0x2ab1cb+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃'});}catch(_0x3dabde){console[_0x3e4cf9(0x1d5)]('togif\x20command\x20error:',_0x3dabde),await _0x2262c1[_0x3e4cf9(0x1ca)](_0x433b53[_0x3e4cf9(0x1d6)],{'react':{'text':'❌','key':_0x433b53[_0x3e4cf9(0x1d2)]}}),await sendInteractive(_0x2262c1,_0x433b53,'╭─❏\x20「\x20ERROR」\x0a│\x20Failed\x20to\x20fetch\x20emoji\x20art:\x0a│\x20'+_0x3dabde[_0x3e4cf9(0x1c9)]+_0x3e4cf9(0x1dc));}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+function emojiToTwemojiUrl(emoji) {
+    const codepoints = [...emoji]
+        .map(c => c.codePointAt(0).toString(16).toLowerCase())
+        .filter(cp => cp !== 'fe0f');
+    return `https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/72x72/${codepoints.join('-')}.png`;
+}
+
+export default async (context) => {
+    const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+        if (!text) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 EMOJI ART」
+│ Give me an emoji!\n│ Example: .togif 😂\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const emojiMatch = text.match(/\p{Emoji}/u);
+        if (!emojiMatch) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 EMOJI ART」
+│ That's not an emoji. Give me a real one.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const emoji = emojiMatch[0];
+        const imgUrl = emojiToTwemojiUrl(emoji);
+
+        const res = await fetch(imgUrl, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+        if (!res.ok) throw new Error(`Emoji not found in Twemoji set`);
+
+        const buffer = Buffer.from(await res.arrayBuffer());
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        await client.sendMessage(m.chat, {
+            image: buffer,
+            caption: `╭─❏ 「 EMOJI ART」
+│ ${emoji}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+        });
+
+    } catch (error) {
+        console.error("togif command error:", error);
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+        await sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Failed to fetch emoji art:\n│ ${error.message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    }
+};

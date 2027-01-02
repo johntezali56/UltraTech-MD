@@ -1,1 +1,376 @@
-const a0_0x2961df=a0_0x5fa6;(function(_0x4dd980,_0x4d3774){const _0x1d3fa3=a0_0x5fa6,_0x3c4bf7=_0x4dd980();while(!![]){try{const _0x293fc4=-parseInt(_0x1d3fa3(0x1cb))/0x1*(parseInt(_0x1d3fa3(0x1f2))/0x2)+-parseInt(_0x1d3fa3(0x204))/0x3+parseInt(_0x1d3fa3(0x243))/0x4+parseInt(_0x1d3fa3(0x22e))/0x5+-parseInt(_0x1d3fa3(0x212))/0x6*(parseInt(_0x1d3fa3(0x234))/0x7)+-parseInt(_0x1d3fa3(0x1e1))/0x8*(parseInt(_0x1d3fa3(0x222))/0x9)+parseInt(_0x1d3fa3(0x218))/0xa*(parseInt(_0x1d3fa3(0x228))/0xb);if(_0x293fc4===_0x4d3774)break;else _0x3c4bf7['push'](_0x3c4bf7['shift']());}catch(_0x242f29){_0x3c4bf7['push'](_0x3c4bf7['shift']());}}}(a0_0x1b75,0xf20a2));import{runtimeEnv}from'../../configuration/settings.js';import{publicUpdateGuard}from'../../libraries/developerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{checkForUpdate}from'../../libraries/updateChecker.js';import{herokuAppName,getHerokuApiKey}from'../../configuration/settings.js';import{exec}from'child_process';import{promisify}from'util';import a0_0x19d1f9 from'crypto';import a0_0x27ac59 from'axios';import a0_0x22a601 from'fs';import a0_0x304171 from'path';import a0_0xeaf343 from'os';const execAsync=promisify(exec),fmt=_0xbd30c9=>a0_0x2961df(0x24e)+_0xbd30c9+a0_0x2961df(0x230),repoSetting=String(runtimeEnv['GITHUB_REPO']||a0_0x2961df(0x1f0))['replace'](/^https?:\/\/github\.com\//,'')[a0_0x2961df(0x233)](/\.git$/,''),REPO=[a0_0x2961df(0x1e9)][a0_0x2961df(0x1bd)](repoSetting[a0_0x2961df(0x20a)]())?a0_0x2961df(0x1f0):repoSetting,SKIP=new Set(['.git','node_modules',a0_0x2961df(0x246),a0_0x2961df(0x224),a0_0x2961df(0x1e3),a0_0x2961df(0x223),'auth','Session','session',a0_0x2961df(0x217),a0_0x2961df(0x1c0),a0_0x2961df(0x1d7)]),COMMIT_TRACK_FILE='.ultratech_commit',doRestart=()=>{setTimeout(()=>{process['exit'](0x0);},0x5dc);};function readVersion(_0x3d82b7){const _0x5b3c7c=a0_0x2961df;try{return JSON['parse'](a0_0x22a601[_0x5b3c7c(0x1fe)](_0x3d82b7,_0x5b3c7c(0x1d9)))[_0x5b3c7c(0x240)]||null;}catch{return null;}}function baileysInfo(_0x3f3d9a){const _0x4e8529=a0_0x2961df;try{const _0x3a409e=JSON['parse'](a0_0x22a601['readFileSync'](a0_0x304171[_0x4e8529(0x1e0)](_0x3f3d9a,'package.json'),'utf8')),_0x3c9abf=_0x3a409e[_0x4e8529(0x211)]?.['@whiskeysockets/baileys']||'',_0x283870=String(_0x3c9abf)[_0x4e8529(0x1d4)](/github:([^#]+)(?:#(.+))?/);if(_0x283870)return{'repo':_0x283870[0x1],'branch':_0x283870[0x2]||_0x4e8529(0x1cf),'installSpec':_0x4e8529(0x23a)+_0x3c9abf};}catch{}return{'repo':'xhclintohn/Baileys','branch':_0x4e8529(0x22f),'installSpec':'@whiskeysockets/baileys@github:xhclintohn/Baileys#test'};}async function fetchLatestVersion(_0x1230b4,_0xc2b662){const _0x4ef3b7=a0_0x2961df,_0x15785a=await a0_0x27ac59[_0x4ef3b7(0x1fa)](_0x4ef3b7(0x1e2)+_0x1230b4+'/'+_0xc2b662+'/package.json',{'timeout':0x4e20,'headers':{'User-Agent':_0x4ef3b7(0x1c4)}});return _0x15785a[_0x4ef3b7(0x226)]?.['version']||null;}function cmpVer(_0x4e2aad,_0x4c843a){const _0x55ba0b=a0_0x2961df,_0xb63e50=String(_0x4e2aad)[_0x55ba0b(0x22a)]('-')[0x0]['split']('.')[_0x55ba0b(0x22d)](_0x12b56f=>parseInt(_0x12b56f,0xa)||0x0),_0x584724=String(_0x4c843a)['split']('-')[0x0][_0x55ba0b(0x22a)]('.')['map'](_0x4d50ed=>parseInt(_0x4d50ed,0xa)||0x0);for(let _0x311ce1=0x0;_0x311ce1<Math[_0x55ba0b(0x202)](_0xb63e50[_0x55ba0b(0x1cc)],_0x584724['length']);_0x311ce1++){if((_0xb63e50[_0x311ce1]||0x0)!==(_0x584724[_0x311ce1]||0x0))return(_0xb63e50[_0x311ce1]||0x0)-(_0x584724[_0x311ce1]||0x0);}return 0x0;}function a0_0x5fa6(_0x1be3d3,_0x2e5e6c){_0x1be3d3=_0x1be3d3-0x1bd;const _0x1b75d1=a0_0x1b75();let _0x5fa654=_0x1b75d1[_0x1be3d3];return _0x5fa654;}function gitBlobSha(_0x570d41){const _0x2c9734=a0_0x2961df;try{const _0x3e52e6=a0_0x22a601[_0x2c9734(0x1fe)](_0x570d41),_0x4acc40=Buffer['from']('blob\x20'+_0x3e52e6['length']+'\x00');return a0_0x19d1f9[_0x2c9734(0x247)](_0x2c9734(0x21e))['update'](Buffer[_0x2c9734(0x1e6)]([_0x4acc40,_0x3e52e6]))['digest'](_0x2c9734(0x1d3));}catch{return null;}}async function getLocalCommitSha(_0x6be521,_0x4d2f17){const _0x49c94f=a0_0x2961df;try{const _0x28f2d5=a0_0x22a601[_0x49c94f(0x1fe)](a0_0x304171[_0x49c94f(0x1e0)](_0x6be521,COMMIT_TRACK_FILE),'utf8')[_0x49c94f(0x1ee)]();if(_0x28f2d5)return _0x28f2d5;}catch{}try{const {stdout:_0x2a91f4}=await execAsync('git\x20rev-parse\x20HEAD',_0x4d2f17);if(_0x2a91f4?.[_0x49c94f(0x1ee)]())return _0x2a91f4[_0x49c94f(0x1ee)]();}catch{}return null;}function saveLocalCommitSha(_0x24e819,_0x2b47ca){const _0x130884=a0_0x2961df;if(!_0x2b47ca)return;try{a0_0x22a601[_0x130884(0x23f)](a0_0x304171[_0x130884(0x1e0)](_0x24e819,COMMIT_TRACK_FILE),_0x2b47ca[_0x130884(0x1ee)]()+'\x0a','utf8');}catch{}}function a0_0x1b75(){const _0x23d4f2=['post','https://api.github.com/repos/','\x0a│\x20Updating','\x0a│\x20UPDATE\x20SUCCESSFUL!\x0a│\x20Restarting...','UltraTech-MD:\x20','dependencies','12iNypsl','The\x20bot\x20is\x20current.\x20Baileys\x20is\x20not\x20changed\x20by\x20the\x20public\x20updater.','Everything\x20is\x20up\x20to\x20date.','pop','shortSha','.ultratech_commit','28328030ubajlY','UltraTech-MD\x20files\x20updated\x20from\x20GitHub\x20(','Baileys:\x20','path','notes','upd','sha1','commit','\x0a│\x20','sha','1120059KyNWfC','creds.json','config.env','index.js','data','npm\x20install\x20--omit=dev\x20--no-audit\x20--no-fund\x20--maxsockets=1','11axOPjy','\x0a│\x20\x0a│\x20What\x27s\x20new\x20in\x20','split','https://api.heroku.com/apps/','selfupdate','map','3123975PoTCvh','test','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','message','\x20→\x20','replace','222187gfVFyJ','mkdirSync','\x20more','.session','response','\x20⬆️','@whiskeysockets/baileys@','unknown','check','https://github.com/','force','writeFileSync','version','catch','filename','2015168UbFcRq','has','slice','.env','createHash','npm\x20install\x20--omit=dev\x20--no-audit\x20--no-fund\x20--maxsockets=1\x20','isDirectory','local','endsWith','Downloaded\x20release\x20is\x20incomplete:\x20package.json\x20or\x20index.js\x20is\x20missing.\x20Nothing\x20was\x20applied.','@whiskeysockets/baileys','╭─❏\x20「\x20UPDATE」\x0a│\x20','package.json','includes','database','files','.ultratech_update','isArray','/commits/','baileys','UltraTech-MD','node_modules','sendMessage','.\x0a│\x20Bot\x20restarts\x20after\x20build\x20completes.','push','blob','Bot\x20update\x20available\x20—\x20run\x20.update\x20to\x20apply\x20it.','46694OToWaq','length','):\x20','\x0a│\x20Could\x20not\x20reach\x20GitHub\x20to\x20check\x20updates.\x0a│\x20Nothing\x20was\x20changed.\x20Try\x20again,\x20or\x20use\x20.update\x20force.','main','...','from','Update\x20failed\x20and\x20automatic\x20rollback\x20also\x20failed:\x20','hex','match','cpSync','.db','.ultratech_update.zip','extractAllTo','utf8','tree','rmSync','application/vnd.github.v3+json','Bearer\x20','repo','adm-zip\x20missing.\x20Run\x20npm\x20install.','join','120KyJCSN','https://raw.githubusercontent.com/','session.json','/archive/refs/heads/main.zip','existsSync','concat','adm-zip','env/user-settings/','johntezali56/ultra-md','chat','dependencies\x20updated','HEROKU','basename','trim','botupdate','johntezali56/UltraTech-MD','env/.env','38xyntIH','sep','reactKey','\x0a│\x20Changed\x20files\x20(','/tarball/main','\x0a│\x20Bot\x20is\x20already\x20up\x20to\x20date\x20—\x20no\x20bot\x20files\x20were\x20changed.','Baileys\x20updated:\x20','.ultratech_baileys_backup_','get','latest','depNote','Update\x20failed;\x20previous\x20source\x20snapshot\x20restored:\x20','readFileSync','session','/git/trees/','-main','max','Update\x20UltraTech-MD\x20and\x20Baileys\x20—\x20checks\x20versions,\x20commits,\x20and\x20changed\x20files\x20(.update\x20check\x20/\x20.update\x20force\x20/\x20.update\x20baileys)','457689yDumHD','@whiskeysockets','optionalDependencies','statSync','relative','update','toLowerCase','tmpdir'];a0_0x1b75=function(){return _0x23d4f2;};return a0_0x1b75();}async function fetchRemoteCommitInfo(_0x1d619f,_0x3829cc){const _0x351bfc=a0_0x2961df,_0x124da5=await a0_0x27ac59['get'](_0x351bfc(0x20d)+_0x1d619f+_0x351bfc(0x1c2)+_0x3829cc,{'timeout':0x4e20,'headers':{'User-Agent':_0x351bfc(0x1c4),'Accept':_0x351bfc(0x1dc)}});return{'sha':_0x124da5['data']?.[_0x351bfc(0x221)]||null,'shortSha':_0x124da5['data']?.[_0x351bfc(0x221)]?_0x124da5[_0x351bfc(0x226)][_0x351bfc(0x221)][_0x351bfc(0x245)](0x0,0x7):null,'message':(_0x124da5[_0x351bfc(0x226)]?.[_0x351bfc(0x21f)]?.['message']||'')['split']('\x0a')[0x0]['trim'](),'files':Array[_0x351bfc(0x1c1)](_0x124da5[_0x351bfc(0x226)]?.[_0x351bfc(0x1bf)])?_0x124da5[_0x351bfc(0x226)][_0x351bfc(0x1bf)][_0x351bfc(0x22d)](_0x5b552e=>_0x5b552e[_0x351bfc(0x242)]):[]};}async function detectChangedRepoFiles(_0x4a9e7d,_0x2f943f,_0x39d975){const _0x565293=a0_0x2961df;try{const _0x423e39=await a0_0x27ac59[_0x565293(0x1fa)](_0x565293(0x20d)+_0x2f943f+_0x565293(0x200)+_0x39d975+'?recursive=1',{'timeout':0x61a8,'headers':{'User-Agent':_0x565293(0x1c4),'Accept':_0x565293(0x1dc)}}),_0x55caa7=Array['isArray'](_0x423e39[_0x565293(0x226)]?.['tree'])?_0x423e39[_0x565293(0x226)][_0x565293(0x1da)]:[],_0x30e8e0=[];for(const _0x5c3b7b of _0x55caa7){if(_0x5c3b7b['type']!==_0x565293(0x1c9)||!_0x5c3b7b[_0x565293(0x21b)]||!_0x5c3b7b['sha'])continue;const _0x4fa303=_0x5c3b7b[_0x565293(0x21b)][_0x565293(0x22a)]('/')[0x0];if(SKIP[_0x565293(0x244)](_0x4fa303))continue;if(_0x5c3b7b[_0x565293(0x21b)][_0x565293(0x24b)]('.session'))continue;if(_0x4fa303===_0x565293(0x1be)&&_0x5c3b7b['path']['endsWith'](_0x565293(0x1d6)))continue;const _0xec8078=a0_0x304171[_0x565293(0x1e0)](_0x4a9e7d,..._0x5c3b7b['path'][_0x565293(0x22a)]('/'));if(!a0_0x22a601[_0x565293(0x1e5)](_0xec8078)){_0x30e8e0[_0x565293(0x1c8)](_0x5c3b7b['path']);continue;}const _0x55ebb5=gitBlobSha(_0xec8078);_0x55ebb5&&_0x55ebb5!==_0x5c3b7b[_0x565293(0x221)]&&_0x30e8e0['push'](_0x5c3b7b[_0x565293(0x21b)]);}return _0x30e8e0;}catch{return null;}}async function reinstallBaileys(_0x5a52ca,_0x495c74,_0x756cb5){const _0x1e8d07=a0_0x2961df;await execAsync(_0x1e8d07(0x248)+_0x756cb5,{..._0x495c74,'timeout':0xa*0x3c*0x3e8});}function dependenciesChanged(_0xa601e9,_0x63be55){try{const _0x506af9=_0x53d366=>{const _0x8509ae=a0_0x5fa6,_0x597f9b=JSON['parse'](_0x53d366||'{}'),_0x1b4fdc={..._0x597f9b[_0x8509ae(0x211)]||{}};return delete _0x1b4fdc[_0x8509ae(0x24d)],JSON['stringify']({'dependencies':_0x1b4fdc,'optionalDependencies':_0x597f9b[_0x8509ae(0x206)]||{}});};return _0x506af9(_0xa601e9)!==_0x506af9(_0x63be55);}catch{return!![];}}async function installDependenciesPreservingBaileys(_0x643a44,_0x4607bc){const _0x169802=a0_0x2961df,_0x5156f1=a0_0x304171[_0x169802(0x1e0)](_0x643a44,'node_modules',_0x169802(0x205),_0x169802(0x1c3)),_0xba3a30=a0_0x304171[_0x169802(0x1e0)](a0_0xeaf343[_0x169802(0x20b)](),_0x169802(0x1f9)+a0_0x304171['basename'](_0x643a44)),_0x437a24=a0_0x22a601[_0x169802(0x1e5)](_0x5156f1);a0_0x22a601[_0x169802(0x1db)](_0xba3a30,{'recursive':!![],'force':!![]});if(_0x437a24)a0_0x22a601[_0x169802(0x1d5)](_0x5156f1,_0xba3a30,{'recursive':!![],'force':!![]});try{await execAsync(_0x169802(0x227),{..._0x4607bc,'timeout':0xa*0x3c*0x3e8});}finally{_0x437a24&&a0_0x22a601[_0x169802(0x1e5)](_0xba3a30)&&(a0_0x22a601['rmSync'](_0x5156f1,{'recursive':!![],'force':!![]}),a0_0x22a601[_0x169802(0x235)](a0_0x304171['dirname'](_0x5156f1),{'recursive':!![]}),a0_0x22a601[_0x169802(0x1d5)](_0xba3a30,_0x5156f1,{'recursive':!![],'force':!![]})),a0_0x22a601[_0x169802(0x1db)](_0xba3a30,{'recursive':!![],'force':!![]});}}async function performHerokuUpdate(_0x323a6c,_0x179639,_0x5201d8,_0x49116f){const _0x405071=a0_0x2961df;return await sendInteractive(_0x323a6c,_0x179639,fmt('Heroku\x20—\x20triggering\x20rebuild\x20on\x20'+_0x49116f+_0x405071(0x1d0))),await a0_0x27ac59[_0x405071(0x20c)](_0x405071(0x22b)+_0x49116f+'/builds',{'source_blob':{'url':_0x405071(0x23d)+REPO+_0x405071(0x1f6)}},{'headers':{'Authorization':_0x405071(0x1dd)+_0x5201d8,'Accept':'application/vnd.heroku+json;\x20version=3','Content-Type':'application/json'},'timeout':0xea60}),_0x323a6c['sendMessage'](_0x179639[_0x405071(0x1ea)],{'react':{'text':'✅','key':_0x179639[_0x405071(0x1f4)]}})[_0x405071(0x241)](()=>{}),sendInteractive(_0x323a6c,_0x179639,fmt('Rebuild\x20triggered\x20for\x20'+_0x49116f+_0x405071(0x1c7)));}async function performZipUpdate(_0x3a12ef,_0x2a3b48,_0x93af06,_0x44e1ed,_0x405f0a=null){const _0x81997f=a0_0x2961df;let _0x571467;try{_0x571467=(await import(_0x81997f(0x1e7)))['default'];}catch{throw new Error(_0x81997f(0x1df));}await sendInteractive(_0x3a12ef,_0x2a3b48,fmt('Downloading\x20latest\x20files\x20from\x20GitHub...'));let _0x1d12a2='';try{_0x1d12a2=a0_0x22a601[_0x81997f(0x1fe)](a0_0x304171['join'](_0x44e1ed,_0x81997f(0x24f)),'utf8');}catch{}const _0x351d0d=a0_0x304171[_0x81997f(0x1e0)](_0x44e1ed,'.ultratech_update.zip'),_0x3fc3b7=a0_0x304171[_0x81997f(0x1e0)](_0x44e1ed,_0x81997f(0x1c0)),_0x40c944=await a0_0x27ac59[_0x81997f(0x1fa)](_0x81997f(0x23d)+REPO+_0x81997f(0x1e4),{'responseType':'arraybuffer','timeout':0x1d4c0,'maxContentLength':Infinity,'maxBodyLength':Infinity,'headers':{'User-Agent':'UltraTech-MD'}});a0_0x22a601['writeFileSync'](_0x351d0d,Buffer[_0x81997f(0x1d1)](_0x40c944['data'])),a0_0x22a601['rmSync'](_0x3fc3b7,{'recursive':!![],'force':!![]}),new _0x571467(_0x351d0d)[_0x81997f(0x1d8)](_0x3fc3b7,!![]);const _0x5c84af=REPO[_0x81997f(0x22a)]('/')[_0x81997f(0x215)]();let _0x435052=a0_0x304171['join'](_0x3fc3b7,_0x5c84af+_0x81997f(0x201));if(!a0_0x22a601[_0x81997f(0x1e5)](_0x435052)){const _0x1c4218=a0_0x22a601['readdirSync'](_0x3fc3b7)[_0x81997f(0x22d)](_0xdf6bad=>a0_0x304171[_0x81997f(0x1e0)](_0x3fc3b7,_0xdf6bad))['filter'](_0x88abc=>a0_0x22a601[_0x81997f(0x207)](_0x88abc)[_0x81997f(0x249)]());if(_0x1c4218['length'])_0x435052=_0x1c4218[0x0];}let _0x5896f1='';try{_0x5896f1=a0_0x22a601[_0x81997f(0x1fe)](a0_0x304171[_0x81997f(0x1e0)](_0x435052,'package.json'),_0x81997f(0x1d9));}catch{}if(!a0_0x22a601[_0x81997f(0x1e5)](a0_0x304171[_0x81997f(0x1e0)](_0x435052,_0x81997f(0x24f)))||!a0_0x22a601['existsSync'](a0_0x304171[_0x81997f(0x1e0)](_0x435052,_0x81997f(0x225))))throw new Error(_0x81997f(0x24c));const _0x2a5b1d=a0_0x304171[_0x81997f(0x1e0)](a0_0xeaf343[_0x81997f(0x20b)](),'.ultratech_rollback_'+a0_0x304171[_0x81997f(0x1ed)](_0x44e1ed));a0_0x22a601[_0x81997f(0x1db)](_0x2a5b1d,{'recursive':!![],'force':!![]}),a0_0x22a601[_0x81997f(0x1d5)](_0x44e1ed,_0x2a5b1d,{'recursive':!![],'force':!![],'filter':_0x3262dc=>{const _0x52a870=_0x81997f,_0x52181e=a0_0x304171['relative'](_0x44e1ed,_0x3262dc);if(!_0x52181e)return!![];const _0x19c896=_0x52181e[_0x52a870(0x22a)](a0_0x304171[_0x52a870(0x1f3)])[_0x52a870(0x1e0)]('/'),_0x4098d5=_0x52181e[_0x52a870(0x22a)](a0_0x304171[_0x52a870(0x1f3)])[0x0];if(_0x4098d5==='.git'||_0x4098d5===_0x52a870(0x1c5)||_0x4098d5==='.ultratech_update'||_0x4098d5===_0x52a870(0x1d7)||_0x4098d5===_0x52a870(0x217))return![];if(_0x19c896===_0x52a870(0x1f1)||_0x19c896['startsWith'](_0x52a870(0x1e8)))return![];if(_0x4098d5==='Session'||_0x4098d5===_0x52a870(0x1ff)||_0x4098d5==='auth')return![];if(_0x52181e[_0x52a870(0x24b)](_0x52a870(0x237))||_0x4098d5===_0x52a870(0x1be)&&_0x52181e[_0x52a870(0x24b)](_0x52a870(0x1d6)))return![];return!![];}});try{a0_0x22a601['cpSync'](_0x435052,_0x44e1ed,{'recursive':!![],'force':!![],'filter':_0x2bd4b6=>{const _0x262d4d=_0x81997f,_0x439f20=a0_0x304171[_0x262d4d(0x208)](_0x435052,_0x2bd4b6);if(!_0x439f20)return!![];const _0x2057bf=_0x439f20['split'](a0_0x304171[_0x262d4d(0x1f3)])[_0x262d4d(0x1e0)]('/');if(_0x2057bf===_0x262d4d(0x1f1)||_0x2057bf['startsWith']('env/user-settings/'))return![];const _0x39e9ec=_0x439f20[_0x262d4d(0x22a)](a0_0x304171[_0x262d4d(0x1f3)])[0x0];if(SKIP[_0x262d4d(0x244)](_0x39e9ec))return![];if(_0x439f20[_0x262d4d(0x24b)]('.session'))return![];if(_0x39e9ec===_0x262d4d(0x1be)&&_0x439f20[_0x262d4d(0x24b)](_0x262d4d(0x1d6)))return![];return!![];}}),dependenciesChanged(_0x1d12a2,_0x5896f1)&&await installDependenciesPreservingBaileys(_0x44e1ed,_0x93af06);}catch(_0x220728){try{a0_0x22a601[_0x81997f(0x1d5)](_0x2a5b1d,_0x44e1ed,{'recursive':!![],'force':!![]});try{await installDependenciesPreservingBaileys(_0x44e1ed,_0x93af06);}catch{}}catch(_0x367564){throw new Error(_0x81997f(0x1d2)+String(_0x367564[_0x81997f(0x231)]||_0x367564)['split']('\x0a')[0x0]);}throw new Error(_0x81997f(0x1fd)+String(_0x220728['message']||_0x220728)[_0x81997f(0x22a)]('\x0a')[0x0]);}finally{a0_0x22a601['rmSync'](_0x351d0d,{'force':!![]}),a0_0x22a601['rmSync'](_0x3fc3b7,{'recursive':!![],'force':!![]});}if(_0x405f0a)saveLocalCommitSha(_0x44e1ed,_0x405f0a);return{'depNote':dependenciesChanged(_0x1d12a2,_0x5896f1)?_0x81997f(0x1eb):'deps\x20unchanged'};}export default{'name':'update','aliases':[a0_0x2961df(0x1ef),a0_0x2961df(0x22c),'checkupdate',a0_0x2961df(0x21d)],'description':a0_0x2961df(0x203),'run':async _0x3ded5c=>{await publicUpdateGuard(_0x3ded5c,async()=>{const _0xa38a4f=a0_0x5fa6,{client:_0x3f6f7a,m:_0x18ea0e,args:_0x24ffee}=_0x3ded5c,_0x5c3d2d=process['cwd'](),_0x5cee2f={'cwd':_0x5c3d2d,'timeout':0x493e0,'maxBuffer':0x400*0x400*0x14},_0x2a89e7=(_0x24ffee?.[0x0]||'')['toLowerCase'](),_0x4c16a8=_0x2a89e7===_0xa38a4f(0x23c)?_0xa38a4f(0x23c):_0x2a89e7===_0xa38a4f(0x23e)?_0xa38a4f(0x23e):_0x2a89e7===_0xa38a4f(0x1c3)?_0xa38a4f(0x1c3):'update';_0x3f6f7a[_0xa38a4f(0x1c6)](_0x18ea0e[_0xa38a4f(0x1ea)],{'react':{'text':'⌛','key':_0x18ea0e['reactKey']}})[_0xa38a4f(0x241)](()=>{});try{const _0x27aec3=baileysInfo(_0x5c3d2d),_0x246cf5=readVersion(a0_0x304171['join'](_0x5c3d2d,_0xa38a4f(0x24f))),_0x27d319=readVersion(a0_0x304171['join'](_0x5c3d2d,_0xa38a4f(0x1c5),_0xa38a4f(0x205),'baileys',_0xa38a4f(0x24f))),_0x3643b1=await getLocalCommitSha(_0x5c3d2d,_0x5cee2f);let _0x2c3db6=null,_0x2f2cfd=null,_0x27160a=null,_0x17f116=null,_0x548172=![];try{_0x2c3db6=await fetchLatestVersion(REPO,_0xa38a4f(0x1cf));}catch{_0x548172=!![];}try{_0x2f2cfd=await fetchLatestVersion(_0x27aec3[_0xa38a4f(0x1de)],_0x27aec3['branch']);}catch{_0x548172=!![];}try{_0x27160a=await fetchRemoteCommitInfo(REPO,'main');}catch{}try{_0x17f116=await detectChangedRepoFiles(_0x5c3d2d,REPO,_0xa38a4f(0x1cf));}catch{}const _0x4d78ce=!_0x246cf5||(_0x2c3db6?cmpVer(_0x2c3db6,_0x246cf5)>0x0:![]),_0x569a90=!!(_0x27160a?.['sha']&&_0x3643b1&&_0x27160a[_0xa38a4f(0x221)]!==_0x3643b1),_0x2dcc2d=Array['isArray'](_0x17f116)&&_0x17f116[_0xa38a4f(0x1cc)]>0x0,_0x184337=_0x4d78ce||_0x569a90||_0x2dcc2d,_0x7757af=!_0x27d319||(_0x2f2cfd?cmpVer(_0x2f2cfd,_0x27d319)>0x0:![]),_0x369bee=_0x27160a?.[_0xa38a4f(0x216)]?'\x20['+(_0x3643b1?_0x3643b1['slice'](0x0,0x7):_0xa38a4f(0x24a))+_0xa38a4f(0x232)+_0x27160a['shortSha']+']':'',_0x342de7=_0x2dcc2d?_0xa38a4f(0x1f5)+_0x17f116['length']+_0xa38a4f(0x1cd)+_0x17f116['slice'](0x0,0x5)[_0xa38a4f(0x1e0)](',\x20')+(_0x17f116['length']>0x5?'\x20+'+(_0x17f116[_0xa38a4f(0x1cc)]-0x5)+_0xa38a4f(0x236):''):'',_0x6537b9=(_0x569a90||_0x2dcc2d)&&_0x27160a?.[_0xa38a4f(0x231)]?'\x0a│\x20Latest\x20commit:\x20'+_0x27160a['message']:'',_0x505601=[_0xa38a4f(0x210)+(_0x246cf5||_0xa38a4f(0x23b))+_0xa38a4f(0x232)+(_0x2c3db6||_0xa38a4f(0x23b))+_0x369bee+(_0x184337?_0xa38a4f(0x239):'\x20✅'),_0xa38a4f(0x21a)+(_0x27d319||'not\x20installed')+_0xa38a4f(0x232)+(_0x2f2cfd||_0xa38a4f(0x23b))+(_0x7757af?_0xa38a4f(0x239):'\x20✅')];if(_0x4c16a8==='check'){_0x3f6f7a['sendMessage'](_0x18ea0e['chat'],{'react':{'text':'✅','key':_0x18ea0e[_0xa38a4f(0x1f4)]}})[_0xa38a4f(0x241)](()=>{});let _0x1fca4b='';try{const _0x560c5a=await checkForUpdate();if(_0x560c5a['notes'])_0x1fca4b=_0xa38a4f(0x229)+_0x560c5a[_0xa38a4f(0x1fb)]+':\x0a│\x20'+_0x560c5a[_0xa38a4f(0x21c)][_0xa38a4f(0x245)](0x0,0x3e8)['replace'](/\n/g,_0xa38a4f(0x220));}catch{}const _0x4ad313=_0x184337?_0xa38a4f(0x1ca):_0x7757af?_0xa38a4f(0x213):_0xa38a4f(0x214);return sendInteractive(_0x3f6f7a,_0x18ea0e,fmt(_0x505601['join'](_0xa38a4f(0x220))+_0x6537b9+_0x342de7+_0x1fca4b+_0xa38a4f(0x220)+_0x4ad313));}if(_0x548172&&!_0x27160a&&!_0x17f116&&_0x4c16a8!=='force'&&_0x4c16a8!==_0xa38a4f(0x1c3))return _0x3f6f7a[_0xa38a4f(0x1c6)](_0x18ea0e[_0xa38a4f(0x1ea)],{'react':{'text':'❌','key':_0x18ea0e[_0xa38a4f(0x1f4)]}})[_0xa38a4f(0x241)](()=>{}),sendInteractive(_0x3f6f7a,_0x18ea0e,fmt(_0x505601['join']('\x0a│\x20')+_0xa38a4f(0x1ce)));if(_0x4c16a8===_0xa38a4f(0x209)&&!_0x184337){if(_0x27160a?.[_0xa38a4f(0x221)]&&!_0x3643b1)saveLocalCommitSha(_0x5c3d2d,_0x27160a[_0xa38a4f(0x221)]);return _0x3f6f7a['sendMessage'](_0x18ea0e[_0xa38a4f(0x1ea)],{'react':{'text':'✅','key':_0x18ea0e['reactKey']}})[_0xa38a4f(0x241)](()=>{}),sendInteractive(_0x3f6f7a,_0x18ea0e,fmt(_0x505601[_0xa38a4f(0x1e0)](_0xa38a4f(0x220))+_0xa38a4f(0x1f7)));}await sendInteractive(_0x3f6f7a,_0x18ea0e,fmt(_0x505601[_0xa38a4f(0x1e0)](_0xa38a4f(0x220))+_0x6537b9+_0x342de7+_0xa38a4f(0x20e)+(_0x4c16a8!==_0xa38a4f(0x209)?'\x20('+_0x4c16a8+')':'')+_0xa38a4f(0x1d0)));const _0x38e34d=!!(runtimeEnv['DYNO']||runtimeEnv[_0xa38a4f(0x1ec)]);if(_0x38e34d){const _0x227a1f=getHerokuApiKey(),_0x4fcde2=herokuAppName;if(!_0x227a1f||!_0x4fcde2)return _0x3f6f7a[_0xa38a4f(0x1c6)](_0x18ea0e['chat'],{'react':{'text':'❌','key':_0x18ea0e['reactKey']}})['catch'](()=>{}),sendInteractive(_0x3f6f7a,_0x18ea0e,fmt('Set\x20HEROKU_API_KEY\x20and\x20HEROKU_APP_NAME\x20first.'));return await performHerokuUpdate(_0x3f6f7a,_0x18ea0e,_0x227a1f,_0x4fcde2);}const _0x38a8c8=[];if(_0x184337||_0x4c16a8===_0xa38a4f(0x23e)){const _0x17dc6=await performZipUpdate(_0x3f6f7a,_0x18ea0e,_0x5cee2f,_0x5c3d2d,_0x27160a?.['sha']||null);_0x38a8c8['push'](_0xa38a4f(0x219)+_0x17dc6[_0xa38a4f(0x1fc)]+')');}if(_0x4c16a8===_0xa38a4f(0x1c3)){await sendInteractive(_0x3f6f7a,_0x18ea0e,fmt('Updating\x20Baileys\x20('+(_0x27d319||'none')+_0xa38a4f(0x232)+(_0x2f2cfd||_0xa38a4f(0x1fb))+')...')),await reinstallBaileys(_0x5c3d2d,_0x5cee2f,_0x27aec3['installSpec']);const _0x184680=readVersion(a0_0x304171[_0xa38a4f(0x1e0)](_0x5c3d2d,_0xa38a4f(0x1c5),'@whiskeysockets',_0xa38a4f(0x1c3),_0xa38a4f(0x24f)));_0x38a8c8[_0xa38a4f(0x1c8)](_0xa38a4f(0x1f8)+(_0x27d319||'none')+'\x20→\x20'+(_0x184680||_0xa38a4f(0x23b)));}_0x3f6f7a[_0xa38a4f(0x1c6)](_0x18ea0e['chat'],{'react':{'text':'✅','key':_0x18ea0e['reactKey']}})['catch'](()=>{}),await sendInteractive(_0x3f6f7a,_0x18ea0e,fmt(_0x38a8c8['join'](_0xa38a4f(0x220))+_0xa38a4f(0x20f))),doRestart();}catch(_0x387d88){return _0x3f6f7a[_0xa38a4f(0x1c6)](_0x18ea0e[_0xa38a4f(0x1ea)],{'react':{'text':'❌','key':_0x18ea0e[_0xa38a4f(0x1f4)]}})[_0xa38a4f(0x241)](()=>{}),sendInteractive(_0x3f6f7a,_0x18ea0e,fmt('Update\x20failed:\x20'+String(_0x387d88?.[_0xa38a4f(0x238)]?.[_0xa38a4f(0x226)]?.[_0xa38a4f(0x231)]||_0x387d88?.[_0xa38a4f(0x231)]||_0x387d88)['split']('\x0a')[0x0]));}});}};
+import { runtimeEnv } from '../../configuration/settings.js';
+import { publicUpdateGuard } from '../../libraries/developerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { checkForUpdate } from '../../libraries/updateChecker.js';
+import { herokuAppName, getHerokuApiKey } from '../../configuration/settings.js';
+import { exec } from 'child_process';
+import { promisify } from 'util';
+import crypto from 'crypto';
+import axios from 'axios';
+import fs from 'fs';
+import path from 'path';
+import os from 'os';
+
+const execAsync = promisify(exec);
+const fmt = (msg) => `╭─❏ 「 UPDATE」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+const repoSetting = String(runtimeEnv.GITHUB_REPO || 'johntezali56/UltraTech-MD').replace(/^https?:\/\/github\.com\//, '').replace(/\.git$/, '');
+const REPO = ['johntezali56/ultra-md'].includes(repoSetting.toLowerCase()) ? 'johntezali56/UltraTech-MD' : repoSetting;
+const SKIP = new Set(['.git', 'node_modules', '.env', 'config.env', 'session.json', 'creds.json', 'auth', 'Session', 'session', '.ultratech_commit', '.ultratech_update', '.ultratech_update.zip']);
+const COMMIT_TRACK_FILE = '.ultratech_commit';
+
+const doRestart = () => {
+    setTimeout(() => {
+        process.exit(0);
+    }, 1500);
+};
+
+function readVersion(file) {
+    try { return JSON.parse(fs.readFileSync(file, 'utf8')).version || null; } catch { return null; }
+}
+
+function baileysInfo(root) {
+    try {
+        const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+        const spec = pkg.dependencies?.['@whiskeysockets/baileys'] || '';
+        const m = String(spec).match(/github:([^#]+)(?:#(.+))?/);
+        if (m) return { repo: m[1], branch: m[2] || 'main', installSpec: '@whiskeysockets/baileys@' + spec };
+    } catch {}
+    return { repo: 'xhclintohn/Baileys', branch: 'test', installSpec: '@whiskeysockets/baileys@github:xhclintohn/Baileys#test' };
+}
+
+async function fetchLatestVersion(repo, branch) {
+    const res = await axios.get('https://raw.githubusercontent.com/' + repo + '/' + branch + '/package.json', {
+        timeout: 20000,
+        headers: { 'User-Agent': 'UltraTech-MD' }
+    });
+    return res.data?.version || null;
+}
+
+function cmpVer(a, b) {
+    const pa = String(a).split('-')[0].split('.').map(n => parseInt(n, 10) || 0);
+    const pb = String(b).split('-')[0].split('.').map(n => parseInt(n, 10) || 0);
+    for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+        if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
+    }
+    return 0;
+}
+
+function gitBlobSha(filePath) {
+    try {
+        const buf = fs.readFileSync(filePath);
+        const header = Buffer.from(`blob ${buf.length}\0`);
+        return crypto.createHash('sha1').update(Buffer.concat([header, buf])).digest('hex');
+    } catch {
+        return null;
+    }
+}
+
+async function getLocalCommitSha(root, opts) {
+    try {
+        const saved = fs.readFileSync(path.join(root, COMMIT_TRACK_FILE), 'utf8').trim();
+        if (saved) return saved;
+    } catch {}
+    try {
+        const { stdout } = await execAsync('git rev-parse HEAD', opts);
+        if (stdout?.trim()) return stdout.trim();
+    } catch {}
+    return null;
+}
+
+function saveLocalCommitSha(root, sha) {
+    if (!sha) return;
+    try {
+        fs.writeFileSync(path.join(root, COMMIT_TRACK_FILE), sha.trim() + '\n', 'utf8');
+    } catch {}
+}
+
+async function fetchRemoteCommitInfo(repo, branch) {
+    const res = await axios.get(`https://api.github.com/repos/${repo}/commits/${branch}`, {
+        timeout: 20000,
+        headers: {
+            'User-Agent': 'UltraTech-MD',
+            'Accept': 'application/vnd.github.v3+json'
+        }
+    });
+    return {
+        sha: res.data?.sha || null,
+        shortSha: res.data?.sha ? res.data.sha.slice(0, 7) : null,
+        message: (res.data?.commit?.message || '').split('\n')[0].trim(),
+        files: Array.isArray(res.data?.files) ? res.data.files.map(f => f.filename) : []
+    };
+}
+
+async function detectChangedRepoFiles(root, repo, branch) {
+    try {
+        const res = await axios.get(`https://api.github.com/repos/${repo}/git/trees/${branch}?recursive=1`, {
+            timeout: 25000,
+            headers: {
+                'User-Agent': 'UltraTech-MD',
+                'Accept': 'application/vnd.github.v3+json'
+            }
+        });
+        const tree = Array.isArray(res.data?.tree) ? res.data.tree : [];
+        const changed = [];
+        for (const item of tree) {
+            if (item.type !== 'blob' || !item.path || !item.sha) continue;
+            const top = item.path.split('/')[0];
+            if (SKIP.has(top)) continue;
+            if (item.path.endsWith('.session')) continue;
+            if (top === 'database' && item.path.endsWith('.db')) continue;
+
+            const localFile = path.join(root, ...item.path.split('/'));
+            if (!fs.existsSync(localFile)) {
+                changed.push(item.path);
+                continue;
+            }
+            const localSha = gitBlobSha(localFile);
+            if (localSha && localSha !== item.sha) {
+                changed.push(item.path);
+            }
+        }
+        return changed;
+    } catch {
+        return null;
+    }
+}
+
+async function reinstallBaileys(root, opts, installSpec) {
+    await execAsync('npm install --omit=dev --no-audit --no-fund --maxsockets=1 ' + installSpec, { ...opts, timeout: 10 * 60 * 1000 });
+}
+
+function dependenciesChanged(oldPackageText, newPackageText) {
+    try {
+        const normalize = (text) => {
+            const pkg = JSON.parse(text || '{}');
+            const dependencies = { ...(pkg.dependencies || {}) };
+            delete dependencies['@whiskeysockets/baileys'];
+            return JSON.stringify({ dependencies, optionalDependencies: pkg.optionalDependencies || {} });
+        };
+        return normalize(oldPackageText) !== normalize(newPackageText);
+    } catch {
+        return true;
+    }
+}
+
+async function installDependenciesPreservingBaileys(root, opts) {
+    const baileysDir = path.join(root, 'node_modules', '@whiskeysockets', 'baileys');
+    const backupDir = path.join(os.tmpdir(), `.ultratech_baileys_backup_${path.basename(root)}`);
+    const hadBaileys = fs.existsSync(baileysDir);
+    fs.rmSync(backupDir, { recursive: true, force: true });
+    if (hadBaileys) fs.cpSync(baileysDir, backupDir, { recursive: true, force: true });
+    try {
+        await execAsync('npm install --omit=dev --no-audit --no-fund --maxsockets=1', { ...opts, timeout: 10 * 60 * 1000 });
+    } finally {
+        if (hadBaileys && fs.existsSync(backupDir)) {
+            fs.rmSync(baileysDir, { recursive: true, force: true });
+            fs.mkdirSync(path.dirname(baileysDir), { recursive: true });
+            fs.cpSync(backupDir, baileysDir, { recursive: true, force: true });
+        }
+        fs.rmSync(backupDir, { recursive: true, force: true });
+    }
+}
+
+async function performHerokuUpdate(client, m, apiKey, appName) {
+    await sendInteractive(client, m, fmt('Heroku — triggering rebuild on ' + appName + '...'));
+    await axios.post('https://api.heroku.com/apps/' + appName + '/builds',
+        { source_blob: { url: 'https://github.com/' + REPO + '/tarball/main' } },
+        { headers: { Authorization: 'Bearer ' + apiKey, Accept: 'application/vnd.heroku+json; version=3', 'Content-Type': 'application/json' }, timeout: 60000 });
+    client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    return sendInteractive(client, m, fmt('Rebuild triggered for ' + appName + '.\n│ Bot restarts after build completes.'));
+}
+
+async function performZipUpdate(client, m, opts, root, remoteSha = null) {
+    let AdmZip;
+    try { AdmZip = (await import('adm-zip')).default; } catch { throw new Error('adm-zip missing. Run npm install.'); }
+    await sendInteractive(client, m, fmt('Downloading latest files from GitHub...'));
+
+    let oldPkg = '';
+    try { oldPkg = fs.readFileSync(path.join(root, 'package.json'), 'utf8'); } catch {}
+
+    const zipPath = path.join(root, '.ultratech_update.zip');
+    const exRoot  = path.join(root, '.ultratech_update');
+    const res = await axios.get('https://github.com/' + REPO + '/archive/refs/heads/main.zip', {
+        responseType: 'arraybuffer', timeout: 120000, maxContentLength: Infinity, maxBodyLength: Infinity,
+        headers: { 'User-Agent': 'UltraTech-MD' }
+    });
+    fs.writeFileSync(zipPath, Buffer.from(res.data));
+    fs.rmSync(exRoot, { recursive: true, force: true });
+    new AdmZip(zipPath).extractAllTo(exRoot, true);
+    const repoName = REPO.split('/').pop();
+    let srcDir = path.join(exRoot, repoName + '-main');
+    if (!fs.existsSync(srcDir)) {
+        const dirs = fs.readdirSync(exRoot).map(d => path.join(exRoot, d)).filter(p => fs.statSync(p).isDirectory());
+        if (dirs.length) srcDir = dirs[0];
+    }
+
+    let newPkg = '';
+    try { newPkg = fs.readFileSync(path.join(srcDir, 'package.json'), 'utf8'); } catch {}
+
+    if (!fs.existsSync(path.join(srcDir, 'package.json')) || !fs.existsSync(path.join(srcDir, 'index.js'))) {
+        throw new Error('Downloaded release is incomplete: package.json or index.js is missing. Nothing was applied.');
+    }
+
+    const rollbackDir = path.join(os.tmpdir(), `.ultratech_rollback_${path.basename(root)}`);
+    fs.rmSync(rollbackDir, { recursive: true, force: true });
+    fs.cpSync(root, rollbackDir, {
+        recursive: true, force: true,
+        filter: (src) => {
+            const rel = path.relative(root, src);
+            if (!rel) return true;
+            const normalizedRel = rel.split(path.sep).join('/');
+            const top = rel.split(path.sep)[0];
+            if (top === '.git' || top === 'node_modules' || top === '.ultratech_update' || top === '.ultratech_update.zip' || top === '.ultratech_commit') return false;
+            if (normalizedRel === 'env/.env' || normalizedRel.startsWith('env/user-settings/')) return false;
+            if (top === 'Session' || top === 'session' || top === 'auth') return false;
+            if (rel.endsWith('.session') || (top === 'database' && rel.endsWith('.db'))) return false;
+            return true;
+        }
+    });
+
+    try {
+        fs.cpSync(srcDir, root, {
+            recursive: true, force: true,
+            filter: (src) => {
+                const rel = path.relative(srcDir, src);
+                if (!rel) return true;
+                const normalizedRel = rel.split(path.sep).join('/');
+                if (normalizedRel === 'env/.env' || normalizedRel.startsWith('env/user-settings/')) return false;
+                const top = rel.split(path.sep)[0];
+                if (SKIP.has(top)) return false;
+                if (rel.endsWith('.session')) return false;
+                if (top === 'database' && rel.endsWith('.db')) return false;
+                return true;
+            }
+        });
+        if (dependenciesChanged(oldPkg, newPkg)) {
+            await installDependenciesPreservingBaileys(root, opts);
+        }
+    } catch (applyError) {
+        try {
+            fs.cpSync(rollbackDir, root, { recursive: true, force: true });
+            try { await installDependenciesPreservingBaileys(root, opts); } catch {}
+        } catch (rollbackError) {
+            throw new Error('Update failed and automatic rollback also failed: ' + String(rollbackError.message || rollbackError).split('\n')[0]);
+        }
+        throw new Error('Update failed; previous source snapshot restored: ' + String(applyError.message || applyError).split('\n')[0]);
+    } finally {
+        fs.rmSync(zipPath, { force: true });
+        fs.rmSync(exRoot, { recursive: true, force: true });
+    }
+
+    if (remoteSha) saveLocalCommitSha(root, remoteSha);
+    return { depNote: dependenciesChanged(oldPkg, newPkg) ? 'dependencies updated' : 'deps unchanged' };
+}
+
+export default {
+    name: 'update',
+    aliases: ['botupdate', 'selfupdate', 'checkupdate', 'upd'],
+    description: 'Update UltraTech-MD and Baileys — checks versions, commits, and changed files (.update check / .update force / .update baileys)',
+    run: async (context) => {
+        await publicUpdateGuard(context, async () => {
+            const { client, m, args } = context;
+            const root = process.cwd();
+            const opts = { cwd: root, timeout: 300000, maxBuffer: 1024 * 1024 * 20 };
+            const sub = (args?.[0] || '').toLowerCase();
+            const mode = sub === 'check' ? 'check' : sub === 'force' ? 'force' : sub === 'baileys' ? 'baileys' : 'update';
+            client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+            try {
+                const bInfo = baileysInfo(root);
+                const botLocal = readVersion(path.join(root, 'package.json'));
+                const bailsLocal = readVersion(path.join(root, 'node_modules', '@whiskeysockets', 'baileys', 'package.json'));
+                const localCommit = await getLocalCommitSha(root, opts);
+
+                let botLatest = null;
+                let bailsLatest = null;
+                let remoteCommit = null;
+                let changedFiles = null;
+                let checkFailed = false;
+
+                try { botLatest = await fetchLatestVersion(REPO, 'main'); } catch { checkFailed = true; }
+                try { bailsLatest = await fetchLatestVersion(bInfo.repo, bInfo.branch); } catch { checkFailed = true; }
+                try { remoteCommit = await fetchRemoteCommitInfo(REPO, 'main'); } catch {}
+                try { changedFiles = await detectChangedRepoFiles(root, REPO, 'main'); } catch {}
+
+                const versionOutdated = !botLocal || (botLatest ? cmpVer(botLatest, botLocal) > 0 : false);
+                const commitOutdated = !!(remoteCommit?.sha && localCommit && remoteCommit.sha !== localCommit);
+                const filesOutdated = Array.isArray(changedFiles) && changedFiles.length > 0;
+                const botOutdated = versionOutdated || commitOutdated || filesOutdated;
+                const bailsOutdated = !bailsLocal || (bailsLatest ? cmpVer(bailsLatest, bailsLocal) > 0 : false);
+
+                const commitTag = remoteCommit?.shortSha
+                    ? ` [${localCommit ? localCommit.slice(0, 7) : 'local'} → ${remoteCommit.shortSha}]`
+                    : '';
+                const filesSummary = filesOutdated
+                    ? `\n│ Changed files (${changedFiles.length}): ${changedFiles.slice(0, 5).join(', ')}${changedFiles.length > 5 ? ` +${changedFiles.length - 5} more` : ''}`
+                    : '';
+                const commitMsgLine = (commitOutdated || filesOutdated) && remoteCommit?.message
+                    ? `\n│ Latest commit: ${remoteCommit.message}`
+                    : '';
+
+                const statusLines = [
+                    'UltraTech-MD: ' + (botLocal || 'unknown') + ' → ' + (botLatest || 'unknown') + commitTag + (botOutdated ? ' ⬆️' : ' ✅'),
+                    'Baileys: ' + (bailsLocal || 'not installed') + ' → ' + (bailsLatest || 'unknown') + (bailsOutdated ? ' ⬆️' : ' ✅')
+                ];
+
+                if (mode === 'check') {
+                    client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                    let notesPart = '';
+                    try {
+                        const rel = await checkForUpdate();
+                        if (rel.notes) notesPart = '\n│ \n│ What\'s new in ' + rel.latest + ':\n│ ' + rel.notes.slice(0, 1000).replace(/\n/g, '\n│ ');
+                    } catch {}
+                    const verdict = botOutdated
+                        ? 'Bot update available — run .update to apply it.'
+                        : bailsOutdated
+                            ? 'The bot is current. Baileys is not changed by the public updater.'
+                            : 'Everything is up to date.';
+                    return sendInteractive(client, m, fmt(statusLines.join('\n│ ') + commitMsgLine + filesSummary + notesPart + '\n│ ' + verdict));
+                }
+
+                if (checkFailed && !remoteCommit && !changedFiles && mode !== 'force' && mode !== 'baileys') {
+                    client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt(statusLines.join('\n│ ') + '\n│ Could not reach GitHub to check updates.\n│ Nothing was changed. Try again, or use .update force.'));
+                }
+
+                if (mode === 'update' && !botOutdated) {
+                    if (remoteCommit?.sha && !localCommit) saveLocalCommitSha(root, remoteCommit.sha);
+                    client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                    return sendInteractive(client, m, fmt(statusLines.join('\n│ ') + '\n│ Bot is already up to date — no bot files were changed.'));
+                }
+
+                await sendInteractive(client, m, fmt(statusLines.join('\n│ ') + commitMsgLine + filesSummary + '\n│ Updating' + (mode !== 'update' ? ` (${mode})` : '') + '...'));
+
+                const isHeroku = !!(runtimeEnv.DYNO || runtimeEnv.HEROKU);
+                if (isHeroku) {
+                    const apiKey = getHerokuApiKey();
+                    const appName = herokuAppName;
+                    if (!apiKey || !appName) {
+                        client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                        return sendInteractive(client, m, fmt('Set HEROKU_API_KEY and HEROKU_APP_NAME first.'));
+                    }
+                    return await performHerokuUpdate(client, m, apiKey, appName);
+                }
+
+                const notes = [];
+                if (botOutdated || mode === 'force') {
+                    const r = await performZipUpdate(client, m, opts, root, remoteCommit?.sha || null);
+                    notes.push('UltraTech-MD files updated from GitHub (' + r.depNote + ')');
+                }
+
+                if (mode === 'baileys') {
+                    await sendInteractive(client, m, fmt('Updating Baileys (' + (bailsLocal || 'none') + ' → ' + (bailsLatest || 'latest') + ')...'));
+                    await reinstallBaileys(root, opts, bInfo.installSpec);
+                    const bailsAfter = readVersion(path.join(root, 'node_modules', '@whiskeysockets', 'baileys', 'package.json'));
+                    notes.push('Baileys updated: ' + (bailsLocal || 'none') + ' → ' + (bailsAfter || 'unknown'));
+                }
+
+                client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+                await sendInteractive(client, m, fmt(notes.join('\n│ ') + '\n│ UPDATE SUCCESSFUL!\n│ Restarting...'));
+                doRestart();
+            } catch (e) {
+                client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, fmt('Update failed: ' + String(e?.response?.data?.message || e?.message || e).split('\n')[0]));
+            }
+        });
+    }
+};

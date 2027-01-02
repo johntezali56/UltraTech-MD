@@ -1,1 +1,39 @@
-const a0_0x5d5ae0=a0_0x1810;(function(_0x50ada2,_0x39cb8f){const _0x126979=a0_0x1810,_0x5689e6=_0x50ada2();while(!![]){try{const _0x641280=parseInt(_0x126979(0x173))/0x1+parseInt(_0x126979(0x187))/0x2+-parseInt(_0x126979(0x181))/0x3+parseInt(_0x126979(0x186))/0x4*(parseInt(_0x126979(0x185))/0x5)+parseInt(_0x126979(0x172))/0x6*(-parseInt(_0x126979(0x17e))/0x7)+-parseInt(_0x126979(0x168))/0x8*(parseInt(_0x126979(0x178))/0x9)+parseInt(_0x126979(0x176))/0xa;if(_0x641280===_0x39cb8f)break;else _0x5689e6['push'](_0x5689e6['shift']());}catch(_0x12e31b){_0x5689e6['push'](_0x5689e6['shift']());}}}(a0_0x58d4,0xbc340));function a0_0x58d4(){const _0x55fbb0=['288FbbTaf','weekly','╭─❏\x20「\x20NPM」\x0a│\x0a│\x20Usage:\x20.npm\x20express\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','reactKey','npmlookup','url','4259101xcyjdS','\x0a│\x20🔗\x20','repository','4020510fvwoUU','trim','name','\x0a│\x20📄\x20License:\x20','1105HTElKd','5792wgiNgY','2759814YJIvBm','created','description','chat','object','╭─❏\x20「\x20NPM:\x20','time','latest','267312UMKxcU','author','sendMessage','dist-tags','\x22\x20not\x20found.\x20Made\x20it\x20up?\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','toLocaleDateString','\x0a│\x20📝\x20Desc:\x20','downloads','get','license','12IiqCBU','476505SrnTIB','No\x20description','homepage','22207640ETzNBT','npminfo'];a0_0x58d4=function(){return _0x55fbb0;};return a0_0x58d4();}import a0_0x90d9c3 from'axios';function a0_0x1810(_0x38b306,_0x111459){_0x38b306=_0x38b306-0x165;const _0x58d4bd=a0_0x58d4();let _0x181084=_0x58d4bd[_0x38b306];return _0x181084;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x5d5ae0(0x177),'aliases':['npmpackage',a0_0x5d5ae0(0x17c)],'description':'Look\x20up\x20an\x20npm\x20package','run':async _0xf9983a=>{const _0x4fc136=a0_0x5d5ae0,{client:_0x36051a,m:_0x2091cf,text:_0x3581e1}=_0xf9983a;await _0x36051a[_0x4fc136(0x16a)](_0x2091cf['chat'],{'react':{'text':'⌛','key':_0x2091cf[_0x4fc136(0x17b)]}});const _0x31989b=(_0x3581e1||'')[_0x4fc136(0x182)]();if(!_0x31989b)return sendInteractive(_0x36051a,_0x2091cf,_0x4fc136(0x17a));try{await _0x36051a[_0x4fc136(0x16a)](_0x2091cf[_0x4fc136(0x18a)],{'react':{'text':'⌛','key':_0x2091cf['reactKey']}});const _0x5c703d=await a0_0x90d9c3[_0x4fc136(0x170)]('https://registry.npmjs.org/'+encodeURIComponent(_0x31989b),{'timeout':0x1f40}),_0x4a2dab=_0x5c703d['data'],_0x307468=_0x4a2dab[_0x4fc136(0x16b)]?.[_0x4fc136(0x167)]||'?',_0xab5677=_0x4a2dab[_0x4fc136(0x189)]||_0x4fc136(0x174),_0x533658=(typeof _0x4a2dab[_0x4fc136(0x169)]===_0x4fc136(0x18b)?_0x4a2dab[_0x4fc136(0x169)]?.[_0x4fc136(0x183)]:_0x4a2dab['author'])||'Unknown',_0x59f2d7=_0x4a2dab[_0x4fc136(0x171)]||'?',_0x280352=_0x4a2dab[_0x4fc136(0x175)]||_0x4a2dab[_0x4fc136(0x180)]?.[_0x4fc136(0x17d)]||_0x4a2dab[_0x4fc136(0x180)]?.['url']||'?',_0xaa7365=_0x4a2dab[_0x4fc136(0x16f)]?.[_0x4fc136(0x179)]||'?',_0x30071e=_0x4a2dab[_0x4fc136(0x166)]?.[_0x4fc136(0x188)]?new Date(_0x4a2dab[_0x4fc136(0x166)]['created'])[_0x4fc136(0x16d)]():'?';return await _0x36051a[_0x4fc136(0x16a)](_0x2091cf[_0x4fc136(0x18a)],{'react':{'text':'✅','key':_0x2091cf['reactKey']}}),sendInteractive(_0x36051a,_0x2091cf,_0x4fc136(0x165)+_0x4a2dab[_0x4fc136(0x183)]+'」\x0a│\x0a│\x20📦\x20Version:\x20'+_0x307468+_0x4fc136(0x16e)+_0xab5677+'\x0a│\x20👤\x20Author:\x20'+_0x533658+_0x4fc136(0x184)+_0x59f2d7+'\x0a│\x20📅\x20Created:\x20'+_0x30071e+_0x4fc136(0x17f)+_0x280352+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}catch{return await _0x36051a[_0x4fc136(0x16a)](_0x2091cf[_0x4fc136(0x18a)],{'react':{'text':'❌','key':_0x2091cf['reactKey']}}),sendInteractive(_0x36051a,_0x2091cf,'╭─❏\x20「\x20NPM」\x0a│\x0a│\x20Package\x20\x22'+_0x31989b+_0x4fc136(0x16c));}}};
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'npminfo',
+    aliases: ['npmpackage', 'npmlookup'],
+    description: 'Look up an npm package',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        const pkg = (text || '').trim();
+        if (!pkg) {
+            return sendInteractive(client, m, `╭─❏ 「 NPM」
+│
+│ Usage: .npm express\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+        try {
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            const res = await axios.get(`https://registry.npmjs.org/${encodeURIComponent(pkg)}`, { timeout: 8000 });
+            const d = res.data;
+            const latest = d['dist-tags']?.latest || '?';
+            const desc = d.description || 'No description';
+            const author = (typeof d.author === 'object' ? d.author?.name : d.author) || 'Unknown';
+            const license = d.license || '?';
+            const homepage = d.homepage || d.repository?.url || d['repository']?.url || '?';
+            const weekly = d.downloads?.weekly || '?';
+            const created = d.time?.created ? new Date(d.time.created).toLocaleDateString() : '?';
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 NPM: ${d.name}」
+│
+│ 📦 Version: ${latest}\n│ 📝 Desc: ${desc}\n│ 👤 Author: ${author}\n│ 📄 License: ${license}\n│ 📅 Created: ${created}\n│ 🔗 ${homepage}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 NPM」
+│
+│ Package "${pkg}" not found. Made it up?\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

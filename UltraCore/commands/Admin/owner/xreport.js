@@ -1,1 +1,9 @@
-const a0_0x1b7006=a0_0x3b74;(function(_0x1acd09,_0x56ca54){const _0x15097d=a0_0x3b74,_0x446b20=_0x1acd09();while(!![]){try{const _0x127cd2=parseInt(_0x15097d(0x75))/0x1+parseInt(_0x15097d(0x7e))/0x2*(parseInt(_0x15097d(0x77))/0x3)+parseInt(_0x15097d(0x79))/0x4+-parseInt(_0x15097d(0x74))/0x5+parseInt(_0x15097d(0x76))/0x6*(-parseInt(_0x15097d(0x7d))/0x7)+-parseInt(_0x15097d(0x81))/0x8+parseInt(_0x15097d(0x78))/0x9*(-parseInt(_0x15097d(0x7b))/0xa);if(_0x127cd2===_0x56ca54)break;else _0x446b20['push'](_0x446b20['shift']());}catch(_0x58ce5c){_0x446b20['push'](_0x446b20['shift']());}}}(a0_0x3482,0xa163d));function a0_0x3482(){const _0x41740a=['map','default','821752kSguvT','2226880sOogLp','1125352yPYLyZ','522YamgCU','3ayyYSj','14022qnEmiO','4842668YgkkOQ','object','7460mdgzPs','Owner\x20Menu','80619Aotclv','2074752DOSLJJ'];a0_0x3482=function(){return _0x41740a;};return a0_0x3482();}import*as a0_0x1ebebb from'../../../features/owner/xreport.js';const sourcePlugin=a0_0x1ebebb[a0_0x1b7006(0x80)]??a0_0x1ebebb,legacyCategory=a0_0x1b7006(0x7c),wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x1b7006(0x7f)](_0x1cae86=>_0x1cae86&&typeof _0x1cae86===a0_0x1b7006(0x7a)?{..._0x1cae86,'__legacyCategory':legacyCategory}:_0x1cae86):sourcePlugin&&typeof sourcePlugin===a0_0x1b7006(0x7a)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;function a0_0x3b74(_0x2cf6b5,_0x54df75){_0x2cf6b5=_0x2cf6b5-0x74;const _0x3482ba=a0_0x3482();let _0x3b74f8=_0x3482ba[_0x2cf6b5];return _0x3b74f8;}export default wrappedPlugin;
+import * as sourceModule from "../../../features/owner/xreport.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Owner Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

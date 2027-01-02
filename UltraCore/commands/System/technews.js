@@ -1,1 +1,9 @@
-const a0_0x477dea=a0_0x3226;(function(_0x5a9589,_0x5e0876){const _0x5135aa=a0_0x3226,_0x3a0af8=_0x5a9589();while(!![]){try{const _0x53d402=-parseInt(_0x5135aa(0x91))/0x1+-parseInt(_0x5135aa(0x96))/0x2*(-parseInt(_0x5135aa(0x90))/0x3)+-parseInt(_0x5135aa(0x8b))/0x4+-parseInt(_0x5135aa(0x8a))/0x5+parseInt(_0x5135aa(0x8c))/0x6+parseInt(_0x5135aa(0x94))/0x7*(-parseInt(_0x5135aa(0x95))/0x8)+-parseInt(_0x5135aa(0x8d))/0x9*(-parseInt(_0x5135aa(0x92))/0xa);if(_0x53d402===_0x5e0876)break;else _0x3a0af8['push'](_0x3a0af8['shift']());}catch(_0x585678){_0x3a0af8['push'](_0x3a0af8['shift']());}}}(a0_0x5106,0x294ac));function a0_0x3226(_0x5ed6aa,_0x3c7ebb){_0x5ed6aa=_0x5ed6aa-0x8a;const _0x510663=a0_0x5106();let _0x3226b8=_0x510663[_0x5ed6aa];return _0x3226b8;}function a0_0x5106(){const _0x2a9815=['73998Dzoscd','object','map','216537FyJnDI','108548pVIJyY','580gHsqwj','default','21rbbWdV','475392PydHST','6SMIzYG','isArray','1082280ptrngq','249396ajCZaD','248064gCZGZF'];a0_0x5106=function(){return _0x2a9815;};return a0_0x5106();}import*as a0_0x39a07d from'../../features/general/technews.js';const sourcePlugin=a0_0x39a07d[a0_0x477dea(0x93)]??a0_0x39a07d,legacyCategory='General\x20Menu',wrappedPlugin=Array[a0_0x477dea(0x97)](sourcePlugin)?sourcePlugin[a0_0x477dea(0x8f)](_0x5775f2=>_0x5775f2&&typeof _0x5775f2==='object'?{..._0x5775f2,'__legacyCategory':legacyCategory}:_0x5775f2):sourcePlugin&&typeof sourcePlugin===a0_0x477dea(0x8e)?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/general/technews.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "General Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

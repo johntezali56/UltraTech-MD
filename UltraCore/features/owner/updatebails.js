@@ -1,1 +1,86 @@
-const a0_0x3cfad1=a0_0x35ad;(function(_0x3c1c1e,_0x3ba380){const _0x3aeef5=a0_0x35ad,_0x2a200a=_0x3c1c1e();while(!![]){try{const _0x5c1c38=parseInt(_0x3aeef5(0x83))/0x1+parseInt(_0x3aeef5(0x98))/0x2+-parseInt(_0x3aeef5(0x75))/0x3+parseInt(_0x3aeef5(0x7c))/0x4*(-parseInt(_0x3aeef5(0x82))/0x5)+-parseInt(_0x3aeef5(0x8d))/0x6+parseInt(_0x3aeef5(0x7a))/0x7*(-parseInt(_0x3aeef5(0x7b))/0x8)+parseInt(_0x3aeef5(0x93))/0x9*(parseInt(_0x3aeef5(0x91))/0xa);if(_0x5c1c38===_0x3ba380)break;else _0x2a200a['push'](_0x2a200a['shift']());}catch(_0x2bcffb){_0x2a200a['push'](_0x2a200a['shift']());}}}(a0_0x23c8,0x7de33));import a0_0x58d5df from'../../utilities/botUtil/ownerAccess.js';import{sendInteractive}from'../../libraries/sendInteractive.js';import{exec}from'child_process';function a0_0x35ad(_0x39081f,_0xb52d14){_0x39081f=_0x39081f-0x75;const _0x23c835=a0_0x23c8();let _0x35ad68=_0x23c835[_0x39081f];return _0x35ad68;}import{promisify}from'util';import a0_0x35231f from'fs';import a0_0x807a3a from'path';function a0_0x23c8(){const _0x30b92e=['catch','npmi','1532556dhRMdV','utf8','updatebails','unknown','@whiskeysockets','7SvuuoT','983768dHKIuu','1791068xcCvtk','reactKey','trim','node_modules','version','│\x20\x0a│\x20notes:\x0a','5LFwqta','338312kAPwXz','.\x0a│\x20Safe\x20to\x20try\x20again,\x20or\x20restart\x20from\x20the\x20panel\x20instead.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','reinstall','done','map','sendMessage','\x0a│\x20\x0a│\x20','split','│\x20\x0a│\x20Restart\x20the\x20bot\x20from\x20the\x20panel\x20so\x20the\x20new\x20Baileys\x20loads.\x0a│\x20The\x20version\x20number\x20may\x20stay\x20the\x20same\x20if\x20the\x20test\x20branch\x0a│\x20did\x20not\x20bump\x20it\x20—\x20the\x20install\x20still\x20pulls\x20the\x20latest\x20test\x20code.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','@whiskeysockets/baileys@github:xhclintohn/Baileys#test','4646406dlhaQh','slice','\x20→\x20','cwd','10sFlKTU','╭─❏\x20「\x20UPDATEBAILS\x20」\x0a│\x20Baileys\x20updated\x20✅\x0a│\x20','13826934lgcenS','╭─❏\x20「\x20UPDATEBAILS\x20」\x0a│\x20Updating\x20Baileys\x20only...\x0a│\x20Installed\x20now:\x20','chat','updatebaileys','readFileSync','993976rdqZrd','Update\x20only\x20Baileys\x20from\x20the\x20test\x20branch,\x20without\x20wiping\x20node_modules\x20or\x20reinstalling\x20everything\x20(owner/dev\x20only)','join','\x0a│\x20\x0a│\x20Nothing\x20was\x20deleted\x20—\x20the\x20bot\x20is\x20still\x20running\x20on\x20Baileys\x20','npm\x20install\x20--no-audit\x20--no-fund\x20','not\x20installed'];a0_0x23c8=function(){return _0x30b92e;};return a0_0x23c8();}const execAsync=promisify(exec),BAILEYS_SPEC=a0_0x3cfad1(0x8c);function readBaileysVersion(_0xba3008){const _0x2c6040=a0_0x3cfad1;try{const _0x3052b0=JSON['parse'](a0_0x35231f[_0x2c6040(0x97)](a0_0x807a3a[_0x2c6040(0x9a)](_0xba3008,_0x2c6040(0x7f),_0x2c6040(0x79),'baileys','package.json'),_0x2c6040(0x76)));return _0x3052b0[_0x2c6040(0x80)]||_0x2c6040(0x78);}catch{return _0x2c6040(0x9d);}}export default{'name':a0_0x3cfad1(0x77),'aliases':['ub',a0_0x3cfad1(0x96),a0_0x3cfad1(0x85),a0_0x3cfad1(0x9f)],'description':a0_0x3cfad1(0x99),'run':async _0x15949d=>{await a0_0x58d5df(_0x15949d,async()=>{const _0x34cc4d=a0_0x35ad,{client:_0x1201fc,m:_0x59e41a}=_0x15949d;await _0x1201fc['sendMessage'](_0x59e41a[_0x34cc4d(0x95)],{'react':{'text':'⌛','key':_0x59e41a['reactKey']}})[_0x34cc4d(0x9e)](()=>{});const _0x8a825e=process[_0x34cc4d(0x90)](),_0x44ca75=readBaileysVersion(_0x8a825e);try{await sendInteractive(_0x1201fc,_0x59e41a,_0x34cc4d(0x94)+_0x44ca75+'\x0a│\x20node_modules\x20is\x20left\x20in\x20place\x20—\x20nothing\x20is\x20wiped.\x0a│\x20This\x20is\x20much\x20lighter\x20than\x20a\x20full\x20reinstall.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');const {stdout:_0x58da9b,stderr:_0x241d39}=await execAsync(_0x34cc4d(0x9c)+BAILEYS_SPEC,{'cwd':_0x8a825e,'timeout':0xa*0x3c*0x3e8,'maxBuffer':0x14*0x400*0x400,'env':{...process.env,'NODE_ENV':process.env.NODE_ENV||'production'}}),_0x2f3ed9=readBaileysVersion(_0x8a825e),_0x9f0b12=String(_0x58da9b||'')['trim']()[_0x34cc4d(0x8a)]('\x0a')[_0x34cc4d(0x8e)](-0x8)['join']('\x0a')||_0x34cc4d(0x86),_0x352751=String(_0x241d39||'')['trim']()[_0x34cc4d(0x8a)]('\x0a')[_0x34cc4d(0x8e)](-0x4)[_0x34cc4d(0x9a)]('\x0a');await sendInteractive(_0x1201fc,_0x59e41a,_0x34cc4d(0x92)+_0x44ca75+_0x34cc4d(0x8f)+_0x2f3ed9+_0x34cc4d(0x89)+_0x9f0b12[_0x34cc4d(0x8a)]('\x0a')[_0x34cc4d(0x87)](_0x2774e6=>'│\x20'+_0x2774e6)['join']('\x0a')+'\x0a'+(_0x352751?_0x34cc4d(0x81)+_0x352751['split']('\x0a')['map'](_0x44eecd=>'│\x20'+_0x44eecd)['join']('\x0a')+'\x0a':'')+_0x34cc4d(0x8b)),await _0x1201fc[_0x34cc4d(0x88)](_0x59e41a[_0x34cc4d(0x95)],{'react':{'text':'✅','key':_0x59e41a[_0x34cc4d(0x7d)]}})[_0x34cc4d(0x9e)](()=>{});}catch(_0x1b59d8){const _0xed9201=_0x1b59d8?.['stderr']||_0x1b59d8?.['message']||String(_0x1b59d8),_0x53773f=String(_0xed9201)[_0x34cc4d(0x7e)]()['split']('\x0a')[_0x34cc4d(0x8e)](-0xc)[_0x34cc4d(0x9a)]('\x0a');await _0x1201fc[_0x34cc4d(0x88)](_0x59e41a['chat'],{'react':{'text':'❌','key':_0x59e41a['reactKey']}})[_0x34cc4d(0x9e)](()=>{}),await sendInteractive(_0x1201fc,_0x59e41a,'╭─❏\x20「\x20UPDATEBAILS\x20」\x0a│\x20Update\x20failed\x20❌\x0a│\x20\x0a'+_0x53773f[_0x34cc4d(0x8a)]('\x0a')['map'](_0x4b6e65=>'│\x20'+_0x4b6e65)['join']('\x0a')+_0x34cc4d(0x9b)+_0x44ca75+_0x34cc4d(0x84));}});}};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { exec } from 'child_process';
+import { promisify } from 'util';
+import fs from 'fs';
+import path from 'path';
+
+const execAsync = promisify(exec);
+const BAILEYS_SPEC = '@whiskeysockets/baileys@github:xhclintohn/Baileys#test';
+
+function readBaileysVersion(root) {
+    try {
+        const pkg = JSON.parse(fs.readFileSync(path.join(root, 'node_modules', '@whiskeysockets', 'baileys', 'package.json'), 'utf8'));
+        return pkg.version || 'unknown';
+    } catch {
+        return 'not installed';
+    }
+}
+
+export default {
+    name: 'updatebails',
+    aliases: ['ub', 'updatebaileys', 'reinstall', 'npmi'],
+    description: 'Update only Baileys from the test branch, without wiping node_modules or reinstalling everything (owner/dev only)',
+    run: async (context) => {
+        await ownerGuard(context, async () => {
+            const { client, m } = context;
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+            const root = process.cwd();
+            const before = readBaileysVersion(root);
+
+            try {
+                await sendInteractive(client, m,
+`╭─❏ 「 UPDATEBAILS 」
+│ Updating Baileys only...
+│ Installed now: ${before}
+│ node_modules is left in place — nothing is wiped.
+│ This is much lighter than a full reinstall.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+
+                const { stdout, stderr } = await execAsync(`npm install --no-audit --no-fund ${BAILEYS_SPEC}`, {
+                    cwd: root,
+                    timeout: 10 * 60 * 1000,
+                    maxBuffer: 20 * 1024 * 1024,
+                    env: { ...process.env, NODE_ENV: process.env.NODE_ENV || 'production' }
+                });
+
+                const after = readBaileysVersion(root);
+                const out = String(stdout || '').trim().split('\n').slice(-8).join('\n') || 'done';
+                const errTail = String(stderr || '').trim().split('\n').slice(-4).join('\n');
+
+                await sendInteractive(client, m,
+`╭─❏ 「 UPDATEBAILS 」
+│ Baileys updated ✅
+│ ${before} → ${after}
+│ 
+│ ${out.split('\n').map(l => '│ ' + l).join('\n')}
+${errTail ? '│ \n│ notes:\n' + errTail.split('\n').map(l => '│ ' + l).join('\n') + '\n' : ''}│ 
+│ Restart the bot from the panel so the new Baileys loads.
+│ The version number may stay the same if the test branch
+│ did not bump it — the install still pulls the latest test code.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+            } catch (e) {
+                const msg = e?.stderr || e?.message || String(e);
+                const short = String(msg).trim().split('\n').slice(-12).join('\n');
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                await sendInteractive(client, m,
+`╭─❏ 「 UPDATEBAILS 」
+│ Update failed ❌
+│ 
+${short.split('\n').map(l => '│ ' + l).join('\n')}
+│ 
+│ Nothing was deleted — the bot is still running on Baileys ${before}.
+│ Safe to try again, or restart from the panel instead.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                );
+            }
+        });
+    }
+};

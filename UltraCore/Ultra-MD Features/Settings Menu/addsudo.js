@@ -1,1 +1,78 @@
-(function(_0x5f0b3e,_0x50e33d){const _0x253343=a0_0x5aa9,_0x33db0d=_0x5f0b3e();while(!![]){try{const _0x106f86=parseInt(_0x253343(0x174))/0x1+parseInt(_0x253343(0x18b))/0x2*(-parseInt(_0x253343(0x172))/0x3)+parseInt(_0x253343(0x183))/0x4*(-parseInt(_0x253343(0x176))/0x5)+parseInt(_0x253343(0x16e))/0x6+-parseInt(_0x253343(0x17a))/0x7+-parseInt(_0x253343(0x178))/0x8*(-parseInt(_0x253343(0x17f))/0x9)+-parseInt(_0x253343(0x188))/0xa*(parseInt(_0x253343(0x182))/0xb);if(_0x106f86===_0x50e33d)break;else _0x33db0d['push'](_0x33db0d['shift']());}catch(_0x224ff6){_0x33db0d['push'](_0x33db0d['shift']());}}}(a0_0x203d,0x94279));import a0_0x482c87 from'../../utilities/botUtil/ownerAccess.js';import{getSudoUsers,addSudoUser}from'../../database/config.js';import{resolvePhoneNumber,resolveSenderJid}from'../../libraries/lidResolver.js';function a0_0x203d(){const _0x5f25ca=['38410mttGEg','reactKey','8vymYXn','key','4206853FTIKvB','length','\x20is\x20now\x20a\x20Sudo\x20King!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','trim','includes','8572545asLXlb','catch','mentionedJid','44FffgpM','244DuNmCD','endsWith','@lid','quoted','chat','813430lrAnnm','split','╭─❏\x20「\x20ADD\x20SUDO」\x0a│\x20Already\x20a\x20sudo\x20user,\x20you\x20clueless\x20twit!\x0a│\x20','30KCRSHR','1534278LWyAEB','╭─❏\x20「\x20ADD\x20SUDO」\x0a│\x20Give\x20me\x20a\x20valid\x20number\x20or\x20quote\x20a\x20user.\x0a│\x20Spaces,\x20+,\x20dashes\x20are\x20auto-cleaned.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','race','sendMessage','5433vwCGnh','test','820741gSmvRn','sender'];a0_0x203d=function(){return _0x5f25ca;};return a0_0x203d();}function a0_0x5aa9(_0x41a7c1,_0x682c7){_0x41a7c1=_0x41a7c1-0x16e;const _0x203dc0=a0_0x203d();let _0x5aa9d0=_0x203dc0[_0x41a7c1];return _0x5aa9d0;}import{sendInteractive}from'../../libraries/sendInteractive.js';function cleanPhone(_0x53753b){const _0x785b59=a0_0x5aa9;if(!_0x53753b)return'';let _0x531587=String(_0x53753b)[_0x785b59(0x17d)]();return _0x531587=_0x531587['replace'](/@s\.whatsapp\.net$/i,'')['replace'](/@lid$/i,'')[_0x785b59(0x189)](':')[0x0],_0x531587=_0x531587['replace'](/[^\d]/g,''),_0x531587;}export default async _0x246126=>{await a0_0x482c87(_0x246126,async()=>{const _0x129cb5=a0_0x5aa9,{client:_0x191d78,m:_0x6c6d2d,args:_0x87ae0b,participants:_0x321911}=_0x246126;await _0x191d78[_0x129cb5(0x171)](_0x6c6d2d['chat'],{'react':{'text':'⌛','key':_0x6c6d2d[_0x129cb5(0x177)]}});let _0x4d6d76,_0x51e591=![];const _0x1ae1b8=async _0x1fd8c9=>{const _0x58e11f=_0x129cb5;if(!_0x1fd8c9)return'';if(String(_0x1fd8c9)['endsWith'](_0x58e11f(0x185))){try{const _0x1b375a=await Promise[_0x58e11f(0x170)]([resolveSenderJid(_0x1fd8c9,_0x6c6d2d[_0x58e11f(0x187)],_0x191d78,_0x6c6d2d[_0x58e11f(0x179)])['catch'](()=>null),new Promise(_0x30e204=>setTimeout(()=>_0x30e204(null),0x9c4))]);if(_0x1b375a&&!String(_0x1b375a)[_0x58e11f(0x184)]('@lid'))return cleanPhone(_0x1b375a);}catch{}const _0x2393aa=resolvePhoneNumber(_0x1fd8c9,_0x321911);if(!_0x2393aa)_0x51e591=!![];return cleanPhone(_0x2393aa);}return cleanPhone(resolvePhoneNumber(_0x1fd8c9,_0x321911));};if(_0x6c6d2d['quoted'])_0x4d6d76=await _0x1ae1b8(_0x6c6d2d[_0x129cb5(0x186)][_0x129cb5(0x175)]);else _0x6c6d2d[_0x129cb5(0x181)]&&_0x6c6d2d[_0x129cb5(0x181)][_0x129cb5(0x17b)]>0x0?_0x4d6d76=await _0x1ae1b8(_0x6c6d2d[_0x129cb5(0x181)][0x0]):_0x4d6d76=cleanPhone((_0x87ae0b||[])['join']('')||_0x87ae0b?.[0x0]||'');if(!_0x4d6d76||!/^\d{7,15}$/[_0x129cb5(0x173)](_0x4d6d76))return await _0x191d78[_0x129cb5(0x171)](_0x6c6d2d[_0x129cb5(0x187)],{'react':{'text':'❌','key':_0x6c6d2d[_0x129cb5(0x177)]}})['catch'](()=>{}),sendInteractive(_0x191d78,_0x6c6d2d,_0x51e591?'╭─❏\x20「\x20ADD\x20SUDO」\x0a│\x20Couldn\x27t\x20resolve\x20that\x20user\x27s\x20phone\x20number\x20from\x20their\x20LID.\x0a│\x20Type\x20the\x20number\x20yourself\x20instead.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃':_0x129cb5(0x16f));const _0x106f8a=await getSudoUsers();if(_0x106f8a[_0x129cb5(0x17e)](_0x4d6d76))return await _0x191d78['sendMessage'](_0x6c6d2d[_0x129cb5(0x187)],{'react':{'text':'❌','key':_0x6c6d2d[_0x129cb5(0x177)]}})[_0x129cb5(0x180)](()=>{}),sendInteractive(_0x191d78,_0x6c6d2d,_0x129cb5(0x18a)+_0x4d6d76+'\x20is\x20already\x20in\x20the\x20elite\x20ranks.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');return await addSudoUser(_0x4d6d76),await _0x191d78[_0x129cb5(0x171)](_0x6c6d2d[_0x129cb5(0x187)],{'react':{'text':'✅','key':_0x6c6d2d[_0x129cb5(0x177)]}}),sendInteractive(_0x191d78,_0x6c6d2d,'╭─❏\x20「\x20ADD\x20SUDO」\x0a│\x20Bow\x20down!\x0a│\x20'+_0x4d6d76+_0x129cb5(0x17c));});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getSudoUsers, addSudoUser } from '../../database/config.js';
+import { resolvePhoneNumber, resolveSenderJid } from '../../libraries/lidResolver.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+function cleanPhone(input) {
+    if (!input) return '';
+    let s = String(input).trim();
+    s = s.replace(/@s\.whatsapp\.net$/i, '').replace(/@lid$/i, '').split(':')[0];
+    s = s.replace(/[^\d]/g, '');
+    return s;
+}
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, participants } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let numberToAdd;
+        let targetWasUnresolvedLid = false;
+
+        const resolveTargetPhone = async (rawTarget) => {
+            if (!rawTarget) return '';
+            if (String(rawTarget).endsWith('@lid')) {
+                try {
+                    const resolved = await Promise.race([
+                        resolveSenderJid(rawTarget, m.chat, client, m.key).catch(() => null),
+                        new Promise(r => setTimeout(() => r(null), 2500))
+                    ]);
+                    if (resolved && !String(resolved).endsWith('@lid')) return cleanPhone(resolved);
+                } catch {}
+                const fallback = resolvePhoneNumber(rawTarget, participants);
+                if (!fallback) targetWasUnresolvedLid = true;
+                return cleanPhone(fallback);
+            }
+            return cleanPhone(resolvePhoneNumber(rawTarget, participants));
+        };
+
+        if (m.quoted) {
+            numberToAdd = await resolveTargetPhone(m.quoted.sender);
+        } else if (m.mentionedJid && m.mentionedJid.length > 0) {
+            numberToAdd = await resolveTargetPhone(m.mentionedJid[0]);
+        } else {
+            numberToAdd = cleanPhone((args || []).join('') || args?.[0] || '');
+        }
+
+        if (!numberToAdd || !/^\d{7,15}$/.test(numberToAdd)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, targetWasUnresolvedLid ? `╭─❏ 「 ADD SUDO」
+│ Couldn't resolve that user's phone number from their LID.
+│ Type the number yourself instead.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃` : `╭─❏ 「 ADD SUDO」
+│ Give me a valid number or quote a user.
+│ Spaces, +, dashes are auto-cleaned.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        const sudoUsers = await getSudoUsers();
+        if (sudoUsers.includes(numberToAdd)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 ADD SUDO」
+│ Already a sudo user, you clueless twit!
+│ ${numberToAdd} is already in the elite ranks.
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await addSudoUser(numberToAdd);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        return sendInteractive(client, m, `╭─❏ 「 ADD SUDO」
+│ Bow down!
+│ ${numberToAdd} is now a Sudo King!
+╰───────────────
+> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+    });
+};

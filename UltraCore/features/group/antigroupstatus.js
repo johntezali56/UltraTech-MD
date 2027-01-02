@@ -1,1 +1,61 @@
-const a0_0xfe24a7=a0_0x29cf;(function(_0x2d4c2e,_0x311a38){const _0x1db627=a0_0x29cf,_0x57fcbb=_0x2d4c2e();while(!![]){try{const _0x16bebb=-parseInt(_0x1db627(0x188))/0x1+parseInt(_0x1db627(0x19b))/0x2+-parseInt(_0x1db627(0x193))/0x3+-parseInt(_0x1db627(0x17c))/0x4*(-parseInt(_0x1db627(0x181))/0x5)+parseInt(_0x1db627(0x186))/0x6*(parseInt(_0x1db627(0x198))/0x7)+parseInt(_0x1db627(0x171))/0x8*(parseInt(_0x1db627(0x176))/0x9)+parseInt(_0x1db627(0x18e))/0xa;if(_0x16bebb===_0x311a38)break;else _0x57fcbb['push'](_0x57fcbb['shift']());}catch(_0x20e806){_0x57fcbb['push'](_0x57fcbb['shift']());}}}(a0_0x3a06,0xb32c5));import{getGroupSettings,updateGroupSetting,getGroupSettingsFresh,getWarnLimit}from'../../database/config.js';function a0_0x29cf(_0x205835,_0x27445e){_0x205835=_0x205835-0x171;const _0x3a065c=a0_0x3a06();let _0x29cf83=_0x3a065c[_0x205835];return _0x29cf83;}function a0_0x3a06(){const _0x1b2ec8=['chat','reactKey','antigroupstatus\x20delete*\x20→\x20delete\x20only,\x20no\x20punishment\x0a│\x20*','antigroupstatus','7TwKeIi','includes','antigcstatus','1088104SaGUNb','off','127104FexeHn','OFF\x20❌','deactivate','sendMessage','*\x0a│\x20Use:\x20*warn*,\x20*kick*,\x20*delete*,\x20or\x20*off*','693AkBbaK','Status:\x20*','toUpperCase','kick','WARN\x20⚠️','toLowerCase','4345196lmGLJE','ags','endsWith','antigroupstatus\x20warn*\x20\x20\x20→\x20warn\x20first,\x20kick\x20on\x20repeat\x0a│\x20*','warn','5olsurH','stop','antigroupstatus\x20off*\x20\x20\x20\x20→\x20disable','nogroupstatus','DELETE\x20🗑️','1679166mqyTiU','disable','1413163VYiScg','*\x20warns\x20they\x27re\x20auto-kicked.','╭─❏\x20「\x20ANTIGROUPSTATUS」\x0a│\x20','Toggle\x20anti-group-status\x20protection.\x20Usage:\x20.antigroupstatus\x20warn|kick|delete|off','false','Anti-Group\x20Status\x20set\x20to\x20*WARN\x20⚠️*\x0a│\x20Message\x20deleted\x20+\x20sender\x20warned.\x0a│\x20At\x20*','1225490Iiejkj','delete','*\x0a│\x20\x0a│\x20Watches\x20this\x20group\x20for\x20group\x0a│\x20statuses\x20and\x20punishes\x20non-admins\x0a│\x20who\x20post\x20one.\x0a│\x20\x0a│\x20Usage:\x0a│\x20*','antigroupstatus\x20kick*\x20\x20\x20→\x20delete\x20+\x20instant\x20kick\x0a│\x20*','Anti-Group\x20Status\x20*DISABLED\x20❌*\x0a│\x20Group\x20statuses\x20are\x20now\x20allowed.','3327243aziBUj'];a0_0x3a06=function(){return _0x1b2ec8;};return a0_0x3a06();}import{sendInteractive}from'../../libraries/sendInteractive.js';const fmt=_0x58b1ad=>a0_0xfe24a7(0x18a)+_0x58b1ad+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',validModes=[a0_0xfe24a7(0x19c),a0_0xfe24a7(0x180),a0_0xfe24a7(0x179),a0_0xfe24a7(0x18f)];export default{'name':a0_0xfe24a7(0x197),'aliases':[a0_0xfe24a7(0x19a),a0_0xfe24a7(0x17d),a0_0xfe24a7(0x184),'blockgcstatus'],'description':a0_0xfe24a7(0x18b),'run':async _0xa30ac8=>{const _0x7a1329=a0_0xfe24a7,{client:_0x49508d,m:_0x4e1391,args:_0x5c4a43,prefix:_0x262074}=_0xa30ac8;if(!_0x4e1391[_0x7a1329(0x194)]?.[_0x7a1329(0x17e)]('@g.us'))return sendInteractive(_0x49508d,_0x4e1391,fmt('This\x20command\x20is\x20for\x20groups\x20only.'));await _0x49508d['sendMessage'](_0x4e1391[_0x7a1329(0x194)],{'react':{'text':'⌛','key':_0x4e1391[_0x7a1329(0x195)]}});const _0x2178fc=(_0x5c4a43[0x0]||'')[_0x7a1329(0x17b)](),_0x387c02=await getGroupSettings(_0x4e1391[_0x7a1329(0x194)]),_0x2ededb=_0x387c02?.[_0x7a1329(0x197)]||_0x7a1329(0x19c),_0x1cee1d=_0x2178fc==='on'||_0x2178fc==='enable'||_0x2178fc==='enabled'||_0x2178fc==='activate'||_0x2178fc==='true'||_0x2178fc==='1'||_0x2178fc==='yes'?_0x7a1329(0x18f):_0x2178fc===_0x7a1329(0x187)||_0x2178fc==='disabled'||_0x2178fc===_0x7a1329(0x173)||_0x2178fc===_0x7a1329(0x18c)||_0x2178fc==='0'||_0x2178fc==='no'||_0x2178fc===_0x7a1329(0x182)?'off':_0x2178fc;if(!_0x1cee1d){const _0x19eea8=_0x2ededb===_0x7a1329(0x180)?_0x7a1329(0x17a):_0x2ededb===_0x7a1329(0x179)?'KICK\x20🚫':_0x2ededb==='delete'?_0x7a1329(0x185):_0x7a1329(0x172);return await _0x49508d[_0x7a1329(0x174)](_0x4e1391['chat'],{'react':{'text':'📋','key':_0x4e1391['reactKey']}})['catch'](()=>{}),sendInteractive(_0x49508d,_0x4e1391,fmt(_0x7a1329(0x177)+_0x19eea8+_0x7a1329(0x190)+_0x262074+_0x7a1329(0x17f)+_0x262074+_0x7a1329(0x191)+_0x262074+_0x7a1329(0x196)+_0x262074+_0x7a1329(0x183)));}if(!validModes[_0x7a1329(0x199)](_0x1cee1d))return await _0x49508d['sendMessage'](_0x4e1391[_0x7a1329(0x194)],{'react':{'text':'❌','key':_0x4e1391[_0x7a1329(0x195)]}})['catch'](()=>{}),sendInteractive(_0x49508d,_0x4e1391,fmt('Invalid\x20option:\x20*'+_0x2178fc+_0x7a1329(0x175)));if(_0x2ededb===_0x1cee1d)return await _0x49508d[_0x7a1329(0x174)](_0x4e1391[_0x7a1329(0x194)],{'react':{'text':'⚠️','key':_0x4e1391[_0x7a1329(0x195)]}})['catch'](()=>{}),sendInteractive(_0x49508d,_0x4e1391,fmt('Antigroupstatus\x20is\x20already\x20*'+_0x1cee1d[_0x7a1329(0x178)]()+'*.\x20Pay\x20attention.'));await updateGroupSetting(_0x4e1391[_0x7a1329(0x194)],_0x7a1329(0x197),_0x1cee1d),await getGroupSettingsFresh(_0x4e1391[_0x7a1329(0x194)]),await _0x49508d['sendMessage'](_0x4e1391['chat'],{'react':{'text':'✅','key':_0x4e1391[_0x7a1329(0x195)]}})['catch'](()=>{});const _0x4aa676=await getWarnLimit(_0x4e1391[_0x7a1329(0x194)]),_0x2080ec=_0x1cee1d===_0x7a1329(0x19c)?_0x7a1329(0x192):_0x1cee1d==='warn'?_0x7a1329(0x18d)+_0x4aa676+_0x7a1329(0x189):_0x1cee1d===_0x7a1329(0x179)?'Anti-Group\x20Status\x20set\x20to\x20*KICK\x20🚫*\x0a│\x20Non-admins\x20posting\x20=\x20Instant\x20kick.':'Anti-Group\x20Status\x20set\x20to\x20*DELETE\x20🗑️*\x0a│\x20Message\x20deleted,\x20no\x20warning\x20or\x20kick.';return sendInteractive(_0x49508d,_0x4e1391,fmt(_0x2080ec));}};
+import { getGroupSettings, updateGroupSetting, getGroupSettingsFresh, getWarnLimit } from '../../database/config.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const fmt = (msg) => `╭─❏ 「 ANTIGROUPSTATUS」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+const validModes = ['off', 'warn', 'kick', 'delete'];
+
+export default {
+    name: 'antigroupstatus',
+    aliases: ['antigcstatus', 'ags', 'nogroupstatus', 'blockgcstatus'],
+    description: 'Toggle anti-group-status protection. Usage: .antigroupstatus warn|kick|delete|off',
+    run: async (context) => {
+        const { client, m, args, prefix } = context;
+        if (!m.chat?.endsWith('@g.us')) {
+            return sendInteractive(client, m, fmt('This command is for groups only.'));
+        }
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const val = (args[0] || '').toLowerCase();
+        const gs = await getGroupSettings(m.chat);
+        const current = gs?.antigroupstatus || 'off';
+
+        const normalised =
+            val === 'on' || val === 'enable' || val === 'enabled' || val === 'activate' || val === 'true' || val === '1' || val === 'yes' ? 'delete' :
+            val === 'disable' || val === 'disabled' || val === 'deactivate' || val === 'false' || val === '0' || val === 'no' || val === 'stop' ? 'off' :
+            val;
+
+        if (!normalised) {
+            const modeLabel =
+                current === 'warn'   ? 'WARN ⚠️'   :
+                current === 'kick'   ? 'KICK 🚫'   :
+                current === 'delete' ? 'DELETE 🗑️' : 'OFF ❌';
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(
+                `Status: *${modeLabel}*\n│ \n│ Watches this group for group\n│ statuses and punishes non-admins\n│ who post one.\n│ \n│ Usage:\n│ *${prefix}antigroupstatus warn*   → warn first, kick on repeat\n│ *${prefix}antigroupstatus kick*   → delete + instant kick\n│ *${prefix}antigroupstatus delete* → delete only, no punishment\n│ *${prefix}antigroupstatus off*    → disable`
+            ));
+        }
+
+        if (!validModes.includes(normalised)) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Invalid option: *${val}*\n│ Use: *warn*, *kick*, *delete*, or *off*`));
+        }
+
+        if (current === normalised) {
+            await client.sendMessage(m.chat, { react: { text: '⚠️', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, fmt(`Antigroupstatus is already *${normalised.toUpperCase()}*. Pay attention.`));
+        }
+
+        await updateGroupSetting(m.chat, 'antigroupstatus', normalised);
+        await getGroupSettingsFresh(m.chat);
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+
+        const warnLimit = await getWarnLimit(m.chat);
+        const desc =
+            normalised === 'off'    ? 'Anti-Group Status *DISABLED ❌*\n│ Group statuses are now allowed.' :
+            normalised === 'warn'   ? `Anti-Group Status set to *WARN ⚠️*\n│ Message deleted + sender warned.\n│ At *${warnLimit}* warns they're auto-kicked.` :
+            normalised === 'kick'   ? 'Anti-Group Status set to *KICK 🚫*\n│ Non-admins posting = Instant kick.' :
+                                     'Anti-Group Status set to *DELETE 🗑️*\n│ Message deleted, no warning or kick.';
+        return sendInteractive(client, m, fmt(desc));
+    }
+};

@@ -1,1 +1,64 @@
-const a0_0x5ddcd4=a0_0x1311;(function(_0x10d0fd,_0x1a1833){const _0x13b9cd=a0_0x1311,_0xf2bcf2=_0x10d0fd();while(!![]){try{const _0x3f9422=-parseInt(_0x13b9cd(0x1d2))/0x1+parseInt(_0x13b9cd(0x1c6))/0x2+-parseInt(_0x13b9cd(0x1c8))/0x3+-parseInt(_0x13b9cd(0x1c4))/0x4+-parseInt(_0x13b9cd(0x1cb))/0x5*(-parseInt(_0x13b9cd(0x1dd))/0x6)+parseInt(_0x13b9cd(0x1da))/0x7+parseInt(_0x13b9cd(0x1db))/0x8*(parseInt(_0x13b9cd(0x1dc))/0x9);if(_0x3f9422===_0x1a1833)break;else _0xf2bcf2['push'](_0xf2bcf2['shift']());}catch(_0x3be588){_0xf2bcf2['push'](_0xf2bcf2['shift']());}}}(a0_0x2bea,0x8b2fc));import{generateWAMessageFromContent,proto}from'@whiskeysockets/baileys';function a0_0x1311(_0x5a762d,_0xb6150e){_0x5a762d=_0x5a762d-0x1c0;const _0x2bea03=a0_0x2bea();let _0x13111f=_0x2bea03[_0x5a762d];return _0x13111f;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x5ddcd4(0x1e5),'aliases':[a0_0x5ddcd4(0x1e3),a0_0x5ddcd4(0x1df),a0_0x5ddcd4(0x1d9),a0_0x5ddcd4(0x1d6),a0_0x5ddcd4(0x1e7)],'description':'Decodes\x20Base64\x20text\x20back\x20to\x20plain\x20text.\x20Reply\x20to\x20a\x20message\x20or\x20provide\x20base64\x20after\x20the\x20command.','run':async _0x38636e=>{const _0x1be7e5=a0_0x5ddcd4,{client:_0x3cd501,m:_0x448336,text:_0x5a7c3f}=_0x38636e;await _0x3cd501[_0x1be7e5(0x1cd)](_0x448336['chat'],{'react':{'text':'⌛','key':_0x448336[_0x1be7e5(0x1de)]}});let _0x31a464=(_0x5a7c3f||'')[_0x1be7e5(0x1c9)]();!_0x31a464&&_0x448336['quoted']&&(_0x31a464=(_0x448336['quoted']['text']||_0x448336[_0x1be7e5(0x1d3)]['body']||_0x448336[_0x1be7e5(0x1d3)]['message']?.['conversation']||_0x448336[_0x1be7e5(0x1d3)]['message']?.['extendedTextMessage']?.[_0x1be7e5(0x1d0)]||'')[_0x1be7e5(0x1c9)]());if(!_0x31a464)return await _0x3cd501[_0x1be7e5(0x1cd)](_0x448336[_0x1be7e5(0x1cc)],{'react':{'text':'❌','key':_0x448336[_0x1be7e5(0x1de)]}}),sendInteractive(_0x3cd501,_0x448336,_0x1be7e5(0x1d8));let _0x51693d='';try{const _0x3c4ee1=Buffer[_0x1be7e5(0x1e4)](_0x31a464[_0x1be7e5(0x1c5)](/\s/g,''),'base64');_0x51693d=_0x3c4ee1[_0x1be7e5(0x1ce)](_0x1be7e5(0x1e1));if(!_0x51693d||!_0x51693d['trim']())throw new Error(_0x1be7e5(0x1e0));}catch{return await _0x3cd501['sendMessage'](_0x448336[_0x1be7e5(0x1cc)],{'react':{'text':'❌','key':_0x448336[_0x1be7e5(0x1de)]}}),sendInteractive(_0x3cd501,_0x448336,'╭─❏\x20「\x20Bᴀsᴇ64\x20Dᴇᴄᴏᴅᴇ」\x0a│\x20That\x27s\x20not\x20valid\x20Base64.\x0a│\x20Learn\x20what\x20Base64\x20is\x20first.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}await _0x3cd501['sendMessage'](_0x448336['chat'],{'react':{'text':'✅','key':_0x448336[_0x1be7e5(0x1de)]}});const _0x1e60a8='╭─❏\x20「\x20Bᴀsᴇ64\x20Dᴇᴄᴏᴅᴇ」\x0a│\x20📥\x20Input\x20(Base64):\x0a│\x20'+_0x31a464[_0x1be7e5(0x1e6)](0x0,0x3c)+(_0x31a464[_0x1be7e5(0x1cf)]>0x3c?_0x1be7e5(0x1d4):'')+_0x1be7e5(0x1c2)+_0x51693d+_0x1be7e5(0x1c7);try{const _0x40d38c=await generateWAMessageFromContent(_0x448336['chat'],proto[_0x1be7e5(0x1c3)][_0x1be7e5(0x1c0)]({'interactiveMessage':{'body':{'text':_0x1e60a8},'footer':{'text':_0x1be7e5(0x1ca)},'nativeFlowMessage':{'buttons':[{'name':_0x1be7e5(0x1d1),'buttonParamsJson':JSON[_0x1be7e5(0x1c1)]({'display_text':_0x1be7e5(0x1d7),'copy_code':_0x51693d})}],'messageParamsJson':''}}}),{'userJid':_0x3cd501[_0x1be7e5(0x1d5)]['id']});await _0x3cd501[_0x1be7e5(0x1cd)](_0x448336[_0x1be7e5(0x1cc)],{'react':{'text':'✅','key':_0x448336[_0x1be7e5(0x1de)]}}),await _0x3cd501['relayMessage'](_0x448336[_0x1be7e5(0x1cc)],_0x40d38c[_0x1be7e5(0x1e2)],{'messageId':_0x40d38c[_0x1be7e5(0x1e8)]['id']});}catch{await sendInteractive(_0x3cd501,_0x448336,_0x1e60a8);}}};function a0_0x2bea(){const _0xe33eaf=['decode64','📋\x20Copy\x20Decoded','╭─❏\x20「\x20Bᴀsᴇ64\x20Dᴇᴄᴏᴅᴇ」\x0a│\x20You\x20gave\x20me\x20nothing.\x20Classic.\x0a│\x20Usage:\x20.unbase64\x20SGVsbG8gV29ybGQ=\x0a│\x20\x20\x20\x20\x20\x20\x20\x20.debase64\x20[reply\x20to\x20base64]\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','frombase64','2317686RKaDqw','1808iktRgm','39762KLvaXb','6912rkLNrZ','reactKey','debase64','empty\x20result','utf8','message','unbase64','from','base64decode','slice','b64decode','key','fromObject','stringify','\x0a│\x20\x0a│\x20📤\x20Decoded:\x0a│\x20\x0a','Message','926988NLcjML','replace','1045192bXrvvY','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','1117893QSbLMB','trim','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','375MkscKr','chat','sendMessage','toString','length','text','cta_copy','764076pWyAab','quoted','...','user'];a0_0x2bea=function(){return _0xe33eaf;};return a0_0x2bea();}
+import { generateWAMessageFromContent, proto } from '@whiskeysockets/baileys';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'base64decode',
+    aliases: ['unbase64', 'debase64', 'frombase64', 'decode64', 'b64decode'],
+    description: 'Decodes Base64 text back to plain text. Reply to a message or provide base64 after the command.',
+    run: async (context) => {
+        const { client, m, text } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        let input = (text || '').trim();
+        if (!input && m.quoted) {
+            input = (
+                m.quoted.text || m.quoted.body ||
+                m.quoted.message?.conversation ||
+                m.quoted.message?.extendedTextMessage?.text || ''
+            ).trim();
+        }
+
+        if (!input) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Bᴀsᴇ64 Dᴇᴄᴏᴅᴇ」
+│ You gave me nothing. Classic.\n│ Usage: .unbase64 SGVsbG8gV29ybGQ=\n│        .debase64 [reply to base64]\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        let decoded = '';
+        try {
+            const buf = Buffer.from(input.replace(/\s/g, ''), 'base64');
+            decoded = buf.toString('utf8');
+            if (!decoded || !decoded.trim()) throw new Error('empty result');
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Bᴀsᴇ64 Dᴇᴄᴏᴅᴇ」
+│ That's not valid Base64.\n│ Learn what Base64 is first.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+        const resultText = `╭─❏ 「 Bᴀsᴇ64 Dᴇᴄᴏᴅᴇ」
+│ 📥 Input (Base64):\n│ ${input.slice(0, 60)}${input.length > 60 ? '...' : ''}\n│ \n│ 📤 Decoded:\n│ \n${decoded}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+        try {
+            const msg = await generateWAMessageFromContent(m.chat, proto.Message.fromObject({
+                interactiveMessage: {
+                    body: { text: resultText },
+                    footer: { text: '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃' },
+                    nativeFlowMessage: {
+                        buttons: [{
+                            name: 'cta_copy',
+                            buttonParamsJson: JSON.stringify({ display_text: '📋 Copy Decoded', copy_code: decoded })
+                        }],
+                        messageParamsJson: ''
+                    }
+                }
+            }), { userJid: client.user.id });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+            await client.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
+        } catch {
+            await sendInteractive(client, m, resultText);
+        }
+    }
+};

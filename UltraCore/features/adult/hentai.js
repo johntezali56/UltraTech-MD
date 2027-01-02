@@ -1,1 +1,75 @@
-const a0_0x51744c=a0_0x490a;(function(_0x4cc239,_0x574cf5){const _0x18653f=a0_0x490a,_0x2628e8=_0x4cc239();while(!![]){try{const _0x1a2b9e=parseInt(_0x18653f(0x1c8))/0x1*(parseInt(_0x18653f(0x1ca))/0x2)+parseInt(_0x18653f(0x1b9))/0x3+-parseInt(_0x18653f(0x1c4))/0x4*(-parseInt(_0x18653f(0x1c1))/0x5)+-parseInt(_0x18653f(0x1d0))/0x6+-parseInt(_0x18653f(0x1de))/0x7+parseInt(_0x18653f(0x1c3))/0x8*(parseInt(_0x18653f(0x1cb))/0x9)+-parseInt(_0x18653f(0x1c7))/0xa;if(_0x1a2b9e===_0x574cf5)break;else _0x2628e8['push'](_0x2628e8['shift']());}catch(_0xdbe85a){_0x2628e8['push'](_0x2628e8['shift']());}}}(a0_0x4244,0xd218b));function a0_0x490a(_0x2ba39e,_0x5b8829){_0x2ba39e=_0x2ba39e-0x1b7;const _0x4244e4=a0_0x4244();let _0x490a42=_0x4244e4[_0x2ba39e];return _0x490a42;}import a0_0x52af45 from'node-fetch';import{sendInteractive}from'../../libraries/sendInteractive.js';const UA=a0_0x51744c(0x1bd),PROVIDERS=[{'name':'Konachan','base':'https://konachan.com/post.json','random':!![]},{'name':a0_0x51744c(0x1c6),'base':a0_0x51744c(0x1bf),'random':![]}];async function searchProvider(_0x2b7ce9,_0x2ae648){const _0x4f81c8=a0_0x51744c,_0x54dcf6=_0x2b7ce9[_0x4f81c8(0x1c9)]?_0x2ae648+_0x4f81c8(0x1c2):_0x2ae648,_0x2f829b=await a0_0x52af45(_0x2b7ce9['base']+_0x4f81c8(0x1d8)+encodeURIComponent(_0x54dcf6)+'&limit=30',{'headers':{'User-Agent':UA,'Accept':'application/json'},'timeout':0x4e20});if(!_0x2f829b['ok'])throw new Error(_0x2b7ce9['name']+_0x4f81c8(0x1cd)+_0x2f829b[_0x4f81c8(0x1dd)]);const _0xdd8b0b=await _0x2f829b[_0x4f81c8(0x1e0)]();if(!Array[_0x4f81c8(0x1d3)](_0xdd8b0b))return[];return _0xdd8b0b['filter'](_0x547102=>_0x547102['file_url']&&/\.(jpe?g|png)$/i['test'](_0x547102['file_url']));}function a0_0x4244(){const _0x37a9ce=['status','4068960alaxsd','posts','json','join','╭─❏\x20「\x20HENTAI\x20」\x0a│\x20','4891041YCHHUD','provider','tags','replace','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0\x20Safari/537.36','catch','https://yande.re/post.json','error','15755eGXZXg','+order:random','24KvjDYh','1084JNXsRJ','length','Yande.re','5137440FhJgZw','58709DZdwQA','random','20FmZEMo','781884RJnlos','\x0a🏷️\x20*Tags:*\x20','\x20failed\x20with\x20status\x20','\x0a📦\x20*Source:*\x20','toLowerCase','8258442bddPwJ','reactKey','sort','isArray','\x20rating:explicit','chat','message','Yo,\x20drop\x20a\x20search\x20query,\x20fam!\x20🔍\x20Ex:\x20.hentai\x20hinata','?tags=','trim','slice','file_url','sendMessage'];a0_0x4244=function(){return _0x37a9ce;};return a0_0x4244();}async function searchHentai(_0x2d0137){const _0x43e6cb=a0_0x51744c,_0x5a75b6=_0x2d0137[_0x43e6cb(0x1d9)]()[_0x43e6cb(0x1cf)]()[_0x43e6cb(0x1bc)](/\s+/g,'_'),_0x11cdbd=[_0x5a75b6+_0x43e6cb(0x1d4),'*'+_0x5a75b6+'*\x20rating:explicit'];for(const _0x2ff8e8 of PROVIDERS){for(const _0x48548b of _0x11cdbd){try{const _0xe4bc07=await searchProvider(_0x2ff8e8,_0x48548b);if(_0xe4bc07[_0x43e6cb(0x1c5)])return{'provider':_0x2ff8e8['name'],'posts':_0xe4bc07};}catch{}}}return null;}export default async _0x3d04b9=>{const _0x1f12e9=a0_0x51744c,{client:_0x47772e,m:_0x59f8d2,text:_0x5917fc}=_0x3d04b9,_0x2a9721=_0x48b951=>{const _0x133f73=a0_0x490a;return _0x133f73(0x1b8)+_0x48b951+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';};if(!_0x5917fc)return await _0x47772e[_0x1f12e9(0x1dc)](_0x59f8d2[_0x1f12e9(0x1d5)],{'react':{'text':'❌','key':_0x59f8d2['reactKey']}})[_0x1f12e9(0x1be)](()=>{}),sendInteractive(_0x47772e,_0x59f8d2,_0x2a9721(_0x1f12e9(0x1d7)));await _0x47772e['sendMessage'](_0x59f8d2['chat'],{'react':{'text':'⌛','key':_0x59f8d2[_0x1f12e9(0x1d1)]}});try{const _0x33ed44=await searchHentai(_0x5917fc);if(!_0x33ed44)return await _0x47772e[_0x1f12e9(0x1dc)](_0x59f8d2[_0x1f12e9(0x1d5)],{'react':{'text':'❌','key':_0x59f8d2['reactKey']}})[_0x1f12e9(0x1be)](()=>{}),sendInteractive(_0x47772e,_0x59f8d2,_0x2a9721('No\x20results\x20found\x20for\x20your\x20query,\x20fam!\x20😢\x20Try\x20a\x20different\x20search\x20term.'));const _0x323036=[..._0x33ed44[_0x1f12e9(0x1df)]][_0x1f12e9(0x1d2)](()=>Math[_0x1f12e9(0x1c9)]()-0.5)[_0x1f12e9(0x1da)](0x0,0x2);for(const _0x39e643 of _0x323036){const _0x168391=(_0x39e643[_0x1f12e9(0x1bb)]||'')['split']('\x20')[_0x1f12e9(0x1da)](0x0,0x8)[_0x1f12e9(0x1b7)](',\x20');await _0x47772e[_0x1f12e9(0x1dc)](_0x59f8d2[_0x1f12e9(0x1d5)],{'image':{'url':_0x39e643[_0x1f12e9(0x1db)]},'caption':_0x2a9721('🎨\x20Hentai\x20Content\x0a\x0a🔍\x20*Search:*\x20'+_0x5917fc+_0x1f12e9(0x1cc)+_0x168391+_0x1f12e9(0x1ce)+_0x33ed44[_0x1f12e9(0x1ba)])});}await _0x47772e[_0x1f12e9(0x1dc)](_0x59f8d2['chat'],{'react':{'text':'✅','key':_0x59f8d2['reactKey']}})[_0x1f12e9(0x1be)](()=>{});}catch(_0x4f6276){return await _0x47772e[_0x1f12e9(0x1dc)](_0x59f8d2['chat'],{'react':{'text':'❌','key':_0x59f8d2[_0x1f12e9(0x1d1)]}})[_0x1f12e9(0x1be)](()=>{}),console[_0x1f12e9(0x1c0)]('Hentai\x20fetch\x20error:',_0x4f6276[_0x1f12e9(0x1d6)]),sendInteractive(_0x47772e,_0x59f8d2,_0x2a9721('Something\x20went\x20wrong.\x20Check\x20your\x20query\x20and\x20try\x20again!\x20😎'));}};
+import fetch from 'node-fetch';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+
+const PROVIDERS = [
+    { name: 'Konachan', base: 'https://konachan.com/post.json', random: true },
+    { name: 'Yande.re', base: 'https://yande.re/post.json', random: false }
+];
+
+async function searchProvider(provider, tags) {
+    const query = provider.random ? `${tags}+order:random` : tags;
+    const response = await fetch(`${provider.base}?tags=${encodeURIComponent(query)}&limit=30`, {
+        headers: { 'User-Agent': UA, Accept: 'application/json' },
+        timeout: 20000
+    });
+    if (!response.ok) throw new Error(`${provider.name} failed with status ${response.status}`);
+    const posts = await response.json();
+    if (!Array.isArray(posts)) return [];
+    return posts.filter((post) => post.file_url && /\.(jpe?g|png)$/i.test(post.file_url));
+}
+
+async function searchHentai(term) {
+    const tag = term.trim().toLowerCase().replace(/\s+/g, '_');
+    const attempts = [`${tag} rating:explicit`, `*${tag}* rating:explicit`];
+    for (const provider of PROVIDERS) {
+        for (const tags of attempts) {
+            try {
+                const posts = await searchProvider(provider, tags);
+                if (posts.length) return { provider: provider.name, posts };
+            } catch {}
+        }
+    }
+    return null;
+}
+
+export default async (context) => {
+    const { client, m, text } = context;
+
+    const formatStylishReply = (message) => {
+        return `╭─❏ 「 HENTAI 」
+│ ${message}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+    };
+
+    if (!text) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        return sendInteractive(client, m, formatStylishReply("Yo, drop a search query, fam! 🔍 Ex: .hentai hinata"));
+    }
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+    try {
+        const result = await searchHentai(text);
+        if (!result) {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, formatStylishReply("No results found for your query, fam! 😢 Try a different search term."));
+        }
+
+        const picked = [...result.posts].sort(() => Math.random() - 0.5).slice(0, 2);
+
+        for (const post of picked) {
+            const tags = (post.tags || '').split(' ').slice(0, 8).join(', ');
+            await client.sendMessage(m.chat, {
+                image: { url: post.file_url },
+                caption: formatStylishReply(`🎨 Hentai Content\n\n🔍 *Search:* ${text}\n🏷️ *Tags:* ${tags}\n📦 *Source:* ${result.provider}`)
+            });
+        }
+
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+    } catch (e) {
+        await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+        console.error('Hentai fetch error:', e.message);
+        return sendInteractive(client, m, formatStylishReply('Something went wrong. Check your query and try again! 😎'));
+    }
+};

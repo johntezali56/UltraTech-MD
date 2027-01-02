@@ -1,1 +1,48 @@
-(function(_0x57115e,_0x13a09d){const _0x2bad22=a0_0x43ab,_0x1d89f2=_0x57115e();while(!![]){try{const _0x18bc3e=-parseInt(_0x2bad22(0xc5))/0x1+parseInt(_0x2bad22(0xc3))/0x2*(parseInt(_0x2bad22(0xc1))/0x3)+-parseInt(_0x2bad22(0xc4))/0x4+parseInt(_0x2bad22(0xbe))/0x5+parseInt(_0x2bad22(0xb6))/0x6*(-parseInt(_0x2bad22(0xba))/0x7)+parseInt(_0x2bad22(0xc8))/0x8+parseInt(_0x2bad22(0xd0))/0x9*(parseInt(_0x2bad22(0xb5))/0xa);if(_0x18bc3e===_0x13a09d)break;else _0x1d89f2['push'](_0x1d89f2['shift']());}catch(_0x43a2ad){_0x1d89f2['push'](_0x1d89f2['shift']());}}}(a0_0x2aa6,0x23454));import a0_0x40001a from'../../utilities/botUtil/ownerAccess.js';import{getDeviceMode}from'../../libraries/deviceMode.js';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x43ab(_0x49d62c,_0x21c001){_0x49d62c=_0x49d62c-0xb3;const _0x2aa6dc=a0_0x2aa6();let _0x43aba0=_0x2aa6dc[_0x49d62c];return _0x43aba0;}function a0_0x2aa6(){const _0x21269b=['reply','63JebKWx','None\x20❌','25160dCANEs','875384usWqdQ','186550fkEIuI','mystatus\x20contacts','includes','286984KWgcie','send','contact_blacklist','Status\x20privacy\x20updated\x20to:\x20*','setBody','chat','addButton','user','9BCXuon','message','mystatus\x20none','2280020MoNLPS','45018sIikwC','╭─❏\x20「\x20STATUS\x20PRIVACY」\x0a│\x20','slice','sendMessage','63Zogfoh','reactKey','none','mystatus\x20contact_blacklist\x0a│\x20','446680EmzaLn','updateStatusPrivacy'];a0_0x2aa6=function(){return _0x21269b;};return a0_0x2aa6();}import{ButtonV2}from'@whiskeysockets/baileys';export default async _0x192e40=>{await a0_0x40001a(_0x192e40,async()=>{const _0x3f0d81=a0_0x43ab,{client:_0x2b946e,m:_0x3ac84e,args:_0x4f246b,prefix:_0x5815c1}=_0x192e40;await _0x2b946e['sendMessage'](_0x3ac84e[_0x3f0d81(0xcd)],{'react':{'text':'⌛','key':_0x3ac84e[_0x3f0d81(0xbb)]}});const _0x47cd73=_0x4770d0=>_0x3f0d81(0xb7)+_0x4770d0+'\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃',_0x186802=['all','contacts',_0x3f0d81(0xca),_0x3f0d81(0xbc)],_0x4c0aa4=(_0x4f246b[0x0]||'')['toLowerCase']();if(_0x186802[_0x3f0d81(0xc7)](_0x4c0aa4))try{return await _0x2b946e[_0x3f0d81(0xb9)](_0x3ac84e['chat'],{'react':{'text':'⌛','key':_0x3ac84e['reactKey']}}),await _0x2b946e[_0x3f0d81(0xbf)](_0x4c0aa4),await _0x2b946e['sendMessage'](_0x3ac84e[_0x3f0d81(0xcd)],{'react':{'text':'✅','key':_0x3ac84e['reactKey']}}),_0x3ac84e['reply'](_0x47cd73(_0x3f0d81(0xcb)+_0x4c0aa4+'*'));}catch(_0x5acde2){return await _0x2b946e[_0x3f0d81(0xb9)](_0x3ac84e[_0x3f0d81(0xcd)],{'react':{'text':'❌','key':_0x3ac84e[_0x3f0d81(0xbb)]}}),_0x3ac84e[_0x3f0d81(0xc0)](_0x47cd73('Failed:\x20'+_0x5acde2[_0x3f0d81(0xb3)]?.[_0x3f0d81(0xb8)](0x0,0x3c)));}const _0x2a53b8=_0x47cd73('Who\x20can\x20see\x20your\x20status?\x0a\x0a│\x20'+_0x5815c1+'mystatus\x20all\x0a│\x20'+_0x5815c1+'mystatus\x20contacts\x0a│\x20'+_0x5815c1+_0x3f0d81(0xbd)+_0x5815c1+_0x3f0d81(0xb4)),_0x2d9dd1=await getDeviceMode();if(_0x2d9dd1==='ios')return await _0x2b946e[_0x3f0d81(0xb9)](_0x3ac84e['chat'],{'react':{'text':'📋','key':_0x3ac84e[_0x3f0d81(0xbb)]}}),await sendInteractive(_0x2b946e,_0x3ac84e,_0x2a53b8);try{const _0x41b245=new ButtonV2(_0x2b946e);_0x41b245[_0x3f0d81(0xcc)](_0x2a53b8)[_0x3f0d81(0xce)]('All\x20✅',_0x5815c1+'mystatus\x20all')[_0x3f0d81(0xce)]('Contacts\x20👥',_0x5815c1+_0x3f0d81(0xc6))[_0x3f0d81(0xce)](_0x3f0d81(0xc2),_0x5815c1+'mystatus\x20none'),await _0x41b245[_0x3f0d81(0xc9)](_0x3ac84e[_0x3f0d81(0xcd)],{'userJid':_0x2b946e[_0x3f0d81(0xcf)]?.['id']||''}),await _0x2b946e[_0x3f0d81(0xb9)](_0x3ac84e[_0x3f0d81(0xcd)],{'react':{'text':'✅','key':_0x3ac84e[_0x3f0d81(0xbb)]}});}catch{await sendInteractive(_0x2b946e,_0x3ac84e,_0x2a53b8),await _0x2b946e[_0x3f0d81(0xb9)](_0x3ac84e['chat'],{'react':{'text':'✅','key':_0x3ac84e[_0x3f0d81(0xbb)]}});}});};
+import ownerGuard from '../../utilities/botUtil/ownerAccess.js';
+import { getDeviceMode } from '../../libraries/deviceMode.js';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+import { ButtonV2 } from '@whiskeysockets/baileys';
+
+export default async (context) => {
+    await ownerGuard(context, async () => {
+        const { client, m, args, prefix } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+        const fmt = (msg) => `╭─❏ 「 STATUS PRIVACY」\n│ ${msg}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+        const options = ['all', 'contacts', 'contact_blacklist', 'none'];
+        const value = (args[0] || '').toLowerCase();
+
+        if (options.includes(value)) {
+            try {
+                await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+                await client.updateStatusPrivacy(value);
+                await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                return m.reply(fmt(`Status privacy updated to: *${value}*`));
+            } catch (e) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+                return m.reply(fmt(`Failed: ${e.message?.slice(0, 60)}`));
+            }
+        }
+
+        const bodyText = fmt(`Who can see your status?\n\n│ ${prefix}mystatus all\n│ ${prefix}mystatus contacts\n│ ${prefix}mystatus contact_blacklist\n│ ${prefix}mystatus none`);
+        const _devMode = await getDeviceMode();
+        if (_devMode === 'ios') {
+            await client.sendMessage(m.chat, { react: { text: '📋', key: m.reactKey } });
+            return await sendInteractive(client, m, bodyText);
+        }
+
+        try {
+            const btnV2 = new ButtonV2(client);
+            btnV2.setBody(bodyText)
+
+                .addButton('All ✅', `${prefix}mystatus all`)
+                .addButton('Contacts 👥', `${prefix}mystatus contacts`)
+                .addButton('None ❌', `${prefix}mystatus none`);
+            await btnV2.send(m.chat, { userJid: client.user?.id || '' });
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        } catch {
+            await sendInteractive(client, m, bodyText);
+            await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+        }
+    });
+};

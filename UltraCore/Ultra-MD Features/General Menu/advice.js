@@ -1,1 +1,25 @@
-const a0_0x4891de=a0_0x4291;(function(_0x5782c3,_0x4fb03f){const _0x510c14=a0_0x4291,_0x369c75=_0x5782c3();while(!![]){try{const _0x37e6f6=-parseInt(_0x510c14(0x11b))/0x1*(-parseInt(_0x510c14(0x118))/0x2)+-parseInt(_0x510c14(0x10f))/0x3*(parseInt(_0x510c14(0x10b))/0x4)+-parseInt(_0x510c14(0x11a))/0x5*(parseInt(_0x510c14(0x10d))/0x6)+parseInt(_0x510c14(0x107))/0x7*(-parseInt(_0x510c14(0x108))/0x8)+parseInt(_0x510c14(0x112))/0x9+-parseInt(_0x510c14(0x116))/0xa+parseInt(_0x510c14(0x114))/0xb;if(_0x37e6f6===_0x4fb03f)break;else _0x369c75['push'](_0x369c75['shift']());}catch(_0x1c6fab){_0x369c75['push'](_0x369c75['shift']());}}}(a0_0x5f5b,0x256c5));import a0_0x5a36e1 from'axios';function a0_0x4291(_0x3dc5d7,_0x56eecd){_0x3dc5d7=_0x3dc5d7-0x105;const _0x5f5b4f=a0_0x5f5b();let _0x429136=_0x5f5b4f[_0x3dc5d7];return _0x429136;}import{sendInteractive}from'../../libraries/sendInteractive.js';export default{'name':a0_0x4891de(0x10c),'aliases':[a0_0x4891de(0x10e),a0_0x4891de(0x10a),a0_0x4891de(0x113)],'description':a0_0x4891de(0x105),'run':async _0x311ccc=>{const _0x41010e=a0_0x4891de,{client:_0xbfb4ac,m:_0x4946ff}=_0x311ccc;await _0xbfb4ac['sendMessage'](_0x4946ff[_0x41010e(0x110)],{'react':{'text':'⌛','key':_0x4946ff[_0x41010e(0x117)]}});try{const _0x27a37f=await a0_0x5a36e1['get'](_0x41010e(0x11d),{'timeout':0x1f40}),_0x520746=_0x27a37f['data']?.[_0x41010e(0x115)]?.[_0x41010e(0x10c)]||_0x41010e(0x11c);return await _0xbfb4ac[_0x41010e(0x106)](_0x4946ff['chat'],{'react':{'text':'⌛','key':_0x4946ff[_0x41010e(0x117)]}}),sendInteractive(_0xbfb4ac,_0x4946ff,'╭─❏\x20「\x20Aᴅᴠɪᴄᴇ」\x0a│\x0a│\x20💡\x20'+_0x520746+_0x41010e(0x119));}catch{return await _0xbfb4ac[_0x41010e(0x106)](_0x4946ff['chat'],{'react':{'text':'❌','key':_0x4946ff[_0x41010e(0x117)]}})[_0x41010e(0x111)](()=>{}),sendInteractive(_0xbfb4ac,_0x4946ff,_0x41010e(0x109));}}};function a0_0x5f5b(){const _0x27f5ba=['Get\x20a\x20random\x20piece\x20of\x20life\x20advice','sendMessage','196nMqsTM','58928DLHelY','╭─❏\x20「\x20Aᴅᴠɪᴄᴇ」\x0a│\x0a│\x20My\x20advice?\x20Try\x20again\x20later.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','lifetip','44AGVvYY','advice','463938kOTUXr','tip','80697egLxRq','chat','catch','741105wJZISA','suggest','4791237lXukNC','slip','431370MwdcLB','reactKey','103188xytTZD','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','5CuYGfK','5rFKusH','Stop\x20asking\x20for\x20advice\x20and\x20figure\x20it\x20out.','https://api.adviceslip.com/advice'];a0_0x5f5b=function(){return _0x27f5ba;};return a0_0x5f5b();}
+import axios from 'axios';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+export default {
+    name: 'advice',
+    aliases: ['tip', 'lifetip', 'suggest'],
+    description: 'Get a random piece of life advice',
+    run: async (context) => {
+        const { client, m } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+        try {
+            const res = await axios.get('https://api.adviceslip.com/advice', { timeout: 8000 });
+            const advice = res.data?.slip?.advice || 'Stop asking for advice and figure it out.';
+            await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+            return sendInteractive(client, m, `╭─❏ 「 Aᴅᴠɪᴄᴇ」
+│
+│ 💡 ${advice}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        } catch {
+            await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            return sendInteractive(client, m, `╭─❏ 「 Aᴅᴠɪᴄᴇ」
+│
+│ My advice? Try again later.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+        }
+    }
+};

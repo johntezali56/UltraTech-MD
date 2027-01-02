@@ -1,1 +1,27 @@
-(function(_0x1b49af,_0x3d6195){const _0x59b932=a0_0x4594,_0x29c17e=_0x1b49af();while(!![]){try{const _0x5a1237=-parseInt(_0x59b932(0x8d))/0x1+parseInt(_0x59b932(0x82))/0x2+parseInt(_0x59b932(0x85))/0x3+-parseInt(_0x59b932(0x93))/0x4*(-parseInt(_0x59b932(0x8c))/0x5)+-parseInt(_0x59b932(0x91))/0x6*(-parseInt(_0x59b932(0x97))/0x7)+-parseInt(_0x59b932(0x92))/0x8+-parseInt(_0x59b932(0x94))/0x9*(-parseInt(_0x59b932(0x96))/0xa);if(_0x5a1237===_0x3d6195)break;else _0x29c17e['push'](_0x29c17e['shift']());}catch(_0x2f1a6a){_0x29c17e['push'](_0x29c17e['shift']());}}}(a0_0x46d2,0xb130c));function a0_0x4594(_0x3bb18e,_0x2a9a34){_0x3bb18e=_0x3bb18e-0x80;const _0x46d28e=a0_0x46d2();let _0x459446=_0x46d28e[_0x3bb18e];return _0x459446;}import a0_0x1f9b81 from'wikipedia';import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x46d2(){const _0x2186de=['1451310OvbxQI','catch','log','page','57576LzDdcR','10565272OjNLKG','7000XrefNn','27vUMsVW','summary','2641670ehkUyx','945uELLxG','╭─❏\x20「\x20USAGE\x20」\x0a│\x20Provide\x20a\x20term\x20to\x20search.\x0a│\x20E.g:\x20What\x20is\x20JavaScript!\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','title','28888PyuJFL','reactKey','\x0a│\x20Desc:\x20','1482258GxQmSL','╭─❏\x20「\x20WIKIPEDIA」\x0a│\x20Title:\x20','sendMessage','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','\x0a│\x20\x0a│\x20URL:\x20','chat','\x0a│\x20\x0a│\x20Summary:\x20','2575kHJzdW'];a0_0x46d2=function(){return _0x2186de;};return a0_0x46d2();}export default async _0x50aa1f=>{const _0x1c721f=a0_0x4594,{client:_0x507180,m:_0x4fac25,text:_0x18bbff}=_0x50aa1f;await _0x507180[_0x1c721f(0x87)](_0x4fac25['chat'],{'react':{'text':'⌛','key':_0x4fac25[_0x1c721f(0x83)]}});try{if(!_0x18bbff)return await _0x507180[_0x1c721f(0x87)](_0x4fac25['chat'],{'react':{'text':'❌','key':_0x4fac25[_0x1c721f(0x83)]}})[_0x1c721f(0x8e)](()=>{}),sendInteractive(_0x507180,_0x4fac25,_0x1c721f(0x80));const _0x40a0bc=await a0_0x1f9b81[_0x1c721f(0x95)](_0x18bbff),_0x5ea15d=_0x1c721f(0x86)+_0x40a0bc[_0x1c721f(0x81)]+_0x1c721f(0x84)+_0x40a0bc['description']+_0x1c721f(0x8b)+_0x40a0bc['extract']+_0x1c721f(0x89)+_0x40a0bc['content_urls']['mobile'][_0x1c721f(0x90)]+_0x1c721f(0x88);sendInteractive(_0x507180,_0x4fac25,_0x5ea15d);}catch(_0x3a6ae8){return await _0x507180[_0x1c721f(0x87)](_0x4fac25[_0x1c721f(0x8a)],{'react':{'text':'❌','key':_0x4fac25['reactKey']}})['catch'](()=>{}),console[_0x1c721f(0x8f)](_0x3a6ae8),sendInteractive(_0x507180,_0x4fac25,'╭─❏\x20「\x20WIKI\x20」\x0a│\x20Got\x20404.\x20Couldn\x27t\x20find\x20anything,\x20try\x20harder.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃');}};
+import wiki from 'wikipedia';
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+export default async (context) => {
+
+const { client, m, text } = context;
+await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+
+
+
+        try {
+            if (!text) {
+                await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+                return sendInteractive(client, m, `╭─❏ 「 USAGE 」
+│ Provide a term to search.\n│ E.g: What is JavaScript!\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+            }
+            const con = await wiki.summary(text);
+            const texa = `╭─❏ 「 WIKIPEDIA」
+│ Title: ${con.title}\n│ Desc: ${con.description}\n│ \n│ Summary: ${con.extract}\n│ \n│ URL: ${con.content_urls.mobile.page}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+            sendInteractive(client, m, texa)
+        } catch (err) {
+    await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+            console.log(err)
+            return sendInteractive(client, m, `╭─❏ 「 WIKI 」
+│ Got 404. Couldn't find anything, try harder.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+        }
+    }

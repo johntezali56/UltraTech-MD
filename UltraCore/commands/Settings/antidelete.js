@@ -1,1 +1,9 @@
-const a0_0x57d576=a0_0x5498;function a0_0x5f0b(){const _0x1d974a=['204918UXHbRx','592606fiswEk','3lRnEEG','983104ndgWLa','9zCwYUA','7wmpUQh','object','1537554BILcTJ','map','1305180cmNkIv','286565XYifWU','490828necFAH'];a0_0x5f0b=function(){return _0x1d974a;};return a0_0x5f0b();}(function(_0x15b8ca,_0x48ab5d){const _0x35ae1=a0_0x5498,_0x1163b3=_0x15b8ca();while(!![]){try{const _0x40c164=-parseInt(_0x35ae1(0x1c3))/0x1+parseInt(_0x35ae1(0x1c4))/0x2+-parseInt(_0x35ae1(0x1b9))/0x3*(-parseInt(_0x35ae1(0x1c2))/0x4)+-parseInt(_0x35ae1(0x1c1))/0x5+parseInt(_0x35ae1(0x1be))/0x6*(parseInt(_0x35ae1(0x1bc))/0x7)+-parseInt(_0x35ae1(0x1ba))/0x8*(parseInt(_0x35ae1(0x1bb))/0x9)+-parseInt(_0x35ae1(0x1c0))/0xa;if(_0x40c164===_0x48ab5d)break;else _0x1163b3['push'](_0x1163b3['shift']());}catch(_0x1b29c3){_0x1163b3['push'](_0x1163b3['shift']());}}}(a0_0x5f0b,0x26f90));import*as a0_0x2a1f5e from'../../features/settings/antidelete.js';function a0_0x5498(_0x144a78,_0x400302){_0x144a78=_0x144a78-0x1b9;const _0x5f0b29=a0_0x5f0b();let _0x549819=_0x5f0b29[_0x144a78];return _0x549819;}const sourcePlugin=a0_0x2a1f5e['default']??a0_0x2a1f5e,legacyCategory='Settings\x20Menu',wrappedPlugin=Array['isArray'](sourcePlugin)?sourcePlugin[a0_0x57d576(0x1bf)](_0x4d910d=>_0x4d910d&&typeof _0x4d910d===a0_0x57d576(0x1bd)?{..._0x4d910d,'__legacyCategory':legacyCategory}:_0x4d910d):sourcePlugin&&typeof sourcePlugin==='object'?{...sourcePlugin,'__legacyCategory':legacyCategory}:sourcePlugin;export default wrappedPlugin;
+import * as sourceModule from "../../features/settings/antidelete.js";
+const sourcePlugin = sourceModule.default ?? sourceModule;
+const legacyCategory = "Settings Menu";
+const wrappedPlugin = Array.isArray(sourcePlugin)
+  ? sourcePlugin.map(item => item && typeof item === 'object' ? { ...item, __legacyCategory: legacyCategory } : item)
+  : sourcePlugin && typeof sourcePlugin === 'object'
+    ? { ...sourcePlugin, __legacyCategory: legacyCategory }
+    : sourcePlugin;
+export default wrappedPlugin;

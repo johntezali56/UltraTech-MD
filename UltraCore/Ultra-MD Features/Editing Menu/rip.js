@@ -1,1 +1,42 @@
-function a0_0x65a9(_0xcc9fdd,_0x363f5e){_0xcc9fdd=_0xcc9fdd-0x14a;const _0x2a47e5=a0_0x2a47();let _0x65a9ad=_0x2a47e5[_0xcc9fdd];return _0x65a9ad;}const a0_0xad6f40=a0_0x65a9;(function(_0x156ab4,_0x27306c){const _0x5782dd=a0_0x65a9,_0x169231=_0x156ab4();while(!![]){try{const _0x48c808=-parseInt(_0x5782dd(0x15b))/0x1*(-parseInt(_0x5782dd(0x153))/0x2)+parseInt(_0x5782dd(0x14e))/0x3*(parseInt(_0x5782dd(0x154))/0x4)+parseInt(_0x5782dd(0x152))/0x5+-parseInt(_0x5782dd(0x160))/0x6*(-parseInt(_0x5782dd(0x158))/0x7)+-parseInt(_0x5782dd(0x14d))/0x8+-parseInt(_0x5782dd(0x157))/0x9+parseInt(_0x5782dd(0x155))/0xa*(-parseInt(_0x5782dd(0x15e))/0xb);if(_0x48c808===_0x27306c)break;else _0x169231['push'](_0x169231['shift']());}catch(_0x1a7313){_0x169231['push'](_0x169231['shift']());}}}(a0_0x2a47,0x93ff0));import{sendInteractive}from'../../libraries/sendInteractive.js';let canvacord=null;function a0_0x2a47(){const _0x31d2a5=['chat','18362cfuSGh','rip','sendMessage','473fHewaL','Canvacord','1374sktNps','image','canvacord','quoted','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','default','2335344BxVMFq','3YISvjl','reactKey','profilePictureUrl','╭─❏\x20「\x20ERROR」\x0a│\x20Something\x20went\x20wrong.\x20Please\x20try\x20again.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','4889975QHinjE','120gQBcWv','3266976tMSver','503610uyExKS','sender','9249732YGmAgs','36526rgENrr','https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg'];a0_0x2a47=function(){return _0x31d2a5;};return a0_0x2a47();}try{canvacord=(await import('canvacord'))[a0_0xad6f40(0x14c)]??await import(a0_0xad6f40(0x162));}catch{}export default async _0x2ca47b=>{const _0x4c913e=a0_0xad6f40,{client:_0x27408e,m:_0x5bdaa0,Tag:_0x15f37b,botname:_0x555cf3}=_0x2ca47b;await _0x27408e[_0x4c913e(0x15d)](_0x5bdaa0['chat'],{'react':{'text':'⌛','key':_0x5bdaa0[_0x4c913e(0x14f)]}});let _0x1a1cbd='╭─❏\x20「\x20RIP」\x0a│\x20Converted\x20By\x20'+_0x555cf3+_0x4c913e(0x14b);await _0x27408e[_0x4c913e(0x15d)](_0x5bdaa0[_0x4c913e(0x15a)],{'react':{'text':'⌛','key':_0x5bdaa0['reactKey']}});try{if(_0x5bdaa0['quoted']){try{img=await _0x27408e['profilePictureUrl'](_0x5bdaa0[_0x4c913e(0x14a)][_0x4c913e(0x156)],_0x4c913e(0x161));}catch{img='https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg';}result=await canvacord[_0x4c913e(0x15f)]['rip'](img);}else{if(_0x15f37b){try{ppuser=await _0x27408e[_0x4c913e(0x150)](_0x15f37b[0x0]||_0x5bdaa0[_0x4c913e(0x156)],_0x4c913e(0x161));}catch{ppuser=_0x4c913e(0x159);}result=await canvacord[_0x4c913e(0x15f)][_0x4c913e(0x15c)](ppuser);}}await _0x27408e[_0x4c913e(0x15d)](_0x5bdaa0['chat'],{'image':result,'caption':_0x1a1cbd}),await _0x27408e[_0x4c913e(0x15d)](_0x5bdaa0['chat'],{'react':{'text':'✅','key':_0x5bdaa0[_0x4c913e(0x14f)]}});}catch(_0x43238e){await _0x27408e['sendMessage'](_0x5bdaa0[_0x4c913e(0x15a)],{'react':{'text':'❌','key':_0x5bdaa0[_0x4c913e(0x14f)]}}),sendInteractive(_0x27408e,_0x5bdaa0,_0x4c913e(0x151));}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+let canvacord = null; try { canvacord = (await import("canvacord")).default ?? (await import("canvacord")); } catch {}
+
+export default async (context) => {
+        const { client, m, Tag, botname } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+let cap = `╭─❏ 「 RIP」
+│ Converted By ${botname}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+
+try {
+
+        if (m.quoted) {
+            try {
+                img = await client.profilePictureUrl(m.quoted.sender, 'image')
+            } catch {
+                img = "https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg"
+            }
+                        result = await canvacord.Canvacord.rip(img);
+        } else if (Tag) {
+            try {
+                ppuser = await client.profilePictureUrl(Tag[0] || m.sender, 'image')
+            } catch {
+                ppuser = 'https://telegra.ph/file/9521e9ee2fdbd0d6f4f1c.jpg'
+            }
+                        result = await canvacord.Canvacord.rip(ppuser);
+        } 
+
+
+        await client.sendMessage(m.chat, { image: result, caption: cap });
+        await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+} catch (e) {
+
+await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } });
+sendInteractive(client, m, `╭─❏ 「 ERROR」
+│ Something went wrong. Please try again.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`)
+
+}
+    }

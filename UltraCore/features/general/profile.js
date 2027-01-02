@@ -1,1 +1,72 @@
-const a0_0x57b935=a0_0x46d8;(function(_0x3e2689,_0x169ecc){const _0x533dd3=a0_0x46d8,_0x5ee01d=_0x3e2689();while(!![]){try{const _0x4e77bf=-parseInt(_0x533dd3(0x1cb))/0x1+-parseInt(_0x533dd3(0x1ab))/0x2+parseInt(_0x533dd3(0x1ae))/0x3+-parseInt(_0x533dd3(0x1ca))/0x4+parseInt(_0x533dd3(0x1ad))/0x5*(parseInt(_0x533dd3(0x1bc))/0x6)+parseInt(_0x533dd3(0x1b2))/0x7+parseInt(_0x533dd3(0x1c1))/0x8*(parseInt(_0x533dd3(0x1c9))/0x9);if(_0x4e77bf===_0x169ecc)break;else _0x5ee01d['push'](_0x5ee01d['shift']());}catch(_0x48ebb4){_0x5ee01d['push'](_0x5ee01d['shift']());}}}(a0_0x2490,0x3e988));import{sendInteractive}from'../../libraries/sendInteractive.js';function a0_0x46d8(_0x116292,_0xe91505){_0x116292=_0x116292-0x1aa;const _0x2490fb=a0_0x2490();let _0x46d80c=_0x2490fb[_0x116292];return _0x46d80c;}function a0_0x2490(){const _0x15efee=['@s.whatsapp.net','No\x20description\x20set.','reactKey','includes','7273432nLUOqW','chat','pfp','Profile\x20error:','split','desc','sendMessage','Get\x20profile\x20picture.\x20In\x20a\x20group\x20with\x20no\x20args,\x20sends\x20the\x20group\x20pic\x20and\x20description.','9PvvZbI','731108VrBbGz','418717pNQBzP','mentionedJid','test','getpp','871830JwztTC','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','492755cWWoXN','415977ZtYVwg','catch','profilePictureUrl','isGroup','342027xSrMmf','subject','startsWith','╭─❏\x20「\x20ERROR\x20」\x0a│\x20\x0a│\x20Failed\x20to\x20fetch\x20profile.\x0a│\x20The\x20user\x20probably\x20blocked\x20you\x20or\x0a│\x20their\x20privacy\x20settings\x20are\x20stricter\x0a│\x20than\x20your\x20intelligence.\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','getName','error','groupMetadata','sender','substring','quoted','12MpWBbQ'];a0_0x2490=function(){return _0x15efee;};return a0_0x2490();}export default{'name':'profile','aliases':[a0_0x57b935(0x1aa),'pp',a0_0x57b935(0x1c3)],'description':a0_0x57b935(0x1c8),'run':async _0x2e247f=>{const _0x4d4fa6=a0_0x57b935,{client:_0x436ec1,m:_0x5755f8,text:_0x256d31,pict:_0x406803}=_0x2e247f;await _0x436ec1[_0x4d4fa6(0x1c7)](_0x5755f8[_0x4d4fa6(0x1c2)],{'react':{'text':'⏳','key':_0x5755f8[_0x4d4fa6(0x1bf)]}});try{if(_0x5755f8[_0x4d4fa6(0x1b1)]&&!_0x256d31&&!_0x5755f8[_0x4d4fa6(0x1bb)]){const _0x3b5a14=await _0x436ec1[_0x4d4fa6(0x1b8)](_0x5755f8[_0x4d4fa6(0x1c2)]);let _0x145212=_0x406803;try{_0x145212=await _0x436ec1[_0x4d4fa6(0x1b0)](_0x5755f8[_0x4d4fa6(0x1c2)],'image');}catch{}const _0x27ae3d=_0x3b5a14[_0x4d4fa6(0x1c6)]&&_0x3b5a14[_0x4d4fa6(0x1c6)]['toString']()['trim']()||_0x4d4fa6(0x1be);await _0x436ec1['sendMessage'](_0x5755f8['chat'],{'image':{'url':_0x145212},'caption':'╭─❏\x20「\x20GROUP\x20PIC\x20」\x0a│\x20\x0a│\x20*'+_0x3b5a14[_0x4d4fa6(0x1b3)]+'*\x0a│\x20\x0a│\x20'+_0x27ae3d+_0x4d4fa6(0x1ac)}),await _0x436ec1[_0x4d4fa6(0x1c7)](_0x5755f8[_0x4d4fa6(0x1c2)],{'react':{'text':'✅','key':_0x5755f8[_0x4d4fa6(0x1bf)]}});return;}let _0x17efdd=_0x5755f8[_0x4d4fa6(0x1b9)];if(_0x5755f8['quoted'])_0x17efdd=_0x5755f8['quoted'][_0x4d4fa6(0x1b9)];else{if(_0x256d31){if(_0x256d31[_0x4d4fa6(0x1c0)]('@')){const _0x3c7c28=_0x5755f8[_0x4d4fa6(0x1cc)]&&_0x5755f8['mentionedJid'][0x0];if(_0x3c7c28)_0x17efdd=_0x3c7c28;}else{const _0x19cacb=_0x256d31['replace'](/\s+/g,'')['replace'](/[^\d+]/g,'');if(/^\+?\d{10,15}$/[_0x4d4fa6(0x1cd)](_0x19cacb)){let _0x4f87a2=_0x19cacb;if(_0x4f87a2[_0x4d4fa6(0x1b4)]('+'))_0x4f87a2=_0x4f87a2[_0x4d4fa6(0x1ba)](0x1);_0x17efdd=_0x4f87a2[_0x4d4fa6(0x1c0)]('@')?_0x4f87a2:_0x4f87a2+_0x4d4fa6(0x1bd);}}}}let _0x4469fe;try{const _0x5718b1=await _0x436ec1[_0x4d4fa6(0x1b6)](_0x17efdd);_0x4469fe=_0x5718b1||_0x17efdd[_0x4d4fa6(0x1c5)]('@')[0x0];}catch{_0x4469fe=_0x17efdd['split']('@')[0x0];}let _0xb1e711=_0x406803;try{_0xb1e711=await _0x436ec1['profilePictureUrl'](_0x17efdd,'image');}catch{}await _0x436ec1['sendMessage'](_0x5755f8[_0x4d4fa6(0x1c2)],{'image':{'url':_0xb1e711},'caption':'╭─❏\x20「\x20PROFILE\x20」\x0a│\x20\x0a│\x20'+_0x4469fe+_0x4d4fa6(0x1ac),'mentions':_0x17efdd!==_0x5755f8[_0x4d4fa6(0x1b9)]?[_0x17efdd]:[]}),await _0x436ec1[_0x4d4fa6(0x1c7)](_0x5755f8[_0x4d4fa6(0x1c2)],{'react':{'text':'✅','key':_0x5755f8[_0x4d4fa6(0x1bf)]}});}catch(_0x15dd9c){await _0x436ec1[_0x4d4fa6(0x1c7)](_0x5755f8[_0x4d4fa6(0x1c2)],{'react':{'text':'❌','key':_0x5755f8[_0x4d4fa6(0x1bf)]}})[_0x4d4fa6(0x1af)](()=>{}),console[_0x4d4fa6(0x1b7)](_0x4d4fa6(0x1c4),_0x15dd9c),await sendInteractive(_0x436ec1,_0x5755f8,_0x4d4fa6(0x1b5));}}};
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+  export default {
+      name: 'profile',
+      aliases: ['getpp', 'pp', 'pfp'],
+      description: 'Get profile picture. In a group with no args, sends the group pic and description.',
+      run: async (context) => {
+          const { client, m, text, pict } = context;
+          await client.sendMessage(m.chat, { react: { text: '⏳', key: m.reactKey } });
+
+          try {
+              if (m.isGroup && !text && !m.quoted) {
+                  const meta = await client.groupMetadata(m.chat);
+                  let ppUrl = pict;
+                  try {
+                      ppUrl = await client.profilePictureUrl(m.chat, 'image');
+                  } catch {}
+                  const desc = (meta.desc && meta.desc.toString().trim()) || 'No description set.';
+                  await client.sendMessage(m.chat, {
+                      image: { url: ppUrl },
+                      caption: `╭─❏ 「 GROUP PIC 」\n│ \n│ *${meta.subject}*\n│ \n│ ${desc}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`
+                  });
+                  await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+                  return;
+              }
+
+              let targetUser = m.sender;
+
+              if (m.quoted) {
+                  targetUser = m.quoted.sender;
+              } else if (text) {
+                  if (text.includes('@')) {
+                      const mentionedJid = m.mentionedJid && m.mentionedJid[0];
+                      if (mentionedJid) targetUser = mentionedJid;
+                  } else {
+                      const cleanedNumber = text.replace(/\s+/g, '').replace(/[^\d+]/g, '');
+                      if (/^\+?\d{10,15}$/.test(cleanedNumber)) {
+                          let formattedNumber = cleanedNumber;
+                          if (formattedNumber.startsWith('+')) formattedNumber = formattedNumber.substring(1);
+                          targetUser = formattedNumber.includes('@') ? formattedNumber : `${formattedNumber}@s.whatsapp.net`;
+                      }
+                  }
+              }
+
+              let displayName;
+              try {
+                  const profileName = await client.getName(targetUser);
+                  displayName = profileName || targetUser.split('@')[0];
+              } catch {
+                  displayName = targetUser.split('@')[0];
+              }
+
+              let ppUrl = pict;
+              try {
+                  ppUrl = await client.profilePictureUrl(targetUser, 'image');
+              } catch {}
+
+              await client.sendMessage(m.chat, {
+                  image: { url: ppUrl },
+                  caption: `╭─❏ 「 PROFILE 」\n│ \n│ ${displayName}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`,
+                  mentions: targetUser !== m.sender ? [targetUser] : []
+              });
+              await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } });
+
+          } catch (error) {
+              await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+              console.error('Profile error:', error);
+              await sendInteractive(client, m, `╭─❏ 「 ERROR 」\n│ \n│ Failed to fetch profile.\n│ The user probably blocked you or\n│ their privacy settings are stricter\n│ than your intelligence.\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`);
+          }
+      }
+  };
+  

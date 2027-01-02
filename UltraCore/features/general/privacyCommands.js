@@ -1,1 +1,42 @@
-function a0_0xe9d7(){const _0x496f0b=['2790224HRcaKK','3958QifZpk','toLowerCase','135751TOhgsP','privmenu','4500zUyDoJ','𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','20AUuruw','prefix','Vault','6183876crZTye','9334948ZSjpLQ','1275hKcDBU','PRIVACY\x20MENU','12840HJACxY','4324991battCQ','reactKey','map','sendMessage','Displays\x20only\x20the\x20Privacy\x20menu','commands','join','privacymenu','5ZNkVDe'];a0_0xe9d7=function(){return _0x496f0b;};return a0_0xe9d7();}const a0_0x4da684=a0_0x2816;(function(_0x3231e4,_0x54a180){const _0x2ec84a=a0_0x2816,_0x1c0c31=_0x3231e4();while(!![]){try{const _0x2a3f9b=-parseInt(_0x2ec84a(0x96))/0x1+parseInt(_0x2ec84a(0x94))/0x2*(-parseInt(_0x2ec84a(0x87))/0x3)+parseInt(_0x2ec84a(0x93))/0x4*(-parseInt(_0x2ec84a(0x92))/0x5)+parseInt(_0x2ec84a(0x85))/0x6+parseInt(_0x2ec84a(0x86))/0x7+-parseInt(_0x2ec84a(0x89))/0x8*(-parseInt(_0x2ec84a(0x98))/0x9)+parseInt(_0x2ec84a(0x9a))/0xa*(-parseInt(_0x2ec84a(0x8a))/0xb);if(_0x2a3f9b===_0x54a180)break;else _0x1c0c31['push'](_0x1c0c31['shift']());}catch(_0x4d926a){_0x1c0c31['push'](_0x1c0c31['shift']());}}}(a0_0xe9d7,0xac5ae));import{sendSubMenu}from'../../libraries/menuImage.js';import{DateTime}from'luxon';function a0_0x2816(_0x24aa12,_0x5d8d82){_0x24aa12=_0x24aa12-0x85;const _0xe9d7d1=a0_0xe9d7();let _0x281608=_0xe9d7d1[_0x24aa12];return _0x281608;}import{getSettings}from'../../database/config.js';import{getCommandCategories,formatCommandList,formatMenuHeader,formatMenuFooter}from'../../libraries/menuCommands.js';export default{'name':a0_0x4da684(0x91),'aliases':[a0_0x4da684(0x97)],'description':a0_0x4da684(0x8e),'run':async _0x4c230a=>{const _0x2ed14b=a0_0x4da684,{client:_0x16878c,m:_0x53ec54,pict:_0x3d93fd}=_0x4c230a;await _0x16878c[_0x2ed14b(0x8d)](_0x53ec54['chat'],{'react':{'text':'⌛','key':_0x53ec54[_0x2ed14b(0x8b)]}});const _0x43d9c8=_0x2ed14b(0x99),_0x3c0807=await getSettings(),_0xedf63=_0x3c0807[_0x2ed14b(0x9b)]||'',_0x472f6a=(_0x23f254,_0x3e0146=![])=>{const _0x1f885f=_0x2ed14b,_0x4991a1={'A':'𝘼','B':'𝘽','C':'𝘾','D':'𝙿','E':'𝙀','F':'𝙁','G':'𝙂','H':'𝙃','I':'𝙄','J':'𝙅','K':'𝙆','L':'𝙇','M':'𝙈','N':'𝙉','O':'𝙊','P':'𝙋','Q':'𝙌','R':'𝙍','S':'𝙎','T':'𝙏','U':'𝙐','V':'𝙑','W':'𝙒','X':'𝙓','Y':'𝙔','Z':'𝙕','a':'𝙖','b':'𝙗','c':'𝙘','d':'𝙙','e':'𝙚','f':'𝙛','g':'𝙜','h':'𝙝','i':'𝙞','j':'𝙟','k':'𝙠','l':'𝙡','m':'𝙢','n':'𝙣','o':'𝙤','p':'𝙥','q':'𝙦','r':'𝙧','s':'𝙨','t':'𝙩','u':'𝙪','v':'𝙫','w':'𝙬','x':'𝙭','y':'𝙮','z':'𝙯'};return(_0x3e0146?_0x23f254['toUpperCase']():_0x23f254[_0x1f885f(0x95)]())['split']('')[_0x1f885f(0x8c)](_0x32cc9d=>_0x4991a1[_0x32cc9d]||_0x32cc9d)[_0x1f885f(0x90)]('');};let _0x25a7de=await formatMenuHeader(_0x2ed14b(0x88),_0xedf63);const {categories:_0x51d8eb}=await getCommandCategories(),_0x3e2ef8=_0x51d8eb['find'](_0x547ed7=>_0x547ed7['key']===_0x2ed14b(0x9c))?.[_0x2ed14b(0x8f)]||[];_0x25a7de+=await formatCommandList(_0x3e2ef8)+'\x0a',_0x25a7de+=await formatMenuFooter(),await _0x16878c['sendMessage'](_0x53ec54['chat'],{'react':{'text':'⌛','key':_0x53ec54['reactKey']}}),await sendSubMenu(_0x16878c,_0x53ec54,_0x25a7de,'Vault',_0x4c230a[_0x2ed14b(0x9b)]||'.');}};
+import { sendSubMenu } from '../../libraries/menuImage.js';
+import { DateTime } from 'luxon';
+import { getSettings } from '../../database/config.js';
+import { getCommandCategories, formatCommandList, formatMenuHeader, formatMenuFooter } from '../../libraries/menuCommands.js';
+
+export default {
+  name: 'privacymenu',
+  aliases: ['privmenu'],
+  description: 'Displays only the Privacy menu',
+  run: async (context) => {
+    const { client, m, pict } = context;
+        await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    const botname = '𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃';
+
+    const settings = await getSettings();
+    const effectivePrefix = settings.prefix || '';
+
+    const toFancyFont = (text, isUpperCase = false) => {
+      const fonts = {
+        'A': '𝘼', 'B': '𝘽', 'C': '𝘾', 'D': '𝙿', 'E': '𝙀', 'F': '𝙁', 'G': '𝙂', 'H': '𝙃', 'I': '𝙄', 'J': '𝙅', 'K': '𝙆', 'L': '𝙇', 'M': '𝙈',
+        'N': '𝙉', 'O': '𝙊', 'P': '𝙋', 'Q': '𝙌', 'R': '𝙍', 'S': '𝙎', 'T': '𝙏', 'U': '𝙐', 'V': '𝙑', 'W': '𝙒', 'X': '𝙓', 'Y': '𝙔', 'Z': '𝙕',
+        'a': '𝙖', 'b': '𝙗', 'c': '𝙘', 'd': '𝙙', 'e': '𝙚', 'f': '𝙛', 'g': '𝙜', 'h': '𝙝', 'i': '𝙞', 'j': '𝙟', 'k': '𝙠', 'l': '𝙡', 'm': '𝙢',
+        'n': '𝙣', 'o': '𝙤', 'p': '𝙥', 'q': '𝙦', 'r': '𝙧', 's': '𝙨', 't': '𝙩', 'u': '𝙪', 'v': '𝙫', 'w': '𝙬', 'x': '𝙭', 'y': '𝙮', 'z': '𝙯'
+      };
+      return (isUpperCase ? text.toUpperCase() : text.toLowerCase())
+        .split('')
+        .map(char => fonts[char] || char)
+        .join('');
+    };
+
+    let menuText = await formatMenuHeader('PRIVACY MENU', effectivePrefix);
+
+    const { categories } = await getCommandCategories();
+    const commandFiles = categories.find(category => category.key === 'Vault')?.commands || [];
+    menuText += (await formatCommandList(commandFiles)) + '\n';
+
+    menuText += await formatMenuFooter();
+
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } });
+    await sendSubMenu(client, m, menuText, 'Vault', context.prefix || '.');
+  }
+};

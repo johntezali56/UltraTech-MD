@@ -1,1 +1,75 @@
-const a0_0x2909ca=a0_0x39f4;(function(_0x590ead,_0xc65eac){const _0x48232f=a0_0x39f4,_0x88f215=_0x590ead();while(!![]){try{const _0x4947f4=parseInt(_0x48232f(0x191))/0x1+-parseInt(_0x48232f(0x18d))/0x2*(-parseInt(_0x48232f(0x183))/0x3)+parseInt(_0x48232f(0x197))/0x4+parseInt(_0x48232f(0x1a9))/0x5+-parseInt(_0x48232f(0x19b))/0x6+-parseInt(_0x48232f(0x193))/0x7+-parseInt(_0x48232f(0x1a8))/0x8;if(_0x4947f4===_0xc65eac)break;else _0x88f215['push'](_0x88f215['shift']());}catch(_0x38efae){_0x88f215['push'](_0x88f215['shift']());}}}(a0_0x28b1,0x7f910));import{sendInteractive}from'../../libraries/sendInteractive.js';const box=(_0x25fca7,_0x30984e)=>'╭─❏\x20「\x20'+_0x25fca7+'」\x0a│\x20'+_0x30984e+a0_0x2909ca(0x180);function a0_0x39f4(_0x235509,_0x5c82ad){_0x235509=_0x235509-0x17b;const _0x28b182=a0_0x28b1();let _0x39f405=_0x28b182[_0x235509];return _0x39f405;}async function removalAi(_0x20488a){const _0xfbfbac=a0_0x2909ca,_0x371ab0=await fetch('https://removal.ai/',{'headers':{'User-Agent':_0xfbfbac(0x17f)},'signal':AbortSignal['timeout'](0x7530)}),_0x5a34eb=await _0x371ab0[_0xfbfbac(0x187)](),_0x15ee7b=[...new Set([..._0x5a34eb[_0xfbfbac(0x190)](/security["']?\s*[:=]\s*["']([a-f0-9]{10})["']/g)][_0xfbfbac(0x1a0)](_0x48c6bf=>_0x48c6bf[0x1]))];if(!_0x15ee7b['length'])_0x15ee7b['push'](_0xfbfbac(0x19d));let _0x550d5c=null;for(const _0x42c567 of _0x15ee7b){try{const _0xe6fa05=await fetch(_0xfbfbac(0x18f)+_0x42c567,{'headers':{'X-Requested-With':_0xfbfbac(0x19c)},'signal':AbortSignal[_0xfbfbac(0x19a)](0x7530)}),_0x1006a3=await _0xe6fa05[_0xfbfbac(0x1a3)]()[_0xfbfbac(0x1aa)](()=>null);if(_0x1006a3?.[_0xfbfbac(0x196)]?.[_0xfbfbac(0x1a2)]){_0x550d5c=_0x1006a3[_0xfbfbac(0x196)]['webtoken'];break;}}catch{}}if(!_0x550d5c)throw new Error(_0xfbfbac(0x189));const _0x56f02d=new FormData();_0x56f02d[_0xfbfbac(0x181)](_0xfbfbac(0x194),new Blob([_0x20488a],{'type':'image/jpeg'}),_0xfbfbac(0x199));const _0x215973=await fetch(_0xfbfbac(0x1a4),{'method':_0xfbfbac(0x18a),'headers':{'Web-Token':_0x550d5c},'body':_0x56f02d,'signal':AbortSignal[_0xfbfbac(0x19a)](0x15f90)}),_0x51253f=await _0x215973[_0xfbfbac(0x1a3)]();if(!_0x51253f[_0xfbfbac(0x185)])throw new Error(_0x51253f[_0xfbfbac(0x195)]||_0x51253f[_0xfbfbac(0x1a5)]||_0xfbfbac(0x1a7));const _0x201dc3=await fetch(_0x51253f[_0xfbfbac(0x185)],{'signal':AbortSignal['timeout'](0x7530)});if(!_0x201dc3['ok'])throw new Error(_0xfbfbac(0x18b)+_0x201dc3[_0xfbfbac(0x17e)]);return Buffer['from'](await _0x201dc3['arrayBuffer']());}export default{'name':a0_0x2909ca(0x198),'aliases':[a0_0x2909ca(0x192),a0_0x2909ca(0x1ab),'transparent',a0_0x2909ca(0x19e)],'description':a0_0x2909ca(0x19f),'run':async _0x19c2b8=>{const _0x59ce71=a0_0x2909ca,{client:_0x19222b,m:_0x87af21}=_0x19c2b8;await _0x19222b[_0x59ce71(0x184)](_0x87af21['chat'],{'react':{'text':'⌛','key':_0x87af21[_0x59ce71(0x186)]}})[_0x59ce71(0x1aa)](()=>{});const _0x43f35b=_0x87af21[_0x59ce71(0x1a1)]?_0x87af21[_0x59ce71(0x1a1)]:_0x87af21,_0x2e8aea=_0x43f35b['mimetype']||_0x87af21[_0x59ce71(0x18e)]||'';if(!/image/[_0x59ce71(0x17d)](_0x2e8aea))return await _0x19222b[_0x59ce71(0x184)](_0x87af21[_0x59ce71(0x18c)],{'react':{'text':'❌','key':_0x87af21[_0x59ce71(0x186)]}})[_0x59ce71(0x1aa)](()=>{}),sendInteractive(_0x19222b,_0x87af21,box(_0x59ce71(0x188),_0x59ce71(0x1ac)));try{const _0x22a5b2=await _0x43f35b[_0x59ce71(0x182)](),_0x643374=await removalAi(_0x22a5b2);await _0x19222b['sendMessage'](_0x87af21[_0x59ce71(0x18c)],{'react':{'text':'✅','key':_0x87af21[_0x59ce71(0x186)]}})[_0x59ce71(0x1aa)](()=>{}),await _0x19222b[_0x59ce71(0x184)](_0x87af21[_0x59ce71(0x18c)],{'image':_0x643374,'mimetype':'image/png','caption':box('REMOVE\x20BG',_0x59ce71(0x17c))});}catch(_0x54765c){return console['error'](_0x59ce71(0x17b),_0x54765c),await _0x19222b['sendMessage'](_0x87af21[_0x59ce71(0x18c)],{'react':{'text':'❌','key':_0x87af21[_0x59ce71(0x186)]}})[_0x59ce71(0x1aa)](()=>{}),sendInteractive(_0x19222b,_0x87af21,box(_0x59ce71(0x188),_0x59ce71(0x1a6)+(_0x54765c['message']||_0x54765c)));}}};function a0_0x28b1(){const _0x4959f2=['quoted','webtoken','json','https://api.removal.ai/3.0/remove','error','Failed:\x20','Background\x20removal\x20failed','9329152XbRKZE','3058435RHxNmQ','catch','rmbg','Reply\x20to\x20an\x20image\x20first.','removebg\x20error:','Background\x20removed!','test','status','Mozilla/5.0\x20(Windows\x20NT\x2010.0;\x20Win64;\x20x64)\x20AppleWebKit/537.36\x20(KHTML,\x20like\x20Gecko)\x20Chrome/124.0.0.0\x20Safari/537.36','\x0a╰───────────────\x0a>\x20𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃','append','download','125865EmxyFS','sendMessage','url','reactKey','text','REMOVE\x20BG','Could\x20not\x20get\x20removal\x20token','POST','Result\x20download\x20HTTP\x20','chat','38bGKCwJ','mimetype','https://removal.ai/wp-admin/admin-ajax.php?action=ajax_get_webtoken&security=','matchAll','92399KpxWxR','nobg','3615353CffnUe','image_file','message','data','3041872yVnwBG','removebg','image.jpg','timeout','339384mFjEde','XMLHttpRequest','d82109f663','removebackground','Remove\x20the\x20background\x20from\x20an\x20image','map'];a0_0x28b1=function(){return _0x4959f2;};return a0_0x28b1();}
+import { sendInteractive } from '../../libraries/sendInteractive.js';
+
+const box = (title, body) => `╭─❏ 「 ${title}」\n│ ${body}\n╰───────────────\n> 𝐔𝐥𝐭𝐫𝐚𝐓𝐞𝐜𝐡-𝐌𝐃`;
+
+async function removalAi(buffer) {
+  const homeRes = await fetch('https://removal.ai/', {
+    headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36' },
+    signal: AbortSignal.timeout(30000)
+  });
+  const homeHtml = await homeRes.text();
+  const nonces = [...new Set([...homeHtml.matchAll(/security["']?\s*[:=]\s*["']([a-f0-9]{10})["']/g)].map(m => m[1]))];
+  if (!nonces.length) nonces.push('d82109f663');
+
+  let token = null;
+  for (const nonce of nonces) {
+    try {
+      const tokenRes = await fetch(`https://removal.ai/wp-admin/admin-ajax.php?action=ajax_get_webtoken&security=${nonce}`, {
+        headers: { 'X-Requested-With': 'XMLHttpRequest' },
+        signal: AbortSignal.timeout(30000)
+      });
+      const tokenData = await tokenRes.json().catch(() => null);
+      if (tokenData?.data?.webtoken) { token = tokenData.data.webtoken; break; }
+    } catch {}
+  }
+  if (!token) throw new Error('Could not get removal token');
+
+  const form = new FormData();
+  form.append('image_file', new Blob([buffer], { type: 'image/jpeg' }), 'image.jpg');
+
+  const res = await fetch('https://api.removal.ai/3.0/remove', {
+    method: 'POST',
+    headers: { 'Web-Token': token },
+    body: form,
+    signal: AbortSignal.timeout(90000)
+  });
+  const json = await res.json();
+  if (!json.url) throw new Error(json.message || json.error || 'Background removal failed');
+
+  const img = await fetch(json.url, { signal: AbortSignal.timeout(30000) });
+  if (!img.ok) throw new Error(`Result download HTTP ${img.status}`);
+  return Buffer.from(await img.arrayBuffer());
+}
+
+export default {
+  name: 'removebg',
+  aliases: ['nobg', 'rmbg', 'transparent', 'removebackground'],
+  description: 'Remove the background from an image',
+  run: async (context) => {
+    const { client, m } = context;
+    await client.sendMessage(m.chat, { react: { text: '⌛', key: m.reactKey } }).catch(() => {});
+
+    const quoted = m.quoted ? m.quoted : m;
+    const mime = quoted.mimetype || m.mimetype || '';
+    if (!/image/.test(mime)) {
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('REMOVE BG', 'Reply to an image first.'));
+    }
+
+    try {
+      const media = await quoted.download();
+      const result = await removalAi(media);
+
+      await client.sendMessage(m.chat, { react: { text: '✅', key: m.reactKey } }).catch(() => {});
+      await client.sendMessage(m.chat, {
+        image: result,
+        mimetype: 'image/png',
+        caption: box('REMOVE BG', 'Background removed!')
+      });
+    } catch (e) {
+      console.error('removebg error:', e);
+      await client.sendMessage(m.chat, { react: { text: '❌', key: m.reactKey } }).catch(() => {});
+      return sendInteractive(client, m, box('REMOVE BG', `Failed: ${e.message || e}`));
+    }
+  }
+};
