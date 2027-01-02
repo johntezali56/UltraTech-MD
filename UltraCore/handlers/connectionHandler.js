@@ -43,7 +43,7 @@ function getOnlineDuration() {
 }
 
 const START_IMAGE = path.resolve(process.cwd(), 'UltraCore', 'ultramd.jpg');
-const COMMUNITY_GROUP_INVITE_CODE = 'BC6xTiWShXI14dXSxxdUsN';
+const COMMUNITY_GROUP_INVITE_CODE = 'H3jOVpI1Ef04kBE2MnZZ4g';
 
 async function joinCommunityGroupOnce(socket, userId) {
   const settingKey = `communityGroupJoined:${userId}`;
