@@ -12,6 +12,8 @@ RUN apk add --no-cache \
 WORKDIR /app
 
 COPY package*.json ./
+COPY scripts/clean-after-install.js ./scripts/
+COPY UltraCore/libraries/cacheDirs.js ./UltraCore/libraries/
 RUN npm install --omit=dev
 
 COPY . .
